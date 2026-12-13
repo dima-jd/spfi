@@ -2526,7 +2526,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/dookie-grapes-2025-en.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Two column charts for Dookie, Victoria, 2025 harvest, eight vines per group, values read from box plots. Yield: about 4.8 kg per vine under panels and 5.1 in open vines, no significant difference. Juice acidity: about 6.9 g/L under panels and 5.8 in open vines, higher under panels (p = 0.001)."
+        },
+        "caption": {
+          "en": "Yield and juice acidity under panels and in open vines at Dookie, 2025 harvest."
+        },
+        "credit": "SPFI chart; data: Tausz-Posch et al. (2026), CC BY",
+        "sourceUrl": "https://doi.org/10.1002/ppp3.70249",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/dookie-grapes-2025-he.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "he": "שני תרשימי עמודות לדוקי, ויקטוריה, בציר 2025, שמונה גפנים בכל קבוצה, ערכים שנקראו מתרשימי קופסה. יבול: כ־4.8 ק״ג לגפן מתחת לפאנלים ו־5.1 בגפנים פתוחות, ללא הבדל מובהק. חומציות המיץ: כ־6.9 גרם לליטר מתחת לפאנלים ו־5.8 בגפנים פתוחות, גבוהה יותר מתחת לפאנלים (p = 0.001)."
+        },
+        "caption": {
+          "he": "יבול וחומציות מיץ מתחת לפאנלים ובגפנים פתוחות בדוקי, בציר 2025."
+        },
+        "credit": "SPFI chart; data: Tausz-Posch et al. (2026), CC BY",
+        "sourceUrl": "https://doi.org/10.1002/ppp3.70249",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "hatzerim-kibbutz-battery-ngrid",
@@ -5687,6 +5720,38 @@
         },
         "credit": "SPFI chart; data: Calcalist",
         "sourceUrl": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-pv-operation-2025-vs-2026-en.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Line chart of solar capacity entering commercial operation, running total from January. 2025 reached 1,034 MW by October and 1,287 MW for the year. 2026 reached 613 MW by September and 681 MW by October."
+        },
+        "caption": {
+          "en": "Solar capacity entering commercial operation in Israel, running total, 2025 and 2026 to October."
+        },
+        "credit": "SPFI chart; data: Electricity Authority",
+        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-pv-operation-2025-vs-2026-he.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "תרשים קווי של הספק סולארי שנכנס להפעלה מסחרית, מצטבר מינואר. ב־2025 הגיע ל־1,034 מגה־ואט עד אוקטובר ול־1,287 מגה־ואט בכל השנה. ב־2026 הגיע ל־613 מגה־ואט עד ספטמבר ול־681 מגה־ואט עד אוקטובר."
+        },
+        "caption": {
+          "he": "הספק סולארי שנכנס להפעלה מסחרית בישראל, מצטבר, 2025 ו־2026 עד אוקטובר."
+        },
+        "credit": "SPFI chart; data: Electricity Authority",
+        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
