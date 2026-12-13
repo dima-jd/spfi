@@ -885,14 +885,24 @@ Object.assign(assignments, {
 
 // Solar Radar stories, 1–13 Dec 2026: text-only until licensed photos are supplied
 Object.assign(assignments, {
-  "counting-agripv-register-122-plans": null,
-  "agripv-largest-plans-map": null,
-  "agripv-legal-name-gsc-checklist": null,
-  "eu-agrivoltaics-potential-ceiling": null,
-  "ciminna-sicily-agripv-switched-on": null,
-  "hatzerim-kibbutz-battery-ngrid": null,
-  "ramat-beka-land-paid-not-built": null,
-  "masdar-malaysia-floating-solar-murum": null,
-  "aemo-demand-side-outlook-draft": null,
-  "bavaria-grid-serving-battery-wutzldorf": null
+  "counting-agripv-register-122-plans": "commons-agripv-announcements-by-stage",
+  "agripv-largest-plans-map": "commons-ila-land-records-solar",
+  "agripv-legal-name-gsc-checklist": "commons-solar-landscape-public-say",
+  "eu-agrivoltaics-potential-ceiling": "commons-agripv-wheat-lettuce-field-trials",
+  "ciminna-sicily-agripv-switched-on": "sheep",
+  "hatzerim-kibbutz-battery-ngrid": "commons-storage-policy-tama1-amendment",
+  "ramat-beka-land-paid-not-built": "commons-periphery-land-law-solar",
+  "masdar-malaysia-floating-solar-murum": "commons-bahan-reservoir-two-working-systems",
+  "aemo-demand-side-outlook-draft": "house",
+  "bavaria-grid-serving-battery-wutzldorf": "grid"
+});
+
+// SPFI stories, batch of 13 Dec 2026 (evening): text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "border-agripv-fields-plan-not-build": "sunflower-field",
+  "solar-sports-roofs-shade-first": "pexels-victormoragriega-29407508",
+  "grapes-under-panels-gilboa-australia": "vineyard",
+  "germany-bundestag-solar-feed-in-caps": "pexels-red-zeppelin-4148472",
+  "heat-pump-grant-proposal-consultation": "commons-government-solar-calculator-guide",
+  "agripv-research-plots-140-planned-12-active": "commons-shade-crops-weather"
 });
