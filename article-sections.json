@@ -34,6 +34,13 @@
       "secondary"
     ]
   },
+  "agripv-research-plots-140-planned-12-active": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "agripv-wheat-lettuce-field-trials": {
     "section": null,
     "scope": "international",
@@ -95,6 +102,13 @@
     "scope": "israel",
     "groups": [
       "trending"
+    ]
+  },
+  "border-agripv-fields-plan-not-build": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   },
   "bradfield-biosolar-roof": {
@@ -195,6 +209,13 @@
       "secondary"
     ]
   },
+  "germany-bundestag-solar-feed-in-caps": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "government-solar-calculator-guide": {
     "section": "solar-in-numbers",
     "scope": "israel",
@@ -202,7 +223,21 @@
       "sponsored"
     ]
   },
+  "grapes-under-panels-gilboa-australia": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "hatzerim-kibbutz-battery-ngrid": {
+    "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "heat-pump-grant-proposal-consultation": {
     "section": "companies-services",
     "scope": "israel",
     "groups": [
@@ -445,6 +480,13 @@
     "scope": "israel",
     "groups": [
       "sponsored"
+    ]
+  },
+  "solar-sports-roofs-shade-first": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   },
   "solar-targets-vs-connections-2026": {
