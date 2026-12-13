@@ -170,7 +170,72 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/agro-plans-by-district-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Stacked bar chart of AgriPV plans by district. North: 16 approved, 40 in process. South: 17 approved, 30 in process. Haifa: 3 and 6. Golan Heights: 4 and 3. Jerusalem: 1 and 1. National research framework: 1 approved."
+        },
+        "caption": {
+          "en": "AgriPV plans by district and stage, AGRO register, read 13 Dec 2026."
+        },
+        "credit": "SPFI chart; data: AGRO plan register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/agro-plans-by-district-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות מוערמות של תוכניות לפי מחוז. צפון: 16 מאושרות, 40 בתהליך. דרום: 17 ו־30. חיפה: 3 ו־6. רמת הגולן: 4 ו־3. ירושלים: 1 ו־1. תוכנית מסגרת ארצית למחקר: 1 מאושרת."
+        },
+        "caption": {
+          "he": "תוכניות אגרו־וולטאיות לפי מחוז ושלב, מאגר AGRO, נכון ל־13 בדצמבר 2026."
+        },
+        "credit": "SPFI chart; data: AGRO plan register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/agro-largest-plans-en.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Bar chart of the eleven largest AgriPV plans in process, in dunam: Ein Harod 796, Juria 729, Be’eri 536, Afek 531, Revivim 521, Kfar Blum 517, Mishmar HaNegev 513, Merom Golan 509, Yizre’el 503, Lavi 503 and Nirim 500. The median plan is about 300 dunam."
+        },
+        "caption": {
+          "en": "The eleven largest AgriPV plans still in process, AGRO register, read 13 Dec 2026."
+        },
+        "credit": "SPFI chart; data: AGRO plan register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/agro-largest-plans-he.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "he": "תרשים עמודות של 11 התוכניות הגדולות בתהליך, בדונם: עין חרוד 796, ג׳וריה 729, בארי 536, אפק 531, רביבים 521, כפר בלום 517, משמר הנגב 513, מרום גולן 509, יזרעאל 503, לביא 503 ונירים 500. התוכנית החציונית כ־300 דונם."
+        },
+        "caption": {
+          "he": "אחת־עשרה תוכניות האגרו־וולטאיקה הגדולות שעדיין בתהליך, מאגר AGRO, נכון ל־13 בדצמבר 2026."
+        },
+        "credit": "SPFI chart; data: AGRO plan register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "agripv-legal-name-gsc-checklist",
@@ -344,7 +409,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/research-plots-140-12-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Grid of 140 squares, one for each planned AgriPV research plot, with 12 filled to show plots reported active."
+        },
+        "caption": {
+          "en": "Each square is one planned research plot; 12 of 140 are reported active."
+        },
+        "credit": "SPFI chart; data: Israeli Agrivoltaic Forum and Heschel Center",
+        "sourceUrl": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/research-plots-140-12-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "רשת של 140 ריבועים, אחד לכל חלקת מחקר מתוכננת, ו־12 מהם מלאים כדי להראות חלקות שדווחו כפעילות."
+        },
+        "caption": {
+          "he": "כל ריבוע הוא חלקת מחקר מתוכננת אחת; 12 מתוך 140 דווחו כפעילות."
+        },
+        "credit": "SPFI chart; data: Israeli Agrivoltaic Forum and Heschel Center",
+        "sourceUrl": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "agripv-wheat-lettuce-field-trials",
@@ -1596,7 +1694,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/agro-plans-by-year-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Column chart of 122 AgriPV plans by year received: 1 in 2017, none in 2018 to 2020, 3 in 2021, 2 in 2022, 9 in 2023, 13 in 2024, 40 in 2025 and 54 in 2026 to 13 December."
+        },
+        "caption": {
+          "en": "AgriPV plans in the AGRO register by year received, read 13 Dec 2026."
+        },
+        "credit": "SPFI chart; data: AGRO plan register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/agro-plans-by-year-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות של 122 תוכניות אגרו־וולטאיות לפי שנת קבלה: 1 ב־2017, אף אחת ב־2018 עד 2020, 3 ב־2021, 2 ב־2022, 9 ב־2023, 13 ב־2024, 40 ב־2025 ו־54 ב־2026 עד 13 בדצמבר."
+        },
+        "caption": {
+          "he": "תוכניות אגרו־וולטאיות במאגר AGRO לפי שנת קבלה, נכון ל־13 בדצמבר 2026."
+        },
+        "credit": "SPFI chart; data: AGRO plan register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "dimona-edf-financial-close",
@@ -1839,7 +1970,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/low-voltage-tariff-ceiling-2027-2030-en.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Column chart of the proposed ceiling in kilowatts: 630 in 2027, 520 in 2028, 410 in 2029 and 300 in 2030."
+        },
+        "caption": {
+          "en": "Proposed ceiling for the tariff and premium routes, 2027–2030."
+        },
+        "credit": "SPFI chart; data: Electricity Authority consultation",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/low-voltage-tariff-ceiling-2027-2030-he.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "תרשים עמודות של התקרה המוצעת בקילוואט: 630 ב־2027, 520 ב־2028, 410 ב־2029 ו־300 ב־2030."
+        },
+        "caption": {
+          "he": "התקרה המוצעת למסלול התעריפי והפרמיאלי, 2027–2030."
+        },
+        "credit": "SPFI chart; data: Electricity Authority consultation",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "energix-lithuania-hybrid-project-stages",
@@ -1967,7 +2131,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/clean-investment-h1-2026-en.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Bar chart of falls against the first half of 2025: all clean investment down 17%, new solar installations down 33%, new wind down 10%."
+        },
+        "caption": {
+          "en": "Change in global clean investment, first half of 2026 against first half of 2025."
+        },
+        "credit": "SPFI chart; data: Rhodium Group",
+        "sourceUrl": "https://rhg.com/research/clean-investment-monitor-global-h1-2026/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/clean-investment-h1-2026-he.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "תרשים עמודות של ירידות לעומת המחצית הראשונה של 2025: כלל ההשקעה הנקייה ירדה ב־17%, מתקנים סולאריים חדשים ב־33%, מתקני רוח חדשים ב־10%."
+        },
+        "caption": {
+          "he": "השינוי בהשקעה העולמית בטכנולוגיות נקיות, מחצית ראשונה של 2026 מול 2025."
+        },
+        "credit": "SPFI chart; data: Rhodium Group",
+        "sourceUrl": "https://rhg.com/research/clean-investment-monitor-global-h1-2026/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "eu-agrivoltaics-potential-ceiling",
@@ -2016,7 +2213,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/eu-agrivoltaics-filters-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Bar chart of EU agrivoltaic potential in terawatts: 52 on 117.4 million hectares of farmland outside protected areas, 9.1 on 20.4 million hectares with poor soil health, 1.8 on 3.9 million hectares also at drought risk, and 0.54 on 1.1 million hectares also at risk of abandonment. The EU 2030 solar target is about 0.72 TW."
+        },
+        "caption": {
+          "en": "EU agrivoltaic potential after each land filter in the JRC study."
+        },
+        "credit": "SPFI chart; data: Chatzipanagi et al. (2026)",
+        "sourceUrl": "https://link.springer.com/article/10.1186/s40807-026-00261-8",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/eu-agrivoltaics-filters-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות של הפוטנציאל האגרו־וולטאי בטרה־ואט: 52 על 117.4 מיליון הקטאר מחוץ לשטחים מוגנים, 9.1 על 20.4 מיליון הקטאר עם בריאות קרקע ירודה, 1.8 על 3.9 מיליון הקטאר עם סיכון בצורת, ו־0.54 על 1.1 מיליון הקטאר עם סיכון לנטישה. יעד הסולארי של האיחוד ל־2030 כ־0.72 טרה־ואט."
+        },
+        "caption": {
+          "he": "הפוטנציאל האגרו־וולטאי באיחוד האירופי אחרי כל מסנן קרקע במחקר של JRC."
+        },
+        "credit": "SPFI chart; data: Chatzipanagi et al. (2026)",
+        "sourceUrl": "https://link.springer.com/article/10.1186/s40807-026-00261-8",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "fresno-earth-mounted-solar",
@@ -2609,7 +2839,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/ila-solar-land-quotas-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Grouped bar chart of maximum dunam per settlement. Ground-mounted solar: 250 for an agricultural settlement, 400 on the confrontation line. Agrivoltaics: 500 and 1,500."
+        },
+        "caption": {
+          "en": "Solar land quotas per settlement under Israel Land Authority policy."
+        },
+        "credit": "SPFI chart; data: Israel Land Authority decision 5875",
+        "sourceUrl": "https://www.gov.il/BlobFolder/policy/hanhala-5875/he/council_hanhala_hanhala-5875.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/ila-solar-land-quotas-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות מקובצות של מקסימום דונם ליישוב. סולארי קרקעי: 250 ליישוב חקלאי, 400 בקו העימות. אגרו־וולטאי: 500 ו־1,500."
+        },
+        "caption": {
+          "he": "מכסות קרקע לסולארי ליישוב לפי מדיניות רשות מקרקעי ישראל."
+        },
+        "credit": "SPFI chart; data: Israel Land Authority decision 5875",
+        "sourceUrl": "https://www.gov.il/BlobFolder/policy/hanhala-5875/he/council_hanhala_hanhala-5875.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "israel-100000-solar-roofs-programme",
@@ -3047,7 +3310,72 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/tomato-yield-loss-by-shade-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Range chart of tomato yield loss against open field: up to 40–55% under heavy shade, 10–20% under moderate shade, and little or none in near-full sun."
+        },
+        "caption": {
+          "en": "Processing-tomato yield loss by shade level in the Bar-Ilan trials."
+        },
+        "credit": "SPFI chart; data: Tomato News summary of Naim, Ladell & Cohen",
+        "sourceUrl": "https://tomatonews.com/?p=153526",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/tomato-yield-loss-by-shade-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים טווחים של ירידת יבול העגבניות לעומת שדה פתוח: עד 40%–55% בצל כבד, 10%–20% בצל בינוני, ומעט או כלום בשמש כמעט מלאה."
+        },
+        "caption": {
+          "he": "ירידת היבול בעגבניות תעשייה לפי רמת הצל בניסויי בר־אילן."
+        },
+        "credit": "SPFI chart; data: Tomato News summary of Naim, Ladell & Cohen",
+        "sourceUrl": "https://tomatonews.com/?p=153526",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/regace-greenhouse-vs-open-field-en.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Two bar charts. Steel in the mounting structure: 48 kg per kW in the research greenhouses against 103 in Israeli open-field agrivoltaics. Investment: 921 euros per kW against 1,200, a worldwide literature average."
+        },
+        "caption": {
+          "en": "Steel and investment per kW: REGACE research greenhouses against open-field agrivoltaics."
+        },
+        "credit": "SPFI chart; data: Liron Amdur, IsraelAgri",
+        "sourceUrl": "https://israelagri.com/?p=11143",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/regace-greenhouse-vs-open-field-he.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "he": "שני תרשימי עמודות. ברזל במבנה הנשיאה: 48 ק״ג לקילוואט בחממות המחקר מול 103 באגרו־וולטאיקה בשדה פתוח בישראל. השקעה: 921 אירו לקילוואט מול 1,200, ממוצע מהספרות העולמית."
+        },
+        "caption": {
+          "he": "ברזל והשקעה לקילוואט: חממות המחקר של REGACE מול אגרו־וולטאיקה בשדה פתוח."
+        },
+        "credit": "SPFI chart; data: Liron Amdur, IsraelAgri",
+        "sourceUrl": "https://israelagri.com/?p=11143",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "israel-ai-power-nuclear-solar-system",
@@ -3371,7 +3699,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/irena-israel-pv-2016-2025-en.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Column chart of Israel’s solar PV capacity in megawatts: 900 in 2016, 1,000 in 2017, 1,340 in 2018, 1,890 in 2019, 2,410 in 2020, 3,349 in 2021, 4,390 in 2022, 5,274 in 2023 (all IRENA estimates), 5,363 in 2024 (unofficial source) and 7,121 in 2025 (official source)."
+        },
+        "caption": {
+          "en": "Israel’s photovoltaic capacity in IRENA’s table, 2016–2025, by type of source."
+        },
+        "credit": "SPFI chart; data: IRENA, © IRENA 2026",
+        "sourceUrl": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/irena-israel-pv-2016-2025-he.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "he": "תרשים עמודות של ההספק הפוטו־וולטאי בישראל במגה־ואט: 900 ב־2016, 1,000 ב־2017, 1,340 ב־2018, 1,890 ב־2019, 2,410 ב־2020, 3,349 ב־2021, 4,390 ב־2022, 5,274 ב־2023 (כולם הערכות IRENA), 5,363 ב־2024 (מקור לא רשמי) ו־7,121 ב־2025 (מקור רשמי)."
+        },
+        "caption": {
+          "he": "ההספק הפוטו־וולטאי בישראל בטבלת IRENA, 2016–2025, לפי סוג המקור."
+        },
+        "credit": "SPFI chart; data: IRENA, © IRENA 2026",
+        "sourceUrl": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "israel-solar-company-roles",
@@ -5171,7 +5532,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/sports-canopies-funded-vs-potential-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Two progress bars. Capacity: 9.5 MW funded of about 500 MW potential (1.9%). Shade area: 75,000 square metres funded of about 3,000 dunam potential (2.5%)."
+        },
+        "caption": {
+          "en": "Sports canopies funded so far against the stated national potential."
+        },
+        "credit": "SPFI chart; data: Channel 14 and Maariv",
+        "sourceUrl": "https://www.c14.co.il/article/1629391",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/sports-canopies-funded-vs-potential-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "שני פסי התקדמות. הספק: 9.5 מגה־ואט מומנו מתוך פוטנציאל של כ־500 (1.9%). שטח צל: 75,000 מ״ר מומנו מתוך פוטנציאל של כ־3,000 דונם (2.5%)."
+        },
+        "caption": {
+          "he": "קירויי ספורט שמומנו עד כה מול הפוטנציאל הארצי שהוצהר."
+        },
+        "credit": "SPFI chart; data: Channel 14 and Maariv",
+        "sourceUrl": "https://www.c14.co.il/article/1629391",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "solar-targets-vs-connections-2026",
@@ -5249,7 +5643,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/israel-solar-requests-vs-connections-2026-en.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Bar chart in megawatts for January to September 2026: 7,246 requested for connection, about 3,900 refused (54%), 612 solar connected, of which 134 small rooftop systems."
+        },
+        "caption": {
+          "en": "Solar connection requests, refusals and connections in Israel, January–September 2026."
+        },
+        "credit": "SPFI chart; data: Calcalist",
+        "sourceUrl": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-solar-requests-vs-connections-2026-he.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "תרשים עמודות במגה־ואט לינואר–ספטמבר 2026: 7,246 בבקשות לחיבור, כ־3,900 נדחו (54%), 612 חוברו, מתוכם 134 בגגות קטנים."
+        },
+        "caption": {
+          "he": "בקשות לחיבור סולארי, דחיות וחיבורים בישראל, ינואר–ספטמבר 2026."
+        },
+        "credit": "SPFI chart; data: Calcalist",
+        "sourceUrl": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "space-solar-power-symposium-2026",
@@ -5388,7 +5815,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/israel-storage-today-vs-2030-en.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Bar chart: about 1,240 MW of storage installed, made of about 600 MW of batteries and 644 MW of pumped storage (Gilboa 300, Kochav HaYarden 344), against an Electricity Authority projection of 9,250 MW for 2030."
+        },
+        "caption": {
+          "en": "Installed storage against the 2030 projection in the Energy Ministry’s draft policy."
+        },
+        "credit": "SPFI chart; data: Energy Ministry draft storage policy",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-storage-today-vs-2030-he.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "he": "תרשים עמודות: כ־1,240 מגה־ואט אגירה מותקנת, מהם כ־600 בסוללות ו־644 באגירה שאובה (גלבוע 300, כוכב הירדן 344), מול תחזית רשות החשמל של 9,250 מגה־ואט ל־2030."
+        },
+        "caption": {
+          "he": "האגירה המותקנת מול התחזית ל־2030 בטיוטת המדיניות של משרד האנרגיה."
+        },
+        "credit": "SPFI chart; data: Energy Ministry draft storage policy",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "tandem-module-record",
