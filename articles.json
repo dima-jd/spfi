@@ -907,7 +907,7 @@
         "The two companies signed their kick-off agreement in July 2025. MaxSolar’s next project of this kind, 100 MWh in Ansbach, is scheduled for the first half of 2027.",
         "On SPFI’s stage scale the battery is operating. What it does for the grid is not yet measured. Installed power is not the same as relief delivered, and a season of data will say more than the nameplate.",
         "Israel’s grid is the bottleneck for rooftop and farm solar, and much of the current debate is about rationing export capacity. A battery placed to serve the grid is one way to create headroom instead of rationing it.",
-        "What SPFI does not know yet: whether the battery replaces or delays a specific grid reinforcement, and for how long; how much curtailment or overload it removes once there is data; and who pays for it and how the operator is compensated. SPFI has read TaiyangNews’s report, not the companies’ own release."
+        "What SPFI does not know yet: which grid reinforcement it is meant to replace or delay, and for how long. TechZeitGeist, citing BR24, reports that it should make a planned reinforcement unnecessary or at least postpone it, but names no line or transformer; how much curtailment or overload it removes once there is data; and who pays for it and how the operator is compensated. SPFI has read TaiyangNews’s and TechZeitGeist’s reports, not the companies’ own release."
       ],
       "he": [
         "סוללה של 5 מגה־ואט עם 25 מגה־ואט־שעה של אגירה נכנסה לשירות בווּצלדורף שבבוואריה ב־7 בדצמבר, כך דיווח TaiyangNews. היזמית MaxSolar הקימה אותה ותפעיל אותה. מפעילת רשת החלוקה Bayernwerk Netz שילבה אותה לפי סעיף 11a בחוק משק האנרגיה הגרמני, שעוסק באגירה המשמשת לצורכי הרשת עצמה.",
@@ -915,7 +915,7 @@
         "שתי החברות חתמו על הסכם הפתיחה ביולי 2025. הפרויקט הבא של MaxSolar מהסוג הזה, 100 מגה־ואט־שעה באנסבך, מתוכנן למחצית הראשונה של 2027.",
         "בסולם השלבים של SPFI הסוללה פועלת. מה שהיא עושה בשביל הרשת עוד לא נמדד. הספק מותקן אינו הקלה שסופקה, ועונה אחת של נתונים תגיד יותר מנתוני הלוחית.",
         "הרשת היא צוואר הבקבוק של סולאר על גגות ובחקלאות בישראל, וחלק גדול מהוויכוח הנוכחי עוסק בחלוקת קיבולת ההזרמה. סוללה שמוצבת לשרת את הרשת היא דרך אחת ליצור מרווח במקום לחלק אותו.",
-        "מה SPFI עוד לא יודעת: אם הסוללה מחליפה או דוחה חיזוק רשת מסוים, ולכמה זמן; כמה קיצוץ או עומס יתר היא מסירה כשיהיו נתונים; ומי משלם עליה ואיך מתוגמלת המפעילה. SPFI קראה את הדיווח של TaiyangNews, לא את ההודעה של החברות עצמן."
+        "מה SPFI עוד לא יודעת: איזה חיזוק רשת היא אמורה להחליף או לדחות, ולכמה זמן. TechZeitGeist, בהסתמך על BR24, מדווח שהיא אמורה לייתר חיזוק רשת מתוכנן או לפחות לדחות אותו, אך אינו מציין קו או שנאי; כמה קיצוץ או עומס יתר היא מסירה כשיהיו נתונים; ומי משלם עליה ואיך מתוגמלת המפעילה. SPFI קראה את הדיווחים של TaiyangNews ושל TechZeitGeist, לא את ההודעה של החברות עצמן."
       ]
     },
     "type": {
@@ -927,6 +927,10 @@
       {
         "url": "https://taiyangnews.info/business/maxsolar-bayernwerk-bring-grid-supportive-bess-online",
         "name": "TaiyangNews — MaxSolar, Bayernwerk bring grid-supportive BESS online, 10 Dec 2026"
+      },
+      {
+        "url": "https://www.techzeitgeist.de/wutzldorf-netzspeicher-ausbaualternative/",
+        "name": "TechZeitGeist — Wutzldorf battery as an alternative to grid expansion, 10 Dec 2026 (German)"
       }
     ],
     "glossary": [],
@@ -4117,6 +4121,47 @@
         }
       }
     ],
+    "images": []
+  },
+  {
+    "id": "portugal-apples-under-panels-preliminary",
+    "topic": "agripv",
+    "title": {
+      "en": "Apples under panels in Portugal: a promising first number, not yet a result",
+      "he": "תפוחים מתחת לפאנלים בפורטוגל: מספר ראשון מבטיח, עדיין לא תוצאה"
+    },
+    "excerpt": {
+      "en": "A Dutch government dispatch reports that apple trees under solar panels at a Portuguese research station gave about 33% more fruit. It calls the findings first results and gives no sample size or trial length.",
+      "he": "דיווח של ממשלת הולנד מוסר שעצי תפוח מתחת לפאנלים סולאריים בתחנת מחקר בפורטוגל נתנו כ־33% יותר פרי. הוא מכנה את הממצאים תוצאות ראשונות, ולא מציין גודל מדגם או משך ניסוי."
+    },
+    "body": {
+      "en": [
+        "On 10 December the Dutch agriculture ministry’s foreign agricultural news service published a dispatch on agrivoltaics in Portugal. Its most quotable line is about apples: at INIAV, Portugal’s national agricultural research institute, in Alcobaça, “apple trees grown beneath the panels produced around 33% more fruit than trees grown without them.” The dispatch adds that the panels also reduced fruit damage from intense sunlight.",
+        "The same dispatch reports two livestock figures: shade from panels can lower soil temperature by around 7°C on hot days, and for cattle this was associated with an average gain of about 7% in daily weight. It does not say where those were measured.",
+        "The source is careful, and the number should be read the same way. The dispatch calls these “first results”. It gives no number of trees, no trial length, no panel type and no measure of variation, and it names no published paper. It is a government summary of research in progress, not the research itself.",
+        "For Israel the question it raises is a good one. TAMA 1/24 asks agrivoltaic plans to keep at least 75% of the crop’s yield, so a fruit trial that finds more yield under panels, not less, would matter. But a short summary from one station cannot yet show that.",
+        "What SPFI does not know yet: how many trees and seasons the Alcobaça figure covers, which apple variety and panel layout were used, whether INIAV has published or will publish the data, and where the livestock figures come from. SPFI has read the Dutch dispatch, not INIAV’s own results."
+      ],
+      "he": [
+        "ב־10 בדצמבר פרסם שירות הדיווח החקלאי מחו״ל של משרד החקלאות ההולנדי דיווח על אגרו־וולטאי בפורטוגל. השורה הבולטת בו עוסקת בתפוחים: ב־INIAV, המכון הלאומי למחקר חקלאי של פורטוגל, באלקובסה, „עצי תפוח שגדלו מתחת לפאנלים הניבו כ־33% יותר פרי מעצים שגדלו בלעדיהם”. הדיווח מוסיף שהפאנלים גם הפחיתו נזקי שמש לפרי.",
+        "אותו דיווח מוסר שני נתונים על בעלי חיים: צל הפאנלים יכול להוריד את טמפרטורת הקרקע בכ־7 מעלות בימים חמים, ואצל בקר הדבר נקשר לעלייה ממוצעת של כ־7% בתוספת המשקל היומית. הוא אינו מציין היכן נמדדו הנתונים האלה.",
+        "המקור זהיר, וכדאי לקרוא את המספר באותה זהירות. הדיווח מכנה אותם „תוצאות ראשונות”. הוא אינו מציין מספר עצים, משך ניסוי, סוג פאנל או מדד שונות, ואינו מפנה למאמר שפורסם. זהו סיכום ממשלתי של מחקר בתהליך, לא המחקר עצמו.",
+        "עבור ישראל, השאלה שהוא מעלה טובה. תמ״א 1/24 דורשת מתוכניות אגרו־וולטאיות לשמור על 75% לפחות מיבול הגידול, ולכן ניסוי במטע שמוצא יותר יבול מתחת לפאנלים, ולא פחות, היה משמעותי. אבל סיכום קצר מתחנה אחת עוד לא יכול להראות זאת.",
+        "מה SPFI עוד לא יודעת: כמה עצים ועונות מכסה הנתון מאלקובסה, איזה זן ואיזה מערך פאנלים נבחנו, אם INIAV פרסם או יפרסם את הנתונים, ומאין באים נתוני בעלי החיים. SPFI קראה את הדיווח ההולנדי, לא את התוצאות של INIAV עצמו."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "הסבר מחקר"
+    },
+    "date": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://www.agroberichtenbuitenland.nl/actueel/nieuws/2026/12/10/portugal-explores-the-future-of-solar-energy-in-agriculture-agri-pv",
+        "name": "Agroberichten Buitenland (Dutch Ministry of Agriculture, Fisheries, Food Security and Nature) — Portugal explores the future of solar energy in agriculture (Agri-PV), 10 Dec 2026"
+      }
+    ],
+    "glossary": [],
     "images": []
   },
   {

@@ -906,3 +906,8 @@ Object.assign(assignments, {
   "heat-pump-grant-proposal-consultation": "commons-government-solar-calculator-guide",
   "agripv-research-plots-140-planned-12-active": "commons-shade-crops-weather"
 });
+
+// SPFI stories, batch of 13 Dec 2026 (late): text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "portugal-apples-under-panels-preliminary": "pexels-dzmitryj-2151357398-33900746"
+});
