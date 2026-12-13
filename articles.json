@@ -1,5 +1,48 @@
 [
   {
+    "id": "aemo-demand-side-outlook-draft",
+    "topic": "storage",
+    "title": {
+      "en": "Australia asks what homes and businesses could do for the grid",
+      "he": "אוסטרליה בודקת מה בתים ועסקים יכולים לעשות בשביל הרשת"
+    },
+    "excerpt": {
+      "en": "Australia’s market operator has published its first draft outlook on what households, businesses and industry could do for the power system. It is a set of modelled opportunities, not savings anyone has made.",
+      "he": "מפעיל שוק החשמל של אוסטרליה פרסם טיוטה ראשונה של תחזית על מה שמשקי בית, עסקים ותעשייה יכולים לעשות בשביל מערכת החשמל. אלה הזדמנויות ממודלות, לא חיסכון שמישהו השיג."
+    },
+    "body": {
+      "en": [
+        "On 8 December the Australian Energy Market Operator (AEMO) released its first draft Demand-side Statement of Opportunities. It examines nine opportunities across homes, businesses and industry, estimates their potential scale and looks at their effect on the power system. The federal climate and energy department funds the work. Feedback is open until 6pm Australian Eastern Daylight Time on 4 February 2027.",
+        "AEMO’s Nicola Falcon said the opportunities “can give households, businesses and industry more choice and control over their energy use” and can “help manage peak demand, support reliability”. She also said: “The scale and value of the opportunities will depend on factors including costs and benefits.”",
+        "That last line is the one to hold on to. A modelled opportunity is a ceiling under assumptions. Rooftop panels, home batteries and flexible demand deliver value only when people install them, run them at the right hours and get paid in a way that makes it worth it.",
+        "On SPFI’s stage scale this is a draft for consultation: projections, not measured outcomes.",
+        "Israel’s rooftop debate is mostly about tariffs and export limits for the low-voltage grid. Australia is asking a wider question first: what can the demand side do, and at what cost? The answer will be worth reading when the final statement comes out.",
+        "What SPFI does not know yet: which nine opportunities the report names and how large each is modelled to be, since the release does not list them; and which assumptions drive the value estimates. SPFI has read AEMO’s release, not the full report."
+      ],
+      "he": [
+        "ב־8 בדצמבר פרסם מפעיל שוק האנרגיה האוסטרלי (AEMO) את הטיוטה הראשונה של “הצהרת ההזדמנויות בצד הביקוש”. היא בוחנת תשע הזדמנויות בבתים, בעסקים ובתעשייה, מעריכה את היקפן האפשרי ובודקת את השפעתן על מערכת החשמל. משרד האקלים והאנרגיה הפדרלי מממן את העבודה. אפשר להגיש הערות עד 18:00 שעון מזרח אוסטרליה ב־4 בפברואר 2027.",
+        "ניקולה פלקון מ־AEMO אמרה שההזדמנויות “יכולות לתת למשקי בית, לעסקים ולתעשייה יותר בחירה ושליטה בצריכת האנרגיה שלהם” ויכולות “לעזור לנהל את שיא הביקוש ולתמוך באמינות”. היא גם אמרה: “ההיקף והערך של ההזדמנויות יהיו תלויים בגורמים, בהם עלויות ותועלות.”",
+        "זה המשפט שכדאי לזכור. הזדמנות ממודלת היא תקרה בהינתן הנחות. פאנלים על גגות, סוללות ביתיות וביקוש גמיש מייצרים ערך רק כשאנשים מתקינים אותם, מפעילים אותם בשעות הנכונות ומקבלים תשלום שמצדיק זאת.",
+        "בסולם השלבים של SPFI זו טיוטה להערות הציבור: תחזיות, לא תוצאות שנמדדו.",
+        "הוויכוח בישראל על גגות סולאריים עוסק בעיקר בתעריפים ובמגבלות ההזרמה לרשת המתח הנמוך. אוסטרליה שואלת קודם שאלה רחבה יותר: מה צד הביקוש יכול לעשות, ובאיזו עלות? כדאי לקרוא את התשובה כשתתפרסם ההצהרה הסופית.",
+        "מה SPFI עוד לא יודעת: אילו תשע הזדמנויות מופיעות בדוח ומה גודלה הממודל של כל אחת, כי ההודעה לא מפרטת אותן; ואילו הנחות קובעות את הערכות הערך. SPFI קראה את הודעת AEMO, לא את הדוח המלא."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.aemo.com.au/newsroom/media-release/draft-2027-dsoo",
+        "name": "AEMO — New report puts demand side in sharper focus for energy planning, 8 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "agripv-announcements-by-stage",
     "topic": "agripv",
     "title": {
@@ -82,6 +125,108 @@
         }
       }
     ],
+    "images": []
+  },
+  {
+    "id": "agripv-largest-plans-map",
+    "topic": "agripv",
+    "title": {
+      "en": "Where Israel plans its largest AgriPV fields",
+      "he": "איפה ישראל מתכננת את שדות האגרו־וולטאי הגדולים"
+    },
+    "excerpt": {
+      "en": "Most of Israel’s 122 farm-solar plans sit in the North and the South. The eleven largest still in process cover 500 to 800 dunam each, and all of them were filed in the past year.",
+      "he": "רוב 122 התוכניות לאגרו־וולטאי נמצאות בצפון ובדרום. אחת־עשרה התוכניות הגדולות שעדיין בהליך משתרעות על 500 עד 800 דונם כל אחת, וכולן הוגשו בשנה האחרונה."
+    },
+    "body": {
+      "en": [
+        "Israel’s official AGRO register listed 122 agrivoltaic plans on 13 December 2026: 42 approved and 80 still in process. Sorted by planning district, the map is lopsided. The North district has 56 plans, 16 approved and 40 in process. The South has 47, 17 approved and 30 in process. Haifa has 9, the Golan Heights 7 and the Jerusalem district 2.",
+        "The register files the Golan Heights plans under the North district. SPFI counts them separately: they are the seven plans filed by the Golan local planning committee, whose plan numbers start with 219. One more plan is a national framework for agrivoltaic research sites. It is approved, spans five districts and covers about 2,500 dunam, but it is not a single site. No plan sits in the Central or Tel Aviv districts alone.",
+        "By area, plans in process cover about 27,200 dunam and approved site plans about 10,250. The North district accounts for about 14,100 of the dunam in process, the South about 9,700 and the Golan Heights about 1,500. The typical plan is about 300 dunam.",
+        "The largest are much bigger. Eleven site plans in process cover 500 dunam or more: Ein Harod in the Harod Valley (796), Juria (729), Be’eri (536), Afek (531), Revivim (521), Kfar Blum (517), Mishmar HaNegev (513), Merom Golan (509), Yizre’el (503), Lavi (503) and Nirim (500). Five are in the North district, two in the Golan Heights and four in the South. All eleven were received between late November 2025 and September 2026. The big plans are the new ones.",
+        "They are also early. Eight are still meeting the conditions for deposit, the step before a plan goes on public display. Lavi has been deposited, Be’eri’s is in the approval process, and Yizre’el’s is in planning review. None is approved, so none has a building permit through this route yet. Two of the large southern plans, Be’eri and Nirim, are kibbutzim on the Gaza border. A third border kibbutz, Nahal Oz, already has an approved plan of 500 dunam.",
+        "The register measures plan area, not panels. It gives no megawatts, no build status and no crop. A 500-dunam plan says where a solar field may go, not how much of it will be covered or what will grow beneath. Each plan needs an agricultural appendix, which is not in the register.",
+        "A note on Juria: its register entry leaves the locality blank, but the plan’s official objectives name farmland of Kanaf and Eliad, both Golan Heights villages. The register gives 729.3 dunam, and SPFI ranks the plan by that figure."
+      ],
+      "he": [
+        "ב־13 בדצמבר 2026 הציג מרשם AGRO הרשמי 122 תוכניות אגרו־וולטאיות: 42 מאושרות ו־80 שעדיין בהליך. כשממיינים אותן לפי מחוזות תכנון, המפה לא מאוזנת. במחוז צפון 56 תוכניות, 16 מאושרות ו־40 בהליך. במחוז דרום 47, מהן 17 מאושרות ו־30 בהליך. במחוז חיפה 9, ברמת הגולן 7 ובמחוז ירושלים 2.",
+        "המרשם משייך את תוכניות רמת הגולן למחוז צפון. SPFI סופרת אותן בנפרד: אלה שבע התוכניות שהגישה הוועדה המקומית לתכנון גולן, שמספריהן מתחילים ב־219. תוכנית נוספת היא מסגרת ארצית לאתרי מחקר אגרו־וולטאיים. היא מאושרת, חוצה חמישה מחוזות ומשתרעת על כ־2,500 דונם, אבל אינה אתר אחד. אין תוכנית שנמצאת כולה במחוז מרכז או במחוז תל אביב.",
+        "לפי שטח, התוכניות שבהליך משתרעות על כ־27,200 דונם, ותוכניות האתר המאושרות על כ־10,250. מחוז צפון אחראי לכ־14,100 מהדונמים שבהליך, הדרום לכ־9,700 ורמת הגולן לכ־1,500. תוכנית טיפוסית משתרעת על כ־300 דונם.",
+        "הגדולות גדולות בהרבה. אחת־עשרה תוכניות אתר שבהליך משתרעות על 500 דונם או יותר: עין חרוד בעמק חרוד (796), ג׳וריה (729), בארי (536), אפק (531), רביבים (521), כפר בלום (517), משמר הנגב (513), מרום גולן (509), יזרעאל (503), לביא (503) ונירים (500). חמש מהן במחוז צפון, שתיים ברמת הגולן וארבע בדרום. כל האחת־עשרה נקלטו בין סוף נובמבר 2025 לספטמבר 2026. התוכניות הגדולות הן החדשות.",
+        "הן גם בשלב מוקדם. שמונה עדיין ממלאות את התנאים להפקדה, השלב שלפני הצגת תוכנית לציבור. תוכנית לביא הופקדה, תוכנית בארי נמצאת בהליך אישור ותוכנית יזרעאל בבדיקה תכנונית. אף אחת מהן אינה מאושרת, ולכן לאף אחת עדיין אין היתר בנייה במסלול הזה. שתיים מהתוכניות הגדולות בדרום, בארי ונירים, הן של קיבוצים בעוטף עזה. לקיבוץ נוסף בעוטף, נחל עוז, כבר יש תוכנית מאושרת של 500 דונם.",
+        "המרשם מודד שטח תוכנית, לא פאנלים. אין בו מגה־ואטים, מצב הקמה או גידול. תוכנית של 500 דונם אומרת איפה שדה סולארי עשוי לקום, לא כמה ממנו יכוסה ומה יגדל מתחת. כל תוכנית צריכה נספח חקלאי, והוא אינו מופיע במרשם.",
+        "הערה על ג׳וריה: ברשומה שלה במרשם שדה היישוב ריק, אבל מטרות התוכנית הרשמיות נוקבות בשטחים חקלאיים של כנף ואליעד, שני יישובים ברמת הגולן. המרשם מציין 729.3 דונם, ו־SPFI מדרגת את התוכנית לפי הנתון הזה."
+      ]
+    },
+    "type": {
+      "en": "Data explainer",
+      "he": "הסבר נתונים"
+    },
+    "date": "2026-12-13",
+    "sources": [
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Public AGRO plan layer on ArcGIS, queried 13 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
+    "id": "agripv-legal-name-gsc-checklist",
+    "topic": "agripv",
+    "title": {
+      "en": "AgriPV needs a legal name",
+      "he": "אגרו־וולטאי צריך שם בחוק"
+    },
+    "excerpt": {
+      "en": "The Global Solar Council wants governments to write agrivoltaics into law. Israel is further along than most countries, but its rulebook is still a draft.",
+      "he": "מועצת השמש העולמית קוראת לממשלות להכיר באגרו־וולטאי בחוק. ישראל מתקדמת יותר מרוב המדינות, אבל כללי המשחק שלה עדיין בטיוטה."
+    },
+    "body": {
+      "en": [
+        "On 7 December the Global Solar Council, the industry’s global association, published “Dual Harvest, Maximizing Resilience”, a paper on solar panels built over working farmland. Its headline is a size estimate: agrivoltaics is 3–7% of global solar, which TaiyangNews puts at roughly 90–200 GW on about 300,000 hectares.",
+        "The more useful part is a list of four asks to governments. Recognise agrivoltaics in law as its own category. Let the land keep its agricultural classification. Set planning zones for it. Simplify permitting. Read from Israel, the list works as a checklist.",
+        "Legal recognition: partly. Israel already plans dual-use sites, and the official AGRO register listed 122 plans on 13 December, 42 approved and 80 in process. What it lacks is a final definition of what counts as farming under the panels. In September the Ministry of Agriculture published a draft procedure: yields of at least 75% of the regional norm, at least 85% of the area kept in cultivation, and a 15-dunam research plot on sites above 300 dunam. Comments closed on 19 October. SPFI has found no final version as of 13 December.",
+        "Agricultural classification: this is what the draft is for. If a site stops farming, the Electricity Authority’s parallel hearing proposed a warning after one year, tariff cuts of about 5–10% and then 15–20%, and after four years a recommendation to dismantle. Responses closed on 12 November. SPFI has found no decision.",
+        "Planning zones: not found. The register shows where plans were filed. SPFI has not found a map of where the state wants agrivoltaics to go.",
+        "Simplified permitting: Israel is moving the other way, on purpose. The draft adds a yearly reporting duty. The council asks for speed, and Israel’s draft asks for proof that farming continues. Both are defensible. They are not the same policy.",
+        "SPFI has read the council’s summary and TaiyangNews’s report, not the full paper, which sits behind a download form. Neither summary mentions Israel. The test for Israel’s final procedure is simple: would a farmer, a bank and a court read its definition of agrivoltaics the same way? That is what legal recognition means in practice."
+      ],
+      "he": [
+        "ב־7 בדצמבר פרסמה מועצת השמש העולמית, הארגון הבינלאומי של התעשייה, את “Dual Harvest, Maximizing Resilience”, נייר עמדה על פאנלים סולאריים שנבנים מעל קרקע חקלאית פעילה. הכותרת שלו היא הערכת גודל: אגרו־וולטאי מהווה 3–7% מהסולאר העולמי, ולפי TaiyangNews מדובר בכ־90–200 ג׳יגה־ואט על כ־300,000 הקטר.",
+        "החלק השימושי יותר הוא רשימה של ארבע בקשות מממשלות: להכיר באגרו־וולטאי בחוק כקטגוריה נפרדת, לאפשר לקרקע לשמור על הסיווג החקלאי שלה, לקבוע לו אזורי תכנון ולפשט את הרישוי. כשקוראים אותה מישראל, הרשימה עובדת כרשימת בדיקה.",
+        "הכרה בחוק: באופן חלקי. ישראל כבר מתכננת אתרים בשימוש כפול, ומרשם AGRO הרשמי הציג ב־13 בדצמבר 122 תוכניות, 42 מאושרות ו־80 בהליך. מה שחסר לה הוא הגדרה סופית של מה נחשב חקלאות מתחת לפאנלים. בספטמבר פרסם משרד החקלאות טיוטת נוהל: יבול של 75% לפחות מהנורמה האזורית, עיבוד של 85% לפחות מהשטח וחלקת מחקר של 15 דונם באתרים של יותר מ־300 דונם. ההערות נסגרו ב־19 באוקטובר. עד 13 בדצמבר SPFI לא מצאה נוסח סופי.",
+        "סיווג חקלאי: לשם כך נועדה הטיוטה. אם אתר מפסיק לעבד, השימוע המקביל של רשות החשמל הציע התראה אחרי שנה, הפחתות תעריף של כ־5–10% ואחר כך 15–20%, ואחרי ארבע שנים המלצה לפרק. התגובות נסגרו ב־12 בנובמבר. SPFI לא מצאה החלטה.",
+        "אזורי תכנון: לא נמצאו. המרשם מראה איפה הוגשו תוכניות. SPFI לא מצאה מפה של המקומות שבהם המדינה רוצה שאגרו־וולטאי יקום.",
+        "פישוט הרישוי: ישראל הולכת בכיוון ההפוך, ובכוונה. הטיוטה מוסיפה חובת דיווח שנתית. המועצה מבקשת מהירות, והטיוטה הישראלית מבקשת הוכחה שהחקלאות נמשכת. שתי הגישות סבירות. הן אינן אותה מדיניות.",
+        "SPFI קראה את תקציר המועצה ואת הדיווח של TaiyangNews, לא את המסמך המלא, שזמין רק דרך טופס הורדה. אף אחד מהתקצירים אינו מזכיר את ישראל. המבחן לנוהל הסופי בישראל פשוט: האם חקלאי, בנק ובית משפט יקראו את ההגדרה שלו לאגרו־וולטאי באותו אופן? זו המשמעות המעשית של הכרה בחוק."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://globalsolarcouncil.org/resources/dual-harvest-maximizing-resilience/",
+        "name": "Global Solar Council — Dual Harvest, Maximizing Resilience (paper page), 7 Dec 2026"
+      },
+      {
+        "url": "https://taiyangnews.info/markets/global-solar-council-first-position-paper-agrivoltaics",
+        "name": "TaiyangNews — GSC seeks policy reforms to unlock 33 TW agrivoltaics potential, 7 Dec 2026"
+      },
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+        "name": "Calcalist — draft optimal-cultivation procedure and Electricity Authority hearing, 17 Sep 2026 (Hebrew)"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Public AGRO plan layer on ArcGIS, queried 13 Dec 2026"
+      }
+    ],
+    "glossary": [],
     "images": []
   },
   {
@@ -698,6 +843,49 @@
     "images": []
   },
   {
+    "id": "bavaria-grid-serving-battery-wutzldorf",
+    "topic": "storage",
+    "title": {
+      "en": "Bavaria: a battery that answers to the grid, not the market",
+      "he": "בוואריה: סוללה שעונה לרשת, לא לשוק"
+    },
+    "excerpt": {
+      "en": "A five-hour battery in rural Bavaria went into service on 7 December to relieve the local grid rather than to trade on prices. The relief it delivers has not been measured yet.",
+      "he": "סוללה של חמש שעות בבוואריה הכפרית נכנסה לשירות ב־7 בדצמבר כדי להקל על הרשת המקומית, לא כדי לסחור לפי מחירים. ההקלה שהיא מספקת עוד לא נמדדה."
+    },
+    "body": {
+      "en": [
+        "A 5 MW battery with 25 MWh of storage entered service at Wutzldorf in Bavaria on 7 December, TaiyangNews reported. Developer MaxSolar built it and will operate it. The distribution grid operator Bayernwerk Netz integrated it under section 11a of Germany’s Energy Industry Act, which covers storage used for the grid’s own needs.",
+        "The difference is in how it runs. According to the report, it “charges during periods of high solar generation and discharges during periods of high grid demand”, following the local grid’s requirements. Most batteries charge and discharge on market prices instead.",
+        "The two companies signed their kick-off agreement in July 2025. MaxSolar’s next project of this kind, 100 MWh in Ansbach, is scheduled for the first half of 2027.",
+        "On SPFI’s stage scale the battery is operating. What it does for the grid is not yet measured. Installed power is not the same as relief delivered, and a season of data will say more than the nameplate.",
+        "Israel’s grid is the bottleneck for rooftop and farm solar, and much of the current debate is about rationing export capacity. A battery placed to serve the grid is one way to create headroom instead of rationing it.",
+        "What SPFI does not know yet: whether the battery replaces or delays a specific grid reinforcement, and for how long; how much curtailment or overload it removes once there is data; and who pays for it and how the operator is compensated. SPFI has read TaiyangNews’s report, not the companies’ own release."
+      ],
+      "he": [
+        "סוללה של 5 מגה־ואט עם 25 מגה־ואט־שעה של אגירה נכנסה לשירות בווּצלדורף שבבוואריה ב־7 בדצמבר, כך דיווח TaiyangNews. היזמית MaxSolar הקימה אותה ותפעיל אותה. מפעילת רשת החלוקה Bayernwerk Netz שילבה אותה לפי סעיף 11a בחוק משק האנרגיה הגרמני, שעוסק באגירה המשמשת לצורכי הרשת עצמה.",
+        "ההבדל הוא באופן ההפעלה. לפי הדיווח, היא “נטענת בתקופות של ייצור סולארי גבוה ופורקת בתקופות של ביקוש גבוה ברשת”, בהתאם לצורכי הרשת המקומית. רוב הסוללות נטענות ופורקות לפי מחירי השוק.",
+        "שתי החברות חתמו על הסכם הפתיחה ביולי 2025. הפרויקט הבא של MaxSolar מהסוג הזה, 100 מגה־ואט־שעה באנסבך, מתוכנן למחצית הראשונה של 2027.",
+        "בסולם השלבים של SPFI הסוללה פועלת. מה שהיא עושה בשביל הרשת עוד לא נמדד. הספק מותקן אינו הקלה שסופקה, ועונה אחת של נתונים תגיד יותר מנתוני הלוחית.",
+        "הרשת היא צוואר הבקבוק של סולאר על גגות ובחקלאות בישראל, וחלק גדול מהוויכוח הנוכחי עוסק בחלוקת קיבולת ההזרמה. סוללה שמוצבת לשרת את הרשת היא דרך אחת ליצור מרווח במקום לחלק אותו.",
+        "מה SPFI עוד לא יודעת: אם הסוללה מחליפה או דוחה חיזוק רשת מסוים, ולכמה זמן; כמה קיצוץ או עומס יתר היא מסירה כשיהיו נתונים; ומי משלם עליה ואיך מתוגמלת המפעילה. SPFI קראה את הדיווח של TaiyangNews, לא את ההודעה של החברות עצמן."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://taiyangnews.info/business/maxsolar-bayernwerk-bring-grid-supportive-bess-online",
+        "name": "TaiyangNews — MaxSolar, Bayernwerk bring grid-supportive BESS online, 10 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "bgu-solar-cells-through-seasons",
     "topic": "research",
     "title": {
@@ -1035,6 +1223,47 @@
     "images": []
   },
   {
+    "id": "ciminna-sicily-agripv-switched-on",
+    "topic": "agripv",
+    "title": {
+      "en": "Sheep, saffron and 67 MW: what Sicily switched on",
+      "he": "כבשים, זעפרן ו־67 מגה־ואט: מה הופעל בסיציליה"
+    },
+    "excerpt": {
+      "en": "A 67 MW agrivoltaic plant near Palermo now shares 150 hectares with olives, almonds, saffron, sheep and bees. It is running. What it has not yet shown is how the farming fares.",
+      "he": "מתקן אגרו־וולטאי של 67 מגה־ואט ליד פלרמו חולק עכשיו 150 הקטר עם זיתים, שקדים, זעפרן, כבשים ודבורים. הוא פועל. מה שעוד לא הוכח הוא מה קורה לחקלאות."
+    },
+    "body": {
+      "en": [
+        "On 11 December the Swiss utility Repower said it had commissioned a 67 MW agri-PV plant at Ciminna, south-east of Palermo in Sicily, pv Europe reported. The plant covers 150 hectares. Olives, almonds, grain, lavender and saffron grow between and under the modules. More than 200 dairy sheep graze the site and over 100 beehives stand on it.",
+        "The land is managed by the Rita Atria Libera Terra cooperative. In late 2024 the project qualified for funding under Italy’s recovery plan as an “advanced agrivoltaic” installation, a category with its own conditions. Repower expects about 120 GWh a year. A vertical-farming project with the University of Palermo is planned on the site.",
+        "The numbers that matter most to farmers are missing. The report gives no structure height, no module layout and no plan for measuring crop or milk yields. The output figure is a forecast, not a meter reading.",
+        "The contrast with Israel is the mix. Israeli pilots such as the vineyard at Ma’ale Gilboa grow one crop under one structure. Ciminna puts tree crops, field crops, grazing and bees under a single plant. If Repower publishes yields, it will be one of the first large tests of whether that mix holds up under panels in a dry Mediterranean climate.",
+        "What SPFI does not know yet: the height of the structures and how much of the land they cover; whether crop, milk and honey yields will be measured and published, and against what comparison; and which conditions of Italy’s “advanced agrivoltaic” category the project had to meet. SPFI has read pv Europe’s report, not Repower’s own release."
+      ],
+      "he": [
+        "ב־11 בדצמבר הודיעה חברת החשמל השווייצרית Repower שהפעילה מתקן אגרו־וולטאי של 67 מגה־ואט בצ׳ימינה, דרום־מזרחית לפלרמו שבסיציליה, כך דיווח pv Europe. המתקן משתרע על 150 הקטר. זיתים, שקדים, דגנים, לבנדר וזעפרן גדלים בין המודולים ומתחתם. יותר מ־200 כבשות חלב רועות באתר, ועומדות בו יותר מ־100 כוורות.",
+        "את הקרקע מנהל הקואופרטיב Rita Atria Libera Terra. בסוף 2024 הפרויקט עמד בתנאים למימון מתוכנית ההתאוששות של איטליה כמתקן “אגרו־וולטאי מתקדם”, קטגוריה עם תנאים משלה. Repower צופה כ־120 ג׳יגה־ואט־שעה בשנה. באתר מתוכנן גם פרויקט של חקלאות אנכית עם אוניברסיטת פלרמו.",
+        "המספרים שחשובים ביותר לחקלאים חסרים. הדיווח אינו מציין את גובה המבנים, את פריסת המודולים או תוכנית למדידת יבולים או חלב. נתון התפוקה הוא תחזית, לא קריאת מונה.",
+        "ההבדל מישראל הוא בשילוב. פיילוטים ישראליים, כמו הכרם במעלה גלבוע, מגדלים גידול אחד מתחת למבנה אחד. בצ׳ימינה יש מטעים, גידולי שדה, מרעה ודבורים תחת מתקן אחד. אם Repower תפרסם יבולים, זה יהיה אחד המבחנים הגדולים הראשונים לשאלה אם שילוב כזה מחזיק מעמד מתחת לפאנלים באקלים ים־תיכוני יבש.",
+        "מה SPFI עוד לא יודעת: מה גובה המבנים וכמה מהקרקע הם מכסים; אם יבולי הגידולים, החלב והדבש יימדדו ויפורסמו, ובהשוואה למה; ובאילו תנאים של קטגוריית “אגרו־וולטאי מתקדם” באיטליה נדרש הפרויקט לעמוד. SPFI קראה את הדיווח של pv Europe, לא את ההודעה של Repower עצמה."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://pveurope.eu/agriculture/repowers-150-hectare-agri-pv-plant-goes-live-sicily",
+        "name": "pv Europe — Repower’s 150-hectare agri-PV plant goes live in Sicily, 11 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "cmblu-long-duration-storage",
     "topic": "storage",
     "title": {
@@ -1200,6 +1429,65 @@
         }
       }
     ],
+    "images": []
+  },
+  {
+    "id": "counting-agripv-register-122-plans",
+    "topic": "agripv",
+    "title": {
+      "en": "Counting AgriPV: 122 plans, 42 approved, no megawatt figure",
+      "he": "לספור אגרו־וולטאי: 122 תוכניות, 42 מאושרות, אף לא נתון אחד במגה־ואט"
+    },
+    "excerpt": {
+      "en": "Israel’s public register of farm-solar plans is up to date and open to anyone. It counts plans and dunams, not megawatts or built sites. Abroad, the same week measured farm solar in terawatts, grant awards and one switched-on plant.",
+      "he": "המרשם הציבורי של תוכניות הסולאר החקלאי בישראל מעודכן ופתוח לכולם. הוא סופר תוכניות ודונמים, לא מגה־ואטים ולא מתקנים שנבנו. באותו שבוע נמדד הסולאר החקלאי בעולם בטרה־ואטים, במענקים ובמתקן אחד שהופעל."
+    },
+    "body": {
+      "en": [
+        "On 13 December 2026 the public AgriPV plan layer, a map of agrivoltaic plans published on ArcGIS with each plan’s national number, listed 122 plans. Forty-two are approved. The other 80 are still moving through planning, at stages from planning review to publication for approval.",
+        "The queue is new. Ninety-four of the 122 plans were received after 1 January 2025: 40 in 2025 and 54 so far in 2026. Only 28 arrived in the eight years before. Most sit in two regions: 56 plans in the North district, 47 in the South, 9 in Haifa, 7 in the Golan Heights and 2 in Jerusalem. One more is a national framework for research sites that spans several districts.",
+        "The register also gives each plan’s area. Approved plans cover about 10,250 dunam and plans in process about 27,200, leaving aside the national research framework of about 2,500 dunam. Eleven plans in process cover 500 dunam or more. The largest, at Ein Harod in the Harod Valley, covers 796 dunam.",
+        "What the register does not give matters just as much. It has no capacity field, no build status and no crop. An approved plan is permission to apply for a permit, not a solar field. The Israeli Agrivoltaic Forum uses a rule of thumb of about 1 MW per 13 dunam. Applied here, approved plans would come to roughly 790 MW and those in process to about 2,100 MW. That is SPFI’s estimate from area, not a figure anyone has reported.",
+        "The forum’s February 2026 report, using data to 12 January, counted 54 plans in its core categories: 20 approved and 34 in process, on 23,761 dunam. The register now lists 122 under a wider set of stages. The two counts are not the same measure, so the gap is not a growth rate.",
+        "Abroad, the units were different again. On 7 December the Global Solar Council said agrivoltaics on about 1% of the world’s farmland could reach up to 33 TW. That is a potential. On 11 December Repower switched on a 67 MW plant on 150 hectares at Ciminna in Sicily, where olives, almonds, saffron, more than 200 sheep and over 100 beehives share the site. That is an energized plant, with no yields reported yet. The same day the EU’s RENEWFM mechanism selected two agrivoltaic plants in Finland, of 99.9 MW and 65 MW. Those are grant awards.",
+        "Potential, award, plan, switched-on plant: each is a real number, and each stops short of the question farmers and regulators ask, which is whether the farming survives under the panels. Only measured results answer that, and Israel’s register is not built to hold them.",
+        "What SPFI does not know yet: which body maintains the plan layer, since its metadata names no publisher; how many approved plans have a building permit, a grid connection or panels in the ground; and the capacity of any plan, other than the few where a developer has disclosed one."
+      ],
+      "he": [
+        "ב־13 בדצמבר 2026 הציגה שכבת התוכניות הציבורית לאגרו־וולטאי, מפה של תוכניות אגרו־וולטאיות שמפורסמת ב־ArcGIS עם המספר הארצי של כל תוכנית, 122 תוכניות. ארבעים ושתיים מהן מאושרות. 80 האחרות עדיין בהליכי תכנון, בשלבים שבין בדיקה תכנונית לפרסום למתן תוקף.",
+        "התור חדש. 94 מתוך 122 התוכניות נקלטו אחרי 1 בינואר 2025: 40 ב־2025 ו־54 עד כה ב־2026. רק 28 הגיעו בשמונה השנים שלפני כן. רובן מרוכזות בשני אזורים: 56 תוכניות במחוז צפון, 47 במחוז דרום, 9 במחוז חיפה, 7 ברמת הגולן ו־2 במחוז ירושלים. תוכנית נוספת היא מסגרת ארצית לאתרי מחקר החוצה כמה מחוזות.",
+        "המרשם מציין גם את שטחה של כל תוכנית. התוכניות המאושרות משתרעות על כ־10,250 דונם, והתוכניות שבהליך על כ־27,200, בלי לכלול את מסגרת המחקר הארצית של כ־2,500 דונם. אחת־עשרה תוכניות שבהליך משתרעות על 500 דונם או יותר. הגדולה שבהן, בעין חרוד שבעמק חרוד, משתרעת על 796 דונם.",
+        "מה שהמרשם אינו מציין חשוב לא פחות. אין בו שדה הספק, אין מצב הקמה ואין גידול. תוכנית מאושרת היא אפשרות להגיש בקשה להיתר, לא שדה סולארי. פורום האגרו־וולטאי הישראלי משתמש בכלל אצבע של כ־1 מגה־ואט לכל 13 דונם. לפי הכלל הזה, התוכניות המאושרות היו מגיעות לכ־790 מגה־ואט, ואלה שבהליך לכ־2,100 מגה־ואט. זו הערכה של SPFI לפי שטח, לא נתון שמישהו דיווח.",
+        "הדוח של הפורום מפברואר 2026, לפי נתונים עד 12 בינואר, ספר 54 תוכניות בקטגוריות המרכזיות שלו: 20 מאושרות ו־34 בהליך, על 23,761 דונם. המרשם מונה היום 122 תוכניות לפי מגוון רחב יותר של שלבים. שתי הספירות אינן אותו מדד, ולכן הפער ביניהן אינו קצב צמיחה.",
+        "בעולם נמדדו הדברים ביחידות אחרות. ב־7 בדצמבר אמרה מועצת השמש העולמית שאגרו־וולטאי על כ־1% משטחי החקלאות בעולם יכול להגיע עד 33 טרה־ואט. זה פוטנציאל. ב־11 בדצמבר הפעילה Repower מתקן של 67 מגה־ואט על 150 הקטר בצ׳ימינה שבסיציליה, שבו זיתים, שקדים, זעפרן, יותר מ־200 כבשים ויותר מ־100 כוורות חולקים את האתר. זה מתקן מחושמל, ועדיין לא דווחו בו יבולים. באותו יום בחר מנגנון RENEWFM של האיחוד האירופי שני מתקנים אגרו־וולטאיים בפינלנד, של 99.9 ו־65 מגה־ואט. אלה מענקים.",
+        "פוטנציאל, מענק, תוכנית, מתקן שהופעל: כל אחד מהם מספר אמיתי, וכל אחד נעצר לפני השאלה שחקלאים ורגולטורים שואלים, והיא אם החקלאות שורדת מתחת לפאנלים. רק תוצאות מדודות עונות עליה, והמרשם הישראלי לא נבנה כדי להכיל אותן.",
+        "מה SPFI עוד לא יודעת: איזה גוף מתחזק את שכבת התוכניות, שכן נתוני התיאור שלה אינם נוקבים בשם מפרסם; כמה מהתוכניות המאושרות קיבלו היתר בנייה, חיבור לרשת או פאנלים בשטח; ומה ההספק של כל תוכנית, מלבד המעטות שבהן יזם פרסם נתון."
+      ]
+    },
+    "type": {
+      "en": "Data explainer",
+      "he": "הסבר נתונים"
+    },
+    "date": "2026-12-13",
+    "sources": [
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Public AGRO plan layer on ArcGIS, queried 13 Dec 2026"
+      },
+      {
+        "url": "https://www.pv-tech.org/global-solar-council-urges-legislative-unity-33tw-agrivoltaics-opportunity/",
+        "name": "PV Tech — Global Solar Council on a 33 TW agrivoltaics opportunity, 7 Dec 2026"
+      },
+      {
+        "url": "https://pveurope.eu/agriculture/repowers-150-hectare-agri-pv-plant-goes-live-sicily",
+        "name": "pv Europe — Repower’s 150-hectare agri-PV plant goes live in Sicily, 11 Dec 2026"
+      },
+      {
+        "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+        "name": "CINEA — RENEWFM selects eight solar projects, 11 Dec 2026"
+      }
+    ],
+    "glossary": [],
     "images": []
   },
   {
@@ -1574,6 +1862,55 @@
     "images": []
   },
   {
+    "id": "eu-agrivoltaics-potential-ceiling",
+    "topic": "agripv",
+    "title": {
+      "en": "The EU’s farmland solar map is a ceiling, not a plan",
+      "he": "מפת הסולאר החקלאי של האיחוד האירופי: תקרה, לא תוכנית"
+    },
+    "excerpt": {
+      "en": "A European Commission study finds room for 1.8 to 9.1 terawatts of solar panels over EU farmland. Every figure in it is a modelled potential. None of it is built, planned or applied for.",
+      "he": "מחקר של הנציבות האירופית מוצא מקום ל־1.8 עד 9.1 טרה־ואט של פאנלים סולאריים מעל שטחי חקלאות באיחוד. כל המספרים בו הם פוטנציאל ממודל. שום דבר מזה לא נבנה, לא תוכנן ולא הוגש."
+    },
+    "body": {
+      "en": [
+        "On 1 December the European Commission’s Joint Research Centre (JRC) published a map of where solar panels could share land with farming across the EU. The headline range is 1.8 to 9.1 terawatts of panel capacity (DC), on 2.4% to 13% of the EU’s utilised agricultural area. The JRC compares this with the EU’s 2030 solar target of about 720 gigawatts DC, so even the low end is more than twice the target.",
+        "The range comes from how strictly the land is filtered. The paper, by Chatzipanagi, Kakoulaki, Taylor and colleagues in Sustainable Energy Research, works in steps. It starts from farmland outside Natura 2000 sites and high-nature-value farmland: about 117 million hectares and roughly 52 terawatts. Adding poor soil health as a filter leaves 20.4 million hectares and 9.1 terawatts. Adding medium to high drought risk leaves 3.9 million hectares and 1.8 terawatts. Adding land-abandonment risk leaves about 0.54 terawatts.",
+        "The layouts are agrivoltaic, not solar farms. Arable land gets vertical east-west bifacial rows at 0.35 megawatts per hectare, about a third of a ground-mounted plant. Orchards and vineyards get raised systems, and pastures get widely spaced rows. Arable land holds about 75% of the potential, permanent crops 15% and pastures 10%. Spain, France, Italy and Poland hold about two thirds of the drought-filtered potential.",
+        "This is a suitability ceiling. It tells planners where the land criteria allow agrivoltaics, not where anyone wants to build, where the grid can take it, or what it does to yields. The authors list what is missing: crop-yield effects, distance to the grid, local use and landscape fit, and the effects of climate change on soil and drought. They also put the cost of the electricity at about 18% to 23% above ground-mounted solar.",
+        "The study covers the EU only. Its filters, such as Natura 2000, CORINE land classes and EU drought layers, are European datasets, so its numbers say nothing about Israeli land. The paper also maps land in 100-metre cells but rates solar yield at about 5-kilometre cells, so local figures are rougher than the map looks."
+      ],
+      "he": [
+        "ב־1 בדצמבר פרסם מרכז המחקר המשותף של הנציבות האירופית (JRC) מפה של המקומות שבהם פאנלים סולאריים יכולים לחלוק קרקע עם חקלאות ברחבי האיחוד. טווח הכותרת הוא 1.8 עד 9.1 טרה־ואט של הספק פאנלים (DC), על 2.4% עד 13% מהשטח החקלאי המעובד באיחוד. ה־JRC משווה זאת ליעד הסולארי של האיחוד ל־2030, כ־720 ג׳יגה־ואט DC, כך שגם הקצה הנמוך גדול מפי שניים מהיעד.",
+        "הטווח נובע ממידת הסינון של הקרקע. המאמר של צ׳צפנגי, קקולאקי, טיילור ועמיתיהם ב־Sustainable Energy Research עובד בשלבים. הוא מתחיל משטח חקלאי מחוץ לאתרי Natura 2000 ולקרקע חקלאית בעלת ערך טבע גבוה: כ־117 מיליון הקטר וכ־52 טרה־ואט. הוספת מסנן של בריאות קרקע ירודה משאירה 20.4 מיליון הקטר ו־9.1 טרה־ואט. הוספת סיכון בצורת בינוני עד גבוה משאירה 3.9 מיליון הקטר ו־1.8 טרה־ואט. הוספת סיכון לנטישת קרקע משאירה כ־0.54 טרה־ואט.",
+        "התצורות אגרו־וולטאיות, לא חוות סולאריות. בקרקע עיבוד מוצבות שורות אנכיות דו־פניות בכיוון מזרח־מערב, 0.35 מגה־ואט להקטר, כשליש ממתקן קרקעי. במטעים ובכרמים מוצבות מערכות מוגבהות, ובשטחי מרעה שורות מרווחות. קרקעות העיבוד מחזיקות כ־75% מהפוטנציאל, גידולי הקבע 15% ושטחי המרעה 10%. ספרד, צרפת, איטליה ופולין מחזיקות כשני שלישים מהפוטנציאל שנשאר אחרי סינון הבצורת.",
+        "זו תקרת התאמה. היא אומרת למתכננים איפה קריטריוני הקרקע מאפשרים אגרו־וולטאי, לא איפה מישהו רוצה לבנות, איפה הרשת יכולה לקלוט או מה יקרה ליבולים. החוקרים מונים את מה שחסר: השפעה על יבולים, מרחק מהרשת, שימושים מקומיים והתאמה לנוף, והשפעות שינוי האקלים על הקרקע ועל הבצורת. הם גם מעריכים שעלות החשמל גבוהה בכ־18% עד 23% מזו של סולאר קרקעי.",
+        "המחקר עוסק באיחוד האירופי בלבד. המסננים שלו, כמו Natura 2000, סיווגי הקרקע של CORINE ושכבות הבצורת של האיחוד, הם מאגרי נתונים אירופיים, ולכן המספרים שלו אינם אומרים דבר על קרקע בישראל. המאמר גם ממפה קרקע בתאים של 100 מטר אבל מעריך את תפוקת השמש בתאים של כ־5 קילומטר, כך שנתונים מקומיים גסים יותר ממה שהמפה מרמזת."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "הסבר מחקר"
+    },
+    "date": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1186/s40807-026-00261-8",
+        "name": "Chatzipanagi, Kakoulaki, Taylor et al. (2026), Sustainable Energy Research 13, 55"
+      },
+      {
+        "url": "https://taiyangnews.info/markets/jrc-agrivoltaics-could-unlock-91-tw-solar-potential-eu",
+        "name": "TaiyangNews — JRC: agrivoltaics could unlock 9.1 TW solar potential in EU, Dec 2026"
+      },
+      {
+        "url": "https://www.renewableenergymagazine.com/pv_solar/combining-pv-and-farming-can-be-a-20261203",
+        "name": "Renewable Energy Magazine — Combining PV and farming can be a win-win, 3 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "fresno-earth-mounted-solar",
     "topic": "research",
     "title": {
@@ -1745,6 +2082,55 @@
         }
       }
     ],
+    "images": []
+  },
+  {
+    "id": "hatzerim-kibbutz-battery-ngrid",
+    "topic": "storage",
+    "title": {
+      "en": "The kibbutz that wants to become a battery market",
+      "he": "הקיבוץ שרוצה להפוך לשוק של סוללות"
+    },
+    "excerpt": {
+      "en": "Kibbutz Hatzerim, Arava Power and the supplier nGrid have signed 20-year agreements for a battery of more than 60 MWh inside the kibbutz’s own network. It is a signed deal, not a working plant.",
+      "he": "קיבוץ חצרים, ערבה פאוור וספקית החשמל nGrid חתמו על הסכמים ל־20 שנה למתקן אגירה של יותר מ־60 מגה־ואט־שעה בתוך רשת החשמל של הקיבוץ. זו עסקה חתומה, לא מתקן פועל."
+    },
+    "body": {
+      "en": [
+        "On 9 December Globes and Funder reported that Hatzerim, a kibbutz in the Negev, had signed three 20-year agreements with Arava Power and the electricity supplier nGrid. At their centre is a standalone battery of more than 60 MWh, to sit inside the distribution network that Hatzerim runs for itself.",
+        "According to Funder, the battery will be built and owned by a partnership of Arava Power and Hatzerim. The kibbutz bought about 5% of Arava Power in 2025, and this is their first joint project.",
+        "nGrid’s role is the new part. It is to buy all the electricity the battery discharges and to supply all of Hatzerim’s own consumption. nGrid prices electricity for each half hour of the day, 48 slots, and says its software uses artificial intelligence to decide when to charge and when to sell. nGrid’s deputy chief executive, Adi Hachmon, told Globes that more than half the time the system uses less than half of its production and transmission capacity. The battery is meant to sell into the hours when capacity is scarce.",
+        "The money is where the reports part ways. Funder gives about NIS 160 million for supplying Hatzerim and about NIS 300 million for electricity sold to the national grid, more than NIS 450 million in all. Globes gives about NIS 450 million over 20 years, of which Arava Power supplies about NIS 240 million and the rest is bought from the grid. Both are company figures for two decades of trading, not revenue anyone has earned.",
+        "Funder adds a figure that can be checked against the size: up to about 490 million kWh over the term, in about 7,300 cycles. That is roughly one full cycle a day for 20 years, at about 67 MWh a cycle, which fits a battery of just over 60 MWh.",
+        "Most Israeli storage so far comes through national tenders or sits beside large solar fields. Hatzerim tests something smaller and more local: a battery owned partly by the community whose network it sits in, traded every half hour by a private supplier. If it is built, it will show whether a kibbutz grid can act as a small electricity market of its own. SPFI will treat it as signed until there is a building permit, a financing close or a connection date.",
+        "What SPFI does not know yet: the battery’s power rating in MW, and so how many hours it can discharge; where it will stand and when building is due to start; whether it will charge only from the grid or also from local solar; which licence nGrid holds to supply Hatzerim; and how the project is financed."
+      ],
+      "he": [
+        "ב־9 בדצמבר דיווחו גלובס ו־Funder שקיבוץ חצרים בנגב חתם על שלושה הסכמים ל־20 שנה עם ערבה פאוור ועם ספקית החשמל nGrid. במרכזם מתקן אגירה עצמאי של יותר מ־60 מגה־ואט־שעה, שיוצב בתוך רשת החלוקה שהקיבוץ מפעיל בעצמו.",
+        "לפי Funder, הסוללה תוקם ותהיה בבעלות שותפות של ערבה פאוור וחצרים. הקיבוץ רכש כ־5% מערבה פאוור ב־2025, וזה הפרויקט המשותף הראשון שלהם.",
+        "התפקיד של nGrid הוא החידוש. היא אמורה לקנות את כל החשמל שהסוללה פורקת ולספק את כל הצריכה של חצרים. nGrid מתמחרת חשמל לכל חצי שעה ביממה, 48 משבצות, ולדבריה התוכנה שלה משתמשת בבינה מלאכותית כדי להחליט מתי לטעון ומתי למכור. סמנכ״ל החברה, עדי חכמון, אמר לגלובס שביותר ממחצית הזמן המערכת מנצלת פחות ממחצית מכושר הייצור וההולכה שלה. הסוללה אמורה למכור בשעות שבהן הקיבולת מחסירה.",
+        "כאן הדיווחים נפרדים. Funder מציין כ־160 מיליון ש״ח על אספקה לחצרים וכ־300 מיליון ש״ח על חשמל שיימכר לרשת הארצית, יותר מ־450 מיליון ש״ח בסך הכול. גלובס מציין כ־450 מיליון ש״ח ל־20 שנה, מהם כ־240 מיליון ש״ח שתספק ערבה פאוור והיתר ייקנה מהרשת. שניהם נתוני החברות לעשרים שנות מסחר, לא הכנסות שמישהו כבר הרוויח.",
+        "Funder מוסיף נתון שאפשר לבדוק מול הגודל: עד כ־490 מיליון קוט״ש לאורך התקופה, בכ־7,300 מחזורים. זה בערך מחזור מלא אחד ביום במשך 20 שנה, כ־67 מגה־ואט־שעה למחזור, מה שמתאים לסוללה של מעט יותר מ־60 מגה־ואט־שעה.",
+        "רוב האגירה בישראל עד היום מגיעה ממכרזים ארציים או צמודה לשדות סולאריים גדולים. חצרים בודק משהו קטן ומקומי יותר: סוללה שחלקה בבעלות הקהילה שברשת שלה היא יושבת, ושספק פרטי סוחר בה כל חצי שעה. אם תוקם, היא תראה אם רשת של קיבוץ יכולה לפעול כשוק חשמל קטן משלה. SPFI תתייחס אליה כעסקה חתומה עד שיהיו היתר בנייה, סגירה פיננסית או מועד חיבור.",
+        "מה SPFI עוד לא יודעת: מה הספק הסוללה במגה־ואט, ולכן כמה שעות היא יכולה לפרוק; איפה היא תעמוד ומתי הבנייה אמורה להתחיל; אם היא תיטען רק מהרשת או גם מסולאר מקומי; איזה רישיון מחזיקה nGrid לאספקה לחצרים; ואיך הפרויקט ממומן."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+        "name": "Globes — Hatzerim, Arava Power and nGrid battery deal, 9 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.funder.co.il/article/217402",
+        "name": "Funder — Arava Power, Kibbutz Hatzerim and nGrid sign 20-year agreements, 9 Dec 2026 (Hebrew)"
+      }
+    ],
+    "glossary": [],
     "images": []
   },
   {
@@ -3069,6 +3455,49 @@
     "images": []
   },
   {
+    "id": "masdar-malaysia-floating-solar-murum",
+    "topic": "industry",
+    "title": {
+      "en": "Malaysia: 400 MW of floating solar on a hydropower reservoir",
+      "he": "מלזיה: 400 מגה־ואט של סולאר צף על מאגר של תחנה הידרואלקטרית"
+    },
+    "excerpt": {
+      "en": "Masdar has signed a power purchase agreement for 400 MW of floating solar on the reservoir of Sarawak’s Murum hydropower plant. It is a signed contract, not a plant.",
+      "he": "Masdar חתמה על הסכם לרכישת חשמל מ־400 מגה־ואט של סולאר צף על מאגר תחנת הכוח ההידרואלקטרית מורום בסראוואק. זה חוזה חתום, לא תחנה."
+    },
+    "body": {
+      "en": [
+        "Abu Dhabi’s state-owned developer Masdar has signed a power purchase agreement with SESCO, the operating arm of Sarawak Energy, for a 400 MW floating solar project, PV Tech reported on 11 December. The panels are to float on the reservoir of the 944 MW Murum hydroelectric plant in Sarawak’s Kapit Division. The deal builds on a memorandum of understanding signed at COP28 in December 2023.",
+        "The pitch is shared infrastructure. In PV Tech’s words, the project “will combine floating solar generation with existing hydropower infrastructure.” A hydro reservoir already has a grid connection, and water that can be held back while the sun is up.",
+        "That is also the open question. The report does not say which connection assets the two plants will share, or how they will be run together.",
+        "On SPFI’s stage scale this is a signed offtake agreement. No financial close, construction or operation has been reported.",
+        "For Israeli readers the link is grid capacity. Much of Israel’s solar debate is about who gets to use existing connections. Murum is a large-scale version of the same question: how much new solar one existing connection can carry.",
+        "What SPFI does not know yet: whether 400 MW is panel (DC) or grid (AC) capacity; the contract’s term and price; which grid assets are actually shared with the hydro plant; and when construction or first power is due."
+      ],
+      "he": [
+        "Masdar, היזמית הממשלתית של אבו דאבי, חתמה על הסכם לרכישת חשמל עם SESCO, הזרוע המפעילה של Sarawak Energy, לפרויקט סולאר צף של 400 מגה־ואט, כך דיווח PV Tech ב־11 בדצמבר. הפאנלים אמורים לצוף על המאגר של תחנת הכוח ההידרואלקטרית מורום, 944 מגה־ואט, במחוז קאפיט שבסראוואק. העסקה נשענת על מזכר הבנות שנחתם בוועידת COP28 בדצמבר 2023.",
+        "הרעיון הוא תשתית משותפת. לפי PV Tech, הפרויקט “ישלב ייצור סולארי צף עם תשתית הידרואלקטרית קיימת.” למאגר של תחנה הידרואלקטרית כבר יש חיבור לרשת, ומים שאפשר לעצור בזמן שהשמש זורחת.",
+        "זו גם השאלה הפתוחה. הדיווח אינו מציין אילו נכסי חיבור ישתפו שתי התחנות, או איך יופעלו יחד.",
+        "בסולם השלבים של SPFI זהו הסכם רכישה חתום. לא דווחו סגירה פיננסית, הקמה או הפעלה.",
+        "לקוראים בישראל הקשר הוא קיבולת הרשת. חלק גדול מהוויכוח על סולאר בישראל עוסק בשאלה מי יקבל גישה לחיבורים קיימים. מורום היא גרסה בקנה מידה גדול של אותה שאלה: כמה סולאר חדש יכול חיבור קיים אחד לשאת.",
+        "מה SPFI עוד לא יודעת: אם 400 מגה־ואט הם הספק פאנלים (DC) או רשת (AC); מה משך החוזה והמחיר; אילו נכסי רשת באמת משותפים עם התחנה ההידרואלקטרית; ומתי אמורות להתחיל ההקמה או אספקת החשמל הראשונה."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://www.pv-tech.org/masdar-signs-ppa-400mw-floating-solar-pv-malaysia/",
+        "name": "PV Tech — Masdar signs PPA for 400MW floating solar project in Malaysia, 11 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "michigan-solar-grazing-economics",
     "topic": "people",
     "title": {
@@ -3449,6 +3878,57 @@
         }
       }
     ],
+    "images": []
+  },
+  {
+    "id": "ramat-beka-land-paid-not-built",
+    "topic": "industry",
+    "title": {
+      "en": "Ramat Beka: paying for the land is not building the plant",
+      "he": "רמת בקע: תשלום על הקרקע אינו הקמת התחנה"
+    },
+    "excerpt": {
+      "en": "An OPC subsidiary has paid the Israel Land Authority about $357 million for land at a planned solar and storage park. The financing, the construction and the licence conditions are still open.",
+      "he": "חברה בת של OPC שילמה לרשות מקרקעי ישראל כ־357 מיליון דולר עבור קרקע בפארק סולארי ואגירה מתוכנן. המימון, ההקמה ותנאי הרישיון עדיין פתוחים."
+    },
+    "body": {
+      "en": [
+        "On 7 December OPC Energy’s parent company, Kenon, reported that the remaining consideration for certain land of the Ramat Beka project had been paid to the Israel Land Authority. In its words, the total “was approximately $357 million excluding VAT (of which OPC’s share is $285 million).” The payment went through an indirect subsidiary in which OPC holds 80%. So $357 million is the total remaining payment for that land: not OPC’s own share, and not the whole project cost.",
+        "Kenon also said the project holds a conditional generation licence. Ramat Beka is in the Neot Hovav area south of Beersheba. OPC won the land in Israel Land Authority tenders for solar with storage in mid-2024, when Kenon described the project as 475 to 535 MW.",
+        "OPC has since signed two construction contracts, according to its first-quarter 2026 statements: one in February for a substation and switching station, about $100 million, and one on 16 April for the solar plant, about $160 million, for up to about 600 MW. The same statements say construction depends on financial close and on permits and regulatory approvals, and that “there is no certainty” those will be completed.",
+        "A headline like “NIS 1.2 billion paid for a solar park” can read as a park being built. On SPFI’s stage scale, Ramat Beka has a won tender, the remaining payment for certain land made, a conditional licence and construction contracts signed. It has no financial close, no construction and no operation.",
+        "The project’s size is why the next step matters. Readers should track Ramat Beka by financial close, not by the size of the land payment.",
+        "What SPFI does not know yet: the conditions attached to the generation licence and their deadlines; when OPC expects financial close, construction and first power; which capacity figure is current, and whether it is panel (DC) or grid (AC) capacity; and which parcels “certain land” covers."
+      ],
+      "he": [
+        "ב־7 בדצמבר דיווחה Kenon, חברת האם של OPC אנרגיה, שהתמורה הנותרת עבור קרקע מסוימת של פרויקט רמת בקע שולמה לרשות מקרקעי ישראל. לדבריה, הסכום הכולל “היה כ־357 מיליון דולר לא כולל מע״מ (מתוכם חלקה של OPC הוא 285 מיליון דולר).” התשלום בוצע דרך חברה בת עקיפה שבה OPC מחזיקה 80%. כלומר 357 מיליון דולר הם סך התשלום הנותר עבור אותה קרקע: לא החלק של OPC עצמה, ולא עלות הפרויקט כולו.",
+        "Kenon ציינה גם שלפרויקט יש רישיון ייצור מותנה. רמת בקע נמצאת באזור נאות חובב, דרומית לבאר שבע. OPC זכתה בקרקע במכרזים של רשות מקרקעי ישראל לסולאר עם אגירה באמצע 2024, אז תיארה Kenon פרויקט של 475 עד 535 מגה־ואט.",
+        "מאז חתמה OPC על שני חוזי הקמה, לפי הדוחות שלה לרבעון הראשון של 2026: בפברואר על תחנת משנה ותחנת מיתוג, כ־100 מיליון דולר, וב־16 באפריל על התחנה הסולארית, כ־160 מיליון דולר, עד כ־600 מגה־ואט. באותם דוחות נכתב שההקמה תלויה בסגירה פיננסית ובהיתרים ואישורים רגולטוריים, וש“אין ודאות” שאלה יושלמו.",
+        "כותרת כמו “1.2 מיליארד ש״ח שולמו על פארק סולארי” עלולה להיקרא כאילו פארק נבנה. בסולם השלבים של SPFI, לרמת בקע יש מכרז שזכתה בו, תשלום נותר עבור קרקע מסוימת ששולם, רישיון מותנה וחוזי הקמה חתומים. אין לה סגירה פיננסית, אין הקמה ואין הפעלה.",
+        "גודל הפרויקט הוא הסיבה שהשלב הבא חשוב. כדאי לעקוב אחרי רמת בקע לפי הסגירה הפיננסית, לא לפי גודל התשלום על הקרקע.",
+        "מה SPFI עוד לא יודעת: אילו תנאים מצורפים לרישיון הייצור ומה המועדים שלהם; מתי OPC צופה סגירה פיננסית, הקמה וחשמל ראשון; איזה נתון הספק עדכני, ואם מדובר בהספק פאנלים (DC) או רשת (AC); ואילו חלקות כלולות ב“קרקע מסוימת”."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/0001611005/000117891326005540/exhibit_99-1.htm",
+        "name": "Kenon Holdings — Form 6-K, exhibit 99.1, 7 Dec 2026"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/0001611005/000117891326002811/exhibit_99-2.htm",
+        "name": "OPC Energy — interim financial statements, Q1 2026 (Kenon 6-K exhibit 99.2)"
+      },
+      {
+        "url": "https://tipranks.com/news/company-announcements/kenon-subsidiary-secures-major-solar-project",
+        "name": "TipRanks — Kenon subsidiary secures major solar project, 2024"
+      }
+    ],
+    "glossary": [],
     "images": []
   },
   {

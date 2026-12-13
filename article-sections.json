@@ -1,6 +1,27 @@
 {
+  "aemo-demand-side-outlook-draft": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "agripv-announcements-by-stage": {
     "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "agripv-largest-plans-map": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "agripv-legal-name-gsc-checklist": {
+    "section": "farmers-communities",
     "scope": "israel",
     "groups": [
       "secondary"
@@ -62,6 +83,13 @@
       "secondary"
     ]
   },
+  "bavaria-grid-serving-battery-wutzldorf": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "bgu-solar-cells-through-seasons": {
     "section": "innovation-research",
     "scope": "israel",
@@ -90,6 +118,13 @@
       "secondary"
     ]
   },
+  "ciminna-sicily-agripv-switched-on": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "cmblu-long-duration-storage": {
     "section": null,
     "scope": "international",
@@ -102,6 +137,13 @@
     "scope": "international",
     "groups": [
       "opinion"
+    ]
+  },
+  "counting-agripv-register-122-plans": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   },
   "dimona-edf-financial-close": {
@@ -139,6 +181,13 @@
       "secondary"
     ]
   },
+  "eu-agrivoltaics-potential-ceiling": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "fresno-earth-mounted-solar": {
     "section": null,
     "scope": "international",
@@ -151,6 +200,13 @@
     "scope": "israel",
     "groups": [
       "sponsored"
+    ]
+  },
+  "hatzerim-kibbutz-battery-ngrid": {
+    "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   },
   "huawei-idee-2026-grid-forming": {
@@ -265,6 +321,13 @@
       "secondary"
     ]
   },
+  "masdar-malaysia-floating-solar-murum": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "michigan-solar-grazing-economics": {
     "section": null,
     "scope": "international",
@@ -295,6 +358,13 @@
   },
   "periphery-land-law-solar": {
     "section": "farmers-communities",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "ramat-beka-land-paid-not-built": {
+    "section": "projects-places",
     "scope": "israel",
     "groups": [
       "secondary"

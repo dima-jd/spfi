@@ -882,3 +882,17 @@ Object.assign(assignments, {
   "israel-agricultural-research-institutions-guide": "commons-israel-agricultural-research-institutions-guide"
 });
 // end Commons photos
+
+// Solar Radar stories, 1–13 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "counting-agripv-register-122-plans": null,
+  "agripv-largest-plans-map": null,
+  "agripv-legal-name-gsc-checklist": null,
+  "eu-agrivoltaics-potential-ceiling": null,
+  "ciminna-sicily-agripv-switched-on": null,
+  "hatzerim-kibbutz-battery-ngrid": null,
+  "ramat-beka-land-paid-not-built": null,
+  "masdar-malaysia-floating-solar-murum": null,
+  "aemo-demand-side-outlook-draft": null,
+  "bavaria-grid-serving-battery-wutzldorf": null
+});
