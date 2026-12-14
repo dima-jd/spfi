@@ -1310,7 +1310,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/california-solar-curtailment-april-2026-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Column chart of the median solar curtailment per hour across the 30 days of April 2026, Pacific time. It starts at about 840 MWh in the hour from 07:00, stays between about 4,300 and 5,045 MWh from 09:00 to 16:00, and falls to about 2,100 MWh from 17:00 and near zero after 18:00."
+        },
+        "caption": {
+          "en": "Solar output curtailed in California by hour on a typical April 2026 day."
+        },
+        "credit": "SPFI chart; data: California ISO daily renewables reports",
+        "sourceUrl": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2026.html",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/california-solar-curtailment-april-2026-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות של חציון הקיצוץ הסולארי בכל שעה ב־30 ימי אפריל 2026, לפי שעון האוקיינוס השקט. הוא מתחיל בכ־840 מגה־ואט־שעה בשעה שמתחילה ב־07:00, נשאר בין כ־4,300 ל־5,045 מגה־ואט־שעה מ־09:00 עד 16:00, ויורד לכ־2,100 מגה־ואט־שעה מ־17:00 ולקרוב לאפס אחרי 18:00."
+        },
+        "caption": {
+          "he": "ייצור סולארי שקוצץ בקליפורניה לפי שעה ביום אופייני באפריל 2026."
+        },
+        "credit": "SPFI chart; data: California ISO daily renewables reports",
+        "sourceUrl": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2026.html",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "california-tomatoes-vertical-panels",
@@ -4008,7 +4041,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/israel-solar-per-population-2025-en.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Three column charts on one scale. By peripherality, from farthest to closest to a business centre: 672%, 364%, 312%, 144%, 118%, 77%, 88%, 21%, 12% and 5%. By socioeconomic cluster 1 to 10: 29%, 21%, 70%, 86%, 99%, 132%, 141%, 128%, 231% and 49%. By type of authority: regional councils 702%, local councils 48%, cities 28%."
+        },
+        "caption": {
+          "en": "Solar capacity relative to population by group of localities, Electricity Authority index."
+        },
+        "credit": "SPFI chart; data: Electricity Authority",
+        "sourceUrl": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-solar-per-population-2025-he.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "he": "שלושה תרשימי עמודות באותו קנה מידה. לפי פריפריאליות, מהרחוק ביותר ממרכז עסקים ועד הקרוב ביותר: 672%, 364%, 312%, 144%, 118%, 77%, 88%, 21%, 12% ו־5%. לפי אשכול חברתי־כלכלי 1 עד 10: 29%, 21%, 70%, 86%, 99%, 132%, 141%, 128%, 231% ו־49%. לפי סוג רשות: מועצות אזוריות 702%, מועצות מקומיות 48%, עיריות 28%."
+        },
+        "caption": {
+          "he": "הספק סולארי ביחס לאוכלוסייה לפי קבוצת יישובים, מדד רשות החשמל."
+        },
+        "credit": "SPFI chart; data: Electricity Authority",
+        "sourceUrl": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "ketura-solar-cleaning-service",
@@ -4202,7 +4268,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/landfill-solar-share-of-property-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Column chart of 160 US landfill solar projects by project area as a share of the property, in 10-point bands from 0% to 100%. Counts: 40, 24, 28, 14, 14, 8, 6, 5, 6 and 15. The median is about 25%."
+        },
+        "caption": {
+          "en": "US landfill solar projects by project area as a share of the property."
+        },
+        "credit": "SPFI chart; data: US EPA RE-Powering Tracking Matrix",
+        "sourceUrl": "https://www.epa.gov/re-powering/tracking-matrix",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/landfill-solar-share-of-property-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות של 160 פרויקטים סולאריים על מטמנות בארה״ב לפי שטח הפרויקט כשיעור משטח הנכס, ברצועות של 10 נקודות מ־0% עד 100%. מספרים: 40, 24, 28, 14, 14, 8, 6, 5, 6 ו־15. החציון כ־25%."
+        },
+        "caption": {
+          "he": "פרויקטים סולאריים על מטמנות בארה״ב לפי שטח הפרויקט כשיעור משטח הנכס."
+        },
+        "credit": "SPFI chart; data: US EPA RE-Powering Tracking Matrix",
+        "sourceUrl": "https://www.epa.gov/re-powering/tracking-matrix",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "maale-gilboa-grapes-first-season",
@@ -6309,7 +6408,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/us-battery-uses-2025-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Paired bar chart of US operating battery capacity in 2025. Main use and any use: arbitrage 45% and 68%, frequency regulation 18% and 67%, excess wind and solar 12% and 30%, peak shaving 9% and 22%, spinning reserve 2% and 41%, voltage support 1% and 33%, grid upgrade deferral under 1% and 3%."
+        },
+        "caption": {
+          "en": "Share of US operating battery capacity by main use and by any reported use, 2025."
+        },
+        "credit": "SPFI chart; data: US EIA, Form EIA-860",
+        "sourceUrl": "https://www.eia.gov/electricity/data/eia860/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/us-battery-uses-2025-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות זוגיות של הספק הסוללות הפועלות בארה״ב ב־2025. שימוש ראשי ושימוש כלשהו: ארביטראז׳ 45% ו־68%, ויסות תדר 18% ו־67%, עודפי רוח ושמש 12% ו־30%, קיצוץ שיא 9% ו־22%, רזרבה מסתובבת 2% ו־41%, תמיכה במתח 1% ו־33%, דחיית שדרוג רשת פחות מ־1% ו־3%."
+        },
+        "caption": {
+          "he": "שיעור מהספק הסוללות הפועלות בארה״ב לפי שימוש ראשי ולפי כל שימוש מדווח, 2025."
+        },
+        "credit": "SPFI chart; data: US EIA, Form EIA-860",
+        "sourceUrl": "https://www.eia.gov/electricity/data/eia860/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "us-grid-queue-agreement-not-plant",
@@ -6352,7 +6484,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/us-grid-queue-outcomes-2000-2020-en.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Stacked bar chart of requests filed 2000 to 2020 by status at the end of 2025. Solar, 8,448 requests: 14% operating, 13% still in the queue, 74% withdrawn. Solar plus battery: 8%, 29%, 63%. Wind: 20%, 5%, 74%. Gas: 31%, 3%, 66%. Battery: 9%, 19%, 71%."
+        },
+        "caption": {
+          "en": "US grid connection requests filed 2000–2020, by status at the end of 2025."
+        },
+        "credit": "SPFI chart; data: Lawrence Berkeley National Laboratory and Interconnection.fyi",
+        "sourceUrl": "https://emp.lbl.gov/queues",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/us-grid-queue-outcomes-2000-2020-he.svg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תרשים עמודות מוערמות של בקשות שהוגשו ב־2000 עד 2020 לפי מצבן בסוף 2025. סולארי, 8,448 בקשות: 14% פועל, 13% עדיין בתור, 74% נמשך. סולארי + סוללה: 8%, 29%, 63%. רוח: 20%, 5%, 74%. גז: 31%, 3%, 66%. סוללה: 9%, 19%, 71%."
+        },
+        "caption": {
+          "he": "בקשות חיבור לרשת בארה״ב שהוגשו ב־2000–2020, לפי מצבן בסוף 2025."
+        },
+        "credit": "SPFI chart; data: Lawrence Berkeley National Laboratory and Interconnection.fyi",
+        "sourceUrl": "https://emp.lbl.gov/queues",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "vivescia-tse-cooperative-solar",
