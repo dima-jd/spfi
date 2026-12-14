@@ -1025,3 +1025,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "how-to-read-electricity-authority-register": null
 });
+
+// House editorial, 14 Dec 2026: Publish the megawatts: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "publish-the-megawatts": null
+});

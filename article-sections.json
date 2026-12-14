@@ -468,6 +468,13 @@
       "secondary"
     ]
   },
+  "publish-the-megawatts": {
+    "section": null,
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "ramat-beka-land-paid-not-built": {
     "section": "projects-places",
     "scope": "israel",
