@@ -911,3 +911,13 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "portugal-apples-under-panels-preliminary": "pexels-dzmitryj-2151357398-33900746"
 });
+
+// Round 25 data stories, 14 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "germany-plug-in-solar-israel-route": null,
+  "landfill-solar-share-of-site-us": null,
+  "us-battery-uses-primary-vs-any-2025": null,
+  "israel-solar-relative-to-population-2025": null,
+  "california-solar-curtailment-april-2026": null,
+  "us-grid-queue-agreement-not-plant": null
+});

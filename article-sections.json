@@ -118,6 +118,13 @@
       "trending"
     ]
   },
+  "california-solar-curtailment-april-2026": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "california-tomatoes-vertical-panels": {
     "section": null,
     "scope": "international",
@@ -210,6 +217,13 @@
     ]
   },
   "germany-bundestag-solar-feed-in-caps": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "germany-plug-in-solar-israel-route": {
     "section": null,
     "scope": "international",
     "groups": [
@@ -335,6 +349,13 @@
       "opinion"
     ]
   },
+  "israel-solar-relative-to-population-2025": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "ketura-solar-cleaning-service": {
     "section": "companies-services",
     "scope": "israel",
@@ -345,6 +366,13 @@
   "kibbutz-assembly-solar-land-deals": {
     "section": "farmers-communities",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "landfill-solar-share-of-site-us": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -529,6 +557,20 @@
     "scope": "international",
     "groups": [
       "press"
+    ]
+  },
+  "us-battery-uses-primary-vs-any-2025": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "us-grid-queue-agreement-not-plant": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
     ]
   },
   "vivescia-tse-cooperative-solar": {
