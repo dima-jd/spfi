@@ -12,5 +12,10 @@ export function storyArt(id,lang='en',mode='article',fallbackTopic=null){
  // Unsplash photos credit "Author / Unsplash"; openly licensed photos (e.g. Wikimedia Commons) also name their licence.
  const licence=photo.platform&&photo.license?(photo.licenseUrl?` · <a href="${escape(photo.licenseUrl)}" target="_blank" rel="noopener noreferrer license">${escape(photo.license)}</a>`:` · ${escape(photo.license)}`):'';
  const attribution=photo.sourceUrl?`<a href="${escape(photo.sourceUrl)}" target="_blank" rel="noopener noreferrer">${credit} / ${escape(photo.platform||'Unsplash')}</a>${licence}`:credit;
- return `<figure class="story-photo photo-${mode} subject-${key}"><img src="${escape(src)}" ${mode==='article'||mode==='lead'?'fetchpriority="high"':'loading="lazy"'} decoding="async" alt="${alt}" width="1400" height="800"><figcaption>${mode==='thumb'?'':`${note} `}${attribution}</figcaption></figure>`;
+ const sizes=mode==='lead'?'100vw':mode==='article'?'(max-width: 900px) 100vw, 900px':'(max-width: 700px) 100vw, 480px';
+ // Smaller copies: local photos have an 800px version in assets/photos/w800/; Unsplash resizes by URL.
+ const local=photo.w800===true&&/^\.\/assets\/photos\/[^/]+\.jpg$/.test(photo.src);
+ const srcset=mode==='thumb'?'':local?`${photo.src.replace('./assets/photos/','./assets/photos/w800/')} 800w, ${photo.src} 1400w`:photo.src.includes('w=1400')?`${photo.src.replace('w=1400','w=800')} 800w, ${photo.src} 1400w`:'';
+ const srcAttr=local&&(mode==='thumb'||mode==='section')?photo.src.replace('./assets/photos/','./assets/photos/w800/'):src;
+ return `<figure class="story-photo photo-${mode} subject-${key}"><img src="${escape(srcAttr)}"${srcset?` srcset="${escape(srcset)}" sizes="${sizes}"`:''} ${mode==='article'||mode==='lead'?'fetchpriority="high"':'loading="lazy"'} decoding="async" alt="${alt}" width="1400" height="800"><figcaption>${mode==='thumb'?'':`${note} `}${attribution}</figcaption></figure>`;
 }

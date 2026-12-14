@@ -17,16 +17,21 @@ export function bindHorizontalRails(root,lang){
  rail.addEventListener('pointerleave',()=>hover=false,{signal});
  for(const event of ['pointerdown','wheel','keydown','focusin'])rail.addEventListener(event,()=>{paused=true;update();},{signal,passive:true});
  root.querySelectorAll('[data-org-step]').forEach(button=>button.addEventListener('click',()=>{paused=true;update();rail.scrollBy({left:Number(button.dataset.orgStep)*Math.min(rail.clientWidth,360),behavior:reduced.matches?'instant':'smooth'});},{signal}));
- const observer=new IntersectionObserver(entries=>visible=entries[0].isIntersecting);
- observer.observe(rail);
+ // Right-to-left rails count scrollLeft from 0 down to a negative number, so track the distance moved as a positive number.
+ const rtl=getComputedStyle(rail).direction==='rtl',sign=rtl?-1:1;
+ let max=0;const measure=()=>{max=rail.scrollWidth-rail.clientWidth;};measure();
+ const resize=new ResizeObserver(measure);resize.observe(rail);
  function tick(time){
+  frame=0;
   const elapsed=last?Math.min(time-last,50):0;last=time;
-  if(visible&&!paused&&!hover&&!document.hidden&&!document.querySelector('dialog[open]')){
-   const max=rail.scrollWidth-rail.clientWidth;
-   if(max>0){distance+=elapsed*.025;const step=Math.floor(distance);distance-=step;rail.scrollLeft+=direction*step;if(rail.scrollLeft>=max-1)direction=-1;else if(rail.scrollLeft<=0)direction=1;}
+  if(!paused&&!hover&&!document.hidden&&!document.querySelector('dialog[open]')&&max>0){
+   distance+=elapsed*.025;const step=Math.floor(distance);
+   if(step){distance-=step;const pos=Math.abs(rail.scrollLeft)+direction*step;rail.scrollLeft=sign*Math.max(0,Math.min(max,pos));if(pos>=max-1)direction=-1;else if(pos<=0)direction=1;}
   }
-  frame=requestAnimationFrame(tick);
+  if(visible)frame=requestAnimationFrame(tick);
  }
- frame=requestAnimationFrame(tick);
- return ()=>{controller.abort();observer.disconnect();cancelAnimationFrame(frame);};
+ // Run the animation only while the rail is on screen.
+ const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible&&!frame){last=0;frame=requestAnimationFrame(tick);}});
+ observer.observe(rail);
+ return ()=>{controller.abort();observer.disconnect();resize.disconnect();cancelAnimationFrame(frame);};
 }
