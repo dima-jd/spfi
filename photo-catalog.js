@@ -1030,3 +1030,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "publish-the-megawatts": null
 });
+
+// Kmehin tomatoes: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "kmehin-greenhouse-tomatoes-tracking-panels": null
+});
