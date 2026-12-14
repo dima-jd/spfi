@@ -1020,3 +1020,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "israel-solar-month-by-month-2020-2026": null
 });
+
+// Register explainer, 14 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "how-to-read-electricity-authority-register": null
+});
