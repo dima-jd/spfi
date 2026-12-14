@@ -1007,3 +1007,16 @@ Object.assign(assignments, {
   "israel-solar-relative-to-population-2025": "commons-elifaz-solar-field",
   "us-grid-queue-agreement-not-plant": "commons-carrizo-plain-power-lines"
 });
+
+// Research and data stories, round 28-29, 14 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "winter-sunlight-haifa-bet-dagan": null,
+  "bar-ilan-wheat-light-across-solar-rows": null,
+  "tomato-tunnel-organic-pv-two-summers": null,
+  "negev-solar-farm-crops-between-rows": null
+});
+
+// Long-run solar data story, 14 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "israel-solar-month-by-month-2020-2026": null
+});
