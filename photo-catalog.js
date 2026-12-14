@@ -184,6 +184,8 @@ export const photos={
 Object.assign(photos, {
   "sunset-grid": {
     "src": "./assets/photos/sunset-grid.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -196,6 +198,8 @@ Object.assign(photos, {
   },
   "people-panels": {
     "src": "./assets/photos/people-panels.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -208,6 +212,8 @@ Object.assign(photos, {
   },
   "electricity-landscape": {
     "src": "./assets/photos/electricity-landscape.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -220,6 +226,8 @@ Object.assign(photos, {
   },
   "solar-field-building": {
     "src": "./assets/photos/solar-field-building.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -232,6 +240,8 @@ Object.assign(photos, {
   },
   "manufacturing-technician": {
     "src": "./assets/photos/manufacturing-technician.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -244,6 +254,8 @@ Object.assign(photos, {
   },
   "solar-tower-aerial": {
     "src": "./assets/photos/solar-tower-aerial.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -256,6 +268,8 @@ Object.assign(photos, {
   },
   "sunflower-field": {
     "src": "./assets/photos/sunflower-field.jpg",
+
+    "w800": true,
     "credit": "Image supplied by SPFI",
     "creditHe": "תמונה שסופקה על ידי SPFI",
     "alt": {
@@ -317,6 +331,8 @@ export const assignments={
 Object.assign(photos, {
   "pexels-mikhail-nilov-7441553": {
     "src": "./assets/photos/pexels-mikhail-nilov-7441553.jpg",
+
+    "w800": true,
     "credit": "Mikhail Nilov / Pexels",
     "alt": {
       "en": "Snow-covered rows of solar panels seen from above",
@@ -328,6 +344,8 @@ Object.assign(photos, {
   },
   "pexels-red-zeppelin-4148472": {
     "src": "./assets/photos/pexels-red-zeppelin-4148472.jpg",
+
+    "w800": true,
     "credit": "Red Zeppelin / Pexels",
     "alt": {
       "en": "Diagonal rows of solar panels above green grass",
@@ -339,6 +357,8 @@ Object.assign(photos, {
   },
   "pexels-tomfisk-9893729": {
     "src": "./assets/photos/pexels-tomfisk-9893729.jpg",
+
+    "w800": true,
     "credit": "Tom Fisk / Pexels",
     "alt": {
       "en": "Solar panel rows beneath the sun in a rural landscape",
@@ -350,6 +370,8 @@ Object.assign(photos, {
   },
   "pexels-kelly-11815854": {
     "src": "./assets/photos/pexels-kelly-11815854.jpg",
+
+    "w800": true,
     "credit": "Kelly / Pexels",
     "alt": {
       "en": "Parallel rows of solar panels viewed from above",
@@ -361,6 +383,8 @@ Object.assign(photos, {
   },
   "pexels-cristian-rojas-8853504": {
     "src": "./assets/photos/pexels-cristian-rojas-8853504.jpg",
+
+    "w800": true,
     "credit": "Cristian Rojas / Pexels",
     "alt": {
       "en": "Worker carrying a solar panel on a rooftop",
@@ -372,6 +396,8 @@ Object.assign(photos, {
   },
   "pexels-tomfisk-9893731": {
     "src": "./assets/photos/pexels-tomfisk-9893731.jpg",
+
+    "w800": true,
     "credit": "Tom Fisk / Pexels",
     "alt": {
       "en": "Solar panels arranged in diagonal rows across dry grass",
@@ -383,6 +409,8 @@ Object.assign(photos, {
   },
   "pexels-victormoragriega-29407508": {
     "src": "./assets/photos/pexels-victormoragriega-29407508.jpg",
+
+    "w800": true,
     "credit": "Victor Mora Griega / Pexels",
     "alt": {
       "en": "Solar canopy seen from below its supporting beams",
@@ -394,6 +422,8 @@ Object.assign(photos, {
   },
   "pexels-enesbeydilli-38928940": {
     "src": "./assets/photos/pexels-enesbeydilli-38928940.jpg",
+
+    "w800": true,
     "credit": "Enes Beydilli / Pexels",
     "alt": {
       "en": "Solar arrays across a hillside in evening light",
@@ -405,6 +435,8 @@ Object.assign(photos, {
   },
   "pexels-kelly-9229392": {
     "src": "./assets/photos/pexels-kelly-9229392.jpg",
+
+    "w800": true,
     "credit": "Kelly / Pexels",
     "alt": {
       "en": "Dark solar panel rows separated by bare ground",
@@ -416,6 +448,8 @@ Object.assign(photos, {
   },
   "pexels-dzmitryj-2151357398-33900746": {
     "src": "./assets/photos/pexels-dzmitryj-2151357398-33900746.jpg",
+
+    "w800": true,
     "credit": "dzmitryj / Pexels",
     "alt": {
       "en": "Farm building with rooftop solar beside cultivated fields and mountains",
@@ -466,6 +500,8 @@ assignments["israel-agricultural-research-institutions-guide"] = null; // Instit
 Object.assign(photos, {
   "commons-agripv-announcements-by-stage": {
     "src": "./assets/photos/commons-agripv-announcements-by-stage.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_field_in_Israel.jpg",
     "credit": "Kinglir2026",
     "alt": {
@@ -480,6 +516,8 @@ Object.assign(photos, {
   },
   "commons-shade-crops-weather": {
     "src": "./assets/photos/commons-shade-crops-weather.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E8%91%89%E5%B8%82%E5%A4%A7%E6%9C%A8%E6%88%B8%E3%82%A2%E3%82%B0%E3%83%AA%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC1%E5%8F%B7%E6%A9%9F_%E7%B7%91%E8%82%A5_201806-min.jpg",
     "credit": "千葉エコ・エネルギー",
     "alt": {
@@ -494,6 +532,8 @@ Object.assign(photos, {
   },
   "commons-agripv-wheat-lettuce-field-trials": {
     "src": "./assets/photos/commons-agripv-wheat-lettuce-field-trials.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels,_wheat_sheaves_and_an_expanse_of_country_side_-_geograph.org.uk_-_8102467.jpg",
     "credit": "Roger A Smith",
     "alt": {
@@ -508,6 +548,8 @@ Object.assign(photos, {
   },
   "commons-antora-carbon-heat-storage": {
     "src": "./assets/photos/commons-antora-carbon-heat-storage.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thermal_Energy_Storage_Tank_for_Cooling_Application.png",
     "credit": "IncrentaWiki",
     "alt": {
@@ -522,6 +564,8 @@ Object.assign(photos, {
   },
   "commons-cmblu-long-duration-storage": {
     "src": "./assets/photos/commons-cmblu-long-duration-storage.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redflow_ZBM2_zinc-bromine_flow_batteries_in_a_performance_testing_lab.jpg",
     "credit": "Simonhackett",
     "alt": {
@@ -536,6 +580,8 @@ Object.assign(photos, {
   },
   "commons-electricity-authority-connection-rules-2026": {
     "src": "./assets/photos/commons-electricity-authority-connection-rules-2026.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Switchyard_of_electric_substation_750kV.png",
     "credit": "Novoklimov",
     "alt": {
@@ -550,6 +596,8 @@ Object.assign(photos, {
   },
   "commons-bahan-reservoir-two-working-systems": {
     "src": "./assets/photos/commons-bahan-reservoir-two-working-systems.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_floating_on_the_surface_of_Bedok_Reservoir.jpg",
     "credit": "Wzhkevin",
     "alt": {
@@ -564,6 +612,8 @@ Object.assign(photos, {
   },
   "commons-egypt-desert-solar-water-pilot": {
     "src": "./assets/photos/commons-egypt-desert-solar-water-pilot.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS059-E-114030_-_View_of_Egypt.jpg",
     "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
     "alt": {
@@ -577,6 +627,8 @@ Object.assign(photos, {
   },
   "commons-israel-july-solar-data-window": {
     "src": "./assets/photos/commons-israel-july-solar-data-window.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:APC.Ketura.jpg",
     "credit": "Arava Power Company",
     "alt": {
@@ -591,6 +643,8 @@ Object.assign(photos, {
   },
   "commons-reservoirs-government-roofs-birds": {
     "src": "./assets/photos/commons-reservoirs-government-roofs-birds.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chestnut_Hill_Reservoir_P1160214.jpg",
     "credit": "NewtonCourt",
     "alt": {
@@ -605,6 +659,8 @@ Object.assign(photos, {
   },
   "commons-israel-agripv-evidence-gap": {
     "src": "./assets/photos/commons-israel-agripv-evidence-gap.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomato_processing,_Mastronardi_Produce,_Coldwater,_MI_20180403-OSEC-LSC-1973_(41228339171).jpg",
     "credit": "U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist",
     "alt": {
@@ -618,6 +674,8 @@ Object.assign(photos, {
   },
   "commons-china-solar-technology-export-controls": {
     "src": "./assets/photos/commons-china-solar-technology-export-controls.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg",
     "credit": "Radiotrefoil",
     "alt": {
@@ -632,6 +690,8 @@ Object.assign(photos, {
   },
   "commons-ila-land-records-solar": {
     "src": "./assets/photos/commons-ila-land-records-solar.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jezreel_Valley_field.jpg",
     "credit": "Itai",
     "alt": {
@@ -645,6 +705,8 @@ Object.assign(photos, {
   },
   "commons-solar-landscape-public-say": {
     "src": "./assets/photos/commons-solar-landscape-public-say.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Next2Sun_Anlagenkonzept.jpg",
     "credit": "Jana309",
     "alt": {
@@ -659,6 +721,8 @@ Object.assign(photos, {
   },
   "commons-periphery-land-law-solar": {
     "src": "./assets/photos/commons-periphery-land-law-solar.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yeruham_Aerial_View.jpg",
     "credit": "Amos Meron",
     "alt": {
@@ -673,6 +737,8 @@ Object.assign(photos, {
   },
   "commons-government-solar-calculator-guide": {
     "src": "./assets/photos/commons-government-solar-calculator-guide.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_and_water_tanks_on_Tel_Aviv_rooftops_(10009).jpg",
     "credit": "Rhododendrites",
     "alt": {
@@ -687,6 +753,8 @@ Object.assign(photos, {
   },
   "commons-israel-rooftop-solar-government-help": {
     "src": "./assets/photos/commons-israel-rooftop-solar-government-help.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Residential_rooftop_photovoltaic_array_of_four_panels_in_Syria.jpg",
     "credit": "Hayan Alhasan",
     "alt": {
@@ -701,6 +769,8 @@ Object.assign(photos, {
   },
   "commons-one-roof-many-users-wheeling": {
     "src": "./assets/photos/commons-one-roof-many-users-wheeling.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZIPSA_ZIP_Vistalago_free_trade_zone,_Managua,_aerial_view.jpg",
     "credit": "AWARGENAL",
     "alt": {
@@ -715,6 +785,8 @@ Object.assign(photos, {
   },
   "commons-solar-rooftop-plan-explained-simply": {
     "src": "./assets/photos/commons-solar-rooftop-plan-explained-simply.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Installation_of_photovoltaic_modules_on_roof.jpg",
     "credit": "Stefan Thiesen",
     "alt": {
@@ -729,6 +801,8 @@ Object.assign(photos, {
   },
   "commons-solar-carports-netherlands-seattle": {
     "src": "./assets/photos/commons-solar-carports-netherlands-seattle.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PV_solar_parking.jpg",
     "credit": "Hanjin",
     "alt": {
@@ -743,6 +817,8 @@ Object.assign(photos, {
   },
   "commons-huji-printing-solar-windows": {
     "src": "./assets/photos/commons-huji-printing-solar-windows.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell.jpg",
     "credit": "Dennis Schroeder / National Renewable Energy Laboratory",
     "alt": {
@@ -756,6 +832,8 @@ Object.assign(photos, {
   },
   "commons-solar-targets-vs-connections-2026": {
     "src": "./assets/photos/commons-solar-targets-vs-connections-2026.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_Lines_Ashdot_-_panoramio.jpg",
     "credit": "Anatoli Axelrod",
     "alt": {
@@ -770,6 +848,8 @@ Object.assign(photos, {
   },
   "commons-israel-2030-renewable-electricity-target": {
     "src": "./assets/photos/commons-israel-2030-renewable-electricity-target.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electric_Turbines_And_The_Hermon.JPG",
     "credit": "גיא חיימוביץ at Hebrew Wikipedia",
     "alt": {
@@ -784,6 +864,8 @@ Object.assign(photos, {
   },
   "commons-storage-policy-tama1-amendment": {
     "src": "./assets/photos/commons-storage-policy-tama1-amendment.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_Sunlight_Battery_Energy_Storage_System_(52945816430).jpg",
     "credit": "blmcalifornia",
     "alt": {
@@ -797,6 +879,8 @@ Object.assign(photos, {
   },
   "commons-municipal-solar-framework-tenders": {
     "src": "./assets/photos/commons-municipal-solar-framework-tenders.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_panels_on_a_school_building.jpg",
     "credit": "Z22",
     "alt": {
@@ -811,6 +895,8 @@ Object.assign(photos, {
   },
   "commons-kibbutz-assembly-solar-land-deals": {
     "src": "./assets/photos/commons-kibbutz-assembly-solar-land-deals.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kibbutz_Ginosar_(FL46001889).jpg",
     "credit": "IPPA photographer",
     "alt": {
@@ -825,6 +911,8 @@ Object.assign(photos, {
   },
   "commons-tidal-energy-forecast-2031-context": {
     "src": "./assets/photos/commons-tidal-energy-forecast-2031-context.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-07-27_PLAT-I_in-stream_tidal_energy_platform_-_Westport,_NS_CAN.jpg",
     "credit": "Gordon Leggett",
     "alt": {
@@ -839,6 +927,8 @@ Object.assign(photos, {
   },
   "commons-israel-agricultural-research-institutions-guide": {
     "src": "./assets/photos/commons-israel-agricultural-research-institutions-guide.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Volcani_from_the_air.jpg",
     "credit": "Yigal Elad",
     "alt": {
@@ -931,6 +1021,8 @@ Object.assign(assignments, {
 Object.assign(photos, {
   "commons-germany-balcony-plug-in-solar": {
     "src": "./assets/photos/commons-germany-balcony-plug-in-solar.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balkone_mit_Solar_Balkonkraftwerk.jpg",
     "credit": "Rudy23",
     "alt": {
@@ -945,6 +1037,8 @@ Object.assign(photos, {
   },
   "commons-rehoboth-landfill-solar": {
     "src": "./assets/photos/commons-rehoboth-landfill-solar.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faria_000102_153913_493502_4578_(35502216424).jpg",
     "credit": "Lucas Faria / U.S. Department of Energy",
     "alt": {
@@ -959,6 +1053,8 @@ Object.assign(photos, {
   },
   "commons-wellesley-grid-batteries": {
     "src": "./assets/photos/commons-wellesley-grid-batteries.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grid_batteries_at_Wellesley_Municipal_Light_Plant_August_2026.jpg",
     "credit": "4300streetcar",
     "alt": {
@@ -973,6 +1069,8 @@ Object.assign(photos, {
   },
   "commons-elifaz-solar-field": {
     "src": "./assets/photos/commons-elifaz-solar-field.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elifaz-Solar-Field.jpg",
     "credit": "Dafna Levy",
     "alt": {
@@ -987,6 +1085,8 @@ Object.assign(photos, {
   },
   "commons-carrizo-plain-power-lines": {
     "src": "./assets/photos/commons-carrizo-plain-power-lines.jpg",
+
+    "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_Poles_for_Solar_on_the_Carrizo_Plain_(8159042410).jpg",
     "credit": "Sarah Swenty / USFWS Pacific Southwest Region",
     "alt": {
