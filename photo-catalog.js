@@ -926,3 +926,84 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "dudaim-landfill-solar-storage-tender": null
 });
+
+// Round 25 stories, 14 Dec 2026: Commons photos checked against saved file pages
+Object.assign(photos, {
+  "commons-germany-balcony-plug-in-solar": {
+    "src": "./assets/photos/commons-germany-balcony-plug-in-solar.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balkone_mit_Solar_Balkonkraftwerk.jpg",
+    "credit": "Rudy23",
+    "alt": {
+      "en": "Plug-in solar modules on two balconies of a German apartment building",
+      "he": "לוחות סולאריים לחיבור בשקע על שתי מרפסות בבניין מגורים בגרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checkedAt": "2026-12-14",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons (File:Balkone mit Solar Balkonkraftwerk.jpg); licence and author read from the Commons file page saved on 2026-12-14. Resized for the web, not otherwise changed."
+  },
+  "commons-rehoboth-landfill-solar": {
+    "src": "./assets/photos/commons-rehoboth-landfill-solar.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faria_000102_153913_493502_4578_(35502216424).jpg",
+    "credit": "Lucas Faria / U.S. Department of Energy",
+    "alt": {
+      "en": "Solar panels on a capped former landfill in Rehoboth, Massachusetts",
+      "he": "לוחות סולאריים על מטמנה סגורה לשעבר ברהובות, מסצ'וסטס"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain (US government work)",
+    "licenseUrl": "https://www.usa.gov/government-copyright",
+    "checkedAt": "2026-12-14",
+    "rights": "Public domain (US government work) on Wikimedia Commons (File:Faria 000102 153913 493502 4578 (35502216424).jpg); licence and author read from the Commons file page saved on 2026-12-14. Resized for the web, not otherwise changed."
+  },
+  "commons-wellesley-grid-batteries": {
+    "src": "./assets/photos/commons-wellesley-grid-batteries.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grid_batteries_at_Wellesley_Municipal_Light_Plant_August_2026.jpg",
+    "credit": "4300streetcar",
+    "alt": {
+      "en": "Battery containers at the Wellesley municipal utility in Massachusetts at night",
+      "he": "מכולות סוללות באתר חברת החשמל העירונית בוולסלי, מסצ'וסטס, בלילה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "checkedAt": "2026-12-14",
+    "rights": "CC BY 4.0 on Wikimedia Commons (File:Grid batteries at Wellesley Municipal Light Plant August 2026.jpg); licence and author read from the Commons file page saved on 2026-12-14. Resized for the web, not otherwise changed."
+  },
+  "commons-elifaz-solar-field": {
+    "src": "./assets/photos/commons-elifaz-solar-field.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elifaz-Solar-Field.jpg",
+    "credit": "Dafna Levy",
+    "alt": {
+      "en": "Rows of solar panels in the field at Kibbutz Elifaz in the Arava",
+      "he": "שורות לוחות סולאריים בשדה הסולארי של קיבוץ אליפז בערבה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checkedAt": "2026-12-14",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons (File:Elifaz-Solar-Field.jpg); licence and author read from the Commons file page saved on 2026-12-14. Resized for the web, not otherwise changed."
+  },
+  "commons-carrizo-plain-power-lines": {
+    "src": "./assets/photos/commons-carrizo-plain-power-lines.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_Poles_for_Solar_on_the_Carrizo_Plain_(8159042410).jpg",
+    "credit": "Sarah Swenty / USFWS Pacific Southwest Region",
+    "alt": {
+      "en": "A transmission tower and substation near the Topaz solar farm in California's Carrizo Plain",
+      "he": "עמוד מתח עליון ותחנת משנה ליד החווה הסולארית טופז במישור קריזו בקליפורניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "checkedAt": "2026-12-14",
+    "rights": "CC BY 2.0 on Wikimedia Commons (File:Power Poles for Solar on the Carrizo Plain (8159042410).jpg); licence and author read from the Commons file page saved on 2026-12-14. Resized for the web, not otherwise changed."
+  }
+});
+Object.assign(assignments, {
+  "germany-plug-in-solar-israel-route": "commons-germany-balcony-plug-in-solar",
+  "landfill-solar-share-of-site-us": "commons-rehoboth-landfill-solar",
+  "us-battery-uses-primary-vs-any-2025": "commons-wellesley-grid-batteries",
+  "israel-solar-relative-to-population-2025": "commons-elifaz-solar-field",
+  "us-grid-queue-agreement-not-plant": "commons-carrizo-plain-power-lines"
+});
