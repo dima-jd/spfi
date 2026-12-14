@@ -363,6 +363,13 @@
       "opinion"
     ]
   },
+  "israel-solar-month-by-month-2020-2026": {
+    "section": null,
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "israel-solar-relative-to-population-2025": {
     "section": "solar-in-numbers",
     "scope": "israel",

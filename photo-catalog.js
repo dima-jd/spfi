@@ -1015,3 +1015,8 @@ Object.assign(assignments, {
   "tomato-tunnel-organic-pv-two-summers": null,
   "negev-solar-farm-crops-between-rows": null
 });
+
+// Long-run solar data story, 14 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "israel-solar-month-by-month-2020-2026": null
+});
