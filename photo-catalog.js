@@ -921,3 +921,8 @@ Object.assign(assignments, {
   "california-solar-curtailment-april-2026": null,
   "us-grid-queue-agreement-not-plant": null
 });
+
+// Dudaim tender brief, 14 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "dudaim-landfill-solar-storage-tender": null
+});
