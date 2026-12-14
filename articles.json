@@ -4143,7 +4143,40 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/israel-solar-monthly-2020-2026-en.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Column chart of 82 months of new solar capacity in megawatts from the Electricity Authority register, October 2026 edition. Yearly totals: 2020 513, 2021 932, 2022 1,037, 2023 871, 2024 967, 2025 1,287, and January to October 2026 681. The largest month is January 2025 at 225 MW, which includes one 149 MW entry. Recent months look low partly because facilities are added to the register later."
+        },
+        "caption": {
+          "en": "New solar capacity in Israel by month it began commercial operation, January 2020 to October 2026."
+        },
+        "credit": "SPFI chart; data: Electricity Authority",
+        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-solar-monthly-2020-2026-he.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "תרשים עמודות של 82 חודשים של הספק סולארי חדש במגה־ואט מתוך רשימת רשות החשמל, מהדורת אוקטובר 2026. סיכומים שנתיים: 2020 513, 2021 932, 2022 1,037, 2023 871, 2024 967, 2025 1,287, וינואר עד אוקטובר 2026 681. החודש הגדול ביותר הוא ינואר 2025 עם 225 מגה־ואט, כולל רשומה אחת של 149 מגה־ואט. החודשים האחרונים נראים נמוכים בין היתר כי מתקנים נוספים לרשימה מאוחר יותר."
+        },
+        "caption": {
+          "he": "הספק סולארי חדש בישראל לפי חודש תחילת ההפעלה המסחרית, ינואר 2020 עד אוקטובר 2026."
+        },
+        "credit": "SPFI chart; data: Electricity Authority",
+        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   },
   {
     "id": "israel-solar-relative-to-population-2025",
@@ -6889,6 +6922,39 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/charts/israel-winter-sunlight-haifa-bet-dagan-en.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Grouped column chart in kWh per square metre per day, on the 807 days from December 2016 to February 2026 with complete readings at all four stations. Haifa, Bet Dagan, Besor Farm and Yotvata: December 2.4, 2.7, 3.0 and 3.4; January 2.7, 3.0, 3.3 and 3.6; February 3.6, 3.9, 4.1 and 4.6. July, station means for 2014 to 2017 from the IMS Radiation Atlas: Haifa 7.9, Bet Dagan 7.8."
+        },
+        "caption": {
+          "en": "Average daily solar radiation on flat ground in winter at four IMS stations, with July for Haifa and Bet Dagan."
+        },
+        "credit": "SPFI chart; data: Israel Meteorological Service",
+        "sourceUrl": "https://ims.gov.il/en/data_gov",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/charts/israel-winter-sunlight-haifa-bet-dagan-he.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "he": "תרשים עמודות מקובצות בקילוואט־שעה למטר רבוע ליום, ב־807 הימים מדצמבר 2016 עד פברואר 2026 שבהם יש נתונים מלאים בכל ארבע התחנות. חיפה, בית דגן, חוות הבשור ויטבתה: דצמבר 2.4, 2.7, 3.0 ו־3.4; ינואר 2.7, 3.0, 3.3 ו־3.6; פברואר 3.6, 3.9, 4.1 ו־4.6. יולי, ממוצעי התחנות ל־2014 עד 2017 מאטלס הקרינה של השירות המטאורולוגי: חיפה 7.9, בית דגן 7.8."
+        },
+        "caption": {
+          "he": "ממוצע הקרינה הסולארית היומית על משטח אופקי בחורף בארבע תחנות של השירות המטאורולוגי, ולצדו יולי בחיפה ובבית דגן."
+        },
+        "credit": "SPFI chart; data: Israel Meteorological Service",
+        "sourceUrl": "https://ims.gov.il/en/data_gov",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        }
+      }
+    ]
   }
 ]
