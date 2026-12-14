@@ -988,6 +988,51 @@
     "images": []
   },
   {
+    "id": "bar-ilan-wheat-light-across-solar-rows",
+    "topic": "agripv",
+    "title": {
+      "en": "At Bar-Ilan, wheat yield changed from row to row under trackers",
+      "he": "בבר־אילן, יבול החיטה השתנה משורה לשורה מתחת לעוקבים"
+    },
+    "excerpt": {
+      "en": "Across 19 rows of wheat between solar trackers, grain yield ran from 2.96 to 6.04 tonnes per hectare, following the light. The comparison is with a typical yield, not a field grown alongside.",
+      "he": "לאורך 19 שורות חיטה בין עוקבים סולאריים, יבול הגרעינים נע בין 2.96 ל־6.04 טון להקטאר, בעקבות האור. ההשוואה היא ליבול טיפוסי, לא לשדה שגדל לצדן."
+    },
+    "body": {
+      "en": [
+        "A few metres inside a solar field can separate very different growing conditions. At Bar-Ilan University's agrivoltaic research farm in Ramat Gan, researchers grew wheat in 19 rows of containers across the 8-metre corridor between two single-axis tracking arrays, mounted 1.7 metres above the ground. Row 1 sat under the eastern array and row 19 under the western one.",
+        "The paper, by Yariv Ben Naim and Yigal Cohen in Agronomy, published in August 2026, covers the 2025–26 season. The variety was Negev, sown on 13 November 2025 and measured at maturity 158 days later. Sensors in every row measured cumulative photosynthetically active radiation (PAR), the light plants use.",
+        "Light varied sharply. By flowering, row 1 had received 347 moles of PAR per square metre and row 16 had received 1,917. Only 33% of plants flowered in row 1, against 100% in rows 13 to 18. Estimated grain yield ran from 2.96 tonnes per hectare in row 1 to 6.04 in row 15. Across the rows, yield tracked light closely, with a correlation of 0.862. Leaves in the shaded edge rows were greener and richer in nitrogen; the authors read that as the plants adjusting to low light, not as a sign of more grain.",
+        "The comparison needs care. The paper puts row 1 at 46.2% below and row 15 at 9.8% above 5.5 tonnes per hectare, which it describes as a typical commercial yield for irrigated winter wheat in central Israel. That figure came from outside the trial. No open-field wheat was grown beside the rows as a control. The yields are estimates scaled up from 10 spikes per container per row, using the planting density, and the plants grew in containers with drip irrigation and fertiliser.",
+        "Doral Energy funded the study. The paper says the funder had no role in its design, analysis or publication.",
+        "The practical point is the spread inside one corridor. Average yield for the whole field depends on how much of it sits under the panel edges, which this trial does not report.",
+        "What SPFI does not know yet: how wheat sown in the ground and harvested by machine would do in the same layout, how it compares with a control field in the same season, and whether a second season gives the same pattern."
+      ],
+      "he": [
+        "כמה מטרים בתוך שדה סולארי יכולים להפריד בין תנאי גידול שונים מאוד. בחוות המחקר האגרו־וולטאית של אוניברסיטת בר־אילן ברמת גן, חוקרים גידלו חיטה ב־19 שורות של מכלים לרוחב המעבר של 8 מטרים בין שני מערכים של עוקבים חד־ציריים, בגובה 1.7 מטר מהקרקע. שורה 1 עמדה מתחת למערך המזרחי ושורה 19 מתחת למערך המערבי.",
+        "המאמר, של יריב בן נעים ויגאל כהן בכתב העת Agronomy, שפורסם באוגוסט 2026, עוסק בעונת 2025–26. הזן היה נגב, שנזרע ב־13 בנובמבר 2025 ונמדד בבשלות כעבור 158 יום. חיישנים בכל שורה מדדו את הקרינה הפעילה לפוטוסינתזה (PAR) המצטברת, האור שהצמח מנצל.",
+        "האור השתנה בחדות. עד הפריחה קיבלה שורה 1 347 מול PAR למ״ר ושורה 16 קיבלה 1,917. רק 33% מהצמחים פרחו בשורה 1, לעומת 100% בשורות 13 עד 18. יבול הגרעינים המוערך נע בין 2.96 טון להקטאר בשורה 1 ל־6.04 בשורה 15. לאורך השורות היבול עקב מקרוב אחרי האור, עם מתאם של 0.862. העלים בשורות השוליים המוצלות היו ירוקים ועשירים יותר בחנקן; החוקרים מפרשים זאת כהסתגלות של הצמח לאור נמוך, לא כסימן ליותר גרעינים.",
+        "ההשוואה דורשת זהירות. המאמר מציב את שורה 1 46.2% מתחת ואת שורה 15 9.8% מעל 5.5 טון להקטאר, שהוא מתאר כיבול מסחרי טיפוסי של חיטת חורף מושקית במרכז הארץ. הנתון הזה הגיע מחוץ לניסוי. לא גודלה חיטה בשדה פתוח לצד השורות כביקורת. היבולים הם הערכה שהוכפלה מ־10 שיבולים לכל מכל בכל שורה, לפי צפיפות הזריעה, והצמחים גדלו במכלים עם השקיה בטפטוף ודישון.",
+        "דורל אנרגיה מימנה את המחקר. לפי המאמר, למממן לא היה תפקיד בתכנון, בניתוח או בפרסום.",
+        "הנקודה המעשית היא הפיזור בתוך מעבר אחד. היבול הממוצע של שדה שלם תלוי בכמה ממנו נמצא מתחת לשולי הפאנלים, והניסוי לא מדווח על כך.",
+        "מה SPFI עוד לא יודעת: איך תצליח חיטה שנזרעת באדמה ונקצרת במכונה באותו מערך, איך היא משתווה לשדה ביקורת באותה עונה, ואם עונה שנייה תיתן אותו דפוס."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "הסבר מחקר"
+    },
+    "date": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://doi.org/10.3390/agronomy16161530",
+        "name": "Ben Naim and Cohen — Cumulative PAR predicts wheat productivity beneath a tracking agrivoltaic system, Agronomy 16(16) 1530, CC BY 4.0: sections 2.1–2.3, 3.1–3.4, Funding"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "bavaria-grid-serving-battery-wutzldorf",
     "topic": "storage",
     "title": {
@@ -4643,6 +4688,51 @@
     "images": []
   },
   {
+    "id": "negev-solar-farm-crops-between-rows",
+    "topic": "agripv",
+    "title": {
+      "en": "Crops under a Negev solar farm cooled the panels; the deepest shade cost the crop",
+      "he": "גידולים מתחת לחווה סולארית בנגב קיררו את הפאנלים; הצל העמוק פגע ביבול"
+    },
+    "excerpt": {
+      "en": "Planting under an existing solar farm raised summer output by about 1%. Lemon geranium in full sun gave 51 tonnes of biomass per hectare; under the lowest panels, 23.",
+      "he": "שתילה מתחת לחווה סולארית קיימת העלתה את התפוקה בקיץ בכ־1%. גרניום לימוני בשמש מלאה נתן 51 טון ביומסה להקטאר; מתחת לפאנלים הנמוכים ביותר, 23."
+    },
+    "body": {
+      "en": [
+        "Most agrivoltaic projects build a new structure over a field. A team led by Julian Leaf tried the other way round: they planted under a commercial solar farm that was already running in the Negev.",
+        "They used three plots of 45 by 50 metres, about 0.22 hectares each, among fixed, south-facing single-sided panels tilted at about 30 degrees. One plot kept the farm's usual bare ground. One was planted with lemon geranium, a crop grown for its oil. The third got a low groundcover. All plants were drip-irrigated, and the team monitored crops, panels and weather through summer and autumn 2020 and winter 2021.",
+        "The panels did slightly better over plants. The paper reports electricity about 1% higher in the planted plots over the summer test period than in the bare plot: 0.7% at the lowest row of panels and 1.2% at the upper row. At midday the panels ran up to 3.5°C cooler. The authors suggest that plants reflect less sunlight and give off less heat toward the back of the panels than bare soil does. That explanation fits single-sided panels; panels that generate from both faces would respond differently to what the ground reflects.",
+        "The crop told a different story. Geranium in the sunny strip between rows gave biomass equal to 51 tonnes per hectare. In partial shade under the upper panels it gave 38, and in deep shade under the lowest panels, 23. Those are rates from small trial zones, not harvests from a commercial field. Shaded geranium needed 30% less water while it was establishing, and 11.3% less once mature.",
+        "The farm's own design set the limits. The lowest panel edge is 0.7 metres from the ground, which narrows the crops that fit, and the authors note that harvesting machinery is hard to use between existing rows. They suggest putting crops in the brightest, most reachable strips and low groundcover under the lowest panels.",
+        "A 1% gain in electricity is small, and it came from one summer at one farm. The paper does not price the crop, the water or the extra work.",
+        "What SPFI does not know yet: whether the gain held over a full year, what the geranium earned against the cost of planting and irrigating, and whether any Israeli solar farm has since planted crops this way."
+      ],
+      "he": [
+        "רוב הפרויקטים האגרו־וולטאיים בונים מבנה חדש מעל שדה. צוות בהובלת ג׳וליאן ליף ניסה את הכיוון ההפוך: החוקרים שתלו מתחת לחווה סולארית מסחרית שכבר פעלה בנגב.",
+        "הם השתמשו בשלוש חלקות של 45 על 50 מטר, כ־2.2 דונם כל אחת, בין פאנלים חד־פניים קבועים הפונים דרומה בזווית של כ־30 מעלות. חלקה אחת נשארה עם הקרקע החשופה הרגילה של החווה. באחת נשתל גרניום לימוני, גידול לשמן. השלישית קיבלה כיסוי צמחי נמוך. כל הצמחים הושקו בטפטוף, והצוות ניטר את הגידולים, הפאנלים ומזג האוויר בקיץ ובסתיו 2020 ובחורף 2021.",
+        "הפאנלים עבדו מעט טוב יותר מעל צמחים. המאמר מדווח על חשמל גבוה בכ־1% בחלקות השתולות לעומת החלקה החשופה בתקופת הבדיקה בקיץ: 0.7% בשורת הפאנלים הנמוכה ו־1.2% בשורה העליונה. בצהריים הפאנלים היו קרים בעד 3.5 מעלות. החוקרים מציעים שצמחים מחזירים פחות אור שמש ופולטים פחות חום לגב הפאנלים מאשר קרקע חשופה. ההסבר הזה מתאים לפאנלים חד־פניים; פאנלים שמייצרים משני הצדדים יגיבו אחרת למה שהקרקע מחזירה.",
+        "הגידול סיפר סיפור אחר. גרניום ברצועה השמשית בין השורות נתן ביומסה ששווה ל־51 טון להקטאר. בצל חלקי מתחת לפאנלים העליונים הוא נתן 38, ובצל עמוק מתחת לפאנלים הנמוכים ביותר, 23. אלה קצבים מאזורי ניסוי קטנים, לא יבול משדה מסחרי. גרניום מוצל צרך 30% פחות מים בזמן הקליטה, ו־11.3% פחות כשהתבגר.",
+        "התכנון של החווה עצמה קבע את הגבולות. השפה התחתונה של הפאנל הנמוך היא 0.7 מטר מהקרקע, וזה מצמצם את הגידולים שמתאימים, והחוקרים מציינים שקשה להפעיל מכונות קציר בין שורות קיימות. הם מציעים לשים גידולים ברצועות המוארות והנגישות ביותר, וכיסוי צמחי נמוך מתחת לפאנלים הנמוכים.",
+        "תוספת של 1% בחשמל היא קטנה, והיא הגיעה מקיץ אחד בחווה אחת. המאמר לא מתמחר את הגידול, את המים או את העבודה הנוספת.",
+        "מה SPFI עוד לא יודעת: אם התוספת החזיקה לאורך שנה שלמה, כמה הכניס הגרניום מול עלות השתילה וההשקיה, ואם חווה סולארית ישראלית כלשהי שתלה מאז גידולים בדרך הזאת."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "הסבר מחקר"
+    },
+    "date": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.moprn.org/sites/default/files/research/file/ImprovingElectricalEfficiencyinPVFarmwithAg_Geoteva_AGRIVOLTAICS2021.pdf",
+        "name": "Leaf, Kaye, Ben-Altabet, Penny, Meninger and Erell — Improvement of electrical efficiency in a PV solar farm utilizing agriculture (AgriVoltaics 2021 paper, hosted by Ramat Negev R&D): abstract, methods, results, discussion"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "one-roof-many-users-wheeling",
     "topic": "industry",
     "title": {
@@ -6423,6 +6513,55 @@
     "images": []
   },
   {
+    "id": "tomato-tunnel-organic-pv-two-summers",
+    "topic": "agripv",
+    "title": {
+      "en": "A solar film on a tomato tunnel: the result depended on what it was compared with",
+      "he": "סרט סולארי על מנהרת עגבניות: התוצאה תלויה במה שמשווים אליו"
+    },
+    "excerpt": {
+      "en": "Against bare plastic, tomatoes under organic solar film yielded more in 2018. Against a shade screen in 2019, the yield was about the same.",
+      "he": "מול פלסטיק חשוף, עגבניות מתחת לסרט סולארי אורגני הניבו יותר ב־2018. מול רשת הצללה ב־2019, היבול היה בערך זהה."
+    },
+    "body": {
+      "en": [
+        "In an Israeli summer, a tomato grower already decides how much sun to let in. Researchers from the Volcani Center's Institute of Agricultural Engineering and Ben-Gurion University tested whether a solar film on the roof could do some of that job.",
+        "They covered about 37% of one tunnel's roof with semi-transparent organic photovoltaic (OPV) strips, each 1 metre wide. The paper, by Maayan Friman-Peretz and colleagues in Biosystems Engineering in 2020, puts the resulting shade at about 23%. The researchers' own summary says the film lets through about 20% of the light plants use.",
+        "The comparison tunnel changed between the two summers. In 2018, from June to September, it had only its polyethylene cover. In 2019, from May to August, it also had a black screen rated at 25% shade.",
+        "Against bare plastic in 2018, the OPV tunnel did better. The paper reports higher cumulative yield and leaf area under the film, and the average fruit weighed 101 grams, against 81 in the comparison tunnel. Against the shade screen in 2019, cumulative yield was almost the same, and the average fruit weighed 119 grams against 123. The authors' conclusion is that shade helped tomatoes in a hot summer. The film did about as well as a conventional screen; it did not beat one.",
+        "The film did generate power, but not much per square metre. Its conversion efficiency moved from under 0.5% to about 2% over the day. The researchers estimate that around 2% at this coverage could cover nearly all of a greenhouse's electricity use in an Israeli summer. That is an estimate. The trial did not run the tunnels on their own power.",
+        "Each treatment had one tunnel, and the two summers used different comparisons, so the 2018 and 2019 results are not a trend. For a grower who already uses a shade screen, the 2019 summer is the relevant test.",
+        "What SPFI does not know yet: how the film held up over several seasons, what it cost against a shade screen, how much electricity it delivered over a full year, and whether the result holds with repeated tunnels per treatment."
+      ],
+      "he": [
+        "בקיץ הישראלי, מגדל עגבניות כבר מחליט כמה שמש להכניס. חוקרים מהמכון להנדסה חקלאית במרכז וולקני ומאוניברסיטת בן־גוריון בדקו אם סרט סולארי על הגג יכול לעשות חלק מהעבודה הזאת.",
+        "הם כיסו כ־37% מגג מנהרה אחת ברצועות פוטו־וולטאיות אורגניות (OPV) חצי שקופות, ברוחב מטר כל אחת. המאמר, של מעיין פרימן־פרץ ועמיתיה בכתב העת Biosystems Engineering ב־2020, מעריך את ההצללה שנוצרה בכ־23%. לפי הסיכום של החוקרים עצמם, הסרט מעביר כ־20% מהאור שהצמח מנצל.",
+        "מנהרת ההשוואה השתנתה בין שני הקיצים. ב־2018, מיוני עד ספטמבר, היה לה רק כיסוי הפוליאתילן. ב־2019, ממאי עד אוגוסט, נוספה לה גם רשת שחורה בדירוג הצללה של 25%.",
+        "מול פלסטיק חשוף ב־2018, מנהרת ה־OPV הצליחה יותר. המאמר מדווח על יבול מצטבר ושטח עלים גבוהים יותר מתחת לסרט, ומשקל הפרי הממוצע היה 101 גרם, לעומת 81 במנהרת ההשוואה. מול רשת ההצללה ב־2019, היבול המצטבר היה כמעט זהה, ומשקל הפרי הממוצע היה 119 גרם לעומת 123. המסקנה של החוקרים היא שהצל עזר לעגבניות בקיץ חם. הסרט הצליח בערך כמו רשת רגילה; הוא לא עלה עליה.",
+        "הסרט אכן ייצר חשמל, אבל לא הרבה למ״ר. נצילות ההמרה שלו נעה בין פחות מ־0.5% לכ־2% במהלך היום. החוקרים מעריכים שכ־2% בכיסוי כזה יכולים לספק כמעט את כל צריכת החשמל של חממה בקיץ הישראלי. זו הערכה. הניסוי לא הפעיל את המנהרות על החשמל שלהן.",
+        "לכל טיפול הייתה מנהרה אחת, ובשני הקיצים נעשו השוואות שונות, ולכן התוצאות של 2018 ו־2019 אינן מגמה. למגדל שכבר משתמש ברשת הצללה, קיץ 2019 הוא המבחן הרלוונטי.",
+        "מה SPFI עוד לא יודעת: איך הסרט החזיק לאורך כמה עונות, כמה הוא עלה לעומת רשת הצללה, כמה חשמל הוא סיפק לאורך שנה שלמה, ואם התוצאה מחזיקה עם כמה מנהרות לכל טיפול."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "הסבר מחקר"
+    },
+    "date": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.biosystemseng.2020.06.007",
+        "name": "Friman-Peretz et al. — Microclimate and crop performance in a tunnel greenhouse shaded by organic photovoltaic modules, Biosystems Engineering 197 (2020) 12–31: abstract"
+      },
+      {
+        "url": "https://israelagri.com/?p=5502",
+        "name": "Teitel, Friman-Peretz and Ozer — Agrivoltaics in protected cultivation, Israel Agriculture (2022): coverage, seasons, fruit mass, efficiency"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "us-battery-uses-primary-vs-any-2025",
     "topic": "storage",
     "title": {
@@ -6656,6 +6795,55 @@
         }
       }
     ],
+    "images": []
+  },
+  {
+    "id": "winter-sunlight-haifa-bet-dagan",
+    "topic": "research",
+    "title": {
+      "en": "A winter day in Haifa brings about a third of July's sunlight",
+      "he": "יום חורף בחיפה מביא כשליש מאור השמש של יולי"
+    },
+    "excerpt": {
+      "en": "Ten winters of Israel Meteorological Service readings put Haifa at 2.87 kWh per square metre a day and Bet Dagan at 3.17. The IMS radiation atlas puts July at almost 8.",
+      "he": "עשרה חורפים של מדידות השירות המטאורולוגי מעמידים את חיפה על 2.87 קוט״ש למ״ר ביום ואת בית דגן על 3.17. אטלס הקרינה של השירות מעמיד את יולי על כמעט 8."
+    },
+    "body": {
+      "en": [
+        "A solar panel in Israel earns most of its year between April and September. How much winter takes away is a question that can be measured. The Israel Meteorological Service (IMS) runs radiation stations, and its hourly readings of sunlight on a flat surface are public. SPFI added up those readings for every December, January and February day from January 2016 to February 2026, at Haifa Technion and at Bet Dagan.",
+        "The result is a daily figure in kilowatt-hours per square metre. Counting only the 948 days with a complete record at both stations, Haifa averaged 2.87 and Bet Dagan 3.17. Bet Dagan, on the coastal plain, got about 10% more, and it was the sunnier station on 698 of those days. December is the low point: 2.42 in Haifa and 2.72 in Bet Dagan. By February the figures rise to 3.56 and 3.88.",
+        "Summer gives the scale. The IMS radiation atlas, published in 2020, lists station averages for 2014 to 2017. For January it gives 2.55 at Haifa and 2.86 at Bet Dagan, close to SPFI's own figures for January 2016 and 2017, which are 2.49 and 2.86. For July it gives 7.90 and 7.81. So a January day brings about a third of the sunlight of a July day.",
+        "Winters also differ from each other. Across the ten full winters in the record, Haifa's average ran from 2.58 kWh in the winter that ended in 2020 to 3.18 a year later. Ten winters are too few to show a trend, and SPFI does not claim one.",
+        "The south gets more. The Sede Boqer University station has no readings in this archive after July 2016, but two other IMS stations do. At Besor Farm, in the western Negev, the average was 3.45 on the 819 winter days from December 2016 to February 2026 with complete records at Besor, Haifa and Bet Dagan, against 2.87 in Haifa and 3.17 in Bet Dagan on the same days. Yotvata, in the southern Arava, averaged 3.84 on 876 such days. The atlas gives Yotvata 3.27 for January in 2014 to 2017; SPFI's figures for January 2016 and 2017 are 3.33 and 3.31.",
+        "These are readings on a flat surface, not electricity. Panels tilted toward the south catch more of the low winter sun, and dust, heat and the inverter change the output too.",
+        "What SPFI does not know yet: how much a typical rooftop system in Haifa or Bet Dagan produces each winter month, what recent winters looked like in the Negev Highlands around Sede Boqer, and how December 2026 compares. The archive SPFI checked had no December 2026 readings yet."
+      ],
+      "he": [
+        "פאנל סולארי בישראל מרוויח את רוב השנה שלו בין אפריל לספטמבר. כמה החורף לוקח זו שאלה שאפשר למדוד. השירות המטאורולוגי מפעיל תחנות קרינה, והמדידות השעתיות שלו של אור השמש על משטח אופקי פתוחות לציבור. SPFI סכמה את המדידות לכל יום בדצמבר, ינואר ופברואר מינואר 2016 עד פברואר 2026, בתחנות חיפה טכניון ובית דגן.",
+        "התוצאה היא נתון יומי בקילוואט־שעה למטר רבוע. בספירה של 948 הימים בלבד שבהם יש רישום מלא בשתי התחנות, חיפה עמדה בממוצע על 2.87 ובית דגן על 3.17. בית דגן, במישור החוף, קיבלה כ־10% יותר, והייתה התחנה המוארת יותר ב־698 מהימים האלה. דצמבר הוא השפל: 2.42 בחיפה ו־2.72 בבית דגן. עד פברואר הנתונים עולים ל־3.56 ול־3.88.",
+        "הקיץ נותן את קנה המידה. אטלס הקרינה של השירות המטאורולוגי, שפורסם ב־2020, מפרט ממוצעי תחנות לשנים 2014 עד 2017. לינואר הוא מציין 2.55 בחיפה ו־2.86 בבית דגן, קרוב לחישוב של SPFI עצמה לינואר 2016 ו־2017, 2.49 ו־2.86. ליולי הוא מציין 7.90 ו־7.81. כלומר, יום בינואר מביא כשליש מאור השמש של יום ביולי.",
+        "גם החורפים שונים זה מזה. בעשרת החורפים המלאים שברישום, הממוצע בחיפה נע בין 2.58 קוט״ש בחורף שהסתיים ב־2020 ל־3.18 שנה אחר כך. עשרה חורפים הם מעט מדי כדי להראות מגמה, ו־SPFI לא טוענת לאחת.",
+        "הדרום מקבל יותר. בתחנת אוניברסיטת שדה בוקר אין בארכיון הזה מדידות אחרי יולי 2016, אבל בשתי תחנות אחרות של השירות המטאורולוגי יש. בחוות הבשור, בנגב המערבי, הממוצע היה 3.45 ב־819 ימי החורף מדצמבר 2016 עד פברואר 2026 שבהם יש רישום מלא בבשור, בחיפה ובבית דגן, לעומת 2.87 בחיפה ו־3.17 בבית דגן באותם ימים. יטבתה, בערבה הדרומית, עמדה בממוצע על 3.84 ב־876 ימים כאלה. האטלס נותן ליטבתה 3.27 לינואר בשנים 2014 עד 2017; החישוב של SPFI לינואר 2016 ו־2017 הוא 3.33 ו־3.31.",
+        "אלה מדידות על משטח אופקי, לא חשמל. פאנלים המוטים לדרום קולטים יותר מהשמש הנמוכה של החורף, וגם אבק, חום והממיר משנים את התפוקה.",
+        "מה SPFI עוד לא יודעת: כמה מייצרת מערכת גג טיפוסית בחיפה או בבית דגן בכל חודש חורף, איך נראו החורפים האחרונים ברמת הנגב סביב שדה בוקר, ואיך דצמבר 2026 משתווה. בארכיון ש־SPFI בדקה עוד לא היו מדידות לדצמבר 2026."
+      ]
+    },
+    "type": {
+      "en": "Data story",
+      "he": "סיפור נתונים"
+    },
+    "date": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+        "name": "Israel Meteorological Service — Radiation Atlas for Israel (July 2020), Table 1, station averages 2014–2017"
+      },
+      {
+        "url": "https://ims.gov.il/en/data_gov",
+        "name": "Israel Meteorological Service — open data; hourly global radiation, Haifa Technion, Bet Dagan, Besor Farm and Yotvata, Dec–Feb 2016–2026 (SPFI calculation: hours ending 04–17 UTC, complete days only)"
+      }
+    ],
+    "glossary": [],
     "images": []
   }
 ]

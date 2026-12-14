@@ -90,6 +90,13 @@
       "secondary"
     ]
   },
+  "bar-ilan-wheat-light-across-solar-rows": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "bavaria-grid-serving-battery-wutzldorf": {
     "section": null,
     "scope": "international",
@@ -412,6 +419,13 @@
       "secondary"
     ]
   },
+  "negev-solar-farm-crops-between-rows": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "one-roof-many-users-wheeling": {
     "section": null,
     "scope": "international",
@@ -566,6 +580,13 @@
       "press"
     ]
   },
+  "tomato-tunnel-organic-pv-two-summers": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "us-battery-uses-primary-vs-any-2025": {
     "section": null,
     "scope": "international",
@@ -585,6 +606,13 @@
     "scope": "international",
     "groups": [
       "trending"
+    ]
+  },
+  "winter-sunlight-haifa-bet-dagan": {
+    "section": null,
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   }
 }
