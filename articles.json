@@ -4205,6 +4205,165 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "New solar capacity in megawatts (MW), by month it began commercial operation. Electricity Authority register, October 2026 edition.",
+            "he": "הספק סולארי חדש במגה־ואט, לפי חודש תחילת ההפעלה המסחרית. מרשם רשות החשמל, מהדורת אוקטובר 2026."
+          },
+          "headers": {
+            "en": [
+              "Year",
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec",
+              "Year total"
+            ],
+            "he": [
+              "שנה",
+              "ינואר",
+              "פברואר",
+              "מרץ",
+              "אפריל",
+              "מאי",
+              "יוני",
+              "יולי",
+              "אוגוסט",
+              "ספטמבר",
+              "אוקטובר",
+              "נובמבר",
+              "דצמבר",
+              "סך השנה"
+            ]
+          },
+          "rows": [
+            [
+              "2020",
+              40,
+              33,
+              57,
+              46,
+              40,
+              52,
+              37,
+              33,
+              29,
+              30,
+              37,
+              78,
+              513
+            ],
+            [
+              "2021",
+              25,
+              35,
+              117,
+              52,
+              45,
+              53,
+              77,
+              62,
+              90,
+              95,
+              144,
+              137,
+              932
+            ],
+            [
+              "2022",
+              59,
+              72,
+              93,
+              61,
+              120,
+              63,
+              78,
+              100,
+              98,
+              77,
+              120,
+              95,
+              1037
+            ],
+            [
+              "2023",
+              55,
+              81,
+              41,
+              30,
+              46,
+              65,
+              100,
+              80,
+              156,
+              34,
+              84,
+              99,
+              871
+            ],
+            [
+              "2024",
+              74,
+              50,
+              64,
+              49,
+              56,
+              186,
+              89,
+              111,
+              75,
+              86,
+              37,
+              89,
+              967
+            ],
+            [
+              "2025",
+              225,
+              49,
+              63,
+              60,
+              177,
+              87,
+              63,
+              61,
+              209,
+              40,
+              98,
+              155,
+              1287
+            ],
+            [
+              "2026",
+              58,
+              59,
+              56,
+              49,
+              70,
+              64,
+              143,
+              80,
+              35,
+              68,
+              null,
+              null,
+              681
+            ]
+          ],
+          "note": {
+            "en": "Monthly values are rounded; yearly totals are summed before rounding. November and December 2026 are not in this edition, and recent months may grow as facilities are added to the register later.",
+            "he": "הערכים החודשיים מעוגלים; הסיכומים השנתיים חושבו לפני העיגול. נובמבר ודצמבר 2026 אינם במהדורה הזאת, והחודשים האחרונים עשויים לגדול כשמתקנים נוספים למרשם מאוחר יותר."
+          },
+          "csv": "/assets/data/israel-solar-monthly-2020-2026.csv"
         }
       },
       {
@@ -4221,6 +4380,165 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "New solar capacity in megawatts (MW), by month it began commercial operation. Electricity Authority register, October 2026 edition.",
+            "he": "הספק סולארי חדש במגה־ואט, לפי חודש תחילת ההפעלה המסחרית. מרשם רשות החשמל, מהדורת אוקטובר 2026."
+          },
+          "headers": {
+            "en": [
+              "Year",
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec",
+              "Year total"
+            ],
+            "he": [
+              "שנה",
+              "ינואר",
+              "פברואר",
+              "מרץ",
+              "אפריל",
+              "מאי",
+              "יוני",
+              "יולי",
+              "אוגוסט",
+              "ספטמבר",
+              "אוקטובר",
+              "נובמבר",
+              "דצמבר",
+              "סך השנה"
+            ]
+          },
+          "rows": [
+            [
+              "2020",
+              40,
+              33,
+              57,
+              46,
+              40,
+              52,
+              37,
+              33,
+              29,
+              30,
+              37,
+              78,
+              513
+            ],
+            [
+              "2021",
+              25,
+              35,
+              117,
+              52,
+              45,
+              53,
+              77,
+              62,
+              90,
+              95,
+              144,
+              137,
+              932
+            ],
+            [
+              "2022",
+              59,
+              72,
+              93,
+              61,
+              120,
+              63,
+              78,
+              100,
+              98,
+              77,
+              120,
+              95,
+              1037
+            ],
+            [
+              "2023",
+              55,
+              81,
+              41,
+              30,
+              46,
+              65,
+              100,
+              80,
+              156,
+              34,
+              84,
+              99,
+              871
+            ],
+            [
+              "2024",
+              74,
+              50,
+              64,
+              49,
+              56,
+              186,
+              89,
+              111,
+              75,
+              86,
+              37,
+              89,
+              967
+            ],
+            [
+              "2025",
+              225,
+              49,
+              63,
+              60,
+              177,
+              87,
+              63,
+              61,
+              209,
+              40,
+              98,
+              155,
+              1287
+            ],
+            [
+              "2026",
+              58,
+              59,
+              56,
+              49,
+              70,
+              64,
+              143,
+              80,
+              35,
+              68,
+              null,
+              null,
+              681
+            ]
+          ],
+          "note": {
+            "en": "Monthly values are rounded; yearly totals are summed before rounding. November and December 2026 are not in this edition, and recent months may grow as facilities are added to the register later.",
+            "he": "הערכים החודשיים מעוגלים; הסיכומים השנתיים חושבו לפני העיגול. נובמבר ודצמבר 2026 אינם במהדורה הזאת, והחודשים האחרונים עשויים לגדול כשמתקנים נוספים למרשם מאוחר יותר."
+          },
+          "csv": "/assets/data/israel-solar-monthly-2020-2026.csv"
         }
       }
     ]
