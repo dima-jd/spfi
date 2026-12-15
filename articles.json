@@ -1030,7 +1030,23 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "mapLinks": [
+      {
+        "url": {
+          "en": "https://agripv.spfi.co.il/?layer=projects&record=project-bar-ilan-research",
+          "he": "https://agripv.spfi.co.il/?lang=he&layer=projects&record=project-bar-ilan-research"
+        },
+        "label": {
+          "en": "Bar-Ilan agrivoltaic research plot",
+          "he": "חלקת המחקר האגרו־וולטאית בבר־אילן"
+        },
+        "note": {
+          "en": "The map record covers the whole research plot. This wheat result comes from containers in one corridor, not from every planting there.",
+          "he": "רשומת המפה מתארת את חלקת המחקר כולה. תוצאת החיטה הזאת באה ממכלים במעבר אחד, לא מכל הגידולים שם."
+        }
+      }
+    ]
   },
   {
     "id": "bavaria-grid-serving-battery-wutzldorf",

@@ -12,6 +12,12 @@ export function chartTable(table,lang='en'){
  const cell=v=>v===null||v===undefined||v===''?'—':typeof v==='number'?escape(v.toLocaleString(lang==='he'?'he-IL':'en-US')):escape(v);
  return `<details class="chart-data"><summary>${lang==='he'?'הצגת הנתונים כטבלה':'Show the data as a table'}</summary><div class="chart-data-scroll" role="region" tabindex="0" aria-label="${escape(caption)}"><table><caption>${escape(caption)}</caption><thead><tr>${headers.map(h=>`<th scope="col">${escape(h)}</th>`).join('')}</tr></thead><tbody>${table.rows.map(r=>`<tr>${r.map((v,i)=>i===0?`<th scope="row">${cell(v)}</th>`:`<td>${cell(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${note||csv?`<p class="minor">${escape(note)}${csv?` <a href="${escape(table.csv)}" download>${lang==='he'?'הורדת הנתונים (CSV)':'Download the data (CSV)'}</a>`:''}</p>`:''}</details>`;
 }
+// Optional links from a story to an exact record on the AgriPV map.
+export function mapLinks(article,lang='en'){
+ const links=(article.mapLinks||[]).filter(x=>safeURL(local(x.url,lang))&&local(x.label,lang));
+ if(!links.length)return '';
+ return `<div class="article-map-links"><strong>${lang==='he'?'במפת AgriPV':'On the AgriPV map'}</strong>${links.map(x=>`<p><a href="${escape(safeURL(local(x.url,lang)))}">${escape(local(x.label,lang))} ${lang==='he'?'↖':'↗'}</a>${local(x.note,lang)?` <span class="minor">${escape(local(x.note,lang))}</span>`:''}</p>`).join('')}</div>`;
+}
 export function renderArticleBody(article,lang='en'){
  lang=lang==='he'?'he':'en';
  const terms=new Map((article.glossary||[]).filter(x=>/^[a-z0-9-]+$/.test(x.id)&&local(x.term,lang)&&local(x.definition,lang)).map(x=>[x.id,x]));
@@ -37,7 +43,7 @@ export function renderArticleBody(article,lang='en'){
   return `<figure class="article-figure"><img src="${escape(src)}" alt="${escape(local(x.alt,lang))}" loading="lazy" decoding="async"><figcaption>${escape(local(x.caption,lang))}${credit?` <span class="image-credit">${lang==='he'?'קרדיט:':'Credit:'} ${source?`<a href="${escape(source)}" target="_blank" rel="noopener noreferrer">${credit}</a>`:credit}</span>`:''}</figcaption></figure>`+chartTable(x.table,lang);
  }).join('');
  const glossary=terms.size?`<details class="article-glossary"><summary>${lang==='he'?'מונחים בכתבה':'Words in this story'} (${terms.size})</summary><dl>${[...terms.values()].map(x=>`<dt>${escape(local(x.term,lang))}</dt><dd>${escape(local(x.definition,lang))}</dd>`).join('')}</dl></details>`:'';
- return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${figures(i+1)}`).join('')}${glossary}`;
+ return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${figures(i+1)}`).join('')}${mapLinks(article,lang)}${glossary}`;
 }
 export function bindArticleInteractions(root, article, language){
  if(article)trackArticle(root, article, language);
