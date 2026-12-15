@@ -1092,14 +1092,14 @@
     },
     "body": {
       "en": [
-        "How long does a solar cell last if its output falls in daylight and partly recovers overnight? Researchers at Ben-Gurion University's Sde Boker campus have been studying that awkward question. In a 2018 account, the university described work led by Mark Khenkin, Iris Visoly-Fisher and Eugene Katz to distinguish lasting damage from reversible daily changes. A single efficiency reading could not tell the whole story.",
+        "How long does a solar cell last if its output falls in daylight and partly recovers overnight? Researchers at Ben-Gurion University's Sde Boker campus have been studying that awkward question. In a 2018 paper, Mark Khenkin, Iris Visoly-Fisher, Eugene Katz and colleagues argued that the usual efficiency and stability measures fit poorly when output swings between day and night, and proposed measures that separate lasting damage from reversible daily changes. A single efficiency reading could not tell the whole story.",
         "The work continues in Visoly-Fisher's materials group, which uses [[accelerated-testing|accelerated testing]] with concentrated natural sunlight alongside outdoor measurements. Its published research description says light intensity, temperature and environment can be controlled independently during exposure. That separation is important: if several stresses change together, it is difficult to identify which one is driving the change. An accelerated experiment needs a connection back to ordinary outdoor conditions.",
         "A paper first published in November 2024 examined seasonal effects on particular perovskite solar cells. The researchers related measured stability to sunlight and temperature and combined outdoor analysis with indoor light cycling. They found that common lifetime indicators depended on climate. In this study, temperature was suggested to have a stronger influence on degradation than irradiance. The result concerns the tested devices and conditions, not a universal lifetime for all perovskites.",
         "Consider [[t80|T80]], a measure of the time taken for performance to reach 80% of a stated reference value. It looks easy to compare two numbers, yet the seasonal study shows why their test conditions must accompany them. [[reversible-change|Reversible change]] makes the comparison more complicated still: recovery after a dark period is different from permanent loss. The clock, the environment and the measurement method belong with the headline result.",
         "For Israel's solar-research community, this is a contribution to how technologies are evaluated, not simply another efficiency competition. Visoly-Fisher's group frames longer operational life as a route to more energy from a manufactured device. The practical question is whether a promising cell can keep delivering under a clearly described sequence of conditions. Following that evidence across seasons is slower than announcing a record, but it brings a future product's working life into view."
       ],
       "he": [
-        "כמה זמן תא סולארי מחזיק מעמד אם התפוקה שלו יורדת באור יום וחוזרת בחלקה בלילה? חוקרים בקמפוס שדה בוקר של אוניברסיטת בן־גוריון עוסקים בשאלה הזאת. בדיווח מ־2018 תיארה האוניברסיטה עבודה בהובלת מארק חנקין, איריס ויסולי־פישר ויבגני כץ, שנועדה להבחין בין נזק מתמשך לשינויים יומיים הפיכים. קריאה אחת של נצילות אינה יכולה לספר את הסיפור כולו.",
+        "כמה זמן תא סולארי מחזיק מעמד אם התפוקה שלו יורדת באור יום וחוזרת בחלקה בלילה? חוקרים בקמפוס שדה בוקר של אוניברסיטת בן־גוריון עוסקים בשאלה הזאת. במאמר מ־2018 טענו מארק חנקין, איריס ויסולי־פישר, יבגני כץ ועמיתיהם שמדדי הנצילות והיציבות המקובלים אינם מתאימים כשהתפוקה משתנה בין יום ללילה, והציעו מדדים שמבחינים בין נזק מתמשך לשינויים יומיים הפיכים. קריאה אחת של נצילות אינה יכולה לספר את הסיפור כולו.",
         "העבודה נמשכת בקבוצת החומרים של ויסולי־פישר, המשתמשת ב[[accelerated-testing|בדיקות מואצות]] באור שמש טבעי מרוכז, לצד מדידות בחוץ. לפי תיאור המחקר שלה, אפשר לשלוט בנפרד בעוצמת האור, בטמפרטורה ובסביבת הדגימה בזמן החשיפה. ההפרדה חשובה: כאשר כמה גורמי עומס משתנים יחד, קשה לזהות מה מניע את השינוי. ניסוי מואץ צריך להישאר מחובר לתנאי העבודה הרגילים בחוץ.",
         "מאמר שפורסם לראשונה בנובמבר 2024 בחן השפעות עונתיות על תאי פרובסקיט מסוימים. החוקרים קישרו את היציבות הנמדדת לאור ולטמפרטורה, ושילבו ניתוח מדידות חוץ עם מחזורי תאורה במעבדה. הם מצאו שמדדי אורך חיים מקובלים תלויים באקלים. במחקר הזה הוצע שלטמפרטורה השפעה חזקה יותר על ההתדרדרות מאשר לעוצמת הקרינה. הממצא נוגע למתקנים ולתנאים שנבדקו, ואינו אורך חיים אוניברסלי לכל תאי הפרובסקיט.",
         "ניקח את [[t80|T80]], מדד לזמן עד שהביצועים מגיעים ל־80% מערך ייחוס מוגדר. קל לכאורה להשוות בין שני מספרים, אך המחקר העונתי מראה מדוע חייבים לצרף את תנאי הבדיקה. [[reversible-change|שינוי הפיך]] מסבך עוד יותר את ההשוואה: התאוששות לאחר תקופה חשוכה שונה מאובדן קבוע. השעון, הסביבה ושיטת המדידה צריכים להופיע לצד התוצאה שבכותרת, כדי שאפשר יהיה לפרש אותה.",
@@ -1112,8 +1112,8 @@
     },
     "sources": [
       {
-        "url": "https://in.bgu.ac.il/en/pages/news/solarcell_standards.aspx",
-        "name": "Ben-Gurion University of the Negev — historical outdoor-testing research account"
+        "url": "https://cris.bgu.ac.il/en/publications/reconsidering-figures-of-merit-for-performance-and-stability-of-p/",
+        "name": "Ben-Gurion University research portal — Khenkin, Visoly-Fisher, Katz and colleagues, Energy & Environmental Science, 2018"
       },
       {
         "url": "https://www.bgu.ac.il/en/researcher/materials-for-solar-energy/stability-of-perovskite-photovoltaic-materials-and-devices/",
@@ -2290,8 +2290,8 @@
     "date": "2026-09-17",
     "sources": [
       {
-        "url": "https://www.wral.com/news/ap/48bb1-the-iran-war-is-driving-clean-energy-development-its-not-enough-to-help-the-planet-yet/",
-        "name": "Jennifer McDermott / Associated Press via WRAL"
+        "url": "https://www.ksat.com/tech/2026/09/17/the-iran-war-is-driving-clean-energy-development-its-not-enough-to-help-the-planet-yet/",
+        "name": "Jennifer McDermott / Associated Press via KSAT"
       },
       {
         "url": "https://www.iea.org/data-and-statistics/data-tools/2026-energy-crisis-policy-response-tracker",
@@ -3811,8 +3811,8 @@
     },
     "sources": [
       {
-        "url": "https://www.noga-iso.co.il/obligation-to-report/raw-data/",
-        "name": "Noga — High-voltage PV raw monthly data"
+        "url": "https://www.noga-iso.co.il/obligation-to-report-new/?feed=stations-pv",
+        "name": "Noga — Report 3: high-voltage PV raw data"
       },
       {
         "url": "https://www.noga-iso.co.il/obligation-to-report/",
