@@ -4,7 +4,7 @@ export const sources={
  etgar:{name:'Hebrew University · Lioz Etgar Lab',url:'https://lioz-etgar.huji.ac.il/'},
  edri:{name:'Ben-Gurion University · Eran Edri',url:'https://www.bgu.ac.il/en/researcher/eran-edri/'},
  innovation:{name:'Israel Innovation Authority · Climate Tech',url:'https://innovationisrael.org.il/document/israels-state-of-climate-tech-2024-5/'},
- kkl:{name:'KKL-JNF · Sun for Everyone (2023)',url:'https://www.kkl-jnf.org/about-kkl-jnf/green-israel-news/green-israel-news-2023/solar-energy.aspx'},
+ kkl:{name:'KKL-JNF · Sun for Everyone (2023)',url:'https://www.kkl-jnf.org/about-kkl-jnf/green-israel-news/press-releases-2023/solar-energy.aspx'},
  nature:{name:'Nature Israel · Initiatives & Programs',url:'https://natureisrael.org/initiativesprograms/'},
  environment:{name:'US EIA · Solar energy and the environment',url:'https://www.eia.gov/energyexplained/solar/solar-energy-and-the-environment.php'},
  doral:{name:'Doral · Agrivoltaic projects (company source)',url:'https://doral-energy.com/en/projects_cat/general-agro-en/'},
