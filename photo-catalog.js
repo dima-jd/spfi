@@ -1135,3 +1135,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "kmehin-greenhouse-tomatoes-tracking-panels": null
 });
+
+// Rahat PVT tender story, 17 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "rahat-pvt-solar-heat-power-tender": null
+});
