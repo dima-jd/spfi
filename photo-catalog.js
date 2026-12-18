@@ -1051,6 +1051,22 @@ Object.assign(photos, {
     "checkedAt": "2026-12-14",
     "rights": "Public domain (US government work) on Wikimedia Commons (File:Faria 000102 153913 493502 4578 (35502216424).jpg); licence and author read from the Commons file page saved on 2026-12-14. Resized for the web, not otherwise changed."
   },
+  "commons-heggelbach-agrivoltaics-wheat": {
+    "src": "./assets/photos/commons-heggelbach-agrivoltaics-wheat.jpg",
+
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_5.jpg",
+    "credit": "Tobi Kellner",
+    "alt": {
+      "en": "Ripe wheat growing under raised solar panels at Heggelbach Farm, Germany",
+      "he": "חיטה בשלה שגדלה מתחת לפאנלים סולאריים מוגבהים בחוות הגלבך, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "checkedAt": "2026-12-18",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons (File:Agrivoltaics pilot plant at Heggelbach Farm in Germany 5.jpg); licence and author read from the saved Commons file page. Resized for the web, not otherwise changed."
+  },
   "commons-wellesley-grid-batteries": {
     "src": "./assets/photos/commons-wellesley-grid-batteries.jpg",
 
@@ -1169,4 +1185,9 @@ Object.assign(assignments, {
 // Feature: regional solar potential: illustrative Ketura (Arava) field photo, not a site measured in the story
 Object.assign(assignments, {
   "israel-solar-potential-by-region": "commons-israel-july-solar-data-window"
+});
+
+// Global year in numbers, 31 Dec 2026: illustrative Heggelbach (Germany) agrivoltaic photo, not a site measured in the story
+Object.assign(assignments, {
+  "solar-2026-in-numbers": "commons-heggelbach-agrivoltaics-wheat"
 });
