@@ -1155,3 +1155,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "feeder-last-kilowatt-allocation": "commons-solar-targets-vs-connections-2026"
 });
+
+// Feature 3: illustrative photo of wheat sheaves beside solar panels in England, not Passo Cavaliere or any plant named in the story
+Object.assign(assignments, {
+  "agripv-farm-changes-hands": "commons-agripv-wheat-lettuce-field-trials"
+});
