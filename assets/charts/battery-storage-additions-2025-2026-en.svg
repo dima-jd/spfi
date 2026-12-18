@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="280" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Battery storage added worldwide, 2025 and 2026</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Energy capacity in gigawatt-hours. 2025 is counted; 2026 is a forecast made</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">in October 2026.</text>
+<text x="132.0" y="128.8" font-size="13.5" fill="#191919" text-anchor="end">2025, counted</text>
+<path d="M142.0,108.8 H293.3 Q296.3,108.8 296.3,111.8 V129.8 Q296.3,132.8 293.3,132.8 H142.0 Z" fill="#257de0"/>
+<text x="302.3" y="128.8" font-size="12.5" fill="#191919" text-anchor="start">307 GWh (112 GW)</text>
+<text x="132.0" y="166.8" font-size="13.5" fill="#191919" text-anchor="end">2026, forecast</text>
+<path d="M142.0,146.8 H408.0 Q411.0,146.8 411.0,149.8 V167.8 Q411.0,170.8 408.0,170.8 H142.0 Z" fill="#84b9f3"/>
+<text x="417.0" y="166.8" font-size="12.5" fill="#191919" text-anchor="start">535 GWh (188 GW)</text>
+<line x1="142.0" y1="104.8" x2="142.0" y2="174.8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="206.3" font-size="13" fill="#666666" text-anchor="start">Excludes pumped hydro. China, the United States and Australia make up 62% of the</text>
+<text x="24.0" y="223.9" font-size="13" fill="#666666" text-anchor="start">2026 forecast. Battery pack prices rose 5% in 2026, to $117 per kWh.</text>
+<text x="24.0" y="242.7" font-size="12.5" fill="#666666" text-anchor="start">Sources: BloombergNEF Energy Storage Market Outlook H2 2026 (via</text>
+<text x="24.0" y="259.6" font-size="12.5" fill="#666666" text-anchor="start">Energy-Storage.News); BloombergNEF battery price survey, Dec 2026. Chart: SPFI</text>
+</svg>

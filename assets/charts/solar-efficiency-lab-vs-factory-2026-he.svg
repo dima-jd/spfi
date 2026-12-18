@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="492" viewBox="0 0 560 492" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="492" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">שיאים מול פאנלים מהמפעל, 2026</text>
+<text x="536.0" y="68.5" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">נצילות המרה, %. תאים ופאנלים שוברי שיא מאושרים מול פאנלים טיפוסיים בייצור</text>
+<text x="536.0" y="88.8" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">המוני. שיא הוא לא מוצר.</text>
+<rect x="524.0" y="96.8" width="12" height="12" fill="#257de0" rx="2"/>
+<text x="518.0" y="106.8" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">תא שיא</text>
+<rect x="443.0" y="96.8" width="12" height="12" fill="#00b894" rx="2"/>
+<text x="437.0" y="106.8" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">פאנל שיא</text>
+<rect x="350.5" y="96.8" width="12" height="12" fill="#f47230" rx="2"/>
+<text x="344.5" y="106.8" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">פאנל מהמפעל, טיפוסי</text>
+<text x="306.0" y="138.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תא טנדם פרובסקיט־סיליקון (LONGi)</text>
+<path d="M296.0,124.8 H82.1 Q79.1,124.8 79.1,127.8 V139.8 Q79.1,142.8 82.1,142.8 H296.0 Z" fill="#257de0"/>
+<text x="73.1" y="138.8" font-size="12.5" fill="#191919" text-anchor="end">35.5%</text>
+<text x="306.0" y="166.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">פאנל טנדם פרובסקיט־סיליקון (LONGi)</text>
+<path d="M296.0,152.8 H105.9 Q102.9,152.8 102.9,155.8 V167.8 Q102.9,170.8 105.9,170.8 H296.0 Z" fill="#00b894"/>
+<text x="96.9" y="166.8" font-size="12.5" fill="#191919" text-anchor="end">31.6%</text>
+<text x="306.0" y="194.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תא משולש (EPFL, ‏CSEM)</text>
+<path d="M296.0,180.8 H115.5 Q112.5,180.8 112.5,183.8 V195.8 Q112.5,198.8 115.5,198.8 H296.0 Z" fill="#257de0"/>
+<text x="106.5" y="194.8" font-size="12.5" fill="#191919" text-anchor="end">30.02%</text>
+<text x="306.0" y="222.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תא סיליקון (LONGi)</text>
+<path d="M296.0,208.8 H126.1 Q123.1,208.8 123.1,211.8 V223.8 Q123.1,226.8 126.1,226.8 H296.0 Z" fill="#257de0"/>
+<text x="117.1" y="222.8" font-size="12.5" fill="#191919" text-anchor="end">28.3%</text>
+<text x="306.0" y="250.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תא טנדם פרובסקיט־אורגני (CAS)</text>
+<path d="M296.0,236.8 H127.6 Q124.6,236.8 124.6,239.8 V251.8 Q124.6,254.8 127.6,254.8 H296.0 Z" fill="#257de0"/>
+<text x="118.6" y="250.8" font-size="12.5" fill="#191919" text-anchor="end">28.04%</text>
+<text x="306.0" y="278.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">פאנל סיליקון (LONGi)</text>
+<path d="M296.0,264.8 H136.4 Q133.4,264.8 133.4,267.8 V279.8 Q133.4,282.8 136.4,282.8 H296.0 Z" fill="#00b894"/>
+<text x="127.4" y="278.8" font-size="12.5" fill="#191919" text-anchor="end">26.6%</text>
+<text x="306.0" y="306.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">פאנל עם מגעים אחוריים (TBC)</text>
+<path d="M296.0,292.8 H151.7 Q148.7,292.8 148.7,295.8 V307.8 Q148.7,310.8 151.7,310.8 H296.0 Z" fill="#f47230"/>
+<text x="142.7" y="306.8" font-size="12.5" fill="#191919" text-anchor="end">24.1%</text>
+<text x="306.0" y="334.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">פאנל TOPCon</text>
+<path d="M296.0,320.8 H155.4 Q152.4,320.8 152.4,323.8 V335.8 Q152.4,338.8 155.4,338.8 H296.0 Z" fill="#f47230"/>
+<text x="146.4" y="334.8" font-size="12.5" fill="#191919" text-anchor="end">23.5%</text>
+<text x="306.0" y="362.8" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">פאנל PERC</text>
+<path d="M296.0,348.8 H166.4 Q163.4,348.8 163.4,351.8 V363.8 Q163.4,366.8 166.4,366.8 H296.0 Z" fill="#f47230"/>
+<text x="157.4" y="362.8" font-size="12.5" fill="#191919" text-anchor="end">21.7%</text>
+<line x1="296.0" y1="120.8" x2="296.0" y2="370.8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="536.0" y="402.3" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">כל השיאים אושרו בבדיקה עצמאית. פאנל הטנדם בשטח 1,648 סמ״ר; פאנל הסיליקון כ־1.9</text>
+<text x="536.0" y="419.9" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מ״ר. בתא של CAS הנתון הוא במצב יציב. נתוני המפעל הם ממוצעי ITRPV ‏2026.</text>
+<text x="536.0" y="438.7" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקורות: טבלאות נצילות תאים סולאריים, גרסה 69 (Joule, דצמבר 2026); ‏EPFL ‏(Nature, מרץ</text>
+<text x="536.0" y="455.6" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">2026); האקדמיה הסינית למדעים (Nature, יולי 2026); ‏ITRPV מהדורה 17 (דרך PV Tech). תרשים:</text>
+<text x="536.0" y="472.5" font-size="12.5" fill="#666666" text-anchor="end">SPFI</text>
+</svg>

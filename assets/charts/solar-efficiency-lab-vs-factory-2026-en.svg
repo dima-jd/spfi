@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="492" viewBox="0 0 560 492" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="492" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Records versus factory modules, 2026</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Conversion efficiency, %. Certified record cells and modules against typical</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">mass-production modules. A record is not a product.</text>
+<rect x="24.0" y="96.8" width="12.0" height="12.0" fill="#257de0" rx="2"/>
+<text x="42.0" y="106.8" font-size="14" fill="#191919" text-anchor="start">Record cell</text>
+<rect x="130.0" y="96.8" width="12.0" height="12.0" fill="#00b894" rx="2"/>
+<text x="148.0" y="106.8" font-size="14" fill="#191919" text-anchor="start">Record module</text>
+<rect x="261.0" y="96.8" width="12.0" height="12.0" fill="#f47230" rx="2"/>
+<text x="279.0" y="106.8" font-size="14" fill="#191919" text-anchor="start">Factory module, typical</text>
+<text x="276.0" y="138.8" font-size="13.5" fill="#191919" text-anchor="end">Perovskite-silicon tandem cell (LONGi)</text>
+<path d="M286.0,124.8 H478.2 Q481.2,124.8 481.2,127.8 V139.8 Q481.2,142.8 478.2,142.8 H286.0 Z" fill="#257de0"/>
+<text x="487.2" y="138.8" font-size="12.5" fill="#191919" text-anchor="start">35.5%</text>
+<text x="276.0" y="166.8" font-size="13.5" fill="#191919" text-anchor="end">Perovskite-silicon tandem module (LONGi)</text>
+<path d="M286.0,152.8 H456.8 Q459.8,152.8 459.8,155.8 V167.8 Q459.8,170.8 456.8,170.8 H286.0 Z" fill="#00b894"/>
+<text x="465.8" y="166.8" font-size="12.5" fill="#191919" text-anchor="start">31.6%</text>
+<text x="276.0" y="194.8" font-size="13.5" fill="#191919" text-anchor="end">Triple-junction cell (EPFL, CSEM)</text>
+<path d="M286.0,180.8 H448.1 Q451.1,180.8 451.1,183.8 V195.8 Q451.1,198.8 448.1,198.8 H286.0 Z" fill="#257de0"/>
+<text x="457.1" y="194.8" font-size="12.5" fill="#191919" text-anchor="start">30.02%</text>
+<text x="276.0" y="222.8" font-size="13.5" fill="#191919" text-anchor="end">Silicon cell (LONGi)</text>
+<path d="M286.0,208.8 H438.6 Q441.6,208.8 441.6,211.8 V223.8 Q441.6,226.8 438.6,226.8 H286.0 Z" fill="#257de0"/>
+<text x="447.6" y="222.8" font-size="12.5" fill="#191919" text-anchor="start">28.3%</text>
+<text x="276.0" y="250.8" font-size="13.5" fill="#191919" text-anchor="end">Perovskite-organic tandem cell (CAS)</text>
+<path d="M286.0,236.8 H437.2 Q440.2,236.8 440.2,239.8 V251.8 Q440.2,254.8 437.2,254.8 H286.0 Z" fill="#257de0"/>
+<text x="446.2" y="250.8" font-size="12.5" fill="#191919" text-anchor="start">28.04%</text>
+<text x="276.0" y="278.8" font-size="13.5" fill="#191919" text-anchor="end">Silicon module (LONGi)</text>
+<path d="M286.0,264.8 H429.3 Q432.3,264.8 432.3,267.8 V279.8 Q432.3,282.8 429.3,282.8 H286.0 Z" fill="#00b894"/>
+<text x="438.3" y="278.8" font-size="12.5" fill="#191919" text-anchor="start">26.6%</text>
+<text x="276.0" y="306.8" font-size="13.5" fill="#191919" text-anchor="end">Back-contact module (TBC)</text>
+<path d="M286.0,292.8 H415.6 Q418.6,292.8 418.6,295.8 V307.8 Q418.6,310.8 415.6,310.8 H286.0 Z" fill="#f47230"/>
+<text x="424.6" y="306.8" font-size="12.5" fill="#191919" text-anchor="start">24.1%</text>
+<text x="276.0" y="334.8" font-size="13.5" fill="#191919" text-anchor="end">TOPCon module</text>
+<path d="M286.0,320.8 H412.2 Q415.2,320.8 415.2,323.8 V335.8 Q415.2,338.8 412.2,338.8 H286.0 Z" fill="#f47230"/>
+<text x="421.2" y="334.8" font-size="12.5" fill="#191919" text-anchor="start">23.5%</text>
+<text x="276.0" y="362.8" font-size="13.5" fill="#191919" text-anchor="end">PERC module</text>
+<path d="M286.0,348.8 H402.4 Q405.4,348.8 405.4,351.8 V363.8 Q405.4,366.8 402.4,366.8 H286.0 Z" fill="#f47230"/>
+<text x="411.4" y="362.8" font-size="12.5" fill="#191919" text-anchor="start">21.7%</text>
+<line x1="286.0" y1="120.8" x2="286.0" y2="370.8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="402.3" font-size="13" fill="#666666" text-anchor="start">All records are independently certified. Tandem module 1,648 cm²; silicon module about</text>
+<text x="24.0" y="419.9" font-size="13" fill="#666666" text-anchor="start">1.9 m². Steady-state figure for the CAS cell. Factory figures are ITRPV 2026 averages.</text>
+<text x="24.0" y="438.7" font-size="12.5" fill="#666666" text-anchor="start">Sources: Solar cell efficiency tables, version 69 (Joule, Dec 2026); EPFL (Nature, Mar</text>
+<text x="24.0" y="455.6" font-size="12.5" fill="#666666" text-anchor="start">2026); Chinese Academy of Sciences (Nature, Jul 2026); ITRPV 17th edition (via PV Tech).</text>
+<text x="24.0" y="472.5" font-size="12.5" fill="#666666" text-anchor="start">Chart: SPFI</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="488" viewBox="0 0 560 488" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="488" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">2025&#x27;s ten biggest solar markets</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Gigawatts (DC) added in 2025, as counted by IEA-PVPS in September 2026.</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">China is off the scale.</text>
+<text x="142.0" y="122.8" font-size="13.5" fill="#191919" text-anchor="end">China</text>
+<path d="M152.0,108.8 H423.0 Q426.0,108.8 426.0,111.8 V123.8 Q426.0,126.8 423.0,126.8 H152.0 Z" fill="#257de0"/>
+<text x="432.0" y="122.8" font-size="12.5" fill="#191919" text-anchor="start">415 (off scale)</text>
+<text x="142.0" y="150.8" font-size="13.5" fill="#191919" text-anchor="end">India</text>
+<path d="M152.0,136.8 H395.6 Q398.6,136.8 398.6,139.8 V151.8 Q398.6,154.8 395.6,154.8 H152.0 Z" fill="#257de0"/>
+<text x="404.6" y="150.8" font-size="12.5" fill="#191919" text-anchor="start">54</text>
+<text x="142.0" y="178.8" font-size="13.5" fill="#191919" text-anchor="end">United States</text>
+<path d="M152.0,164.8 H345.4 Q348.4,164.8 348.4,167.8 V179.8 Q348.4,182.8 345.4,182.8 H152.0 Z" fill="#257de0"/>
+<text x="354.4" y="178.8" font-size="12.5" fill="#191919" text-anchor="start">43</text>
+<text x="142.0" y="206.8" font-size="13.5" fill="#191919" text-anchor="end">Germany</text>
+<path d="M152.0,192.8 H231.2 Q234.2,192.8 234.2,195.8 V207.8 Q234.2,210.8 231.2,210.8 H152.0 Z" fill="#257de0"/>
+<text x="240.2" y="206.8" font-size="12.5" fill="#191919" text-anchor="start">18</text>
+<text x="142.0" y="234.8" font-size="13.5" fill="#191919" text-anchor="end">Pakistan (est.)</text>
+<path d="M152.0,220.8 H212.9 Q215.9,220.8 215.9,223.8 V235.8 Q215.9,238.8 212.9,238.8 H152.0 Z" fill="#257de0"/>
+<text x="221.9" y="234.8" font-size="12.5" fill="#191919" text-anchor="start">14</text>
+<text x="142.0" y="262.8" font-size="13.5" fill="#191919" text-anchor="end">Brazil</text>
+<path d="M152.0,248.8 H203.8 Q206.8,248.8 206.8,251.8 V263.8 Q206.8,266.8 203.8,266.8 H152.0 Z" fill="#257de0"/>
+<text x="212.8" y="262.8" font-size="12.5" fill="#191919" text-anchor="start">12</text>
+<text x="142.0" y="290.8" font-size="13.5" fill="#191919" text-anchor="end">Spain</text>
+<path d="M152.0,276.8 H203.8 Q206.8,276.8 206.8,279.8 V291.8 Q206.8,294.8 203.8,294.8 H152.0 Z" fill="#257de0"/>
+<text x="212.8" y="290.8" font-size="12.5" fill="#191919" text-anchor="start">12</text>
+<text x="142.0" y="318.8" font-size="13.5" fill="#191919" text-anchor="end">France</text>
+<path d="M152.0,304.8 H182.8 Q185.8,304.8 185.8,307.8 V319.8 Q185.8,322.8 182.8,322.8 H152.0 Z" fill="#257de0"/>
+<text x="191.8" y="318.8" font-size="12.5" fill="#191919" text-anchor="start">7.4</text>
+<text x="142.0" y="346.8" font-size="13.5" fill="#191919" text-anchor="end">Saudi Arabia</text>
+<path d="M152.0,332.8 H180.1 Q183.1,332.8 183.1,335.8 V347.8 Q183.1,350.8 180.1,350.8 H152.0 Z" fill="#257de0"/>
+<text x="189.1" y="346.8" font-size="12.5" fill="#191919" text-anchor="start">6.8</text>
+<text x="142.0" y="374.8" font-size="13.5" fill="#191919" text-anchor="end">Italy</text>
+<path d="M152.0,360.8 H179.6 Q182.6,360.8 182.6,363.8 V375.8 Q182.6,378.8 179.6,378.8 H152.0 Z" fill="#257de0"/>
+<text x="188.6" y="374.8" font-size="12.5" fill="#191919" text-anchor="start">6.7</text>
+<line x1="152.0" y1="104.8" x2="152.0" y2="382.8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="414.3" font-size="13" fill="#666666" text-anchor="start">Pakistan is an IEA-PVPS estimate; the official net-metering figure that SolarPower</text>
+<text x="24.0" y="431.9" font-size="13" fill="#666666" text-anchor="start">Europe cites is 3.7 GW. SolarPower Europe&#x27;s own list has China at 382 GW, India at</text>
+<text x="24.0" y="449.4" font-size="13" fill="#666666" text-anchor="start">45.7 GW and Japan instead of Pakistan.</text>
+<text x="24.0" y="468.3" font-size="12.5" fill="#666666" text-anchor="start">Source: IEA-PVPS Trends in Photovoltaic Applications 2026. Chart: SPFI</text>
+</svg>

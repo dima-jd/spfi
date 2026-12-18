@@ -566,6 +566,13 @@
       "secondary"
     ]
   },
+  "solar-2026-in-numbers": {
+    "section": "solar-in-numbers",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "solar-approval-what-it-binds": {
     "section": "projects-places",
     "scope": "israel",
