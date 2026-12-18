@@ -4226,6 +4226,124 @@
           ],
           "note": "בסך הכול 129 תוכניות: 43 מאושרות, 22 בהפקדה, 64 בתנאי סף. תוכנית המסגרת הארצית למחקר (מאושרת) אינה מוצגת. רמת הגולן כוללת תוכניות שמספרן מתחיל ב־219. אלה תוכניות, לא חלקות כשירות: רק חלקות פעילות מאושרות יכולות לארח פיילוט, וכמה מהן כשירות אינו פומבי."
         }
+      },
+      {
+        "src": "/assets/charts/pilot-call-steps-en.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Six numbered steps: an industrial company doing agrivoltaic R&D applies; it needs an approved, active plot in the Planning Administration register and a letter of intent; it names a regulatory barrier to test; it files the form, budget workbook, certificate of incorporation and letter of intent by 17 February 2027 at noon; a reviewer gives an opinion and the Research Committee sets budget, grant rate of 20% to 50% and conditions; if approved, the pilot runs up to 36 months to at least TRL 6 with quarterly ministry meetings. A note says selection is not a permit, exemption or promise of relief."
+        },
+        "caption": {
+          "en": "The call step by step, as SPFI reads it. Selection brings a grant and guidance, not a permit, an exemption or a promise of regulatory relief."
+        },
+        "credit": "SPFI diagram; source: Israel Innovation Authority call",
+        "sourceUrl": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The call, step by step",
+            "he": "הקול הקורא, שלב אחר שלב"
+          },
+          "headers": {
+            "en": [
+              "Step",
+              "What it takes"
+            ],
+            "he": [
+              "שלב",
+              "מה נדרש"
+            ]
+          },
+          "rows": [
+            [
+              "The applicant",
+              "An industrial company doing R&D for commercial use in agrivoltaics"
+            ],
+            [
+              "The host plot",
+              "An approved, active plot in the Planning Administration register, with a letter of intent from the site"
+            ],
+            [
+              "The barrier",
+              "A named regulatory barrier to test"
+            ],
+            [
+              "The application",
+              "Form, budget workbook, certificate of incorporation, letter of intent; by 17 Feb 2027, 12:00"
+            ],
+            [
+              "The decision",
+              "Reviewer opinion, then the Research Committee sets budget, rate (20% to 50%) and conditions"
+            ],
+            [
+              "If approved",
+              "Up to 36 months to at least TRL 6; ministry contact point and quarterly meetings"
+            ]
+          ],
+          "note": "A simplified reading of the call, not an official diagram."
+        }
+      },
+      {
+        "src": "/assets/charts/pilot-call-steps-he.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "he": "שישה שלבים ממוספרים: תאגיד תעשייתי שמבצע מו״פ אגרו־וולטאי מגיש; הוא צריך חלקה פעילה מאושרת באוגדן של מינהל התכנון ומכתב כוונות; הוא מגדיר חסם רגולטורי לבדיקה; הוא מגיש טופס, גיליון תקציב, תעודת התאגדות ומכתב כוונות עד 17 בפברואר 2027 בצהריים; בודק נותן חוות דעת וועדת המחקר קובעת תקציב, שיעור מענק של 20% עד 50% ותנאים; אם אושר, הפיילוט נמשך עד 36 חודשים לפחות עד TRL 6 עם פגישות רבעוניות עם המשרדים. הערה אומרת שבחירה אינה היתר, פטור או הבטחה להקלה."
+        },
+        "caption": {
+          "he": "הקול הקורא שלב אחר שלב, בקריאה של SPFI. בחירה מביאה מענק וליווי, לא היתר, לא פטור ולא הבטחה להקלה רגולטורית."
+        },
+        "credit": "תרשים SPFI; מקור: הקול הקורא של רשות החדשנות",
+        "sourceUrl": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The call, step by step",
+            "he": "הקול הקורא, שלב אחר שלב"
+          },
+          "headers": {
+            "en": [
+              "Step",
+              "What it takes"
+            ],
+            "he": [
+              "שלב",
+              "מה נדרש"
+            ]
+          },
+          "rows": [
+            [
+              "המגיש",
+              "תאגיד תעשייתי שמבצע מחקר ופיתוח לצרכים מסחריים בתחום האגרו־וולטאי"
+            ],
+            [
+              "החלקה המארחת",
+              "חלקה פעילה מאושרת באוגדן של מינהל התכנון, עם מכתב כוונות מהאתר"
+            ],
+            [
+              "החסם",
+              "חסם רגולטורי מוגדר לבדיקה"
+            ],
+            [
+              "הבקשה",
+              "טופס, גיליון תקציב, תעודת התאגדות, מכתב כוונות; עד 17.2.2027, 12:00"
+            ],
+            [
+              "ההחלטה",
+              "חוות דעת של בודק, ואז ועדת המחקר קובעת תקציב, שיעור (20% עד 50%) ותנאים"
+            ],
+            [
+              "אם אושר",
+              "עד 36 חודשים לפחות ל־TRL 6; איש קשר במשרדים ופגישות רבעוניות"
+            ]
+          ],
+          "note": "קריאה מפושטת של הקול הקורא, לא תרשים רשמי."
+        }
       }
     ],
     "mapLinks": [
