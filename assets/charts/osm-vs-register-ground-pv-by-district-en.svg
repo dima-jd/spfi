@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="488" viewBox="0 0 560 488" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="488" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Two counts of ground-mounted solar, by district</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Left: solar plants mapped in OpenStreetMap after SPFI screening. Right:</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">ground-class solar rows in the Electricity Authority register, in MW. Different</text>
+<text x="24.0" y="109.0" font-size="15" fill="#666666" text-anchor="start">units, so read the panels side by side, not against each other.</text>
+<text x="152.0" y="129.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700">OSM candidates (count)</text>
+<text x="357.0" y="129.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Register, ground class (MW)</text>
+<text x="142.0" y="156.0" font-size="13.5" fill="#191919" text-anchor="end">South</text>
+<path d="M152.0,143.0 H278.4 Q281.4,143.0 281.4,146.0 V156.0 Q281.4,159.0 278.4,159.0 H152.0 Z" fill="#257de0"/>
+<text x="286.4" y="156.0" font-size="12.5" fill="#191919" text-anchor="start">149</text>
+<path d="M357.0,143.0 H484.0 Q487.0,143.0 487.0,146.0 V156.0 Q487.0,159.0 484.0,159.0 H357.0 Z" fill="#f47230"/>
+<text x="492.0" y="156.0" font-size="12.5" fill="#191919" text-anchor="start">1,587.4</text>
+<text x="142.0" y="184.0" font-size="13.5" fill="#191919" text-anchor="end">North</text>
+<path d="M152.0,171.0 H184.6 Q187.6,171.0 187.6,174.0 V184.0 Q187.6,187.0 184.6,187.0 H152.0 Z" fill="#257de0"/>
+<text x="192.6" y="184.0" font-size="12.5" fill="#191919" text-anchor="start">41</text>
+<path d="M357.0,171.0 H384.6 Q387.6,171.0 387.6,174.0 V184.0 Q387.6,187.0 384.6,187.0 H357.0 Z" fill="#f47230"/>
+<text x="392.6" y="184.0" font-size="12.5" fill="#191919" text-anchor="start">374.0</text>
+<text x="142.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="end">Judea and Samaria</text>
+<text x="154.0" y="212.0" font-size="12" fill="#666666" text-anchor="start">no matching area</text>
+<path d="M357.0,199.0 H357.0 Q359.5,199.0 359.5,201.5 V212.5 Q359.5,215.0 357.0,215.0 H357.0 Z" fill="#f47230"/>
+<text x="364.5" y="212.0" font-size="12.5" fill="#191919" text-anchor="start">30.8</text>
+<text x="142.0" y="240.0" font-size="13.5" fill="#191919" text-anchor="end">Central</text>
+<text x="157.0" y="240.0" font-size="12.5" fill="#191919" text-anchor="start">0</text>
+<path d="M357.0,227.0 H357.0 Q359.5,227.0 359.5,229.5 V240.5 Q359.5,243.0 357.0,243.0 H357.0 Z" fill="#f47230"/>
+<text x="364.5" y="240.0" font-size="12.5" fill="#191919" text-anchor="start">30.3</text>
+<text x="142.0" y="268.0" font-size="13.5" fill="#191919" text-anchor="end">Haifa</text>
+<path d="M152.0,255.0 H152.0 Q152.9,255.0 152.9,255.9 V270.1 Q152.9,271.0 152.0,271.0 H152.0 Z" fill="#257de0"/>
+<text x="157.9" y="268.0" font-size="12.5" fill="#191919" text-anchor="start">1</text>
+<path d="M357.0,255.0 H357.0 Q358.4,255.0 358.4,256.4 V269.6 Q358.4,271.0 357.0,271.0 H357.0 Z" fill="#f47230"/>
+<text x="363.4" y="268.0" font-size="12.5" fill="#191919" text-anchor="start">17.2</text>
+<text x="142.0" y="296.0" font-size="13.5" fill="#191919" text-anchor="end">Jerusalem</text>
+<path d="M152.0,283.0 H152.0 Q152.9,283.0 152.9,283.9 V298.1 Q152.9,299.0 152.0,299.0 H152.0 Z" fill="#257de0"/>
+<text x="157.9" y="296.0" font-size="12.5" fill="#191919" text-anchor="start">1</text>
+<path d="M357.0,283.0 H357.0 Q358.3,283.0 358.3,284.3 V297.7 Q358.3,299.0 357.0,299.0 H357.0 Z" fill="#f47230"/>
+<text x="363.3" y="296.0" font-size="12.5" fill="#191919" text-anchor="start">16.4</text>
+<text x="142.0" y="324.0" font-size="13.5" fill="#191919" text-anchor="end">Tel Aviv</text>
+<text x="157.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="start">0</text>
+<text x="362.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="start">0</text>
+<line x1="152.0" y1="139.0" x2="152.0" y2="331.0" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="357.0" y1="139.0" x2="357.0" y2="331.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="362.6" font-size="13" fill="#666666" text-anchor="start">SPFI analysis. The two columns do not match one to one: an OSM object can be one</text>
+<text x="24.0" y="380.1" font-size="13" fill="#666666" text-anchor="start">plant or part of one, and a register row is an entry, not a site. Do not subtract them. OSM</text>
+<text x="24.0" y="397.7" font-size="13" fill="#666666" text-anchor="start">rows are candidates, not verified sites; Habonim&#x27;s floating array is left out of the OSM</text>
+<text x="24.0" y="415.2" font-size="13" fill="#666666" text-anchor="start">count. Judea and Samaria has no separate area in the boundary file used for OSM.</text>
+<text x="24.0" y="434.1" font-size="12.5" fill="#666666" text-anchor="start">Sources: © OpenStreetMap contributors, ODbL (openstreetmap.org/copyright), read Dec</text>
+<text x="24.0" y="451.0" font-size="12.5" fill="#666666" text-anchor="start">2026; Electricity Authority register file, Oct 2026; district boundaries: geoBoundaries</text>
+<text x="24.0" y="467.8" font-size="12.5" fill="#666666" text-anchor="start">(simplified). Chart: SPFI</text>
+</svg>

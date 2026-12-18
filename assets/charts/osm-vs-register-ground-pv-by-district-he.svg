@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="488" viewBox="0 0 560 488" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="488" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">שתי ספירות של סולארי קרקעי, לפי מחוז</text>
+<text x="536.0" y="68.5" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מימין: מתקנים סולאריים שמופו ב־OpenStreetMap אחרי סינון של SPFI. משמאל:</text>
+<text x="536.0" y="88.8" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">שורות סולאריות בסיווג קרקעי במאגר רשות החשמל, במגה־ואט. היחידות שונות, אז</text>
+<text x="536.0" y="109.0" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">קוראים את הלוחות זה לצד זה ולא זה מול זה.</text>
+<text x="408.0" y="129.0" font-size="13" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">מועמדים ב־OSM (מספר)</text>
+<text x="203.0" y="129.0" font-size="13" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">מאגר, סיווג קרקעי (מגה־ואט)</text>
+<text x="418.0" y="156.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">דרום</text>
+<path d="M408.0,143.0 H281.6 Q278.6,143.0 278.6,146.0 V156.0 Q278.6,159.0 281.6,159.0 H408.0 Z" fill="#257de0"/>
+<text x="273.6" y="156.0" font-size="12.5" fill="#191919" text-anchor="end">149</text>
+<path d="M203.0,143.0 H76.0 Q73.0,143.0 73.0,146.0 V156.0 Q73.0,159.0 76.0,159.0 H203.0 Z" fill="#f47230"/>
+<text x="68.0" y="156.0" font-size="12.5" fill="#191919" text-anchor="end">1,587.4</text>
+<text x="418.0" y="184.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">צפון</text>
+<path d="M408.0,171.0 H375.4 Q372.4,171.0 372.4,174.0 V184.0 Q372.4,187.0 375.4,187.0 H408.0 Z" fill="#257de0"/>
+<text x="367.4" y="184.0" font-size="12.5" fill="#191919" text-anchor="end">41</text>
+<path d="M203.0,171.0 H175.4 Q172.4,171.0 172.4,174.0 V184.0 Q172.4,187.0 175.4,187.0 H203.0 Z" fill="#f47230"/>
+<text x="167.4" y="184.0" font-size="12.5" fill="#191919" text-anchor="end">374.0</text>
+<text x="418.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">יהודה ושומרון</text>
+<text x="406.0" y="212.0" font-size="12" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">אין אזור תואם</text>
+<path d="M203.0,199.0 H203.0 Q200.5,199.0 200.5,201.5 V212.5 Q200.5,215.0 203.0,215.0 H203.0 Z" fill="#f47230"/>
+<text x="195.5" y="212.0" font-size="12.5" fill="#191919" text-anchor="end">30.8</text>
+<text x="418.0" y="240.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">מרכז</text>
+<text x="403.0" y="240.0" font-size="12.5" fill="#191919" text-anchor="end">0</text>
+<path d="M203.0,227.0 H203.0 Q200.5,227.0 200.5,229.5 V240.5 Q200.5,243.0 203.0,243.0 H203.0 Z" fill="#f47230"/>
+<text x="195.5" y="240.0" font-size="12.5" fill="#191919" text-anchor="end">30.3</text>
+<text x="418.0" y="268.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">חיפה</text>
+<path d="M408.0,255.0 H408.0 Q407.1,255.0 407.1,255.9 V270.1 Q407.1,271.0 408.0,271.0 H408.0 Z" fill="#257de0"/>
+<text x="402.1" y="268.0" font-size="12.5" fill="#191919" text-anchor="end">1</text>
+<path d="M203.0,255.0 H203.0 Q201.6,255.0 201.6,256.4 V269.6 Q201.6,271.0 203.0,271.0 H203.0 Z" fill="#f47230"/>
+<text x="196.6" y="268.0" font-size="12.5" fill="#191919" text-anchor="end">17.2</text>
+<text x="418.0" y="296.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">ירושלים</text>
+<path d="M408.0,283.0 H408.0 Q407.1,283.0 407.1,283.9 V298.1 Q407.1,299.0 408.0,299.0 H408.0 Z" fill="#257de0"/>
+<text x="402.1" y="296.0" font-size="12.5" fill="#191919" text-anchor="end">1</text>
+<path d="M203.0,283.0 H203.0 Q201.7,283.0 201.7,284.3 V297.7 Q201.7,299.0 203.0,299.0 H203.0 Z" fill="#f47230"/>
+<text x="196.7" y="296.0" font-size="12.5" fill="#191919" text-anchor="end">16.4</text>
+<text x="418.0" y="324.0" font-size="13.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תל אביב</text>
+<text x="403.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="end">0</text>
+<text x="198.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="end">0</text>
+<line x1="408.0" y1="139.0" x2="408.0" y2="331.0" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="203.0" y1="139.0" x2="203.0" y2="331.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="536.0" y="362.6" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">ניתוח של SPFI. שתי העמודות לא מתאימות אחת לאחת: אובייקט ב־OSM יכול להיות מתקן</text>
+<text x="536.0" y="380.1" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">שלם או חלק ממנו, ושורה במאגר היא רישום ולא אתר. אין לחסר ביניהן. שורות OSM הן</text>
+<text x="536.0" y="397.7" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מועמדים ולא אתרים מאומתים; המערך הצף בהבונים לא נכלל בספירת OSM. ליהודה ושומרון</text>
+<text x="536.0" y="415.2" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">אין אזור נפרד בקובץ הגבולות ששימש ל־OSM.</text>
+<text x="536.0" y="434.1" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקורות: © תורמי OpenStreetMap, רישיון ODbL ‏(openstreetmap.org/copyright), נקרא בדצמבר</text>
+<text x="536.0" y="451.0" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">2026; קובץ מאגר רשות החשמל, אוקטובר 2026; גבולות מחוזות: geoBoundaries (מפושט).</text>
+<text x="536.0" y="467.8" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">תרשים: SPFI</text>
+</svg>
