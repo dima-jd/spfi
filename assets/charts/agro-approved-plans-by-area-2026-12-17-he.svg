@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="464" viewBox="0 0 560 464" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="464" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">התוכניות האגרו־וולטאיות המאושרות נמצאות בצפון</text>
+<text x="536.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">ובדרום</text>
+<text x="536.0" y="94.8" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">43 רשומות התוכנית המאושרות במאגר AGRO, לפי אזור</text>
+<line x1="408.0" y1="116.8" x2="408.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="408.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="325.0" y1="116.8" x2="325.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="325.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">5</text>
+<line x1="242.0" y1="116.8" x2="242.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="242.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">10</text>
+<line x1="159.0" y1="116.8" x2="159.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="159.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">15</text>
+<line x1="76.0" y1="116.8" x2="76.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="76.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">20</text>
+<line x1="408.0" y1="116.8" x2="408.0" y2="330.8" stroke="#bdbdbd" stroke-width="1"/>
+<path d="M408.0,122.8 H129.8 Q125.8,122.8 125.8,126.8 V140.8 Q125.8,144.8 129.8,144.8 H408.0 Z" fill="#257de0"/>
+<text x="418.0" y="138.8" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">צפון</text>
+<text x="118.8" y="138.8" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">17</text>
+<path d="M408.0,158.8 H129.8 Q125.8,158.8 125.8,162.8 V176.8 Q125.8,180.8 129.8,180.8 H408.0 Z" fill="#257de0"/>
+<text x="418.0" y="174.8" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">דרום</text>
+<text x="118.8" y="174.8" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">17</text>
+<path d="M408.0,194.8 H345.6 Q341.6,194.8 341.6,198.8 V212.8 Q341.6,216.8 345.6,216.8 H408.0 Z" fill="#257de0"/>
+<text x="418.0" y="210.8" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">רמת הגולן</text>
+<text x="334.6" y="210.8" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">4</text>
+<path d="M408.0,230.8 H362.2 Q358.2,230.8 358.2,234.8 V248.8 Q358.2,252.8 362.2,252.8 H408.0 Z" fill="#257de0"/>
+<text x="418.0" y="246.8" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">חיפה</text>
+<text x="351.2" y="246.8" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">3</text>
+<path d="M408.0,266.8 H395.4 Q391.4,266.8 391.4,270.8 V284.8 Q391.4,288.8 395.4,288.8 H408.0 Z" fill="#257de0"/>
+<text x="418.0" y="282.8" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">ירושלים</text>
+<text x="384.4" y="282.8" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">1</text>
+<path d="M408.0,302.8 H395.4 Q391.4,302.8 391.4,306.8 V320.8 Q391.4,324.8 395.4,324.8 H408.0 Z" fill="#257de0"/>
+<text x="418.0" y="310.8" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">ארצית, כמה</text>
+<text x="418.0" y="326.8" font-size="12.5" fill="#666666" text-anchor="end" direction="rtl" unicode-bidi="embed">מחוזות</text>
+<text x="384.4" y="318.8" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">1</text>
+<text x="536.0" y="390.3" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">רשומות תוכנית, לא חלקות מארחות כשירות: תוכנית יכולה לכסות כמה חלקות, והמאגר לא</text>
+<text x="536.0" y="407.9" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מראה אילו חלקות פעילות. אף אחת מהרשומות המאושרות לא נמצאת במחוזות מרכז ותל אביב.</text>
+<text x="536.0" y="426.7" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקור: מינהל התכנון, מאגר AGRO, נקרא ב־17 עד 18.12.2026; רמת הגולן היא ועדת התכנון 219.</text>
+<text x="536.0" y="443.6" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">תרשים: SPFI</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="612" viewBox="0 0 560 612" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="612" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Connected solar is concentrated in the South and</text>
+<text x="24.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" font-weight="700">the North</text>
+<text x="24.0" y="94.8" font-size="15" fill="#666666" text-anchor="start">Solar capacity in the Electricity Authority register by district label, cumulative</text>
+<text x="24.0" y="115.0" font-size="15" fill="#666666" text-anchor="start">(MW)</text>
+<rect x="24.0" y="125.0" width="12.0" height="12.0" fill="#84b9f3" rx="2"/>
+<text x="42.0" y="135.0" font-size="14" fill="#191919" text-anchor="start">To 31 Dec 2023</text>
+<rect x="158.1" y="125.0" width="12.0" height="12.0" fill="#257de0" rx="2"/>
+<text x="176.1" y="135.0" font-size="14" fill="#191919" text-anchor="start">To 30 Oct 2026</text>
+<line x1="150.0" y1="155.0" x2="150.0" y2="466.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="150.0" y="483.0" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="234.5" y1="155.0" x2="234.5" y2="466.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="234.5" y="483.0" font-size="12.5" fill="#666666" text-anchor="middle">1,000</text>
+<line x1="319.0" y1="155.0" x2="319.0" y2="466.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="319.0" y="483.0" font-size="12.5" fill="#666666" text-anchor="middle">2,000</text>
+<line x1="403.5" y1="155.0" x2="403.5" y2="466.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="403.5" y="483.0" font-size="12.5" fill="#666666" text-anchor="middle">3,000</text>
+<line x1="488.0" y1="155.0" x2="488.0" y2="466.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="488.0" y="483.0" font-size="12.5" fill="#666666" text-anchor="middle">4,000</text>
+<line x1="150.0" y1="155.0" x2="150.0" y2="466.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="140.0" y="179.0" font-size="13.5" fill="#191919" text-anchor="end">South</text>
+<path d="M150.0,161.0 H359.4 Q362.4,161.0 362.4,164.0 V170.0 Q362.4,173.0 359.4,173.0 H150.0 Z" fill="#84b9f3"/>
+<text x="367.4" y="171.5" font-size="11.5" fill="#191919" text-anchor="start">2,514</text>
+<path d="M150.0,175.0 H442.4 Q445.4,175.0 445.4,178.0 V184.0 Q445.4,187.0 442.4,187.0 H150.0 Z" fill="#257de0"/>
+<text x="450.4" y="185.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">3,496</text>
+<text x="140.0" y="218.0" font-size="13.5" fill="#191919" text-anchor="end">North</text>
+<path d="M150.0,200.0 H252.2 Q255.2,200.0 255.2,203.0 V209.0 Q255.2,212.0 252.2,212.0 H150.0 Z" fill="#84b9f3"/>
+<text x="260.2" y="210.5" font-size="11.5" fill="#191919" text-anchor="start">1,244</text>
+<path d="M150.0,214.0 H359.6 Q362.6,214.0 362.6,217.0 V223.0 Q362.6,226.0 359.6,226.0 H150.0 Z" fill="#257de0"/>
+<text x="367.6" y="224.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">2,516</text>
+<text x="140.0" y="257.0" font-size="13.5" fill="#191919" text-anchor="end">Centre</text>
+<path d="M150.0,239.0 H201.2 Q204.2,239.0 204.2,242.0 V248.0 Q204.2,251.0 201.2,251.0 H150.0 Z" fill="#84b9f3"/>
+<text x="209.2" y="249.5" font-size="11.5" fill="#191919" text-anchor="start">642</text>
+<path d="M150.0,253.0 H222.9 Q225.9,253.0 225.9,256.0 V262.0 Q225.9,265.0 222.9,265.0 H150.0 Z" fill="#257de0"/>
+<text x="230.9" y="263.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">899</text>
+<text x="140.0" y="296.0" font-size="13.5" fill="#191919" text-anchor="end">Haifa</text>
+<path d="M150.0,278.0 H173.5 Q176.5,278.0 176.5,281.0 V287.0 Q176.5,290.0 173.5,290.0 H150.0 Z" fill="#84b9f3"/>
+<text x="181.5" y="288.5" font-size="11.5" fill="#191919" text-anchor="start">313</text>
+<path d="M150.0,292.0 H184.1 Q187.1,292.0 187.1,295.0 V301.0 Q187.1,304.0 184.1,304.0 H150.0 Z" fill="#257de0"/>
+<text x="192.1" y="302.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">440</text>
+<text x="140.0" y="335.0" font-size="13.5" fill="#191919" text-anchor="end">Judea and Samaria</text>
+<path d="M150.0,317.0 H163.1 Q166.1,317.0 166.1,320.0 V326.0 Q166.1,329.0 163.1,329.0 H150.0 Z" fill="#84b9f3"/>
+<text x="171.1" y="327.5" font-size="11.5" fill="#191919" text-anchor="start">191</text>
+<path d="M150.0,331.0 H179.5 Q182.5,331.0 182.5,334.0 V340.0 Q182.5,343.0 179.5,343.0 H150.0 Z" fill="#257de0"/>
+<text x="187.5" y="341.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">384</text>
+<text x="140.0" y="374.0" font-size="13.5" fill="#191919" text-anchor="end">Jerusalem</text>
+<path d="M150.0,356.0 H157.6 Q160.6,356.0 160.6,359.0 V365.0 Q160.6,368.0 157.6,368.0 H150.0 Z" fill="#84b9f3"/>
+<text x="165.6" y="366.5" font-size="11.5" fill="#191919" text-anchor="start">125</text>
+<path d="M150.0,370.0 H163.4 Q166.4,370.0 166.4,373.0 V379.0 Q166.4,382.0 163.4,382.0 H150.0 Z" fill="#257de0"/>
+<text x="171.4" y="380.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">194</text>
+<text x="140.0" y="413.0" font-size="13.5" fill="#191919" text-anchor="end">Tel Aviv</text>
+<path d="M150.0,395.0 H151.2 Q154.2,395.0 154.2,398.0 V404.0 Q154.2,407.0 151.2,407.0 H150.0 Z" fill="#84b9f3"/>
+<text x="159.2" y="405.5" font-size="11.5" fill="#191919" text-anchor="start">50</text>
+<path d="M150.0,409.0 H154.3 Q157.3,409.0 157.3,412.0 V418.0 Q157.3,421.0 154.3,421.0 H150.0 Z" fill="#257de0"/>
+<text x="162.3" y="419.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">86</text>
+<text x="140.0" y="452.0" font-size="13.5" fill="#191919" text-anchor="end">Other</text>
+<path d="M150.0,434.0 H162.6 Q165.6,434.0 165.6,437.0 V443.0 Q165.6,446.0 162.6,446.0 H150.0 Z" fill="#84b9f3"/>
+<text x="170.6" y="444.5" font-size="11.5" fill="#191919" text-anchor="start">185</text>
+<path d="M150.0,448.0 H162.7 Q165.7,448.0 165.7,451.0 V457.0 Q165.7,460.0 162.7,460.0 H150.0 Z" fill="#257de0"/>
+<text x="170.7" y="458.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">186</text>
+<text x="24.0" y="520.5" font-size="13" fill="#666666" text-anchor="start">SPFI analysis of a saved copy of the October 2026 register file, by commercial operation</text>
+<text x="24.0" y="538.1" font-size="13" fill="#666666" text-anchor="start">date. Rows are register entries, not unique plants, and the file does not say which are on</text>
+<text x="24.0" y="555.6" font-size="13" fill="#666666" text-anchor="start">roofs. &quot;Other&quot; is the register&#x27;s own label for entries outside its seven districts. Solar</text>
+<text x="24.0" y="573.2" font-size="13" fill="#666666" text-anchor="start">thermal is excluded.</text>
+<text x="24.0" y="592.1" font-size="12.5" fill="#666666" text-anchor="start">Source: Electricity Authority, connected generation facilities file (October 2026). Chart: SPFI</text>
+</svg>

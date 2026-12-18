@@ -1165,3 +1165,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "solar-approval-what-it-binds": "sheep"
 });
+
+// Feature: regional solar potential: illustrative Ketura (Arava) field photo, not a site measured in the story
+Object.assign(assignments, {
+  "israel-solar-potential-by-region": "commons-israel-july-solar-data-window"
+});

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="632" viewBox="0 0 560 632" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="632" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Summer sun is nearly the same everywhere; winter</text>
+<text x="24.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" font-weight="700">sun favours the south</text>
+<text x="24.0" y="94.8" font-size="15" fill="#666666" text-anchor="start">Average daily global radiation, January and July, measuring stations from</text>
+<text x="24.0" y="115.0" font-size="15" fill="#666666" text-anchor="start">north to south (kWh per m²)</text>
+<rect x="24.0" y="125.0" width="12.0" height="12.0" fill="#84b9f3" rx="2"/>
+<text x="42.0" y="135.0" font-size="14" fill="#191919" text-anchor="start">January</text>
+<rect x="109.8" y="125.0" width="12.0" height="12.0" fill="#f47230" rx="2"/>
+<text x="127.8" y="135.0" font-size="14" fill="#191919" text-anchor="start">July</text>
+<line x1="142.0" y1="155.0" x2="142.0" y2="506.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="142.0" y="521.0" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="257.3" y1="155.0" x2="257.3" y2="506.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="257.3" y="521.0" font-size="12.5" fill="#666666" text-anchor="middle">3</text>
+<line x1="372.7" y1="155.0" x2="372.7" y2="506.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="372.7" y="521.0" font-size="12.5" fill="#666666" text-anchor="middle">6</text>
+<line x1="488.0" y1="155.0" x2="488.0" y2="506.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="488.0" y="521.0" font-size="12.5" fill="#666666" text-anchor="middle">9</text>
+<line x1="142.0" y1="155.0" x2="142.0" y2="506.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="132.0" y="170.5" font-size="13.5" fill="#191919" text-anchor="end">Merom Golan</text>
+<text x="132.0" y="185.5" font-size="12" fill="#666666" text-anchor="end">Golan Heights</text>
+<path d="M142.0,161.0 H241.6 Q244.6,161.0 244.6,164.0 V169.0 Q244.6,172.0 241.6,172.0 H142.0 Z" fill="#84b9f3"/>
+<text x="249.6" y="170.5" font-size="11.5" fill="#191919" text-anchor="start">2.67</text>
+<path d="M142.0,174.0 H458.9 Q461.9,174.0 461.9,177.0 V182.0 Q461.9,185.0 458.9,185.0 H142.0 Z" fill="#f47230"/>
+<text x="466.9" y="183.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">8.32</text>
+<text x="132.0" y="213.0" font-size="13.5" fill="#191919" text-anchor="end">Technion, Haifa</text>
+<path d="M142.0,196.0 H237.0 Q240.0,196.0 240.0,199.0 V204.0 Q240.0,207.0 237.0,207.0 H142.0 Z" fill="#84b9f3"/>
+<text x="245.0" y="205.5" font-size="11.5" fill="#191919" text-anchor="start">2.55</text>
+<path d="M142.0,209.0 H442.7 Q445.7,209.0 445.7,212.0 V217.0 Q445.7,220.0 442.7,220.0 H142.0 Z" fill="#f47230"/>
+<text x="450.7" y="218.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">7.90</text>
+<text x="132.0" y="240.5" font-size="13.5" fill="#191919" text-anchor="end">Tzemah</text>
+<text x="132.0" y="255.5" font-size="12" fill="#666666" text-anchor="end">Kinneret</text>
+<path d="M142.0,231.0 H246.3 Q249.3,231.0 249.3,234.0 V239.0 Q249.3,242.0 246.3,242.0 H142.0 Z" fill="#84b9f3"/>
+<text x="254.3" y="240.5" font-size="11.5" fill="#191919" text-anchor="start">2.79</text>
+<path d="M142.0,244.0 H441.6 Q444.6,244.0 444.6,247.0 V252.0 Q444.6,255.0 441.6,255.0 H142.0 Z" fill="#f47230"/>
+<text x="449.6" y="253.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">7.87</text>
+<text x="132.0" y="283.0" font-size="13.5" fill="#191919" text-anchor="end">Ein HaShofet</text>
+<path d="M142.0,266.0 H247.8 Q250.8,266.0 250.8,269.0 V274.0 Q250.8,277.0 247.8,277.0 H142.0 Z" fill="#84b9f3"/>
+<text x="255.8" y="275.5" font-size="11.5" fill="#191919" text-anchor="start">2.83</text>
+<path d="M142.0,279.0 H448.1 Q451.1,279.0 451.1,282.0 V287.0 Q451.1,290.0 448.1,290.0 H142.0 Z" fill="#f47230"/>
+<text x="456.1" y="288.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">8.04</text>
+<text x="132.0" y="310.5" font-size="13.5" fill="#191919" text-anchor="end">Beit Dagan</text>
+<text x="132.0" y="325.5" font-size="12" fill="#666666" text-anchor="end">centre</text>
+<path d="M142.0,301.0 H249.0 Q252.0,301.0 252.0,304.0 V309.0 Q252.0,312.0 249.0,312.0 H142.0 Z" fill="#84b9f3"/>
+<text x="257.0" y="310.5" font-size="11.5" fill="#191919" text-anchor="start">2.86</text>
+<path d="M142.0,314.0 H439.3 Q442.3,314.0 442.3,317.0 V322.0 Q442.3,325.0 439.3,325.0 H142.0 Z" fill="#f47230"/>
+<text x="447.3" y="323.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">7.81</text>
+<text x="132.0" y="345.5" font-size="13.5" fill="#191919" text-anchor="end">Gilgal</text>
+<text x="132.0" y="360.5" font-size="12" fill="#666666" text-anchor="end">Jordan Valley</text>
+<path d="M142.0,336.0 H249.7 Q252.7,336.0 252.7,339.0 V344.0 Q252.7,347.0 249.7,347.0 H142.0 Z" fill="#84b9f3"/>
+<text x="257.7" y="345.5" font-size="11.5" fill="#191919" text-anchor="start">2.88</text>
+<path d="M142.0,349.0 H437.7 Q440.7,349.0 440.7,352.0 V357.0 Q440.7,360.0 437.7,360.0 H142.0 Z" fill="#f47230"/>
+<text x="445.7" y="358.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">7.77</text>
+<text x="132.0" y="388.0" font-size="13.5" fill="#191919" text-anchor="end">Jerusalem</text>
+<path d="M142.0,371.0 H249.3 Q252.3,371.0 252.3,374.0 V379.0 Q252.3,382.0 249.3,382.0 H142.0 Z" fill="#84b9f3"/>
+<text x="257.3" y="380.5" font-size="11.5" fill="#191919" text-anchor="start">2.87</text>
+<path d="M142.0,384.0 H455.8 Q458.8,384.0 458.8,387.0 V392.0 Q458.8,395.0 455.8,395.0 H142.0 Z" fill="#f47230"/>
+<text x="463.8" y="393.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">8.24</text>
+<text x="132.0" y="423.0" font-size="13.5" fill="#191919" text-anchor="end">Negba</text>
+<path d="M142.0,406.0 H260.5 Q263.5,406.0 263.5,409.0 V414.0 Q263.5,417.0 260.5,417.0 H142.0 Z" fill="#84b9f3"/>
+<text x="268.5" y="415.5" font-size="11.5" fill="#191919" text-anchor="start">3.16</text>
+<path d="M142.0,419.0 H447.7 Q450.7,419.0 450.7,422.0 V427.0 Q450.7,430.0 447.7,430.0 H142.0 Z" fill="#f47230"/>
+<text x="455.7" y="428.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">8.03</text>
+<text x="132.0" y="458.0" font-size="13.5" fill="#191919" text-anchor="end">Be&#x27;er Sheva</text>
+<path d="M142.0,441.0 H254.3 Q257.3,441.0 257.3,444.0 V449.0 Q257.3,452.0 254.3,452.0 H142.0 Z" fill="#84b9f3"/>
+<text x="262.3" y="450.5" font-size="11.5" fill="#191919" text-anchor="start">3.00</text>
+<path d="M142.0,454.0 H438.1 Q441.1,454.0 441.1,457.0 V462.0 Q441.1,465.0 438.1,465.0 H142.0 Z" fill="#f47230"/>
+<text x="446.1" y="463.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">7.78</text>
+<text x="132.0" y="485.5" font-size="13.5" fill="#191919" text-anchor="end">Yotvata</text>
+<text x="132.0" y="500.5" font-size="12" fill="#666666" text-anchor="end">Arava</text>
+<path d="M142.0,476.0 H264.7 Q267.7,476.0 267.7,479.0 V484.0 Q267.7,487.0 264.7,487.0 H142.0 Z" fill="#84b9f3"/>
+<text x="272.7" y="485.5" font-size="11.5" fill="#191919" text-anchor="start">3.27</text>
+<path d="M142.0,489.0 H447.3 Q450.3,489.0 450.3,492.0 V497.0 Q450.3,500.0 447.3,500.0 H142.0 Z" fill="#f47230"/>
+<text x="455.3" y="498.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="700">8.02</text>
+<text x="24.0" y="558.5" font-size="13" fill="#666666" text-anchor="start">Station measurements for 2014 to 2017 as published in the atlas. More sunshine does</text>
+<text x="24.0" y="576.1" font-size="13" fill="#666666" text-anchor="start">not mean more solar is possible: roofs, land and grid room decide that.</text>
+<text x="24.0" y="595.0" font-size="12.5" fill="#666666" text-anchor="start">Source: Israel Meteorological Service, solar radiation atlas for Israel (July 2020), table 1.</text>
+<text x="24.0" y="611.8" font-size="12.5" fill="#666666" text-anchor="start">Chart: SPFI</text>
+</svg>

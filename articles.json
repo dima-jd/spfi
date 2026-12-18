@@ -4226,6 +4226,550 @@
           ],
           "note": "בסך הכול 129 תוכניות: 43 מאושרות, 22 בהפקדה, 64 בתנאי סף. תוכנית המסגרת הארצית למחקר (מאושרת) אינה מוצגת. רמת הגולן כוללת תוכניות שמספרן מתחיל ב־219. אלה תוכניות, לא חלקות כשירות: רק חלקות פעילות מאושרות יכולות לארח פיילוט, וכמה מהן כשירות אינו פומבי."
         }
+      },
+      {
+        "src": "/assets/charts/pilot-call-steps-en.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Six numbered steps: an industrial company doing agrivoltaic R&D applies; it needs an approved, active plot in the Planning Administration register and a letter of intent; it names a regulatory barrier to test; it files the form, budget workbook, certificate of incorporation and letter of intent by 17 February 2027 at noon; a reviewer gives an opinion and the Research Committee sets budget, grant rate of 20% to 50% and conditions; if approved, the pilot runs up to 36 months to at least TRL 6 with quarterly ministry meetings. A note says selection is not a permit, exemption or promise of relief."
+        },
+        "caption": {
+          "en": "The call step by step, as SPFI reads it. Selection brings a grant and guidance, not a permit, an exemption or a promise of regulatory relief."
+        },
+        "credit": "SPFI diagram; source: Israel Innovation Authority call",
+        "sourceUrl": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The call, step by step",
+            "he": "הקול הקורא, שלב אחר שלב"
+          },
+          "headers": {
+            "en": [
+              "Step",
+              "What it takes"
+            ],
+            "he": [
+              "שלב",
+              "מה נדרש"
+            ]
+          },
+          "rows": [
+            [
+              "The applicant",
+              "An industrial company doing R&D for commercial use in agrivoltaics"
+            ],
+            [
+              "The host plot",
+              "An approved, active plot in the Planning Administration register, with a letter of intent from the site"
+            ],
+            [
+              "The barrier",
+              "A named regulatory barrier to test"
+            ],
+            [
+              "The application",
+              "Form, budget workbook, certificate of incorporation, letter of intent; by 17 Feb 2027, 12:00"
+            ],
+            [
+              "The decision",
+              "Reviewer opinion, then the Research Committee sets budget, rate (20% to 50%) and conditions"
+            ],
+            [
+              "If approved",
+              "Up to 36 months to at least TRL 6; ministry contact point and quarterly meetings"
+            ]
+          ],
+          "note": "A simplified reading of the call, not an official diagram."
+        }
+      },
+      {
+        "src": "/assets/charts/pilot-call-steps-he.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "he": "שישה שלבים ממוספרים: תאגיד תעשייתי שמבצע מו״פ אגרו־וולטאי מגיש; הוא צריך חלקה פעילה מאושרת באוגדן של מינהל התכנון ומכתב כוונות; הוא מגדיר חסם רגולטורי לבדיקה; הוא מגיש טופס, גיליון תקציב, תעודת התאגדות ומכתב כוונות עד 17 בפברואר 2027 בצהריים; בודק נותן חוות דעת וועדת המחקר קובעת תקציב, שיעור מענק של 20% עד 50% ותנאים; אם אושר, הפיילוט נמשך עד 36 חודשים לפחות עד TRL 6 עם פגישות רבעוניות עם המשרדים. הערה אומרת שבחירה אינה היתר, פטור או הבטחה להקלה."
+        },
+        "caption": {
+          "he": "הקול הקורא שלב אחר שלב, בקריאה של SPFI. בחירה מביאה מענק וליווי, לא היתר, לא פטור ולא הבטחה להקלה רגולטורית."
+        },
+        "credit": "תרשים SPFI; מקור: הקול הקורא של רשות החדשנות",
+        "sourceUrl": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The call, step by step",
+            "he": "הקול הקורא, שלב אחר שלב"
+          },
+          "headers": {
+            "en": [
+              "Step",
+              "What it takes"
+            ],
+            "he": [
+              "שלב",
+              "מה נדרש"
+            ]
+          },
+          "rows": [
+            [
+              "המגיש",
+              "תאגיד תעשייתי שמבצע מחקר ופיתוח לצרכים מסחריים בתחום האגרו־וולטאי"
+            ],
+            [
+              "החלקה המארחת",
+              "חלקה פעילה מאושרת באוגדן של מינהל התכנון, עם מכתב כוונות מהאתר"
+            ],
+            [
+              "החסם",
+              "חסם רגולטורי מוגדר לבדיקה"
+            ],
+            [
+              "הבקשה",
+              "טופס, גיליון תקציב, תעודת התאגדות, מכתב כוונות; עד 17.2.2027, 12:00"
+            ],
+            [
+              "ההחלטה",
+              "חוות דעת של בודק, ואז ועדת המחקר קובעת תקציב, שיעור (20% עד 50%) ותנאים"
+            ],
+            [
+              "אם אושר",
+              "עד 36 חודשים לפחות ל־TRL 6; איש קשר במשרדים ופגישות רבעוניות"
+            ]
+          ],
+          "note": "קריאה מפושטת של הקול הקורא, לא תרשים רשמי."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-in-process-stages-2026-12-17-en.svg",
+        "afterParagraph": 6,
+        "alt": {
+          "en": "Bar chart of the 86 AGRO plan records not yet approved: 64, or 74%, at the threshold-conditions stage and 22, or 26%, with a deposit notice published. None can host a pilot, because the call needs an approved, active plot."
+        },
+        "caption": {
+          "en": "The 86 AGRO plan records not yet approved: 64 at threshold conditions and 22 at deposit. Plan records, not eligible host plots."
+        },
+        "credit": "SPFI chart; data: Planning Administration AGRO register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "AGRO plan records not yet approved, by stage",
+            "he": "רשומות תוכנית ב־AGRO שעוד לא אושרו, לפי שלב"
+          },
+          "headers": {
+            "en": [
+              "Stage",
+              "Records",
+              "Share"
+            ],
+            "he": [
+              "שלב",
+              "רשומות",
+              "שיעור"
+            ]
+          },
+          "rows": [
+            [
+              "Threshold conditions",
+              64,
+              "74%"
+            ],
+            [
+              "Deposit notice published",
+              22,
+              "26%"
+            ]
+          ],
+          "note": "Read 17 to 18 Dec 2026. The other 43 of 129 records are approved."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-in-process-stages-2026-12-17-he.svg",
+        "afterParagraph": 6,
+        "alt": {
+          "he": "תרשים עמודות של 86 רשומות התוכנית במאגר AGRO שעוד לא אושרו: 64, או 74%, בשלב תנאי הסף, ו־22, או 26%, עם הודעת הפקדה שפורסמה. אף אחת לא יכולה לארח פיילוט, כי הקול הקורא דורש חלקה פעילה מאושרת."
+        },
+        "caption": {
+          "he": "86 רשומות התוכנית במאגר AGRO שעוד לא אושרו: 64 בתנאי סף ו־22 בהפקדה. רשומות תוכנית, לא חלקות מארחות כשירות."
+        },
+        "credit": "תרשים SPFI; נתונים: מאגר AGRO של מינהל התכנון",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "AGRO plan records not yet approved, by stage",
+            "he": "רשומות תוכנית ב־AGRO שעוד לא אושרו, לפי שלב"
+          },
+          "headers": {
+            "en": [
+              "Stage",
+              "Records",
+              "Share"
+            ],
+            "he": [
+              "שלב",
+              "רשומות",
+              "שיעור"
+            ]
+          },
+          "rows": [
+            [
+              "תנאי סף",
+              64,
+              "74%"
+            ],
+            [
+              "פורסמה הודעת הפקדה",
+              22,
+              "26%"
+            ]
+          ],
+          "note": "נקרא ב־17 עד 18.12.2026. 43 הרשומות האחרות מתוך 129 מאושרות."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-approved-plans-by-area-2026-12-17-en.svg",
+        "afterParagraph": 7,
+        "alt": {
+          "en": "Bar chart of the 43 approved AGRO plan records: 17 in the North, 17 in the South, 4 in the Golan Heights, 3 in Haifa, 1 in Jerusalem and 1 national plan. None in the Central or Tel Aviv districts."
+        },
+        "caption": {
+          "en": "The 43 approved AGRO plan records by area. Plan records, not eligible host plots: a plan can cover several plots, and the register does not show which are active."
+        },
+        "credit": "SPFI chart; data: Planning Administration AGRO register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Approved AGRO plan records, by area",
+            "he": "רשומות תוכנית מאושרות ב־AGRO, לפי אזור"
+          },
+          "headers": {
+            "en": [
+              "Area",
+              "Approved records"
+            ],
+            "he": [
+              "אזור",
+              "רשומות מאושרות"
+            ]
+          },
+          "rows": [
+            [
+              "North",
+              17
+            ],
+            [
+              "South",
+              17
+            ],
+            [
+              "Golan Heights",
+              4
+            ],
+            [
+              "Haifa",
+              3
+            ],
+            [
+              "Jerusalem",
+              1
+            ],
+            [
+              "National, several districts",
+              1
+            ]
+          ],
+          "note": "Read 17 to 18 Dec 2026. Golan Heights is planning committee code 219."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-approved-plans-by-area-2026-12-17-he.svg",
+        "afterParagraph": 7,
+        "alt": {
+          "he": "תרשים עמודות של 43 רשומות התוכנית המאושרות במאגר AGRO: 17 בצפון, 17 בדרום, 4 ברמת הגולן, 3 בחיפה, 1 בירושלים ותוכנית ארצית אחת. אף אחת במחוזות מרכז ותל אביב."
+        },
+        "caption": {
+          "he": "43 רשומות התוכנית המאושרות במאגר AGRO לפי אזור. רשומות תוכנית, לא חלקות מארחות כשירות: תוכנית יכולה לכסות כמה חלקות, והמאגר לא מראה אילו פעילות."
+        },
+        "credit": "תרשים SPFI; נתונים: מאגר AGRO של מינהל התכנון",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Approved AGRO plan records, by area",
+            "he": "רשומות תוכנית מאושרות ב־AGRO, לפי אזור"
+          },
+          "headers": {
+            "en": [
+              "Area",
+              "Approved records"
+            ],
+            "he": [
+              "אזור",
+              "רשומות מאושרות"
+            ]
+          },
+          "rows": [
+            [
+              "צפון",
+              17
+            ],
+            [
+              "דרום",
+              17
+            ],
+            [
+              "רמת הגולן",
+              4
+            ],
+            [
+              "חיפה",
+              3
+            ],
+            [
+              "ירושלים",
+              1
+            ],
+            [
+              "ארצית, כמה מחוזות",
+              1
+            ]
+          ],
+          "note": "נקרא ב־17 עד 18.12.2026. רמת הגולן היא ועדת התכנון 219."
+        }
+      },
+      {
+        "src": "/assets/charts/bar-ilan-wheat-measurement-setup-en.svg",
+        "afterParagraph": 16,
+        "alt": {
+          "en": "Schematic of 19 wheat rows across an 8-metre corridor between an eastern and a western tracking array mounted 1.7 metres high, row 1 under the eastern array and row 19 under the western one, with a light sensor in every row. Notes: 17 containers per row, rows in three blocks, a reference sensor 5 metres above the field, and a 5.5 tonnes per hectare benchmark from published open-field figures, not a control plot."
+        },
+        "caption": {
+          "en": "How a separate Bar-Ilan wheat study measured light row by row in the 2025–26 season. Its yield benchmark came from outside the trial; there was no control plot."
+        },
+        "credit": "SPFI diagram; source: Ben Naim and Cohen, Agronomy (2026)",
+        "sourceUrl": "https://doi.org/10.3390/agronomy16161530",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The wheat trial setup",
+            "he": "מערך ניסוי החיטה"
+          },
+          "headers": {
+            "en": [
+              "Item",
+              "Value"
+            ],
+            "he": [
+              "פריט",
+              "ערך"
+            ]
+          },
+          "rows": [
+            [
+              "Rows",
+              "19, one light sensor each"
+            ],
+            [
+              "Corridor between arrays",
+              "8 m"
+            ],
+            [
+              "Array height",
+              "1.7 m"
+            ],
+            [
+              "Containers per row",
+              "17"
+            ],
+            [
+              "Reference light sensor",
+              "5 m above the field"
+            ],
+            [
+              "Yield benchmark",
+              "5.5 t/ha, from outside the trial"
+            ]
+          ],
+          "note": "Funded by Doral Energy; the paper says the funder had no role in design or analysis."
+        }
+      },
+      {
+        "src": "/assets/charts/bar-ilan-wheat-measurement-setup-he.svg",
+        "afterParagraph": 16,
+        "alt": {
+          "he": "סכמה של 19 שורות חיטה במעבר של 8 מטרים בין מערך עוקב מזרחי למערך מערבי בגובה 1.7 מטרים, שורה 1 מתחת למערך המזרחי ושורה 19 מתחת למערבי, עם חיישן אור בכל שורה. הערות: 17 מכלים בשורה, שורות בשלושה בלוקים, חיישן ייחוס 5 מטרים מעל השדה, ויבול ייחוס של 5.5 טון להקטר מנתונים שפורסמו לשדה פתוח, לא חלקת ביקורת."
+        },
+        "caption": {
+          "he": "איך מחקר חיטה נפרד בבר־אילן מדד אור שורה אחר שורה בעונת 2025–26. יבול הייחוס שלו הגיע מחוץ לניסוי; לא הייתה חלקת ביקורת."
+        },
+        "credit": "תרשים SPFI; מקור: בן נעים וכהן, Agronomy (2026)",
+        "sourceUrl": "https://doi.org/10.3390/agronomy16161530",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The wheat trial setup",
+            "he": "מערך ניסוי החיטה"
+          },
+          "headers": {
+            "en": [
+              "Item",
+              "Value"
+            ],
+            "he": [
+              "פריט",
+              "ערך"
+            ]
+          },
+          "rows": [
+            [
+              "שורות",
+              "19, חיישן אור בכל אחת"
+            ],
+            [
+              "מעבר בין המערכים",
+              "8 מ׳"
+            ],
+            [
+              "גובה המערכים",
+              "1.7 מ׳"
+            ],
+            [
+              "מכלים בשורה",
+              "17"
+            ],
+            [
+              "חיישן אור לייחוס",
+              "5 מ׳ מעל השדה"
+            ],
+            [
+              "יבול ייחוס",
+              "5.5 טון להקטר, מחוץ לניסוי"
+            ]
+          ],
+          "note": "במימון דורל אנרגיה; לפי המאמר, למממן לא היה תפקיד בתכנון או בניתוח."
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
+        "afterParagraph": 8,
+        "alt": {
+          "en": "Fruit trees growing in rows under raised solar panels in Israel"
+        },
+        "caption": {
+          "en": "An agrivoltaic orchard in Israel, 2021. Illustrative: the source does not name the orchard, crop or operator, and the photo is not evidence of an application to the call."
+        },
+        "credit": "Kinglir2026 / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
+        "afterParagraph": 8,
+        "alt": {
+          "he": "עצי פרי בשורות מתחת לפאנלים סולאריים מוגבהים בישראל"
+        },
+        "caption": {
+          "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה: המקור לא מציין את שם המטע, הגידול או המפעיל, והתמונה אינה ראיה להגשה לקול הקורא."
+        },
+        "credit": "Kinglir2026 / ויקישיתוף, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
+        "afterParagraph": 14,
+        "alt": {
+          "en": "Rows of vertical solar panels standing in grassland beside a motorway in Germany"
+        },
+        "caption": {
+          "en": "Vertical bifacial modules at Aasen near Donaueschingen, Germany, with grassland lanes between the rows. A comparison from abroad, not an Israeli pilot."
+        },
+        "credit": "Tobi Kellner / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_7.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
+        "afterParagraph": 14,
+        "alt": {
+          "he": "שורות של פאנלים סולאריים אנכיים בשטח עשב ליד כביש מהיר בגרמניה"
+        },
+        "caption": {
+          "he": "מודולים דו־צדדיים אנכיים באאסן ליד דונאואשינגן, גרמניה, עם רצועות עשב בין השורות. השוואה מחו״ל, לא פיילוט ישראלי."
+        },
+        "credit": "Tobi Kellner / ויקישיתוף, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_7.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
+        "afterParagraph": 18,
+        "alt": {
+          "en": "Solar panels on a pergola-style frame above grapevines in Italy"
+        },
+        "caption": {
+          "en": "An experimental shading structure over a vineyard in Valpolicella, Italy, from work described as 2009 to 2011. A comparison from abroad, not an Israeli pilot."
+        },
+        "credit": "Emilio Roggero / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaico_Pergola_agricola_ombreggiante_Svolta_Iperverde_JP_Univr_Valpolicella_2009_2011.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
+        "afterParagraph": 18,
+        "alt": {
+          "he": "פאנלים סולאריים על מבנה פרגולה מעל גפנים באיטליה"
+        },
+        "caption": {
+          "he": "מבנה הצללה ניסיוני מעל כרם בוואלפוליצ׳לה, איטליה, מעבודה שתוארה כשנים 2009 עד 2011. השוואה מחו״ל, לא פיילוט ישראלי."
+        },
+        "credit": "Emilio Roggero / ויקישיתוף, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaico_Pergola_agricola_ombreggiante_Svolta_Iperverde_JP_Univr_Valpolicella_2009_2011.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
       }
     ],
     "mapLinks": [
@@ -5634,6 +6178,558 @@
     ]
   },
   {
+    "id": "israel-solar-potential-by-region",
+    "topic": "industry",
+    "title": {
+      "en": "Where can Israel add solar? It depends on more than sunshine",
+      "he": "איפה ישראל יכולה להוסיף סולאר? זה תלוי ביותר משמש"
+    },
+    "excerpt": {
+      "en": "At the end of 2023 Tel Aviv–Yafo used about 4% of its modelled rooftop potential, Tirat Carmel 21%. The sun is not the reason: in July every measuring station in the country gets about the same light. SPFI looked at what does differ from place to place, roofs, land, the electricity grid and the yardstick itself, and at what a fair regional comparison would need.",
+      "he": "בסוף 2023 ניצלה תל אביב–יפו כ־4% מפוטנציאל הגגות המחושב שלה, וטירת כרמל 21%. השמש היא לא הסיבה: ביולי כל תחנות המדידה בארץ מקבלות בערך אותו אור. SPFI בדקה מה כן משתנה ממקום למקום, הגגות, הקרקע, רשת החשמל והסרגל עצמו, ומה צריך כדי להשוות בין אזורים בהגינות."
+    },
+    "body": {
+      "en": [
+        "At the end of 2023 Tel Aviv–Yafo had about 11 MW of solar on its roofs out of a modelled potential of 272.5 MW, or 4%. Holon had 10 MW out of 114.5 MW (9%), Tirat Carmel 4 MW out of 18.8 MW (21%) and Jatt 0.18 MW out of 16.8 MW (1%). The figures come from the State Comptroller's audit of solar in the urban space, published in June 2026, which examined these four local authorities in 2025.",
+        "Those four numbers are easy to read as a league table. They are not one. The potential is the Energy Ministry's dual-use index, built on Electricity Authority work from August 2020: it counts systems of up to 700 kW on existing roofs across the whole municipal area, homes and businesses included, not only city hall's own buildings. The Authority calculated conservative, medium and ambitious coefficients for how much roof can carry panels; the ministry chose the medium one \"to drive action\", the report says. Change the coefficient and every percentage moves.",
+        "Tirat Carmel shows why the measure needs care. It has the highest share of the four, yet the Comptroller found that the municipality had installed no systems on its own roofs. The 21% sits on homes, state buildings and private buildings. Tel Aviv, at 4%, has about 115 systems with about 9 MW on roofs the city owns, and planned 18 more systems in 2025 and 20 in 2026. A city can do a lot on its own roofs and still score low, or very little and score high.",
+        "Nationally, the same index put local authorities at about 2,700 MW out of 11,400 MW of potential, or 23%, at the end of 2023. Municipalities and local councils used 15% of theirs (1,000 of 6,900 MW). Regional councils, which cover most of the country's villages, kibbutzim and moshavim, used 38% (1,700 of 4,500 MW). About 60% of the rooftop potential lies in urban space, where use is lowest.",
+        "When the ministry first published the index in December 2024, the national share had risen from 19% to 23% in a year, and 450 MW was added in 2023, about 42% of the renewable capacity added that year, according to ice. The same report listed Beit Shemesh at 27%, Be'er Sheva at 25%, Ashdod at 24%, Ashkelon at 23% and Kfar Saba at 17%. Then energy minister Eli Cohen said the ministry was proud to present an index that gives local authorities information about their own progress (translated by SPFI).",
+        "Sunshine does not explain the gap. The Israel Meteorological Service's radiation atlas lists average daily global radiation at ten stations for 2014 to 2017. In July all ten get between 7.77 and 8.32 kWh per square metre a day, and the highest is Merom Golan in the Golan Heights, not the Negev. In January the range is 2.55 at the Technion in Haifa to 3.27 at Yotvata in the Arava, so a southern system does produce more in winter. Over a year the difference between stations is far smaller than the difference between a 4% city and a 21% city.",
+        "Roofs explain much more. In the ministry's draft renewable energy strategy of May 2026, which maps about 25 GW of potential at medium-high feasibility or better, roofs of detached homes hold 3,101 MW and shared apartment-block roofs only 310 MW. Non-residential roofs hold 2,771 MW, car-park and other canopies 973 MW and water infrastructure 1,314 MW. A city of apartment blocks, where every roof belongs to many owners, starts with less potential per resident and a harder route to using it. That is a strategy draft, not an adopted plan.",
+        "Land is the other half, and it sits outside the centre. The same draft puts 6,255 MW of agrivoltaic potential in settlements outside the centre and 2,637 MW in the centre. The Planning Administration's AGRO register of agrivoltaic plans, read by SPFI on 17 December, holds 129 plan records: 56 in the North district, 54 in the South, 9 in Haifa, 7 in the Golan Heights, 2 in Jerusalem and one national plan, and none in the Central or Tel Aviv districts. Only 43 of the 129 are approved. A plan record is not a project, and an approved plan is not a built one.",
+        "What is actually connected follows the land. In SPFI's analysis of a saved copy of the Electricity Authority's register of connected facilities, dated October 2026, solar capacity by commercial operation date grew from about 5,265 MW at the end of 2023 to about 8,200 MW by 30 October 2026. The South district label holds 3,496 MW of that and the North 2,516 MW, against 899 MW in the Centre and 86 MW in Tel Aviv; Judea and Samaria holds 384 MW. These are register rows, not unique plants, and the file does not say which systems are on roofs.",
+        "The same file gives a rough view of the four audited cities since 2023. Counting dual-use systems of up to 0.7 MW, Tel Aviv–Yafo's rows add up to about 11.0 MW at the end of 2023, close to the Comptroller's figure, and 18.9 MW by October 2026. Holon rose from 10.0 to 16.6 MW, Tirat Carmel from 4.0 to 5.5 MW and Jatt from 0.18 to 2.2 MW. SPFI does not turn these into new percentages, because the ministry updates its potential every year and the register does not separate roofs from other sites.",
+        "The grid is the limit no map of roofs shows. Tirat Carmel told the auditors in August 2025 that the Israel Electric Corporation's probability map showed difficulty getting connections because of capacity and infrastructure limits. It later told them it had received connection approvals and plans to install systems on 49 public buildings by the end of 2026. The IEC replied in March 2026 that the map reflects transmission limits and that it had set up a team to upgrade it. Tel Aviv said that up-to-date, detailed grid data from the Electricity Authority and from Noga, the system operator, would help its planning.",
+        "Other cities separate the two questions that Israel's index mixes: how much could go on a roof, and how much is there. Berlin's Environmental Atlas models each roof from a 3D city model built on a 2020 aerial survey, accounts for shade from trees and neighbouring buildings, and calibrates the result to German Weather Service averages for 1991 to 2020. Installed systems come from the federal market master register and are shown as a separate layer. In New York, the US National Renewable Energy Laboratory's Grid Ready NYC study with the City University of New York and Con Edison looked at solar systems over 200 kW and found that \"energy storage is the most cost-effective solution for reducing interconnection costs.\"",
+        "The ministry's own draft names the problem. \"Mapping the potential makes clear that the main challenge for renewable energy in Israel is not a lack of potential, but gaps in realisation,\" the May 2026 strategy says (translated by SPFI). It counts about 8 GW installed at the end of 2025 and about 4 GW under construction, and says a target of 35% to 40% renewables would need about 22 to 26 GW.",
+        "SPFI's view: a fair regional comparison needs four things the public data does not yet give together. First, one potential figure per authority, updated with its method and coefficient, so that a 4% and a 21% are measured against the same yardstick. Second, a register that marks roofs, canopies and ground systems, so that a city's progress is not mixed with a solar field on its edge. Third, published room on the grid by area, so that a low share can be read as a choice or as a wall. Fourth, Judea and Samaria shown as its own line, as the register already does, and the Golan Heights named as such, so that regional totals are not blended across planning systems. SPFI's researcher gathered the official files behind this story; SPFI checked each figure at its source.",
+        "What SPFI does not know yet: the dual-use index for 2024 and 2025, and whether the ministry has changed its coefficient; how much of the register's growth since 2023 is on roofs; how much grid room is left in each district; whether Tirat Carmel's 49 buildings are connected; and whether the draft strategy's potential map will be adopted, and in what form."
+      ],
+      "he": [
+        "בסוף 2023 היו בתל אביב–יפו כ־11 מגה־ואט סולאר על גגות, מתוך פוטנציאל מחושב של 272.5 מגה־ואט, כלומר 4%. בחולון היו 10 מגה־ואט מתוך 114.5 (9%), בטירת כרמל 4 מגה־ואט מתוך 18.8 (21%) ובג'ת 0.18 מגה־ואט מתוך 16.8 (1%). הנתונים לקוחים מביקורת מבקר המדינה על מערכות סולאריות במרחב העירוני, שפורסמה ביוני 2026 ובדקה את ארבע הרשויות האלה ב־2025.",
+        "קל לקרוא את ארבעת המספרים האלה כטבלת ליגה. הם לא טבלת ליגה. הפוטנציאל הוא מדד השימוש הכפול של משרד האנרגיה, שנבנה על עבודה של רשות החשמל מאוגוסט 2020: הוא סופר מתקנים של עד 700 קילו־ואט על גגות קיימים בכל שטח הרשות, כולל בתים ועסקים, ולא רק את המבנים של העירייה עצמה. הרשות חישבה מקדמים שמרני, בינוני ושאפתני לשאלה כמה גג יכול לשאת פאנלים; המשרד בחר בבינוני \"כדי להניע לפעולה\", לפי הדוח. משנים את המקדם, וכל האחוזים זזים.",
+        "טירת כרמל מראה למה צריך זהירות עם המדד. יש לה השיעור הגבוה מבין הארבע, אבל המבקר מצא שהעירייה לא התקינה מתקנים על הגגות שלה עצמה. ה־21% נמצאים על בתים, מבני מדינה ומבנים פרטיים. בתל אביב, עם 4%, יש כ־115 מתקנים עם כ־9 מגה־ואט על גגות בבעלות העירייה, והיא תכננה עוד 18 מתקנים ב־2025 ועוד 20 ב־2026. עירייה יכולה לעשות הרבה על הגגות שלה ועדיין לקבל ציון נמוך, או מעט מאוד ולקבל ציון גבוה.",
+        "ברמה הארצית, אותו מדד העמיד את הרשויות המקומיות על כ־2,700 מגה־ואט מתוך פוטנציאל של 11,400 מגה־ואט, כלומר 23%, בסוף 2023. עיריות ומועצות מקומיות ניצלו 15% מהפוטנציאל שלהן (1,000 מתוך 6,900 מגה־ואט). מועצות אזוריות, שבהן נמצאים רוב הכפרים, הקיבוצים והמושבים, ניצלו 38% (1,700 מתוך 4,500 מגה־ואט). כ־60% מפוטנציאל הגגות נמצא במרחב העירוני, שם הניצול הנמוך ביותר.",
+        "כשהמשרד פרסם את המדד לראשונה בדצמבר 2024, השיעור הארצי עלה מ־19% ל־23% בתוך שנה, ו־450 מגה־ואט נוספו ב־2023, כ־42% מההספק המתחדש שנוסף באותה שנה, לפי אייס. באותה כתבה הופיעו בית שמש עם 27%, באר שבע עם 25%, אשדוד עם 24%, אשקלון עם 23% וכפר סבא עם 17%. שר האנרגיה דאז אלי כהן אמר: \"משרד האנרגיה והתשתיות גאה להציג את המדד החדש אשר מנגיש לרשויות המקומיות מידע אודות ההתקדמות שלהן\".",
+        "השמש לא מסבירה את הפער. אטלס הקרינה של השירות המטאורולוגי מפרט קרינה גלובלית יומית ממוצעת בעשר תחנות לשנים 2014 עד 2017. ביולי כל העשר מקבלות בין 7.77 ל־8.32 קוט״ש למ״ר ביום, והגבוהה ביותר היא מרום גולן ברמת הגולן, לא הנגב. בינואר הטווח הוא מ־2.55 בטכניון בחיפה עד 3.27 ביטבתה שבערבה, כך שמתקן בדרום אכן מייצר יותר בחורף. לאורך שנה, ההבדל בין התחנות קטן בהרבה מההבדל בין עיר של 4% לעיר של 21%.",
+        "הגגות מסבירים הרבה יותר. בטיוטת אסטרטגיית האנרגיות המתחדשות של המשרד ממאי 2026, שממפה כ־25 ג'יגה־ואט של פוטנציאל בהיתכנות בינונית־גבוהה ומעלה, לגגות של בתים צמודי קרקע יש 3,101 מגה־ואט ולגגות משותפים של בנייני דירות רק 310 מגה־ואט. לגגות שאינם למגורים יש 2,771 מגה־ואט, לחניות מקורות ולקירויים אחרים 973 מגה־ואט ולתשתיות מים 1,314 מגה־ואט. עיר של בנייני דירות, שבה כל גג שייך לבעלים רבים, מתחילה עם פחות פוטנציאל לתושב ועם דרך קשה יותר לנצל אותו. זו טיוטת אסטרטגיה, לא תוכנית שאומצה.",
+        "הקרקע היא החצי השני, והיא נמצאת מחוץ למרכז. אותה טיוטה מציבה 6,255 מגה־ואט של פוטנציאל אגרו־וולטאי ביישובים מחוץ למרכז ו־2,637 מגה־ואט במרכז. מאגר AGRO של מינהל התכנון, מאגר התוכניות האגרו־וולטאיות, שנקרא על ידי SPFI ב־17 בדצמבר, מחזיק 129 רשומות תוכנית: 56 במחוז צפון, 54 בדרום, 9 בחיפה, 7 ברמת הגולן, 2 בירושלים ותוכנית ארצית אחת, ואף לא אחת במחוזות מרכז ותל אביב. רק 43 מתוך 129 מאושרות. רשומת תוכנית היא לא פרויקט, ותוכנית מאושרת היא לא תוכנית שנבנתה.",
+        "מה שמחובר בפועל הולך אחרי הקרקע. בניתוח של SPFI לעותק שמור של מאגר המתקנים המחוברים של רשות החשמל, מאוקטובר 2026, ההספק הסולארי לפי מועד הפעלה מסחרית גדל מכ־5,265 מגה־ואט בסוף 2023 לכ־8,200 מגה־ואט עד 30 באוקטובר 2026. תווית מחוז הדרום מחזיקה 3,496 מגה־ואט מזה והצפון 2,516 מגה־ואט, מול 899 מגה־ואט במרכז ו־86 מגה־ואט בתל אביב; ביהודה ושומרון 384 מגה־ואט. אלה שורות במאגר, לא מתקנים ייחודיים, והקובץ לא אומר אילו מתקנים נמצאים על גגות.",
+        "אותו קובץ נותן מבט גס על ארבע הרשויות שנבדקו מאז 2023. בספירת מתקני שימוש כפול של עד 0.7 מגה־ואט, השורות של תל אביב–יפו מסתכמות בכ־11.0 מגה־ואט בסוף 2023, קרוב לנתון של המבקר, וב־18.9 מגה־ואט עד אוקטובר 2026. חולון עלתה מ־10.0 ל־16.6 מגה־ואט, טירת כרמל מ־4.0 ל־5.5 וג'ת מ־0.18 ל־2.2. SPFI לא הופכת את אלה לאחוזים חדשים, כי המשרד מעדכן את הפוטנציאל כל שנה והמאגר לא מפריד בין גגות לאתרים אחרים.",
+        "הרשת היא המגבלה שאף מפת גגות לא מראה. טירת כרמל אמרה לביקורת באוגוסט 2025 שמפת ההסתברות של חברת החשמל הראתה קושי לקבל חיבורים בגלל מגבלות קיבולת ותשתית. מאוחר יותר אמרה שקיבלה אישורי חיבור ושהיא מתכננת להתקין מתקנים על 49 מבני ציבור עד סוף 2026. חברת החשמל השיבה במרץ 2026 שהמפה משקפת מגבלות הולכה ושהקימה צוות לשדרוג שלה. תל אביב אמרה שמידע עדכני ומפורט על הרשת מרשות החשמל ומנגה, מנהל המערכת, יעזור לתכנון שלה.",
+        "ערים אחרות מפרידות בין שתי השאלות שהמדד הישראלי מערבב: כמה אפשר לשים על גג, וכמה כבר יש. האטלס הסביבתי של ברלין ממדל כל גג מתוך מודל עירוני תלת־ממדי שנבנה על צילום אוויר מ־2020, מביא בחשבון הצללה מעצים ומבניינים שכנים, ומכייל את התוצאה לממוצעים של שירות מזג האוויר הגרמני לשנים 1991 עד 2020. המתקנים המותקנים לקוחים ממרשם נתוני השוק הפדרלי ומוצגים בשכבה נפרדת. בניו יורק, המחקר Grid Ready NYC של המעבדה הלאומית לאנרגיה מתחדשת בארה״ב, עם האוניברסיטה העירונית של ניו יורק וחברת Con Edison, בדק מתקנים סולאריים מעל 200 קילו־ואט ומצא ש\"אגירת אנרגיה היא הפתרון המשתלם ביותר להפחתת עלויות החיבור לרשת\" (תרגום SPFI).",
+        "הטיוטה של המשרד עצמו קוראת לבעיה בשמה. \"מיפוי הפוטנציאל מבהיר כי האתגר המרכזי של תחום האנרגיות המתחדשות בישראל אינו היעדר פוטנציאל, אלא פערי מימוש\", נכתב באסטרטגיה ממאי 2026. היא סופרת כ־8 ג'יגה־ואט מותקנים בסוף 2025 וכ־4 ג'יגה־ואט בהקמה, וקובעת שיעד של 35% עד 40% אנרגיות מתחדשות ידרוש כ־22 עד 26 ג'יגה־ואט.",
+        "העמדה של SPFI: השוואה הוגנת בין אזורים צריכה ארבעה דברים שהמידע הציבורי עוד לא נותן יחד. ראשית, נתון פוטנציאל אחד לכל רשות, מעודכן ועם השיטה והמקדם שלו, כדי ש־4% ו־21% יימדדו באותו סרגל. שנית, מאגר שמסמן גגות, קירויים ומתקנים קרקעיים, כדי שההתקדמות של עיר לא תתערבב עם שדה סולארי בשוליה. שלישית, מקום פנוי ברשת שמתפרסם לפי אזור, כדי שאפשר יהיה לקרוא שיעור נמוך כבחירה או כקיר. רביעית, יהודה ושומרון בשורה משלה, כפי שהמאגר כבר עושה, ורמת הגולן בשמה, כדי שסיכומים אזוריים לא יתערבבו בין מערכות תכנון. החוקר של SPFI אסף את הקבצים הרשמיים שמאחורי הכתבה; SPFI בדקה כל נתון במקור שלו.",
+        "מה SPFI עוד לא יודעת: מה מדד השימוש הכפול ל־2024 ול־2025, והאם המשרד שינה את המקדם; כמה מהגידול במאגר מאז 2023 נמצא על גגות; כמה מקום נשאר ברשת בכל מחוז; האם 49 המבנים בטירת כרמל חוברו; והאם מפת הפוטנציאל של טיוטת האסטרטגיה תאומץ, ובאיזו צורה."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+        "name": "State Comptroller — Solar energy systems in the urban space, local government report (June 2026), report page"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+        "name": "State Comptroller — full chapter, tables 7 and 8 and pages 42 to 47; read from a saved copy and checked against the summary"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+        "name": "State Comptroller — summary: realisation of 1% to 21% in the audited authorities"
+      },
+      {
+        "url": "https://www.ice.co.il/local-news/news/article/1042815",
+        "name": "ice — the Energy Ministry's first dual-use index for local authorities (17 Dec 2024)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+        "name": "Ministry of Energy and Infrastructure — draft renewable energy strategy to 2035 (May 2026), pages 41 and 42 and figure 13; read from a saved copy"
+      },
+      {
+        "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+        "name": "Israel Meteorological Service — solar radiation atlas for Israel (July 2020), table 1"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/bipua2024",
+        "name": "Electricity Authority — connected generation facilities file; SPFI analysis of a saved copy dated October 2026"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+      },
+      {
+        "url": "https://www.berlin.de/umweltatlas/en/energy/solar-systems/continually-updated/methodology/",
+        "name": "Berlin Environmental Atlas — solar systems, methodology"
+      },
+      {
+        "url": "https://www.nrel.gov/reopt/projects/case-study-grid-ready-nyc",
+        "name": "US National Renewable Energy Laboratory — Grid Ready NYC case study"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/four-audited-cities-rooftop-potential-2023-en.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Bar chart for the end of 2023: Tel Aviv–Yafo 11.0 of 272.5 MW, 4%; Holon 10.0 of 114.5 MW, 9%; Tirat Carmel 4.0 of 18.8 MW, 21%; Jatt 0.18 of 16.8 MW, 1%."
+        },
+        "caption": {
+          "en": "Installed rooftop solar against modelled rooftop potential in the four authorities the State Comptroller audited, end of 2023. Not a ranking."
+        },
+        "credit": "SPFI chart; data: State Comptroller, June 2026, table 8",
+        "sourceUrl": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Four audited authorities, end of 2023",
+            "he": "ארבע הרשויות שנבדקו, סוף 2023"
+          },
+          "headers": {
+            "en": [
+              "Authority",
+              "Installed (MW)",
+              "Potential (MW)",
+              "Share"
+            ],
+            "he": [
+              "רשות",
+              "מותקן (מגה־ואט)",
+              "פוטנציאל (מגה־ואט)",
+              "שיעור"
+            ]
+          },
+          "rows": [
+            [
+              "Tel Aviv–Yafo",
+              "11.0",
+              "272.5",
+              "4%"
+            ],
+            [
+              "Holon",
+              "10.0",
+              "114.5",
+              "9%"
+            ],
+            [
+              "Tirat Carmel",
+              "4.0",
+              "18.8",
+              "21%"
+            ],
+            [
+              "Jatt",
+              "0.18",
+              "16.8",
+              "1%"
+            ]
+          ],
+          "note": "Potential is the Energy Ministry dual-use index at its medium coefficient."
+        }
+      },
+      {
+        "src": "/assets/charts/four-audited-cities-rooftop-potential-2023-he.svg",
+        "afterParagraph": 1,
+        "alt": {
+          "he": "תרשים עמודות לסוף 2023: תל אביב–יפו 11.0 מתוך 272.5 מגה־ואט, 4%; חולון 10.0 מתוך 114.5, 9%; טירת כרמל 4.0 מתוך 18.8, 21%; ג׳ת 0.18 מתוך 16.8, 1%."
+        },
+        "caption": {
+          "he": "סולאר מותקן על גגות מול פוטנציאל הגגות המחושב בארבע הרשויות שבדק מבקר המדינה, סוף 2023. לא דירוג."
+        },
+        "credit": "תרשים SPFI; נתונים: מבקר המדינה, יוני 2026, לוח 8",
+        "sourceUrl": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Four audited authorities, end of 2023",
+            "he": "ארבע הרשויות שנבדקו, סוף 2023"
+          },
+          "headers": {
+            "en": [
+              "Authority",
+              "Installed (MW)",
+              "Potential (MW)",
+              "Share"
+            ],
+            "he": [
+              "רשות",
+              "מותקן (מגה־ואט)",
+              "פוטנציאל (מגה־ואט)",
+              "שיעור"
+            ]
+          },
+          "rows": [
+            [
+              "תל אביב–יפו",
+              "11.0",
+              "272.5",
+              "4%"
+            ],
+            [
+              "חולון",
+              "10.0",
+              "114.5",
+              "9%"
+            ],
+            [
+              "טירת כרמל",
+              "4.0",
+              "18.8",
+              "21%"
+            ],
+            [
+              "ג'ת",
+              "0.18",
+              "16.8",
+              "1%"
+            ]
+          ],
+          "note": "הפוטנציאל הוא מדד השימוש הכפול של משרד האנרגיה, לפי המקדם הבינוני."
+        }
+      },
+      {
+        "src": "/assets/charts/israel-sunlight-january-july-stations-en.svg",
+        "afterParagraph": 6,
+        "alt": {
+          "en": "Grouped bar chart of average daily global radiation in kWh per square metre at ten stations from Merom Golan to Yotvata. January runs from 2.55 at the Technion in Haifa to 3.27 at Yotvata; July runs from 7.77 at Gilgal to 8.32 at Merom Golan."
+        },
+        "caption": {
+          "en": "Average daily global radiation in January and July at ten stations, north to south. July is almost flat; January favours the south."
+        },
+        "credit": "SPFI chart; data: Israel Meteorological Service, radiation atlas (2020)",
+        "sourceUrl": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Average daily global radiation (kWh per m²)",
+            "he": "קרינה גלובלית יומית ממוצעת (קוט״ש למ״ר)"
+          },
+          "headers": {
+            "en": [
+              "Station",
+              "January",
+              "July"
+            ],
+            "he": [
+              "תחנה",
+              "ינואר",
+              "יולי"
+            ]
+          },
+          "rows": [
+            [
+              "Merom Golan (Golan Heights)",
+              "2.67",
+              "8.32"
+            ],
+            [
+              "Technion, Haifa",
+              "2.55",
+              "7.90"
+            ],
+            [
+              "Tzemah (Kinneret)",
+              "2.79",
+              "7.87"
+            ],
+            [
+              "Ein HaShofet",
+              "2.83",
+              "8.04"
+            ],
+            [
+              "Beit Dagan (centre)",
+              "2.86",
+              "7.81"
+            ],
+            [
+              "Gilgal (Jordan Valley)",
+              "2.88",
+              "7.77"
+            ],
+            [
+              "Jerusalem",
+              "2.87",
+              "8.24"
+            ],
+            [
+              "Negba",
+              "3.16",
+              "8.03"
+            ],
+            [
+              "Be'er Sheva",
+              "3.00",
+              "7.78"
+            ],
+            [
+              "Yotvata (Arava)",
+              "3.27",
+              "8.02"
+            ]
+          ],
+          "note": "Station measurements for 2014 to 2017, atlas table 1."
+        }
+      },
+      {
+        "src": "/assets/charts/israel-sunlight-january-july-stations-he.svg",
+        "afterParagraph": 6,
+        "alt": {
+          "he": "תרשים עמודות מקובצות של קרינה גלובלית יומית ממוצעת בקוט״ש למ״ר בעשר תחנות, ממרום גולן עד יטבתה. בינואר מ־2.55 בטכניון בחיפה עד 3.27 ביטבתה; ביולי מ־7.77 בגלגל עד 8.32 במרום גולן."
+        },
+        "caption": {
+          "he": "קרינה גלובלית יומית ממוצעת בינואר וביולי בעשר תחנות, מצפון לדרום. יולי כמעט אחיד; ינואר מעדיף את הדרום."
+        },
+        "credit": "תרשים SPFI; נתונים: השירות המטאורולוגי, אטלס הקרינה (2020)",
+        "sourceUrl": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Average daily global radiation (kWh per m²)",
+            "he": "קרינה גלובלית יומית ממוצעת (קוט״ש למ״ר)"
+          },
+          "headers": {
+            "en": [
+              "Station",
+              "January",
+              "July"
+            ],
+            "he": [
+              "תחנה",
+              "ינואר",
+              "יולי"
+            ]
+          },
+          "rows": [
+            [
+              "מרום גולן (רמת הגולן)",
+              "2.67",
+              "8.32"
+            ],
+            [
+              "הטכניון, חיפה",
+              "2.55",
+              "7.90"
+            ],
+            [
+              "צמח (כנרת)",
+              "2.79",
+              "7.87"
+            ],
+            [
+              "עין השופט",
+              "2.83",
+              "8.04"
+            ],
+            [
+              "בית דגן (מרכז)",
+              "2.86",
+              "7.81"
+            ],
+            [
+              "גלגל (בקעת הירדן)",
+              "2.88",
+              "7.77"
+            ],
+            [
+              "ירושלים",
+              "2.87",
+              "8.24"
+            ],
+            [
+              "נגבה",
+              "3.16",
+              "8.03"
+            ],
+            [
+              "באר שבע",
+              "3.00",
+              "7.78"
+            ],
+            [
+              "יטבתה (ערבה)",
+              "3.27",
+              "8.02"
+            ]
+          ],
+          "note": "מדידות תחנה לשנים 2014 עד 2017, טבלה 1 באטלס."
+        }
+      },
+      {
+        "src": "/assets/charts/israel-pv-register-by-district-2023-2026-en.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "en": "Grouped bar chart of cumulative solar capacity by district: South 2,513.8 MW to 3,495.8 MW, North 1,244.5 to 2,515.5, Centre 641.5 to 898.6, Haifa 313.1 to 439.6, Judea and Samaria 191.1 to 384.5, Jerusalem 125.3 to 193.7, Tel Aviv 50.2 to 86.0, and Other 185.1 to 185.9."
+        },
+        "caption": {
+          "en": "Solar capacity in the Electricity Authority register by district label, to the end of 2023 and to 30 October 2026. Register entries, not unique plants; rooftop and ground systems together."
+        },
+        "credit": "SPFI chart; data: Electricity Authority register, October 2026",
+        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Solar in the register by district (MW, cumulative)",
+            "he": "סולאר במאגר לפי מחוז (מגה־ואט, מצטבר)"
+          },
+          "headers": {
+            "en": [
+              "District",
+              "To 31 Dec 2023",
+              "To 30 Oct 2026"
+            ],
+            "he": [
+              "מחוז",
+              "עד 31.12.2023",
+              "עד 30.10.2026"
+            ]
+          },
+          "rows": [
+            [
+              "South",
+              "2,513.8",
+              "3,495.8"
+            ],
+            [
+              "North",
+              "1,244.5",
+              "2,515.5"
+            ],
+            [
+              "Centre",
+              "641.5",
+              "898.6"
+            ],
+            [
+              "Haifa",
+              "313.1",
+              "439.6"
+            ],
+            [
+              "Judea and Samaria",
+              "191.1",
+              "384.5"
+            ],
+            [
+              "Jerusalem",
+              "125.3",
+              "193.7"
+            ],
+            [
+              "Tel Aviv",
+              "50.2",
+              "86.0"
+            ],
+            [
+              "Other",
+              "185.1",
+              "185.9"
+            ]
+          ],
+          "note": "\"Other\" is the register's own label. Solar thermal excluded."
+        }
+      },
+      {
+        "src": "/assets/charts/israel-pv-register-by-district-2023-2026-he.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "he": "תרשים עמודות מקובצות של הספק סולארי מצטבר לפי מחוז: דרום מ־2,513.8 ל־3,495.8 מגה־ואט, צפון מ־1,244.5 ל־2,515.5, מרכז מ־641.5 ל־898.6, חיפה מ־313.1 ל־439.6, יהודה ושומרון מ־191.1 ל־384.5, ירושלים מ־125.3 ל־193.7, תל אביב מ־50.2 ל־86.0, ואחר מ־185.1 ל־185.9."
+        },
+        "caption": {
+          "he": "הספק סולארי במאגר רשות החשמל לפי תווית מחוז, עד סוף 2023 ועד 30.10.2026. רשומות במאגר, לא מתקנים ייחודיים; גגות וקרקע יחד."
+        },
+        "credit": "תרשים SPFI; נתונים: מאגר רשות החשמל, אוקטובר 2026",
+        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Solar in the register by district (MW, cumulative)",
+            "he": "סולאר במאגר לפי מחוז (מגה־ואט, מצטבר)"
+          },
+          "headers": {
+            "en": [
+              "District",
+              "To 31 Dec 2023",
+              "To 30 Oct 2026"
+            ],
+            "he": [
+              "מחוז",
+              "עד 31.12.2023",
+              "עד 30.10.2026"
+            ]
+          },
+          "rows": [
+            [
+              "דרום",
+              "2,513.8",
+              "3,495.8"
+            ],
+            [
+              "צפון",
+              "1,244.5",
+              "2,515.5"
+            ],
+            [
+              "מרכז",
+              "641.5",
+              "898.6"
+            ],
+            [
+              "חיפה",
+              "313.1",
+              "439.6"
+            ],
+            [
+              "יהודה ושומרון",
+              "191.1",
+              "384.5"
+            ],
+            [
+              "ירושלים",
+              "125.3",
+              "193.7"
+            ],
+            [
+              "תל אביב",
+              "50.2",
+              "86.0"
+            ],
+            [
+              "אחר",
+              "185.1",
+              "185.9"
+            ]
+          ],
+          "note": "\"אחר\" היא התווית של המאגר עצמו. סולאר תרמי לא נכלל."
+        }
+      }
+    ]
+  },
+  {
     "id": "israel-solar-relative-to-population-2025",
     "topic": "industry",
     "title": {
@@ -6282,7 +7378,7 @@
       "en": [
         "This month four Israeli municipal bodies have energy tenders open, with bids due between 29 December and 20 January. Givat Shmuel wants a framework contractor for solar panels and batteries. Netanya wants a contractor to design and build solar and storage on its roofs. Rahat's economic company wants panels that make electricity and hot water from the same roof. Tel Aviv–Yafo is buying a system to monitor and control energy use in its buildings. All four are calls for bids. None has a winner, and nothing in them has been built.",
         "Read quickly, they look like one trend: cities going solar. Read closely, they buy different things, and the difference decides what residents end up paying for. A framework buys a price list that a council may never use. A build contract buys a system on a roof. A tender with acceptance tests buys a promise of output that someone has to measure. And a monitoring contract buys data, which is what a city needs before it can say whether its solar is doing anything for its own bills.",
-        "The background is a slow start. In a report published in the summer of 2026, the State Comptroller found that local authorities had about 2,700 megawatts of solar out of a potential of 11,400 megawatts by 2023. In the authorities it audited, between 1% and 21% of the potential was in use, and in Tel Aviv–Yafo only 4%. The report also found that no renewable-energy targets had been set for local authorities at all. Councils are under pressure to move. What they sign now will decide what that movement is worth.",
+        "The background is a slow start. In a report published in the summer of 2026, the State Comptroller found that local authorities had about 2,700 megawatts of solar out of a potential of 11,400 megawatts by 2023. In the four authorities it audited, between 1% and 21% of the modelled rooftop potential was in use at the end of 2023, and in Tel Aviv–Yafo only 4%. The report also found that no renewable-energy targets had been set for local authorities at all. Councils are under pressure to move. What they sign now will decide what that movement is worth.",
         "Givat Shmuel's tender 90/2026 went up on the city's site on 16 December. It is a framework agreement for the design, construction and maintenance of solar and storage facilities at several sites in the city, under the Electricity Authority's rules for systems that supply their own building and export the surplus to the grid. Bidders price a solar part and a storage part, and one winner takes both. Price is the whole score: the lowest bid on each item gets full marks, the others score in proportion, and no item may exceed the city's ceiling. Questions close on 4 January at 13:00 and bids are due by hand on 20 January 2027 at 15:00, with a NIS 100,000 bank guarantee.",
         "What the public summary does not say matters as much. It names no sites and no capacity. It does not say who owns the panels and batteries once they are built, who is paid for exported power, how long the contract runs or how the city will test the systems. Work happens only through signed work orders, and only once permits and budget are approved; the summary says a delay or cancellation, even after signing, gives the winner no claim. The full documents cost NIS 1,500 and are sent by email to paying bidders, and the city says they prevail over the notice. They may answer every one of these questions. The public cannot yet see whether they do.",
         "Netanya's tender 77/26 is an EPC contract, the industry term for one contractor who does the engineering, buys the equipment and builds. The city asks for design, licensing, supply, construction and maintenance of solar systems and storage on roofs and at sites \"in the possession of\" the municipality. Possession is not the same as ownership, and the notice does not say who will own what is built. The city's notice page lists publication on 2 December, a required personal digital tour to be booked by 13 December, questions by 15 December, and submission by 30 December, with bids opened at 15:35 that day. The documents sit behind a registration form. SPFI read a saved copy of the notice page, because the live page needs JavaScript to show the tender.",
@@ -6305,7 +7401,7 @@
       "he": [
         "החודש פתוחים מכרזי אנרגיה של ארבעה גופים עירוניים בישראל, עם מועדי הגשה בין 29 בדצמבר ל־20 בינואר. גבעת שמואל מחפשת קבלן מסגרת לפאנלים סולאריים ולסוללות. נתניה מחפשת קבלן שיתכנן ויקים סולאר ואגירה על הגגות שלה. החברה הכלכלית של רהט רוצה פאנלים שמייצרים חשמל ומים חמים מאותו גג. תל אביב–יפו קונה מערכת לניטור ולבקרה של צריכת האנרגיה בבנייניה. ארבעתם הם קריאה להגשת הצעות. לאף אחד אין זוכה, ושום דבר מהם עוד לא נבנה.",
         "בקריאה מהירה הם נראים כמו מגמה אחת: ערים עוברות לסולאר. בקריאה צמודה הם קונים דברים שונים, וההבדל קובע על מה התושבים ישלמו בסוף. מכרז מסגרת קונה מחירון שהרשות אולי לעולם לא תשתמש בו. חוזה הקמה קונה מערכת על גג. מכרז עם בדיקות קבלה קונה הבטחה לתפוקה שמישהו צריך למדוד. וחוזה ניטור קונה נתונים, וזה מה שעירייה צריכה לפני שתוכל לדעת אם הסולאר שלה עושה משהו לחשבונות שלה.",
-        "הרקע הוא התחלה איטית. בדוח שפורסם בקיץ 2026 מצא מבקר המדינה שעד 2023 היו לרשויות המקומיות כ־2,700 מגה־ואט סולאר מתוך פוטנציאל של 11,400 מגה־ואט. ברשויות שנבדקו נוצל בין 1% ל־21% מהפוטנציאל, ובתל אביב–יפו רק 4%. הדוח מצא גם שלרשויות המקומיות לא נקבעו כלל יעדים בתחום האנרגיה המתחדשת. הרשויות נמצאות בלחץ לזוז. מה שהן חותמות עליו עכשיו יקבע כמה התנועה הזאת שווה.",
+        "הרקע הוא התחלה איטית. בדוח שפורסם בקיץ 2026 מצא מבקר המדינה שעד 2023 היו לרשויות המקומיות כ־2,700 מגה־ואט סולאר מתוך פוטנציאל של 11,400 מגה־ואט. בארבע הרשויות שנבדקו נוצל בסוף 2023 בין 1% ל־21% מפוטנציאל הגגות המחושב, ובתל אביב–יפו רק 4%. הדוח מצא גם שלרשויות המקומיות לא נקבעו כלל יעדים בתחום האנרגיה המתחדשת. הרשויות נמצאות בלחץ לזוז. מה שהן חותמות עליו עכשיו יקבע כמה התנועה הזאת שווה.",
         "מכרז 90/2026 של גבעת שמואל עלה לאתר העירייה ב־16 בדצמבר. זה הסכם מסגרת לתכנון, הקמה ותחזוקה של מתקנים סולאריים ומתקני אגירה בכמה אתרים בעיר, לפי הסדרת רשות החשמל למתקנים שמספקים לבניין שלהם ומייצאים את העודף לרשת. המציעים מתמחרים חלק סולארי וחלק אגירה, וזוכה אחד לוקח את שניהם. המחיר הוא כל הציון: ההצעה הזולה בכל סעיף מקבלת את מלוא הנקודות, האחרות מקבלות נקודות באופן יחסי, ושום סעיף לא יעלה על תקרת העירייה. השאלות נסגרות ב־4 בינואר ב־13:00 וההצעות מוגשות ביד עד 20 בינואר 2027 ב־15:00, עם ערבות בנקאית של 100,000 ש\"ח.",
         "מה שהתקציר הפומבי לא אומר חשוב באותה מידה. הוא לא מציין אתרים ולא הספק. הוא לא אומר של מי הפאנלים והסוללות אחרי שייבנו, מי מקבל תשלום על החשמל שמיוצא, כמה זמן נמשך החוזה ואיך העירייה תבדוק את המערכות. העבודה נעשית רק בהזמנות עבודה חתומות, ורק לאחר שאושרו היתרים ותקציב; לפי התקציר, עיכוב או ביטול, גם אחרי החתימה, לא מקנים לזוכה עילת תביעה. מסמכי המכרז המלאים עולים 1,500 ש\"ח ונשלחים בדוא\"ל למציעים שמשלמים, והעירייה קובעת שהם גוברים על ההודעה. ייתכן שהם עונים על כל השאלות האלה. הציבור עוד לא יכול לראות אם כן.",
         "מכרז 77/26 של נתניה הוא חוזה EPC, המונח בענף לקבלן אחד שמתכנן, רוכש את הציוד ובונה. העירייה מבקשת תכנון, רישוי, אספקה, הקמה ותחזוקה של מערכות סולאריות ואגירה על גגות ובאתרים \"אשר בחזקת\" העירייה. חזקה איננה בעלות, וההודעה לא אומרת של מי יהיה מה שייבנה. דף ההודעה של העירייה מציין פרסום ב־2 בדצמבר, סיור קבלנים אישי דיגיטלי, חובה, שיש לתאם עד 13 בדצמבר, שאלות עד 15 בדצמבר והגשה עד 30 בדצמבר, עם פתיחת הצעות באותו יום ב־15:35. המסמכים נמצאים מאחורי טופס הרשמה. SPFI קראה עותק שמור של דף ההודעה, כי הדף החי צריך JavaScript כדי להציג את המכרז.",
