@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="467" viewBox="0 0 560 467" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="467" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">בתקרת 4 מיליון ש״ח, המענק מכסה 0.8 עד 2 מיליון</text>
+<text x="536.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">ש״ח</text>
+<text x="536.0" y="94.8" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">חלוקת תקציב מאושר של 4 מיליון ש״ח לפי כל שיעור מענק בקול הקורא, במיליוני</text>
+<text x="536.0" y="115.0" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">ש״ח</text>
+<rect x="524.0" y="125.0" width="12" height="12" fill="#257de0" rx="2"/>
+<text x="518.0" y="135.0" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">מענק הרשות</text>
+<rect x="413.2" y="125.0" width="12" height="12" fill="#f47230" rx="2"/>
+<text x="407.2" y="135.0" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">מימון משלים נדרש</text>
+<line x1="466.0" y1="155.0" x2="466.0" y2="319.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="466.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="358.0" y1="155.0" x2="358.0" y2="319.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="358.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">1</text>
+<line x1="250.0" y1="155.0" x2="250.0" y2="319.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="250.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">2</text>
+<line x1="142.0" y1="155.0" x2="142.0" y2="319.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="142.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">3</text>
+<line x1="34.0" y1="155.0" x2="34.0" y2="319.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="34.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">4</text>
+<rect x="379.6" y="161.0" width="86.4" height="26.0" fill="#257de0"/>
+<path d="M377.6,161.0 H38.0 Q34.0,161.0 34.0,165.0 V183.0 Q34.0,187.0 38.0,187.0 H377.6 Z" fill="#f47230"/>
+<text x="422.8" y="179.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">0.8</text>
+<text x="205.8" y="179.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">3.2</text>
+<text x="476.0" y="179.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">20%</text>
+<rect x="336.4" y="203.0" width="129.6" height="26.0" fill="#257de0"/>
+<path d="M334.4,203.0 H38.0 Q34.0,203.0 34.0,207.0 V225.0 Q34.0,229.0 38.0,229.0 H334.4 Z" fill="#f47230"/>
+<text x="401.2" y="221.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">1.2</text>
+<text x="184.2" y="221.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">2.8</text>
+<text x="476.0" y="221.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">30%</text>
+<rect x="293.2" y="245.0" width="172.8" height="26.0" fill="#257de0"/>
+<path d="M291.2,245.0 H38.0 Q34.0,245.0 34.0,249.0 V267.0 Q34.0,271.0 38.0,271.0 H291.2 Z" fill="#f47230"/>
+<text x="379.6" y="263.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">1.6</text>
+<text x="162.6" y="263.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">2.4</text>
+<text x="476.0" y="263.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">40%</text>
+<rect x="250.0" y="287.0" width="216.0" height="26.0" fill="#257de0"/>
+<path d="M248.0,287.0 H38.0 Q34.0,287.0 34.0,291.0 V309.0 Q34.0,313.0 38.0,313.0 H248.0 Z" fill="#f47230"/>
+<text x="358.0" y="305.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">2.0</text>
+<text x="141.0" y="305.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">2.0</text>
+<text x="476.0" y="305.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">50%</text>
+<text x="536.0" y="376.6" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">השיעורים לפני תוספת של 10 נקודות אחוז כשרוב התוכנית המאושרת באזור פיתוח א׳. 4 מיליון</text>
+<text x="536.0" y="394.1" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">ש״ח הם תקרת התקציב המאושר, לא פרויקט טיפוסי. הוועדה רשאית גם, לפי שיקול דעתה,</text>
+<text x="536.0" y="411.7" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">לאשר השתתפות בלי מענק.</text>
+<text x="536.0" y="430.5" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקור: רשות החדשנות, קול קורא לפיילוט רגולטורי אגרו־וולטאי, נקרא ב־17 בדצמבר 2026. תרשים:</text>
+<text x="536.0" y="447.4" font-size="12.5" fill="#666666" text-anchor="end">SPFI</text>
+</svg>
