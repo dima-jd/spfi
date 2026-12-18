@@ -398,6 +398,13 @@
       "secondary"
     ]
   },
+  "israel-solar-potential-by-region": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "israel-solar-relative-to-population-2025": {
     "section": "solar-in-numbers",
     "scope": "israel",

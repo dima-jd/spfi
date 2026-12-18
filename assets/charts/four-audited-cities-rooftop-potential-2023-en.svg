@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="433" viewBox="0 0 560 433" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="433" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Four audited cities, four very different gaps</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Installed rooftop solar against the modelled rooftop potential, end of 2023</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">(MW)</text>
+<rect x="24.0" y="98.8" width="12.0" height="12.0" fill="#257de0" rx="2"/>
+<text x="42.0" y="108.8" font-size="14" fill="#191919" text-anchor="start">Installed</text>
+<rect x="112.1" y="98.8" width="12.0" height="12.0" fill="#e6e6e6" rx="2"/>
+<text x="130.1" y="108.8" font-size="14" fill="#191919" text-anchor="start">Modelled potential</text>
+<text x="118.0" y="151.8" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Tel Aviv–Yafo</text>
+<path d="M128.0,136.8 H512.3 Q515.3,136.8 515.3,139.8 V155.8 Q515.3,158.8 512.3,158.8 H128.0 Z" fill="#e6e6e6"/>
+<path d="M128.0,136.8 H140.6 Q143.6,136.8 143.6,139.8 V155.8 Q143.6,158.8 140.6,158.8 H128.0 Z" fill="#257de0"/>
+<text x="151.6" y="152.2" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700">11.0 of 272.5 MW · 4%</text>
+<text x="118.0" y="191.8" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Holon</text>
+<path d="M128.0,176.8 H287.8 Q290.8,176.8 290.8,179.8 V195.8 Q290.8,198.8 287.8,198.8 H128.0 Z" fill="#e6e6e6"/>
+<path d="M128.0,176.8 H139.2 Q142.2,176.8 142.2,179.8 V195.8 Q142.2,198.8 139.2,198.8 H128.0 Z" fill="#257de0"/>
+<text x="296.8" y="192.2" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700">10.0 of 114.5 MW · 9%</text>
+<text x="118.0" y="231.8" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Tirat Carmel</text>
+<path d="M128.0,216.8 H151.7 Q154.7,216.8 154.7,219.8 V235.8 Q154.7,238.8 151.7,238.8 H128.0 Z" fill="#e6e6e6"/>
+<path d="M128.0,216.8 H130.7 Q133.7,216.8 133.7,219.8 V235.8 Q133.7,238.8 130.7,238.8 H128.0 Z" fill="#257de0"/>
+<text x="160.7" y="232.2" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700">4.0 of 18.8 MW · 21%</text>
+<text x="118.0" y="271.8" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Jatt</text>
+<path d="M128.0,256.8 H148.9 Q151.9,256.8 151.9,259.8 V275.8 Q151.9,278.8 148.9,278.8 H128.0 Z" fill="#e6e6e6"/>
+<path d="M128.0,256.8 H128.0 Q129.5,256.8 129.5,258.2 V277.2 Q129.5,278.8 128.0,278.8 H128.0 Z" fill="#257de0"/>
+<text x="157.9" y="272.2" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700">0.18 of 16.8 MW · 1%</text>
+<text x="24.0" y="324.3" font-size="13" fill="#666666" text-anchor="start">The State Comptroller audited these four local authorities; they are not a ranking.</text>
+<text x="24.0" y="341.9" font-size="13" fill="#666666" text-anchor="start">Potential is the Energy Ministry&#x27;s dual-use index: systems up to 700 kW on existing roofs</text>
+<text x="24.0" y="359.4" font-size="13" fill="#666666" text-anchor="start">across the whole municipal area, at the ministry&#x27;s medium coefficient. Tirat Carmel&#x27;s 21%</text>
+<text x="24.0" y="377.0" font-size="13" fill="#666666" text-anchor="start">sits on homes, state and private buildings, not municipal roofs.</text>
+<text x="24.0" y="395.8" font-size="12.5" fill="#666666" text-anchor="start">Source: State Comptroller, urban solar audit (June 2026), table 8, from Energy Ministry data</text>
+<text x="24.0" y="412.7" font-size="12.5" fill="#666666" text-anchor="start">to December 2023. Chart: SPFI</text>
+</svg>
