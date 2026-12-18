@@ -4344,6 +4344,432 @@
           ],
           "note": "קריאה מפושטת של הקול הקורא, לא תרשים רשמי."
         }
+      },
+      {
+        "src": "/assets/charts/agro-in-process-stages-2026-12-17-en.svg",
+        "afterParagraph": 6,
+        "alt": {
+          "en": "Bar chart of the 86 AGRO plan records not yet approved: 64, or 74%, at the threshold-conditions stage and 22, or 26%, with a deposit notice published. None can host a pilot, because the call needs an approved, active plot."
+        },
+        "caption": {
+          "en": "The 86 AGRO plan records not yet approved: 64 at threshold conditions and 22 at deposit. Plan records, not eligible host plots."
+        },
+        "credit": "SPFI chart; data: Planning Administration AGRO register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "AGRO plan records not yet approved, by stage",
+            "he": "רשומות תוכנית ב־AGRO שעוד לא אושרו, לפי שלב"
+          },
+          "headers": {
+            "en": [
+              "Stage",
+              "Records",
+              "Share"
+            ],
+            "he": [
+              "שלב",
+              "רשומות",
+              "שיעור"
+            ]
+          },
+          "rows": [
+            [
+              "Threshold conditions",
+              64,
+              "74%"
+            ],
+            [
+              "Deposit notice published",
+              22,
+              "26%"
+            ]
+          ],
+          "note": "Read 17 to 18 Dec 2026. The other 43 of 129 records are approved."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-in-process-stages-2026-12-17-he.svg",
+        "afterParagraph": 6,
+        "alt": {
+          "he": "תרשים עמודות של 86 רשומות התוכנית במאגר AGRO שעוד לא אושרו: 64, או 74%, בשלב תנאי הסף, ו־22, או 26%, עם הודעת הפקדה שפורסמה. אף אחת לא יכולה לארח פיילוט, כי הקול הקורא דורש חלקה פעילה מאושרת."
+        },
+        "caption": {
+          "he": "86 רשומות התוכנית במאגר AGRO שעוד לא אושרו: 64 בתנאי סף ו־22 בהפקדה. רשומות תוכנית, לא חלקות מארחות כשירות."
+        },
+        "credit": "תרשים SPFI; נתונים: מאגר AGRO של מינהל התכנון",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "AGRO plan records not yet approved, by stage",
+            "he": "רשומות תוכנית ב־AGRO שעוד לא אושרו, לפי שלב"
+          },
+          "headers": {
+            "en": [
+              "Stage",
+              "Records",
+              "Share"
+            ],
+            "he": [
+              "שלב",
+              "רשומות",
+              "שיעור"
+            ]
+          },
+          "rows": [
+            [
+              "תנאי סף",
+              64,
+              "74%"
+            ],
+            [
+              "פורסמה הודעת הפקדה",
+              22,
+              "26%"
+            ]
+          ],
+          "note": "נקרא ב־17 עד 18.12.2026. 43 הרשומות האחרות מתוך 129 מאושרות."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-approved-plans-by-area-2026-12-17-en.svg",
+        "afterParagraph": 7,
+        "alt": {
+          "en": "Bar chart of the 43 approved AGRO plan records: 17 in the North, 17 in the South, 4 in the Golan Heights, 3 in Haifa, 1 in Jerusalem and 1 national plan. None in the Central or Tel Aviv districts."
+        },
+        "caption": {
+          "en": "The 43 approved AGRO plan records by area. Plan records, not eligible host plots: a plan can cover several plots, and the register does not show which are active."
+        },
+        "credit": "SPFI chart; data: Planning Administration AGRO register",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Approved AGRO plan records, by area",
+            "he": "רשומות תוכנית מאושרות ב־AGRO, לפי אזור"
+          },
+          "headers": {
+            "en": [
+              "Area",
+              "Approved records"
+            ],
+            "he": [
+              "אזור",
+              "רשומות מאושרות"
+            ]
+          },
+          "rows": [
+            [
+              "North",
+              17
+            ],
+            [
+              "South",
+              17
+            ],
+            [
+              "Golan Heights",
+              4
+            ],
+            [
+              "Haifa",
+              3
+            ],
+            [
+              "Jerusalem",
+              1
+            ],
+            [
+              "National, several districts",
+              1
+            ]
+          ],
+          "note": "Read 17 to 18 Dec 2026. Golan Heights is planning committee code 219."
+        }
+      },
+      {
+        "src": "/assets/charts/agro-approved-plans-by-area-2026-12-17-he.svg",
+        "afterParagraph": 7,
+        "alt": {
+          "he": "תרשים עמודות של 43 רשומות התוכנית המאושרות במאגר AGRO: 17 בצפון, 17 בדרום, 4 ברמת הגולן, 3 בחיפה, 1 בירושלים ותוכנית ארצית אחת. אף אחת במחוזות מרכז ותל אביב."
+        },
+        "caption": {
+          "he": "43 רשומות התוכנית המאושרות במאגר AGRO לפי אזור. רשומות תוכנית, לא חלקות מארחות כשירות: תוכנית יכולה לכסות כמה חלקות, והמאגר לא מראה אילו פעילות."
+        },
+        "credit": "תרשים SPFI; נתונים: מאגר AGRO של מינהל התכנון",
+        "sourceUrl": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Approved AGRO plan records, by area",
+            "he": "רשומות תוכנית מאושרות ב־AGRO, לפי אזור"
+          },
+          "headers": {
+            "en": [
+              "Area",
+              "Approved records"
+            ],
+            "he": [
+              "אזור",
+              "רשומות מאושרות"
+            ]
+          },
+          "rows": [
+            [
+              "צפון",
+              17
+            ],
+            [
+              "דרום",
+              17
+            ],
+            [
+              "רמת הגולן",
+              4
+            ],
+            [
+              "חיפה",
+              3
+            ],
+            [
+              "ירושלים",
+              1
+            ],
+            [
+              "ארצית, כמה מחוזות",
+              1
+            ]
+          ],
+          "note": "נקרא ב־17 עד 18.12.2026. רמת הגולן היא ועדת התכנון 219."
+        }
+      },
+      {
+        "src": "/assets/charts/bar-ilan-wheat-measurement-setup-en.svg",
+        "afterParagraph": 16,
+        "alt": {
+          "en": "Schematic of 19 wheat rows across an 8-metre corridor between an eastern and a western tracking array mounted 1.7 metres high, row 1 under the eastern array and row 19 under the western one, with a light sensor in every row. Notes: 17 containers per row, rows in three blocks, a reference sensor 5 metres above the field, and a 5.5 tonnes per hectare benchmark from published open-field figures, not a control plot."
+        },
+        "caption": {
+          "en": "How a separate Bar-Ilan wheat study measured light row by row in the 2025–26 season. Its yield benchmark came from outside the trial; there was no control plot."
+        },
+        "credit": "SPFI diagram; source: Ben Naim and Cohen, Agronomy (2026)",
+        "sourceUrl": "https://doi.org/10.3390/agronomy16161530",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The wheat trial setup",
+            "he": "מערך ניסוי החיטה"
+          },
+          "headers": {
+            "en": [
+              "Item",
+              "Value"
+            ],
+            "he": [
+              "פריט",
+              "ערך"
+            ]
+          },
+          "rows": [
+            [
+              "Rows",
+              "19, one light sensor each"
+            ],
+            [
+              "Corridor between arrays",
+              "8 m"
+            ],
+            [
+              "Array height",
+              "1.7 m"
+            ],
+            [
+              "Containers per row",
+              "17"
+            ],
+            [
+              "Reference light sensor",
+              "5 m above the field"
+            ],
+            [
+              "Yield benchmark",
+              "5.5 t/ha, from outside the trial"
+            ]
+          ],
+          "note": "Funded by Doral Energy; the paper says the funder had no role in design or analysis."
+        }
+      },
+      {
+        "src": "/assets/charts/bar-ilan-wheat-measurement-setup-he.svg",
+        "afterParagraph": 16,
+        "alt": {
+          "he": "סכמה של 19 שורות חיטה במעבר של 8 מטרים בין מערך עוקב מזרחי למערך מערבי בגובה 1.7 מטרים, שורה 1 מתחת למערך המזרחי ושורה 19 מתחת למערבי, עם חיישן אור בכל שורה. הערות: 17 מכלים בשורה, שורות בשלושה בלוקים, חיישן ייחוס 5 מטרים מעל השדה, ויבול ייחוס של 5.5 טון להקטר מנתונים שפורסמו לשדה פתוח, לא חלקת ביקורת."
+        },
+        "caption": {
+          "he": "איך מחקר חיטה נפרד בבר־אילן מדד אור שורה אחר שורה בעונת 2025–26. יבול הייחוס שלו הגיע מחוץ לניסוי; לא הייתה חלקת ביקורת."
+        },
+        "credit": "תרשים SPFI; מקור: בן נעים וכהן, Agronomy (2026)",
+        "sourceUrl": "https://doi.org/10.3390/agronomy16161530",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "The wheat trial setup",
+            "he": "מערך ניסוי החיטה"
+          },
+          "headers": {
+            "en": [
+              "Item",
+              "Value"
+            ],
+            "he": [
+              "פריט",
+              "ערך"
+            ]
+          },
+          "rows": [
+            [
+              "שורות",
+              "19, חיישן אור בכל אחת"
+            ],
+            [
+              "מעבר בין המערכים",
+              "8 מ׳"
+            ],
+            [
+              "גובה המערכים",
+              "1.7 מ׳"
+            ],
+            [
+              "מכלים בשורה",
+              "17"
+            ],
+            [
+              "חיישן אור לייחוס",
+              "5 מ׳ מעל השדה"
+            ],
+            [
+              "יבול ייחוס",
+              "5.5 טון להקטר, מחוץ לניסוי"
+            ]
+          ],
+          "note": "במימון דורל אנרגיה; לפי המאמר, למממן לא היה תפקיד בתכנון או בניתוח."
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
+        "afterParagraph": 8,
+        "alt": {
+          "en": "Fruit trees growing in rows under raised solar panels in Israel"
+        },
+        "caption": {
+          "en": "An agrivoltaic orchard in Israel, 2021. Illustrative: the source does not name the orchard, crop or operator, and the photo is not evidence of an application to the call."
+        },
+        "credit": "Kinglir2026 / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
+        "afterParagraph": 8,
+        "alt": {
+          "he": "עצי פרי בשורות מתחת לפאנלים סולאריים מוגבהים בישראל"
+        },
+        "caption": {
+          "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה: המקור לא מציין את שם המטע, הגידול או המפעיל, והתמונה אינה ראיה להגשה לקול הקורא."
+        },
+        "credit": "Kinglir2026 / ויקישיתוף, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
+        "afterParagraph": 14,
+        "alt": {
+          "en": "Rows of vertical solar panels standing in grassland beside a motorway in Germany"
+        },
+        "caption": {
+          "en": "Vertical bifacial modules at Aasen near Donaueschingen, Germany, with grassland lanes between the rows. A comparison from abroad, not an Israeli pilot."
+        },
+        "credit": "Tobi Kellner / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_7.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
+        "afterParagraph": 14,
+        "alt": {
+          "he": "שורות של פאנלים סולאריים אנכיים בשטח עשב ליד כביש מהיר בגרמניה"
+        },
+        "caption": {
+          "he": "מודולים דו־צדדיים אנכיים באאסן ליד דונאואשינגן, גרמניה, עם רצועות עשב בין השורות. השוואה מחו״ל, לא פיילוט ישראלי."
+        },
+        "credit": "Tobi Kellner / ויקישיתוף, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_7.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
+        "afterParagraph": 18,
+        "alt": {
+          "en": "Solar panels on a pergola-style frame above grapevines in Italy"
+        },
+        "caption": {
+          "en": "An experimental shading structure over a vineyard in Valpolicella, Italy, from work described as 2009 to 2011. A comparison from abroad, not an Israeli pilot."
+        },
+        "credit": "Emilio Roggero / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaico_Pergola_agricola_ombreggiante_Svolta_Iperverde_JP_Univr_Valpolicella_2009_2011.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
+        "afterParagraph": 18,
+        "alt": {
+          "he": "פאנלים סולאריים על מבנה פרגולה מעל גפנים באיטליה"
+        },
+        "caption": {
+          "he": "מבנה הצללה ניסיוני מעל כרם בוואלפוליצ׳לה, איטליה, מעבודה שתוארה כשנים 2009 עד 2011. השוואה מחו״ל, לא פיילוט ישראלי."
+        },
+        "credit": "Emilio Roggero / ויקישיתוף, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaico_Pergola_agricola_ombreggiante_Svolta_Iperverde_JP_Univr_Valpolicella_2009_2011.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
       }
     ],
     "mapLinks": [

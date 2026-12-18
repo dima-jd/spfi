@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="481" viewBox="0 0 560 481" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="481" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Approved agrivoltaic plans sit in the North and the</text>
+<text x="24.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" font-weight="700">South</text>
+<text x="24.0" y="94.8" font-size="15" fill="#666666" text-anchor="start">The 43 approved AGRO plan records, by area</text>
+<line x1="152.0" y1="116.8" x2="152.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="152.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="235.0" y1="116.8" x2="235.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="235.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">5</text>
+<line x1="318.0" y1="116.8" x2="318.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="318.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">10</text>
+<line x1="401.0" y1="116.8" x2="401.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="401.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">15</text>
+<line x1="484.0" y1="116.8" x2="484.0" y2="330.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="484.0" y="348.8" font-size="12.5" fill="#666666" text-anchor="middle">20</text>
+<line x1="152.0" y1="116.8" x2="152.0" y2="330.8" stroke="#bdbdbd" stroke-width="1"/>
+<path d="M152.0,122.8 H430.2 Q434.2,122.8 434.2,126.8 V140.8 Q434.2,144.8 430.2,144.8 H152.0 Z" fill="#257de0"/>
+<text x="142.0" y="138.8" font-size="14.5" fill="#191919" text-anchor="end">North</text>
+<text x="441.2" y="138.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">17</text>
+<path d="M152.0,158.8 H430.2 Q434.2,158.8 434.2,162.8 V176.8 Q434.2,180.8 430.2,180.8 H152.0 Z" fill="#257de0"/>
+<text x="142.0" y="174.8" font-size="14.5" fill="#191919" text-anchor="end">South</text>
+<text x="441.2" y="174.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">17</text>
+<path d="M152.0,194.8 H214.4 Q218.4,194.8 218.4,198.8 V212.8 Q218.4,216.8 214.4,216.8 H152.0 Z" fill="#257de0"/>
+<text x="142.0" y="210.8" font-size="14.5" fill="#191919" text-anchor="end">Golan Heights</text>
+<text x="225.4" y="210.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">4</text>
+<path d="M152.0,230.8 H197.8 Q201.8,230.8 201.8,234.8 V248.8 Q201.8,252.8 197.8,252.8 H152.0 Z" fill="#257de0"/>
+<text x="142.0" y="246.8" font-size="14.5" fill="#191919" text-anchor="end">Haifa</text>
+<text x="208.8" y="246.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">3</text>
+<path d="M152.0,266.8 H164.6 Q168.6,266.8 168.6,270.8 V284.8 Q168.6,288.8 164.6,288.8 H152.0 Z" fill="#257de0"/>
+<text x="142.0" y="282.8" font-size="14.5" fill="#191919" text-anchor="end">Jerusalem</text>
+<text x="175.6" y="282.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">1</text>
+<path d="M152.0,302.8 H164.6 Q168.6,302.8 168.6,306.8 V320.8 Q168.6,324.8 164.6,324.8 H152.0 Z" fill="#257de0"/>
+<text x="142.0" y="310.8" font-size="14.5" fill="#191919" text-anchor="end">National, several</text>
+<text x="142.0" y="326.8" font-size="12.5" fill="#666666" text-anchor="end">districts</text>
+<text x="175.6" y="318.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">1</text>
+<text x="24.0" y="390.3" font-size="13" fill="#666666" text-anchor="start">Plan records, not eligible host plots: a plan can cover several plots, and the register does</text>
+<text x="24.0" y="407.9" font-size="13" fill="#666666" text-anchor="start">not show which plots are active. None of the approved records is in the Central or Tel</text>
+<text x="24.0" y="425.4" font-size="13" fill="#666666" text-anchor="start">Aviv districts.</text>
+<text x="24.0" y="444.3" font-size="12.5" fill="#666666" text-anchor="start">Source: Planning Administration, AGRO register, read 17 to 18 Dec 2026; Golan Heights is</text>
+<text x="24.0" y="461.2" font-size="12.5" fill="#666666" text-anchor="start">planning committee code 219. Chart: SPFI</text>
+</svg>

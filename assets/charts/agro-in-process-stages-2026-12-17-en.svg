@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="352" viewBox="0 0 560 352" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="352" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Most agrivoltaic plans still in process are at the</text>
+<text x="24.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" font-weight="700">first stage</text>
+<text x="24.0" y="94.8" font-size="15" fill="#666666" text-anchor="start">The 86 AGRO plan records not yet approved, by stage</text>
+<line x1="156.0" y1="116.8" x2="156.0" y2="210.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="156.0" y="236.8" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="249.7" y1="116.8" x2="249.7" y2="210.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="249.7" y="236.8" font-size="12.5" fill="#666666" text-anchor="middle">20</text>
+<line x1="343.4" y1="116.8" x2="343.4" y2="210.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="343.4" y="236.8" font-size="12.5" fill="#666666" text-anchor="middle">40</text>
+<line x1="437.1" y1="116.8" x2="437.1" y2="210.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="437.1" y="236.8" font-size="12.5" fill="#666666" text-anchor="middle">60</text>
+<line x1="156.0" y1="116.8" x2="156.0" y2="210.8" stroke="#bdbdbd" stroke-width="1"/>
+<path d="M156.0,122.8 H451.9 Q455.9,122.8 455.9,126.8 V148.8 Q455.9,152.8 451.9,152.8 H156.0 Z" fill="#257de0"/>
+<text x="146.0" y="134.8" font-size="14.5" fill="#191919" text-anchor="end">Threshold</text>
+<text x="146.0" y="150.8" font-size="12.5" fill="#666666" text-anchor="end">conditions</text>
+<text x="462.9" y="142.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">64 (74%)</text>
+<path d="M156.0,174.8 H255.1 Q259.1,174.8 259.1,178.8 V200.8 Q259.1,204.8 255.1,204.8 H156.0 Z" fill="#257de0"/>
+<text x="146.0" y="186.8" font-size="14.5" fill="#191919" text-anchor="end">Deposit</text>
+<text x="146.0" y="202.8" font-size="12.5" fill="#666666" text-anchor="end">notice published</text>
+<text x="266.1" y="194.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700">22 (26%)</text>
+<text x="24.0" y="278.3" font-size="13" fill="#666666" text-anchor="start">Plan records, not eligible host plots. The call accepts only an approved, active plot, so</text>
+<text x="24.0" y="295.9" font-size="13" fill="#666666" text-anchor="start">none of these 86 can host a pilot yet. The other 43 of the 129 records are approved.</text>
+<text x="24.0" y="314.7" font-size="12.5" fill="#666666" text-anchor="start">Source: Planning Administration, AGRO register, 129 records read 17 to 18 Dec 2026.</text>
+<text x="24.0" y="331.6" font-size="12.5" fill="#666666" text-anchor="start">Chart: SPFI</text>
+</svg>
