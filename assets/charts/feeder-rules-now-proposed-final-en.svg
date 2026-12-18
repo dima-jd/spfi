@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="611" viewBox="0 0 560 611" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="611" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Three columns, one still empty</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Rooftop and small-field solar on the low-voltage grid: the rule in 2026, the</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">October proposal, and the final decision</text>
+<rect x="24.0" y="98.8" width="12.0" height="12.0" fill="#e8eef7" rx="2"/>
+<text x="42.0" y="108.8" font-size="14" fill="#191919" text-anchor="start">Published text SPFI read</text>
+<rect x="214.9" y="98.8" width="12.0" height="12.0" fill="#f1f1f1" rx="2"/>
+<text x="232.9" y="108.8" font-size="14" fill="#191919" text-anchor="start">Not published as of 18 Dec 2026</text>
+<text x="209.2" y="148.8" font-size="12" fill="#191919" text-anchor="middle" font-weight="700">In force for 2026</text>
+<text x="340.5" y="148.8" font-size="12" fill="#191919" text-anchor="middle" font-weight="700">October 2026 proposal</text>
+<text x="471.8" y="148.8" font-size="12" fill="#191919" text-anchor="middle" font-weight="700">Final decision</text>
+<text x="24.0" y="185.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">Who connects first</text>
+<text x="24.0" y="199.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">on a full line</text>
+<rect x="145.0" y="160.8" width="128.3" height="54.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="185.8" font-size="11.5" fill="#191919" text-anchor="middle">Queue order; no price</text>
+<text x="209.2" y="199.8" font-size="11.5" fill="#191919" text-anchor="middle">contest</text>
+<rect x="276.3" y="160.8" width="128.3" height="54.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="178.8" font-size="11.5" fill="#191919" text-anchor="middle">No-subsidy requests,</text>
+<text x="340.5" y="192.8" font-size="11.5" fill="#191919" text-anchor="middle">then biggest tariff</text>
+<text x="340.5" y="206.8" font-size="11.5" fill="#191919" text-anchor="middle">discount; draw on ties</text>
+<rect x="407.7" y="160.8" width="128.3" height="54.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="192.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="235.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">When the contest</text>
+<text x="24.0" y="249.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">starts</text>
+<rect x="145.0" y="217.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="242.8" font-size="11.5" fill="#191919" text-anchor="middle">No contest</text>
+<rect x="276.3" y="217.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="235.8" font-size="11.5" fill="#191919" text-anchor="middle">1 Jan 2028; a 90-day</text>
+<text x="340.5" y="249.8" font-size="11.5" fill="#191919" text-anchor="middle">window each half-year</text>
+<rect x="407.7" y="217.8" width="128.3" height="40.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="242.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="285.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">Small roofs</text>
+<rect x="145.0" y="260.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="278.8" font-size="11.5" fill="#191919" text-anchor="middle">Up to 15 kW: 48</text>
+<text x="209.2" y="292.8" font-size="11.5" fill="#191919" text-anchor="middle">agorot/kWh</text>
+<rect x="276.3" y="260.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="278.8" font-size="11.5" fill="#191919" text-anchor="middle">Up to 15 kW stay</text>
+<text x="340.5" y="292.8" font-size="11.5" fill="#191919" text-anchor="middle">outside the contest</text>
+<rect x="407.7" y="260.8" width="128.3" height="40.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="285.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="335.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">Tariff path</text>
+<rect x="145.0" y="303.8" width="128.3" height="54.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="321.8" font-size="11.5" fill="#191919" text-anchor="middle">Fixed rate by size</text>
+<text x="209.2" y="335.8" font-size="11.5" fill="#191919" text-anchor="middle">band, not linked to an</text>
+<text x="209.2" y="349.8" font-size="11.5" fill="#191919" text-anchor="middle">index</text>
+<rect x="276.3" y="303.8" width="128.3" height="54.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="321.8" font-size="11.5" fill="#191919" text-anchor="middle">About 5% lower each</text>
+<text x="340.5" y="335.8" font-size="11.5" fill="#191919" text-anchor="middle">year from 2027; 40%</text>
+<text x="340.5" y="349.8" font-size="11.5" fill="#191919" text-anchor="middle">tied to dollar and euro</text>
+<rect x="407.7" y="303.8" width="128.3" height="54.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="335.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="378.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">Largest system on</text>
+<text x="24.0" y="392.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">the tariff</text>
+<rect x="145.0" y="360.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="385.8" font-size="11.5" fill="#191919" text-anchor="middle">630 kW</text>
+<rect x="276.3" y="360.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="378.8" font-size="11.5" fill="#191919" text-anchor="middle">630 kW in 2027, falling</text>
+<text x="340.5" y="392.8" font-size="11.5" fill="#191919" text-anchor="middle">to 300 kW in 2030</text>
+<rect x="407.7" y="360.8" width="128.3" height="40.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="385.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="421.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">How long</text>
+<text x="24.0" y="435.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">payments run</text>
+<rect x="145.0" y="403.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="421.8" font-size="11.5" fill="#191919" text-anchor="middle">26 years from the</text>
+<text x="209.2" y="435.8" font-size="11.5" fill="#191919" text-anchor="middle">distributor&#x27;s answer</text>
+<rect x="276.3" y="403.8" width="128.3" height="40.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="421.8" font-size="11.5" fill="#191919" text-anchor="middle">All new plants stop at</text>
+<text x="340.5" y="435.8" font-size="11.5" fill="#191919" text-anchor="middle">the end of 2047</text>
+<rect x="407.7" y="403.8" width="128.3" height="40.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="428.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="471.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">Urban premium (6</text>
+<text x="24.0" y="485.8" font-size="12" fill="#191919" text-anchor="start" font-weight="700">agorot)</text>
+<rect x="145.0" y="446.8" width="128.3" height="54.0" fill="#e8eef7" rx="3"/>
+<text x="209.2" y="464.8" font-size="11.5" fill="#191919" text-anchor="middle">Paid to end of 2042 for</text>
+<text x="209.2" y="478.8" font-size="11.5" fill="#191919" text-anchor="middle">plants that join by end</text>
+<text x="209.2" y="492.8" font-size="11.5" fill="#191919" text-anchor="middle">of 2026</text>
+<rect x="276.3" y="446.8" width="128.3" height="54.0" fill="#e8eef7" rx="3"/>
+<text x="340.5" y="464.8" font-size="11.5" fill="#191919" text-anchor="middle">New plants to end of</text>
+<text x="340.5" y="478.8" font-size="11.5" fill="#191919" text-anchor="middle">2037; no new</text>
+<text x="340.5" y="492.8" font-size="11.5" fill="#191919" text-anchor="middle">standalone storage</text>
+<rect x="407.7" y="446.8" width="128.3" height="54.0" fill="#f1f1f1" rx="3"/>
+<text x="471.8" y="478.8" font-size="11.5" fill="#666666" text-anchor="middle">Not published</text>
+<text x="24.0" y="537.3" font-size="13" fill="#666666" text-anchor="start">The proposal can still change. SPFI will fill the right-hand column only from a published</text>
+<text x="24.0" y="554.8" font-size="13" fill="#666666" text-anchor="start">decision, and will mark anything that differs from the proposal.</text>
+<text x="24.0" y="573.7" font-size="12.5" fill="#666666" text-anchor="start">Sources: Electricity Authority decision 70103 (13 Jan 2025); October 2026 hearing on</text>
+<text x="24.0" y="590.6" font-size="12.5" fill="#666666" text-anchor="start">low-voltage regulation; Bizportal on the urban premium hearing (22 Nov 2026). Chart: SPFI</text>
+</svg>

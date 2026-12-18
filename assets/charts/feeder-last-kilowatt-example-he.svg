@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="549" viewBox="0 0 560 549" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="549" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">מי מקבל את הקילוואט האחרון?</text>
+<text x="536.0" y="68.5" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">איך הצעת אוקטובר 2026 תדרג שתי בקשות על קו מלא אחד. הצעה, לא מדיניות</text>
+<text x="536.0" y="88.8" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">בתוקף; מספרים מומצאים</text>
+<rect x="386.0" y="106.8" width="150.0" height="46.0" rx="6" fill="#f1f1f1" stroke="#bdbdbd" stroke-width="1.5"/>
+<text x="461.0" y="125.8" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed" font-weight="700">תחנת השנאה</text>
+<text x="461.0" y="140.8" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">תחילת הקו</text>
+<line x1="386.0" y1="129.8" x2="24.0" y2="129.8" stroke="#191919" stroke-width="3"/>
+<text x="205.0" y="122.8" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed" font-weight="700">קו מתח נמוך משותף (מזין)</text>
+<text x="205.0" y="148.8" font-size="12" fill="#666666" text-anchor="middle" direction="rtl" unicode-bidi="embed">מקום פנוי ליצוא: 100 קוו״ט (מומצא)</text>
+<rect x="290.0" y="172.8" width="246.0" height="70.0" rx="6" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="413.0" y="196.2" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed" font-weight="700">בקשה א׳</text>
+<text x="413.0" y="211.2" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">יצוא 80 קוו״ט</text>
+<text x="413.0" y="226.2" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">מוותרת על 40% מהתעריף</text>
+<rect x="24.0" y="172.8" width="246.0" height="70.0" rx="6" fill="#fff0e6" stroke="#f47230" stroke-width="1.5"/>
+<text x="147.0" y="196.2" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed" font-weight="700">בקשה ב׳</text>
+<text x="147.0" y="211.2" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">יצוא 80 קוו״ט</text>
+<text x="147.0" y="226.2" font-size="12.5" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">מוותרת על 10% מהתעריף</text>
+<line x1="413.0" y1="242.8" x2="413.0" y2="261.8" stroke="#257de0" stroke-width="2.2"/>
+<path d="M408.0,260.8 L418.0,260.8 L413.0,268.8 Z" fill="#257de0"/>
+<line x1="147.0" y1="242.8" x2="147.0" y2="261.8" stroke="#f47230" stroke-width="2.2"/>
+<path d="M142.0,260.8 L152.0,260.8 L147.0,268.8 Z" fill="#f47230"/>
+<rect x="290.0" y="268.8" width="246.0" height="58.0" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="413.0" y="293.8" font-size="12" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed" font-weight="700">נבדקת ראשונה</text>
+<text x="413.0" y="308.8" font-size="12" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">הנחה גבוהה יותר מדורגת גבוה יותר</text>
+<rect x="24.0" y="268.8" width="246.0" height="58.0" rx="6" fill="#ffffff" stroke="#f47230" stroke-width="1.5"/>
+<text x="147.0" y="293.8" font-size="12" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed" font-weight="700">נבדקת שנייה</text>
+<text x="147.0" y="308.8" font-size="12" fill="#191919" text-anchor="middle" direction="rtl" unicode-bidi="embed">נשארו 20 קוו״ט; התבקשו 80</text>
+<rect x="24.0" y="342.8" width="512.0" height="112.0" fill="#e8eef7" rx="6"/>
+<text x="524.0" y="362.8" font-size="12.5" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">סדר הבדיקה המוצע, פעם בחצי שנה (חלון של 90 יום, מ־1 בינואר 2028)</text>
+<text x="524.0" y="384.8" font-size="12" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">1. בקשות שלא מבקשות תעריף או פרמיה כלל (מודל שוק)</text>
+<text x="524.0" y="404.8" font-size="12" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">2. אחר כך לפי ההנחה מהתעריף: 50%, 40%, 30%, 20%, 10%, 0%</text>
+<text x="524.0" y="424.8" font-size="12" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">3. אותה מדרגה, אותו אזור: המחלק עורך הגרלה</text>
+<text x="524.0" y="444.8" font-size="12" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">עד 15 קוו״ט: מחוץ לתחרות, נשאר במסלול המהיר</text>
+<text x="536.0" y="492.3" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">דוגמה להמחשה בלבד: לא קו אמיתי, לא מקום פנוי מדוד, לא תחזית למי יזכה. כל בקשה עדיין</text>
+<text x="536.0" y="509.9" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">צריכה בדיקה הנדסית של המחלק. שום דבר כאן אינו סופי עד שהרשות תפרסם החלטה.</text>
+<text x="536.0" y="528.7" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקור: שימוע רשות החשמל על אסדרת מתח נמוך, אוקטובר 2026, סעיפים 30–38. תרשים: SPFI</text>
+</svg>

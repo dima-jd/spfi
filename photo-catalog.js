@@ -1150,3 +1150,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "municipal-solar-what-cities-buy": "commons-government-solar-calculator-guide"
 });
+
+// Feature 2: illustrative power lines photo (Ashdot Yaakov), not a specific feeder
+Object.assign(assignments, {
+  "feeder-last-kilowatt-allocation": "commons-solar-targets-vs-connections-2026"
+});

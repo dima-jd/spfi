@@ -223,6 +223,13 @@
       "secondary"
     ]
   },
+  "feeder-last-kilowatt-allocation": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "fresno-earth-mounted-solar": {
     "section": null,
     "scope": "international",
