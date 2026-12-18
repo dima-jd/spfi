@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="365" viewBox="0 0 560 365" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="365" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">כל תכנון מחדש צמצם את החורש בתוכנית הבירוא</text>
+<text x="536.0" y="68.5" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">חורש Box-Gum שהוצע לבירוא בחוות השמש בנדמיר, לפי שלב תכנון (הקטר)</text>
+<line x1="386.0" y1="94.5" x2="386.0" y2="224.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="386.0" y="248.5" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="299.9" y1="94.5" x2="299.9" y2="224.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="299.9" y="248.5" font-size="12.5" fill="#666666" text-anchor="middle">50</text>
+<line x1="213.8" y1="94.5" x2="213.8" y2="224.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="213.8" y="248.5" font-size="12.5" fill="#666666" text-anchor="middle">100</text>
+<line x1="127.7" y1="94.5" x2="127.7" y2="224.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="127.7" y="248.5" font-size="12.5" fill="#666666" text-anchor="middle">150</text>
+<line x1="386.0" y1="94.5" x2="386.0" y2="224.5" stroke="#bdbdbd" stroke-width="1"/>
+<path d="M386.0,100.5 H123.9 Q119.9,100.5 119.9,104.5 V122.5 Q119.9,126.5 123.9,126.5 H386.0 Z" fill="#257de0"/>
+<text x="396.0" y="118.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תכנון ראשוני</text>
+<text x="112.9" y="118.5" font-size="14.5" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">154.5 הקטר</text>
+<path d="M386.0,146.5 H211.2 Q207.2,146.5 207.2,150.5 V168.5 Q207.2,172.5 211.2,172.5 H386.0 Z" fill="#257de0"/>
+<text x="396.0" y="156.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">תסקיר</text>
+<text x="396.0" y="172.5" font-size="12.5" fill="#666666" text-anchor="end" direction="rtl" unicode-bidi="embed">השפעה על הסביבה</text>
+<text x="200.2" y="164.5" font-size="14.5" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">103.8 הקטר</text>
+<path d="M386.0,192.5 H294.8 Q290.8,192.5 290.8,196.5 V214.5 Q290.8,218.5 294.8,218.5 H386.0 Z" fill="#257de0"/>
+<text x="396.0" y="202.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">הפרויקט המתוקן</text>
+<text x="396.0" y="218.5" font-size="12.5" fill="#666666" text-anchor="end" direction="rtl" unicode-bidi="embed">שקיבל היתר</text>
+<text x="283.8" y="210.5" font-size="14.5" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">55.3 הקטר</text>
+<text x="536.0" y="292.1" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">בירוא מוצע בכל שלב, לא חורש שבוער בפועל. באתר כ־180 הקטר מהחורש הזה; ההיתר מייעד</text>
+<text x="536.0" y="309.6" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">גם אזור שימור של 103 הקטר. חורש לפי חוק שימור המגוון הביולוגי של ניו סאות׳ ויילס.</text>
+<text x="536.0" y="328.5" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקורות: דוח ההערכה של משרד התכנון של ניו סאות׳ ויילס (נובמבר 2026), טבלה 8; נימוקי ועדת</text>
+<text x="536.0" y="345.4" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">התכנון העצמאית (17.12.2026). נקרא ב־18.12.2026. תרשים: SPFI</text>
+</svg>

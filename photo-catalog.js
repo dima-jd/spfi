@@ -1145,3 +1145,23 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "innovation-authority-agripv-pilot-call": "commons-agripv-announcements-by-stage"
 });
+
+// Municipal solar feature, 19 Dec 2026: illustrative Tel Aviv rooftops photo, not a tender site
+Object.assign(assignments, {
+  "municipal-solar-what-cities-buy": "commons-government-solar-calculator-guide"
+});
+
+// Feature 2: illustrative power lines photo (Ashdot Yaakov), not a specific feeder
+Object.assign(assignments, {
+  "feeder-last-kilowatt-allocation": "commons-solar-targets-vs-connections-2026"
+});
+
+// Feature 3: illustrative photo of wheat sheaves beside solar panels in England, not Passo Cavaliere or any plant named in the story
+Object.assign(assignments, {
+  "agripv-farm-changes-hands": "commons-agripv-wheat-lettuce-field-trials"
+});
+
+// Feature 4: illustrative photo of sheep in a field, not Bendemeer or any site named in the story
+Object.assign(assignments, {
+  "solar-approval-what-it-binds": "sheep"
+});

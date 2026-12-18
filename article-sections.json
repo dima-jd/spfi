@@ -13,6 +13,13 @@
       "secondary"
     ]
   },
+  "agripv-farm-changes-hands": {
+    "section": "farmers-communities",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "agripv-largest-plans-map": {
     "section": "projects-places",
     "scope": "israel",
@@ -219,6 +226,13 @@
   "eu-agrivoltaics-potential-ceiling": {
     "section": null,
     "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "feeder-last-kilowatt-allocation": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
     "groups": [
       "secondary"
     ]
@@ -447,6 +461,13 @@
       "secondary"
     ]
   },
+  "municipal-solar-what-cities-buy": {
+    "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "negev-solar-farm-crops-between-rows": {
     "section": "innovation-research",
     "scope": "israel",
@@ -533,6 +554,13 @@
   },
   "shared-roofs-beer-sheva-karmiel": {
     "section": "farmers-communities",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "solar-approval-what-it-binds": {
+    "section": "projects-places",
     "scope": "israel",
     "groups": [
       "secondary"

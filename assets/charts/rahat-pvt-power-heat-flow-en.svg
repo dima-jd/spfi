@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="639" viewBox="0 0 560 639" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="639" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">One roof, two energy paths</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">How Rahat&#x27;s PVT tender is meant to work, and what it checks. A concept, not</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">an as-built drawing</text>
+<rect x="155.0" y="102.8" width="250.0" height="30.0" rx="6" fill="#fff7e0" stroke="#e0b84a" stroke-width="1.5"/>
+<text x="280.0" y="121.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Sunlight</text>
+<line x1="280.0" y1="132.8" x2="280.0" y2="147.8" stroke="#666666" stroke-width="2.2"/>
+<path d="M275.0,146.8 L285.0,146.8 L280.0,154.8 Z" fill="#666666"/>
+<rect x="155.0" y="154.8" width="250.0" height="46.0" rx="6" fill="#e8eef7" stroke="#9bb7dc" stroke-width="1.5"/>
+<text x="280.0" y="173.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">PVT panels on the roof</text>
+<text x="280.0" y="188.8" font-size="12.5" fill="#191919" text-anchor="middle">Up to 200 kW electrical</text>
+<line x1="145.0" y1="216.8" x2="415.0" y2="216.8" stroke="#666666" stroke-width="1.5"/>
+<line x1="280.0" y1="200.8" x2="280.0" y2="216.8" stroke="#666666" stroke-width="1.5"/>
+<text x="145.0" y="236.8" font-size="13" fill="#257de0" text-anchor="middle" font-weight="700">ELECTRICITY</text>
+<text x="415.0" y="236.8" font-size="13" fill="#f47230" text-anchor="middle" font-weight="700">HEAT</text>
+<line x1="145.0" y1="216.8" x2="145.0" y2="213.8" stroke="#257de0" stroke-width="2.2"/>
+<path d="M140.0,212.8 L150.0,212.8 L145.0,220.8 Z" fill="#257de0"/>
+<line x1="415.0" y1="216.8" x2="415.0" y2="213.8" stroke="#f47230" stroke-width="2.2"/>
+<path d="M410.0,212.8 L420.0,212.8 L415.0,220.8 Z" fill="#f47230"/>
+<rect x="30.0" y="246.8" width="230.0" height="40.0" rx="6" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="145.0" y="262.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Inverter</text>
+<text x="145.0" y="277.8" font-size="12.5" fill="#191919" text-anchor="middle">DC to AC</text>
+<rect x="300.0" y="246.8" width="230.0" height="40.0" rx="6" fill="#fff0e6" stroke="#f47230" stroke-width="1.5"/>
+<text x="415.0" y="270.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Water-heating equipment</text>
+<line x1="145.0" y1="286.8" x2="145.0" y2="297.8" stroke="#257de0" stroke-width="2.2"/>
+<path d="M140.0,296.8 L150.0,296.8 L145.0,304.8 Z" fill="#257de0"/>
+<line x1="415.0" y1="286.8" x2="415.0" y2="297.8" stroke="#f47230" stroke-width="2.2"/>
+<path d="M410.0,296.8 L420.0,296.8 L415.0,304.8 Z" fill="#f47230"/>
+<rect x="30.0" y="304.8" width="230.0" height="40.0" rx="6" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="145.0" y="328.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Electricity meter</text>
+<rect x="300.0" y="304.8" width="230.0" height="40.0" rx="6" fill="#fff0e6" stroke="#f47230" stroke-width="1.5"/>
+<text x="415.0" y="328.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Hot-water storage</text>
+<line x1="145.0" y1="344.8" x2="145.0" y2="355.8" stroke="#257de0" stroke-width="2.2"/>
+<path d="M140.0,354.8 L150.0,354.8 L145.0,362.8 Z" fill="#257de0"/>
+<line x1="415.0" y1="344.8" x2="415.0" y2="355.8" stroke="#f47230" stroke-width="2.2"/>
+<path d="M410.0,354.8 L420.0,354.8 L415.0,362.8 Z" fill="#f47230"/>
+<rect x="30.0" y="362.8" width="230.0" height="40.0" rx="6" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="145.0" y="386.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Grid, tariff route</text>
+<rect x="300.0" y="362.8" width="230.0" height="40.0" rx="6" fill="#fff0e6" stroke="#f47230" stroke-width="1.5"/>
+<text x="415.0" y="386.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700">Hot water used on site</text>
+<rect x="30.0" y="418.8" width="230.0" height="92.0" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="145.0" y="438.2" font-size="12" fill="#191919" text-anchor="middle" font-weight="700">Checked in the tender</text>
+<text x="145.0" y="453.2" font-size="12" fill="#191919" text-anchor="middle">Tests before and after</text>
+<text x="145.0" y="468.2" font-size="12" fill="#191919" text-anchor="middle">connection; 2 weeks at</text>
+<text x="145.0" y="483.2" font-size="12" fill="#191919" text-anchor="middle">design ratio; yearly 95%</text>
+<text x="145.0" y="498.2" font-size="12" fill="#191919" text-anchor="middle">of modelled ratio</text>
+<rect x="300.0" y="418.8" width="230.0" height="92.0" rx="6" fill="#ffffff" stroke="#f47230" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="415.0" y="438.2" font-size="12" fill="#191919" text-anchor="middle" font-weight="700">No heat target found</text>
+<text x="415.0" y="453.2" font-size="12" fill="#191919" text-anchor="middle">SPFI suggests a heat meter:</text>
+<text x="415.0" y="468.2" font-size="12" fill="#191919" text-anchor="middle">water flow plus supply</text>
+<text x="415.0" y="483.2" font-size="12" fill="#191919" text-anchor="middle">and return temperatures</text>
+<text x="415.0" y="498.2" font-size="12" fill="#191919" text-anchor="middle">(not a tender term)</text>
+<text x="24.0" y="548.3" font-size="13" fill="#666666" text-anchor="start">Capacity is the tender ceiling, not a measured output. The price form has separate fields</text>
+<text x="24.0" y="565.8" font-size="13" fill="#666666" text-anchor="start">for electrical and thermal kilowatts; no thermal figure is set. Warranties cover storage</text>
+<text x="24.0" y="583.4" font-size="13" fill="#666666" text-anchor="start">tanks, heat pumps and circulation pumps.</text>
+<text x="24.0" y="602.3" font-size="12.5" fill="#666666" text-anchor="start">Source: Rahat Economic Company, tender 14/2026, pp. 7–8, 45, 74, 92, 94, 101. Diagram:</text>
+<text x="24.0" y="619.1" font-size="12.5" fill="#666666" text-anchor="start">SPFI</text>
+</svg>

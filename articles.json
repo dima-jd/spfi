@@ -128,6 +128,272 @@
     "images": []
   },
   {
+    "id": "agripv-farm-changes-hands",
+    "topic": "agripv",
+    "title": {
+      "en": "When an agrivoltaic farm changes hands, what happens to the farm?",
+      "he": "כשחווה אגרו־וולטאית עוברת ידיים, מה קורה לחקלאות?"
+    },
+    "excerpt": {
+      "en": "In three days in December, one Italian agrivoltaic plant was sold and nine others were refinanced. The announcements gave megawatts, hectares and gigawatt-hours. They said almost nothing about who farms the land, what the farm owes, or who checks. SPFI looks at what the rules in Italy and Israel say about that, and what a buyer, a lender or a kibbutz assembly should ask.",
+      "he": "בשלושה ימים בדצמבר נמכר מתקן אגרו־וולטאי אחד באיטליה ותשעה אחרים קיבלו מימון בנקאי. ההודעות פירטו מגה־ואטים, הקטרים וג׳יגה־ואט־שעות. על מי מעבד את הקרקע, מה החובות החקלאיות ומי בודק, הן כמעט שתקו. SPFI בודקת מה הכללים באיטליה ובישראל אומרים על כך, ומה כדאי שקונה, מלווה או אספת קיבוץ ישאלו."
+    },
+    "body": {
+      "en": [
+        "On 17 December 2026 Plenitude, the renewables and retail company jointly controlled by Eni and the investment firm Ares, said it had completed the purchase of all of Passo Cavaliere, an agrivoltaic plant in the municipality of Catania in Sicily, from the developer Tozzi Green. The plant is already operating. According to the trade site reNEWS, it has 56.4 MW of panels on solar trackers spread over about 84 hectares, is expected to produce about 110 GWh a year, and grows hay and plants for bees between and under the rows. The deal was signed in October 2025 and closed this month.",
+        "Two days earlier, on 15 December, Eni announced that Hergo Renewables, a joint venture in which Plenitude holds 65% and Infrastrutture S.p.A. 35%, had arranged about 70 million euros of bank financing from Intesa Sanpaolo and Crédit Agricole Italia. The money covers construction and refinancing for nine solar plants in Lazio, Abruzzo and Puglia with 93 MW in total. Eni says more than 86% of that capacity is agrivoltaic, led by a 66 MW plant near Foggia and a 14.2 MW plant at Cisterna di Latina.",
+        "So within three days, one agrivoltaic farm got a new owner and nine got new lenders. Both events are normal in energy. Plants are built by developers, sold to utilities and funds, and refinanced several times over their life. The question this feature asks is narrower: when the money and the ownership move, what happens to the farming that justified building on farmland in the first place?",
+        "The Passo Cavaliere announcement is the more detailed of the two on the farm side. It names the crops, hay and melliferous plants, and the land area. It does not say who farms the land, on what tenure, or whether the farmer or beekeeper has a contract that survives the sale. It does not give any farm results so far, or say what farming duties the plant carries and who checks them. The price was not disclosed. Plenitude's head of renewables for Italy, Paolo Bellucci, was quoted saying the deal \"strengthens our presence in Italy by adding an operational plant to our portfolio\".",
+        "The Hergo release names no crops at all. It says some plants are already operating and the rest are at an advanced stage of construction and should start producing in 2027. Its chief executive, Pier Francesco Rimbotti, said agrivoltaics can \"integrate renewable energy generation with local communities and activities, particularly in the agricultural sector\". There is no word on which farms, what they grow, or whether the loans carry any condition tied to farming. The chart below sets the three December announcements side by side.",
+        "Why should a change of owner matter to a field of hay? Because in an agrivoltaic plant the farming is a promise made by one party at one moment, usually the developer at the permit stage. The new owner buys the plant to sell electricity. A lender looks at the power revenue that repays the loan. Neither has a natural reason to care about the crop unless the crop is tied to the permit, the tariff or the loan. If that tie is written down, it travels with the plant. If it lives in a handshake with a local farmer, it may not.",
+        "Italy has written down quite a lot. In June 2022 the Ministry of Ecological Transition published guidelines for agrivoltaic plants, prepared by a working group that included the research bodies CREA, ENEA and RSE and the energy services agency GSE. They set five requirements. At least 70% of the plant area must stay in agricultural use, and panels may cover no more than 40% of it. Farming and electricity must both continue, with the plant producing at least 60% of the electricity of a standard solar plant on the same land. Panels must sit high enough to farm under, with reference heights of 2.1 metres for crops and 1.3 metres for grazing. Continuity of farming and water use must be monitored, and for the strictest category the plant must also monitor soil, microclimate and resilience to climate change.",
+        "A second document, from GSE and CREA, sets out how that monitoring works for plants that receive support under the 2022 decree law. Each plant keeps a farm file and an agronomic report, updated every year and signed by a registered professional, with independent third-party assurance. Farm data feed an annual survey. Every three years productivity is compared with the figures before the plant was built and with similar farms nearby. Water is metered. GSE inspects a sample of plants on site. The guidelines say the purpose includes possible sanctions, but they do not list them.",
+        "Neither document says what happens when the plant is sold or refinanced. The only reference SPFI found to ownership is a footnote in the 2022 guidelines about a farm building a plant on its own land. Everything else about who must keep farming after a sale sits in the permit, the incentive agreement with GSE, the land lease and the farming contract. None of those is public for Passo Cavaliere or the Hergo plants.",
+        "For Passo Cavaliere, the regional environmental approval from 2023 is published on the Sicilian Region's website. SPFI could not open that site from its tools, so it has not read the conditions the plant must meet. The announcements also do not say whether the plant receives support under the Italian agrivoltaic incentive scheme, which would bring the GSE monitoring rules into play. Both points matter for what the new owner has bought, and both are open.",
+        "Israel has not reached the point of selling agrivoltaic plants, but it has drafted the rules that would decide what a buyer inherits. In September 2026 the Ministry of Agriculture published a draft procedure on \"optimal agricultural cultivation\", and the Electricity Authority opened a matching tariff hearing. As reported by Calcalist and Bizportal, the draft asks for yields of at least 75% of the regional norm and at least 85% of the area in production, yearly reporting, tariff cuts of 5 to 10% and then 15 to 20% for repeated failure, and a possible recommendation to dismantle the facility after four years.",
+        "Because the penalties fall on the facility's tariff and on the facility itself, the draft as reported would seem to follow the plant to whoever owns it. That is SPFI's reading, not something the draft says. SPFI found no reference to a change of owner in the published reports, and the procedure is not final. SPFI found no final version by 18 December 2026.",
+        "The Innovation Authority's agrivoltaic pilot call, opened on 15 December, adds a monitoring layer for the plots it funds. Monitoring is one of its research themes and the ministries involved meet every quarter. The call says taking part is not a commitment or a promise of regulatory approval or relief. It does not promise a public dataset of farm results, so a future buyer of a pilot plot may not be able to see how the farm did.",
+        "In Israel the clearest moment to ask these questions may come before any sale. Much of the farmland suited to agrivoltaics belongs to kibbutzim and moshavim. Under the Registrar of Cooperative Societies' 2026 procedure, a land deal of this kind is a material transaction and needs a vote of the general assembly, with the draft contract attached to the agenda. That is the point where members can ask whether the farming duties and the farmer's rights are written so that they survive a sale of the plant, a refinancing or a change of operator.",
+        "SPFI's view is that an announcement of an agrivoltaic sale or financing should tell readers five things alongside the megawatts. First, who farms the land and on what tenure, and whether that contract transfers with the plant. Second, what farming duties the plant carries under its permit or tariff, and who checks them. Third, the latest farm results, even in summary. Fourth, whether the loan or the sale terms include those farming duties, or treat the farm as someone else's problem. Fifth, what happens to the farm plan if the plant is sold again. None of this needs a price or a trade secret. It is the information that tells a reader whether the word agrivoltaic in the headline still describes the field.",
+        "What SPFI does not know yet: who farms Passo Cavaliere and on what terms; whether its beekeeping and hay contracts transfer to Plenitude; what conditions the 2023 Sicilian approval sets; whether the plant or the Hergo plants receive support that brings GSE monitoring; whether the Hergo loans include any farming condition; and whether Israel's final cultivation procedure will say anything about a change of owner."
+      ],
+      "he": [
+        "ב־17 בדצמבר 2026 הודיעה פלניטודה, חברת האנרגיה המתחדשת והקמעונאות שבשליטה משותפת של אני (Eni) וחברת ההשקעות Ares, שהשלימה את רכישת כל מתקן פאסו קוואליירה, מתקן אגרו־וולטאי בתחום עיריית קטניה שבסיציליה, מהיזמית טוצי גרין. המתקן כבר פועל. לפי אתר הסחר reNEWS, יש בו 56.4 מגה־ואט של פאנלים על עוקבי שמש, על שטח של כ־84 הקטר; הוא צפוי לייצר כ־110 ג׳יגה־ואט־שעה בשנה, ובין השורות ומתחתיהן מגדלים חציר וצמחים לדבורים. העסקה נחתמה באוקטובר 2025 והושלמה החודש.",
+        "יומיים קודם לכן, ב־15 בדצמבר, הודיעה אני שהרגו רינואבלס, מיזם משותף שבו לפלניטודה 65% ולאינפרסטרוטורה 35%, גייסה כ־70 מיליון אירו במימון בנקאי מאינטזה סן־פאולו ומקרדי אגריקול איטליה. הכסף מיועד להקמה ולמימון מחדש של תשעה מתקנים סולאריים בלאציו, באברוצו ובפוליה, בהיקף כולל של 93 מגה־ואט. לפי אני, יותר מ־86% מההספק הוא אגרו־וולטאי, ובראשו מתקן של 66 מגה־ואט ליד פוג׳ה ומתקן של 14.2 מגה־ואט בצ׳יסטרנה די לטינה.",
+        "כלומר, בתוך שלושה ימים חווה אגרו־וולטאית אחת קיבלה בעלים חדשים ותשע קיבלו מלווים חדשים. בתחום האנרגיה שני האירועים שגרתיים. יזמים מקימים מתקנים, מוכרים אותם לחברות חשמל ולקרנות, והם עוברים כמה סבבי מימון מחדש במהלך חייהם. השאלה בכתבה הזו צרה יותר: כשהכסף והבעלות זזים, מה קורה לחקלאות שבזכותה הותר לבנות על קרקע חקלאית מלכתחילה?",
+        "ההודעה על פאסו קוואליירה מפורטת יותר בצד החקלאי. היא מציינת את הגידולים, חציר וצמחי צוף, ואת השטח. היא לא אומרת מי מעבד את הקרקע, באיזו זיקה לקרקע, ואם לחקלאי או לכוורן יש חוזה ששורד את המכירה. אין בה תוצאות חקלאיות עד כה, ואין בה פירוט של החובות החקלאיות של המתקן ושל מי שבודק אותן. המחיר לא פורסם. ראש תחום האנרגיה המתחדשת של פלניטודה באיטליה, פאולו בלוצ׳י, צוטט כשהוא אומר שהעסקה \"מחזקת את נוכחותנו באיטליה בכך שהיא מוסיפה מתקן פעיל לתיק שלנו\".",
+        "ההודעה של הרגו לא מציינת גידולים כלל. לפיה חלק מהמתקנים כבר פועלים, והשאר בשלב בנייה מתקדם וצפויים להתחיל לייצר ב־2027. המנכ״ל, פייר פרנצ׳סקו רימבוטי, אמר שאגרו־וולטאיקה יכולה \"לשלב ייצור אנרגיה מתחדשת עם קהילות ופעילויות מקומיות, במיוחד בתחום החקלאי\". אין בה מילה על אילו חוות, מה הן מגדלות, ואם להלוואות יש תנאי כלשהו שקשור לחקלאות. התרשים שלהלן מציב את שלוש הודעות דצמבר זו לצד זו.",
+        "למה שהחלפת בעלים תשנה משהו לשדה חציר? כי במתקן אגרו־וולטאי החקלאות היא הבטחה שנתן צד אחד ברגע אחד, בדרך כלל היזם בשלב ההיתר. הבעלים החדשים קונים את המתקן כדי למכור חשמל. המלווה מסתכל על הכנסות החשמל שיחזירו את ההלוואה. לאף אחד מהם אין סיבה טבעית לדאוג לגידול, אלא אם הגידול קשור להיתר, לתעריף או להלוואה. אם הקשר הזה כתוב, הוא עובר עם המתקן. אם הוא נשען על לחיצת יד עם חקלאי מקומי, ייתכן שלא.",
+        "באיטליה כתבו לא מעט. ביוני 2022 פרסם משרד המעבר האקולוגי הנחיות למתקנים אגרו־וולטאיים, שהכינה קבוצת עבודה שכללה את גופי המחקר CREA, ENEA ו־RSE ואת סוכנות שירותי האנרגיה GSE. ההנחיות קובעות חמש דרישות. לפחות 70% משטח המתקן נשאר בשימוש חקלאי, והפאנלים מכסים לכל היותר 40% ממנו. החקלאות והחשמל ממשיכים שניהם, והמתקן מייצר לפחות 60% מהחשמל של מתקן סולארי רגיל על אותה קרקע. הפאנלים מוצבים גבוה מספיק כדי לעבד מתחתם, בגובה ייחוס של 2.1 מטר לגידולים ו־1.3 מטר למרעה. יש לנטר את רציפות החקלאות ואת השימוש במים, ובקטגוריה המחמירה ביותר המתקן מנטר גם קרקע, מיקרו־אקלים ועמידות לשינויי אקלים.",
+        "מסמך שני, של GSE ו־CREA, מפרט איך הניטור הזה עובד במתקנים שמקבלים תמיכה לפי צו החירום מ־2022. לכל מתקן יש תיק חווה ודוח אגרונומי, שמתעדכנים מדי שנה ונחתמים בידי בעל מקצוע רשום, עם אישור של צד שלישי בלתי תלוי. נתוני החווה נכנסים לסקר שנתי. אחת לשלוש שנים התפוקה מושווית לנתונים שלפני הקמת המתקן ולחוות דומות בסביבה. צריכת המים נמדדת. GSE מבקרת בשטח מדגם של מתקנים. לפי ההנחיות, המטרה כוללת סנקציות אפשריות, אבל הן לא מפורטות.",
+        "אף אחד מהמסמכים לא אומר מה קורה כשהמתקן נמכר או עובר מימון מחדש. ההתייחסות היחידה לבעלות ש־SPFI מצאה היא הערת שוליים בהנחיות 2022 על חווה שבונה מתקן על הקרקע שלה. כל השאר, כלומר מי חייב להמשיך לעבד אחרי מכירה, נמצא בהיתר, בהסכם התמיכה עם GSE, בחוזה החכירה ובחוזה העיבוד. אף אחד מאלה אינו ציבורי לגבי פאסו קוואליירה או מתקני הרגו.",
+        "לגבי פאסו קוואליירה, האישור הסביבתי האזורי מ־2023 מפורסם באתר של אזור סיציליה. SPFI לא הצליחה לפתוח את האתר הזה בכלים שלה, ולכן לא קראה את התנאים שהמתקן חייב לעמוד בהם. ההודעות גם לא אומרות אם המתקן מקבל תמיכה במסגרת תוכנית התמריצים האיטלקית לאגרו־וולטאיקה, שהייתה מחילה עליו את כללי הניטור של GSE. שתי הנקודות חשובות להבנת מה הבעלים החדשים קנו, ושתיהן פתוחות.",
+        "ישראל עוד לא הגיעה לשלב שבו מוכרים מתקנים אגרו־וולטאיים, אבל היא ניסחה את הכללים שיקבעו מה קונה יירש. בספטמבר 2026 פרסם משרד החקלאות טיוטת נוהל \"עיבוד חקלאי מיטבי\", ורשות החשמל פתחה שימוע תעריפי משלים. כפי שדווח בכלכליסט ובביזפורטל, הטיוטה דורשת יבול של לפחות 75% מהנורמה האזורית ולפחות 85% מהשטח בייצור, דיווח שנתי, הפחתות תעריף של 5% עד 10% ואחר כך 15% עד 20% על כישלון חוזר, ואפשרות להמליץ על פירוק המתקן אחרי ארבע שנים.",
+        "מאחר שהסנקציות חלות על התעריף של המתקן ועל המתקן עצמו, נראה שהטיוטה כפי שדווחה תלווה את המתקן אל מי שיחזיק בו. זו קריאה של SPFI, לא משהו שהטיוטה אומרת. SPFI לא מצאה בדיווחים התייחסות להחלפת בעלים, והנוהל אינו סופי. עד 18 בדצמבר 2026 SPFI לא מצאה גרסה סופית.",
+        "קול הקורא של רשות החדשנות לפיילוטים אגרו־וולטאיים, שנפתח ב־15 בדצמבר, מוסיף שכבת ניטור לחלקות שהוא מממן. ניטור הוא אחד מנושאי המחקר שלו, והמשרדים המעורבים נפגשים כל רבעון. בקול הקורא נכתב שההשתתפות אינה מהווה התחייבות או הבטחה לקבלת אישור רגולטורי או הקלה. הוא לא מבטיח מאגר ציבורי של תוצאות חקלאיות, כך שקונה עתידי של חלקת פיילוט אולי לא יוכל לראות איך החווה הצליחה.",
+        "בישראל הרגע הברור ביותר לשאול את השאלות האלה עשוי להגיע עוד לפני כל מכירה. חלק גדול מהקרקע החקלאית שמתאימה לאגרו־וולטאיקה שייך לקיבוצים ולמושבים. לפי נוהל רשם האגודות השיתופיות מ־2026, עסקת קרקע כזו היא עסקה מהותית שדורשת הצבעה באסיפה הכללית, וטיוטת החוזה מצורפת לסדר היום. זו הנקודה שבה חברים יכולים לשאול אם החובות החקלאיות וזכויות החקלאי כתובות כך שישרדו מכירה של המתקן, מימון מחדש או החלפת מפעיל.",
+        "לדעת SPFI, הודעה על מכירה או מימון של מתקן אגרו־וולטאי צריכה לספר לקוראים חמישה דברים לצד המגה־ואטים. ראשית, מי מעבד את הקרקע ובאיזו זיקה, ואם החוזה הזה עובר עם המתקן. שנית, אילו חובות חקלאיות חלות על המתקן לפי ההיתר או התעריף, ומי בודק אותן. שלישית, התוצאות החקלאיות האחרונות, ולו בתמצית. רביעית, אם תנאי ההלוואה או המכירה כוללים את החובות החקלאיות, או מתייחסים לחווה כאל בעיה של מישהו אחר. חמישית, מה קורה לתוכנית החקלאית אם המתקן נמכר שוב. שום דבר מזה לא דורש לחשוף מחיר או סוד מסחרי. זה המידע שמראה לקורא אם המילה אגרו־וולטאי בכותרת עדיין מתארת את השדה.",
+        "מה SPFI עוד לא יודעת: מי מעבד את פאסו קוואליירה ובאילו תנאים; אם חוזי הכוורנות והחציר עוברים לפלניטודה; אילו תנאים קבע האישור הסיציליאני מ־2023; אם המתקן או מתקני הרגו מקבלים תמיכה שמחילה עליהם את ניטור GSE; אם הלוואות הרגו כוללות תנאי חקלאי כלשהו; ואם הנוהל הישראלי הסופי לעיבוד חקלאי יתייחס להחלפת בעלים."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.renews.biz/solar/plenitude-acquires-sicilian-agrivoltaic-plant/",
+        "name": "reNEWS — Plenitude completes purchase of the Passo Cavaliere agrivoltaic plant in Sicily from Tozzi Green (17 Dec 2026)"
+      },
+      {
+        "url": "https://www.eni.com/en-IT/media/press-release/2026/12/pr-hergo-renewables-accelerates-in-italy.html",
+        "name": "Eni — Hergo Renewables arranges about 70 million euros of financing for nine plants in Italy (15 Dec 2026)"
+      },
+      {
+        "url": "https://prod-energia.regione.fvg.it/export/sites/energia/documents/linee_guida_impianti_agrivoltaici.pdf",
+        "name": "Italian Ministry of Ecological Transition — guidelines for agrivoltaic plants (June 2022, PDF hosted by Friuli Venezia Giulia)"
+      },
+      {
+        "url": "https://gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/Attuazione%20misure%20PNRR/Sviluppo%20agrivoltaico/Guide/Linee%20guida%20monitoraggio.pdf",
+        "name": "GSE and CREA — guidelines for monitoring the continuity of farming on agrivoltaic plants (PDF)"
+      },
+      {
+        "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots (read 18 Dec 2026)"
+      },
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+        "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft cultivation procedure and tariff hearing (17 Sep 2026)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+        "name": "Anat Gilad, Bizportal — up to 20% tariff cut for AgriPV facilities (10 Sep 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/procurement-procedure-agudot/he/pirsomim_Agudot-web_Procurement-Procedure-agudot230926.pdf",
+        "name": "Registrar of Cooperative Societies — cooperative engagement procedure 2026 (PDF)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/agripv-change-of-hands-disclosure-en.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Grid comparing three announcements from 15 to 17 December 2026: the Passo Cavaliere sale in Sicily, the Hergo bank financing in mainland Italy, and the Israel Innovation Authority pilot call. Rows cover what changed, size, expected power, crops named, who farms the land, farm results, farm duties and who checks, and price or loan terms. Both Italian announcements state the size and power forecast; neither states who farms the land, farm results, farm duties or price terms."
+        },
+        "caption": {
+          "en": "What the three December announcements state about the energy and about the farm. Grey means the announcement does not say it, not that it is missing from permits or contracts."
+        },
+        "credit": "SPFI chart; sources: reNEWS, Eni, Israel Innovation Authority",
+        "sourceUrl": "https://www.renews.biz/solar/plenitude-acquires-sicilian-agrivoltaic-plant/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What three agrivoltaic announcements disclose",
+            "he": "מה שלוש הודעות אגרו־וולטאיות חושפות"
+          },
+          "headers": {
+            "en": [
+              "Question",
+              "Passo Cavaliere sale (17 Dec)",
+              "Hergo financing (15 Dec)",
+              "Israel pilot call (15 Dec)"
+            ],
+            "he": [
+              "שאלה",
+              "מכירת פאסו קוואליירה (17.12)",
+              "מימון הרגו (15.12)",
+              "קול קורא בישראל (15.12)"
+            ]
+          },
+          "rows": [
+            [
+              "What changed",
+              "Plenitude bought all of Passo Cavaliere from Tozzi Green",
+              "About €70m of loans to build and refinance",
+              "Grants for company pilots on approved active plots"
+            ],
+            [
+              "Size",
+              "56.4 MW, about 84 ha",
+              "9 plants, 93 MW; over 86% agrivoltaic",
+              "Budget up to NIS 4m per project"
+            ],
+            [
+              "Expected power",
+              "About 110 GWh a year, a forecast",
+              "About 165 GWh a year, a forecast",
+              "Not applicable"
+            ],
+            [
+              "Crops named",
+              "Hay and plants for bees",
+              "None named",
+              "Left to applicants"
+            ],
+            [
+              "Who farms the land",
+              "Not stated",
+              "Not stated",
+              "Host plot gives a letter of intent"
+            ],
+            [
+              "Farm results so far",
+              "Not stated",
+              "Not stated",
+              "None yet; no public dataset promised"
+            ],
+            [
+              "Farm duties and who checks",
+              "Not stated",
+              "Not stated",
+              "Monitoring is a theme; ministries meet quarterly"
+            ],
+            [
+              "Price or loan terms",
+              "Not stated",
+              "Not stated",
+              "Grant 20–50%, plus 10 points in Area A"
+            ]
+          ],
+          "note": "Read 18 Dec 2026. Power figures are company forecasts, not metered output."
+        }
+      },
+      {
+        "src": "/assets/charts/agripv-change-of-hands-disclosure-he.svg",
+        "afterParagraph": 5,
+        "alt": {
+          "he": "טבלה שמשווה שלוש הודעות מ־15 עד 17 בדצמבר 2026: מכירת פאסו קוואליירה בסיציליה, המימון הבנקאי של הרגו ביבשת איטליה, וקול הקורא של רשות החדשנות. השורות: מה השתנה, היקף, חשמל צפוי, גידולים, מי מעבד את הקרקע, תוצאות חקלאיות, חובות חקלאיות ומי בודק, ומחיר או תנאי הלוואה. שתי ההודעות האיטלקיות מציינות היקף ותחזית חשמל; אף אחת מהן לא מציינת מי מעבד, תוצאות, חובות חקלאיות או מחיר."
+        },
+        "caption": {
+          "he": "מה שלוש הודעות דצמבר אומרות על האנרגיה ועל החווה. אפור פירושו שההודעה לא אומרת זאת, לא שזה חסר בהיתרים או בחוזים."
+        },
+        "credit": "תרשים SPFI; מקורות: reNEWS, אני, רשות החדשנות",
+        "sourceUrl": "https://www.renews.biz/solar/plenitude-acquires-sicilian-agrivoltaic-plant/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What three agrivoltaic announcements disclose",
+            "he": "מה שלוש הודעות אגרו־וולטאיות חושפות"
+          },
+          "headers": {
+            "en": [
+              "Question",
+              "Passo Cavaliere sale (17 Dec)",
+              "Hergo financing (15 Dec)",
+              "Israel pilot call (15 Dec)"
+            ],
+            "he": [
+              "שאלה",
+              "מכירת פאסו קוואליירה (17.12)",
+              "מימון הרגו (15.12)",
+              "קול קורא בישראל (15.12)"
+            ]
+          },
+          "rows": [
+            [
+              "מה השתנה",
+              "פלניטודה קנתה את כל פאסו קוואליירה מטוצי גרין",
+              "כ־70 מיליון אירו הלוואות להקמה ולמימון מחדש",
+              "מענקים לפיילוטים של חברות על חלקות מאושרות ופעילות"
+            ],
+            [
+              "היקף",
+              "56.4 מגה־ואט, כ־84 הקטר",
+              "9 מתקנים, 93 מגה־ואט; מעל 86% אגרו־וולטאי",
+              "תקציב עד 4 מיליון ש״ח לפרויקט"
+            ],
+            [
+              "חשמל צפוי",
+              "כ־110 ג׳יגה־ואט־שעה בשנה, תחזית",
+              "כ־165 ג׳יגה־ואט־שעה בשנה, תחזית",
+              "לא רלוונטי"
+            ],
+            [
+              "גידולים",
+              "חציר וצמחים לדבורים",
+              "לא צוינו",
+              "נתון למגישים"
+            ],
+            [
+              "מי מעבד את הקרקע",
+              "לא צוין",
+              "לא צוין",
+              "החלקה המארחת נותנת מכתב כוונות"
+            ],
+            [
+              "תוצאות חקלאיות עד כה",
+              "לא צוין",
+              "לא צוין",
+              "אין עדיין; לא הובטח מאגר ציבורי"
+            ],
+            [
+              "חובות חקלאיות ומי בודק",
+              "לא צוין",
+              "לא צוין",
+              "ניטור הוא נושא; משרדים נפגשים כל רבעון"
+            ],
+            [
+              "מחיר או תנאי הלוואה",
+              "לא צוין",
+              "לא צוין",
+              "מענק 20%–50%, ועוד 10 נקודות באזור א׳"
+            ]
+          ],
+          "note": "נקרא ב־18.12.2026. נתוני החשמל הם תחזיות של החברות, לא תפוקה מדודה."
+        }
+      }
+    ]
+  },
+  {
     "id": "agripv-largest-plans-map",
     "topic": "agripv",
     "title": {
@@ -2448,6 +2714,364 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      }
+    ]
+  },
+  {
+    "id": "feeder-last-kilowatt-allocation",
+    "topic": "industry",
+    "title": {
+      "en": "Who gets the last kilowatt on a crowded feeder?",
+      "he": "מי מקבל את הקילוואט האחרון בקו עמוס?"
+    },
+    "excerpt": {
+      "en": "On many low-voltage lines in Israel there is less room to export solar power than there are roofs that want it. Since October the Electricity Authority has proposed replacing the queue with a contest in which projects bid away part of their tariff. SPFI sets out what is proposed, what is settled, and what nobody can judge until the final decision is published.",
+      "he": "בקווי מתח נמוך רבים בישראל יש פחות מקום ליצוא חשמל סולארי מאשר גגות שרוצים אותו. מאז אוקטובר רשות החשמל מציעה להחליף את התור בתחרות שבה פרויקטים מוותרים על חלק מהתעריף. SPFI מפרטת מה מוצע, מה כבר קבוע, ומה אי אפשר לשפוט עד שתפורסם ההחלטה הסופית."
+    },
+    "body": {
+      "en": [
+        "Every rooftop solar system in Israel that sells power to the grid ends at the same place: a low-voltage line, called a feeder, that runs from a substation past homes, cowsheds, factories and schools. A feeder can only take so much power flowing back towards the substation. When the roofs along it have used that room, the next applicant waits, is offered less than it asked for, or is told no. For years the rule for who gets the remaining room has been simple: whoever asked first.",
+        "In October 2026 the Electricity Authority proposed to change that. Its consultation on low-voltage regulation, published on 19 October, would rank applicants for scarce room by how much of their tariff they are willing to give up. The proposal is not yet a decision. As of 18 December SPFI found no final decision published, and the Authority can still change any part of it. This article separates what is proposed from what is already in force, and says plainly which judgements have to wait.",
+        "Start with what is settled, because it still applies to anything connected this year. Under Authority decision 70103, from January 2025, a system that registered in 2026 is paid a fixed rate for each kilowatt-hour it exports, set by its size: 48 agorot for the first 15 kilowatts, 37.31 agorot for the part between 15 and 100, 34.37 agorot between 100 and 300, and 28.44 agorot between 300 and 630. The rate is not linked to inflation, and it is paid for 26 years from the distributor's answer to the connection request. The largest system that can take the tariff is 630 kilowatts.",
+        "The settled facts about the grid are less precise but just as important. In November the Authority told Bizportal that projects had faced delays in their connection schedules, mostly at high voltage, and said low-voltage connections were similar to previous years. The same report described the grid as the most significant constraint, with many of the Israel Electric Corporation's answers to connection requests negative or partial, especially in the south and the north. Those are reported statements, not a public map of free capacity. No such map is published for individual feeders.",
+        "The October proposal does four things at once. It extends the low-voltage framework to the end of 2030. It cuts the tariff by about 5% a year from 2027, with the 2027 cut split into two steps, and links 40% of the rate to the dollar and the euro, 20% each, because panels and inverters are imported. It shrinks the largest system that can choose the tariff from 630 kilowatts in 2027 to 520 in 2028, 410 in 2029 and 300 in 2030, with larger systems sent to sell in the market. And it ends payments for every new plant at the end of 2047, instead of a fixed number of years.",
+        "The tariff numbers attached to the proposal are marked as illustrations only. They show a 15-kilowatt roof falling from 45.44 agorot in the first half of 2027 to 36.77 agorot in 2030, and a 300-kilowatt system from 33.97 to 27.49. The Authority says the binding rates would come from a formula, not from the table. SPFI uses these figures only to show the direction, and they are not comparable one for one with the 2026 bands, because the proposal quotes one blended rate for a system of a given size.",
+        "The fifth change is the one this article is about. From 1 January 2028, where a line does not have room for everyone, the Authority would stop allocating by queue. Once each half-year it would open a 90-day window for applications. The distributor would then check requests in a set order. First come projects that ask for no tariff and no premium at all, selling only in the market. Then come projects in tiers by the discount they offer on the tariff: 50%, 40%, 30%, 20%, 10% and finally 0%, the full rate. Where requests in the same tier compete for the same part of the grid, the distributor would draw lots.",
+        "The discount is not a one-off. In the consultation's words, during the tariff period the producer is paid for the energy it exports according to the discount it offered. A project that wins room by offering 40% would accept 40% less for every kilowatt-hour, for as long as it is paid. Systems of up to 15 kilowatts, mostly homes, would stay outside the contest and keep their fast track.",
+        "The diagram in this article shows how that would work on an invented line. Two applicants each want to export 80 kilowatts where 100 kilowatts are free. One offers 40% off the tariff and the other 10%. Under the proposed order the first is checked first. If it is approved, 20 kilowatts remain, not enough for the second request as filed. The example is a teaching tool, not a model of any real feeder. Every request would still go through the distributor's engineering check, and the proposal does not say the second applicant is refused for good.",
+        "A separate consultation covers the urban premium, an extra 6 agorot per kilowatt-hour for generation in listed towns and cities, where power is used close to where it is made. According to Bizportal's report of 22 November, the Authority proposed letting new plants join until the end of 2030 at the same rate, but paying new entrants only until 31 December 2037, against 2042 for plants that joined under the current rules by the end of 2026. New standalone batteries would no longer qualify. That consultation closed on 23 November, and SPFI found no final decision on it either.",
+        "The proposals also protect plants already in the pipeline. The extra payment for storage attached to solar, known as the complementary tariff, would not be extended to new entrants, but plants that receive a distributor's answer before 1 January 2027 would keep it for their whole tariff period. Under the urban premium proposal, plants that join under the current rules by the end of 2026 keep it to 2042. Those dates explain why applicants are rushing to file before the end of this year.",
+        "Why would a regulator want a contest at all? Calcalist linked the tariff cuts to panel prices, which it reported had fallen about 40% in four years, so the same support buys more than it used to. The case for a contest on a full line is simple: first come first served rewards the fastest filer, not the project that costs the public least. A contest asks each applicant to reveal how little it can live with. In principle the electricity consumers who fund the tariff pay less for the same kilowatts.",
+        "The open questions are as large as the logic is neat. The first is what a bidder actually knows. Nobody outside the distributor can see how much room is left on a given feeder. An applicant choosing between 30% and 40% is bidding blind about whether 30% would have been enough, or whether any tier will get through.",
+        "The second is the draw. Lotteries are fair between equals, but they make planning hard. A kibbutz that has designed a cowshed roof, signed a lease and lined up finance could lose a place to an identical bid by chance, then wait six months for the next window. Whether the final rule lets a losing request roll over, or must be filed again, will matter more to applicants than the tiers themselves.",
+        "The third is who can afford to bid low. A developer with many roofs can offer a deep discount on one site and average it across the rest. A single school, factory or farm usually cannot. If the contest mainly rewards portfolios, the projects closest to their own demand, which the urban premium is meant to favour, could lose out on exactly the lines where they matter. That is a question about outcomes, and it can only be answered with data after the windows open.",
+        "The fourth is the fast lane. Keeping homes out of the contest is popular and simple. But on a line that is nearly full, many small roofs could take the room before the twice-yearly window opens. The proposal does not say how the two tracks share the same capacity.",
+        "The fifth is what happens to projects in the gap. Plants that file in 2027 face falling tariffs and no contest. Plants that file from 2028 face the contest. Several deadlines fall on 31 December 2026. Applicants are already making choices based on a proposal that may change.",
+        "This is why SPFI is not giving a verdict on the rates, the ranking or the dates. The direction of the proposal is clear and the arguments for it are real. But the final text could move the start date, change the tiers, alter the payment end date or drop the contest entirely. A judgement on fairness, on what a reasonable discount looks like, or on who is likely to win belongs after the final instruments are published, not before.",
+        "What SPFI can say now is what a good final rule would let the public check. It would publish free export capacity by feeder or area, so that bids are not blind. It would publish the results of each window: how much was asked, at which tiers, and how much was granted. And it would say how the contest, the 15-kilowatt lane and the urban premium interact on the same line. Those are tests of transparency, not of the numbers, and they can be applied to whatever the Authority decides.",
+        "The table in this article puts the 2026 rule next to the October proposal and leaves a third column blank for the final decision. SPFI will fill that column only from a published decision, mark every change from the proposal, and update this article when it does.",
+        "What SPFI does not know yet: whether and when the Authority will publish final decisions on the low-voltage framework and the urban premium, and how they will differ from the proposals; how much export room is left on individual feeders; how a request that loses a draw is treated in the next window; how the 15-kilowatt fast track shares capacity with the contest; and what discounts applicants will actually offer once the first window opens."
+      ],
+      "he": [
+        "כל מערכת סולארית על גג בישראל שמוכרת חשמל לרשת מגיעה בסוף לאותו מקום: קו מתח נמוך, שנקרא מזין, שיוצא מתחנת השנאה ועובר ליד בתים, רפתות, מפעלים ובתי ספר. מזין יכול לקלוט רק כמות מוגבלת של חשמל שזורם חזרה לכיוון התחנה. כשהגגות לאורכו ניצלו את המקום הזה, המבקש הבא מחכה, מקבל פחות ממה שביקש, או שומע לא. במשך שנים הכלל למי מקבל את המקום שנשאר היה פשוט: מי שביקש ראשון.",
+        "באוקטובר 2026 הציעה רשות החשמל לשנות את זה. השימוע שלה על אסדרת המתח הנמוך, שפורסם ב־19 באוקטובר, ידרג מבקשים על מקום מוגבל לפי כמה מהתעריף הם מוכנים לוותר. ההצעה עוד איננה החלטה. נכון ל־18 בדצמבר SPFI לא מצאה החלטה סופית שפורסמה, והרשות עדיין יכולה לשנות כל חלק בה. הכתבה הזו מפרידה בין מה שמוצע לבין מה שכבר בתוקף, ואומרת במפורש אילו הכרעות צריכות לחכות.",
+        "נתחיל במה שקבוע, כי הוא עדיין חל על כל מה שמחובר השנה. לפי החלטת הרשות 70103, מינואר 2025, מערכת שנרשמה ב־2026 מקבלת תעריף קבוע על כל קילוואט־שעה שהיא מייצאת, לפי הגודל שלה: 48 אגורות ל־15 הקילוואט הראשונים, 37.31 אגורות לחלק שבין 15 ל־100, 34.37 אגורות בין 100 ל־300, ו־28.44 אגורות בין 300 ל־630. התעריף לא צמוד למדד, והוא משולם 26 שנה מתשובת המחלק לבקשת החיבור. המערכת הגדולה ביותר שיכולה לקבל את התעריף היא 630 קילוואט.",
+        "העובדות הקבועות על הרשת פחות מדויקות אבל חשובות באותה מידה. בנובמבר אמרה הרשות לביזפורטל שפרויקטים נתקלו בעיכובים בלוחות הזמנים לחיבור, בעיקר במתח עליון, ושחיבורי המתח הנמוך דומים לשנים קודמות. אותה כתבה תיארה את הרשת כאילוץ המשמעותי ביותר, כשרבות מהתשובות של חברת החשמל לבקשות חיבור שליליות או חלקיות, במיוחד בדרום ובצפון. אלה אמירות מדווחות, לא מפה ציבורית של קיבולת פנויה. מפה כזו לא מתפרסמת ברמת המזין הבודד.",
+        "הצעת אוקטובר עושה ארבעה דברים בבת אחת. היא מאריכה את אסדרת המתח הנמוך עד סוף 2030. היא מורידה את התעריף בכ־5% בשנה מ־2027, כשההפחתה של 2027 מתחלקת לשני שלבים, וקושרת 40% מהתעריף לדולר ולאירו, 20% לכל אחד, כי הפאנלים והממירים מיובאים. היא מקטינה את המערכת הגדולה ביותר שיכולה לבחור בתעריף מ־630 קילוואט ב־2027 ל־520 ב־2028, 410 ב־2029 ו־300 ב־2030, ומערכות גדולות יותר יעברו למכירה בשוק. והיא מסיימת את התשלומים לכל מתקן חדש בסוף 2047, במקום מספר שנים קבוע.",
+        "מספרי התעריף שצורפו להצעה מסומנים כהמחשה בלבד. לפיהם גג של 15 קילוואט יורד מ־45.44 אגורות במחצית הראשונה של 2027 ל־36.77 אגורות ב־2030, ומערכת של 300 קילוואט מ־33.97 ל־27.49. הרשות אומרת שהתעריפים המחייבים ייקבעו בנוסחה, לא לפי הטבלה. SPFI משתמשת במספרים האלה רק כדי להראות את הכיוון, והם לא ניתנים להשוואה אחד לאחד עם המדרגות של 2026, כי ההצעה מציגה תעריף משוקלל אחד למערכת בגודל נתון.",
+        "השינוי החמישי הוא הנושא של הכתבה הזו. מ־1 בינואר 2028, היכן שבקו אין מקום לכולם, הרשות תפסיק להקצות לפי תור. פעם בחצי שנה ייפתח חלון של 90 ימים להגשת בקשות. המחלק יבדוק את הבקשות בסדר קבוע. קודם יבואו פרויקטים שלא מבקשים תעריף ולא פרמיה כלל, ומוכרים רק בשוק. אחריהם יבואו פרויקטים במדרגות לפי ההנחה שהם מציעים מהתעריף: 50%, 40%, 30%, 20%, 10% ולבסוף 0%, התעריף המלא. כשבקשות באותה מדרגה מתחרות על אותו חלק של הרשת, המחלק יערוך הגרלה.",
+        "ההנחה איננה חד־פעמית. בלשון השימוע, במהלך תקופת התעריף ישולם ליצרן עבור האנרגיה שהוא מזרים לרשת בהתאם לשיעור ההנחה שהציע. פרויקט שזוכה במקום בזכות הנחה של 40% יקבל 40% פחות על כל קילוואט־שעה, כל עוד משלמים לו. מערכות של עד 15 קילוואט, רובן בתים, יישארו מחוץ לתחרות וימשיכו במסלול המהיר.",
+        "התרשים בכתבה מראה איך זה יעבוד בקו מומצא. שני מבקשים רוצים לייצא 80 קילוואט כל אחד, במקום שבו פנויים 100 קילוואט. אחד מציע הנחה של 40% מהתעריף והשני 10%. לפי הסדר המוצע הראשון נבדק ראשון. אם הוא מאושר, נשארים 20 קילוואט, לא מספיק לבקשה השנייה כפי שהוגשה. הדוגמה היא כלי הסבר, לא מודל של מזין אמיתי. כל בקשה עדיין תעבור בדיקה הנדסית של המחלק, וההצעה לא אומרת שהמבקש השני נדחה לתמיד.",
+        "שימוע נפרד עוסק בפרמיה האורבנית, תוספת של 6 אגורות לקילוואט־שעה על ייצור ביישובים ובערים שברשימה, שבהם החשמל נצרך קרוב למקום שבו הוא מיוצר. לפי הדיווח בביזפורטל מ־22 בנובמבר, הרשות הציעה לאפשר למתקנים חדשים להצטרף עד סוף 2030 באותו תעריף, אבל לשלם למצטרפים חדשים רק עד 31 בדצמבר 2037, לעומת 2042 למתקנים שהצטרפו לפי הכללים הנוכחיים עד סוף 2026. מתקני אגירה עצמאיים חדשים כבר לא יהיו זכאים. השימוע הזה נסגר ב־23 בנובמבר, ו־SPFI לא מצאה החלטה סופית גם עליו.",
+        "ההצעות גם מגינות על מתקנים שכבר בדרך. התשלום הנוסף על אגירה שצמודה לסולאר, שנקרא התעריף המשלים, לא יוארך למצטרפים חדשים, אבל מתקנים שיקבלו תשובת מחלק לפני 1 בינואר 2027 ישמרו אותו לכל תקופת התעריף. לפי הצעת הפרמיה האורבנית, מתקנים שמצטרפים לפי הכללים הנוכחיים עד סוף 2026 שומרים אותה עד 2042. המועדים האלה מסבירים למה מבקשים ממהרים להגיש לפני סוף השנה.",
+        "למה רגולטור ירצה תחרות בכלל? כלכליסט קשר את הפחתת התעריפים למחירי הפאנלים, שלפי הדיווח ירדו בכ־40% בארבע שנים, ולכן אותה תמיכה קונה יותר משקנתה בעבר. הטיעון בעד תחרות בקו מלא פשוט: כלל של מי שבא ראשון מתגמל את מי שמגיש הכי מהר, לא את הפרויקט שעולה לציבור הכי פחות. תחרות מבקשת מכל מבקש לחשוף עם כמה מעט הוא יכול לחיות. עקרונית, צרכני החשמל שמממנים את התעריף משלמים פחות על אותם קילוואטים.",
+        "השאלות הפתוחות גדולות כמו שההיגיון מסודר. הראשונה היא מה המציע באמת יודע. אף אחד מחוץ למחלק לא רואה כמה מקום נשאר במזין מסוים. מבקש שמתלבט בין 30% ל־40% מציע בעיניים עצומות, בלי לדעת אם 30% היו מספיקים, או אם מדרגה כלשהי תעבור.",
+        "השנייה היא ההגרלה. הגרלה הוגנת בין שווים, אבל היא מקשה על תכנון. קיבוץ שתכנן גג רפת, חתם על חכירה וסידר מימון עלול להפסיד מקום להצעה זהה במקרה, ואז לחכות חצי שנה לחלון הבא. אם הכלל הסופי יאפשר לבקשה שהפסידה לעבור הלאה, או שתצטרך להגיש מחדש, זה ישנה למבקשים יותר מהמדרגות עצמן.",
+        "השלישית היא מי יכול להרשות לעצמו להציע נמוך. יזם עם הרבה גגות יכול להציע הנחה עמוקה באתר אחד ולמצע אותה על פני השאר. בית ספר, מפעל או משק בודד בדרך כלל לא יכולים. אם התחרות תתגמל בעיקר תיקי פרויקטים, הפרויקטים הקרובים ביותר לצריכה שלהם, שהפרמיה האורבנית אמורה להעדיף, עלולים להפסיד דווקא בקווים שבהם הם חשובים. זו שאלה על תוצאות, ואפשר לענות עליה רק בנתונים אחרי שהחלונות ייפתחו.",
+        "הרביעית היא המסלול המהיר. להשאיר בתים מחוץ לתחרות זה פופולרי ופשוט. אבל בקו שכמעט מלא, הרבה גגות קטנים עלולים לתפוס את המקום לפני שהחלון החצי־שנתי נפתח. ההצעה לא אומרת איך שני המסלולים חולקים את אותה קיבולת.",
+        "החמישית היא מה קורה לפרויקטים שבאמצע. מתקנים שמגישים ב־2027 פוגשים תעריפים יורדים ובלי תחרות. מתקנים שמגישים מ־2028 פוגשים את התחרות. כמה מועדים נופלים על 31 בדצמבר 2026. מבקשים כבר מקבלים החלטות על בסיס הצעה שעשויה להשתנות.",
+        "לכן SPFI לא נותנת הכרעה על התעריפים, על הדירוג או על המועדים. הכיוון של ההצעה ברור והטיעונים בעדה אמיתיים. אבל הנוסח הסופי יכול להזיז את מועד ההתחלה, לשנות את המדרגות, לשנות את מועד סיום התשלום או לוותר על התחרות לגמרי. הכרעה על הוגנות, על הנחה סבירה או על מי צפוי לזכות שייכת לאחרי שיפורסמו הנוסחים הסופיים, לא לפני.",
+        "מה ש־SPFI יכולה לומר כבר עכשיו הוא מה כלל סופי טוב יאפשר לציבור לבדוק. הוא יפרסם קיבולת יצוא פנויה לפי מזין או אזור, כך שההצעות לא יהיו עיוורות. הוא יפרסם את התוצאות של כל חלון: כמה התבקש, באילו מדרגות, וכמה ניתן. והוא יגיד איך התחרות, מסלול 15 הקילוואט והפרמיה האורבנית מתנהגים יחד באותו קו. אלה מבחנים של שקיפות, לא של המספרים, ואפשר להחיל אותם על כל מה שהרשות תחליט.",
+        "הטבלה בכתבה מציבה את הכלל של 2026 לצד הצעת אוקטובר ומשאירה עמודה שלישית ריקה להחלטה הסופית. SPFI תמלא את העמודה הזו רק מתוך החלטה מפורסמת, תסמן כל שינוי לעומת ההצעה, ותעדכן את הכתבה כשזה יקרה.",
+        "מה SPFI עוד לא יודעת: אם ומתי הרשות תפרסם החלטות סופיות על אסדרת המתח הנמוך ועל הפרמיה האורבנית, ובמה הן יהיו שונות מההצעות; כמה מקום ליצוא נשאר במזינים מסוימים; איך מטופלת בקשה שהפסידה בהגרלה בחלון הבא; איך המסלול המהיר של 15 קילוואט חולק קיבולת עם התחרות; ואילו הנחות המבקשים יציעו בפועל כשהחלון הראשון ייפתח."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "name": "Electricity Authority — consultation on extending and updating low-voltage regulation and a competitive allocation mechanism, full text (PDF, October 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_dehia_shim_mangenon_17112026.pdf",
+        "name": "Electricity Authority — notice moving the comment deadline to 17 Nov 2026 (PDF)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, tariffs for small renewable plants (13 Jan 2025, PDF)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20049538",
+        "name": "Bizportal — the Authority extends the solar urban premium but shortens payment (22 Nov 2026)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20048143",
+        "name": "Merav Ard, Bizportal — solar connections fall to the lowest level since 2020 (11 Nov 2026)"
+      },
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/bju933q2fe",
+        "name": "Daniel Shmil, Calcalist — the Authority proposes cutting support for rooftop solar (19 Oct 2026)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/feeder-last-kilowatt-example-en.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "en": "Diagram of an invented shared low-voltage line with 100 kW of room left to export. Request A asks to export 80 kW and accepts 40% less than the tariff; request B asks for 80 kW and accepts 10% less. Under the proposed order A is reviewed first, leaving 20 kW for B's 80 kW request. A panel lists the proposed order: requests taking no tariff or premium first, then discount tiers of 50%, 40%, 30%, 20%, 10% and 0%, then a draw within a tier; systems up to 15 kW stay outside the contest. Windows of 90 days each half-year from 1 January 2028."
+        },
+        "caption": {
+          "en": "How the October 2026 proposal would rank two requests on one full line. Proposal, not current policy; the line and numbers are invented."
+        },
+        "credit": "SPFI diagram; source: Electricity Authority October 2026 consultation",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Two invented requests on one line under the proposed ranking",
+            "he": "שתי בקשות מומצאות בקו אחד לפי הדירוג המוצע"
+          },
+          "headers": {
+            "en": [
+              "Request",
+              "Export asked",
+              "Discount offered",
+              "Order under the proposal"
+            ],
+            "he": [
+              "בקשה",
+              "יצוא מבוקש",
+              "הנחה מוצעת",
+              "סדר לפי ההצעה"
+            ]
+          },
+          "rows": [
+            [
+              "A",
+              "80 kW",
+              "40%",
+              "Reviewed first"
+            ],
+            [
+              "B",
+              "80 kW",
+              "10%",
+              "Reviewed second; 20 kW left"
+            ]
+          ],
+          "note": "Invented example: not a real line, not measured headroom, not a forecast. Every request still needs the distributor's engineering check."
+        }
+      },
+      {
+        "src": "/assets/charts/feeder-last-kilowatt-example-he.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "he": "תרשים של קו מתח נמוך משותף מומצא עם 100 קוו״ט פנויים ליצוא. בקשה א׳ מבקשת לייצא 80 קוו״ט ומוותרת על 40% מהתעריף; בקשה ב׳ מבקשת 80 קוו״ט ומוותרת על 10%. לפי הסדר המוצע בקשה א׳ נבדקת ראשונה, ונשארים 20 קוו״ט לבקשה של 80 קוו״ט של ב׳. לוח מציג את הסדר המוצע: קודם בקשות ללא תעריף או פרמיה, אחר כך מדרגות הנחה של 50%, 40%, 30%, 20%, 10% ו־0%, ואז הגרלה בתוך מדרגה; מערכות עד 15 קוו״ט נשארות מחוץ לתחרות. חלונות של 90 יום בכל חצי שנה מ־1 בינואר 2028."
+        },
+        "caption": {
+          "he": "איך הצעת אוקטובר 2026 תדרג שתי בקשות על קו מלא אחד. הצעה, לא מדיניות בתוקף; הקו והמספרים מומצאים."
+        },
+        "credit": "תרשים SPFI; מקור: שימוע רשות החשמל, אוקטובר 2026",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Two invented requests on one line under the proposed ranking",
+            "he": "שתי בקשות מומצאות בקו אחד לפי הדירוג המוצע"
+          },
+          "headers": {
+            "en": [
+              "Request",
+              "Export asked",
+              "Discount offered",
+              "Order under the proposal"
+            ],
+            "he": [
+              "בקשה",
+              "יצוא מבוקש",
+              "הנחה מוצעת",
+              "סדר לפי ההצעה"
+            ]
+          },
+          "rows": [
+            [
+              "א׳",
+              "80 קוו״ט",
+              "40%",
+              "נבדקת ראשונה"
+            ],
+            [
+              "ב׳",
+              "80 קוו״ט",
+              "10%",
+              "נבדקת שנייה; נשארו 20 קוו״ט"
+            ]
+          ],
+          "note": "דוגמה מומצאת: לא קו אמיתי, לא מקום פנוי מדוד, לא תחזית. כל בקשה עדיין צריכה בדיקה הנדסית של המחלק."
+        }
+      },
+      {
+        "src": "/assets/charts/feeder-rules-now-proposed-final-en.svg",
+        "afterParagraph": 20,
+        "alt": {
+          "en": "Table comparing seven rules for low-voltage solar across three columns: in force for 2026, the October 2026 proposal, and the final decision, which reads not published in every row as of 18 December 2026. Rows cover who connects first on a full line, when the contest starts, small roofs, the tariff path, the largest system on the tariff, how long payments run, and the urban premium."
+        },
+        "caption": {
+          "en": "Low-voltage solar rules: in force for 2026, the October 2026 proposal, and a final-decision column left empty until a decision is published."
+        },
+        "credit": "SPFI chart; sources: Electricity Authority decision 70103, October 2026 consultation, Bizportal",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Low-voltage solar rules: now, proposed, final",
+            "he": "כללי סולאר במתח נמוך: עכשיו, מוצע, סופי"
+          },
+          "headers": {
+            "en": [
+              "Rule",
+              "In force for 2026",
+              "October 2026 proposal",
+              "Final decision"
+            ],
+            "he": [
+              "כלל",
+              "בתוקף ב־2026",
+              "הצעת אוקטובר 2026",
+              "החלטה סופית"
+            ]
+          },
+          "rows": [
+            [
+              "Who connects first on a full line",
+              "Queue order; no price contest",
+              "No-subsidy requests, then biggest tariff discount; draw on ties",
+              "Not published"
+            ],
+            [
+              "When the contest starts",
+              "No contest",
+              "1 Jan 2028; a 90-day window each half-year",
+              "Not published"
+            ],
+            [
+              "Small roofs",
+              "Up to 15 kW: 48 agorot/kWh",
+              "Up to 15 kW stay outside the contest",
+              "Not published"
+            ],
+            [
+              "Tariff path",
+              "Fixed rate by size band, not linked to an index",
+              "About 5% lower each year from 2027; 40% tied to dollar and euro",
+              "Not published"
+            ],
+            [
+              "Largest system on the tariff",
+              "630 kW",
+              "630 kW in 2027, falling to 300 kW in 2030",
+              "Not published"
+            ],
+            [
+              "How long payments run",
+              "26 years from the distributor's answer",
+              "All new plants stop at the end of 2047",
+              "Not published"
+            ],
+            [
+              "Urban premium (6 agorot)",
+              "Paid to end of 2042 for plants that join by end of 2026",
+              "New plants to end of 2037; no new standalone storage",
+              "Not published"
+            ]
+          ],
+          "note": "Not published as of 18 Dec 2026. SPFI will fill the final column only from a published decision."
+        }
+      },
+      {
+        "src": "/assets/charts/feeder-rules-now-proposed-final-he.svg",
+        "afterParagraph": 20,
+        "alt": {
+          "he": "טבלה שמשווה שבעה כללים לסולאר במתח נמוך בשלוש עמודות: בתוקף ב־2026, הצעת אוקטובר 2026, וההחלטה הסופית, שבכל השורות כתוב בה לא פורסם נכון ל־18 בדצמבר 2026. השורות: מי מתחבר ראשון בקו מלא, מתי התחרות מתחילה, גגות קטנים, מסלול התעריף, המערכת הגדולה ביותר בתעריף, כמה זמן משלמים, והפרמיה האורבנית."
+        },
+        "caption": {
+          "he": "כללי סולאר במתח נמוך: מה בתוקף ב־2026, הצעת אוקטובר 2026, ועמודת החלטה סופית שנשארת ריקה עד שתפורסם החלטה."
+        },
+        "credit": "תרשים SPFI; מקורות: החלטת רשות החשמל 70103, שימוע אוקטובר 2026, ביזפורטל",
+        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Low-voltage solar rules: now, proposed, final",
+            "he": "כללי סולאר במתח נמוך: עכשיו, מוצע, סופי"
+          },
+          "headers": {
+            "en": [
+              "Rule",
+              "In force for 2026",
+              "October 2026 proposal",
+              "Final decision"
+            ],
+            "he": [
+              "כלל",
+              "בתוקף ב־2026",
+              "הצעת אוקטובר 2026",
+              "החלטה סופית"
+            ]
+          },
+          "rows": [
+            [
+              "מי מתחבר ראשון בקו מלא",
+              "לפי סדר התור; אין תחרות מחיר",
+              "בקשות ללא תמיכה, ואז ההנחה הגדולה; הגרלה בתיקו",
+              "לא פורסם"
+            ],
+            [
+              "מתי התחרות מתחילה",
+              "אין תחרות",
+              "1 בינואר 2028; חלון 90 יום בכל חצי שנה",
+              "לא פורסם"
+            ],
+            [
+              "גגות קטנים",
+              "עד 15 קוו״ט: 48 אגורות לקוט״ש",
+              "עד 15 קוו״ט נשארים מחוץ לתחרות",
+              "לא פורסם"
+            ],
+            [
+              "מסלול התעריף",
+              "תעריף קבוע לפי מדרגת גודל, לא צמוד",
+              "ירידה של כ־5% בשנה מ־2027; 40% צמוד לדולר ולאירו",
+              "לא פורסם"
+            ],
+            [
+              "המערכת הגדולה ביותר בתעריף",
+              "630 קוו״ט",
+              "630 קוו״ט ב־2027, יורד ל־300 ב־2030",
+              "לא פורסם"
+            ],
+            [
+              "כמה זמן משלמים",
+              "26 שנה מתשובת המחלק",
+              "כל המתקנים החדשים מסיימים בסוף 2047",
+              "לא פורסם"
+            ],
+            [
+              "פרמיה אורבנית (6 אגורות)",
+              "משולמת עד סוף 2042 למתקנים שמצטרפים עד סוף 2026",
+              "מתקנים חדשים עד סוף 2037; לא לאגירה עצמאית חדשה",
+              "לא פורסם"
+            ]
+          ],
+          "note": "לא פורסם נכון ל־18 בדצמבר 2026. SPFI תמלא את עמודת ההחלטה הסופית רק מתוך החלטה מפורסמת."
         }
       }
     ]
@@ -5644,6 +6268,382 @@
     "images": []
   },
   {
+    "id": "municipal-solar-what-cities-buy",
+    "topic": "industry",
+    "title": {
+      "en": "When a city buys solar, what is it actually buying?",
+      "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+    },
+    "excerpt": {
+      "en": "Four municipal tenders open this month all carry the word solar or energy, yet they buy four different things: a price list, a built system, power and hot water from one roof, and a way to measure what the buildings use. SPFI read them side by side and asked who owns the system, who uses the power and how anyone will know it works.",
+      "he": "ארבעה מכרזים עירוניים שפתוחים החודש נושאים את המילה סולאר או אנרגיה, אבל קונות ארבעה דברים שונים: מחירון, מערכת בנויה, חשמל ומים חמים מאותו גג, ויכולת למדוד מה הבניינים צורכים. SPFI קראה אותן זו לצד זו ושאלה של מי המערכת, מי משתמש בחשמל ואיך מישהו יידע שהיא עובדת."
+    },
+    "body": {
+      "en": [
+        "This month four Israeli municipal bodies have energy tenders open, with bids due between 29 December and 20 January. Givat Shmuel wants a framework contractor for solar panels and batteries. Netanya wants a contractor to design and build solar and storage on its roofs. Rahat's economic company wants panels that make electricity and hot water from the same roof. Tel Aviv–Yafo is buying a system to monitor and control energy use in its buildings. All four are calls for bids. None has a winner, and nothing in them has been built.",
+        "Read quickly, they look like one trend: cities going solar. Read closely, they buy different things, and the difference decides what residents end up paying for. A framework buys a price list that a council may never use. A build contract buys a system on a roof. A tender with acceptance tests buys a promise of output that someone has to measure. And a monitoring contract buys data, which is what a city needs before it can say whether its solar is doing anything for its own bills.",
+        "The background is a slow start. In a report published in the summer of 2026, the State Comptroller found that local authorities had about 2,700 megawatts of solar out of a potential of 11,400 megawatts by 2023. In the authorities it audited, between 1% and 21% of the potential was in use, and in Tel Aviv–Yafo only 4%. The report also found that no renewable-energy targets had been set for local authorities at all. Councils are under pressure to move. What they sign now will decide what that movement is worth.",
+        "Givat Shmuel's tender 90/2026 went up on the city's site on 16 December. It is a framework agreement for the design, construction and maintenance of solar and storage facilities at several sites in the city, under the Electricity Authority's rules for systems that supply their own building and export the surplus to the grid. Bidders price a solar part and a storage part, and one winner takes both. Price is the whole score: the lowest bid on each item gets full marks, the others score in proportion, and no item may exceed the city's ceiling. Questions close on 4 January at 13:00 and bids are due by hand on 20 January 2027 at 15:00, with a NIS 100,000 bank guarantee.",
+        "What the public summary does not say matters as much. It names no sites and no capacity. It does not say who owns the panels and batteries once they are built, who is paid for exported power, how long the contract runs or how the city will test the systems. Work happens only through signed work orders, and only once permits and budget are approved; the summary says a delay or cancellation, even after signing, gives the winner no claim. The full documents cost NIS 1,500 and are sent by email to paying bidders, and the city says they prevail over the notice. They may answer every one of these questions. The public cannot yet see whether they do.",
+        "Netanya's tender 77/26 is an EPC contract, the industry term for one contractor who does the engineering, buys the equipment and builds. The city asks for design, licensing, supply, construction and maintenance of solar systems and storage on roofs and at sites \"in the possession of\" the municipality. Possession is not the same as ownership, and the notice does not say who will own what is built. The city's notice page lists publication on 2 December, a required personal digital tour to be booked by 13 December, questions by 15 December, and submission by 30 December, with bids opened at 15:35 that day. The documents sit behind a registration form. SPFI read a saved copy of the notice page, because the live page needs JavaScript to show the tender.",
+        "Rahat is the most detailed of the four, and SPFI covered it when it opened. Tender 14/2026 from Rahat Economic Company (2015) Ltd asks one contractor to design, build, connect, run and maintain PVT panels, which make electricity and collect heat in water behind them, up to 200 kilowatts, starting with the roof of the Al-Ghadir country club. The system is to run under a tariff arrangement, so the electricity has a regulated route to the grid. The price form has separate fields for electrical kilowatts and thermal kilowatts. Bids are due on 10 January 2027 at 15:00.",
+        "Rahat also answers the ownership question that the others leave open. Its draft contract says ownership of the installations, materials and equipment passes to the company in line with the payment milestones. The company pays as the work is delivered and owns what it has paid for. The contractor maintains the system for 24 months after handover, plus a defect year, at its own cost.",
+        "And Rahat writes down how it will know the system works. Before connection the contractor runs off-grid tests, and on-grid tests after. For two weeks after connection it must show the system producing at the performance ratio in the design. A monitoring system, Meteocontrol or an approved equivalent, logs currents, voltages, irradiance and panel temperature every 15 minutes. Each year the actual performance ratio is compared with a guaranteed one, set at 95% of the ratio modelled in PVsyst, the standard design software. These are electrical tests. SPFI found no number for how much useful heat the system must deliver, only warranties on storage tanks, heat pumps and circulation pumps. The heat half of the purchase has equipment but no measured target.",
+        "Tel Aviv–Yafo's tender 134/2026 is not a solar purchase at all, and it is worth seeing why it belongs here. The city's Environmental Quality and Sustainability Authority wants a contractor to supply, install and maintain a system to control, manage and monitor energy at municipal sites. The core is remote control of air conditioning: about 1,700 connected units across about 23 sites, a number the city calls an estimate and not a commitment. Price is the whole score, the contract can run up to 15 years, and the equipment passes to the city. A clarification file dated 17 December confirms bids are due on 29 December at 14:00. Photovoltaics appear in the file only as an insurance classification, not as work in the contract.",
+        "Monitoring belongs in a story about solar because self-supply depends on it. A city that wants its roofs to power its own buildings has to know when those buildings use electricity and how much. Air conditioning is a large load in public buildings, and it peaks on the same summer afternoons when panels produce most. A system that measures and shifts that load is what lets a city match its solar to its own use instead of exporting at whatever the grid pays. Tel Aviv is buying the measuring half before it has said what generation it wants to match.",
+        "Put side by side, the four notices answer the same six questions very differently. The table in this article sets them out. The pattern is clear: the dates and guarantees are precise, and the questions that decide long-term value are mostly not answered in public. Who owns the system after the contract, who uses the electricity, who carries the risk if the grid connection is delayed or limited, and how anyone will measure what was promised.",
+        "None of this means the tenders are badly drafted. A framework is meant to leave scope open, and the full documents may fill the gaps. But it means a resident, a council member or a journalist cannot judge these purchases from what is public, and that the same lack of targets the Comptroller found at national level runs through to the individual contract.",
+        "SPFI's view is that a good municipal solar tender makes five things explicit, and the public notice is the right place to say them. The first is title: who owns the panels and batteries at handover, and after the maintenance period ends. Rahat's link between payment and ownership is a simple model.",
+        "The second is the offtaker: which meter the system sits behind, which buildings use the electricity, and what happens to the surplus. Givat Shmuel at least names the regulatory route. A good notice would add the sites and their daytime loads, even as estimates.",
+        "The third is grid risk. A contractor can build on time and still wait months for a connection, or be told it may export less than planned. SPFI has written about how the Electricity Authority's connection rules shape what gets built. A tender should say who bears that wait and that limit, because otherwise it lands on the city by default.",
+        "The fourth is measured acceptance. Rahat's two-week check and annual 95% benchmark are a good start for electricity. For heat, the obvious next step is a heat meter that records water flow and supply and return temperatures, so the city can see the useful heat it paid for. That is SPFI's suggestion, not a term in any of these tenders. For storage, acceptance should state the usable capacity and how it is tested.",
+        "The fifth is data. Who owns the monitoring data, and can it be published? A city that publishes output and savings from its own roofs builds the public case for the next tender. The Comptroller also found that critical municipal sites, such as public shelters, were mostly not designed for solar with storage that could keep them running in an emergency. A tender that buys batteries should say whether any of them are meant for that.",
+        "Price-only scoring is not the problem in itself. When the specification is tight, price is a fair way to choose. When the specification is loose, a price-only contest rewards the bidder who reads the gaps best. Givat Shmuel and Tel Aviv both score on price alone. Rahat weights price at 70% and quality at 30%.",
+        "What residents can check next is concrete. Each city's tenders committee will publish a protocol naming the winner. Work orders and contract values can be requested under freedom of information rules. SPFI will follow these four through those steps.",
+        "What SPFI does not know yet: the sites, capacities and ownership terms in Givat Shmuel's full documents; Netanya's closing time, system ownership and acceptance terms, which sit behind registration; how much heat Rahat's system must deliver and what thermal capacity bidders will offer; whether Tel Aviv's monitoring will connect to any future municipal solar; and who will win any of the four. Bid deadlines can still move, as Tel Aviv's already has."
+      ],
+      "he": [
+        "החודש פתוחים מכרזי אנרגיה של ארבעה גופים עירוניים בישראל, עם מועדי הגשה בין 29 בדצמבר ל־20 בינואר. גבעת שמואל מחפשת קבלן מסגרת לפאנלים סולאריים ולסוללות. נתניה מחפשת קבלן שיתכנן ויקים סולאר ואגירה על הגגות שלה. החברה הכלכלית של רהט רוצה פאנלים שמייצרים חשמל ומים חמים מאותו גג. תל אביב–יפו קונה מערכת לניטור ולבקרה של צריכת האנרגיה בבנייניה. ארבעתם הם קריאה להגשת הצעות. לאף אחד אין זוכה, ושום דבר מהם עוד לא נבנה.",
+        "בקריאה מהירה הם נראים כמו מגמה אחת: ערים עוברות לסולאר. בקריאה צמודה הם קונים דברים שונים, וההבדל קובע על מה התושבים ישלמו בסוף. מכרז מסגרת קונה מחירון שהרשות אולי לעולם לא תשתמש בו. חוזה הקמה קונה מערכת על גג. מכרז עם בדיקות קבלה קונה הבטחה לתפוקה שמישהו צריך למדוד. וחוזה ניטור קונה נתונים, וזה מה שעירייה צריכה לפני שתוכל לדעת אם הסולאר שלה עושה משהו לחשבונות שלה.",
+        "הרקע הוא התחלה איטית. בדוח שפורסם בקיץ 2026 מצא מבקר המדינה שעד 2023 היו לרשויות המקומיות כ־2,700 מגה־ואט סולאר מתוך פוטנציאל של 11,400 מגה־ואט. ברשויות שנבדקו נוצל בין 1% ל־21% מהפוטנציאל, ובתל אביב–יפו רק 4%. הדוח מצא גם שלרשויות המקומיות לא נקבעו כלל יעדים בתחום האנרגיה המתחדשת. הרשויות נמצאות בלחץ לזוז. מה שהן חותמות עליו עכשיו יקבע כמה התנועה הזאת שווה.",
+        "מכרז 90/2026 של גבעת שמואל עלה לאתר העירייה ב־16 בדצמבר. זה הסכם מסגרת לתכנון, הקמה ותחזוקה של מתקנים סולאריים ומתקני אגירה בכמה אתרים בעיר, לפי הסדרת רשות החשמל למתקנים שמספקים לבניין שלהם ומייצאים את העודף לרשת. המציעים מתמחרים חלק סולארי וחלק אגירה, וזוכה אחד לוקח את שניהם. המחיר הוא כל הציון: ההצעה הזולה בכל סעיף מקבלת את מלוא הנקודות, האחרות מקבלות נקודות באופן יחסי, ושום סעיף לא יעלה על תקרת העירייה. השאלות נסגרות ב־4 בינואר ב־13:00 וההצעות מוגשות ביד עד 20 בינואר 2027 ב־15:00, עם ערבות בנקאית של 100,000 ש\"ח.",
+        "מה שהתקציר הפומבי לא אומר חשוב באותה מידה. הוא לא מציין אתרים ולא הספק. הוא לא אומר של מי הפאנלים והסוללות אחרי שייבנו, מי מקבל תשלום על החשמל שמיוצא, כמה זמן נמשך החוזה ואיך העירייה תבדוק את המערכות. העבודה נעשית רק בהזמנות עבודה חתומות, ורק לאחר שאושרו היתרים ותקציב; לפי התקציר, עיכוב או ביטול, גם אחרי החתימה, לא מקנים לזוכה עילת תביעה. מסמכי המכרז המלאים עולים 1,500 ש\"ח ונשלחים בדוא\"ל למציעים שמשלמים, והעירייה קובעת שהם גוברים על ההודעה. ייתכן שהם עונים על כל השאלות האלה. הציבור עוד לא יכול לראות אם כן.",
+        "מכרז 77/26 של נתניה הוא חוזה EPC, המונח בענף לקבלן אחד שמתכנן, רוכש את הציוד ובונה. העירייה מבקשת תכנון, רישוי, אספקה, הקמה ותחזוקה של מערכות סולאריות ואגירה על גגות ובאתרים \"אשר בחזקת\" העירייה. חזקה איננה בעלות, וההודעה לא אומרת של מי יהיה מה שייבנה. דף ההודעה של העירייה מציין פרסום ב־2 בדצמבר, סיור קבלנים אישי דיגיטלי, חובה, שיש לתאם עד 13 בדצמבר, שאלות עד 15 בדצמבר והגשה עד 30 בדצמבר, עם פתיחת הצעות באותו יום ב־15:35. המסמכים נמצאים מאחורי טופס הרשמה. SPFI קראה עותק שמור של דף ההודעה, כי הדף החי צריך JavaScript כדי להציג את המכרז.",
+        "רהט היא המפורטת מבין הארבע, ו־SPFI סיקרה את המכרז כשנפתח. מכרז 14/2026 של החברה הכלכלית רהט (2015) בע\"מ מבקש קבלן אחד שיתכנן, יקים, יחבר, יפעיל ויתחזק פאנלי PVT, שמייצרים חשמל ואוספים חום במים שמאחוריהם, עד 200 קילוואט, החל מגג הקאנטרי אל־ע'דיר. המערכת אמורה לפעול בהסדרה תעריפית, כך שלחשמל יש מסלול מוסדר לרשת. בטופס המחיר יש שדות נפרדים לקילוואט חשמל ולקילוואט חום. ההצעות מוגשות עד 10 בינואר 2027 ב־15:00.",
+        "רהט גם עונה על שאלת הבעלות שהאחרות משאירות פתוחה. בטיוטת החוזה כתוב שהבעלות במתקנים, בחומרים ובציוד עוברת לחברה בהתאם לאבני הדרך לתשלום. החברה משלמת ככל שהעבודה נמסרת, ומחזיקה במה ששילמה עליו. הקבלן מתחזק את המערכת 24 חודשים אחרי המסירה, ועוד שנת בדק, על חשבונו.",
+        "ורהט כותבת איך היא תדע שהמערכת עובדת. לפני החיבור הקבלן מבצע בדיקות OFF GRID, ואחריו בדיקות ON GRID. במשך שבועיים מהחיבור הוא צריך להראות שהמערכת מייצרת ביחס הביצועים שתוכנן. מערכת ניטור, Meteocontrol או חלופה מאושרת, רושמת זרמים, מתחים, קרינה וטמפרטורת פאנל כל 15 דקות. בכל שנה משווים את יחס הביצועים בפועל ליחס מובטח, שנקבע על 95% מהיחס שחושב בתוכנת PVsyst, תוכנת התכנון המקובלת. אלה בדיקות חשמל. SPFI לא מצאה מספר לכמות החום השימושי שהמערכת חייבת לספק, רק אחריות על מיכלי אגירה, משאבות חום ומשאבות סחרור. לחצי החום של הרכישה יש ציוד, אבל אין יעד מדוד.",
+        "מכרז 134/2026 של תל אביב–יפו איננו רכישת סולאר בכלל, וכדאי לראות למה הוא שייך לכאן. הרשות לאיכות סביבה וקיימות של העירייה מחפשת ספק שיספק, יתקין ויתחזק מערכת בקרה, ניהול וניטור אנרגיה באתרים עירוניים. הליבה היא שליטה מרחוק במיזוג אוויר: כ־1,700 יחידות מחוברות בכ־23 אתרים, מספר שהעירייה מגדירה כאומדן ולא כהתחייבות. המחיר הוא כל הציון, החוזה יכול להימשך עד 15 שנה, והציוד עובר לעירייה. קובץ הבהרות מ־17 בדצמבר מאשר שההצעות מוגשות עד 29 בדצמבר ב־14:00. פוטו־וולטאי מופיע בקובץ רק כסיווג ביטוחי, לא כעבודה בחוזה.",
+        "ניטור שייך לכתבה על סולאר כי אספקה עצמית תלויה בו. עירייה שרוצה שהגגות שלה יזינו את הבניינים שלה צריכה לדעת מתי הבניינים צורכים חשמל וכמה. מיזוג אוויר הוא עומס גדול במבני ציבור, והוא בשיאו באותן שעות צהריים בקיץ שבהן הפאנלים מייצרים הכי הרבה. מערכת שמודדת ומזיזה את העומס הזה היא מה שמאפשר לעירייה להתאים את הסולאר לצריכה שלה, במקום לייצא בכל מחיר שהרשת משלמת. תל אביב קונה את חצי המדידה לפני שאמרה איזה ייצור היא רוצה להתאים אליו.",
+        "כשמניחים אותן זו לצד זו, ארבע ההודעות עונות על אותן שש שאלות בדרכים שונות מאוד. הטבלה בכתבה מציגה אותן. הדפוס ברור: התאריכים והערבויות מדויקים, והשאלות שקובעות את הערך לטווח ארוך ברובן לא נענות בפומבי. של מי המערכת אחרי החוזה, מי משתמש בחשמל, מי נושא בסיכון אם החיבור לרשת מתעכב או מוגבל, ואיך מישהו ימדוד את מה שהובטח.",
+        "אין בכך כדי לומר שהמכרזים מנוסחים רע. מכרז מסגרת אמור להשאיר את ההיקף פתוח, והמסמכים המלאים עשויים להשלים את הפערים. אבל המשמעות היא שתושב, חבר מועצה או עיתונאי לא יכולים לשפוט את הרכישות האלה ממה שפומבי, ושאותו היעדר יעדים שמצא המבקר ברמה הארצית עובר עד לחוזה הבודד.",
+        "לדעת SPFI, מכרז סולאר עירוני טוב מבהיר חמישה דברים, וההודעה הפומבית היא המקום הנכון לומר אותם. הראשון הוא בעלות: של מי הפאנלים והסוללות במסירה, ואחרי שתקופת התחזוקה נגמרת. הקשר שרהט יוצרת בין תשלום לבעלות הוא מודל פשוט.",
+        "השני הוא הצרכן: מאחורי איזה מונה המערכת יושבת, אילו בניינים משתמשים בחשמל ומה קורה לעודף. גבעת שמואל לפחות מציינת את המסלול הרגולטורי. הודעה טובה הייתה מוסיפה את האתרים ואת העומסים שלהם בשעות היום, גם כאומדן.",
+        "השלישי הוא סיכון הרשת. קבלן יכול לבנות בזמן ועדיין לחכות חודשים לחיבור, או לשמוע שמותר לו לייצא פחות מהמתוכנן. SPFI כתבה על האופן שבו כללי החיבור של רשות החשמל מעצבים את מה שנבנה. מכרז צריך לומר מי נושא בהמתנה ובמגבלה הזאת, כי אחרת היא נופלת על העירייה כברירת מחדל.",
+        "הרביעי הוא קבלה מדודה. הבדיקה של שבועיים והרף השנתי של 95% ברהט הם התחלה טובה לחשמל. לחום, הצעד המתבקש הוא מונה חום שרושם ספיקת מים וטמפרטורות אספקה וחזרה, כדי שהעירייה תראה את החום השימושי ששילמה עליו. זו הצעה של SPFI, לא תנאי באף אחד מהמכרזים האלה. לאגירה, הקבלה צריכה לציין את הקיבולת השמישה ואיך היא נבדקת.",
+        "החמישי הוא נתונים. של מי נתוני הניטור, והאם אפשר לפרסם אותם? עירייה שמפרסמת תפוקה וחיסכון מהגגות שלה בונה את הטיעון הציבורי למכרז הבא. המבקר מצא גם שמתקנים עירוניים קריטיים, כמו מקלטים ציבוריים, ברובם לא תוכננו לסולאר עם אגירה שיכול להחזיק אותם בחירום. מכרז שקונה סוללות צריך לומר אם חלק מהן מיועד לכך.",
+        "ניקוד לפי מחיר בלבד איננו הבעיה כשלעצמו. כשהמפרט הדוק, מחיר הוא דרך הוגנת לבחור. כשהמפרט רופף, תחרות על מחיר בלבד מתגמלת את המציע שקורא את הפערים הכי טוב. גבעת שמואל ותל אביב מנקדות לפי מחיר בלבד. רהט נותנת למחיר 70% ולאיכות 30%.",
+        "מה שתושבים יכולים לבדוק בהמשך הוא מוחשי. ועדת המכרזים של כל עירייה תפרסם פרוטוקול עם שם הזוכה. אפשר לבקש הזמנות עבודה וערכי חוזים לפי חוק חופש המידע. SPFI תעקוב אחרי ארבעתם בשלבים האלה.",
+        "מה SPFI עוד לא יודעת: האתרים, ההספקים ותנאי הבעלות במסמכים המלאים של גבעת שמואל; שעת הסגירה, הבעלות על המערכת ותנאי הקבלה בנתניה, שנמצאים מאחורי הרשמה; כמה חום המערכת ברהט חייבת לספק ואיזה הספק תרמי יציעו המתמודדים; אם הניטור בתל אביב יתחבר לסולאר עירוני עתידי; ומי יזכה באיזה מהארבעה. מועדי ההגשה עוד יכולים לזוז, כמו שכבר קרה בתל אביב."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://www.givat-shmuel.muni.il/bids/?id=800",
+        "name": "Givat Shmuel Municipality — public tender 90/2026, PV and storage facilities, notice (read 18 Dec 2026)"
+      },
+      {
+        "url": "https://www.givat-shmuel.muni.il/uploads/n/1797490026.8817.pdf",
+        "name": "Givat Shmuel Municipality — tender 90/2026 summary of terms, PDF (read 18 Dec 2026)"
+      },
+      {
+        "url": "https://www.netanya.muni.il/tenders",
+        "name": "Netanya Municipality — tenders page; tender 77/26 notice read from a saved copy of the city's page, 18 Dec 2026"
+      },
+      {
+        "url": "https://ecrahat.com/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+        "name": "Rahat Economic Company — tenders page, tender 14/2026"
+      },
+      {
+        "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "name": "Rahat Economic Company — tender 14/2026, updated documents (pp. 7–8, 45, 74, 80, 92, 94, 101)"
+      },
+      {
+        "url": "https://www.tel-aviv.gov.il/AuctionAndCareers/DocLib4/%D7%9E%D7%9B%D7%A8%D7%96%20%D7%A4%D7%95%D7%9E%D7%91%D7%99%20%D7%9E%D7%A1%D7%A4%D7%A8%20134.2026%20%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%94,%20%D7%94%D7%AA%D7%A7%D7%A0%D7%94%20%D7%95%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94%20%D7%A9%D7%9C%20%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA%20%D7%91%D7%A7%D7%A8%D7%94,%20%D7%A0%D7%99%D7%94%D7%95%D7%9C%20%D7%95%D7%A0%D7%99%D7%98%D7%95%D7%A8%20%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94%20%D7%91%D7%90%D7%AA%D7%A8%D7%99%D7%9D%20%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%A4%D7%95.pdf",
+        "name": "Tel Aviv–Yafo Municipality — public tender 134/2026 documents, energy control, management and monitoring at municipal sites; clarification file 1 of 17 Dec 2026 read from a copy"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+        "name": "State Comptroller — Solar energy systems in the urban space, local government report 2026 (summary)"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+        "name": "State Comptroller — Solar energy systems in the urban space, full chapter"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/rahat-pvt-power-heat-flow-en.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "en": "Flow diagram. Sunlight reaches PVT panels on the roof, up to 200 kW electrical. The electricity path runs through an inverter and an electricity meter to the grid under a tariff route. The heat path runs through water-heating equipment and hot-water storage to hot water used on site. The tender checks electricity: tests before and after connection, two weeks at the design performance ratio, and a yearly 95% of the modelled ratio. No heat target was found; SPFI suggests a heat meter."
+        },
+        "caption": {
+          "en": "How Rahat's PVT tender splits one roof into an electricity path and a heat path, and what it checks. A concept, not an as-built drawing."
+        },
+        "credit": "SPFI diagram; source: Rahat Economic Company tender 14/2026",
+        "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What Rahat's tender checks, by energy path",
+            "he": "מה מכרז רהט בודק, לפי מסלול אנרגיה"
+          },
+          "headers": {
+            "en": [
+              "Path",
+              "Route in the tender",
+              "Check in the tender"
+            ],
+            "he": [
+              "מסלול",
+              "המסלול במכרז",
+              "הבדיקה במכרז"
+            ]
+          },
+          "rows": [
+            [
+              "Electricity",
+              "PVT panels, inverter, meter, grid under a tariff route",
+              "Tests before and after connection; 2 weeks at design ratio; yearly 95% of modelled ratio"
+            ],
+            [
+              "Heat",
+              "Water-heating equipment, hot-water storage, hot water on site",
+              "No heat target found; warranties on tanks, heat pumps and circulation pumps"
+            ]
+          ],
+          "note": "200 kW is the tender ceiling, not a measured output. A heat meter is SPFI's suggestion, not a tender term."
+        }
+      },
+      {
+        "src": "/assets/charts/rahat-pvt-power-heat-flow-he.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "he": "תרשים זרימה. אור שמש מגיע לפאנלי PVT על הגג, עד 200 קוו״ט חשמלי. מסלול החשמל עובר דרך ממיר ומונה חשמל לרשת במסלול תעריפי. מסלול החום עובר דרך מערכת חימום מים ואגירת מים חמים למים חמים לשימוש באתר. המכרז בודק את החשמל: בדיקות לפני ואחרי החיבור, שבועיים ביחס הביצועים המתוכנן, ו־95% שנתי מהיחס המחושב. לא נמצא יעד חום; SPFI מציעה מונה חום."
+        },
+        "caption": {
+          "he": "איך מכרז ה־PVT של רהט מפצל גג אחד למסלול חשמל ולמסלול חום, ומה הוא בודק. תרשים עקרוני, לא תוכנית ביצוע."
+        },
+        "credit": "תרשים SPFI; מקור: מכרז 14/2026 של החברה הכלכלית רהט",
+        "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What Rahat's tender checks, by energy path",
+            "he": "מה מכרז רהט בודק, לפי מסלול אנרגיה"
+          },
+          "headers": {
+            "en": [
+              "Path",
+              "Route in the tender",
+              "Check in the tender"
+            ],
+            "he": [
+              "מסלול",
+              "המסלול במכרז",
+              "הבדיקה במכרז"
+            ]
+          },
+          "rows": [
+            [
+              "חשמל",
+              "פאנלי PVT, ממיר, מונה, רשת במסלול תעריפי",
+              "בדיקות לפני ואחרי החיבור; שבועיים ביחס המתוכנן; 95% שנתי מהיחס המחושב"
+            ],
+            [
+              "חום",
+              "מערכת חימום מים, אגירת מים חמים, מים חמים באתר",
+              "לא נמצא יעד חום; אחריות על מיכלים, משאבות חום ומשאבות סחרור"
+            ]
+          ],
+          "note": "200 קוו״ט הם תקרת המכרז, לא תפוקה מדודה. מונה חום הוא הצעה של SPFI, לא תנאי במכרז."
+        }
+      },
+      {
+        "src": "/assets/charts/municipal-tenders-seven-questions-en.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "en": "Comparison table of four tenders: Givat Shmuel 90/2026, Netanya 77/26, Rahat 14/2026 and Tel Aviv–Yafo 134/2026, across seven questions: what it buys, who owns it after, who uses the power, grid connection risk, performance check, how bids are scored and when bids are due. Rahat answers the most; Netanya's public notice the fewest."
+        },
+        "caption": {
+          "en": "Seven questions about the four municipal energy tenders open in December 2026, answered from what is public. Grey means not in what the issuer published."
+        },
+        "credit": "SPFI chart; data: municipal tender notices and documents",
+        "sourceUrl": "https://www.givat-shmuel.muni.il/bids/?id=800",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Four municipal energy tenders, seven questions",
+            "he": "ארבעה מכרזי אנרגיה עירוניים, שבע שאלות"
+          },
+          "headers": {
+            "en": [
+              "Question",
+              "Givat Shmuel 90/2026",
+              "Netanya 77/26",
+              "Rahat 14/2026",
+              "Tel Aviv–Yafo 134/2026"
+            ],
+            "he": [
+              "שאלה",
+              "גבעת שמואל 90/2026",
+              "נתניה 77/26",
+              "רהט 14/2026",
+              "תל אביב–יפו 134/2026"
+            ]
+          },
+          "rows": [
+            [
+              "What it buys",
+              "Framework for PV and storage",
+              "Build contract for PV and storage",
+              "PVT power and hot water, up to 200 kW",
+              "Energy monitoring and AC control"
+            ],
+            [
+              "Who owns it after",
+              "Not in public summary",
+              "Not stated; sites in city's possession",
+              "Company, as it pays milestones",
+              "Equipment passes to the city"
+            ],
+            [
+              "Who uses the power",
+              "Own use, surplus exported; sites not named",
+              "Not stated",
+              "Tariff route to grid; heat for the site",
+              "No generation bought"
+            ],
+            [
+              "Grid connection risk",
+              "Not in public summary",
+              "Not stated",
+              "Contractor registers and connects; later risk not stated",
+              "Not applicable"
+            ],
+            [
+              "Performance check",
+              "Not in public summary",
+              "Not stated",
+              "2-week test; yearly 95% of modelled ratio",
+              "Not checked by SPFI"
+            ],
+            [
+              "How bids are scored",
+              "100% price",
+              "Not stated",
+              "70% price, 30% quality",
+              "100% price"
+            ],
+            [
+              "Bids due",
+              "20 Jan, 15:00",
+              "30 Dec",
+              "10 Jan, 15:00",
+              "29 Dec, 14:00"
+            ]
+          ],
+          "note": "Public tenders, not awards. \"Not stated\" means not in what the issuer published, not that the full documents lack it. Read 18 Dec 2026."
+        }
+      },
+      {
+        "src": "/assets/charts/municipal-tenders-seven-questions-he.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "he": "טבלת השוואה של ארבעה מכרזים: גבעת שמואל 90/2026, נתניה 77/26, רהט 14/2026 ותל אביב–יפו 134/2026, בשבע שאלות: מה נקנה, של מי אחרי, מי משתמש בחשמל, סיכון החיבור לרשת, בדיקת ביצועים, איך מנקדים ומועד ההגשה. רהט עונה על הכי הרבה; ההודעה הפומבית של נתניה על הכי מעט."
+        },
+        "caption": {
+          "he": "שבע שאלות על ארבעת מכרזי האנרגיה העירוניים שפתוחים בדצמבר 2026, לפי מה שפומבי. אפור פירושו שלא מופיע במה שהגוף המזמין פרסם."
+        },
+        "credit": "תרשים SPFI; נתונים: הודעות ומסמכי מכרזים עירוניים",
+        "sourceUrl": "https://www.givat-shmuel.muni.il/bids/?id=800",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Four municipal energy tenders, seven questions",
+            "he": "ארבעה מכרזי אנרגיה עירוניים, שבע שאלות"
+          },
+          "headers": {
+            "en": [
+              "Question",
+              "Givat Shmuel 90/2026",
+              "Netanya 77/26",
+              "Rahat 14/2026",
+              "Tel Aviv–Yafo 134/2026"
+            ],
+            "he": [
+              "שאלה",
+              "גבעת שמואל 90/2026",
+              "נתניה 77/26",
+              "רהט 14/2026",
+              "תל אביב–יפו 134/2026"
+            ]
+          },
+          "rows": [
+            [
+              "מה נקנה",
+              "מסגרת לסולאר ואגירה",
+              "חוזה הקמה לסולאר ואגירה",
+              "PVT, חשמל ומים חמים, עד 200 קוו״ט",
+              "ניטור אנרגיה ובקרת מיזוג"
+            ],
+            [
+              "של מי אחרי",
+              "לא בתקציר הפומבי",
+              "לא צוין; אתרים בחזקת העירייה",
+              "החברה, לפי אבני התשלום",
+              "הציוד עובר לעירייה"
+            ],
+            [
+              "מי משתמש בחשמל",
+              "צריכה עצמית ויצוא עודפים; אתרים לא צוינו",
+              "לא צוין",
+              "מסלול תעריפי לרשת; חום לאתר",
+              "לא נקנה ייצור"
+            ],
+            [
+              "סיכון החיבור לרשת",
+              "לא בתקציר הפומבי",
+              "לא צוין",
+              "הקבלן רושם ומחבר; סיכון בהמשך לא צוין",
+              "לא רלוונטי"
+            ],
+            [
+              "בדיקת ביצועים",
+              "לא בתקציר הפומבי",
+              "לא צוין",
+              "בדיקה שבועיים; 95% שנתי מהיחס המחושב",
+              "לא נבדק על ידי SPFI"
+            ],
+            [
+              "איך מנקדים",
+              "100% מחיר",
+              "לא צוין",
+              "70% מחיר, 30% איכות",
+              "100% מחיר"
+            ],
+            [
+              "מועד הגשה",
+              "20 בינואר, 15:00",
+              "30 בדצמבר",
+              "10 בינואר, 15:00",
+              "29 בדצמבר, 14:00"
+            ]
+          ],
+          "note": "מכרזים פומביים, לא זכיות. \"לא צוין\" פירושו שלא מופיע במה שהגוף המזמין פרסם, לא שהוא חסר במסמכים המלאים. נקרא ב־18 בדצמבר 2026."
+        }
+      }
+    ]
+  },
+  {
     "id": "negev-solar-farm-crops-between-rows",
     "topic": "agripv",
     "title": {
@@ -6514,6 +7514,360 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": "solar-approval-what-it-binds",
+    "topic": "agripv",
+    "title": {
+      "en": "What does a solar approval actually make enforceable?",
+      "he": "מה אישור לחוות שמש באמת מחייב?"
+    },
+    "excerpt": {
+      "en": "On 17 December an Australian planning commission approved a 200 MW solar farm with a battery on grazing land. The headline said approved. The consent says much more: where woodland may be cleared, what must happen before the battery is built, what the farm must keep doing, and what the company must publish. SPFI reads it clause by clause and sets it next to what an approved record in Israel's AgriPV plan register can tell you.",
+      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה על אדמת מרעה. הכותרת אמרה אושר. ההיתר אומר הרבה יותר: איפה מותר לבראות חורש, מה חייב לקרות לפני שבונים את הסוללה, מה החווה חייבת להמשיך לעשות, ומה החברה חייבת לפרסם. SPFI קוראת אותו סעיף אחר סעיף ומציבה אותו לצד מה שרשומה מאושרת במאגר תוכניות האגרו־וולטאיקה בישראל יכולה לספר."
+    },
+    "body": {
+      "en": [
+        "On 17 December 2026 the Independent Planning Commission of New South Wales granted development consent to Bendemeer Solar Farm, about 46 km north-east of Tamworth. The project combines 200 MW of solar panels with a 150 MW battery on land that has long been used to graze sheep and cattle. The applicant is Athena Energy Australia (Holdings) Pty Ltd, which RenewEconomy reports is owned by Singapore-based Metis Energy. The planning department's November assessment counted 232 submissions: 119 objections, 109 in support and 4 comments.",
+        "News reports said the project was approved. That is true, and it tells a reader very little. A consent of this kind is a long legal document whose conditions decide what the developer may do, what it must do first, and what it must keep doing for decades. This feature reads those conditions to answer a question that matters just as much in Israel: once a solar project is approved, what exactly has been made enforceable, and what is still only a promise?",
+        "A note on how SPFI read the documents. The Commission published the consent and its statement of reasons on 17 December, but its website did not open from SPFI's tools. SPFI read copies saved on 18 December by its researcher, and checked the figures and the conditions quoted here against the department's assessment report and recommended conditions from November, which SPFI read directly. The figures match, and so do the conditions SPFI could compare. Clause numbers below are those of the final consent.",
+        "Start with the woodland. About 180 hectares of the site carry Box-Gum Woodland, a critically endangered ecological community in New South Wales. In response to concerns from the department and the state's conservation regulator, the developer redrew the layout several times. The area of this woodland proposed for clearing fell from about 154.5 hectares in the preliminary design to 103.8 hectares in the environmental impact statement and 55.3 hectares in the amended project. The Commission says the final design avoids about 124.7 hectares, or 69% of the listed woodland on the site. These are areas proposed at each design stage, not woodland actually cleared.",
+        "The consent turns that design into rules. Condition B10 forbids clearing any native vegetation or fauna habitat outside the disturbance areas described in the environmental impact statement. Conditions B11 and B12 require the developer to retire 1,708 ecosystem credits and 340 species credits under the state's offset scheme before any works that affect those values, and to give the Planning Secretary evidence that it has done so. Condition B13 requires a biodiversity management plan before such works, including a conservation area of 102.9 hectares to be legally secured in perpetuity within two years of the works starting.",
+        "Farming is where the gap between promise and condition is widest. The Commission's reasons say the developer proposes to keep sheep grazing under the panels where practicable and to maintain at least 70% ground cover across the site, and that about 238 hectares outside the development footprint stay in agriculture. Condition B16 requires the developer to establish ground cover within three months of finishing construction, to maintain it with suitable perennial species and weed control for the life of the project, and to maintain grazing within the footprint \"where practicable\" unless the Planning Secretary agrees otherwise.",
+        "SPFI found no number in the conditions for ground cover, no stocking rate and no measure of farm output. The 70% figure appears in the department's assessment and the Commission's reasons as the developer's commitment. Condition A2 says the project must be carried out \"generally in accordance with\" the environmental impact statement, and condition A4 says the conditions prevail over it where they conflict. Whether that makes the 70% figure enforceable is a legal question SPFI cannot settle. What the consent clearly binds is ground cover and grazing where practicable, judged by the Planning Secretary.",
+        "The battery gets firmer rules. Condition A5 caps it at 150 MW and 344 MWh, while the project is described as a 300 MWh battery, so the consent leaves some room above what was proposed. Condition B30 says no construction of the battery, including foundations and cabling, may start until a fire safety study has been prepared, Fire and Rescue NSW has confirmed in writing that it meets the requirements, and the Planning Secretary has approved it.",
+        "Several conditions set the order of events and create a paper trail. Before construction, the developer must submit final layout plans compared with the approved layout, and build to them (C8). Before operation, it must submit as-built plans (C9). It must report an incident within 24 hours of becoming aware of it (C10) and a breach of the consent within seven days (C12). Independent environmental audits are required (C13). Condition C14 obliges the developer to publish on its website the final layout, approved plans, a summary of monitoring results, a complaints register, compliance reports and any audit, and to keep them up to date.",
+        "The end of the project is written in too. Within three years of starting operation, the developer must prepare a decommissioning and rehabilitation plan with completion criteria, update it at least 15 years into operation and again within two years of closing (B37). Within 18 months of operations ceasing, it must rehabilitate the site, remove infrastructure to a depth of 500 mm, and restore the land to its pre-existing productive capacity (B38 and table 6). The Commission said this sets an early framework rather than leaving the detail to the end.",
+        "Read together, the conditions show what a consent is and is not. It does not show that anything has been built, cleared, offset or grazed. It names the documents that must exist later, who must approve them and when: the credit retirement evidence, the biodiversity plan, the fire safety study, the final layout, the as-built plans, the audits. Those later documents are where a reader can check whether the promise was kept.",
+        "Now compare what Israel's public record shows. The Planning Administration's AGRO register lists agrivoltaic plans with their stage and outline. On 17 December 2026 it held 129 plan records: 64 at the threshold stage, 22 at the stage where the plan is published for objections and 43 marked approved. A record marked approved tells you the plan has reached that stage and where its boundary runs. It does not show the plan's conditions, any building permit, construction, a grid connection or a crop. In Israel those sit in each plan's own regulations and in later permits and licences, which the register does not show. The chart below sets the two documents side by side. It compares what each document shows, not two planning systems.",
+        "Israel's proposed farming rules point the other way from B16. The draft procedure on optimal agricultural cultivation, published in September 2026, would set numbers: yields of at least 75% of the regional norm, at least 85% of the area farmed, yearly reports, and tariff cuts for repeated failure. That is firmer on numbers than \"where practicable\", but it is a draft, and its penalties would work through the electricity tariff rather than a planning consent. SPFI found no final version by 18 December 2026.",
+        "SPFI's view is that the word approved should move a project one step on SPFI's map and no further: from proposal to planning, not to construction, operation or measured results. For any approved solar or agrivoltaic project, in Australia or in Israel, five questions are worth asking. Which document holds the farming duty? Does it contain a number? Who checks it, and how often? What must be done before construction starts? And where will the results be published? On paper, the Bendemeer consent answers most of them. Its weakest answer is the one about farming.",
+        "What SPFI does not know yet: whether any clearing, credit retirement or construction has started at Bendemeer; whether the 70% ground cover commitment will be treated as binding; what grazing will actually take place under the panels; when the developer's website will carry the records condition C14 requires; and what the conditions of any of the 43 approved Israeli plans say about farming."
+      ],
+      "he": [
+        "ב־17 בדצמבר 2026 העניקה ועדת התכנון העצמאית של ניו סאות׳ ויילס היתר לחוות השמש בנדמיר, כ־46 ק״מ צפון־מזרחית לטמוורת׳. הפרויקט משלב 200 מגה־ואט של פאנלים סולאריים עם סוללה של 150 מגה־ואט, על קרקע שמשמשת זמן רב למרעה של כבשים ובקר. המבקשת היא Athena Energy Australia (Holdings) Pty Ltd, שלפי RenewEconomy נמצאת בבעלות Metis Energy מסינגפור. בהערכה של משרד התכנון מנובמבר נספרו 232 פניות: 119 התנגדויות, 109 תומכות ו־4 הערות.",
+        "בחדשות נכתב שהפרויקט אושר. זה נכון, וזה מספר לקורא מעט מאוד. היתר מהסוג הזה הוא מסמך משפטי ארוך, שהתנאים שלו קובעים מה מותר ליזם לעשות, מה עליו לעשות קודם ומה עליו להמשיך לעשות במשך עשרות שנים. הכתבה קוראת את התנאים האלה כדי לענות על שאלה שחשובה לא פחות בישראל: כשפרויקט סולארי מאושר, מה בדיוק הפך למחייב, ומה עדיין רק הבטחה?",
+        "הערה על האופן שבו SPFI קראה את המסמכים. הוועדה פרסמה את ההיתר ואת נימוקי ההחלטה ב־17 בדצמבר, אבל האתר שלה לא נפתח בכלים של SPFI. SPFI קראה עותקים ששמר החוקר שלה ב־18 בדצמבר, ובדקה את הנתונים והתנאים המצוטטים כאן מול דוח ההערכה והתנאים המומלצים של המשרד מנובמבר, ש־SPFI קראה ישירות. הנתונים תואמים, וכך גם התנאים ש־SPFI יכלה להשוות. מספרי הסעיפים להלן הם אלה של ההיתר הסופי.",
+        "נתחיל בחורש. בכ־180 הקטר באתר יש חורש Box-Gum, חברה אקולוגית בסכנת הכחדה חמורה בניו סאות׳ ויילס. בתגובה לחששות של המשרד והרגולטור הסביבתי של המדינה, היזם שרטט מחדש את הפריסה כמה פעמים. שטח החורש שהוצע לבירוא ירד מכ־154.5 הקטר בתכנון הראשוני ל־103.8 הקטר בתסקיר ההשפעה על הסביבה ול־55.3 הקטר בפרויקט המתוקן. לפי הוועדה, התכנון הסופי נמנע מפגיעה בכ־124.7 הקטר, או 69% מהחורש המוגן באתר. אלה שטחים שהוצעו בכל שלב תכנון, לא חורש שבוער בפועל.",
+        "ההיתר הופך את התכנון לכללים. תנאי B10 אוסר לבראות צמחייה מקומית או בית גידול של בעלי חיים מחוץ לאזורי ההפרעה שתוארו בתסקיר. תנאים B11 ו־B12 מחייבים את היזם לממש 1,708 זיכויי מערכת אקולוגית ו־340 זיכויי מינים במסגרת מנגנון הקיזוז של המדינה לפני כל עבודה שפוגעת בערכים האלה, ולהציג על כך הוכחה למזכיר התכנון. תנאי B13 מחייב תוכנית ניהול מגוון ביולוגי לפני עבודות כאלה, כולל אזור שימור של 102.9 הקטר שיובטח משפטית לצמיתות בתוך שנתיים מתחילת העבודות.",
+        "בחקלאות הפער בין הבטחה לתנאי הוא הגדול ביותר. בנימוקי הוועדה נכתב שהיזם מציע להמשיך במרעה כבשים מתחת לפאנלים ככל שמעשי ולשמור על כיסוי קרקע של 70% לפחות בכל האתר, ושכ־238 הקטר מחוץ לשטח הפרויקט נשארים בחקלאות. תנאי B16 מחייב את היזם להקים כיסוי קרקע בתוך שלושה חודשים מסיום הבנייה, לתחזק אותו בצמחים רב־שנתיים מתאימים ובהדברת עשבים לאורך חיי הפרויקט, ולקיים מרעה בשטח הפרויקט \"ככל שמעשי\", אלא אם מזכיר התכנון הסכים אחרת.",
+        "SPFI לא מצאה בתנאים מספר לכיסוי הקרקע, צפיפות מרעה או מדד לתפוקה החקלאית. נתון ה־70% מופיע בהערכת המשרד ובנימוקי הוועדה כהתחייבות של היזם. תנאי A2 קובע שהפרויקט יבוצע \"באופן כללי בהתאם\" לתסקיר, ותנאי A4 קובע שהתנאים גוברים עליו במקרה של סתירה. אם זה הופך את נתון ה־70% למחייב, זו שאלה משפטית ש־SPFI לא יכולה להכריע. מה שההיתר מחייב בבירור הוא כיסוי קרקע ומרעה ככל שמעשי, לפי שיקול דעתו של מזכיר התכנון.",
+        "לסוללה יש כללים נוקשים יותר. תנאי A5 מגביל אותה ל־150 מגה־ואט ו־344 מגה־ואט־שעה, בעוד שהפרויקט מתואר כסוללה של 300 מגה־ואט־שעה, כך שההיתר משאיר מעט מקום מעבר למה שהוצע. תנאי B30 קובע שאסור להתחיל לבנות את הסוללה, כולל יסודות וכבלים, עד שהוכן סקר בטיחות אש, שירותי הכבאות של ניו סאות׳ ויילס אישרו בכתב שהוא עומד בדרישות, ומזכיר התכנון אישר אותו.",
+        "כמה תנאים קובעים את סדר האירועים ויוצרים שובל מסמכים. לפני הבנייה היזם חייב להגיש תוכניות פריסה סופיות בהשוואה לפריסה המאושרת, ולבנות לפיהן (C8). לפני ההפעלה הוא חייב להגיש תוכניות לאחר ביצוע (C9). עליו לדווח על אירוע בתוך 24 שעות מהרגע שנודע לו (C10) ועל הפרה של ההיתר בתוך שבעה ימים (C12). נדרשות ביקורות סביבתיות בלתי תלויות (C13). תנאי C14 מחייב את היזם לפרסם באתר שלו את הפריסה הסופית, התוכניות המאושרות, סיכום תוצאות הניטור, פנקס תלונות, דוחות עמידה בתנאים וכל ביקורת, ולעדכן אותם.",
+        "גם סוף הפרויקט כתוב. בתוך שלוש שנים מתחילת ההפעלה היזם חייב להכין תוכנית פירוק ושיקום עם אמות מידה להשלמה, לעדכן אותה לפחות 15 שנה לתוך ההפעלה ושוב בתוך שנתיים לפני הסגירה (B37). בתוך 18 חודשים מהפסקת הפעילות עליו לשקם את האתר, לפנות תשתיות עד עומק של 500 מ״מ ולהחזיר את הקרקע לכושר הייצור שהיה לה קודם (B38 וטבלה 6). לדברי הוועדה, כך נקבעת מסגרת מוקדמת במקום לדחות את הפרטים לסוף.",
+        "כשקוראים את התנאים יחד, רואים מה היתר הוא ומה הוא לא. הוא לא מראה שמשהו נבנה, בוער, קוזז או שימש למרעה. הוא מונה את המסמכים שחייבים להתקיים בהמשך, מי צריך לאשר אותם ומתי: הוכחת מימוש הזיכויים, תוכנית המגוון הביולוגי, סקר בטיחות האש, הפריסה הסופית, התוכניות לאחר ביצוע, הביקורות. במסמכים המאוחרים האלה קורא יכול לבדוק אם ההבטחה קוימה.",
+        "עכשיו נשווה למה שהרשומה הציבורית בישראל מראה. מאגר AGRO של מינהל התכנון מציג תוכניות אגרו־וולטאיות עם השלב שלהן והקו הכחול. ב־17 בדצמבר 2026 היו בו 129 רשומות של תוכניות: 64 בשלב תנאי סף, 22 בשלב פרסום ההפקדה ו־43 שמסומנות מאושרות. רשומה מאושרת מספרת שהתוכנית הגיעה לשלב הזה ואיפה עובר הגבול שלה. היא לא מציגה את תנאי התוכנית, היתר בנייה, בנייה, חיבור לרשת או גידול. בישראל אלה נמצאים בהוראות של כל תוכנית ובהיתרים וברישיונות שאחריה, והמאגר לא מציג אותם. התרשים שלהלן מציב את שני המסמכים זה לצד זה. הוא משווה מה כל מסמך מראה, לא שתי מערכות תכנון.",
+        "כללי החקלאות המוצעים בישראל הולכים בכיוון ההפוך מ־B16. טיוטת הנוהל לעיבוד חקלאי מיטבי, שפורסמה בספטמבר 2026, תקבע מספרים: יבול של לפחות 75% מהנורמה האזורית, לפחות 85% מהשטח בעיבוד, דיווח שנתי והפחתות תעריף על כישלון חוזר. זה נוקשה יותר במספרים מ\"ככל שמעשי\", אבל זו טיוטה, והסנקציות שלה יפעלו דרך תעריף החשמל ולא דרך היתר תכנון. עד 18 בדצמבר 2026 SPFI לא מצאה גרסה סופית.",
+        "לדעת SPFI, המילה אושר צריכה להזיז פרויקט צעד אחד במפה של SPFI ולא יותר: מהצעה לתכנון, לא לבנייה, להפעלה או לתוצאות מדודות. לגבי כל פרויקט סולארי או אגרו־וולטאי שאושר, באוסטרליה או בישראל, כדאי לשאול חמש שאלות. איזה מסמך מחזיק את החובה החקלאית? האם יש בו מספר? מי בודק, ובאיזו תדירות? מה חייב לקרות לפני תחילת הבנייה? ואיפה יפורסמו התוצאות? על הנייר, היתר בנדמיר עונה על רובן. התשובה החלשה ביותר שלו היא זו שעוסקת בחקלאות.",
+        "מה SPFI עוד לא יודעת: אם בבנדמיר כבר החלו בירוא, מימוש זיכויים או בנייה; אם התחייבות כיסוי הקרקע של 70% תיחשב מחייבת; איזה מרעה יתקיים בפועל מתחת לפאנלים; מתי יופיעו באתר היזם הרשומות שתנאי C14 מחייב; ומה אומרים על חקלאות התנאים של 43 התוכניות הישראליות המאושרות."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+        "name": "Independent Planning Commission of NSW — Bendemeer Solar Farm case SSD-36651552: development consent and statement of reasons (17 Dec 2026); read from copies saved 18 Dec 2026"
+      },
+      {
+        "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+        "name": "NSW Department of Planning, Housing and Infrastructure — assessment report, Bendemeer Solar Farm (November 2026, PDF)"
+      },
+      {
+        "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Recommended%20conditions%20of%20consent_0.pdf",
+        "name": "NSW Department of Planning, Housing and Infrastructure — recommended conditions of consent (November 2026, PDF)"
+      },
+      {
+        "url": "https://reneweconomy.com.au/we-need-to-diversify-solar-and-battery-project-approved-less-than-two-weeks-after-public-meeting/",
+        "name": "Giles Parkinson, RenewEconomy — Bendemeer solar and battery project approved (17 Dec 2026)"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+      },
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+        "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft cultivation procedure and tariff hearing (17 Sep 2026)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+        "name": "Anat Gilad, Bizportal — up to 20% tariff cut for AgriPV facilities (10 Sep 2026)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/bendemeer-woodland-clearing-stages-en.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Bar chart of Box-Gum Woodland proposed for clearing at Bendemeer Solar Farm: 154.5 hectares in the preliminary design, 103.8 in the environmental impact statement and 55.3 in the amended project given consent. These are proposed areas, not measured clearing."
+        },
+        "caption": {
+          "en": "Box-Gum Woodland proposed for clearing at each design stage of Bendemeer Solar Farm. Proposed areas, not woodland actually cleared."
+        },
+        "credit": "SPFI chart; sources: NSW planning department assessment, Independent Planning Commission",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Box-Gum Woodland proposed for clearing, by design stage",
+            "he": "חורש Box-Gum שהוצע לבירוא, לפי שלב תכנון"
+          },
+          "headers": {
+            "en": [
+              "Design stage",
+              "Proposed clearing (ha)"
+            ],
+            "he": [
+              "שלב תכנון",
+              "בירוא מוצע (הקטר)"
+            ]
+          },
+          "rows": [
+            [
+              "Preliminary design",
+              "154.5"
+            ],
+            [
+              "Environmental impact statement",
+              "103.8"
+            ],
+            [
+              "Amended project given consent",
+              "55.3"
+            ]
+          ],
+          "note": "Proposed areas, not measured clearing. Woodland listed under the NSW Biodiversity Conservation Act; about 180 ha on the site."
+        }
+      },
+      {
+        "src": "/assets/charts/bendemeer-woodland-clearing-stages-he.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "he": "תרשים עמודות של חורש Box-Gum שהוצע לבירוא בחוות השמש בנדמיר: 154.5 הקטר בתכנון הראשוני, 103.8 בתסקיר ההשפעה על הסביבה ו־55.3 בפרויקט המתוקן שקיבל היתר. אלה שטחים מוצעים, לא בירוא מדוד."
+        },
+        "caption": {
+          "he": "חורש Box-Gum שהוצע לבירוא בכל שלב תכנון של חוות השמש בנדמיר. שטחים מוצעים, לא חורש שבוער בפועל."
+        },
+        "credit": "תרשים SPFI; מקורות: הערכת משרד התכנון של ניו סאות׳ ויילס, ועדת התכנון העצמאית",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Box-Gum Woodland proposed for clearing, by design stage",
+            "he": "חורש Box-Gum שהוצע לבירוא, לפי שלב תכנון"
+          },
+          "headers": {
+            "en": [
+              "Design stage",
+              "Proposed clearing (ha)"
+            ],
+            "he": [
+              "שלב תכנון",
+              "בירוא מוצע (הקטר)"
+            ]
+          },
+          "rows": [
+            [
+              "תכנון ראשוני",
+              "154.5"
+            ],
+            [
+              "תסקיר השפעה על הסביבה",
+              "103.8"
+            ],
+            [
+              "הפרויקט המתוקן שקיבל היתר",
+              "55.3"
+            ]
+          ],
+          "note": "שטחים מוצעים, לא בירוא מדוד. חורש לפי חוק שימור המגוון הביולוגי של ניו סאות׳ ויילס; כ־180 הקטר באתר."
+        }
+      },
+      {
+        "src": "/assets/charts/bendemeer-consent-vs-agro-record-en.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "en": "Table comparing ten topics. For each, the Bendemeer consent sets a condition with its clause number: clearing limits, offsets, ground cover and grazing where practicable, battery size cap, battery fire study, final layout and as-built plans, incident and breach reporting, audits and public records, and decommissioning. An approved record in Israel's AGRO register shows only the plan boundary and its stage, and none of the other topics."
+        },
+        "caption": {
+          "en": "What the Bendemeer consent binds, next to what an approved record in Israel's AGRO register shows. Two documents compared, not two planning systems."
+        },
+        "credit": "SPFI chart; sources: Independent Planning Commission of NSW, Planning Administration AGRO register",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What a consent binds, and what a plan record shows",
+            "he": "מה היתר מחייב, ומה רשומת תוכנית מראה"
+          },
+          "headers": {
+            "en": [
+              "Topic",
+              "Bendemeer consent (clause)",
+              "Israel AGRO approved record"
+            ],
+            "he": [
+              "נושא",
+              "היתר בנדמיר (סעיף)",
+              "רשומה מאושרת במאגר AGRO"
+            ]
+          },
+          "rows": [
+            [
+              "Where clearing may happen",
+              "Only inside the disturbance areas in the EIS (B10)",
+              "Not on the record"
+            ],
+            [
+              "Offsets",
+              "Retire credits and show proof before works (B11, B12)",
+              "Not on the record"
+            ],
+            [
+              "Farming under panels",
+              "Ground cover within 3 months; grazing \"where practicable\" (B16)",
+              "Not on the record"
+            ],
+            [
+              "Battery size",
+              "At most 150 MW and 344 MWh (A5)",
+              "Not on the record"
+            ],
+            [
+              "Battery fire safety",
+              "No battery works before a fire study is approved (B30)",
+              "Not on the record"
+            ],
+            [
+              "Final layout",
+              "Before building; as-built plans before operating (C8, C9)",
+              "Plan boundary only"
+            ],
+            [
+              "Reporting problems",
+              "Incidents in 24 hours; breaches in 7 days (C10, C12)",
+              "Not on the record"
+            ],
+            [
+              "Audits and public records",
+              "Independent audits; results posted on the company website (C13, C14)",
+              "Not on the record"
+            ],
+            [
+              "End of life",
+              "Plan within 3 years of operating; land restored within 18 months of closing (B37, B38)",
+              "Not on the record"
+            ],
+            [
+              "Stage",
+              "Consent granted on 17 Dec 2026",
+              "Threshold, deposit or approved"
+            ]
+          ],
+          "note": "Consent read from a copy saved 18 Dec 2026; AGRO register read 17 Dec 2026 (129 records: 64 threshold, 22 deposit, 43 approved)."
+        }
+      },
+      {
+        "src": "/assets/charts/bendemeer-consent-vs-agro-record-he.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "he": "טבלה שמשווה עשרה נושאים. בכל אחד, היתר בנדמיר קובע תנאי עם מספר סעיף: מגבלות בירוא, קיזוז, כיסוי קרקע ומרעה ככל שמעשי, תקרת גודל לסוללה, סקר אש לסוללה, פריסה סופית ותוכניות לאחר ביצוע, דיווח על אירועים והפרות, ביקורות ומידע לציבור, ופירוק. רשומה מאושרת במאגר AGRO בישראל מראה רק את גבול התוכנית ואת השלב שלה, ואף לא אחד מהנושאים האחרים."
+        },
+        "caption": {
+          "he": "מה היתר בנדמיר מחייב, לצד מה שרשומה מאושרת במאגר AGRO בישראל מראה. השוואה בין שני מסמכים, לא בין שתי מערכות תכנון."
+        },
+        "credit": "תרשים SPFI; מקורות: ועדת התכנון העצמאית של ניו סאות׳ ויילס, מאגר AGRO של מינהל התכנון",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What a consent binds, and what a plan record shows",
+            "he": "מה היתר מחייב, ומה רשומת תוכנית מראה"
+          },
+          "headers": {
+            "en": [
+              "Topic",
+              "Bendemeer consent (clause)",
+              "Israel AGRO approved record"
+            ],
+            "he": [
+              "נושא",
+              "היתר בנדמיר (סעיף)",
+              "רשומה מאושרת במאגר AGRO"
+            ]
+          },
+          "rows": [
+            [
+              "איפה מותר לבראות",
+              "רק בתוך אזורי ההפרעה בתסקיר (B10)",
+              "לא ברשומה"
+            ],
+            [
+              "קיזוז",
+              "לממש זיכויים ולהציג הוכחה לפני העבודות (B11, B12)",
+              "לא ברשומה"
+            ],
+            [
+              "חקלאות מתחת לפאנלים",
+              "כיסוי קרקע תוך 3 חודשים; מרעה \"ככל שמעשי\" (B16)",
+              "לא ברשומה"
+            ],
+            [
+              "גודל הסוללה",
+              "לכל היותר 150 מגה־ואט ו־344 מגה־ואט־שעה (A5)",
+              "לא ברשומה"
+            ],
+            [
+              "בטיחות אש בסוללה",
+              "אין עבודות סוללה לפני אישור סקר אש (B30)",
+              "לא ברשומה"
+            ],
+            [
+              "פריסה סופית",
+              "לפני הבנייה; תוכניות לאחר ביצוע לפני ההפעלה (C8, C9)",
+              "גבול התוכנית בלבד"
+            ],
+            [
+              "דיווח על תקלות",
+              "אירועים תוך 24 שעות; הפרות תוך 7 ימים (C10, C12)",
+              "לא ברשומה"
+            ],
+            [
+              "ביקורות ומידע לציבור",
+              "ביקורות בלתי תלויות; תוצאות באתר החברה (C13, C14)",
+              "לא ברשומה"
+            ],
+            [
+              "סוף חיי המתקן",
+              "תוכנית תוך 3 שנים מההפעלה; שיקום תוך 18 חודשים מהסגירה (B37, B38)",
+              "לא ברשומה"
+            ],
+            [
+              "שלב",
+              "ניתן היתר ב־17.12.2026",
+              "תנאי סף, הפקדה או מאושרת"
+            ]
+          ],
+          "note": "ההיתר נקרא מעותק שנשמר ב־18.12.2026; מאגר AGRO נקרא ב־17.12.2026 (129 רשומות: 64 תנאי סף, 22 הפקדה, 43 מאושרות)."
+        }
+      }
+    ]
   },
   {
     "id": "solar-canopies-sports-courts",
