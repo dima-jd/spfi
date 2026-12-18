@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="470" viewBox="0 0 560 470" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="470" fill="#ffffff"/>
+<text x="536.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed" font-weight="700">42 רשומות תוכנית מאושרות, ועוד 86 תוכניות בתהליך</text>
+<text x="536.0" y="68.5" font-size="15" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">תוכניות אגרו־וולטאיות במאגר מינהל התכנון לפי אזור ושלב, 17 בדצמבר 2026</text>
+<rect x="524.0" y="78.5" width="12" height="12" fill="#257de0" rx="2"/>
+<text x="518.0" y="88.5" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">מאושרת</text>
+<rect x="439.0" y="78.5" width="12" height="12" fill="#00b894" rx="2"/>
+<text x="433.0" y="88.5" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">הופקדה</text>
+<rect x="357.5" y="78.5" width="12" height="12" fill="#f47230" rx="2"/>
+<text x="351.5" y="88.5" font-size="14" fill="#191919" text-anchor="start" direction="rtl" unicode-bidi="embed">שלב תנאי סף</text>
+<line x1="424.0" y1="108.5" x2="424.0" y2="304.5" stroke="#bdbdbd" stroke-width="1"/>
+<text x="424.0" y="326.5" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="304.0" y1="108.5" x2="304.0" y2="304.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="304.0" y="326.5" font-size="12.5" fill="#666666" text-anchor="middle">20</text>
+<line x1="184.0" y1="108.5" x2="184.0" y2="304.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="184.0" y="326.5" font-size="12.5" fill="#666666" text-anchor="middle">40</text>
+<line x1="64.0" y1="108.5" x2="64.0" y2="304.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="64.0" y="326.5" font-size="12.5" fill="#666666" text-anchor="middle">60</text>
+<rect x="322.0" y="114.5" width="102.0" height="24.0" fill="#257de0"/>
+<text x="373.0" y="131.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">17</text>
+<rect x="238.0" y="114.5" width="82.0" height="24.0" fill="#00b894"/>
+<text x="279.0" y="131.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700">14</text>
+<path d="M236.0,114.5 H104.0 Q100.0,114.5 100.0,118.5 V134.5 Q100.0,138.5 104.0,138.5 H236.0 Z" fill="#f47230"/>
+<text x="168.0" y="131.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700">23</text>
+<text x="92.0" y="131.5" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">54</text>
+<text x="434.0" y="131.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">דרום</text>
+<rect x="322.0" y="154.5" width="102.0" height="24.0" fill="#257de0"/>
+<text x="373.0" y="171.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">17</text>
+<rect x="280.0" y="154.5" width="40.0" height="24.0" fill="#00b894"/>
+<text x="300.0" y="171.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700">7</text>
+<path d="M278.0,154.5 H92.0 Q88.0,154.5 88.0,158.5 V174.5 Q88.0,178.5 92.0,178.5 H278.0 Z" fill="#f47230"/>
+<text x="183.0" y="171.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700">32</text>
+<text x="80.0" y="171.5" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">56</text>
+<text x="434.0" y="171.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">צפון</text>
+<rect x="400.0" y="194.5" width="24.0" height="24.0" fill="#257de0"/>
+<text x="412.0" y="211.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<path d="M398.0,194.5 H386.0 Q382.0,194.5 382.0,198.5 V214.5 Q382.0,218.5 386.0,218.5 H398.0 Z" fill="#f47230"/>
+<text x="374.0" y="211.5" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">7</text>
+<text x="434.0" y="211.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">רמת הגולן</text>
+<rect x="406.0" y="234.5" width="18.0" height="24.0" fill="#257de0"/>
+<rect x="400.0" y="234.5" width="4.0" height="24.0" fill="#00b894"/>
+<path d="M398.0,234.5 H374.0 Q370.0,234.5 370.0,238.5 V254.5 Q370.0,258.5 374.0,258.5 H398.0 Z" fill="#f47230"/>
+<text x="384.0" y="251.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700">5</text>
+<text x="362.0" y="251.5" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">9</text>
+<text x="434.0" y="251.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">חיפה</text>
+<rect x="418.0" y="274.5" width="6.0" height="24.0" fill="#257de0"/>
+<path d="M416.0,274.5 H416.0 Q412.0,274.5 412.0,278.5 V294.5 Q412.0,298.5 416.0,298.5 H416.0 Z" fill="#f47230"/>
+<text x="404.0" y="291.5" font-size="14.5" fill="#191919" text-anchor="end" font-weight="700">2</text>
+<text x="434.0" y="291.5" font-size="14.5" fill="#191919" text-anchor="end" direction="rtl" unicode-bidi="embed">ירושלים</text>
+<text x="536.0" y="362.1" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">סך הכול 129 תוכניות: 43 מאושרות, 22 הופקדו, 64 בשלב תנאי סף. התרשים אינו כולל רשומה</text>
+<text x="536.0" y="379.6" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מאושרת אחת, תוכנית המסגרת הארצית למחקר, שאינה אתר יחיד. רמת הגולן: תוכניות הוועדה</text>
+<text x="536.0" y="397.2" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">המקומית גולן (מספרים שמתחילים ב־219), שהמאגר משייך למחוז צפון. אלה תוכניות, לא</text>
+<text x="536.0" y="414.7" font-size="13" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">חלקות כשירות: הקול הקורא מקבל רק חלקות מאושרות ופעילות, ומספרן אינו פומבי.</text>
+<text x="536.0" y="433.6" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">מקור: מאגר תוכניות AGRO, שכבת ArcGIS ציבורית של מינהל התכנון, נקרא ב־17 בדצמבר 2026.</text>
+<text x="536.0" y="450.5" font-size="12.5" fill="#666666" text-anchor="start" direction="rtl" unicode-bidi="embed">תרשים: SPFI</text>
+</svg>

@@ -1140,3 +1140,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "rahat-pvt-solar-heat-power-tender": null
 });
+
+// Pilot-call feature 18 Dec: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "innovation-authority-agripv-pilot-call": "commons-agripv-announcements-by-stage"
+});
