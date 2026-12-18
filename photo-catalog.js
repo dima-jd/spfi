@@ -1160,3 +1160,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "agripv-farm-changes-hands": "commons-agripv-wheat-lettuce-field-trials"
 });
+
+// Feature 4: illustrative photo of sheep in a field, not Bendemeer or any site named in the story
+Object.assign(assignments, {
+  "solar-approval-what-it-binds": "sheep"
+});

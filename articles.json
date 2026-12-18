@@ -7516,6 +7516,360 @@
     "images": []
   },
   {
+    "id": "solar-approval-what-it-binds",
+    "topic": "agripv",
+    "title": {
+      "en": "What does a solar approval actually make enforceable?",
+      "he": "מה אישור לחוות שמש באמת מחייב?"
+    },
+    "excerpt": {
+      "en": "On 17 December an Australian planning commission approved a 200 MW solar farm with a battery on grazing land. The headline said approved. The consent says much more: where woodland may be cleared, what must happen before the battery is built, what the farm must keep doing, and what the company must publish. SPFI reads it clause by clause and sets it next to what an approved record in Israel's AgriPV plan register can tell you.",
+      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה על אדמת מרעה. הכותרת אמרה אושר. ההיתר אומר הרבה יותר: איפה מותר לבראות חורש, מה חייב לקרות לפני שבונים את הסוללה, מה החווה חייבת להמשיך לעשות, ומה החברה חייבת לפרסם. SPFI קוראת אותו סעיף אחר סעיף ומציבה אותו לצד מה שרשומה מאושרת במאגר תוכניות האגרו־וולטאיקה בישראל יכולה לספר."
+    },
+    "body": {
+      "en": [
+        "On 17 December 2026 the Independent Planning Commission of New South Wales granted development consent to Bendemeer Solar Farm, about 46 km north-east of Tamworth. The project combines 200 MW of solar panels with a 150 MW battery on land that has long been used to graze sheep and cattle. The applicant is Athena Energy Australia (Holdings) Pty Ltd, which RenewEconomy reports is owned by Singapore-based Metis Energy. The planning department's November assessment counted 232 submissions: 119 objections, 109 in support and 4 comments.",
+        "News reports said the project was approved. That is true, and it tells a reader very little. A consent of this kind is a long legal document whose conditions decide what the developer may do, what it must do first, and what it must keep doing for decades. This feature reads those conditions to answer a question that matters just as much in Israel: once a solar project is approved, what exactly has been made enforceable, and what is still only a promise?",
+        "A note on how SPFI read the documents. The Commission published the consent and its statement of reasons on 17 December, but its website did not open from SPFI's tools. SPFI read copies saved on 18 December by its researcher, and checked the figures and the conditions quoted here against the department's assessment report and recommended conditions from November, which SPFI read directly. The figures match, and so do the conditions SPFI could compare. Clause numbers below are those of the final consent.",
+        "Start with the woodland. About 180 hectares of the site carry Box-Gum Woodland, a critically endangered ecological community in New South Wales. In response to concerns from the department and the state's conservation regulator, the developer redrew the layout several times. The area of this woodland proposed for clearing fell from about 154.5 hectares in the preliminary design to 103.8 hectares in the environmental impact statement and 55.3 hectares in the amended project. The Commission says the final design avoids about 124.7 hectares, or 69% of the listed woodland on the site. These are areas proposed at each design stage, not woodland actually cleared.",
+        "The consent turns that design into rules. Condition B10 forbids clearing any native vegetation or fauna habitat outside the disturbance areas described in the environmental impact statement. Conditions B11 and B12 require the developer to retire 1,708 ecosystem credits and 340 species credits under the state's offset scheme before any works that affect those values, and to give the Planning Secretary evidence that it has done so. Condition B13 requires a biodiversity management plan before such works, including a conservation area of 102.9 hectares to be legally secured in perpetuity within two years of the works starting.",
+        "Farming is where the gap between promise and condition is widest. The Commission's reasons say the developer proposes to keep sheep grazing under the panels where practicable and to maintain at least 70% ground cover across the site, and that about 238 hectares outside the development footprint stay in agriculture. Condition B16 requires the developer to establish ground cover within three months of finishing construction, to maintain it with suitable perennial species and weed control for the life of the project, and to maintain grazing within the footprint \"where practicable\" unless the Planning Secretary agrees otherwise.",
+        "SPFI found no number in the conditions for ground cover, no stocking rate and no measure of farm output. The 70% figure appears in the department's assessment and the Commission's reasons as the developer's commitment. Condition A2 says the project must be carried out \"generally in accordance with\" the environmental impact statement, and condition A4 says the conditions prevail over it where they conflict. Whether that makes the 70% figure enforceable is a legal question SPFI cannot settle. What the consent clearly binds is ground cover and grazing where practicable, judged by the Planning Secretary.",
+        "The battery gets firmer rules. Condition A5 caps it at 150 MW and 344 MWh, while the project is described as a 300 MWh battery, so the consent leaves some room above what was proposed. Condition B30 says no construction of the battery, including foundations and cabling, may start until a fire safety study has been prepared, Fire and Rescue NSW has confirmed in writing that it meets the requirements, and the Planning Secretary has approved it.",
+        "Several conditions set the order of events and create a paper trail. Before construction, the developer must submit final layout plans compared with the approved layout, and build to them (C8). Before operation, it must submit as-built plans (C9). It must report an incident within 24 hours of becoming aware of it (C10) and a breach of the consent within seven days (C12). Independent environmental audits are required (C13). Condition C14 obliges the developer to publish on its website the final layout, approved plans, a summary of monitoring results, a complaints register, compliance reports and any audit, and to keep them up to date.",
+        "The end of the project is written in too. Within three years of starting operation, the developer must prepare a decommissioning and rehabilitation plan with completion criteria, update it at least 15 years into operation and again within two years of closing (B37). Within 18 months of operations ceasing, it must rehabilitate the site, remove infrastructure to a depth of 500 mm, and restore the land to its pre-existing productive capacity (B38 and table 6). The Commission said this sets an early framework rather than leaving the detail to the end.",
+        "Read together, the conditions show what a consent is and is not. It does not show that anything has been built, cleared, offset or grazed. It names the documents that must exist later, who must approve them and when: the credit retirement evidence, the biodiversity plan, the fire safety study, the final layout, the as-built plans, the audits. Those later documents are where a reader can check whether the promise was kept.",
+        "Now compare what Israel's public record shows. The Planning Administration's AGRO register lists agrivoltaic plans with their stage and outline. On 17 December 2026 it held 129 plan records: 64 at the threshold stage, 22 at the stage where the plan is published for objections and 43 marked approved. A record marked approved tells you the plan has reached that stage and where its boundary runs. It does not show the plan's conditions, any building permit, construction, a grid connection or a crop. In Israel those sit in each plan's own regulations and in later permits and licences, which the register does not show. The chart below sets the two documents side by side. It compares what each document shows, not two planning systems.",
+        "Israel's proposed farming rules point the other way from B16. The draft procedure on optimal agricultural cultivation, published in September 2026, would set numbers: yields of at least 75% of the regional norm, at least 85% of the area farmed, yearly reports, and tariff cuts for repeated failure. That is firmer on numbers than \"where practicable\", but it is a draft, and its penalties would work through the electricity tariff rather than a planning consent. SPFI found no final version by 18 December 2026.",
+        "SPFI's view is that the word approved should move a project one step on SPFI's map and no further: from proposal to planning, not to construction, operation or measured results. For any approved solar or agrivoltaic project, in Australia or in Israel, five questions are worth asking. Which document holds the farming duty? Does it contain a number? Who checks it, and how often? What must be done before construction starts? And where will the results be published? On paper, the Bendemeer consent answers most of them. Its weakest answer is the one about farming.",
+        "What SPFI does not know yet: whether any clearing, credit retirement or construction has started at Bendemeer; whether the 70% ground cover commitment will be treated as binding; what grazing will actually take place under the panels; when the developer's website will carry the records condition C14 requires; and what the conditions of any of the 43 approved Israeli plans say about farming."
+      ],
+      "he": [
+        "ב־17 בדצמבר 2026 העניקה ועדת התכנון העצמאית של ניו סאות׳ ויילס היתר לחוות השמש בנדמיר, כ־46 ק״מ צפון־מזרחית לטמוורת׳. הפרויקט משלב 200 מגה־ואט של פאנלים סולאריים עם סוללה של 150 מגה־ואט, על קרקע שמשמשת זמן רב למרעה של כבשים ובקר. המבקשת היא Athena Energy Australia (Holdings) Pty Ltd, שלפי RenewEconomy נמצאת בבעלות Metis Energy מסינגפור. בהערכה של משרד התכנון מנובמבר נספרו 232 פניות: 119 התנגדויות, 109 תומכות ו־4 הערות.",
+        "בחדשות נכתב שהפרויקט אושר. זה נכון, וזה מספר לקורא מעט מאוד. היתר מהסוג הזה הוא מסמך משפטי ארוך, שהתנאים שלו קובעים מה מותר ליזם לעשות, מה עליו לעשות קודם ומה עליו להמשיך לעשות במשך עשרות שנים. הכתבה קוראת את התנאים האלה כדי לענות על שאלה שחשובה לא פחות בישראל: כשפרויקט סולארי מאושר, מה בדיוק הפך למחייב, ומה עדיין רק הבטחה?",
+        "הערה על האופן שבו SPFI קראה את המסמכים. הוועדה פרסמה את ההיתר ואת נימוקי ההחלטה ב־17 בדצמבר, אבל האתר שלה לא נפתח בכלים של SPFI. SPFI קראה עותקים ששמר החוקר שלה ב־18 בדצמבר, ובדקה את הנתונים והתנאים המצוטטים כאן מול דוח ההערכה והתנאים המומלצים של המשרד מנובמבר, ש־SPFI קראה ישירות. הנתונים תואמים, וכך גם התנאים ש־SPFI יכלה להשוות. מספרי הסעיפים להלן הם אלה של ההיתר הסופי.",
+        "נתחיל בחורש. בכ־180 הקטר באתר יש חורש Box-Gum, חברה אקולוגית בסכנת הכחדה חמורה בניו סאות׳ ויילס. בתגובה לחששות של המשרד והרגולטור הסביבתי של המדינה, היזם שרטט מחדש את הפריסה כמה פעמים. שטח החורש שהוצע לבירוא ירד מכ־154.5 הקטר בתכנון הראשוני ל־103.8 הקטר בתסקיר ההשפעה על הסביבה ול־55.3 הקטר בפרויקט המתוקן. לפי הוועדה, התכנון הסופי נמנע מפגיעה בכ־124.7 הקטר, או 69% מהחורש המוגן באתר. אלה שטחים שהוצעו בכל שלב תכנון, לא חורש שבוער בפועל.",
+        "ההיתר הופך את התכנון לכללים. תנאי B10 אוסר לבראות צמחייה מקומית או בית גידול של בעלי חיים מחוץ לאזורי ההפרעה שתוארו בתסקיר. תנאים B11 ו־B12 מחייבים את היזם לממש 1,708 זיכויי מערכת אקולוגית ו־340 זיכויי מינים במסגרת מנגנון הקיזוז של המדינה לפני כל עבודה שפוגעת בערכים האלה, ולהציג על כך הוכחה למזכיר התכנון. תנאי B13 מחייב תוכנית ניהול מגוון ביולוגי לפני עבודות כאלה, כולל אזור שימור של 102.9 הקטר שיובטח משפטית לצמיתות בתוך שנתיים מתחילת העבודות.",
+        "בחקלאות הפער בין הבטחה לתנאי הוא הגדול ביותר. בנימוקי הוועדה נכתב שהיזם מציע להמשיך במרעה כבשים מתחת לפאנלים ככל שמעשי ולשמור על כיסוי קרקע של 70% לפחות בכל האתר, ושכ־238 הקטר מחוץ לשטח הפרויקט נשארים בחקלאות. תנאי B16 מחייב את היזם להקים כיסוי קרקע בתוך שלושה חודשים מסיום הבנייה, לתחזק אותו בצמחים רב־שנתיים מתאימים ובהדברת עשבים לאורך חיי הפרויקט, ולקיים מרעה בשטח הפרויקט \"ככל שמעשי\", אלא אם מזכיר התכנון הסכים אחרת.",
+        "SPFI לא מצאה בתנאים מספר לכיסוי הקרקע, צפיפות מרעה או מדד לתפוקה החקלאית. נתון ה־70% מופיע בהערכת המשרד ובנימוקי הוועדה כהתחייבות של היזם. תנאי A2 קובע שהפרויקט יבוצע \"באופן כללי בהתאם\" לתסקיר, ותנאי A4 קובע שהתנאים גוברים עליו במקרה של סתירה. אם זה הופך את נתון ה־70% למחייב, זו שאלה משפטית ש־SPFI לא יכולה להכריע. מה שההיתר מחייב בבירור הוא כיסוי קרקע ומרעה ככל שמעשי, לפי שיקול דעתו של מזכיר התכנון.",
+        "לסוללה יש כללים נוקשים יותר. תנאי A5 מגביל אותה ל־150 מגה־ואט ו־344 מגה־ואט־שעה, בעוד שהפרויקט מתואר כסוללה של 300 מגה־ואט־שעה, כך שההיתר משאיר מעט מקום מעבר למה שהוצע. תנאי B30 קובע שאסור להתחיל לבנות את הסוללה, כולל יסודות וכבלים, עד שהוכן סקר בטיחות אש, שירותי הכבאות של ניו סאות׳ ויילס אישרו בכתב שהוא עומד בדרישות, ומזכיר התכנון אישר אותו.",
+        "כמה תנאים קובעים את סדר האירועים ויוצרים שובל מסמכים. לפני הבנייה היזם חייב להגיש תוכניות פריסה סופיות בהשוואה לפריסה המאושרת, ולבנות לפיהן (C8). לפני ההפעלה הוא חייב להגיש תוכניות לאחר ביצוע (C9). עליו לדווח על אירוע בתוך 24 שעות מהרגע שנודע לו (C10) ועל הפרה של ההיתר בתוך שבעה ימים (C12). נדרשות ביקורות סביבתיות בלתי תלויות (C13). תנאי C14 מחייב את היזם לפרסם באתר שלו את הפריסה הסופית, התוכניות המאושרות, סיכום תוצאות הניטור, פנקס תלונות, דוחות עמידה בתנאים וכל ביקורת, ולעדכן אותם.",
+        "גם סוף הפרויקט כתוב. בתוך שלוש שנים מתחילת ההפעלה היזם חייב להכין תוכנית פירוק ושיקום עם אמות מידה להשלמה, לעדכן אותה לפחות 15 שנה לתוך ההפעלה ושוב בתוך שנתיים לפני הסגירה (B37). בתוך 18 חודשים מהפסקת הפעילות עליו לשקם את האתר, לפנות תשתיות עד עומק של 500 מ״מ ולהחזיר את הקרקע לכושר הייצור שהיה לה קודם (B38 וטבלה 6). לדברי הוועדה, כך נקבעת מסגרת מוקדמת במקום לדחות את הפרטים לסוף.",
+        "כשקוראים את התנאים יחד, רואים מה היתר הוא ומה הוא לא. הוא לא מראה שמשהו נבנה, בוער, קוזז או שימש למרעה. הוא מונה את המסמכים שחייבים להתקיים בהמשך, מי צריך לאשר אותם ומתי: הוכחת מימוש הזיכויים, תוכנית המגוון הביולוגי, סקר בטיחות האש, הפריסה הסופית, התוכניות לאחר ביצוע, הביקורות. במסמכים המאוחרים האלה קורא יכול לבדוק אם ההבטחה קוימה.",
+        "עכשיו נשווה למה שהרשומה הציבורית בישראל מראה. מאגר AGRO של מינהל התכנון מציג תוכניות אגרו־וולטאיות עם השלב שלהן והקו הכחול. ב־17 בדצמבר 2026 היו בו 129 רשומות של תוכניות: 64 בשלב תנאי סף, 22 בשלב פרסום ההפקדה ו־43 שמסומנות מאושרות. רשומה מאושרת מספרת שהתוכנית הגיעה לשלב הזה ואיפה עובר הגבול שלה. היא לא מציגה את תנאי התוכנית, היתר בנייה, בנייה, חיבור לרשת או גידול. בישראל אלה נמצאים בהוראות של כל תוכנית ובהיתרים וברישיונות שאחריה, והמאגר לא מציג אותם. התרשים שלהלן מציב את שני המסמכים זה לצד זה. הוא משווה מה כל מסמך מראה, לא שתי מערכות תכנון.",
+        "כללי החקלאות המוצעים בישראל הולכים בכיוון ההפוך מ־B16. טיוטת הנוהל לעיבוד חקלאי מיטבי, שפורסמה בספטמבר 2026, תקבע מספרים: יבול של לפחות 75% מהנורמה האזורית, לפחות 85% מהשטח בעיבוד, דיווח שנתי והפחתות תעריף על כישלון חוזר. זה נוקשה יותר במספרים מ\"ככל שמעשי\", אבל זו טיוטה, והסנקציות שלה יפעלו דרך תעריף החשמל ולא דרך היתר תכנון. עד 18 בדצמבר 2026 SPFI לא מצאה גרסה סופית.",
+        "לדעת SPFI, המילה אושר צריכה להזיז פרויקט צעד אחד במפה של SPFI ולא יותר: מהצעה לתכנון, לא לבנייה, להפעלה או לתוצאות מדודות. לגבי כל פרויקט סולארי או אגרו־וולטאי שאושר, באוסטרליה או בישראל, כדאי לשאול חמש שאלות. איזה מסמך מחזיק את החובה החקלאית? האם יש בו מספר? מי בודק, ובאיזו תדירות? מה חייב לקרות לפני תחילת הבנייה? ואיפה יפורסמו התוצאות? על הנייר, היתר בנדמיר עונה על רובן. התשובה החלשה ביותר שלו היא זו שעוסקת בחקלאות.",
+        "מה SPFI עוד לא יודעת: אם בבנדמיר כבר החלו בירוא, מימוש זיכויים או בנייה; אם התחייבות כיסוי הקרקע של 70% תיחשב מחייבת; איזה מרעה יתקיים בפועל מתחת לפאנלים; מתי יופיעו באתר היזם הרשומות שתנאי C14 מחייב; ומה אומרים על חקלאות התנאים של 43 התוכניות הישראליות המאושרות."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+        "name": "Independent Planning Commission of NSW — Bendemeer Solar Farm case SSD-36651552: development consent and statement of reasons (17 Dec 2026); read from copies saved 18 Dec 2026"
+      },
+      {
+        "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+        "name": "NSW Department of Planning, Housing and Infrastructure — assessment report, Bendemeer Solar Farm (November 2026, PDF)"
+      },
+      {
+        "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Recommended%20conditions%20of%20consent_0.pdf",
+        "name": "NSW Department of Planning, Housing and Infrastructure — recommended conditions of consent (November 2026, PDF)"
+      },
+      {
+        "url": "https://reneweconomy.com.au/we-need-to-diversify-solar-and-battery-project-approved-less-than-two-weeks-after-public-meeting/",
+        "name": "Giles Parkinson, RenewEconomy — Bendemeer solar and battery project approved (17 Dec 2026)"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+      },
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+        "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft cultivation procedure and tariff hearing (17 Sep 2026)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+        "name": "Anat Gilad, Bizportal — up to 20% tariff cut for AgriPV facilities (10 Sep 2026)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/bendemeer-woodland-clearing-stages-en.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Bar chart of Box-Gum Woodland proposed for clearing at Bendemeer Solar Farm: 154.5 hectares in the preliminary design, 103.8 in the environmental impact statement and 55.3 in the amended project given consent. These are proposed areas, not measured clearing."
+        },
+        "caption": {
+          "en": "Box-Gum Woodland proposed for clearing at each design stage of Bendemeer Solar Farm. Proposed areas, not woodland actually cleared."
+        },
+        "credit": "SPFI chart; sources: NSW planning department assessment, Independent Planning Commission",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Box-Gum Woodland proposed for clearing, by design stage",
+            "he": "חורש Box-Gum שהוצע לבירוא, לפי שלב תכנון"
+          },
+          "headers": {
+            "en": [
+              "Design stage",
+              "Proposed clearing (ha)"
+            ],
+            "he": [
+              "שלב תכנון",
+              "בירוא מוצע (הקטר)"
+            ]
+          },
+          "rows": [
+            [
+              "Preliminary design",
+              "154.5"
+            ],
+            [
+              "Environmental impact statement",
+              "103.8"
+            ],
+            [
+              "Amended project given consent",
+              "55.3"
+            ]
+          ],
+          "note": "Proposed areas, not measured clearing. Woodland listed under the NSW Biodiversity Conservation Act; about 180 ha on the site."
+        }
+      },
+      {
+        "src": "/assets/charts/bendemeer-woodland-clearing-stages-he.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "he": "תרשים עמודות של חורש Box-Gum שהוצע לבירוא בחוות השמש בנדמיר: 154.5 הקטר בתכנון הראשוני, 103.8 בתסקיר ההשפעה על הסביבה ו־55.3 בפרויקט המתוקן שקיבל היתר. אלה שטחים מוצעים, לא בירוא מדוד."
+        },
+        "caption": {
+          "he": "חורש Box-Gum שהוצע לבירוא בכל שלב תכנון של חוות השמש בנדמיר. שטחים מוצעים, לא חורש שבוער בפועל."
+        },
+        "credit": "תרשים SPFI; מקורות: הערכת משרד התכנון של ניו סאות׳ ויילס, ועדת התכנון העצמאית",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Box-Gum Woodland proposed for clearing, by design stage",
+            "he": "חורש Box-Gum שהוצע לבירוא, לפי שלב תכנון"
+          },
+          "headers": {
+            "en": [
+              "Design stage",
+              "Proposed clearing (ha)"
+            ],
+            "he": [
+              "שלב תכנון",
+              "בירוא מוצע (הקטר)"
+            ]
+          },
+          "rows": [
+            [
+              "תכנון ראשוני",
+              "154.5"
+            ],
+            [
+              "תסקיר השפעה על הסביבה",
+              "103.8"
+            ],
+            [
+              "הפרויקט המתוקן שקיבל היתר",
+              "55.3"
+            ]
+          ],
+          "note": "שטחים מוצעים, לא בירוא מדוד. חורש לפי חוק שימור המגוון הביולוגי של ניו סאות׳ ויילס; כ־180 הקטר באתר."
+        }
+      },
+      {
+        "src": "/assets/charts/bendemeer-consent-vs-agro-record-en.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "en": "Table comparing ten topics. For each, the Bendemeer consent sets a condition with its clause number: clearing limits, offsets, ground cover and grazing where practicable, battery size cap, battery fire study, final layout and as-built plans, incident and breach reporting, audits and public records, and decommissioning. An approved record in Israel's AGRO register shows only the plan boundary and its stage, and none of the other topics."
+        },
+        "caption": {
+          "en": "What the Bendemeer consent binds, next to what an approved record in Israel's AGRO register shows. Two documents compared, not two planning systems."
+        },
+        "credit": "SPFI chart; sources: Independent Planning Commission of NSW, Planning Administration AGRO register",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What a consent binds, and what a plan record shows",
+            "he": "מה היתר מחייב, ומה רשומת תוכנית מראה"
+          },
+          "headers": {
+            "en": [
+              "Topic",
+              "Bendemeer consent (clause)",
+              "Israel AGRO approved record"
+            ],
+            "he": [
+              "נושא",
+              "היתר בנדמיר (סעיף)",
+              "רשומה מאושרת במאגר AGRO"
+            ]
+          },
+          "rows": [
+            [
+              "Where clearing may happen",
+              "Only inside the disturbance areas in the EIS (B10)",
+              "Not on the record"
+            ],
+            [
+              "Offsets",
+              "Retire credits and show proof before works (B11, B12)",
+              "Not on the record"
+            ],
+            [
+              "Farming under panels",
+              "Ground cover within 3 months; grazing \"where practicable\" (B16)",
+              "Not on the record"
+            ],
+            [
+              "Battery size",
+              "At most 150 MW and 344 MWh (A5)",
+              "Not on the record"
+            ],
+            [
+              "Battery fire safety",
+              "No battery works before a fire study is approved (B30)",
+              "Not on the record"
+            ],
+            [
+              "Final layout",
+              "Before building; as-built plans before operating (C8, C9)",
+              "Plan boundary only"
+            ],
+            [
+              "Reporting problems",
+              "Incidents in 24 hours; breaches in 7 days (C10, C12)",
+              "Not on the record"
+            ],
+            [
+              "Audits and public records",
+              "Independent audits; results posted on the company website (C13, C14)",
+              "Not on the record"
+            ],
+            [
+              "End of life",
+              "Plan within 3 years of operating; land restored within 18 months of closing (B37, B38)",
+              "Not on the record"
+            ],
+            [
+              "Stage",
+              "Consent granted on 17 Dec 2026",
+              "Threshold, deposit or approved"
+            ]
+          ],
+          "note": "Consent read from a copy saved 18 Dec 2026; AGRO register read 17 Dec 2026 (129 records: 64 threshold, 22 deposit, 43 approved)."
+        }
+      },
+      {
+        "src": "/assets/charts/bendemeer-consent-vs-agro-record-he.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "he": "טבלה שמשווה עשרה נושאים. בכל אחד, היתר בנדמיר קובע תנאי עם מספר סעיף: מגבלות בירוא, קיזוז, כיסוי קרקע ומרעה ככל שמעשי, תקרת גודל לסוללה, סקר אש לסוללה, פריסה סופית ותוכניות לאחר ביצוע, דיווח על אירועים והפרות, ביקורות ומידע לציבור, ופירוק. רשומה מאושרת במאגר AGRO בישראל מראה רק את גבול התוכנית ואת השלב שלה, ואף לא אחד מהנושאים האחרים."
+        },
+        "caption": {
+          "he": "מה היתר בנדמיר מחייב, לצד מה שרשומה מאושרת במאגר AGRO בישראל מראה. השוואה בין שני מסמכים, לא בין שתי מערכות תכנון."
+        },
+        "credit": "תרשים SPFI; מקורות: ועדת התכנון העצמאית של ניו סאות׳ ויילס, מאגר AGRO של מינהל התכנון",
+        "sourceUrl": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What a consent binds, and what a plan record shows",
+            "he": "מה היתר מחייב, ומה רשומת תוכנית מראה"
+          },
+          "headers": {
+            "en": [
+              "Topic",
+              "Bendemeer consent (clause)",
+              "Israel AGRO approved record"
+            ],
+            "he": [
+              "נושא",
+              "היתר בנדמיר (סעיף)",
+              "רשומה מאושרת במאגר AGRO"
+            ]
+          },
+          "rows": [
+            [
+              "איפה מותר לבראות",
+              "רק בתוך אזורי ההפרעה בתסקיר (B10)",
+              "לא ברשומה"
+            ],
+            [
+              "קיזוז",
+              "לממש זיכויים ולהציג הוכחה לפני העבודות (B11, B12)",
+              "לא ברשומה"
+            ],
+            [
+              "חקלאות מתחת לפאנלים",
+              "כיסוי קרקע תוך 3 חודשים; מרעה \"ככל שמעשי\" (B16)",
+              "לא ברשומה"
+            ],
+            [
+              "גודל הסוללה",
+              "לכל היותר 150 מגה־ואט ו־344 מגה־ואט־שעה (A5)",
+              "לא ברשומה"
+            ],
+            [
+              "בטיחות אש בסוללה",
+              "אין עבודות סוללה לפני אישור סקר אש (B30)",
+              "לא ברשומה"
+            ],
+            [
+              "פריסה סופית",
+              "לפני הבנייה; תוכניות לאחר ביצוע לפני ההפעלה (C8, C9)",
+              "גבול התוכנית בלבד"
+            ],
+            [
+              "דיווח על תקלות",
+              "אירועים תוך 24 שעות; הפרות תוך 7 ימים (C10, C12)",
+              "לא ברשומה"
+            ],
+            [
+              "ביקורות ומידע לציבור",
+              "ביקורות בלתי תלויות; תוצאות באתר החברה (C13, C14)",
+              "לא ברשומה"
+            ],
+            [
+              "סוף חיי המתקן",
+              "תוכנית תוך 3 שנים מההפעלה; שיקום תוך 18 חודשים מהסגירה (B37, B38)",
+              "לא ברשומה"
+            ],
+            [
+              "שלב",
+              "ניתן היתר ב־17.12.2026",
+              "תנאי סף, הפקדה או מאושרת"
+            ]
+          ],
+          "note": "ההיתר נקרא מעותק שנשמר ב־18.12.2026; מאגר AGRO נקרא ב־17.12.2026 (129 רשומות: 64 תנאי סף, 22 הפקדה, 43 מאושרות)."
+        }
+      }
+    ]
+  },
+  {
     "id": "solar-canopies-sports-courts",
     "topic": "industry",
     "title": {

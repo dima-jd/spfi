@@ -559,6 +559,13 @@
       "secondary"
     ]
   },
+  "solar-approval-what-it-binds": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "solar-canopies-sports-courts": {
     "section": "projects-places",
     "scope": "israel",
