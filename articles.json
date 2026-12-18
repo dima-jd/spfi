@@ -5644,6 +5644,382 @@
     "images": []
   },
   {
+    "id": "municipal-solar-what-cities-buy",
+    "topic": "industry",
+    "title": {
+      "en": "When a city buys solar, what is it actually buying?",
+      "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+    },
+    "excerpt": {
+      "en": "Four municipal tenders open this month all carry the word solar or energy, yet they buy four different things: a price list, a built system, power and hot water from one roof, and a way to measure what the buildings use. SPFI read them side by side and asked who owns the system, who uses the power and how anyone will know it works.",
+      "he": "ארבעה מכרזים עירוניים שפתוחים החודש נושאים את המילה סולאר או אנרגיה, אבל קונות ארבעה דברים שונים: מחירון, מערכת בנויה, חשמל ומים חמים מאותו גג, ויכולת למדוד מה הבניינים צורכים. SPFI קראה אותן זו לצד זו ושאלה של מי המערכת, מי משתמש בחשמל ואיך מישהו יידע שהיא עובדת."
+    },
+    "body": {
+      "en": [
+        "This month four Israeli municipal bodies have energy tenders open, with bids due between 29 December and 20 January. Givat Shmuel wants a framework contractor for solar panels and batteries. Netanya wants a contractor to design and build solar and storage on its roofs. Rahat's economic company wants panels that make electricity and hot water from the same roof. Tel Aviv–Yafo is buying a system to monitor and control energy use in its buildings. All four are calls for bids. None has a winner, and nothing in them has been built.",
+        "Read quickly, they look like one trend: cities going solar. Read closely, they buy different things, and the difference decides what residents end up paying for. A framework buys a price list that a council may never use. A build contract buys a system on a roof. A tender with acceptance tests buys a promise of output that someone has to measure. And a monitoring contract buys data, which is what a city needs before it can say whether its solar is doing anything for its own bills.",
+        "The background is a slow start. In a report published in the summer of 2026, the State Comptroller found that local authorities had about 2,700 megawatts of solar out of a potential of 11,400 megawatts by 2023. In the authorities it audited, between 1% and 21% of the potential was in use, and in Tel Aviv–Yafo only 4%. The report also found that no renewable-energy targets had been set for local authorities at all. Councils are under pressure to move. What they sign now will decide what that movement is worth.",
+        "Givat Shmuel's tender 90/2026 went up on the city's site on 16 December. It is a framework agreement for the design, construction and maintenance of solar and storage facilities at several sites in the city, under the Electricity Authority's rules for systems that supply their own building and export the surplus to the grid. Bidders price a solar part and a storage part, and one winner takes both. Price is the whole score: the lowest bid on each item gets full marks, the others score in proportion, and no item may exceed the city's ceiling. Questions close on 4 January at 13:00 and bids are due by hand on 20 January 2027 at 15:00, with a NIS 100,000 bank guarantee.",
+        "What the public summary does not say matters as much. It names no sites and no capacity. It does not say who owns the panels and batteries once they are built, who is paid for exported power, how long the contract runs or how the city will test the systems. Work happens only through signed work orders, and only once permits and budget are approved; the summary says a delay or cancellation, even after signing, gives the winner no claim. The full documents cost NIS 1,500 and are sent by email to paying bidders, and the city says they prevail over the notice. They may answer every one of these questions. The public cannot yet see whether they do.",
+        "Netanya's tender 77/26 is an EPC contract, the industry term for one contractor who does the engineering, buys the equipment and builds. The city asks for design, licensing, supply, construction and maintenance of solar systems and storage on roofs and at sites \"in the possession of\" the municipality. Possession is not the same as ownership, and the notice does not say who will own what is built. The city's notice page lists publication on 2 December, a required personal digital tour to be booked by 13 December, questions by 15 December, and submission by 30 December, with bids opened at 15:35 that day. The documents sit behind a registration form. SPFI read a saved copy of the notice page, because the live page needs JavaScript to show the tender.",
+        "Rahat is the most detailed of the four, and SPFI covered it when it opened. Tender 14/2026 from Rahat Economic Company (2015) Ltd asks one contractor to design, build, connect, run and maintain PVT panels, which make electricity and collect heat in water behind them, up to 200 kilowatts, starting with the roof of the Al-Ghadir country club. The system is to run under a tariff arrangement, so the electricity has a regulated route to the grid. The price form has separate fields for electrical kilowatts and thermal kilowatts. Bids are due on 10 January 2027 at 15:00.",
+        "Rahat also answers the ownership question that the others leave open. Its draft contract says ownership of the installations, materials and equipment passes to the company in line with the payment milestones. The company pays as the work is delivered and owns what it has paid for. The contractor maintains the system for 24 months after handover, plus a defect year, at its own cost.",
+        "And Rahat writes down how it will know the system works. Before connection the contractor runs off-grid tests, and on-grid tests after. For two weeks after connection it must show the system producing at the performance ratio in the design. A monitoring system, Meteocontrol or an approved equivalent, logs currents, voltages, irradiance and panel temperature every 15 minutes. Each year the actual performance ratio is compared with a guaranteed one, set at 95% of the ratio modelled in PVsyst, the standard design software. These are electrical tests. SPFI found no number for how much useful heat the system must deliver, only warranties on storage tanks, heat pumps and circulation pumps. The heat half of the purchase has equipment but no measured target.",
+        "Tel Aviv–Yafo's tender 134/2026 is not a solar purchase at all, and it is worth seeing why it belongs here. The city's Environmental Quality and Sustainability Authority wants a contractor to supply, install and maintain a system to control, manage and monitor energy at municipal sites. The core is remote control of air conditioning: about 1,700 connected units across about 23 sites, a number the city calls an estimate and not a commitment. Price is the whole score, the contract can run up to 15 years, and the equipment passes to the city. A clarification file dated 17 December confirms bids are due on 29 December at 14:00. Photovoltaics appear in the file only as an insurance classification, not as work in the contract.",
+        "Monitoring belongs in a story about solar because self-supply depends on it. A city that wants its roofs to power its own buildings has to know when those buildings use electricity and how much. Air conditioning is a large load in public buildings, and it peaks on the same summer afternoons when panels produce most. A system that measures and shifts that load is what lets a city match its solar to its own use instead of exporting at whatever the grid pays. Tel Aviv is buying the measuring half before it has said what generation it wants to match.",
+        "Put side by side, the four notices answer the same six questions very differently. The table in this article sets them out. The pattern is clear: the dates and guarantees are precise, and the questions that decide long-term value are mostly not answered in public. Who owns the system after the contract, who uses the electricity, who carries the risk if the grid connection is delayed or limited, and how anyone will measure what was promised.",
+        "None of this means the tenders are badly drafted. A framework is meant to leave scope open, and the full documents may fill the gaps. But it means a resident, a council member or a journalist cannot judge these purchases from what is public, and that the same lack of targets the Comptroller found at national level runs through to the individual contract.",
+        "SPFI's view is that a good municipal solar tender makes five things explicit, and the public notice is the right place to say them. The first is title: who owns the panels and batteries at handover, and after the maintenance period ends. Rahat's link between payment and ownership is a simple model.",
+        "The second is the offtaker: which meter the system sits behind, which buildings use the electricity, and what happens to the surplus. Givat Shmuel at least names the regulatory route. A good notice would add the sites and their daytime loads, even as estimates.",
+        "The third is grid risk. A contractor can build on time and still wait months for a connection, or be told it may export less than planned. SPFI has written about how the Electricity Authority's connection rules shape what gets built. A tender should say who bears that wait and that limit, because otherwise it lands on the city by default.",
+        "The fourth is measured acceptance. Rahat's two-week check and annual 95% benchmark are a good start for electricity. For heat, the obvious next step is a heat meter that records water flow and supply and return temperatures, so the city can see the useful heat it paid for. That is SPFI's suggestion, not a term in any of these tenders. For storage, acceptance should state the usable capacity and how it is tested.",
+        "The fifth is data. Who owns the monitoring data, and can it be published? A city that publishes output and savings from its own roofs builds the public case for the next tender. The Comptroller also found that critical municipal sites, such as public shelters, were mostly not designed for solar with storage that could keep them running in an emergency. A tender that buys batteries should say whether any of them are meant for that.",
+        "Price-only scoring is not the problem in itself. When the specification is tight, price is a fair way to choose. When the specification is loose, a price-only contest rewards the bidder who reads the gaps best. Givat Shmuel and Tel Aviv both score on price alone. Rahat weights price at 70% and quality at 30%.",
+        "What residents can check next is concrete. Each city's tenders committee will publish a protocol naming the winner. Work orders and contract values can be requested under freedom of information rules. SPFI will follow these four through those steps.",
+        "What SPFI does not know yet: the sites, capacities and ownership terms in Givat Shmuel's full documents; Netanya's closing time, system ownership and acceptance terms, which sit behind registration; how much heat Rahat's system must deliver and what thermal capacity bidders will offer; whether Tel Aviv's monitoring will connect to any future municipal solar; and who will win any of the four. Bid deadlines can still move, as Tel Aviv's already has."
+      ],
+      "he": [
+        "החודש פתוחים מכרזי אנרגיה של ארבעה גופים עירוניים בישראל, עם מועדי הגשה בין 29 בדצמבר ל־20 בינואר. גבעת שמואל מחפשת קבלן מסגרת לפאנלים סולאריים ולסוללות. נתניה מחפשת קבלן שיתכנן ויקים סולאר ואגירה על הגגות שלה. החברה הכלכלית של רהט רוצה פאנלים שמייצרים חשמל ומים חמים מאותו גג. תל אביב–יפו קונה מערכת לניטור ולבקרה של צריכת האנרגיה בבנייניה. ארבעתם הם קריאה להגשת הצעות. לאף אחד אין זוכה, ושום דבר מהם עוד לא נבנה.",
+        "בקריאה מהירה הם נראים כמו מגמה אחת: ערים עוברות לסולאר. בקריאה צמודה הם קונים דברים שונים, וההבדל קובע על מה התושבים ישלמו בסוף. מכרז מסגרת קונה מחירון שהרשות אולי לעולם לא תשתמש בו. חוזה הקמה קונה מערכת על גג. מכרז עם בדיקות קבלה קונה הבטחה לתפוקה שמישהו צריך למדוד. וחוזה ניטור קונה נתונים, וזה מה שעירייה צריכה לפני שתוכל לדעת אם הסולאר שלה עושה משהו לחשבונות שלה.",
+        "הרקע הוא התחלה איטית. בדוח שפורסם בקיץ 2026 מצא מבקר המדינה שעד 2023 היו לרשויות המקומיות כ־2,700 מגה־ואט סולאר מתוך פוטנציאל של 11,400 מגה־ואט. ברשויות שנבדקו נוצל בין 1% ל־21% מהפוטנציאל, ובתל אביב–יפו רק 4%. הדוח מצא גם שלרשויות המקומיות לא נקבעו כלל יעדים בתחום האנרגיה המתחדשת. הרשויות נמצאות בלחץ לזוז. מה שהן חותמות עליו עכשיו יקבע כמה התנועה הזאת שווה.",
+        "מכרז 90/2026 של גבעת שמואל עלה לאתר העירייה ב־16 בדצמבר. זה הסכם מסגרת לתכנון, הקמה ותחזוקה של מתקנים סולאריים ומתקני אגירה בכמה אתרים בעיר, לפי הסדרת רשות החשמל למתקנים שמספקים לבניין שלהם ומייצאים את העודף לרשת. המציעים מתמחרים חלק סולארי וחלק אגירה, וזוכה אחד לוקח את שניהם. המחיר הוא כל הציון: ההצעה הזולה בכל סעיף מקבלת את מלוא הנקודות, האחרות מקבלות נקודות באופן יחסי, ושום סעיף לא יעלה על תקרת העירייה. השאלות נסגרות ב־4 בינואר ב־13:00 וההצעות מוגשות ביד עד 20 בינואר 2027 ב־15:00, עם ערבות בנקאית של 100,000 ש\"ח.",
+        "מה שהתקציר הפומבי לא אומר חשוב באותה מידה. הוא לא מציין אתרים ולא הספק. הוא לא אומר של מי הפאנלים והסוללות אחרי שייבנו, מי מקבל תשלום על החשמל שמיוצא, כמה זמן נמשך החוזה ואיך העירייה תבדוק את המערכות. העבודה נעשית רק בהזמנות עבודה חתומות, ורק לאחר שאושרו היתרים ותקציב; לפי התקציר, עיכוב או ביטול, גם אחרי החתימה, לא מקנים לזוכה עילת תביעה. מסמכי המכרז המלאים עולים 1,500 ש\"ח ונשלחים בדוא\"ל למציעים שמשלמים, והעירייה קובעת שהם גוברים על ההודעה. ייתכן שהם עונים על כל השאלות האלה. הציבור עוד לא יכול לראות אם כן.",
+        "מכרז 77/26 של נתניה הוא חוזה EPC, המונח בענף לקבלן אחד שמתכנן, רוכש את הציוד ובונה. העירייה מבקשת תכנון, רישוי, אספקה, הקמה ותחזוקה של מערכות סולאריות ואגירה על גגות ובאתרים \"אשר בחזקת\" העירייה. חזקה איננה בעלות, וההודעה לא אומרת של מי יהיה מה שייבנה. דף ההודעה של העירייה מציין פרסום ב־2 בדצמבר, סיור קבלנים אישי דיגיטלי, חובה, שיש לתאם עד 13 בדצמבר, שאלות עד 15 בדצמבר והגשה עד 30 בדצמבר, עם פתיחת הצעות באותו יום ב־15:35. המסמכים נמצאים מאחורי טופס הרשמה. SPFI קראה עותק שמור של דף ההודעה, כי הדף החי צריך JavaScript כדי להציג את המכרז.",
+        "רהט היא המפורטת מבין הארבע, ו־SPFI סיקרה את המכרז כשנפתח. מכרז 14/2026 של החברה הכלכלית רהט (2015) בע\"מ מבקש קבלן אחד שיתכנן, יקים, יחבר, יפעיל ויתחזק פאנלי PVT, שמייצרים חשמל ואוספים חום במים שמאחוריהם, עד 200 קילוואט, החל מגג הקאנטרי אל־ע'דיר. המערכת אמורה לפעול בהסדרה תעריפית, כך שלחשמל יש מסלול מוסדר לרשת. בטופס המחיר יש שדות נפרדים לקילוואט חשמל ולקילוואט חום. ההצעות מוגשות עד 10 בינואר 2027 ב־15:00.",
+        "רהט גם עונה על שאלת הבעלות שהאחרות משאירות פתוחה. בטיוטת החוזה כתוב שהבעלות במתקנים, בחומרים ובציוד עוברת לחברה בהתאם לאבני הדרך לתשלום. החברה משלמת ככל שהעבודה נמסרת, ומחזיקה במה ששילמה עליו. הקבלן מתחזק את המערכת 24 חודשים אחרי המסירה, ועוד שנת בדק, על חשבונו.",
+        "ורהט כותבת איך היא תדע שהמערכת עובדת. לפני החיבור הקבלן מבצע בדיקות OFF GRID, ואחריו בדיקות ON GRID. במשך שבועיים מהחיבור הוא צריך להראות שהמערכת מייצרת ביחס הביצועים שתוכנן. מערכת ניטור, Meteocontrol או חלופה מאושרת, רושמת זרמים, מתחים, קרינה וטמפרטורת פאנל כל 15 דקות. בכל שנה משווים את יחס הביצועים בפועל ליחס מובטח, שנקבע על 95% מהיחס שחושב בתוכנת PVsyst, תוכנת התכנון המקובלת. אלה בדיקות חשמל. SPFI לא מצאה מספר לכמות החום השימושי שהמערכת חייבת לספק, רק אחריות על מיכלי אגירה, משאבות חום ומשאבות סחרור. לחצי החום של הרכישה יש ציוד, אבל אין יעד מדוד.",
+        "מכרז 134/2026 של תל אביב–יפו איננו רכישת סולאר בכלל, וכדאי לראות למה הוא שייך לכאן. הרשות לאיכות סביבה וקיימות של העירייה מחפשת ספק שיספק, יתקין ויתחזק מערכת בקרה, ניהול וניטור אנרגיה באתרים עירוניים. הליבה היא שליטה מרחוק במיזוג אוויר: כ־1,700 יחידות מחוברות בכ־23 אתרים, מספר שהעירייה מגדירה כאומדן ולא כהתחייבות. המחיר הוא כל הציון, החוזה יכול להימשך עד 15 שנה, והציוד עובר לעירייה. קובץ הבהרות מ־17 בדצמבר מאשר שההצעות מוגשות עד 29 בדצמבר ב־14:00. פוטו־וולטאי מופיע בקובץ רק כסיווג ביטוחי, לא כעבודה בחוזה.",
+        "ניטור שייך לכתבה על סולאר כי אספקה עצמית תלויה בו. עירייה שרוצה שהגגות שלה יזינו את הבניינים שלה צריכה לדעת מתי הבניינים צורכים חשמל וכמה. מיזוג אוויר הוא עומס גדול במבני ציבור, והוא בשיאו באותן שעות צהריים בקיץ שבהן הפאנלים מייצרים הכי הרבה. מערכת שמודדת ומזיזה את העומס הזה היא מה שמאפשר לעירייה להתאים את הסולאר לצריכה שלה, במקום לייצא בכל מחיר שהרשת משלמת. תל אביב קונה את חצי המדידה לפני שאמרה איזה ייצור היא רוצה להתאים אליו.",
+        "כשמניחים אותן זו לצד זו, ארבע ההודעות עונות על אותן שש שאלות בדרכים שונות מאוד. הטבלה בכתבה מציגה אותן. הדפוס ברור: התאריכים והערבויות מדויקים, והשאלות שקובעות את הערך לטווח ארוך ברובן לא נענות בפומבי. של מי המערכת אחרי החוזה, מי משתמש בחשמל, מי נושא בסיכון אם החיבור לרשת מתעכב או מוגבל, ואיך מישהו ימדוד את מה שהובטח.",
+        "אין בכך כדי לומר שהמכרזים מנוסחים רע. מכרז מסגרת אמור להשאיר את ההיקף פתוח, והמסמכים המלאים עשויים להשלים את הפערים. אבל המשמעות היא שתושב, חבר מועצה או עיתונאי לא יכולים לשפוט את הרכישות האלה ממה שפומבי, ושאותו היעדר יעדים שמצא המבקר ברמה הארצית עובר עד לחוזה הבודד.",
+        "לדעת SPFI, מכרז סולאר עירוני טוב מבהיר חמישה דברים, וההודעה הפומבית היא המקום הנכון לומר אותם. הראשון הוא בעלות: של מי הפאנלים והסוללות במסירה, ואחרי שתקופת התחזוקה נגמרת. הקשר שרהט יוצרת בין תשלום לבעלות הוא מודל פשוט.",
+        "השני הוא הצרכן: מאחורי איזה מונה המערכת יושבת, אילו בניינים משתמשים בחשמל ומה קורה לעודף. גבעת שמואל לפחות מציינת את המסלול הרגולטורי. הודעה טובה הייתה מוסיפה את האתרים ואת העומסים שלהם בשעות היום, גם כאומדן.",
+        "השלישי הוא סיכון הרשת. קבלן יכול לבנות בזמן ועדיין לחכות חודשים לחיבור, או לשמוע שמותר לו לייצא פחות מהמתוכנן. SPFI כתבה על האופן שבו כללי החיבור של רשות החשמל מעצבים את מה שנבנה. מכרז צריך לומר מי נושא בהמתנה ובמגבלה הזאת, כי אחרת היא נופלת על העירייה כברירת מחדל.",
+        "הרביעי הוא קבלה מדודה. הבדיקה של שבועיים והרף השנתי של 95% ברהט הם התחלה טובה לחשמל. לחום, הצעד המתבקש הוא מונה חום שרושם ספיקת מים וטמפרטורות אספקה וחזרה, כדי שהעירייה תראה את החום השימושי ששילמה עליו. זו הצעה של SPFI, לא תנאי באף אחד מהמכרזים האלה. לאגירה, הקבלה צריכה לציין את הקיבולת השמישה ואיך היא נבדקת.",
+        "החמישי הוא נתונים. של מי נתוני הניטור, והאם אפשר לפרסם אותם? עירייה שמפרסמת תפוקה וחיסכון מהגגות שלה בונה את הטיעון הציבורי למכרז הבא. המבקר מצא גם שמתקנים עירוניים קריטיים, כמו מקלטים ציבוריים, ברובם לא תוכננו לסולאר עם אגירה שיכול להחזיק אותם בחירום. מכרז שקונה סוללות צריך לומר אם חלק מהן מיועד לכך.",
+        "ניקוד לפי מחיר בלבד איננו הבעיה כשלעצמו. כשהמפרט הדוק, מחיר הוא דרך הוגנת לבחור. כשהמפרט רופף, תחרות על מחיר בלבד מתגמלת את המציע שקורא את הפערים הכי טוב. גבעת שמואל ותל אביב מנקדות לפי מחיר בלבד. רהט נותנת למחיר 70% ולאיכות 30%.",
+        "מה שתושבים יכולים לבדוק בהמשך הוא מוחשי. ועדת המכרזים של כל עירייה תפרסם פרוטוקול עם שם הזוכה. אפשר לבקש הזמנות עבודה וערכי חוזים לפי חוק חופש המידע. SPFI תעקוב אחרי ארבעתם בשלבים האלה.",
+        "מה SPFI עוד לא יודעת: האתרים, ההספקים ותנאי הבעלות במסמכים המלאים של גבעת שמואל; שעת הסגירה, הבעלות על המערכת ותנאי הקבלה בנתניה, שנמצאים מאחורי הרשמה; כמה חום המערכת ברהט חייבת לספק ואיזה הספק תרמי יציעו המתמודדים; אם הניטור בתל אביב יתחבר לסולאר עירוני עתידי; ומי יזכה באיזה מהארבעה. מועדי ההגשה עוד יכולים לזוז, כמו שכבר קרה בתל אביב."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://www.givat-shmuel.muni.il/bids/?id=800",
+        "name": "Givat Shmuel Municipality — public tender 90/2026, PV and storage facilities, notice (read 18 Dec 2026)"
+      },
+      {
+        "url": "https://www.givat-shmuel.muni.il/uploads/n/1797490026.8817.pdf",
+        "name": "Givat Shmuel Municipality — tender 90/2026 summary of terms, PDF (read 18 Dec 2026)"
+      },
+      {
+        "url": "https://www.netanya.muni.il/tenders",
+        "name": "Netanya Municipality — tenders page; tender 77/26 notice read from a saved copy of the city's page, 18 Dec 2026"
+      },
+      {
+        "url": "https://ecrahat.com/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+        "name": "Rahat Economic Company — tenders page, tender 14/2026"
+      },
+      {
+        "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "name": "Rahat Economic Company — tender 14/2026, updated documents (pp. 7–8, 45, 74, 80, 92, 94, 101)"
+      },
+      {
+        "url": "https://www.tel-aviv.gov.il/AuctionAndCareers/DocLib4/%D7%9E%D7%9B%D7%A8%D7%96%20%D7%A4%D7%95%D7%9E%D7%91%D7%99%20%D7%9E%D7%A1%D7%A4%D7%A8%20134.2026%20%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%94,%20%D7%94%D7%AA%D7%A7%D7%A0%D7%94%20%D7%95%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94%20%D7%A9%D7%9C%20%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA%20%D7%91%D7%A7%D7%A8%D7%94,%20%D7%A0%D7%99%D7%94%D7%95%D7%9C%20%D7%95%D7%A0%D7%99%D7%98%D7%95%D7%A8%20%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94%20%D7%91%D7%90%D7%AA%D7%A8%D7%99%D7%9D%20%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%A4%D7%95.pdf",
+        "name": "Tel Aviv–Yafo Municipality — public tender 134/2026 documents, energy control, management and monitoring at municipal sites; clarification file 1 of 17 Dec 2026 read from a copy"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+        "name": "State Comptroller — Solar energy systems in the urban space, local government report 2026 (summary)"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+        "name": "State Comptroller — Solar energy systems in the urban space, full chapter"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/rahat-pvt-power-heat-flow-en.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "en": "Flow diagram. Sunlight reaches PVT panels on the roof, up to 200 kW electrical. The electricity path runs through an inverter and an electricity meter to the grid under a tariff route. The heat path runs through water-heating equipment and hot-water storage to hot water used on site. The tender checks electricity: tests before and after connection, two weeks at the design performance ratio, and a yearly 95% of the modelled ratio. No heat target was found; SPFI suggests a heat meter."
+        },
+        "caption": {
+          "en": "How Rahat's PVT tender splits one roof into an electricity path and a heat path, and what it checks. A concept, not an as-built drawing."
+        },
+        "credit": "SPFI diagram; source: Rahat Economic Company tender 14/2026",
+        "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What Rahat's tender checks, by energy path",
+            "he": "מה מכרז רהט בודק, לפי מסלול אנרגיה"
+          },
+          "headers": {
+            "en": [
+              "Path",
+              "Route in the tender",
+              "Check in the tender"
+            ],
+            "he": [
+              "מסלול",
+              "המסלול במכרז",
+              "הבדיקה במכרז"
+            ]
+          },
+          "rows": [
+            [
+              "Electricity",
+              "PVT panels, inverter, meter, grid under a tariff route",
+              "Tests before and after connection; 2 weeks at design ratio; yearly 95% of modelled ratio"
+            ],
+            [
+              "Heat",
+              "Water-heating equipment, hot-water storage, hot water on site",
+              "No heat target found; warranties on tanks, heat pumps and circulation pumps"
+            ]
+          ],
+          "note": "200 kW is the tender ceiling, not a measured output. A heat meter is SPFI's suggestion, not a tender term."
+        }
+      },
+      {
+        "src": "/assets/charts/rahat-pvt-power-heat-flow-he.svg",
+        "afterParagraph": 9,
+        "alt": {
+          "he": "תרשים זרימה. אור שמש מגיע לפאנלי PVT על הגג, עד 200 קוו״ט חשמלי. מסלול החשמל עובר דרך ממיר ומונה חשמל לרשת במסלול תעריפי. מסלול החום עובר דרך מערכת חימום מים ואגירת מים חמים למים חמים לשימוש באתר. המכרז בודק את החשמל: בדיקות לפני ואחרי החיבור, שבועיים ביחס הביצועים המתוכנן, ו־95% שנתי מהיחס המחושב. לא נמצא יעד חום; SPFI מציעה מונה חום."
+        },
+        "caption": {
+          "he": "איך מכרז ה־PVT של רהט מפצל גג אחד למסלול חשמל ולמסלול חום, ומה הוא בודק. תרשים עקרוני, לא תוכנית ביצוע."
+        },
+        "credit": "תרשים SPFI; מקור: מכרז 14/2026 של החברה הכלכלית רהט",
+        "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "What Rahat's tender checks, by energy path",
+            "he": "מה מכרז רהט בודק, לפי מסלול אנרגיה"
+          },
+          "headers": {
+            "en": [
+              "Path",
+              "Route in the tender",
+              "Check in the tender"
+            ],
+            "he": [
+              "מסלול",
+              "המסלול במכרז",
+              "הבדיקה במכרז"
+            ]
+          },
+          "rows": [
+            [
+              "חשמל",
+              "פאנלי PVT, ממיר, מונה, רשת במסלול תעריפי",
+              "בדיקות לפני ואחרי החיבור; שבועיים ביחס המתוכנן; 95% שנתי מהיחס המחושב"
+            ],
+            [
+              "חום",
+              "מערכת חימום מים, אגירת מים חמים, מים חמים באתר",
+              "לא נמצא יעד חום; אחריות על מיכלים, משאבות חום ומשאבות סחרור"
+            ]
+          ],
+          "note": "200 קוו״ט הם תקרת המכרז, לא תפוקה מדודה. מונה חום הוא הצעה של SPFI, לא תנאי במכרז."
+        }
+      },
+      {
+        "src": "/assets/charts/municipal-tenders-seven-questions-en.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "en": "Comparison table of four tenders: Givat Shmuel 90/2026, Netanya 77/26, Rahat 14/2026 and Tel Aviv–Yafo 134/2026, across seven questions: what it buys, who owns it after, who uses the power, grid connection risk, performance check, how bids are scored and when bids are due. Rahat answers the most; Netanya's public notice the fewest."
+        },
+        "caption": {
+          "en": "Seven questions about the four municipal energy tenders open in December 2026, answered from what is public. Grey means not in what the issuer published."
+        },
+        "credit": "SPFI chart; data: municipal tender notices and documents",
+        "sourceUrl": "https://www.givat-shmuel.muni.il/bids/?id=800",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Four municipal energy tenders, seven questions",
+            "he": "ארבעה מכרזי אנרגיה עירוניים, שבע שאלות"
+          },
+          "headers": {
+            "en": [
+              "Question",
+              "Givat Shmuel 90/2026",
+              "Netanya 77/26",
+              "Rahat 14/2026",
+              "Tel Aviv–Yafo 134/2026"
+            ],
+            "he": [
+              "שאלה",
+              "גבעת שמואל 90/2026",
+              "נתניה 77/26",
+              "רהט 14/2026",
+              "תל אביב–יפו 134/2026"
+            ]
+          },
+          "rows": [
+            [
+              "What it buys",
+              "Framework for PV and storage",
+              "Build contract for PV and storage",
+              "PVT power and hot water, up to 200 kW",
+              "Energy monitoring and AC control"
+            ],
+            [
+              "Who owns it after",
+              "Not in public summary",
+              "Not stated; sites in city's possession",
+              "Company, as it pays milestones",
+              "Equipment passes to the city"
+            ],
+            [
+              "Who uses the power",
+              "Own use, surplus exported; sites not named",
+              "Not stated",
+              "Tariff route to grid; heat for the site",
+              "No generation bought"
+            ],
+            [
+              "Grid connection risk",
+              "Not in public summary",
+              "Not stated",
+              "Contractor registers and connects; later risk not stated",
+              "Not applicable"
+            ],
+            [
+              "Performance check",
+              "Not in public summary",
+              "Not stated",
+              "2-week test; yearly 95% of modelled ratio",
+              "Not checked by SPFI"
+            ],
+            [
+              "How bids are scored",
+              "100% price",
+              "Not stated",
+              "70% price, 30% quality",
+              "100% price"
+            ],
+            [
+              "Bids due",
+              "20 Jan, 15:00",
+              "30 Dec",
+              "10 Jan, 15:00",
+              "29 Dec, 14:00"
+            ]
+          ],
+          "note": "Public tenders, not awards. \"Not stated\" means not in what the issuer published, not that the full documents lack it. Read 18 Dec 2026."
+        }
+      },
+      {
+        "src": "/assets/charts/municipal-tenders-seven-questions-he.svg",
+        "afterParagraph": 12,
+        "alt": {
+          "he": "טבלת השוואה של ארבעה מכרזים: גבעת שמואל 90/2026, נתניה 77/26, רהט 14/2026 ותל אביב–יפו 134/2026, בשבע שאלות: מה נקנה, של מי אחרי, מי משתמש בחשמל, סיכון החיבור לרשת, בדיקת ביצועים, איך מנקדים ומועד ההגשה. רהט עונה על הכי הרבה; ההודעה הפומבית של נתניה על הכי מעט."
+        },
+        "caption": {
+          "he": "שבע שאלות על ארבעת מכרזי האנרגיה העירוניים שפתוחים בדצמבר 2026, לפי מה שפומבי. אפור פירושו שלא מופיע במה שהגוף המזמין פרסם."
+        },
+        "credit": "תרשים SPFI; נתונים: הודעות ומסמכי מכרזים עירוניים",
+        "sourceUrl": "https://www.givat-shmuel.muni.il/bids/?id=800",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Four municipal energy tenders, seven questions",
+            "he": "ארבעה מכרזי אנרגיה עירוניים, שבע שאלות"
+          },
+          "headers": {
+            "en": [
+              "Question",
+              "Givat Shmuel 90/2026",
+              "Netanya 77/26",
+              "Rahat 14/2026",
+              "Tel Aviv–Yafo 134/2026"
+            ],
+            "he": [
+              "שאלה",
+              "גבעת שמואל 90/2026",
+              "נתניה 77/26",
+              "רהט 14/2026",
+              "תל אביב–יפו 134/2026"
+            ]
+          },
+          "rows": [
+            [
+              "מה נקנה",
+              "מסגרת לסולאר ואגירה",
+              "חוזה הקמה לסולאר ואגירה",
+              "PVT, חשמל ומים חמים, עד 200 קוו״ט",
+              "ניטור אנרגיה ובקרת מיזוג"
+            ],
+            [
+              "של מי אחרי",
+              "לא בתקציר הפומבי",
+              "לא צוין; אתרים בחזקת העירייה",
+              "החברה, לפי אבני התשלום",
+              "הציוד עובר לעירייה"
+            ],
+            [
+              "מי משתמש בחשמל",
+              "צריכה עצמית ויצוא עודפים; אתרים לא צוינו",
+              "לא צוין",
+              "מסלול תעריפי לרשת; חום לאתר",
+              "לא נקנה ייצור"
+            ],
+            [
+              "סיכון החיבור לרשת",
+              "לא בתקציר הפומבי",
+              "לא צוין",
+              "הקבלן רושם ומחבר; סיכון בהמשך לא צוין",
+              "לא רלוונטי"
+            ],
+            [
+              "בדיקת ביצועים",
+              "לא בתקציר הפומבי",
+              "לא צוין",
+              "בדיקה שבועיים; 95% שנתי מהיחס המחושב",
+              "לא נבדק על ידי SPFI"
+            ],
+            [
+              "איך מנקדים",
+              "100% מחיר",
+              "לא צוין",
+              "70% מחיר, 30% איכות",
+              "100% מחיר"
+            ],
+            [
+              "מועד הגשה",
+              "20 בינואר, 15:00",
+              "30 בדצמבר",
+              "10 בינואר, 15:00",
+              "29 בדצמבר, 14:00"
+            ]
+          ],
+          "note": "מכרזים פומביים, לא זכיות. \"לא צוין\" פירושו שלא מופיע במה שהגוף המזמין פרסם, לא שהוא חסר במסמכים המלאים. נקרא ב־18 בדצמבר 2026."
+        }
+      }
+    ]
+  },
+  {
     "id": "negev-solar-farm-crops-between-rows",
     "topic": "agripv",
     "title": {

@@ -1145,3 +1145,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "innovation-authority-agripv-pilot-call": "commons-agripv-announcements-by-stage"
 });
+
+// Municipal solar feature, 19 Dec 2026: illustrative Tel Aviv rooftops photo, not a tender site
+Object.assign(assignments, {
+  "municipal-solar-what-cities-buy": "commons-government-solar-calculator-guide"
+});
