@@ -1018,27 +1018,33 @@
     "id": "ashalim-megalim-mirrors-to-steam",
     "topic": "industry",
     "title": {
-      "en": "Ashalim: following sunlight from mirrors to a steam turbine",
-      "he": "אשלים: בעקבות אור השמש, מהמראות לטורבינת הקיטור"
+      "en": "Ashalim: Israel's mirror plants, the solar fields beside them and what comes next",
+      "he": "אשלים: תחנות המראות של ישראל, השדות הסולאריים שלידן ומה בא אחריהן"
     },
     "excerpt": {
-      "en": "The Megalim tower shows a different way of turning the Negev's sunlight into electricity.",
-      "he": "מגדל מגלים מציג דרך אחרת להפוך את אור השמש בנגב לחשמל."
+      "en": "Ashalim in the Negev holds Israel's two concentrated solar power plants, 110 MW and 121 MW, both operating since 2019, plus solar panel fields built under the same state programme. A 150 MW solar and battery plant is now planned on the site. Their actual yearly output has not been published.",
+      "he": "באשלים שבנגב נמצאות שתי תחנות הכוח הסולאריות-התרמיות של ישראל, 110 ו-121 מגה-וואט, שתיהן פועלות מאז 2019, לצד שדות פאנלים שנבנו באותה תוכנית ממשלתית. כעת מתוכנן באתר מתקן סולארי עם סוללות של 150 מגה-וואט. הייצור השנתי בפועל שלהן לא פורסם."
     },
     "body": {
       "en": [
-        "At Ashalim in the Negev, the Megalim power station gathers sunlight around a central tower. Noy Fund, the plant's owner, says operation began in 2019. This is the Plot B project: a useful name to remember because Ashalim contains different solar installations. Its story begins with mirrors, and reaches the electricity grid through heat and a turbine.",
-        "[[csp|Concentrated solar power]] directs sunlight onto a receiver. The US Department of Energy explains that the collected heat can drive a turbine or engine to generate electricity. In a tower arrangement, mirrors surround a raised receiver. The solar field therefore performs the heat-collection part of the process; the electricity-generating machinery uses the thermal energy it delivers.",
-        "The SolarPACES project database hosted by NLR lists 50,600 [[heliostat|heliostats]] and a 240-metre tower at Megalim. It identifies water as the receiver's working fluid and a steam power cycle. Those details make the route easier to follow: the mirrors concentrate incoming light, the receiver captures its heat, and steam carries energy into the power-generating cycle.",
-        "The same database lists 121 MW of nominal capacity. [[nominal-capacity|Nominal capacity]] describes the plant's rated power; it is different from the amount of electricity delivered over a year. The database's annual generation entry is explicitly an expectation. Actual performance would require dated production records, with operating conditions and outages taken into account. A tall tower or a large mirror count cannot supply that missing measurement.",
-        "Megalim gives readers a concrete place to learn how several engineering systems cooperate: moving mirrors, a receiver and a steam turbine each have a different job. When comparing it with another Israeli project, the useful starting point is the technology and the project boundary. From there, a fair comparison can examine measured electricity, timing and costs over the same period, rather than rely on a single striking feature."
+        "Ashalim, south of Be'er Sheva, is the only place in Israel where sunlight is turned into electricity through heat. Two [[csp|concentrated solar power]] plants stand there: Plot A, Negev Energy, with 110 MW, and Plot B, Megalim, with 121 MW. Both started operating in 2019. Beside them are fields of ordinary solar panels built under the same state programme. The Electricity Authority describes four plants in a public-private partnership at Ashalim, two solar-thermal and two photovoltaic, 312 MW in all.",
+        "Megalim, the tower plant. The SolarPACES project database lists 50,600 [[heliostat|heliostats]], mirrors that track the sun, aimed at a receiver on top of a 240-metre tower. Water in the receiver turns to steam, and the steam drives a turbine, as in a conventional power plant. The database lists the owners as BrightSource 25%, GE 25% and Noy Fund 50%, with GE as the builder. It also gives a 25-year contract with the Israel Electric Corporation at 0.79 shekels per kWh.",
+        "Negev Energy, the trough plant. Plot A uses [[parabolic-trough|parabolic troughs]], long curved mirrors that heat a fluid in a pipe running along their focus. Its main feature is storage: tanks of molten salt hold enough heat for about 4.5 hours, so the plant can keep generating after sunset. SolarPACES lists the owners as Negev Energy and Noy Fund, the builders as TSK, Abengoa and Solel, and a 25-year contract at 0.76 shekels per kWh.",
+        "The panels beside them cost a fraction. The Electricity Authority's announcement of the fourth plant, a 40 MW photovoltaic field by Ashalim Solar Park of EDF Renewables Israel, gives a price of about 8 agorot per kWh for 25 years. SolarQuarter dated its start to July 2023. That is roughly a tenth of the mirror plants' contract price, which was set years earlier, when the mirror plants were tendered. Solar panels became much cheaper in those years, while the mirror plants bought something panels alone do not give: power after dark.",
+        "The output is the missing number. SolarPACES lists expected generation of 415 GWh a year for Negev Energy and 320 GWh for Megalim. Those are design expectations, not measurements. SPFI has not found published annual production for either plant. [[nominal-capacity|Nominal capacity]] says how much power a plant can deliver at its best; only dated production records can show how much it delivered over a year, after clouds, dust and outages. IRENA counts 242 MW of concentrated solar power in Israel at the end of 2025.",
+        "Ashalim keeps growing. In late December 2025 the Finance Ministry announced a new solar and battery plant at the site. Shikun & Binui Energy, which owns it equally with Noy Fund, describes 150 MW of panels and about 460 MWh of storage inside the site of an existing solar-thermal facility, under a build-operate-transfer agreement with the state. Xinhua's report gave about 400 MWh and up to 80 MW sent to the grid. Construction was expected to start in early 2026 and take about 18 months, at a cost of NIS 573 to 603 million.",
+        "Why the mirrors are not being copied. New Israeli projects pair panels with lithium-ion batteries, which store electricity directly and have become cheap enough to win state tenders. The Ashalim mirror plants remain useful as a working example of thermal storage and as a large, steady source in the Negev, but no new concentrated solar power plant is planned in Israel, as far as SPFI has found.",
+        "What SPFI will look for: published yearly output for both mirror plants; the start date of the new 150 MW plant; and how the Ashalim plants are paid for after their 25-year contracts, which run into the 2040s."
       ],
       "he": [
-        "באשלים שבנגב, תחנת הכוח מגלים מרכזת את אור השמש סביב מגדל מרכזי. קרן נוי, בעלת התחנה, מציינת כי הפעלתה החלה בשנת 2019. זהו מיזם חלקה B: שם שכדאי לזכור, מפני שבאשלים נמצאים מתקנים סולאריים מסוגים שונים. הסיפור של התחנה מתחיל במראות, ומגיע אל רשת החשמל דרך חום וטורבינה.",
-        "ב[[csp|אנרגיה סולארית מרוכזת]] מפנים את אור השמש אל מקלט. משרד האנרגיה האמריקאי מסביר שהחום שנאסף יכול להניע טורבינה או מנוע לצורך ייצור חשמל. בתצורת מגדל, המראות מקיפות מקלט מוגבה. השדה הסולארי מבצע אפוא את שלב איסוף החום, ומכונות ייצור החשמל משתמשות באנרגיה התרמית שהוא מספק. כך מתקבלת שרשרת של המרות אנרגיה בעלות תפקידים נפרדים.",
-        "מאגר המיזמים SolarPACES, המתארח באתר NLR, מונה במגלים 50,600 [[heliostat|הליוסטטים]] ומגדל בגובה 240 מטרים. הוא מציין כי המים הם הנוזל הפועל במקלט וכי התחנה משתמשת במחזור קיטור לייצור חשמל. הפרטים האלה עוזרים לעקוב אחר המסלול: המראות מרכזות את האור הנכנס, המקלט קולט את החום, והקיטור נושא אנרגיה אל מחזור ייצור החשמל.",
-        "אותו מאגר מציין [[nominal-capacity|הספק נקוב]] של 121 מגה־וואט. זהו נתון המתאר את ההספק שלפיו מדורגת התחנה; הוא שונה מכמות החשמל שסופקה לאורך שנה. נתון הייצור השנתי במאגר מסומן במפורש כצפי. כדי להבין ביצועים בפועל נחוצים נתוני ייצור מתוארכים, תוך התחשבות בתנאי העבודה ובהשבתות. גובה המגדל ומספר המראות אינם מחליפים את המדידה הזאת.",
-        "מגלים נותנת לקוראים מקום מוגדר ללמוד בו כיצד פועלות יחד כמה מערכות הנדסיות: מראות נעות, מקלט וטורבינת קיטור ממלאים תפקידים שונים. כאשר משווים אותה למיזם ישראלי אחר, נקודת הפתיחה המועילה היא הטכנולוגיה והגדרת המתקן שעליו מדברים. משם אפשר לבחון באופן הוגן חשמל שנמדד, מועדי אספקה ועלויות לאורך אותו פרק זמן, ולהבין את התמונה שמעבר למאפיין הבולט בנוף."
+        "אשלים, מדרום לבאר שבע, היא המקום היחיד בישראל שבו אור השמש הופך לחשמל דרך חום. עומדות שם שתי תחנות [[csp|כוח סולאריות-תרמיות]]: מגרש A, נגב אנרגיה, 110 מגה-וואט, ומגרש B, מגלים, 121 מגה-וואט. שתיהן החלו לפעול ב-2019. לצדן שדות של פאנלים סולאריים רגילים שנבנו באותה תוכנית ממשלתית. רשות החשמל מתארת ארבעה מתקנים במיזם משותף של המדינה והמגזר הפרטי באשלים, שניים סולאריים-תרמיים ושניים פוטו-וולטאיים, 312 מגה-וואט בסך הכול.",
+        "מגלים, תחנת המגדל. מאגר הפרויקטים של SolarPACES מונה 50,600 [[heliostat|הליוסטטים]], מראות שעוקבות אחר השמש, המכוונות אל קולט בראש מגדל בגובה 240 מטר. המים בקולט הופכים לקיטור, והקיטור מניע טורבינה, כמו בתחנת כוח רגילה. המאגר מציין את הבעלים BrightSource ב-25%, GE ב-25% וקרן נוי ב-50%, ואת GE כמקימה. הוא מציין גם חוזה ל-25 שנה עם חברת החשמל ב-0.79 ש\"ח לקוט\"ש.",
+        "נגב אנרגיה, תחנת השקתות. מגרש A משתמש ב[[parabolic-trough|שקתות פרבוליות]], מראות ארוכות ומעוקלות שמחממות נוזל בצינור העובר לאורך המוקד שלהן. התכונה העיקרית שלה היא אגירה: מכלים של מלח מותך שומרים חום לכ-4.5 שעות, כך שהתחנה יכולה להמשיך לייצר אחרי השקיעה. SolarPACES מציין את הבעלים נגב אנרגיה וקרן נוי, את המקימות TSK, אבנגואה וסולל, וחוזה ל-25 שנה ב-0.76 ש\"ח לקוט\"ש.",
+        "הפאנלים שלידן עולים חלק קטן מזה. הודעת רשות החשמל על המתקן הרביעי, שדה פוטו-וולטאי של 40 מגה-וואט של אשלים סולאר פארק של EDF אנרגיות מתחדשות ישראל, מציינת מחיר של כ-8 אגורות לקוט\"ש ל-25 שנה. SolarQuarter תיארך את תחילת פעולתו ליולי 2023. זה בערך עשירית ממחיר החוזה של תחנות המראות, שנקבע שנים קודם, במכרז של תחנות המראות. הפאנלים הסולאריים הוזלו מאוד בשנים האלה, ואילו תחנות המראות קנו משהו שפאנלים לבדם אינם נותנים: חשמל אחרי החשכה.",
+        "התפוקה היא הנתון החסר. SolarPACES מציין ייצור צפוי של 415 גיגה-וואט-שעה בשנה לנגב אנרגיה ו-320 גיגה-וואט-שעה למגלים. אלה ציפיות תכנון, לא מדידות. SPFI לא מצאה ייצור שנתי שפורסם לאף אחת מהתחנות. [[nominal-capacity|הספק נקוב]] אומר כמה חשמל תחנה יכולה לספק במיטבה; רק רישומי ייצור מתוארכים יכולים להראות כמה סיפקה בשנה, אחרי עננים, אבק ותקלות. IRENA סופרת 242 מגה-וואט של אנרגיה סולארית מרוכזת בישראל בסוף 2025.",
+        "אשלים ממשיכה לגדול. בסוף דצמבר 2025 הודיע משרד האוצר על מתקן סולארי עם סוללות חדש באתר. שיכון ובינוי אנרגיה, שמחזיקה בו בחלקים שווים עם קרן נוי, מתארת 150 מגה-וואט של פאנלים וכ-460 מגה-וואט-שעה של אגירה בתוך אתר של מתקן סולארי-תרמי קיים, בהסכם הקמה-הפעלה-העברה עם המדינה. הדיווח של שינחואה ציין כ-400 מגה-וואט-שעה ועד 80 מגה-וואט לרשת. ההקמה הייתה צפויה להתחיל בתחילת 2026 ולהימשך כ-18 חודשים, בעלות של 573 עד 603 מיליון ש\"ח.",
+        "למה לא מעתיקים את המראות. פרויקטים ישראליים חדשים משלבים פאנלים עם סוללות ליתיום-יון, שאוגרות חשמל ישירות והפכו זולות מספיק כדי לזכות במכרזי המדינה. תחנות המראות באשלים נשארות דוגמה פועלת לאגירה תרמית ומקור גדול ויציב בנגב, אבל לפי מה ש-SPFI מצאה, לא מתוכננת בישראל תחנה סולארית-תרמית חדשה.",
+        "מה SPFI תחפש: ייצור שנתי שפורסם לשתי תחנות המראות; מועד תחילת הפעולה של המתקן החדש של 150 מגה-וואט; ואיך ישולם לתחנות אשלים אחרי חוזי ה-25 שנה שלהן, שנמשכים אל תוך שנות ה-2040."
       ]
     },
     "type": {
@@ -1047,12 +1053,36 @@
     },
     "sources": [
       {
+        "url": "https://solarpaces.nrel.gov/project/ashalim-plot-negev-energy",
+        "name": "SolarPACES/NREL — Ashalim Plot A, Negev Energy project data"
+      },
+      {
+        "url": "https://solarpaces.nrel.gov/project/ashalim-plot-b-megalim",
+        "name": "SolarPACES/NREL — Ashalim Plot B, Megalim project data"
+      },
+      {
         "url": "https://www.noyfund.co.il/projects",
         "name": "Noy Fund — Megalim Solar Power project profile"
       },
       {
-        "url": "https://solarpaces.nlr.gov/project/ashalim-plot-b-megalim",
-        "name": "SolarPACES/NLR — Ashalim Plot B project data (IASS and contributors, CC BY 4.0)"
+        "url": "https://www.gov.il/BlobFolder/news/press_ashalim/he/Files_Hadashot_press_ashalim.pdf",
+        "name": "Electricity Authority — announcement of the fourth Ashalim plant, 40 MW photovoltaic (PDF, Hebrew)"
+      },
+      {
+        "url": "https://solarquarter.com/2023/07/21/edfs-40-mw-solar-project-goes-live-in-israel",
+        "name": "SolarQuarter — EDF's 40 MW solar project goes live in Israel, 21 Jul 2023"
+      },
+      {
+        "url": "https://solarquarter.com/2026/01/09/shikun-binui-energy-to-develop-150-mw-solar-storage-project-in-israels-ashalim-region",
+        "name": "SolarQuarter — Shikun & Binui Energy to develop 150 MW solar and storage project at Ashalim, 9 Jan 2026"
+      },
+      {
+        "url": "https://www.thestar.com.my/news/world/2025/12/29/israel-to-build-new-solar-storage-plant-in-clean-energy-push",
+        "name": "Xinhua via The Star — Israel to build new solar-storage plant, 29 Dec 2025"
+      },
+      {
+        "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
+        "name": "IRENA — Renewable capacity statistics 2026, © IRENA 2026"
       },
       {
         "url": "https://www.energy.gov/cmei/systems/concentrating-solar-thermal-power-basics",
@@ -1067,8 +1097,8 @@
           "he": "אנרגיה סולארית מרוכזת"
         },
         "definition": {
-          "en": "Using mirrors to collect sunlight as heat for power generation or other uses.",
-          "he": "שימוש במראות לאיסוף אור השמש כחום לייצור חשמל או לשימושים אחרים."
+          "en": "Mirrors focus sunlight to make heat, and the heat drives a turbine to make electricity.",
+          "he": "מראות מרכזות את אור השמש ליצירת חום, והחום מניע טורבינה לייצור חשמל."
         }
       },
       {
@@ -1078,8 +1108,19 @@
           "he": "הליוסטט"
         },
         "definition": {
-          "en": "A sun-tracking mirror that keeps reflected light directed toward a target.",
-          "he": "מראה העוקבת אחר השמש כדי להפנות את האור המוחזר לעבר מטרה."
+          "en": "A mirror that turns through the day to keep reflecting sunlight onto a fixed receiver.",
+          "he": "מראה שמסתובבת במהלך היום כדי להמשיך להחזיר אור שמש אל קולט קבוע."
+        }
+      },
+      {
+        "id": "parabolic-trough",
+        "term": {
+          "en": "Parabolic trough",
+          "he": "שקת פרבולית"
+        },
+        "definition": {
+          "en": "A long curved mirror that focuses sunlight on a pipe of fluid running along it.",
+          "he": "מראה ארוכה ומעוקלת שממקדת אור שמש על צינור נוזל העובר לאורכה."
         }
       },
       {
@@ -1089,12 +1130,130 @@
           "he": "הספק נקוב"
         },
         "definition": {
-          "en": "The rated power of equipment, not its annual energy production.",
-          "he": "ההספק שבו מדורג ציוד, ולא כמות האנרגיה שהוא מייצר בשנה."
+          "en": "The rated power of a plant at its best, not the electricity it delivers over a year.",
+          "he": "ההספק המדורג של תחנה במיטבה, לא החשמל שהיא מספקת לאורך שנה."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "The plants at Ashalim",
+          "he": "המתקנים באשלים"
+        },
+        "headers": {
+          "en": [
+            "Plant",
+            "Technology",
+            "Capacity",
+            "Owners",
+            "Operating since",
+            "Contract price"
+          ],
+          "he": [
+            "מתקן",
+            "טכנולוגיה",
+            "הספק",
+            "בעלים",
+            "פועל מאז",
+            "מחיר בחוזה"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Plot A, Negev Energy",
+              "Parabolic trough with 4.5 h molten-salt storage",
+              "110 MW",
+              "Negev Energy, Noy Fund",
+              "2019",
+              "0.76 shekels per kWh, 25 years"
+            ],
+            [
+              "Plot B, Megalim",
+              "Tower with 50,600 heliostats",
+              "121 MW",
+              "BrightSource 25%, GE 25%, Noy Fund 50%",
+              "2019",
+              "0.79 shekels per kWh, 25 years"
+            ],
+            [
+              "Ashalim Solar Park (EDF Renewables Israel)",
+              "Solar panels",
+              "40 MW",
+              "EDF Renewables Israel",
+              "July 2023",
+              "About 8 agorot per kWh, 25 years"
+            ],
+            [
+              "Second photovoltaic plant",
+              "Solar panels",
+              "Not confirmed by SPFI",
+              "Not confirmed",
+              "Not confirmed",
+              "Not confirmed"
+            ],
+            [
+              "New solar and storage plant",
+              "Panels with batteries",
+              "150 MW panels, about 400–460 MWh",
+              "Shikun & Binui Energy, Noy Fund",
+              "Planned; build about 18 months from early 2026",
+              "Not published"
+            ]
+          ],
+          "he": [
+            [
+              "מגרש A, נגב אנרגיה",
+              "שקתות פרבוליות עם אגירת מלח מותך ל-4.5 שעות",
+              "110 מגה-וואט",
+              "נגב אנרגיה, קרן נוי",
+              "2019",
+              "0.76 ש\"ח לקוט\"ש, 25 שנה"
+            ],
+            [
+              "מגרש B, מגלים",
+              "מגדל עם 50,600 הליוסטטים",
+              "121 מגה-וואט",
+              "BrightSource 25%, GE 25%, קרן נוי 50%",
+              "2019",
+              "0.79 ש\"ח לקוט\"ש, 25 שנה"
+            ],
+            [
+              "אשלים סולאר פארק (EDF אנרגיות מתחדשות ישראל)",
+              "פאנלים סולאריים",
+              "40 מגה-וואט",
+              "EDF אנרגיות מתחדשות ישראל",
+              "יולי 2023",
+              "כ-8 אגורות לקוט\"ש, 25 שנה"
+            ],
+            [
+              "מתקן פוטו-וולטאי שני",
+              "פאנלים סולאריים",
+              "לא אומת על ידי SPFI",
+              "לא אומת",
+              "לא אומת",
+              "לא אומת"
+            ],
+            [
+              "מתקן סולארי ואגירה חדש",
+              "פאנלים עם סוללות",
+              "150 מגה-וואט פאנלים, כ-400–460 מגה-וואט-שעה",
+              "שיכון ובינוי אנרגיה, קרן נוי",
+              "מתוכנן; הקמה של כ-18 חודשים מתחילת 2026",
+              "לא פורסם"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Mirror-plant data from the SolarPACES database; the 40 MW plant from the Electricity Authority and SolarQuarter; the new plant from SolarQuarter and Xinhua, which give different storage figures.",
+          "he": "נתוני תחנות המראות ממאגר SolarPACES; מתקן ה-40 מגה-וואט מרשות החשמל ו-SolarQuarter; המתקן החדש מ-SolarQuarter ושינחואה, שמציינים נתוני אגירה שונים."
+        }
+      }
+    ]
   },
   {
     "id": "australia-solar-panel-recycling-collection",
@@ -2363,58 +2522,85 @@
     "id": "electricity-authority-connection-rules-2026",
     "topic": "industry",
     "title": {
-      "en": "The grid decides",
-      "he": "הרשת מחליטה"
+      "en": "The grid decides: Israel's 2026 connection rules for large and small solar",
+      "he": "הרשת מחליטה: כללי החיבור של 2026 למתקנים סולאריים גדולים וקטנים"
     },
     "excerpt": {
-      "en": "Three Electricity Authority moves in October and November 2026 decide which solar projects can connect, how much they earn, and who pays when the grid can’t take their power.",
-      "he": "שלושה מהלכים של רשות החשמל באוקטובר–נובמבר 2026 קובעים אילו מתקנים יתחברו, כמה ירוויחו, ומי משלם כשהרשת לא יכולה לקלוט את החשמל."
+      "en": "One decision and two proposals from the Electricity Authority in October and November 2026 set who can connect, how much they earn and who pays when the grid is full. Only the 2,000 MW transmission quota is final; the low-voltage and urban rules are still proposals.",
+      "he": "החלטה אחת ושתי הצעות של רשות החשמל באוקטובר ובנובמבר 2026 קובעות מי יתחבר, כמה ירוויח ומי משלם כשהרשת מלאה. רק מכסת ה-2,000 מגה-וואט בהולכה סופית; כללי המתח הנמוך והפרמיה העירונית עדיין הצעות."
     },
     "body": {
       "en": [
-        "The cheapest part of a solar project is often the panels. The hard part is the connection: the right to push electricity into a crowded grid and be paid for it. Between October and November 2026, Israel’s Electricity Authority made three moves that rewrite those rights for large and small projects alike.",
-        "Large projects: more room, less certainty. Decision 75104, dated 18 October, opens a second 2,000 MW quota for renewable plants, including storage, connected to the transmission grid. It runs until filled or until 30 June 2028. But a connection study can now limit how much a plant may export or charge. During such a constraint period the plant is not compensated for energy it cannot produce. The decision also sets the [[capacity-credit|capacity credit]] for storage beyond the plant’s solar output at up to 15%, depending on how many hours the storage can run. In plain terms, a megawatt of connection no longer guarantees a megawatt of income.",
-        "Small and mid-size projects: a falling tariff and a queue that costs money. A consultation published on 19 October proposes extending the low-voltage framework to 2030. The tariff would drop in two steps during 2027 and then about 5% a year. The size ceiling for tariff support would shrink from 630 kW in 2027 to 300 kW in 2030; larger systems would sell through the market, including via private electricity suppliers who receive a premium. From January 2028, scarce grid capacity would be allocated by economic contribution rather than first-come, first-served. Rooftops up to 15 kW keep their fast track. The Authority’s own figures show about 2,323 MW already connected under the current framework.",
-        "Built-up areas: a premium with an end date. A separate consultation proposes letting generation and generation-plus-storage projects join the [[urban-premium|urban premium]], a bonus for projects near demand centres, until the end of 2030. Payments would stop on 31 December 2037, so slower projects would earn the premium for fewer years.",
-        "Together these rules reward projects that are fast, flexible and close to consumption. That favours industrial roofs with their own load and storage. It may disadvantage public canopies and municipal buildings, whose procurement is slow and whose structures cost more per kilowatt. SPFI will test the final decisions against those cases."
+        "In Israeli solar the panels are rarely the hard part. The hard part is the right to send power into a crowded grid and be paid for it. Between 18 October and 22 November 2026 the Electricity Authority published one decision and two proposals that change those rights for large plants, mid-size roofs and projects in cities. As of 19 December only the first is in force. The table shows where each one stands.",
+        "Large plants get a second quota. [[decision-75104|Decision 75104]], adopted on 18 October, opens a second quota of 2,000 MW for renewable plants with storage, and for storage alone, connected to the high-voltage transmission grid. It lasts until it fills or until 30 June 2028. The first quota of 2,000 MW, set in decision 71101 of 19 May 2025, runs to 30 June 2027, and the decision expects more projects to finish their studies than it can hold. The decision says connection studies already cover about 2,500 MW of solar-plus-storage plants and about 800 MW of storage alone; developers withdrew two storage plants of 300 MW in total.",
+        "The second quota asks for more solar per megawatt of connection. A plant must now have at least as much panel (DC) capacity as its connection size. In the first quota a 100 MW connection could carry, for example, 50 MW of panels and a large battery. A developer whose project no longer fits can give up its connection commitment and get 90% of what it paid for it back.",
+        "The grid can now say no for a while. Many connection studies limit how much a plant may export or charge until a planned grid project is finished. The decision calls this a [[constraint-period|constraint period]]. During it the plant is not paid for energy it could not produce. In plain terms, a megawatt of connection no longer guarantees a megawatt of income.",
+        "Storage earns less credit beyond the panels. Plants are paid partly for their [[capacity-credit|capacity credit]], the share of their power the system can count on at peak. Storage up to the size of the panels keeps its existing credit; storage above that, and storage alone, gets a factor of 0.15. The Authority's own example: a four-hour plant with a 100 MW connection and 60 MW of panels gets 60% credit on the first 60 MW and about 11% on the other 40 MW, about 40% overall. The Authority will review the rules five years after they take effect.",
+        "Smaller plants face a falling tariff and a contest for space. A consultation published on 19 October proposes extending the low-voltage rules to the end of 2030. The tariff would drop in two steps during 2027 and then about 5% a year. The largest system that can take the tariff would shrink from 630 kW in 2027 to 300 kW in 2030; larger systems would sell in the market, including through private electricity suppliers. From 1 January 2028, scarce room on a local line would go to projects that offer the biggest discount, instead of first come, first served. Home roofs up to 15 kW keep their fast track. The Authority counts about 2,323 MW connected under the current rules.",
+        "Projects in cities would get a premium with an end date. A second consultation, reported by Bizportal on 22 November, proposes letting new solar plants join the [[urban-premium|urban premium]], an extra payment for generation close to demand, until the end of 2030. New entrants would get 6 agorot per kWh, paid until 2037, while plants that joined under the current rules keep it until 2042. Storage alone would not be eligible. Comments closed on 23 November, and SPFI has found no decision yet.",
+        "Together these rules reward projects that are fast, flexible and close to consumption. That favours industrial roofs with their own load and batteries, and large developers who can build storage and wait out a constraint period. It is harder for public canopies, schools and municipal buildings, whose procurement is slow and whose structures cost more per kilowatt.",
+        "What SPFI does not know yet: when the low-voltage and urban decisions will be published and whether they keep the 2028 contest and the 2037 end date; how much of the second quota will fill before June 2028; and how long constraint periods will last in practice. SPFI's guide to the 2027 rooftop tariff covers the small-roof side in detail."
       ],
       "he": [
-        "החלק הזול במתקן סולארי הוא לעיתים קרובות הפאנלים. החלק הקשה הוא החיבור: הזכות להזרים חשמל לרשת עמוסה ולקבל עליו תשלום. בין אוקטובר לנובמבר 2026 עשתה רשות החשמל שלושה מהלכים שמשנים את הזכויות האלה למתקנים גדולים וקטנים.",
-        "מתקנים גדולים: יותר מקום, פחות ודאות. החלטה 75104 מ-18 באוקטובר פותחת מכסה שנייה של 2,000 מגה-וואט למתקני אנרגיה מתחדשת, כולל אגירה, המחוברים לרשת ההולכה, עד למיצויה או עד 30 ביוני 2028. אבל סקר חיבור יכול עכשיו להגביל את ההזרמה או הטעינה של המתקן, ובתקופת המגבלה המתקן לא מקבל פיצוי על אנרגיה שלא יכל לייצר. ההחלטה גם קובעת את [[capacity-credit|מקדם הזמינות]] של אגירה מעבר להספק הסולארי על עד 15%, לפי שעות האגירה של המתקן. במילים פשוטות: מגה-וואט של חיבור כבר אינו מבטיח מגה-וואט של הכנסה.",
-        "מתקנים קטנים ובינוניים: תעריף יורד ותור שעולה כסף. שימוע מ-19 באוקטובר מציע להאריך את אסדרת המתח הנמוך עד 2030. התעריף ירד בשני שלבים ב-2027 ולאחר מכן בכ-5% בשנה. תקרת ההספק לתמיכה תרד מ-630 קילוואט ב-2027 ל-300 קילוואט ב-2030; מתקנים גדולים יותר ימכרו בשוק, גם דרך מספקי חשמל פרטיים שמקבלים פרמיה. מינואר 2028 תוקצה קיבולת רשת מוגבלת לפי תרומה כלכלית ולא לפי סדר הגעה. גגות עד 15 קילוואט נשארים במסלול המהיר. לפי נתוני הרשות, כבר מחוברים כ-2,323 מגה-וואט באסדרה הקיימת.",
-        "שטחים בנויים: פרמיה עם תאריך תפוגה. שימוע נפרד מציע לאפשר למתקני ייצור וייצור-ואגירה להצטרף ל[[urban-premium|פרמיה האורבנית]] עד סוף 2030. התשלומים ייפסקו ב-31 בדצמבר 2037, כך שמתקן איטי יותר יקבל פרמיה לפחות שנים.",
-        "יחד הכללים האלה מתגמלים מתקנים מהירים, גמישים וקרובים לצריכה. זה מיטיב עם גגות תעשייתיים עם צריכה עצמית ואגירה, ועלול לפגוע בקירויים ציבוריים ובמבני רשות, שהרכש שלהם איטי והמבנה שלהם יקר יותר לקילוואט. SPFI יבחן את ההחלטות הסופיות מול המקרים האלה."
+        "בסולארי בישראל הפאנלים הם לרוב לא החלק הקשה. החלק הקשה הוא הזכות להזרים חשמל לרשת עמוסה ולקבל עליו תשלום. בין 18 באוקטובר ל-22 בנובמבר 2026 פרסמה רשות החשמל החלטה אחת ושתי הצעות שמשנות את הזכויות האלה למתקנים גדולים, לגגות בינוניים ולפרויקטים בערים. נכון ל-19 בדצמבר רק הראשונה בתוקף. הטבלה מראה איפה כל אחת עומדת.",
+        "מתקנים גדולים מקבלים מכסה שנייה. [[decision-75104|החלטה 75104]], שהתקבלה ב-18 באוקטובר, פותחת מכסה שנייה של 2,000 מגה-וואט למתקנים מתחדשים עם אגירה, ולאגירה בלבד, המחוברים לרשת ההולכה במתח עליון. היא תקפה עד שתתמלא או עד 30 ביוני 2028. המכסה הראשונה, 2,000 מגה-וואט, שנקבעה בהחלטה 71101 מ-19 במאי 2025, תקפה עד 30 ביוני 2027, וההחלטה צופה שיותר פרויקטים יסיימו סקרים ממה שהיא יכולה להכיל. ההחלטה מציינת שסקרי החיבור כבר כוללים כ-2,500 מגה-וואט של מתקנים סולאריים עם אגירה וכ-800 מגה-וואט של אגירה בלבד; יזמים משכו שני מתקני אגירה בהיקף כולל של 300 מגה-וואט.",
+        "המכסה השנייה דורשת יותר סולארי לכל מגה-וואט של חיבור. מתקן חייב כעת הספק פאנלים (DC) לפחות בגודל החיבור שלו. במכסה הראשונה חיבור של 100 מגה-וואט יכול היה לשאת, למשל, 50 מגה-וואט של פאנלים וסוללה גדולה. יזם שהפרויקט שלו כבר לא מתאים יכול לוותר על התחייבות החיבור ולקבל בחזרה 90% ממה ששילם עליה.",
+        "הרשת יכולה עכשיו לסרב לזמן מה. סקרי חיבור רבים מגבילים כמה מתקן רשאי להזרים או לטעון עד שיושלם פרויקט רשת מתוכנן. ההחלטה קוראת לזה [[constraint-period|תקופת מגבלה]]. במהלכה המתקן אינו מקבל פיצוי על אנרגיה שלא יכול היה לייצר. במילים פשוטות, מגה-וואט של חיבור כבר אינו מבטיח מגה-וואט של הכנסה.",
+        "אגירה מעבר לפאנלים מקבלת פחות זיכוי. מתקנים מקבלים תשלום בין השאר לפי [[capacity-credit|מקדם הזמינות]] שלהם, החלק מההספק שהמערכת יכולה לסמוך עליו בשיא. אגירה עד גודל הפאנלים שומרת על המקדם הקיים; אגירה מעבר לכך, ואגירה בלבד, מקבלת מקדם של 0.15. הדוגמה של הרשות עצמה: מתקן של ארבע שעות עם חיבור של 100 מגה-וואט ו-60 מגה-וואט פאנלים מקבל 60% על 60 המגה-וואט הראשונים וכ-11% על 40 הנותרים, כ-40% בסך הכול. הרשות תבחן את הכללים חמש שנים אחרי שייכנסו לתוקף.",
+        "מתקנים קטנים יותר עומדים מול תעריף יורד ותחרות על מקום. שימוע שפורסם ב-19 באוקטובר מציע להאריך את כללי המתח הנמוך עד סוף 2030. התעריף יירד בשני שלבים במהלך 2027 ולאחר מכן כ-5% בשנה. המערכת הגדולה ביותר שיכולה לקבל את התעריף תקטן מ-630 קילו-וואט ב-2027 ל-300 קילו-וואט ב-2030; מערכות גדולות יותר ימכרו בשוק, כולל דרך ספקי חשמל פרטיים. מ-1 בינואר 2028 מקום פנוי ומוגבל בקו מקומי יינתן לפרויקטים שמציעים את ההנחה הגדולה ביותר, במקום כל הקודם זוכה. גגות ביתיים עד 15 קילו-וואט שומרים על המסלול המהיר. הרשות סופרת כ-2,323 מגה-וואט שחוברו לפי הכללים הנוכחיים.",
+        "פרויקטים בערים יקבלו פרמיה עם תאריך סיום. שימוע שני, שעליו דיווח ביזפורטל ב-22 בנובמבר, מציע לאפשר למתקנים סולאריים חדשים להצטרף ל[[urban-premium|פרמיה העירונית]], תשלום נוסף על ייצור קרוב לצריכה, עד סוף 2030. מצטרפים חדשים יקבלו 6 אגורות לקוט\"ש, שישולמו עד 2037, ואילו מתקנים שהצטרפו לפי הכללים הנוכחיים שומרים עליה עד 2042. אגירה בלבד לא תהיה זכאית. ההערות נסגרו ב-23 בנובמבר, ו-SPFI טרם מצאה החלטה.",
+        "יחד הכללים האלה מתגמלים פרויקטים מהירים, גמישים וקרובים לצריכה. זה מיטיב עם גגות תעשייה עם צריכה עצמית וסוללות, ועם יזמים גדולים שיכולים לבנות אגירה ולחכות לסוף תקופת מגבלה. זה קשה יותר לסככות ציבוריות, לבתי ספר ולמבני רשויות, שהרכש שלהם איטי והמבנים שלהם יקרים יותר לכל קילו-וואט.",
+        "מה SPFI עוד לא יודעת: מתי יפורסמו ההחלטות על המתח הנמוך והפרמיה העירונית והאם יישארו בהן התחרות מ-2028 ותאריך הסיום ב-2037; כמה מהמכסה השנייה תתמלא לפני יוני 2028; וכמה זמן יימשכו תקופות המגבלה בפועל. המדריך של SPFI לתעריף הגגות של 2027 מפרט את צד הגגות הקטנים."
       ]
     },
     "type": {
       "en": "Policy explainer",
       "he": "הסבר מדיניות"
     },
-    "date": "2026-10-19",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
-        "name": "Electricity Authority — Decision 75104, additional transmission quota (18 Oct 2026, PDF)"
-      },
-      {
-        "url": "https://www.bizportal.co.il/energy/news/article/20045246",
-        "name": "Merav Ard, Bizportal — the Authority’s new low-voltage path to 2030 (19 Oct 2026)"
+        "name": "Electricity Authority — Decision 75104, additional transmission quota, 18 Oct 2026 (PDF, Hebrew)"
       },
       {
         "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "name": "Electricity Authority — low-voltage consultation, full text (PDF)"
+        "name": "Electricity Authority — low-voltage consultation, full text, 19 Oct 2026 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20045246",
+        "name": "Merav Ard, Bizportal — the Authority's new low-voltage path to 2030, 19 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20049538",
+        "name": "Bizportal — urban premium proposal for new solar to 2030, 22 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-rooftop-tariffs-2027-proposal/",
+        "name": "SPFI — Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided"
       }
     ],
     "glossary": [
       {
-        "id": "curtailment",
+        "id": "decision-75104",
         "term": {
-          "en": "Curtailment",
-          "he": "קיטום"
+          "en": "Decision 75104",
+          "he": "החלטה 75104"
         },
         "definition": {
-          "en": "a forced reduction of a plant’s output because the grid can’t absorb it.",
-          "he": "הפחתה כפויה של תפוקת המתקן משום שהרשת אינה יכולה לקלוט אותה."
+          "en": "The Electricity Authority's 18 October 2026 decision on a second 2,000 MW quota for transmission-connected renewables and storage.",
+          "he": "החלטת רשות החשמל מ-18 באוקטובר 2026 על מכסה שנייה של 2,000 מגה-וואט למתחדשות ואגירה המחוברות לרשת ההולכה."
+        }
+      },
+      {
+        "id": "constraint-period",
+        "term": {
+          "en": "Constraint period",
+          "he": "תקופת מגבלה"
+        },
+        "definition": {
+          "en": "The time until a planned grid project is finished, during which a plant may export or charge less than its connection size.",
+          "he": "הזמן עד להשלמת פרויקט רשת מתוכנן, שבו מתקן רשאי להזרים או לטעון פחות מגודל החיבור שלו."
         }
       },
       {
@@ -2424,26 +2610,26 @@
           "he": "מקדם זמינות"
         },
         "definition": {
-          "en": "the share of a plant’s capacity the system counts on during peak demand.",
-          "he": "החלק מהספק המתקן שהמערכת סופרת עליו בשעות שיא הביקוש."
+          "en": "The share of a plant's power that the grid can count on at peak demand, used to set part of its payment.",
+          "he": "החלק מהספק המתקן שהרשת יכולה לסמוך עליו בשעות השיא, ומשמש לקביעת חלק מהתשלום לו."
         }
       },
       {
         "id": "urban-premium",
         "term": {
           "en": "Urban premium",
-          "he": "פרמיה אורבנית"
+          "he": "פרמיה עירונית"
         },
         "definition": {
-          "en": "an extra payment for generation built in or near built-up areas.",
-          "he": "תשלום נוסף על ייצור שנבנה בתוך שטחים בנויים או בסמוך להם."
+          "en": "An extra payment per kWh for generation in built-up areas close to demand.",
+          "he": "תשלום נוסף לקוט\"ש על ייצור באזורים בנויים, קרוב לצריכה."
         }
       }
     ],
     "images": [
       {
         "src": "/assets/charts/low-voltage-tariff-ceiling-2027-2030-en.svg",
-        "afterParagraph": 3,
+        "afterParagraph": 5,
         "alt": {
           "en": "Column chart of the proposed ceiling in kilowatts: 630 in 2027, 520 in 2028, 410 in 2029 and 300 in 2030."
         },
@@ -2459,7 +2645,7 @@
       },
       {
         "src": "/assets/charts/low-voltage-tariff-ceiling-2027-2030-he.svg",
-        "afterParagraph": 3,
+        "afterParagraph": 5,
         "alt": {
           "he": "תרשים עמודות של התקרה המוצעת בקילוואט: 630 ב־2027, 520 ב־2028, 410 ב־2029 ו־300 ב־2030."
         },
@@ -2471,6 +2657,83 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "Three Electricity Authority moves, October to November 2026",
+          "he": "שלושה מהלכים של רשות החשמל, אוקטובר עד נובמבר 2026"
+        },
+        "headers": {
+          "en": [
+            "Move",
+            "Date",
+            "Who it affects",
+            "Main change",
+            "Status on 19 Dec"
+          ],
+          "he": [
+            "מהלך",
+            "תאריך",
+            "את מי זה משנה",
+            "השינוי העיקרי",
+            "מעמד ב-19 בדצמבר"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Decision 75104",
+              "18 Oct 2026",
+              "Large plants on the transmission grid, with or without storage",
+              "Second 2,000 MW quota to June 2028; no pay during constraint periods; lower credit for extra storage",
+              "In force"
+            ],
+            [
+              "Low-voltage consultation",
+              "19 Oct 2026",
+              "Roofs and plants on local lines, up to 630 kW",
+              "Tariff cut about 5% a year; size cap down to 300 kW by 2030; discount contest from 2028",
+              "Proposal; no decision found"
+            ],
+            [
+              "Urban premium consultation",
+              "Reported 22 Nov 2026",
+              "New solar in built-up areas",
+              "6 agorot per kWh until 2037 for new entrants; no standalone storage",
+              "Proposal; comments closed 23 Nov"
+            ]
+          ],
+          "he": [
+            [
+              "החלטה 75104",
+              "18 באוקטובר 2026",
+              "מתקנים גדולים ברשת ההולכה, עם או בלי אגירה",
+              "מכסה שנייה של 2,000 מגה-וואט עד יוני 2028; אין תשלום בתקופות מגבלה; מקדם נמוך יותר לאגירה נוספת",
+              "בתוקף"
+            ],
+            [
+              "שימוע מתח נמוך",
+              "19 באוקטובר 2026",
+              "גגות ומתקנים בקווים מקומיים, עד 630 קילו-וואט",
+              "קיצוץ תעריף כ-5% בשנה; תקרת גודל יורדת ל-300 קילו-וואט עד 2030; תחרות הנחות מ-2028",
+              "הצעה; לא נמצאה החלטה"
+            ],
+            [
+              "שימוע פרמיה עירונית",
+              "דווח ב-22 בנובמבר 2026",
+              "סולארי חדש באזורים בנויים",
+              "6 אגורות לקוט\"ש עד 2037 למצטרפים חדשים; בלי אגירה עצמאית",
+              "הצעה; ההערות נסגרו ב-23 בנובמבר"
+            ]
+          ]
+        },
+        "note": {
+          "en": "SPFI checked the Authority's decisions for later changes on 19 December 2026.",
+          "he": "SPFI בדקה את החלטות הרשות לשינויים מאוחרים ב-19 בדצמבר 2026."
         }
       }
     ]
@@ -4949,53 +5212,79 @@
     "id": "israel-2030-renewable-electricity-target",
     "topic": "industry",
     "title": {
-      "en": "30% by 2030: reading Israel’s electricity target correctly",
-      "he": "30% עד 2030: כך קוראים נכון את יעד החשמל של ישראל"
+      "en": "30% by 2030: where Israel stands on its renewable electricity target",
+      "he": "30% עד 2030: איפה ישראל עומדת ביעד החשמל המתחדש"
     },
     "excerpt": {
-      "en": "Israel’s adopted target concerns electricity from all renewable sources. Its meaning becomes clearer when the percentage is separated from installed equipment and individual projects.",
-      "he": "היעד המאושר של ישראל מתייחס לחשמל מכל המקורות המתחדשים. כדי להבין אותו, צריך להפריד בין אחוז הייצור, הציוד המותקן והפרויקטים הבודדים."
+      "en": "Israel set a target of 30% renewable electricity by 2030 and an interim 20% by 2025. Renewables covered about 14.6% of consumption in 2024 and more than 16% at the end of 2025. The Energy Ministry's own draft plan projects the 2030 target about two years late.",
+      "he": "ישראל קבעה יעד של 30% חשמל מתחדש עד 2030 ויעד ביניים של 20% עד 2025. המתחדשות כיסו כ-14.6% מהצריכה ב-2024 ויותר מ-16% בסוף 2025. טיוטת התוכנית של משרד האנרגיה עצמו צופה שהיעד ל-2030 יושג באיחור של כשנתיים."
     },
     "body": {
       "en": [
-        "What does it mean for Israel to reach 30% renewable electricity in 2030? Section 1 of Government Resolution 465, adopted on 25 October 2020, sets that share of electricity generation, mainly from solar with a smaller wind contribution. It is a [[generation-share|generation share]] across the electricity system. It does not mean that every home must generate 30% of its own electricity, or that 30% of all energy used in transport, heating and industry will come from sunlight.",
-        "An imaginary electricity account makes the percentage easier to understand. If total generation were 100 units, 30 renewable units would represent 30%. If total generation rose to 110 units while renewable generation stayed at 30, the share would fall to about 27.3%. These are illustrative numbers, not Israeli measurements. They explain why the [[denominator|denominator]] matters: maintaining a percentage as the whole system grows requires growth in the renewable contribution too.",
-        "The decision also addresses how to move towards the target. It instructed ministries to examine incentives for generation on built surfaces and for [[dual-use|dual use]] of land, and asked the Electricity Authority to consider the regulation needed, including storage. These were assigned policy tasks. The wording does not establish that every incentive was subsequently enacted or that every installation needed for 2030 has been built.",
-        "A later implementation decision, Resolution 1855 of September 2022, directed ministries to assess renewable generation and storage in government construction and infrastructure projects, and established work on accelerating transmission planning. This broadens the question from how many panels can be installed to how projects move through public institutions and connect to the system. Again, a direction to examine or plan a measure is different from a completed asset.",
-        "Following progress therefore requires a consistent reading of the evidence. A capacity announcement describes equipment; a generation report describes electricity actually produced during a period. A target describes the intended destination. Read the date, unit and measurement boundary before comparing two figures. The useful question for 2030 is whether the renewable contribution is moving towards the adopted share, supported by projects that operate and a system able to use their output."
+        "Israel's renewable electricity target comes from Government Resolution 465 of 25 October 2020: 30% of electricity from renewable sources by 2030, mainly solar with a smaller share of wind. The Energy Ministry's draft plan for 2035 recalls that the same decision set an interim milestone of 20% by 2025. The target is a [[generation-share|share]] of the whole electricity system. It does not mean every home must make 30% of its own power, and it does not cover fuel for cars, heating or industry.",
+        "The milestone for 2025 was missed. The Electricity Authority's report on the electricity sector for 2024 and 2025, published in September 2025, shows renewables at about 14.6% of consumption in 2024, up from about 3% in 2018. Renewable plants produced 11.1 TWh in 2024, about 14% of the 80.4 TWh generated. The share passed 16% in the first half of 2025 and 20% in the sunny month of May. The ministry's draft plan puts it at more than 16% at the end of 2025. At a conference in November 2026 the ministry's director-general set a goal of 18% for the end of 2026.",
+        "Capacity has grown faster than the share. Installed renewable capacity reached about 6.9 GW at the end of 2024, measured as panel (DC) capacity, and about 7.8 GW in November 2025, according to the ministry. Solar makes up about 92% of it. The Authority's report estimates that about 16 GW will be needed in 2030 to reach 30% of consumption, roughly double today's fleet in five years.",
+        "The ministry's draft plan says that, on current trends, the system is expected to reach 30% about two years late. Connections slowed in 2026: Calcalist reported Authority data on 11 November showing 612 MW of solar connected in the first nine months, with more than half of the capacity requested for connection refused, reportedly because of grid limits. The 2026 milestone and the pace of grid works will show whether that two-year gap holds.",
+        "Why the share moves slowly. The [[denominator|denominator]] grows too. Electricity demand rises every year with population, air conditioning, data centres and electric cars. If total use grew from 100 units to 110 while renewable output stayed at 30, the share would fall from 30% to about 27%. These are illustrative numbers, not Israeli data. To hold a share, renewable output has to grow faster than demand.",
+        "Solar also needs somewhere to put midday power. The Authority's report counts 557 MW of storage at the end of 2024. The 344 MW Kochav HaYarden pumped-storage plant connected in February 2025, and the Authority projects about 9,250 MW and 40,200 MWh of storage by 2030. Without storage and grid lines, more panels can mean more [[curtailment|curtailment]] at noon rather than a higher share across the day.",
+        "The government has also given implementation tasks. Resolution 465 asked ministries to examine incentives for solar on built surfaces and for [[dual-use|dual use]] of land, and asked the Authority to set rules for storage. Resolution 1855 of September 2022 told ministries to assess solar and storage in government building projects and to speed up transmission planning. A task to examine a measure is not the same as a measure in force.",
+        "What SPFI will watch: the official renewable share for 2025 and 2026 in the Authority's next sector report; whether connections recover from the 2026 slowdown; and whether the 2035 plan, still a draft, changes the 2030 path. SPFI's [[2035-plan|2035 explainer]] covers the next target."
       ],
       "he": [
-        "מה פירוש הדבר שישראל תגיע ל־30% חשמל מתחדש בשנת 2030? סעיף 1 בהחלטת ממשלה 465, שאושרה ב־25 באוקטובר 2020, קובע את החלק הזה מייצור החשמל, בעיקר מהשמש ובמידה קטנה יותר מהרוח. זהו [[generation-share|שיעור ייצור]] של משק החשמל כולו. אין משמעותו שכל בית חייב לייצר 30% מהחשמל שלו בעצמו, או ש־30% מכל האנרגיה לתחבורה, לחימום ולתעשייה יגיעו מאור השמש.",
-        "חשבון חשמל דמיוני עוזר להבין את האחוז. אם הייצור הכולל היה 100 יחידות, 30 יחידות מתחדשות היו מהוות 30%. אם הייצור הכולל היה גדל ל־110 יחידות והייצור המתחדש היה נשאר 30, השיעור היה יורד לכ־27.3%. אלה מספרים להמחשה, ולא מדידות מישראל. הם מסבירים מדוע ה[[denominator|מכנה]] חשוב: כדי לשמור על אחוז מסוים כאשר המערכת כולה גדלה, גם התרומה המתחדשת צריכה לגדול.",
-        "ההחלטה מתייחסת גם לדרך אל היעד. היא הטילה על משרדים לבחון תמריצים לייצור בשטחים בנויים ול[[dual-use|דו־שימוש]] בקרקע, וביקשה מרשות החשמל לבחון את האסדרה הדרושה, לרבות בתחום האגירה. אלה משימות מדיניות שהוגדרו לגופים האחראים. הנוסח אינו מוכיח שכל תמריץ נכנס בהמשך לתוקף, או שכל המתקנים הדרושים לשנת 2030 כבר נבנו ופועלים.",
-        "החלטת ביצוע מאוחרת יותר, 1855 מספטמבר 2022, הנחתה משרדים לבחון שילוב ייצור מתחדש ואגירה בפרויקטים ממשלתיים של בנייה ותשתיות, וקבעה עבודת מטה להאצת תכנון ההולכה. כך מתרחבת השאלה ממספר הלוחות שאפשר להתקין לדרך שבה פרויקטים עוברים בין גופי הציבור ומתחברים למערכת. גם כאן, הנחיה לבחון או לתכנן צעד אינה זהה לנכס שהקמתו הושלמה.",
-        "כדי לעקוב אחר ההתקדמות נדרשת קריאה עקבית של הנתונים. הודעה על הספק מתארת ציוד; דוח ייצור מתאר חשמל שיוצר בפועל לאורך תקופה. יעד מתאר את התוצאה המבוקשת. לפני שמשווים מספרים, כדאי לבדוק את התאריך, היחידה וגבולות המדידה. השאלה המועילה לגבי 2030 היא האם התרומה המתחדשת מתקרבת לשיעור שנקבע, באמצעות פרויקטים פועלים ומערכת שמסוגלת להשתמש בתפוקתם."
+        "יעד החשמל המתחדש של ישראל נקבע בהחלטת ממשלה 465 מ-25 באוקטובר 2020: 30% מהחשמל ממקורות מתחדשים עד 2030, בעיקר סולארי ובחלק קטן יותר רוח. טיוטת התוכנית של משרד האנרגיה ל-2035 מזכירה שאותה החלטה קבעה יעד ביניים של 20% עד 2025. היעד הוא [[generation-share|נתח]] ממערכת החשמל כולה. הוא אינו אומר שכל בית צריך לייצר 30% מהחשמל שלו, והוא אינו כולל דלק לרכב, לחימום או לתעשייה.",
+        "יעד הביניים ל-2025 לא הושג. דוח מצב משק החשמל של רשות החשמל ל-2024 ו-2025, שפורסם בספטמבר 2025, מראה שהמתחדשות כיסו כ-14.6% מהצריכה ב-2024, לעומת כ-3% ב-2018. מתקנים מתחדשים ייצרו 11.1 טרה-וואט-שעה ב-2024, כ-14% מ-80.4 טרה-וואט-שעה שיוצרו. הנתח עבר 16% במחצית הראשונה של 2025 ו-20% בחודש מאי השמשי. טיוטת התוכנית של המשרד מעמידה אותו על יותר מ-16% בסוף 2025. בכנס בנובמבר 2026 הציב מנכ\"ל המשרד יעד של 18% לסוף 2026.",
+        "ההספק גדל מהר יותר מהנתח. ההספק המתחדש המותקן הגיע לכ-6.9 ג'יגה-וואט בסוף 2024, במדידת הספק פאנלים (DC), ולכ-7.8 ג'יגה-וואט בנובמבר 2025, לפי המשרד. כ-92% ממנו סולארי. דוח הרשות מעריך שיידרשו כ-16 ג'יגה-וואט ב-2030 כדי להגיע ל-30% מהצריכה, בערך פי שניים מהצי של היום בתוך חמש שנים.",
+        "טיוטת התוכנית של המשרד קובעת שבמגמה הנוכחית המערכת צפויה להגיע ל-30% באיחור של כשנתיים. החיבורים האטו ב-2026: כלכליסט דיווח ב-11 בנובמבר על נתוני הרשות שלפיהם חוברו 612 מגה-וואט סולאריים בתשעת החודשים הראשונים, ויותר ממחצית ההספק שהתבקש לחיבור נדחה, לפי הדיווח בגלל מגבלות רשת. יעד 2026 וקצב עבודות הרשת יראו אם הפער של שנתיים נשמר.",
+        "למה הנתח זז לאט. גם [[denominator|המכנה]] גדל. הביקוש לחשמל עולה כל שנה עם האוכלוסייה, המיזוג, מרכזי הנתונים והרכב החשמלי. אם הצריכה הכוללת הייתה עולה מ-100 יחידות ל-110 והייצור המתחדש היה נשאר 30, הנתח היה יורד מ-30% לכ-27%. אלה מספרים להמחשה, לא נתוני ישראל. כדי לשמור על נתח, הייצור המתחדש צריך לגדול מהר יותר מהביקוש.",
+        "הסולארי צריך גם מקום לחשמל של הצהריים. דוח הרשות סופר 557 מגה-וואט אגירה בסוף 2024. תחנת האגירה השאובה כוכב הירדן, 344 מגה-וואט, חוברה בפברואר 2025, והרשות צופה כ-9,250 מגה-וואט ו-40,200 מגה-וואט-שעה של אגירה עד 2030. בלי אגירה וקווי רשת, יותר פאנלים יכולים להביא יותר [[curtailment|קיצוץ]] בצהריים במקום נתח גבוה יותר לאורך היום.",
+        "הממשלה גם הטילה משימות ביצוע. החלטה 465 ביקשה מהמשרדים לבחון תמריצים לסולארי על משטחים בנויים ול[[dual-use|שימוש כפול]] בקרקע, וביקשה מהרשות לקבוע כללים לאגירה. החלטה 1855 מספטמבר 2022 הורתה למשרדים לבחון סולארי ואגירה בפרויקטי בנייה ממשלתיים ולהאיץ את תכנון ההולכה. משימה לבחון צעד אינה צעד שנכנס לתוקף.",
+        "מה SPFI תעקוב אחריו: נתח המתחדשות הרשמי ל-2025 ול-2026 בדוח המשק הבא של הרשות; האם החיבורים יתאוששו מההאטה של 2026; והאם תוכנית 2035, שעדיין טיוטה, תשנה את המסלול ל-2030. [[2035-plan|כתבת ההסבר של SPFI על 2035]] עוסקת ביעד הבא."
       ]
     },
     "type": {
-      "en": "Explainer",
-      "he": "כתבת הסבר"
+      "en": "Data explainer",
+      "he": "הסבר נתונים"
     },
     "sources": [
       {
         "url": "https://www.gov.il/he/pages/dec465_2020",
-        "name": "Government Secretariat — Resolution 465"
+        "name": "Government Secretariat — Resolution 465, 25 Oct 2020 (Hebrew)"
       },
       {
         "url": "https://www.gov.il/he/pages/dec1855_2022",
-        "name": "Government Secretariat — Resolution 1855"
+        "name": "Government Secretariat — Resolution 1855, Sep 2022 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+        "name": "Electricity Authority — State of the electricity sector 2024–2025, Sep 2025 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+        "name": "Energy Ministry — national strategic plan for renewables to 2035, draft, May 2026 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low, 11 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-solar-targets-vs-connections-2026/",
+        "name": "SPFI — Targets against delivery, 11 Nov 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-2035-renewable-policy-consultations/",
+        "name": "SPFI — Israel's 2035 renewable plan"
       }
     ],
     "glossary": [
       {
         "id": "generation-share",
         "term": {
-          "en": "Generation share",
-          "he": "שיעור ייצור"
+          "en": "Renewable share",
+          "he": "נתח מתחדש"
         },
         "definition": {
-          "en": "The fraction of total electricity generation supplied by a particular source during a period.",
-          "he": "החלק מכלל ייצור החשמל שמקור מסוים מספק בתקופה נתונה."
+          "en": "The part of the electricity used or generated in a period that came from renewable plants, as a percentage.",
+          "he": "החלק מהחשמל שנצרך או יוצר בתקופה מסוימת שהגיע ממתקנים מתחדשים, באחוזים."
         }
       },
       {
@@ -5005,109 +5294,449 @@
           "he": "מכנה"
         },
         "definition": {
-          "en": "The total against which a fraction or percentage is measured.",
-          "he": "הסך הכולל שאליו משווים חלק או אחוז."
+          "en": "The total that a percentage is measured against, here all electricity consumed or generated.",
+          "he": "הסך שמולו נמדד אחוז, כאן כל החשמל שנצרך או יוצר."
+        }
+      },
+      {
+        "id": "curtailment",
+        "term": {
+          "en": "Curtailment",
+          "he": "קיצוץ"
+        },
+        "definition": {
+          "en": "Cutting a plant's output because the grid cannot take the power at that moment.",
+          "he": "הפחתת הייצור של מתקן כי הרשת אינה יכולה לקלוט את החשמל באותו רגע."
         }
       },
       {
         "id": "dual-use",
         "term": {
           "en": "Dual use",
-          "he": "דו־שימוש"
+          "he": "שימוש כפול"
         },
         "definition": {
-          "en": "Using an area for electricity generation alongside another function, such as a roof covering a building.",
-          "he": "שימוש בשטח לייצור חשמל לצד תפקיד נוסף, למשל גג המכסה מבנה."
+          "en": "Solar built on land or structures that keep another use, such as roofs, reservoirs or farmland.",
+          "he": "סולארי שנבנה על קרקע או מבנה ששומרים על שימוש נוסף, כמו גגות, מאגרים או שטח חקלאי."
+        }
+      },
+      {
+        "id": "2035-plan",
+        "term": {
+          "en": "2035 plan",
+          "he": "תוכנית 2035"
+        },
+        "definition": {
+          "en": "The Electricity Authority's January 2026 recommendation and the Energy Ministry's May 2026 draft strategy for renewables to 2035.",
+          "he": "המלצת רשות החשמל מינואר 2026 וטיוטת האסטרטגיה של משרד האנרגיה ממאי 2026 למתחדשות עד 2035."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "Renewable share of Israel's electricity consumption",
+          "he": "נתח המתחדשות בצריכת החשמל בישראל"
+        },
+        "headers": {
+          "en": [
+            "Year",
+            "Share",
+            "Status",
+            "Source"
+          ],
+          "he": [
+            "שנה",
+            "נתח",
+            "מעמד",
+            "מקור"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "2018",
+              "About 3%",
+              "Measured",
+              "Electricity Authority sector report"
+            ],
+            [
+              "2020",
+              "About 6%",
+              "Measured",
+              "Electricity Authority sector report"
+            ],
+            [
+              "2022",
+              "About 10%",
+              "Measured",
+              "Electricity Authority sector report"
+            ],
+            [
+              "2024",
+              "About 14.6%",
+              "Measured",
+              "Electricity Authority sector report"
+            ],
+            [
+              "2025",
+              "20%",
+              "Interim target, missed",
+              "Resolution 465, as cited in the ministry draft"
+            ],
+            [
+              "End of 2025",
+              "More than 16%",
+              "Estimate",
+              "Energy Ministry draft 2035 plan"
+            ],
+            [
+              "End of 2026",
+              "18%",
+              "Ministry goal",
+              "Director-general, November 2026"
+            ],
+            [
+              "2030",
+              "30%",
+              "Government target",
+              "Resolution 465"
+            ]
+          ],
+          "he": [
+            [
+              "2018",
+              "כ-3%",
+              "נמדד",
+              "דוח משק החשמל של רשות החשמל"
+            ],
+            [
+              "2020",
+              "כ-6%",
+              "נמדד",
+              "דוח משק החשמל של רשות החשמל"
+            ],
+            [
+              "2022",
+              "כ-10%",
+              "נמדד",
+              "דוח משק החשמל של רשות החשמל"
+            ],
+            [
+              "2024",
+              "כ-14.6%",
+              "נמדד",
+              "דוח משק החשמל של רשות החשמל"
+            ],
+            [
+              "2025",
+              "20%",
+              "יעד ביניים, לא הושג",
+              "החלטה 465, כפי שמצוטטת בטיוטת המשרד"
+            ],
+            [
+              "סוף 2025",
+              "יותר מ-16%",
+              "הערכה",
+              "טיוטת תוכנית 2035 של משרד האנרגיה"
+            ],
+            [
+              "סוף 2026",
+              "18%",
+              "יעד המשרד",
+              "המנכ\"ל, נובמבר 2026"
+            ],
+            [
+              "2030",
+              "30%",
+              "יעד הממשלה",
+              "החלטה 465"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Shares for 2018 to 2024 are read from a chart in the Authority's September 2025 report and rounded.",
+          "he": "הנתחים ל-2018 עד 2024 נקראו מתרשים בדוח הרשות מספטמבר 2025 ועוגלו."
+        }
+      }
+    ]
   },
   {
     "id": "israel-2035-renewable-policy-consultations",
     "topic": "industry",
     "title": {
-      "en": "Israel’s 2035 renewable electricity debate: a proposal is a stage, not a result",
-      "he": "הדיון על חשמל מתחדש ב־2035: הצעה היא שלב בדרך להחלטה"
+      "en": "Israel's 2035 renewable plan: 35% or 40%, and about 26 GW to build",
+      "he": "תוכנית המתחדשות של ישראל ל-2035: 35% או 40%, וכ-26 ג'יגה-וואט לבנות"
     },
     "excerpt": {
-      "en": "The Electricity Authority’s January recommendation and the ministry’s May strategy draft are separate steps in planning the next decade. Here is how to read their dates, percentages and status.",
-      "he": "המלצת רשות החשמל בינואר וטיוטת האסטרטגיה של המשרד במאי הן שלבים נפרדים בתכנון העשור הבא. כך אפשר להבין את התאריכים, האחוזים ומעמד המסמכים."
+      "en": "The Electricity Authority recommended 35% renewable electricity by 2035. The Energy Ministry's draft strategy plans for about 26 GW, more than three times today's fleet, with most new solar on farmland and buildings. Both consultations have closed, and no final target has been adopted.",
+      "he": "רשות החשמל המליצה על 35% חשמל מתחדש עד 2035. טיוטת האסטרטגיה של משרד האנרגיה מתכננת כ-26 ג'יגה-וואט, יותר מפי שלושה מהצי של היום, ורוב הסולארי החדש על קרקע חקלאית ומבנים. שני השימועים נסגרו, ויעד סופי טרם אומץ."
     },
     "body": {
       "en": [
-        "Planning electricity supply involves decisions whose consequences extend well beyond the day of an announcement. In January 2026, Israel’s Electricity Authority presented a recommendation for 35% renewable electricity generation in 2035. Its official announcement described publication for public responses; the accompanying [[consultation|consultation]] page was published on 19 January. The central fact is therefore a documented recommendation in a policy process, not evidence that the country has already reached that share.",
-        "The year belongs beside the percentage. Moving from a 30% benchmark to 35% represents five [[percentage-points|percentage points]], but those figures refer to different target years when comparing 2030 and 2035. That simple arithmetic does not establish the yearly construction pace, the amount of equipment needed or the electricity produced. To answer those questions, a reader would also need the demand assumptions, starting position and delivery timetable behind the proposal.",
-        "In May 2026, the Energy Ministry published a separate draft national renewable-energy strategy for 2035. Its introduction describes examining Israel’s position, international trends, barriers, development potential and alternative future mixes. The purpose was to turn those considerations into proposed actions. This is a [[strategy-draft|strategy draft]] with a broader implementation focus; it should not be collapsed into the earlier Authority recommendation as though the two publications were one final decision.",
-        "The consultation dates help reconstruct the process. The Authority’s inspected page showed a 5 March 2026 submission deadline and was marked closed. The ministry’s strategy page gave 2 July 2026 as its response deadline after an update in June. A closed comment period tells us that the stated window has ended. It does not tell us which comments were accepted, whether the draft changed or whether a final target was subsequently adopted.",
-        "The next useful document would connect those stages: a final decision, its reasons and the implementation measures that follow. Readers can look for the responsible bodies, deadlines and a way to measure delivery, then compare those commitments with later evidence. The inspected pages support an account of the 2026 consultation process. They do not, by themselves, establish that a new 2035 target has replaced the adopted 2030 target."
+        "Israel has two draft answers to the question of how much renewable electricity it should have in 2035. In January 2026 the Electricity Authority recommended 35%. In May 2026 the Energy Ministry published a draft national strategy that plans for about 26 GW of renewable capacity, enough for its 40% scenario. Both went out for public comment, and both comment periods have closed. SPFI has not found a final government decision. The adopted target is still 30% by 2030, set in Resolution 465.",
+        "The Authority's recommendation. Maariv reported on 22 January that reaching 35% would need about 22 GW of renewable capacity, against about 8 GW today. That means about 1.4 GW of new capacity a year, compared with about 0.9 GW a year recently. The Authority put the public benefit at about NIS 6 billion. It also looked at a 40% scenario, which it said would add about NIS 1.5 billion of benefit. The cost to households would show up in the tariff: up to about 10% higher by 2030 and about 8% by 2035, according to the same report. Comments were due by 5 March 2026.",
+        "The ministry's draft. Enerdata summarised the draft on 29 May: about 26 GW of renewables by 2035. The plan counts 8 GW already installed and 4 GW under construction, which leaves about 14 GW to add. The minister had not yet set a binding target, so the 26 GW figure describes the highest scenario rather than a decision. Comments were due by 2 July 2026.",
+        "Where the 14 GW would go. Most new solar would share land or structures with another use. The draft splits the new capacity into about 5 GW of [[agrivoltaics|agrivoltaics]] above crops, about 4.5 GW of ground-mounted plants, about 4 GW of [[dual-use|dual-use]] systems on roofs, reservoirs and similar surfaces, and about 0.5 GW of other sources. Ground-mounted plants would be capped. In November 2025 Israel had 4,316 MW of dual-use solar and 3,033 MW on open ground.",
+        "Land is the next constraint. The draft keeps a ground-mounted quota of 60,000 dunams to 2030. It estimates that agrivoltaics would need about 65,000 dunams, with about 21,000 dunams of state land and about 6,000 of municipal land in the mix. A dunam is 1,000 square metres, so 65,000 dunams is about 65 square kilometres.",
+        "Storage and the grid carry the cost. The draft expects more than 9 GW of storage by 2030. It prices the 35% path at about NIS 15.5 billion of grid investment, part of a NIS 40 billion grid budget. It names four barriers: the grid, which it calls the central bottleneck, land, regulation and coordination between bodies. The same draft projects that, on current trends, the 2030 target will be reached about two years late.",
+        "What a closed consultation means. The comment windows ended on 5 March and 2 July. That tells us the drafts received comments. It does not tell us which comments were accepted, whether the 35% or the 40% path will be chosen, or when. The next document to look for is a government decision with a target, a budget, a land allocation and named bodies responsible for each part.",
+        "What SPFI will watch: a final decision on the 2035 target; the land rules for agrivoltaics, which decide how much of the plan lands on farms; and connections in 2026, which are running far below the 1.4 GW a year the Authority says is needed."
       ],
       "he": [
-        "תכנון אספקת חשמל כולל החלטות שהשפעתן נמשכת הרבה מעבר ליום ההודעה. בינואר 2026 הציגה רשות החשמל בישראל המלצה ל־35% ייצור חשמל מתחדש בשנת 2035. ההודעה הרשמית תיארה פרסום לקבלת תגובות הציבור; עמוד ה[[consultation|שימוע]] הנלווה פורסם ב־19 בינואר. העובדה המרכזית היא אפוא המלצה מתועדת בתוך תהליך מדיניות, ולא עדות לכך שהמדינה כבר הגיעה לשיעור הזה.",
-        "השנה צריכה להופיע לצד האחוז. מעבר מאמת מידה של 30% ל־35% הוא שינוי של חמש [[percentage-points|נקודות אחוז]], אך בהשוואה בין 2030 ל־2035 המספרים מתייחסים לשנות יעד שונות. החשבון הפשוט הזה אינו קובע את קצב ההקמה השנתי, את כמות הציוד הנדרשת או את החשמל שיוצר. כדי לענות על השאלות האלה צריך לדעת גם מהן הנחות הביקוש, נקודת הפתיחה ולוח הביצוע שמאחורי ההצעה.",
-        "במאי 2026 פרסם משרד האנרגיה טיוטה נפרדת של אסטרטגיה לאומית לאנרגיות מתחדשות לשנת 2035. המבוא שלה מתאר בחינה של המצב בישראל, מגמות בעולם, חסמים, פוטנציאל הקמה וחלופות לתמהיל העתידי. המטרה הייתה לתרגם את השיקולים האלה לצעדים מוצעים. זוהי [[strategy-draft|טיוטת אסטרטגיה]] בעלת דגש רחב יותר על ביצוע; אין לאחד אותה עם המלצת הרשות הקודמת כאילו שני הפרסומים הם החלטה סופית אחת.",
-        "תאריכי השימועים עוזרים לשחזר את התהליך. בעמוד הרשות שנבדק הופיע 5 במרץ 2026 כמועד האחרון להגשה, והוא סומן כסגור. עמוד האסטרטגיה של המשרד ציין את 2 ביולי 2026 כמועד לתגובות לאחר עדכון ביוני. סיום תקופת התגובות מלמד שחלון ההגשה שצוין הסתיים. הוא אינו מלמד אילו הערות התקבלו, האם הטיוטה השתנתה או האם אושר בהמשך יעד סופי.",
-        "המסמך המועיל הבא יהיה כזה שמחבר בין השלבים: החלטה סופית, הנימוקים לה והצעדים שנקבעו לביצועה. הקוראים יכולים לחפש גופים אחראים, מועדים ודרך למדידת ההתקדמות, ואז להשוות את ההתחייבויות לראיות בהמשך. העמודים שנבדקו תומכים בתיאור תהליך השימועים של 2026. הם אינם מבססים כשלעצמם קביעה שיעד חדש ל־2035 החליף את היעד המאושר ל־2030."
+        "לישראל יש שתי תשובות בטיוטה לשאלה כמה חשמל מתחדש יהיה לה ב-2035. בינואר 2026 המליצה רשות החשמל על 35%. במאי 2026 פרסם משרד האנרגיה טיוטת אסטרטגיה לאומית שמתכננת כ-26 ג'יגה-וואט של הספק מתחדש, מספיק לתרחיש ה-40% שלה. שתיהן פורסמו להערות הציבור, ושתי תקופות ההערות נסגרו. SPFI לא מצאה החלטת ממשלה סופית. היעד המאושר עדיין 30% עד 2030, שנקבע בהחלטה 465.",
+        "המלצת הרשות. מעריב דיווח ב-22 בינואר שכדי להגיע ל-35% יידרשו כ-22 ג'יגה-וואט של הספק מתחדש, לעומת כ-8 ג'יגה-וואט היום. כלומר כ-1.4 ג'יגה-וואט חדשים בשנה, לעומת כ-0.9 ג'יגה-וואט בשנה לאחרונה. הרשות העריכה את התועלת למשק בכ-6 מיליארד ש\"ח. היא בחנה גם תרחיש של 40%, שלדבריה יוסיף כמיליארד וחצי ש\"ח של תועלת. העלות לצרכנים תבוא לידי ביטוי בתעריף: עלייה של עד כ-10% עד 2030 וכ-8% עד 2035, לפי אותו דיווח. ההערות היו עד 5 במרץ 2026.",
+        "טיוטת המשרד. Enerdata סיכמה את הטיוטה ב-29 במאי: כ-26 ג'יגה-וואט של מתחדשות עד 2035. התוכנית סופרת 8 ג'יגה-וואט מותקנים ו-4 ג'יגה-וואט בהקמה, כך שנותרים כ-14 ג'יגה-וואט להוסיף. השר טרם קבע יעד מחייב, ולכן נתון ה-26 ג'יגה-וואט מתאר את התרחיש הגבוה ולא החלטה. ההערות היו עד 2 ביולי 2026.",
+        "לאן ילכו 14 הג'יגה-וואט. רוב הסולארי החדש יחלוק קרקע או מבנה עם שימוש אחר. הטיוטה מחלקת את ההספק החדש לכ-5 ג'יגה-וואט של [[agrivoltaics|אגרו-וולטאי]] מעל גידולים, כ-4.5 ג'יגה-וואט של מתקנים קרקעיים, כ-4 ג'יגה-וואט של מערכות [[dual-use|בשימוש כפול]] על גגות, מאגרים ומשטחים דומים, וכחצי ג'יגה-וואט ממקורות אחרים. המתקנים הקרקעיים יוגבלו בתקרה. בנובמבר 2025 היו בישראל 4,316 מגה-וואט של סולארי בשימוש כפול ו-3,033 מגה-וואט על קרקע פתוחה.",
+        "הקרקע היא המגבלה הבאה. הטיוטה שומרת על מכסה של 60,000 דונם למתקנים קרקעיים עד 2030. היא מעריכה שאגרו-וולטאי יצטרך כ-65,000 דונם, מהם כ-21,000 דונם של קרקע מדינה וכ-6,000 של קרקע עירונית. דונם הוא 1,000 מטר רבוע, כך ש-65,000 דונם הם כ-65 קילומטר רבוע.",
+        "האגירה והרשת נושאות בעלות. הטיוטה צופה יותר מ-9 ג'יגה-וואט של אגירה עד 2030. היא מתמחרת את מסלול ה-35% בכ-15.5 מיליארד ש\"ח של השקעה ברשת, כחלק מתקציב רשת של 40 מיליארד ש\"ח. היא מונה ארבעה חסמים: הרשת, שהיא מכנה צוואר הבקבוק המרכזי, הקרקע, הרגולציה והתיאום בין הגופים. אותה טיוטה צופה שבמגמה הנוכחית היעד ל-2030 יושג באיחור של כשנתיים.",
+        "מה אומר שימוע שנסגר. חלונות ההערות הסתיימו ב-5 במרץ וב-2 ביולי. זה מלמד שהטיוטות קיבלו הערות. זה אינו מלמד אילו הערות התקבלו, האם ייבחר מסלול ה-35% או ה-40%, ומתי. המסמך הבא שכדאי לחפש הוא החלטת ממשלה עם יעד, תקציב, הקצאת קרקע וגופים אחראים לכל חלק.",
+        "מה SPFI תעקוב אחריו: החלטה סופית על יעד 2035; כללי הקרקע לאגרו-וולטאי, שיקבעו כמה מהתוכנית תנחת בחקלאות; והחיבורים ב-2026, שרצים הרבה מתחת ל-1.4 ג'יגה-וואט בשנה שהרשות אומרת שנדרשים."
       ]
     },
     "type": {
-      "en": "Explainer",
-      "he": "כתבת הסבר"
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
     },
     "sources": [
       {
-        "url": "https://www.gov.il/he/Departments/the_electricity_authority",
-        "name": "Electricity Authority — January 2035 recommendation announcement"
+        "url": "https://www.maariv.co.il/economy/israel/article-1275882",
+        "name": "Maariv — Electricity Authority recommends 35% renewables by 2035, 22 Jan 2026 (Hebrew)"
       },
       {
         "url": "https://www.gov.il/he/pages/shim_2035",
-        "name": "Electricity Authority — 2035 consultation"
+        "name": "Electricity Authority — 2035 consultation page (Hebrew)"
       },
       {
         "url": "https://www.gov.il/he/pages/re-2035-200526",
-        "name": "Ministry of Energy and Infrastructure — 2035 strategy consultation"
+        "name": "Energy Ministry — 2035 strategy consultation page (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+        "name": "Energy Ministry — national strategic plan for renewables to 2035, draft, May 2026 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://www.enerdata.net/publications/daily-energy-news/israel-releases-new-renewable-strategy-2035-targets-26-gw-renewables.html",
+        "name": "Enerdata — Israel releases new renewable strategy for 2035, 29 May 2026"
       },
       {
         "url": "https://www.gov.il/he/pages/dec465_2020",
-        "name": "Government Secretariat — Resolution 465"
+        "name": "Government Secretariat — Resolution 465, 25 Oct 2020 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-2030-renewable-electricity-target/",
+        "name": "SPFI — 30% by 2030: where Israel stands"
       }
     ],
     "glossary": [
       {
-        "id": "consultation",
+        "id": "agrivoltaics",
         "term": {
-          "en": "Public consultation",
-          "he": "שימוע ציבורי"
+          "en": "Agrivoltaics",
+          "he": "אגרו-וולטאי"
         },
         "definition": {
-          "en": "A process for seeking comments on a proposed policy before completing the decision process.",
-          "he": "תהליך לקבלת הערות על מדיניות מוצעת לפני השלמת הליך ההחלטה."
+          "en": "Solar panels raised above crops so that the same land keeps farming.",
+          "he": "פאנלים סולאריים מוגבהים מעל גידולים כך שאותה קרקע ממשיכה לשמש לחקלאות."
         }
       },
       {
-        "id": "percentage-points",
+        "id": "dual-use",
         "term": {
-          "en": "Percentage points",
-          "he": "נקודות אחוז"
+          "en": "Dual use",
+          "he": "שימוש כפול"
         },
         "definition": {
-          "en": "The arithmetic difference between two percentages;35% minus30% is five percentage points.",
-          "he": "ההפרש החשבוני בין שני אחוזים;35% פחות30% הם חמש נקודות אחוז."
-        }
-      },
-      {
-        "id": "strategy-draft",
-        "term": {
-          "en": "Strategy draft",
-          "he": "טיוטת אסטרטגיה"
-        },
-        "definition": {
-          "en": "A proposed framework for longer-term objectives and actions that remains open to revision.",
-          "he": "מסגרת מוצעת ליעדים ולפעולות לטווח ארוך, שעדיין עשויה להשתנות."
+          "en": "Solar built on surfaces that keep another use, such as roofs, reservoirs, fish ponds or parking.",
+          "he": "סולארי שנבנה על משטחים ששומרים על שימוש נוסף, כמו גגות, מאגרים, בריכות דגים או חניונים."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "Two 2035 drafts side by side",
+          "he": "שתי טיוטות 2035 זו לצד זו"
+        },
+        "headers": {
+          "en": [
+            "Item",
+            "Electricity Authority, Jan 2026",
+            "Energy Ministry draft, May 2026"
+          ],
+          "he": [
+            "נושא",
+            "רשות החשמל, ינואר 2026",
+            "טיוטת משרד האנרגיה, מאי 2026"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Share of electricity in 2035",
+              "35% recommended; 40% examined",
+              "Scenarios up to 40%; no binding target set"
+            ],
+            [
+              "Renewable capacity in 2035",
+              "About 22 GW",
+              "About 26 GW"
+            ],
+            [
+              "Starting point",
+              "About 8 GW",
+              "8 GW installed, 4 GW under construction"
+            ],
+            [
+              "New capacity needed",
+              "About 1.4 GW a year",
+              "About 14 GW in total"
+            ],
+            [
+              "Storage",
+              "Not reported",
+              "More than 9 GW by 2030"
+            ],
+            [
+              "Money",
+              "Public benefit about NIS 6 bn; tariff up to about 10% by 2030",
+              "About NIS 15.5 bn of grid investment for 35%"
+            ],
+            [
+              "Comments closed",
+              "5 March 2026",
+              "2 July 2026"
+            ],
+            [
+              "Status on 19 Dec 2026",
+              "Recommendation",
+              "Draft"
+            ]
+          ],
+          "he": [
+            [
+              "נתח החשמל ב-2035",
+              "35% מומלץ; 40% נבחן",
+              "תרחישים עד 40%; לא נקבע יעד מחייב"
+            ],
+            [
+              "הספק מתחדש ב-2035",
+              "כ-22 ג'יגה-וואט",
+              "כ-26 ג'יגה-וואט"
+            ],
+            [
+              "נקודת מוצא",
+              "כ-8 ג'יגה-וואט",
+              "8 ג'יגה-וואט מותקנים, 4 בהקמה"
+            ],
+            [
+              "הספק חדש נדרש",
+              "כ-1.4 ג'יגה-וואט בשנה",
+              "כ-14 ג'יגה-וואט בסך הכול"
+            ],
+            [
+              "אגירה",
+              "לא דווח",
+              "יותר מ-9 ג'יגה-וואט עד 2030"
+            ],
+            [
+              "כסף",
+              "תועלת למשק כ-6 מיליארד ש\"ח; תעריף עד כ-10% עד 2030",
+              "כ-15.5 מיליארד ש\"ח השקעה ברשת ל-35%"
+            ],
+            [
+              "סגירת הערות",
+              "5 במרץ 2026",
+              "2 ביולי 2026"
+            ],
+            [
+              "מעמד ב-19 בדצמבר 2026",
+              "המלצה",
+              "טיוטה"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Authority figures as reported by Maariv, 22 Jan 2026; ministry figures as summarised by Enerdata, 29 May 2026, and the draft itself.",
+          "he": "נתוני הרשות כפי שדווחו במעריב, 22 בינואר 2026; נתוני המשרד כפי שסוכמו ב-Enerdata, 29 במאי 2026, ובטיוטה עצמה."
+        }
+      },
+      {
+        "afterParagraph": 3,
+        "caption": {
+          "en": "Where the ministry's draft puts the new 14 GW",
+          "he": "איפה טיוטת המשרד מציבה את 14 הג'יגה-וואט החדשים"
+        },
+        "headers": {
+          "en": [
+            "Type",
+            "New capacity to 2035",
+            "Installed, Nov 2025"
+          ],
+          "he": [
+            "סוג",
+            "הספק חדש עד 2035",
+            "מותקן, נובמבר 2025"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Agrivoltaics above crops",
+              "About 5 GW",
+              "Not counted separately"
+            ],
+            [
+              "Ground-mounted",
+              "About 4.5 GW, capped",
+              "3,033 MW"
+            ],
+            [
+              "Dual use: roofs, reservoirs and similar",
+              "About 4 GW",
+              "4,316 MW"
+            ],
+            [
+              "Other",
+              "About 0.5 GW",
+              "—"
+            ]
+          ],
+          "he": [
+            [
+              "אגרו-וולטאי מעל גידולים",
+              "כ-5 ג'יגה-וואט",
+              "לא נספר בנפרד"
+            ],
+            [
+              "קרקעי",
+              "כ-4.5 ג'יגה-וואט, בתקרה",
+              "3,033 מגה-וואט"
+            ],
+            [
+              "שימוש כפול: גגות, מאגרים ודומיהם",
+              "כ-4 ג'יגה-וואט",
+              "4,316 מגה-וואט"
+            ],
+            [
+              "אחר",
+              "כחצי ג'יגה-וואט",
+              "—"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Rounded figures from the draft. The 8 GW installed and 4 GW under construction come on top.",
+          "he": "נתונים מעוגלים מהטיוטה. 8 הג'יגה-וואט המותקנים ו-4 הג'יגה-וואט בהקמה נוספים עליהם."
+        }
+      }
+    ]
   },
   {
     "id": "israel-agricultural-research-institutions-guide",
@@ -12936,46 +13565,100 @@
     "id": "storage-policy-tama1-amendment",
     "topic": "storage",
     "title": {
-      "en": "Storage moves into planning",
-      "he": "האגירה נכנסת לתכנון"
+      "en": "Israel's batteries: from about 1 GW today to a planned 9 GW by 2030",
+      "he": "הסוללות של ישראל: מכ-1 ג'יגה-וואט היום ל-9 ג'יגה-וואט מתוכננים עד 2030"
     },
     "excerpt": {
-      "en": "Israel has about 600 MW of batteries next to solar fields, and the Electricity Authority projects about 9,250 MW of storage by 2030. Two drafts this autumn decide where they can go and who is allowed to build them.",
-      "he": "לישראל כ-600 מגה-וואט של סוללות לצד שדות סולאריים, ורשות החשמל צופה כ-9,250 מגה-וואט אגירה עד 2030. שתי טיוטות מהסתיו קובעות איפה הן יעמדו ומי רשאי להקים אותן."
+      "en": "Israel has about 600 MW of batteries beside solar fields and two pumped-storage plants. The Electricity Authority projects about 9,250 MW and 40,200 MWh by 2030. A state tender, a transmission quota and company deals are building it, while a draft storage policy and a planning amendment, both still drafts, decide the rules.",
+      "he": "לישראל כ-600 מגה-וואט של סוללות לצד שדות סולאריים ושתי תחנות אגירה שאובה. רשות החשמל צופה כ-9,250 מגה-וואט ו-40,200 מגה-וואט-שעה עד 2030. מכרז מדינה, מכסת הולכה ועסקאות של חברות בונים את זה, ובינתיים טיוטת מדיניות אגירה ותיקון תכנוני, שתיהן עדיין טיוטות, קובעות את הכללים."
     },
     "body": {
       "en": [
-        "Solar panels produce most at midday. Israelis use most electricity in the evening. Batteries bridge that gap, and Israel now plans to build a lot of them. A draft national storage policy, published for comment in November 2026, says the country has about 600 MW of lithium-ion batteries next to solar fields, plus two [[pumped-storage|pumped-storage]] plants: Gilboa (300 MW) and Kochav HaYarden (344 MW). The Electricity Authority projects around 9,250 MW of storage, about 40,200 MWh, by 2030. At a November conference the Energy Ministry’s director-general put the target at about 10,000 MW.",
-        "Where batteries may stand. On 6 October the National Planning Council sent an amendment to the storage chapter of the national master plan ([[tama-1|TAMA 1]]) out for public objections. It would allow storage beside solar on reservoirs and fish ponds, even in protected landscape areas, subject to review, and would ease storage in industrial zones. It is not yet approved. Fire safety is a big cost driver. Lithium-ion batteries can overheat uncontrollably, and the Fire and Rescue Authority requires strict standards and large water reserves even in open farmland.",
-        "Who may build them. The ministry’s draft policy proposes replacing project-by-project quotas with national targets by voltage level and region, monitored over time. It also describes two practical routes for businesses and farms. In the [[limited-export-route|limited-export route]], a system up to 630 kVA may export no more than 15 kVA to the grid; the rest must be stored or used on site, with a 150% penalty tariff for excess export. In the self-consumption route, storage up to 8 MVA is allowed if it never exports; above 630 kVA it may be at most 20% of the existing connection. Both routes come from the Electricity Authority’s Decision 70104 of January 2025.",
-        "Those routes matter most where the grid says no. The draft admits that distribution operators often refuse or delay low-voltage storage, sometimes for years, because they lack the software to manage it. A factory roof or a packhouse could use its own panels and battery without waiting for export capacity.",
-        "The open questions are spatial. Batteries are industrial objects with fences, cooling and fire roads. Placed beside a reservoir, a sports field or a village edge, they change the place. SPFI will look for where the final rules put them, and who gets to object."
+        "Solar panels produce most at midday, and Israelis use most electricity in the evening. Storage moves the power between the two. The Energy Ministry's draft national storage policy, published for comment in November 2026, counts about 600 MW of lithium-ion batteries beside solar fields and two [[pumped-storage|pumped-storage]] plants, Gilboa at 300 MW and Kochav HaYarden at 344 MW, which connected in February 2025. The Electricity Authority projects about 9,250 MW of storage, holding about 40,200 MWh, by 2030. At a conference in November 2026 the ministry's director-general spoke of about 10,000 MW.",
+        "The plans do not use one number. The 9,250 MW projection adds up the quotas the Authority has opened and the projects grid operators expect. The transmission development plan approved in November 2023 asks for 1,800 to 2,000 MW of four-hour storage to absorb renewables, plus 400 to 500 MW for grid services. The distribution plan approved in November 2024 expects about 3,600 MW by 2030. Another 800 MW of pumped storage is planned, including a plant at Manara. The draft policy notes that Israel has no national storage target at all, and proposes setting targets by voltage level and region.",
+        "Most new storage arrives through four routes. In February 2025 the Authority awarded a tender for 1,500 MW of high-voltage batteries: 11 plants by six developers in three areas, the north, the western Negev and the Arava. Each must deliver its full power for four hours, and the prices ranged from US$49.41 to US$74.20 per kWh of capacity, as reported by pv magazine. A bilateral market on the transmission grid allows 2,000 MW of solar-plus-storage and 600 MW of storage alone; demand was so high that the first 900 MW of standalone requests went to a lottery. Decision 75104 of 18 October 2026 adds a second 2,000 MW quota. On local high-voltage lines, 2,500 MW were allocated in March 2024, and a further 500 MW for the centre of the country by August 2025.",
+        "Who is building it. The six tender winners, as named by Mercom and Enerdata, are Noy's storage company, Enlight, EDF, B-Light, Allied and Ormat. Ormat and Allied hold two 15-year agreements for 300 MW and 1,200 MWh due in 2028. Doral reports 1,592 MWh of storage connected at the end of 2025, the largest figure an Israeli developer publishes. OPC's planned Ramat Beka park would hold about 4,200 MWh. Smaller deals show new business models: Nofar will sell Cellcom Energy power from about 100 MW and 500 MWh of batteries, and Kibbutz Hatzerim plans a battery of more than 60 MWh inside its own network.",
+        "Where batteries may stand. Storage sites are governed by a chapter of the national infrastructure plan, [[tama-1|TAMA 1]], approved in 2023 and first amended in 2024. On 6 October 2026 the National Planning Council sent a second amendment out for public objections. It would allow storage beside solar on reservoirs and fish ponds, even inside protected landscape areas, subject to conditions and case-by-case review. It gives priority to sites next to built land, eases storage in industrial zones and updates the definition of a large storage facility. Bizportal reported that it still needs further approval after objections; SPFI found no approval by 19 December. The Israel Land Authority has cut its land price for storage to NIS 30,000 per MWh, according to the draft policy.",
+        "Businesses and farms have their own routes. Under the Authority's Decision 70104 of January 2025, a [[limited-export-route|limited-export]] system up to 630 kVA may send no more than 15 kVA to the grid; the rest must be stored or used on site, and excess export pays a 150% penalty tariff. In the self-consumption route, storage up to 8 MVA is allowed if it never exports; above 630 kVA it may be at most 20% of the existing connection. The draft policy admits that distribution operators often refuse or delay low-voltage storage, sometimes for years, because they lack the software to manage it.",
+        "What holds storage back. The draft policy surveyed 17 developers. They ranked regulatory complexity first (29% of weighted answers), economic uncertainty second (23%) and long connection times third (22%). Fire safety adds cost: the US NFPA 855 standard is applied automatically, it clashes with the European IEC standard, and water supply rules are strict even on open farmland. The extra tariff for low-voltage storage expires at the end of 2026 with unclear terms after it, and there is no framework yet for an aggregator to pool small home and business batteries.",
+        "What SPFI will watch: whether the storage policy and the TAMA 1 amendment are adopted, and in what form; when the 1,500 MW tender plants start operating, which Enerdata put in 2027 and the draft policy in 2028; and where the first large battery parks appear on the map. Batteries are industrial objects with fences, cooling and fire roads. Beside a reservoir or at a village edge, they change the place."
       ],
       "he": [
-        "פאנלים סולאריים מייצרים הכי הרבה בצהריים, והצריכה הגבוהה היא בערב. סוללות מגשרות על הפער, וישראל מתכננת לבנות הרבה מהן. טיוטת מדיניות האגירה שפורסמה להערות בנובמבר 2026 מציינת כ-600 מגה-וואט של סוללות ליתיום-יון לצד שדות סולאריים, ושתי תחנות [[pumped-storage|אגירה שאובה]]: גלבוע (300 מגה-וואט) וכוכב הירדן (344 מגה-וואט). רשות החשמל צופה כ-9,250 מגה-וואט אגירה, כ-40,200 מגה-וואט-שעה, עד 2030. בכנס בנובמבר הציב מנכ\"ל משרד האנרגיה יעד של כ-10,000 מגה-וואט.",
-        "איפה יעמדו הסוללות. ב-6 באוקטובר העבירה המועצה הארצית לתכנון ולבנייה להערות והשגות שינוי בפרק מתקני האגירה ב[[tama-1|תמ\"א 1]]. השינוי יאפשר אגירה לצד מתקנים סולאריים במאגרים ובבריכות דגים, גם במכלולי נוף, בכפוף לבחינה, ויקל על אגירה באזורי תעשייה. הוא עדיין לא אושר. בטיחות אש היא מרכיב עלות מרכזי: סוללות ליתיום-יון עלולות להתחמם ללא שליטה, ורשות הכבאות מחייבת תקנים מחמירים ומאגרי מים גדולים גם בשטח חקלאי פתוח.",
-        "מי רשאי לבנות אותן. טיוטת המשרד מציעה להחליף מכסות פרויקטליות ביעדים לאומיים לפי מפלס מתח ואזור, עם מעקב שוטף. היא מתארת גם שני מסלולים מעשיים לעסקים ולמשקים. ב[[limited-export-route|מסלול הזרמה מוגבלת]], מתקן עד 630 קילו-וולט-אמפר רשאי להזרים לרשת עד 15 קילו-וולט-אמפר; השאר נאגר או נצרך במקום, והזרמה עודפת חייבת בתעריף קנס של 150%. במסלול צריכה עצמית, מותרת אגירה עד 8 מגה-וולט-אמפר בלי הזרמה כלל; מעל 630 קילו-וולט-אמפר היא מוגבלת ל-20% מגודל החיבור הקיים. שני המסלולים נקבעו בהחלטה 70104 של רשות החשמל מינואר 2025.",
-        "המסלולים האלה חשובים במיוחד במקומות שבהם הרשת אומרת לא. הטיוטה מודה שמפעלי החלוקה מסרבים או מעכבים לעיתים קרובות אגירה במתח נמוך, לפעמים שנים, כי אין להם מערכות שליטה מתאימות. גג מפעל או בית אריזה יוכלו להשתמש בפאנלים ובסוללה שלהם בלי לחכות לקיבולת הזרמה.",
-        "השאלות הפתוחות הן מרחביות. סוללות הן מתקנים תעשייתיים עם גדרות, קירור ודרכי כיבוי אש. לצד מאגר, מגרש ספורט או שולי כפר, הן משנות את המקום. SPFI יבדוק איפה הכללים הסופיים מציבים אותן, ומי יוכל להתנגד."
+        "פאנלים סולאריים מייצרים הכי הרבה בצהריים, והישראלים צורכים הכי הרבה חשמל בערב. האגירה מעבירה את החשמל בין השניים. טיוטת מדיניות האגירה הלאומית של משרד האנרגיה, שפורסמה להערות בנובמבר 2026, סופרת כ-600 מגה-וואט של סוללות ליתיום-יון לצד שדות סולאריים ושתי תחנות [[pumped-storage|אגירה שאובה]], גלבוע 300 מגה-וואט וכוכב הירדן 344 מגה-וואט, שחוברה בפברואר 2025. רשות החשמל צופה כ-9,250 מגה-וואט של אגירה, בקיבולת של כ-40,200 מגה-וואט-שעה, עד 2030. בכנס בנובמבר 2026 דיבר מנכ\"ל המשרד על כ-10,000 מגה-וואט.",
+        "התוכניות אינן משתמשות במספר אחד. תחזית ה-9,250 מגה-וואט מחברת את המכסות שהרשות פתחה ואת הפרויקטים שמנהלי הרשת צופים. תוכנית פיתוח ההולכה שאושרה בנובמבר 2023 מבקשת 1,800 עד 2,000 מגה-וואט של אגירה לארבע שעות לקליטת מתחדשות, ועוד 400 עד 500 מגה-וואט לשירותי רשת. תוכנית החלוקה שאושרה בנובמבר 2024 צופה כ-3,600 מגה-וואט עד 2030. עוד 800 מגה-וואט של אגירה שאובה מתוכננים, כולל תחנה במנרה. הטיוטה מציינת שלישראל אין יעד אגירה לאומי כלל, ומציעה לקבוע יעדים לפי מתח ואזור.",
+        "רוב האגירה החדשה מגיעה בארבעה מסלולים. בפברואר 2025 הכריזה הרשות על זוכים במכרז ל-1,500 מגה-וואט של סוללות במתח עליון: 11 מתקנים של שישה יזמים בשלושה אזורים, הצפון, הנגב המערבי והערבה. כל מתקן חייב לספק את מלוא ההספק שלו לארבע שעות, והמחירים נעו בין 49.41 ל-74.20 דולר לקוט\"ש של קיבולת, לפי pv magazine. שוק דו-צדדי ברשת ההולכה מאפשר 2,000 מגה-וואט של סולארי עם אגירה ו-600 מגה-וואט של אגירה בלבד; הביקוש היה כה גבוה עד ש-900 המגה-וואט הראשונים של בקשות לאגירה עצמאית הוכרעו בהגרלה. החלטה 75104 מ-18 באוקטובר 2026 מוסיפה מכסה שנייה של 2,000 מגה-וואט. בקווי מתח גבוה מקומיים הוקצו 2,500 מגה-וואט במרץ 2024, ועוד 500 מגה-וואט למרכז הארץ עד אוגוסט 2025.",
+        "מי בונה. שש הזוכות במכרז, כפי ש-Mercom ו-Enerdata מציינות, הן נוי אגירה, אנלייט, EDF, בי-לייט, אלייד ואורמת. לאורמת ואלייד שני הסכמים ל-15 שנה ל-300 מגה-וואט ו-1,200 מגה-וואט-שעה, שצפויים לפעול ב-2028. דוראל מדווחת על 1,592 מגה-וואט-שעה של אגירה מחוברת בסוף 2025, הנתון הגדול ביותר שיזם ישראלי מפרסם. פארק רמת בקע המתוכנן של או.פי.סי יכיל כ-4,200 מגה-וואט-שעה. עסקאות קטנות יותר מראות מודלים עסקיים חדשים: נופר תמכור לסלקום אנרג'י חשמל מכ-100 מגה-וואט ו-500 מגה-וואט-שעה של סוללות, וקיבוץ חצרים מתכנן סוללה של יותר מ-60 מגה-וואט-שעה בתוך רשת החשמל שלו.",
+        "איפה מותר להציב סוללות. אתרי אגירה מוסדרים בפרק של תוכנית המתאר הארצית לתשתיות, [[tama-1|תמ\"א 1]], שאושר ב-2023 ותוקן לראשונה ב-2024. ב-6 באוקטובר 2026 שלחה המועצה הארצית לתכנון ולבנייה תיקון שני להתנגדויות הציבור. הוא יאפשר אגירה לצד סולארי על מאגרים ובריכות דגים, גם בתוך מכלולי נוף, בכפוף לתנאים ולבדיקה פרטנית. הוא נותן עדיפות לאתרים סמוכים לשטח בנוי, מקל על אגירה באזורי תעשייה ומעדכן את ההגדרה של מתקן אגירה גדול. ביזפורטל דיווח שאחרי ההתנגדויות הוא עוד יידרש להמשך הליכי אישור; SPFI לא מצאה אישור עד 19 בדצמבר. רשות מקרקעי ישראל הורידה את מחיר הקרקע לאגירה ל-30,000 ש\"ח למגה-וואט-שעה, לפי טיוטת המדיניות.",
+        "לעסקים ולחקלאים יש מסלולים משלהם. לפי החלטה 70104 של הרשות מינואר 2025, מערכת ב[[limited-export-route|מסלול הזרמה מוגבלת]] עד 630 קילו-וולט-אמפר רשאית להזרים לרשת לא יותר מ-15 קילו-וולט-אמפר; השאר חייב להיאגר או להיצרך במקום, והזרמה עודפת משלמת תעריף קנס של 150%. במסלול הצריכה העצמית מותרת אגירה עד 8 מגה-וולט-אמפר אם היא לעולם אינה מזרימה; מעל 630 קילו-וולט-אמפר היא יכולה להיות לכל היותר 20% מהחיבור הקיים. הטיוטה מודה שמנהלי רשת החלוקה מסרבים לעיתים קרובות לאגירה במתח נמוך או מעכבים אותה, לפעמים שנים, כי אין להם תוכנה לנהל אותה.",
+        "מה מעכב את האגירה. טיוטת המדיניות סקרה 17 יזמים. הם דירגו את המורכבות הרגולטורית ראשונה (29% מהתשובות המשוקללות), את אי-הוודאות הכלכלית שנייה (23%) ואת זמני החיבור הארוכים שלישיים (22%). בטיחות אש מוסיפה עלות: התקן האמריקאי NFPA 855 מוחל אוטומטית, הוא מתנגש עם התקן האירופי IEC, ודרישות אספקת המים מחמירות גם בשטח חקלאי פתוח. התעריף הנוסף לאגירה במתח נמוך פוקע בסוף 2026 ללא תנאים ברורים אחריו, ועדיין אין מסגרת למצרף שיאגד סוללות קטנות של בתים ועסקים.",
+        "מה SPFI תעקוב אחריו: האם מדיניות האגירה ותיקון תמ\"א 1 יאומצו, ובאיזו צורה; מתי יתחילו לפעול מתקני מכרז ה-1,500 מגה-וואט, ש-Enerdata תיארכה ל-2027 והטיוטה ל-2028; ואיפה יופיעו על המפה פארקי הסוללות הגדולים הראשונים. סוללות הן מתקנים תעשייתיים עם גדרות, קירור ודרכי כיבוי. לצד מאגר או בשולי יישוב, הן משנות את המקום."
       ]
     },
     "type": {
       "en": "Policy explainer",
       "he": "הסבר מדיניות"
     },
-    "date": "2026-11-12",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
-        "name": "Ministry of Energy and Infrastructure — Energy storage policy in Israel, version for public comment (Nov 2026, PDF)"
+        "name": "Ministry of Energy and Infrastructure — energy storage policy in Israel, draft for public comment, Nov 2026 (PDF, Hebrew)"
       },
       {
-        "url": "https://www.bizportal.co.il/energy/news/article/20044130",
-        "name": "Anat Gilad, Bizportal — the state eases storage siting: what will change (6 Oct 2026)"
+        "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+        "name": "Electricity Authority — State of the electricity sector 2024–2025, Sep 2025 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+        "name": "Enerdata — Israel awards 1.5 GW of energy storage across 11 projects, 24 Feb 2025"
+      },
+      {
+        "url": "https://www.mercomindia.com/israel-winners-energy-storage-auction",
+        "name": "Mercom — Israel names winners of 1,500 MW energy storage auction, 25 Feb 2025"
+      },
+      {
+        "url": "https://www.pv-magazine.com/2025/02/20/israel-awards-1-5-gw-energy-storage-in-tender-pricing-from-49-41-to-74-20-per-kwh/",
+        "name": "pv magazine — Israel awards 1.5 GW energy storage in tender, 20 Feb 2025"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
+        "name": "Electricity Authority — Decision 75104, second transmission quota, 18 Oct 2026 (PDF, Hebrew)"
       },
       {
         "url": "https://www.gov.il/BlobFolder/policy/70104/he/Files_Hachlatot_70104.pdf",
-        "name": "Electricity Authority — Decision 70104, expanded fast track for PV and storage (13 Jan 2025, PDF)"
+        "name": "Electricity Authority — Decision 70104, expanded fast track for PV and storage, 13 Jan 2025 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20044130",
+        "name": "Anat Gilad, Bizportal — the state eases storage siting: what will change, 6 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.energy-storage.news/ormat-technologies-awarded-tolling-agreements-for-two-israeli-bess-totalling-300mw-1200mwh",
+        "name": "Energy-Storage.News — Ormat awarded tolling agreements for 300 MW / 1,200 MWh in Israel, 20 Feb 2025"
+      },
+      {
+        "url": "https://doral-energy.com/wp-content/uploads/2026/05/DORAL-Earnings-Presentation-2025_eng_20.4.26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+        "name": "Doral — full year 2025 earnings presentation, 20 Apr 2026"
+      },
+      {
+        "url": "https://www.prnewswire.com/il/news-releases/opc-energy-reports-strong-third-quarter-2026-financial-results-with-a-54-rise-in-consolidated-ebitda-to-237-million-and-adjusted-net-income-surging-121-to-126-million-302934795.html",
+        "name": "OPC Energy — third quarter 2026 results, 10 Nov 2026"
+      },
+      {
+        "url": "https://solarquarter.com/2026/07/06/nofar-energy-signs-15-year-electricity-storage-deal-with-cellcom-energy-in-israel/",
+        "name": "SolarQuarter — Nofar Energy signs 15-year storage deal with Cellcom Energy, 6 Jul 2026"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+        "name": "Globes — Hatzerim, Arava Power and nGrid battery deal, 9 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-solar-company-roles/",
+        "name": "SPFI — Who does what in Israeli solar: the companies behind each job (sources for every company row)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-solar-targets-vs-connections-2026/",
+        "name": "SPFI — Targets against delivery, 11 Nov 2026"
       }
     ],
     "glossary": [
@@ -12986,19 +13669,8 @@
           "he": "אגירה שאובה"
         },
         "definition": {
-          "en": "storing energy by pumping water uphill and releasing it through turbines.",
-          "he": "אגירת אנרגיה בשאיבת מים למעלה ושחרורם דרך טורבינות."
-        }
-      },
-      {
-        "id": "limited-export-route",
-        "term": {
-          "en": "Limited-export route",
-          "he": "מסלול הזרמה מוגבלת"
-        },
-        "definition": {
-          "en": "a connection route, set by the Electricity Authority, that caps what a site may send to the grid.",
-          "he": "מסלול חיבור שקבעה רשות החשמל, שמגביל את הכמות שאתר רשאי להזרים לרשת."
+          "en": "Water is pumped uphill when power is cheap and released through turbines when it is needed.",
+          "he": "מים נשאבים למעלה כשהחשמל זול ומשוחררים דרך טורבינות כשיש בו צורך."
         }
       },
       {
@@ -13008,8 +13680,19 @@
           "he": "תמ\"א 1"
         },
         "definition": {
-          "en": "Israel’s consolidated national master plan for infrastructure.",
-          "he": "תוכנית המתאר הארצית המאוחדת לתשתיות בישראל."
+          "en": "Israel's national master plan for infrastructure; its storage chapter sets where storage facilities may be built.",
+          "he": "תוכנית המתאר הארצית לתשתיות; פרק האגירה בה קובע היכן מותר להקים מתקני אגירה."
+        }
+      },
+      {
+        "id": "limited-export-route",
+        "term": {
+          "en": "Limited-export route",
+          "he": "מסלול הזרמה מוגבלת"
+        },
+        "definition": {
+          "en": "A connection route where a business system sends almost no power to the grid and stores or uses the rest on site.",
+          "he": "מסלול חיבור שבו מערכת עסקית כמעט אינה מזרימה חשמל לרשת ואוגרת או צורכת את השאר במקום."
         }
       }
     ],
@@ -13044,6 +13727,270 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": {
+          "en": "How storage gets built in Israel: the main routes",
+          "he": "איך נבנית אגירה בישראל: המסלולים העיקריים"
+        },
+        "headers": {
+          "en": [
+            "Route",
+            "Size",
+            "Terms",
+            "Status"
+          ],
+          "he": [
+            "מסלול",
+            "היקף",
+            "תנאים",
+            "מעמד"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "State tender, high voltage",
+              "1,500 MW, 11 plants",
+              "Four hours at full power; pay as bid, US$49.41 to US$74.20 per kWh",
+              "Awarded Feb 2025; operation 2027 to 2028"
+            ],
+            [
+              "Bilateral market, transmission grid",
+              "2,000 MW with solar; 600 MW standalone",
+              "Lottery for the first 900 MW of standalone requests",
+              "Open"
+            ],
+            [
+              "Decision 75104, second quota",
+              "2,000 MW",
+              "Until filled or 30 June 2028; no pay during constraint periods",
+              "In force from 18 Oct 2026"
+            ],
+            [
+              "Local high-voltage lines",
+              "2,500 MW; plus 500 MW for the centre",
+              "Allocated by feeder",
+              "Allocated Mar 2024 and by Aug 2025"
+            ],
+            [
+              "Businesses and farms, Decision 70104",
+              "Up to 8 MVA self-consumption",
+              "Limited export up to 15 kVA, or no export",
+              "In force since Jan 2025"
+            ],
+            [
+              "Pumped storage",
+              "644 MW today; about 800 MW more planned",
+              "Gilboa, Kochav HaYarden; Manara planned",
+              "Operating and planned"
+            ]
+          ],
+          "he": [
+            [
+              "מכרז מדינה, מתח עליון",
+              "1,500 מגה-וואט, 11 מתקנים",
+              "ארבע שעות במלוא ההספק; תשלום לפי הצעה, 49.41 עד 74.20 דולר לקוט\"ש",
+              "הוכרז בפברואר 2025; הפעלה 2027 עד 2028"
+            ],
+            [
+              "שוק דו-צדדי, רשת ההולכה",
+              "2,000 מגה-וואט עם סולארי; 600 מגה-וואט עצמאי",
+              "הגרלה ל-900 המגה-וואט הראשונים של בקשות עצמאיות",
+              "פתוח"
+            ],
+            [
+              "החלטה 75104, מכסה שנייה",
+              "2,000 מגה-וואט",
+              "עד שתתמלא או 30 ביוני 2028; אין תשלום בתקופות מגבלה",
+              "בתוקף מ-18 באוקטובר 2026"
+            ],
+            [
+              "קווי מתח גבוה מקומיים",
+              "2,500 מגה-וואט; ועוד 500 למרכז",
+              "הקצאה לפי קו",
+              "הוקצו במרץ 2024 ועד אוגוסט 2025"
+            ],
+            [
+              "עסקים וחקלאים, החלטה 70104",
+              "עד 8 מגה-וולט-אמפר בצריכה עצמית",
+              "הזרמה מוגבלת עד 15 קילו-וולט-אמפר, או בלי הזרמה",
+              "בתוקף מינואר 2025"
+            ],
+            [
+              "אגירה שאובה",
+              "644 מגה-וואט היום; כ-800 נוספים מתוכננים",
+              "גלבוע, כוכב הירדן; מנרה מתוכננת",
+              "פועל ומתוכנן"
+            ]
+          ]
+        },
+        "note": {
+          "en": "From the ministry's draft storage policy (Nov 2026), Decisions 70104 and 75104, Enerdata and pv magazine.",
+          "he": "מתוך טיוטת מדיניות האגירה של המשרד (נובמבר 2026), החלטות 70104 ו-75104, Enerdata ו-pv magazine."
+        }
+      },
+      {
+        "afterParagraph": 3,
+        "caption": {
+          "en": "Storage projects that companies report in Israel",
+          "he": "פרויקטי אגירה שחברות מדווחות עליהם בישראל"
+        },
+        "headers": {
+          "en": [
+            "Company",
+            "Project",
+            "Storage",
+            "Stage",
+            "As of"
+          ],
+          "he": [
+            "חברה",
+            "פרויקט",
+            "אגירה",
+            "שלב",
+            "נכון ל-"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Doral",
+              "Fleet",
+              "1,592 MWh connected; 1,130 MWh ready to connect",
+              "Operating",
+              "31 Dec 2025"
+            ],
+            [
+              "Ormat with Allied Infrastructure",
+              "Two sites, not named",
+              "300 MW / 1,200 MWh",
+              "15-year agreements; operation expected 2028",
+              "20 Feb 2025"
+            ],
+            [
+              "Enlight",
+              "Ohad, high voltage",
+              "193 FMW",
+              "Under construction",
+              "3 Nov 2026"
+            ],
+            [
+              "Energix",
+              "Yasif",
+              "400 MWh",
+              "Under construction or about to start",
+              "12 Aug 2026"
+            ],
+            [
+              "OPC Energy",
+              "Ramat Beka",
+              "About 4,200 MWh with 600 MW of panels",
+              "Advanced development",
+              "10 Nov 2026"
+            ],
+            [
+              "Rapac Energy with Shamir Energy",
+              "South of Beersheba",
+              "974 MWh with 174 MW",
+              "Financing closed",
+              "3 Feb 2026"
+            ],
+            [
+              "Shikun & Binui Energy with Noy Fund",
+              "Ashalim",
+              "About 460 MWh with 150 MW",
+              "Construction from early 2026",
+              "9 Jan 2026"
+            ],
+            [
+              "Nofar with Cellcom Energy",
+              "Not named",
+              "About 100 MW / 500 MWh",
+              "15-year supply deal",
+              "6 Jul 2026"
+            ],
+            [
+              "Arava Power with Kibbutz Hatzerim",
+              "Hatzerim",
+              "More than 60 MWh",
+              "Agreements signed",
+              "9 Dec 2026"
+            ]
+          ],
+          "he": [
+            [
+              "דוראל",
+              "כלל המתקנים",
+              "1,592 מגה-וואט-שעה מחוברים; 1,130 מוכנים לחיבור",
+              "פועל",
+              "31 בדצמבר 2025"
+            ],
+            [
+              "אורמת עם אלייד תשתיות",
+              "שני אתרים, ללא שם",
+              "300 מגה-וואט / 1,200 מגה-וואט-שעה",
+              "הסכמים ל-15 שנה; הפעלה צפויה ב-2028",
+              "20 בפברואר 2025"
+            ],
+            [
+              "אנלייט",
+              "אוהד, מתח עליון",
+              "193 FMW",
+              "בהקמה",
+              "3 בנובמבר 2026"
+            ],
+            [
+              "אנרג'יקס",
+              "יאסיף",
+              "400 מגה-וואט-שעה",
+              "בהקמה או לקראתה",
+              "12 באוגוסט 2026"
+            ],
+            [
+              "או.פי.סי אנרג'יה",
+              "רמת בקע",
+              "כ-4,200 מגה-וואט-שעה עם 600 מגה-וואט פאנלים",
+              "פיתוח מתקדם",
+              "10 בנובמבר 2026"
+            ],
+            [
+              "רפק אנרגיה עם שמיר אנרגיה",
+              "דרומית לבאר שבע",
+              "974 מגה-וואט-שעה עם 174 מגה-וואט",
+              "מימון נסגר",
+              "3 בפברואר 2026"
+            ],
+            [
+              "שיכון ובינוי אנרגיה עם קרן נוי",
+              "אשלים",
+              "כ-460 מגה-וואט-שעה עם 150 מגה-וואט",
+              "הקמה מתחילת 2026",
+              "9 בינואר 2026"
+            ],
+            [
+              "נופר עם סלקום אנרג'י",
+              "ללא שם",
+              "כ-100 מגה-וואט / 500 מגה-וואט-שעה",
+              "עסקת אספקה ל-15 שנה",
+              "6 ביולי 2026"
+            ],
+            [
+              "ערבה פאוור עם קיבוץ חצרים",
+              "חצרים",
+              "יותר מ-60 מגה-וואט-שעה",
+              "הסכמים נחתמו",
+              "9 בדצמבר 2026"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Company figures in the units each company uses; FMW is Enlight's unit and is not grid capacity. Sources are listed in SPFI's guide to the companies in Israeli solar.",
+          "he": "נתוני החברות ביחידות שכל חברה משתמשת בהן; FMW היא יחידה של אנלייט ואינה הספק לרשת. המקורות מפורטים במדריך של SPFI לחברות בסולארי הישראלי."
         }
       }
     ]
