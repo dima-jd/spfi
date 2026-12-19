@@ -3283,14 +3283,16 @@
         "Open the official calculator linked below. Choose the building type: detached, shared or other. Enter the address or cadastral block and parcel, then choose the matching search result. The separate government solar map credits the Ministry with defining the information and the Survey of Israel with processing it. A location-based estimate connects the question to a particular roof; it is still useful to check that the selected building is the one you mean.",
         "The calculator asks whether you already have an installer’s quote. Choosing yes reveals fields for installed system power and total system cost including VAT. Enter the corresponding figures from the proposal, keeping the units consistent. This lets you ask a more precise question than “Is solar profitable?”: what does this particular proposal assume about the equipment and its cost? The distinction between a model input and a confirmed project specification matters.",
         "Two units help make the numbers readable. A [[kilowatt|kilowatt]] measures power, while a [[kilowatt-hour|kilowatt-hour]] measures energy over time. In a simplified example, a device supplying one kilowatt steadily for three hours delivers three kilowatt-hours. This is an illustration of the units, not a forecast for your roof. A solar system’s rated power cannot be multiplied by every hour of the year as though its output stayed constant.",
-        "Finally, treat any estimate as an invitation to compare assumptions. Imagine two proposals with the same installation price: they can still differ in what maintenance, monitoring or later replacement is included. Keep those questions beside the calculator result and ask the installer to explain any difference between their proposal and the model. The useful outcome is a clearer discussion of the roof and the offer, rather than a number detached from the conditions that produced it."
+        "Finally, treat any estimate as an invitation to compare assumptions. Imagine two proposals with the same installation price: they can still differ in what maintenance, monitoring or later replacement is included. Keep those questions beside the calculator result and ask the installer to explain any difference between their proposal and the model. The useful outcome is a clearer discussion of the roof and the offer, rather than a number detached from the conditions that produced it.",
+        "Update, 20 December 2026: the calculator does not know which tariff a roof will get. Connection requests filed by 31 December 2026 keep today's rate of 48 agorot per kWh for the first 15 kW, paid for 26 years; the Electricity Authority's draft for 2027 pays less and only until the end of 2047. Ask the installer which rate the quote assumes. SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" has the details."
       ],
       "he": [
         "גג יכול להיראות גדול מהרחוב, ובכל זאת להשאיר את בעליו עם שאלה קטנה: מאיפה מתחילים? משרד האנרגיה והתשתיות מציע מחשבון רשמי למערכות סולאריות על גגות. ערכו הוא כנקודת מוצא לבדיקה. [[estimate|אומדן]] יכול לעזור לארגן שיחה, אך את המספר שעל המסך צריך לקרוא לצד הנתונים שהוזנו וההנחות שמאחוריו. כך אפשר להתקדם משאלה כללית לשיחה ממוקדת על הגג המסוים.",
         "פותחים את המחשבון הרשמי שבקישור למטה. בוחרים את סוג המבנה: צמוד קרקע, משותף או אחר. מקלידים כתובת או גוש וחלקה, ובוחרים את התוצאה המתאימה ברשימה. במפת השמש הממשלתית הנפרדת מצוין שמשרד האנרגיה הגדיר את המידע ושהמרכז למיפוי ישראל עיבד אותו. אומדן המבוסס על מיקום מחבר את השאלה לגג מסוים; עדיין כדאי לוודא שהמבנה שנבחר הוא המבנה שאליו התכוונתם.",
         "המחשבון שואל אם כבר התקבלה הצעת מחיר ממתקין. בחירה בכן פותחת שדות להספק המותקן ולעלות הכוללת של המערכת, כולל מע״מ. מזינים את הנתונים המתאימים מההצעה, תוך הקפדה על יחידות תואמות. כך אפשר לשאול שאלה מדויקת יותר מהאם סולארי משתלם: מה ההצעה המסוימת הזאת מניחה לגבי הציוד ועלותו? חשוב להבחין בין נתון שמזינים למודל לבין מפרט של פרויקט שכבר נבדק ואושר.",
         "שתי יחידות עוזרות להבין את המספרים. [[kilowatt|קילוואט]] מודד הספק, ואילו [[kilowatt-hour|קילוואט־שעה]] מודד אנרגיה לאורך זמן. בדוגמה פשוטה, מתקן שמספק קילוואט אחד ברציפות במשך שלוש שעות מספק שלושה קילוואט־שעה. זו המחשה של היחידות, ולא תחזית לגג שלכם. אי אפשר להכפיל את ההספק הנקוב של מערכת סולארית בכל שעות השנה כאילו התפוקה שלה נשארת קבועה.",
-        "לבסוף, מתייחסים לכל אומדן כהזמנה להשוות הנחות. דמיינו שתי הצעות עם אותו מחיר התקנה: הן עדיין עשויות להבדיל זו מזו בשאלה אילו שירותי תחזוקה, ניטור או החלפת רכיבים בהמשך כלולים במחיר. שומרים את השאלות לצד תוצאת המחשבון ומבקשים מהמתקין להסביר פערים בין ההצעה למודל. התוצאה המועילה היא שיחה ברורה יותר על הגג ועל ההצעה, ולא מספר שמנותק מהתנאים שהולידו אותו."
+        "לבסוף, מתייחסים לכל אומדן כהזמנה להשוות הנחות. דמיינו שתי הצעות עם אותו מחיר התקנה: הן עדיין עשויות להבדיל זו מזו בשאלה אילו שירותי תחזוקה, ניטור או החלפת רכיבים בהמשך כלולים במחיר. שומרים את השאלות לצד תוצאת המחשבון ומבקשים מהמתקין להסביר פערים בין ההצעה למודל. התוצאה המועילה היא שיחה ברורה יותר על הגג ועל ההצעה, ולא מספר שמנותק מהתנאים שהולידו אותו.",
+        "עדכון, 20 בדצמבר 2026: המחשבון לא יודע איזה תעריף הגג יקבל. בקשות חיבור שיוגשו עד 31 בדצמבר 2026 שומרות על התעריף הנוכחי, 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, ל-26 שנה; הטיוטה של רשות החשמל ל-2027 משלמת פחות ורק עד סוף 2047. כדאי לשאול את המתקין לאיזה תעריף ההצעה מניחה. הפרטים במדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\"."
       ]
     },
     "type": {
@@ -3309,6 +3311,18 @@
       {
         "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
         "name": "EIA — understanding kW and kWh"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
@@ -4848,14 +4862,16 @@
         "The launch identified several tools: proposed tariff arrangements, tax-related changes, simpler connection procedures and public information. These were presented as parts of the programme, with different stages of decision-making. A [[tariff|tariff]] concerns payment for electricity; a connection procedure concerns permission and technical steps. Putting both under the word support can obscure the practical difference. One affects the financial calculation, while the other affects whether a project can proceed.",
         "The programme continued beyond its launch announcement. On 16 February 2026, the ministry published a report page again identifying the 100,000 additional-roof objective for 2030. In July 2026, a separate campaign directed residents towards information and calculation tools. This sequence shows a programme being communicated and developed over time. It does not, on its own, provide a verified count of completed installations or establish which announced tools apply to a particular building.",
         "A roof count also leaves an important question unanswered: how much electricity can those roofs produce? [[installed-capacity|Installed capacity]] and [[electricity-output|electricity output]] answer different questions. Imagine two groups containing the same number of roofs, but with different system sizes. The counts match, yet the generating equipment need not match. Actual output adds another measurement. This is an illustrative comparison, not a forecast of the programme’s results.",
-        "For a household or building committee, the programme is best read as a framework around a specific decision. What does the proposed system include, who will own it, what remains to be approved, and which costs and responsibilities continue after installation? For national progress, the matching questions are how many additional systems connect, what capacity they add and what they generate. Those records would turn the headline number into a picture of working residential solar."
+        "For a household or building committee, the programme is best read as a framework around a specific decision. What does the proposed system include, who will own it, what remains to be approved, and which costs and responsibilities continue after installation? For national progress, the matching questions are how many additional systems connect, what capacity they add and what they generate. Those records would turn the headline number into a picture of working residential solar.",
+        "Update, 20 December 2026: more than 40,000 homes now generate solar power, and almost 5,000 household systems connected in the first half of 2026, 37% more than a year earlier, according to Energy Ministry figures reported by Bizportal. Since 11 December 2025, every new house needs at least 5 kW of solar to get a building permit. Roofs that file a connection request by 31 December 2026 keep the current tariff. SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" sets out the rates and the draft for 2027."
       ],
       "he": [
         "תוכנית חשמל לאומית יכולה להתחיל בהחלטה מקומית מאוד: האם גג של בית מגורים ישמש גם לייצור חשמל. ב־18 בפברואר 2025 השיק משרד האנרגיה בישראל את תוכנית 100 אלף הגגות הסולאריים, לבתים פרטיים ולבניינים משותפים. המטרה הייתה להוסיף 100 אלף גגות סולאריים למגורים עד 2030. זהו יעד להתקנות נוספות, ולא הודעה שכל המערכות האלה כבר קיימות או מחוברות לרשת.",
         "בהשקה הוצגו כמה כלים: מסלולי תעריף מוצעים, שינויים הקשורים למיסוי, פישוט הליכי חיבור והנגשת מידע. הם הוצגו כחלקי תוכנית שנמצאים בשלבים שונים של קבלת החלטות. [[tariff|תעריף]] עוסק בתשלום עבור חשמל; הליך חיבור עוסק באישורים ובצעדים טכניים. כשמכנים את שניהם תמיכה, קל להחמיץ את ההבדל המעשי. האחד משנה את החישוב הכספי, והאחר משפיע על האפשרות לקדם את הפרויקט.",
         "התוכנית נמשכה גם לאחר הודעת ההשקה. ב־16 בפברואר 2026 פרסם המשרד עמוד דוח שהציג שוב את היעד של 100 אלף גגות נוספים עד 2030. ביולי 2026 הפנה קמפיין נפרד תושבים לכלי מידע וחישוב. הרצף הזה מתאר תוכנית שמתפתחת ומוסברת לציבור לאורך זמן. הוא אינו מספק כשלעצמו ספירה מאומתת של מתקנים שהושלמו, ואינו קובע אילו מהכלים שהוכרזו חלים על בניין מסוים.",
         "ספירת גגות משאירה גם שאלה חשובה ללא תשובה: כמה חשמל הם יכולים לייצר? [[installed-capacity|הספק מותקן]] ו[[electricity-output|תפוקת חשמל]] עונים על שאלות שונות. אפשר לדמיין שתי קבוצות עם אותו מספר גגות, אך עם מערכות בגדלים שונים. הספירה זהה, אולם היקף ציוד הייצור אינו בהכרח זהה. התפוקה בפועל מוסיפה מדידה נוספת. זו השוואה להמחשה, ולא תחזית לתוצאות התוכנית.",
-        "עבור משק בית או ועד בניין, כדאי לקרוא את התוכנית כמסגרת להחלטה מסוימת: מה כוללת המערכת המוצעת, מי יהיה בעליה, מה עדיין דורש אישור ואילו עלויות ואחריות יימשכו אחרי ההתקנה? ברמה הלאומית, השאלות המקבילות הן כמה מערכות נוספות מתחברות, איזה הספק הן מוסיפות וכמה הן מייצרות. נתונים כאלה יהפכו את המספר שבכותרת לתמונה של ייצור סולארי פועל בבתי מגורים."
+        "עבור משק בית או ועד בניין, כדאי לקרוא את התוכנית כמסגרת להחלטה מסוימת: מה כוללת המערכת המוצעת, מי יהיה בעליה, מה עדיין דורש אישור ואילו עלויות ואחריות יימשכו אחרי ההתקנה? ברמה הלאומית, השאלות המקבילות הן כמה מערכות נוספות מתחברות, איזה הספק הן מוסיפות וכמה הן מייצרות. נתונים כאלה יהפכו את המספר שבכותרת לתמונה של ייצור סולארי פועל בבתי מגורים.",
+        "עדכון, 20 בדצמבר 2026: יותר מ-40,000 בתים מייצרים כיום חשמל סולארי, וכמעט 5,000 מערכות ביתיות חוברו במחצית הראשונה של 2026, 37% יותר מבשנה הקודמת, לפי נתוני משרד האנרגיה שפרסם ביזפורטל. מאז 11 בדצמבר 2025 כל בית חדש צריך לפחות 5 קילו-וואט סולארי כדי לקבל היתר בנייה. גגות שמגישים בקשת חיבור עד 31 בדצמבר 2026 שומרים על התעריף הנוכחי. המדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\" מפרט את התעריפים ואת הטיוטה ל-2027."
       ]
     },
     "type": {
@@ -4874,6 +4890,22 @@
       {
         "url": "https://www.gov.il/he/pages/news-260726",
         "name": "Ministry of Energy and Infrastructure — July information campaign"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20042366",
+        "name": "Bizportal — 37% jump in household solar connections (Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001528846",
+        "name": "Globes — Rooftop solar panels become mandatory on new houses, 10 Dec 2025"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
@@ -5685,63 +5717,116 @@
     "id": "israel-rooftop-solar-government-help",
     "topic": "people",
     "title": {
-      "en": "A solar roof in Israel: what government help can do",
-      "he": "גג סולארי בישראל: מה הסיוע הממשלתי יכול לעשות"
+      "en": "Solar on your roof in Israel: what applies in 2026 and what changes in 2027",
+      "he": "סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027"
     },
     "excerpt": {
-      "en": "The 2026 campaign points homeowners towards information, planning tools and regulatory guidance. Turning that help into a working roof still requires a project-specific decision.",
-      "he": "הקמפיין של 2026 מפנה בעלי בתים למידע, לכלי תכנון ולהכוונה רגולטורית. הדרך ממידע למערכת פועלת עדיין דורשת בדיקה של הפרויקט המסוים."
+      "en": "A home roof that files its connection request by 31 December 2026 keeps today's tariff of 48 agorot per kWh for 26 years. The Electricity Authority's draft for 2027 pays less, for fewer years. Here is what applies now, what the draft would change and the official tools for checking a roof.",
+      "he": "גג ביתי שמגיש בקשת חיבור עד 31 בדצמבר 2026 שומר על התעריף הנוכחי, 48 אגורות לקוט\"ש ל-26 שנה. הטיוטה של רשות החשמל ל-2027 משלמת פחות, לפחות שנים. כך נראה מה שחל עכשיו, מה הטיוטה תשנה ואילו כלים רשמיים יש לבדיקת גג."
     },
     "body": {
       "en": [
-        "For a homeowner considering solar, the first useful government service may be a clearer route through the paperwork. On 26 July 2026, the Energy Ministry launched a campaign aimed at private houses and shared apartment buildings. It directed residents to a roof calculator and an information portal, while highlighting remuneration arrangements available through the end of 2026. That dated campaign is a starting point for checking the applicable rules, not a personalised promise of income.",
-        "The ministry’s website begins with a [[feasibility|feasibility assessment]] of the particular roof before the household contacts an installer. This is the point to turn a broad ambition into a specific project. What can actually be installed, what would it cost, and what assumptions sit behind the expected income? Asking those questions gives the later commercial discussion a firmer foundation.",
-        "A separate tool, the ministry’s Mitkhadeshet portal, focuses on the regulatory journey. When inspected in September 2026, it was labelled as a pilot and covered rooftop systems up to 630 kilowatts. A short questionnaire leads towards a task list; the portal describes its purpose as gathering requirements, forms, costs and processing times. It also offers a way to report specific obstacles. This is administrative guidance, with the final requirements depending on the proposed installation.",
-        "Public support also includes rules that can reduce project costs. The State Comptroller’s June 2026 review describes planning and tax-related relief for rooftop solar, alongside continued financial and organisational barriers. These are different instruments from a universal cash grant. A [[tariff|tariff]] determines payment under an applicable electricity arrangement; an exemption can remove a particular charge. Before treating either as household income, the owner needs the relevant conditions and a written project offer.",
-        "The most useful next step is to turn the guidance into questions for the project team: what equipment fits, which approvals remain, what costs recur, and who maintains the system? If electricity during an outage matters, ask specifically about [[backup-power|backup power]]: the official site describes combining storage with a hybrid inverter for that purpose. A calculator estimate can begin the discussion. A clearly specified, properly connected system is what eventually turns the roof into an electricity source."
+        "The date that matters for a home roof this month is the connection request, not the installation. Connection requests filed by the end of 2026 keep the current tariff, Globes reported on 15 December. Under the Electricity Authority's decision 70103, that means 48 agorot per kWh for the first 15 kW of a roof, paid for 26 years from the distributor's response and not linked to the consumer price index. For 2027 the Authority has proposed lower rates, partly linked to exchange rates and paid only until the end of 2047. Its plenum discussed them on 16 December, and no decision had been published by 19 December.",
+        "The [[tariff|tariff]] works in steps, like tax brackets. A roof is paid 48 agorot per kWh for its first 15 kW, 37.31 agorot for capacity from 15 to 100 kW on requests filed in 2026, 34.37 from 100 to 300 kW and 28.44 from 300 to 630 kW. A 100 kW roof therefore averages 38.91 agorot. How much of that becomes income depends on the settlement method the owner chooses with the distributor, because power used at home and power sent to the grid can be treated differently.",
+        "The October draft would cut the rates by 5% a year to 2030 and link 40% of each rate to exchange rates, 20% to the dollar and 20% to the euro. The Authority's own worked examples, which it calls illustrative, give a 15 kW home roof an average of 45.44 agorot for requests in the first half of 2027, falling to 36.77 in 2030. The largest roof that can get a tariff would shrink from 630 kW to 300 kW by 2030. From January 2028 roofs above 15 kW would compete for scarce room on the local line by the lowest tariff they accept, while homes up to 15 kW stay outside that contest (see \"Who gets the last kilowatt on a crowded feeder?\"). On 17 December six environmental groups asked the Energy Minister to suspend the cut, Greenpeace Israel said.",
+        "Many owners are moving now. More than 40,000 homes generate solar power, and almost 5,000 household systems connected in the first half of 2026, 37% more than a year earlier, according to Energy Ministry figures reported by Bizportal. Small rooftop systems connected about 134 MW in the first nine months of the year, Calcalist reported, while large projects struggled with grid limits. The ministry's 100,000 roofs programme, launched on 18 February 2025, aims for 100,000 more residential solar roofs by 2030.",
+        "New buildings no longer have a choice. Since 11 December 2025, Planning Administration regulations make solar a condition of a building permit for every new house, at least 5 kW, Globes reported. Non-residential buildings with roofs over 250 m² must install 1 kW for every 20 m² of roof, up to 15 kW. Sheds without walls, buildings on the first line to the sea, preserved buildings and low roofs are exempt.",
+        "The state offers three tools for checking a roof. The ministry's calculator asks for the building type and the address or block and parcel, and can compare an installer's quote: enter its system size and total price including VAT. The solar potential map, processed by the Survey of Israel, shows the modelled potential of a roof. The Mitkhadeshet portal, a pilot for rooftop systems up to 630 kW when SPFI checked it, turns a short questionnaire into a list of requirements, forms, costs and processing times, and lets users report a specific obstacle.",
+        "Apartment buildings are harder. A shared roof needs the residents' agreement and a way to split costs and income; Sun for Everyone, a nonprofit initiative of the Israeli Energy Forum with KKL-JNF and the Energy Ministry, guides building committees through that sequence. Plug-in panels for balconies, common in Germany, have no legal route in Israel yet: the ministry's May 2026 draft plan only lists examining them. The State Comptroller's June 2026 audit found that about 15% of local authorities' solar potential in built-up areas had been used by the end of 2023.",
+        "Before signing, five questions are worth asking an installer. When will the connection request be filed, and does the offer depend on that date? Which settlement method does the offer assume? What is the system's size in kW, and its total price including VAT? Who maintains the panels and the inverter, and for how long? If power during outages matters, does the offer include storage with a hybrid inverter, which the ministry's site describes for [[backup-power|backup power]]?",
+        "What SPFI does not know yet: the final 2027 rates and their start date; whether the currency link and the 2047 end date survive; whether the minister acts on the groups' request; and how many requests were filed in December to beat the deadline. SPFI will update this guide when the Authority publishes its decision."
       ],
       "he": [
-        "עבור בעלת בית או בעל בית ששוקלים התקנה סולארית, השירות הממשלתי הראשון שעשוי לעזור הוא דרך ברורה יותר בתוך הניירת. ב־26 ביולי 2026 השיק משרד האנרגיה קמפיין לבתים פרטיים ולבניינים משותפים. הוא הפנה את התושבים למחשבון גגות ולפורטל מידע, והדגיש הסדרי תגמול הזמינים עד סוף 2026. ההודעה המתוארכת הזאת היא נקודת מוצא לבדיקת הכללים החלים, ולא הבטחה אישית להכנסה מהגג.",
-        "אתר המשרד מתחיל ב[[feasibility|בדיקת היתכנות]] של הגג המסוים לפני שמשק הבית פונה למתקין. זהו השלב שבו אפשר להפוך שאיפה כללית לפרויקט מוגדר. מה אפשר להתקין בפועל, כמה יעלה המהלך ואילו הנחות עומדות מאחורי ההכנסה הצפויה? השאלות האלה יוצרות בסיס ברור יותר לדיון המסחרי שיבוא בהמשך, ומסייעות לבעלי הבית להבין איזו הצעה הם מבקשים לקבל ובאילו נקודות עדיין חסר להם מידע.",
-        "כלי נפרד, פורטל ״מתחדשת״ של המשרד, מתמקד במסלול הרגולטורי. בבדיקה בספטמבר 2026 הוא הוצג כפורטל בהרצה, המיועד למערכות על גגות בהספק של עד 630 קילוואט. שאלון קצר מוביל לרשימת משימות; הפורטל מתאר את תפקידו כריכוז דרישות, טפסים, עלויות וזמני טיפול. הוא גם מאפשר לדווח על חסמים נקודתיים. זהו כלי להכוונה מנהלית, כאשר הדרישות הסופיות תלויות במערכת המבוקשת ובמאפייניה.",
-        "התמיכה הציבורית כוללת גם כללים שעשויים להפחית עלויות. סקירת מבקר המדינה מיוני 2026 מתארת הקלות תכנוניות והקלות הקשורות למיסוי של מערכות על גגות, לצד חסמים כספיים וארגוניים שנותרו. אלה כלים שונים ממענק כספי אחיד לכולם. [[tariff|תעריף]] קובע את התשלום לפי הסדר חשמל מסוים; פטור עשוי לבטל חיוב מסוים. לפני שמחשיבים אחד מהם כהכנסה למשק הבית, צריך לבדוק את התנאים הרלוונטיים ולקבל הצעה כתובה לפרויקט.",
-        "הצעד הבא המועיל ביותר הוא להפוך את ההכוונה לשאלות לצוות הפרויקט: איזה ציוד מתאים, אילו אישורים חסרים, אילו הוצאות יחזרו ומי יתחזק את המערכת? אם חשוב שהבית יקבל חשמל גם בהפסקה, כדאי לשאול במפורש על [[backup-power|חשמל לגיבוי]]: האתר הרשמי מתאר שילוב של אגירה וממיר היברידי למטרה זו. אומדן ממחשבון יכול לפתוח את השיחה. מערכת שהוגדרה היטב וחוברה כנדרש היא שתהפוך לבסוף את הגג למקור חשמל."
+        "התאריך שקובע החודש לגג ביתי הוא בקשת החיבור, לא ההתקנה. לפי גלובס מ-15 בדצמבר, בקשות חיבור שיוגשו עד סוף 2026 ישמרו על התעריף הנוכחי. לפי החלטה 70103 של רשות החשמל, המשמעות היא 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים של הגג, שמשולמים 26 שנה ממועד תשובת המחלק ואינם צמודים למדד המחירים לצרכן. ל-2027 הציעה הרשות תעריפים נמוכים יותר, צמודים בחלקם לשערי מטבע ומשולמים רק עד סוף 2047. המליאה שלה דנה בהם ב-16 בדצמבר, ועד 19 בדצמבר לא פורסמה החלטה.",
+        "ה[[tariff|תעריף]] עובד במדרגות, כמו מדרגות מס. גג מקבל 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, 37.31 אגורות על הספק שבין 15 ל-100 קילו-וואט בבקשות שהוגשו ב-2026, 34.37 בין 100 ל-300 קילו-וואט ו-28.44 בין 300 ל-630 קילו-וואט. לכן גג של 100 קילו-וואט מקבל בממוצע 38.91 אגורות. כמה מזה הופך להכנסה תלוי בשיטת ההתחשבנות שהבעלים בוחר מול המחלק, כי חשמל שנצרך בבית וחשמל שנשלח לרשת יכולים להיות מטופלים אחרת.",
+        "טיוטת אוקטובר תקצץ את התעריפים ב-5% בשנה עד 2030 ותצמיד 40% מכל תעריף לשערי מטבע, 20% לדולר ו-20% לאירו. בדוגמאות של הרשות עצמה, שהיא מגדירה להמחשה, גג ביתי של 15 קילו-וואט יקבל בממוצע 45.44 אגורות בבקשות במחצית הראשונה של 2027, ו-36.77 ב-2030. הגג הגדול ביותר שיכול לקבל תעריף יצטמצם מ-630 ל-300 קילו-וואט עד 2030. מינואר 2028 גגות מעל 15 קילו-וואט יתחרו על מקום פנוי בקו המקומי לפי התעריף הנמוך ביותר שהם מוכנים לקבל, ובתים עד 15 קילו-וואט יישארו מחוץ לתחרות (ראו \"מי מקבל את הקילוואט האחרון בקו עמוס?\"). ב-17 בדצמבר ביקשו שישה ארגוני סביבה משרת האנרגיה להשהות את הקיצוץ, לפי גרינפיס ישראל.",
+        "בעלי גגות רבים זזים עכשיו. יותר מ-40,000 בתים מייצרים חשמל סולארי, וכמעט 5,000 מערכות ביתיות חוברו במחצית הראשונה של 2026, 37% יותר מבשנה הקודמת, לפי נתוני משרד האנרגיה שפרסם ביזפורטל. מערכות גגות קטנות חיברו כ-134 מגה-וואט בתשעת החודשים הראשונים של השנה, לפי כלכליסט, בזמן שפרויקטים גדולים נתקלו במגבלות רשת. תוכנית 100 אלף הגגות של המשרד, שהושקה ב-18 בפברואר 2025, מכוונת ל-100,000 גגות סולאריים נוספים בבתי מגורים עד 2030.",
+        "לבניינים חדשים כבר אין ברירה. מאז 11 בדצמבר 2025 תקנות מינהל התכנון הופכות מערכת סולארית לתנאי להיתר בנייה בכל בית חדש, לפחות 5 קילו-וואט, לפי גלובס. מבנים שאינם למגורים עם גג של יותר מ-250 מ\"ר צריכים להתקין קילו-וואט אחד לכל 20 מ\"ר גג, עד 15 קילו-וואט. סככות בלי קירות, מבנים בקו הראשון לים, מבנים לשימור וגגות נמוכים פטורים.",
+        "המדינה מציעה שלושה כלים לבדיקת גג. המחשבון של המשרד מבקש את סוג המבנה ואת הכתובת או הגוש והחלקה, ויכול להשוות הצעת מתקין: מזינים את גודל המערכת ואת המחיר הכולל כולל מע\"מ. מפת הפוטנציאל הסולארי, בעיבוד המרכז למיפוי ישראל, מציגה את הפוטנציאל המחושב של גג. פורטל \"מתחדשת\", פיילוט למערכות גג עד 630 קילו-וואט כשבדקנו אותו, הופך שאלון קצר לרשימת דרישות, טפסים, עלויות וזמני טיפול, ומאפשר לדווח על חסם מסוים.",
+        "בבנייני דירות זה קשה יותר. גג משותף דורש הסכמת הדיירים ודרך לחלק עלויות והכנסות; \"שמש לכולם\", יוזמה ללא מטרות רווח של פורום האנרגיה הישראלי עם קק\"ל ומשרד האנרגיה, מלווה ועדי בתים בתהליך. לפאנלים למרפסת, הנפוצים בגרמניה, עדיין אין מסלול חוקי בישראל: טיוטת התוכנית של המשרד ממאי 2026 רק מציינת בחינה שלהם. דוח מבקר המדינה מיוני 2026 מצא שעד סוף 2023 נוצלו כ-15% מהפוטנציאל הסולארי של הרשויות המקומיות בשטחים בנויים.",
+        "לפני חתימה כדאי לשאול את המתקין חמש שאלות. מתי תוגש בקשת החיבור, והאם ההצעה תלויה במועד הזה? איזו שיטת התחשבנות ההצעה מניחה? מה גודל המערכת בקילו-וואט ומה המחיר הכולל כולל מע\"מ? מי מתחזק את הפאנלים ואת הממיר, ולכמה זמן? ואם חשוב שיהיה חשמל בהפסקות, האם ההצעה כוללת אגירה עם ממיר היברידי, שאתר המשרד מתאר עבור [[backup-power|חשמל לגיבוי]]?",
+        "מה SPFI עוד לא יודעת: התעריפים הסופיים ל-2027 ומועד תחילתם; האם ההצמדה למטבע ומועד הסיום ב-2047 יישארו; האם השרה תיענה לבקשת הארגונים; וכמה בקשות הוגשו בדצמבר כדי להקדים את המועד. SPFI תעדכן את המדריך כשהרשות תפרסם את החלטתה."
       ]
     },
     "type": {
-      "en": "Explainer",
-      "he": "כתבת הסבר"
+      "en": "Guide",
+      "he": "מדריך"
     },
     "sources": [
       {
-        "url": "https://www.gov.il/he/pages/news-260726",
-        "name": "Ministry of Energy and Infrastructure — rooftop campaign"
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — preview of the Electricity Authority's 16 Dec plenum; requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
       },
       {
-        "url": "https://renewable.energy.gov.il/",
-        "name": "Ministry of Energy and Infrastructure — national renewable-energy website"
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+      },
+      {
+        "url": "https://ecot.co.il/blog/solar-tariff-hearing-2027-electricity-authority",
+        "name": "Ecot — the Authority's 19 Oct 2026 rooftop hearing and its tables, 25 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "name": "Electricity Authority — low-voltage consultation, full text (Oct 2026, Hebrew)"
+      },
+      {
+        "url": "https://www.greenpeace.org/israel/news/87483/",
+        "name": "Greenpeace Israel — groups ask the Energy Minister to suspend two proposals, 17 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20042366",
+        "name": "Bizportal — 37% jump in household solar connections (Hebrew)"
+      },
+      {
+        "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low, 11 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/news-180225",
+        "name": "Ministry of Energy and Infrastructure — 100,000 solar roofs programme launch, 18 Feb 2025 (Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001528846",
+        "name": "Globes — Rooftop solar panels become mandatory on new houses, 10 Dec 2025"
+      },
+      {
+        "url": "https://renewable.energy.gov.il/simulator",
+        "name": "Open the official government roof calculator / פתיחת המחשבון הממשלתי"
+      },
+      {
+        "url": "https://www.govmap.gov.il/sites/energy/energy.html",
+        "name": "Survey of Israel and Ministry of Energy — solar-potential map"
       },
       {
         "url": "https://renewable.energy.gov.il/portal/",
         "name": "Ministry of Energy and Infrastructure — Mitkhadeshet portal"
       },
       {
+        "url": "https://renewable.energy.gov.il/",
+        "name": "Ministry of Energy and Infrastructure — national renewable-energy website"
+      },
+      {
+        "url": "https://sunforeveryone.org/",
+        "name": "Sun for Everyone — programme and process"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+        "name": "Ministry of Energy and Infrastructure — draft renewable energy plan for 2035, May 2026 (Hebrew)"
+      },
+      {
         "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
-        "name": "State Comptroller — urban solar audit"
+        "name": "State Comptroller — solar energy systems in the urban space, Jun 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-feeder-last-kilowatt-allocation/",
+        "name": "SPFI — Who gets the last kilowatt on a crowded feeder?, 19 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-rooftop-rates-germany-israel-2027/",
+        "name": "SPFI — Germany fixes 7 cents for small roofs; Israel pays about twice that, for now, 19 Dec 2026"
       }
     ],
     "glossary": [
-      {
-        "id": "feasibility",
-        "term": {
-          "en": "Feasibility assessment",
-          "he": "בדיקת היתכנות"
-        },
-        "definition": {
-          "en": "An initial check of whether a proposed project can work technically and economically at its particular site.",
-          "he": "בדיקה ראשונית האם פרויקט יכול להתאים טכנית וכלכלית לאתר המסוים."
-        }
-      },
       {
         "id": "tariff",
         "term": {
@@ -5749,8 +5834,8 @@
           "he": "תעריף"
         },
         "definition": {
-          "en": "A defined rate used to calculate payment for electricity under a particular arrangement.",
-          "he": "מחיר מוגדר המשמש לחישוב תשלום עבור חשמל במסגרת הסדר מסוים."
+          "en": "The rate paid for electricity under an applicable arrangement, here per kWh of solar output.",
+          "he": "המחיר שמשולם עבור חשמל לפי הסדר מסוים, כאן לכל קוט\"ש של ייצור סולארי."
         }
       },
       {
@@ -5760,12 +5845,114 @@
           "he": "חשמל לגיבוי"
         },
         "definition": {
-          "en": "Electricity supplied to selected loads when the normal grid supply is unavailable, using equipment designed for that operation.",
-          "he": "חשמל המסופק לצרכנים שנבחרו כאשר אספקת הרשת אינה זמינה, באמצעות ציוד שתוכנן לכך."
+          "en": "Electricity available to a home during a grid outage, usually from a battery with suitable inverter equipment.",
+          "he": "חשמל שזמין לבית בזמן הפסקה ברשת, בדרך כלל מסוללה עם ממיר מתאים."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "A home roof in Israel: requests filed in 2026 against the Electricity Authority's October draft",
+          "he": "גג ביתי בישראל: בקשות שהוגשו ב-2026 מול טיוטת אוקטובר של רשות החשמל"
+        },
+        "headers": {
+          "en": [
+            "Item",
+            "Requests filed by 31 Dec 2026 (decision 70103)",
+            "October 2026 draft for 2027–2030"
+          ],
+          "he": [
+            "נושא",
+            "בקשות עד 31 בדצמבר 2026 (החלטה 70103)",
+            "טיוטת אוקטובר 2026 לשנים 2027–2030"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Rate for the first 15 kW",
+              "48 agorot per kWh",
+              "Example: 15 kW roof averages 45.44 agorot (first half 2027), 36.77 (2030)"
+            ],
+            [
+              "Average for a 100 kW roof",
+              "38.91 agorot per kWh",
+              "Example: 36.84 agorot (first half 2027), 29.81 (2030)"
+            ],
+            [
+              "Change over time",
+              "Fixed; not linked to the consumer price index",
+              "Cut 5% a year to 2030; 40% linked to the dollar and the euro"
+            ],
+            [
+              "Paid until",
+              "26 years from the distributor's response",
+              "End of 2047"
+            ],
+            [
+              "Largest roof with a tariff",
+              "630 kW",
+              "630 kW in 2027, falling to 300 kW in 2030"
+            ],
+            [
+              "Getting room on a full line",
+              "Queue",
+              "From 1 Jan 2028, roofs above 15 kW compete by lowest tariff; up to 15 kW stay out"
+            ],
+            [
+              "Status",
+              "In force",
+              "Draft; plenum discussed 16 Dec 2026, no decision published by 19 Dec"
+            ]
+          ],
+          "he": [
+            [
+              "תעריף ל-15 הקילו-וואט הראשונים",
+              "48 אגורות לקוט\"ש",
+              "דוגמה: גג 15 קילו-וואט בממוצע 45.44 אגורות (מחצית א' 2027), 36.77 (2030)"
+            ],
+            [
+              "ממוצע לגג של 100 קילו-וואט",
+              "38.91 אגורות לקוט\"ש",
+              "דוגמה: 36.84 אגורות (מחצית א' 2027), 29.81 (2030)"
+            ],
+            [
+              "שינוי לאורך זמן",
+              "קבוע; לא צמוד למדד המחירים לצרכן",
+              "קיצוץ של 5% בשנה עד 2030; 40% צמוד לדולר ולאירו"
+            ],
+            [
+              "משולם עד",
+              "26 שנה ממועד תשובת המחלק",
+              "סוף 2047"
+            ],
+            [
+              "הגג הגדול ביותר שמקבל תעריף",
+              "630 קילו-וואט",
+              "630 קילו-וואט ב-2027, יורד ל-300 ב-2030"
+            ],
+            [
+              "מקום בקו מלא",
+              "תור",
+              "מ-1 בינואר 2028 גגות מעל 15 קילו-וואט מתחרים לפי התעריף הנמוך; עד 15 קילו-וואט מחוץ לתחרות"
+            ],
+            [
+              "סטטוס",
+              "בתוקף",
+              "טיוטה; המליאה דנה ב-16 בדצמבר 2026, לא פורסמה החלטה עד 19 בדצמבר"
+            ]
+          ]
+        },
+        "note": {
+          "en": "The draft figures are the Authority's illustrative examples from its hearing, not final rates. Agorot are hundredths of a shekel.",
+          "he": "נתוני הטיוטה הם דוגמאות להמחשה מהשימוע של הרשות, לא תעריפים סופיים."
+        }
+      }
+    ]
   },
   {
     "id": "israel-solar-capacity-2025",
@@ -12032,14 +12219,16 @@
         "What would happen on one of those roofs? A solar panel contains cells that turn light into electricity. The electricity comes out in a form called direct current. An [[inverter|inverter]] changes it into alternating current, the form normally used by the electricity network. Think of the inverter as a translator between two electrical forms. It changes the form of the electricity; it does not create the sunlight or the energy.",
         "The [[grid|grid]] connects places that make electricity with places that use it. You can picture it as a network of roads, except that electricity moves through wires rather than cars moving along streets. The people operating the network must keep electricity supply and use in balance. A rooftop system therefore becomes part of something larger than the house beneath it. Having panels and connecting them to that shared network are different parts of the job.",
         "So what does the government do? Its July 2026 rooftop campaign points residents towards information and a calculator. These tools can help adults begin asking questions about a project. A [[programme-target|programme target]] is not a delivery notice saying free panels will arrive at every home. Think of the difference between a school organising a science fair and each team completing its own experiment: guidance helps, but the individual work still has to happen.",
-        "A family can start with a few ordinary questions: which part of our roof could we use, what would the system cost, and who would look after it? Adults and qualified professionals then work through the building, equipment and connection details. You do not need to climb onto a roof or touch any wires to understand the idea. Following one roof from a question to a working system is already a good way to understand the national plan."
+        "A family can start with a few ordinary questions: which part of our roof could we use, what would the system cost, and who would look after it? Adults and qualified professionals then work through the building, equipment and connection details. You do not need to climb onto a roof or touch any wires to understand the idea. Following one roof from a question to a working system is already a good way to understand the national plan.",
+        "For grown-ups who want the numbers: SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" explains the current payment for rooftop power and what is proposed for 2027 (updated 20 December 2026)."
       ],
       "he": [
         "דמיינו כיתה שמציבה לעצמה מטרה לקרוא יחד מאה ספרים. כתיבת המטרה על הלוח אינה אומרת שהספרים כבר נקראו. התוכנית של ישראל ל־100,000 גגות סולאריים נוספים עד 2030 פועלת בצורה דומה: היא קובעת יעד להרבה פרויקטים נפרדים. בכל גג עדיין צריכים אנשים להפוך את התוכנית לדבר ממשי. המספר מסמן לאן התוכנית רוצה להגיע, ולא כמה מערכות כבר הושלמו.",
         "מה יקרה על אחד הגגות האלה? פאנל סולארי מכיל תאים שהופכים אור לחשמל. החשמל יוצא בצורה שנקראת זרם ישר. [[inverter|ממיר]] משנה אותו לזרם חילופין, הצורה שבה משתמשת בדרך כלל רשת החשמל. אפשר לחשוב על הממיר כעל מתורגמן בין שתי צורות של חשמל. הוא משנה את צורת החשמל; הוא אינו יוצר את אור השמש או את האנרגיה.",
         "[[grid|רשת החשמל]] מחברת בין מקומות שמייצרים חשמל למקומות שמשתמשים בו. אפשר לדמיין אותה כרשת של כבישים, אלא שהחשמל עובר בחוטים במקום שמכוניות ייסעו ברחובות. האנשים שמפעילים את הרשת צריכים לשמור על איזון בין אספקת החשמל לשימוש בו. לכן מערכת על גג הופכת לחלק ממשהו גדול יותר מהבית שמתחתיה. התקנת פאנלים וחיבורם לרשת המשותפת הם חלקים שונים של העבודה.",
         "אז מה הממשלה עושה? הקמפיין שלה לגגות מיולי 2026 מפנה תושבים למידע ולמחשבון. הכלים האלה יכולים לעזור למבוגרים להתחיל לשאול שאלות על פרויקט. [[programme-target|יעד של תוכנית]] אינו הודעת משלוח שמבטיחה פאנלים בחינם לכל בית. חשבו על ההבדל בין בית ספר שמארגן יריד מדע לבין כל צוות שמשלים את הניסוי שלו: הכוונה עוזרת, אבל עדיין צריך לבצע את העבודה בכל פרויקט בנפרד.",
-        "משפחה יכולה להתחיל בכמה שאלות רגילות: באיזה חלק של הגג נוכל להשתמש, כמה תעלה המערכת ומי יטפל בה? מבוגרים ואנשי מקצוע מוסמכים בודקים אחר כך את פרטי המבנה, הציוד והחיבור. לא צריך לטפס על גג או לגעת בחוטים כדי להבין את הרעיון. מעקב אחר גג אחד, משאלה ראשונה ועד מערכת פועלת, הוא כבר דרך טובה להבין את התוכנית הלאומית ואת העבודה שמאחוריה."
+        "משפחה יכולה להתחיל בכמה שאלות רגילות: באיזה חלק של הגג נוכל להשתמש, כמה תעלה המערכת ומי יטפל בה? מבוגרים ואנשי מקצוע מוסמכים בודקים אחר כך את פרטי המבנה, הציוד והחיבור. לא צריך לטפס על גג או לגעת בחוטים כדי להבין את הרעיון. מעקב אחר גג אחד, משאלה ראשונה ועד מערכת פועלת, הוא כבר דרך טובה להבין את התוכנית הלאומית ואת העבודה שמאחוריה.",
+        "למבוגרים שרוצים את המספרים: המדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\" מסביר את התשלום הנוכחי על חשמל מהגג ומה מוצע ל-2027 (עודכן ב-20 בדצמבר 2026)."
       ]
     },
     "type": {
@@ -12062,6 +12251,10 @@
       {
         "url": "https://www.gov.il/he/pages/news-260726",
         "name": "Ministry of Energy — July 2026 rooftop campaign"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
