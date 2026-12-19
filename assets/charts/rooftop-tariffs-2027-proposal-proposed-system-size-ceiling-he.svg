@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1847" viewBox="0 0 760 780" role="img" aria-labelledby="t d" xml:lang="he">
+<title id="t">הטיוטה מקטינה את תקרת ההספק</title><desc id="d">הטיוטה מקטינה את תקרת ההספק הספק המערכת הגדולה ביותר במסלול התעריף, בקילוואט. מ־630 קילוואט ב־2027 ל־300 ב־2030, לפי הטיוטה. | מקור: רשות החשמל, שימוע מתח נמוך (19 באוקטובר 2026);; החלטה 70103 (13 בינואר 2025). בדיקת SPFI: ‏19–20 בדצמבר 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="780" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="726" y="59" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מערכת הנתונים של SPFI</text>
+<text x="36" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">08</text>
+<text x="726" y="113" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">הטיוטה מקטינה את תקרת ההספק</text>
+<text x="726" y="152" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">הספק המערכת הגדולה ביותר במסלול התעריף, בקילוואט.</text>
+<text x="726" y="179" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מ־630 קילוואט ב־2027 ל־300 ב־2030, לפי הטיוטה.</text>
+<line x1="34" y1="684" x2="726" y2="684" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="726" y="707" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">2026 בתוקף; 2027–2030 הן הצעה.</text>
+<text x="726" y="731" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מקור: רשות החשמל, שימוע מתח נמוך (19 באוקטובר 2026);</text>
+<text x="726" y="755" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">החלטה 70103 (13 בינואר 2025). בדיקת SPFI: ‏19–20 בדצמבר 2026.</text>
+<line x1="98" y1="559" x2="714" y2="559" stroke="#d3d8cf" stroke-width="1.25" />
+<text x="87" y="565" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="500" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">0</text>
+<line x1="98" y1="494.5" x2="714" y2="494.5" stroke="#d3d8cf" stroke-width="1.25" stroke-dasharray="3 4" />
+<text x="87" y="500.5" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="500" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">150</text>
+<line x1="98" y1="430" x2="714" y2="430" stroke="#d3d8cf" stroke-width="1.25" stroke-dasharray="3 4" />
+<text x="87" y="436" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="500" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">300</text>
+<line x1="98" y1="365.5" x2="714" y2="365.5" stroke="#d3d8cf" stroke-width="1.25" stroke-dasharray="3 4" />
+<text x="87" y="371.5" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="500" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">450</text>
+<line x1="98" y1="301" x2="714" y2="301" stroke="#d3d8cf" stroke-width="1.25" stroke-dasharray="3 4" />
+<text x="87" y="307" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="500" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">600</text>
+<rect x="104" y="288.1" width="119" height="270.9" rx="0" fill="#24634e"/>
+<line x1="104" y1="288.1" x2="223" y2="288.1" stroke="#24634e" stroke-width="3.2" />
+<text x="163" y="322.1" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="740" fill="#ffffff" direction="ltr" style="unicode-bidi:isolate">630</text>
+<text x="163" y="594" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="560" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">2026</text>
+<rect x="223" y="288.1" width="119" height="270.9" rx="0" fill="#d3e3d9"/>
+<line x1="223" y1="288.1" x2="342" y2="288.1" stroke="#24634e" stroke-width="3.2" stroke-dasharray="7 5" />
+<text x="282" y="275.1" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">630</text>
+<text x="282" y="594" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="560" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">2027</text>
+<rect x="342" y="335.4" width="119" height="223.6" rx="0" fill="#d3e3d9"/>
+<line x1="342" y1="335.4" x2="461" y2="335.4" stroke="#24634e" stroke-width="3.2" stroke-dasharray="7 5" />
+<line x1="342" y1="288.1" x2="342" y2="335.4" stroke="#24634e" stroke-width="2.4" stroke-dasharray="7 5" />
+<text x="401" y="322.4" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">520</text>
+<text x="401" y="594" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="560" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">2028</text>
+<rect x="461" y="382.7" width="119" height="176.3" rx="0" fill="#d3e3d9"/>
+<line x1="461" y1="382.7" x2="580" y2="382.7" stroke="#24634e" stroke-width="3.2" stroke-dasharray="7 5" />
+<line x1="461" y1="335.4" x2="461" y2="382.7" stroke="#24634e" stroke-width="2.4" stroke-dasharray="7 5" />
+<text x="520" y="369.7" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">410</text>
+<text x="520" y="594" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="560" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">2029</text>
+<rect x="580" y="430" width="119" height="129" rx="0" fill="#d3e3d9"/>
+<line x1="580" y1="430" x2="699" y2="430" stroke="#24634e" stroke-width="3.2" stroke-dasharray="7 5" />
+<line x1="580" y1="382.7" x2="580" y2="430" stroke="#24634e" stroke-width="2.4" stroke-dasharray="7 5" />
+<text x="639" y="417" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">300</text>
+<text x="639" y="594" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="560" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">2030</text>
+<line x1="223" y1="279.5" x2="223" y2="559" stroke="#1e281f" stroke-width="1.6" stroke-dasharray="4 5" />
+<text x="726" y="634" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="21" font-weight="600" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">קו רציף: בתוקף   •   קו מקווקו: תקרה מוצעת</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1596" viewBox="0 0 760 674" role="img" aria-labelledby="t d" xml:lang="he">
+<title id="t">כללי חיבור לרשת: החלטות וטיוטות</title><desc id="d">כללי חיבור לרשת: החלטות וטיוטות החלטה אחת על רשת ההולכה כבר בתוקף. שני שינויים מוצעים נותרו בגדר טיוטה ב־19 בדצמבר. | מקורות: רשות החשמל, החלטה 75104 ושימוע מתח נמוך;; ביזפורטל, דיווח על שימוע הפרמיה העירונית. בדיקת SPFI: 19 בדצמבר 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="674" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="726" y="59" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מערכת הנתונים של SPFI</text>
+<text x="36" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">03</text>
+<text x="726" y="113" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">כללי חיבור לרשת:</text>
+<text x="726" y="160" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">החלטות וטיוטות</text>
+<text x="726" y="199" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">החלטה אחת על רשת ההולכה כבר בתוקף.</text>
+<text x="726" y="226" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">שני שינויים מוצעים נותרו בגדר טיוטה ב־19 בדצמבר.</text>
+<line x1="34" y1="602" x2="726" y2="602" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="726" y="625" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מקורות: רשות החשמל, החלטה 75104 ושימוע מתח נמוך;</text>
+<text x="726" y="649" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">ביזפורטל, דיווח על שימוע הפרמיה העירונית. בדיקת SPFI: 19 בדצמבר 2026.</text>
+<text x="726" y="277" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מהלך ותאריך</text>
+<text x="244" y="277" lang="he" text-anchor="middle" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">בתוקף</text>
+<text x="106" y="277" lang="he" text-anchor="middle" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">הצעה</text>
+<line x1="34" y1="294" x2="726" y2="294" stroke="#d3d8cf" stroke-width="1.7" />
+<rect x="34" y="302" width="692" height="75" rx="7" fill="#efeee7"/>
+<text x="714" y="327" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="700" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">החלטה 75104</text>
+<text x="714" y="352" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="500" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">18 באוקטובר 2026</text>
+<text x="714" y="371" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="17" font-weight="500" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מכסה שנייה: 2,000 מגה־וואט עד יוני 2028</text>
+<circle cx="244" cy="338" r="12" fill="#24634e" stroke="#24634e" stroke-width="1.6"/>
+<path d="M239 338 l4 4 l6 -7" stroke="#ffffff" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="106" cy="338" r="12" fill="#f8f6f0" stroke="#d3d8cf" stroke-width="1.6"/>
+<line x1="34" y1="381" x2="726" y2="381" stroke="#d3d8cf" stroke-width="1" />
+<text x="714" y="411" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="700" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">שימוע מתח נמוך</text>
+<text x="714" y="436" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="500" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">19 באוקטובר 2026</text>
+<text x="714" y="455" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="17" font-weight="500" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">קיצוץ מוצע בתעריף: כ־5% בשנה</text>
+<circle cx="244" cy="422" r="12" fill="#f8f6f0" stroke="#d3d8cf" stroke-width="1.6"/>
+<circle cx="106" cy="422" r="12" fill="#24634e" stroke="#24634e" stroke-width="1.6"/>
+<circle cx="106" cy="422" r="3" fill="#f8f6f0"/>
+<line x1="34" y1="465" x2="726" y2="465" stroke="#d3d8cf" stroke-width="1" />
+<rect x="34" y="470" width="692" height="75" rx="7" fill="#efeee7"/>
+<text x="714" y="495" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="700" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">שימוע פרמיה עירונית</text>
+<text x="714" y="520" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="500" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">דווח ב-22 בנובמבר 2026</text>
+<text x="714" y="539" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="17" font-weight="500" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">פרמיה מוצעת: 6 אגורות לקוט״ש</text>
+<circle cx="244" cy="506" r="12" fill="#f8f6f0" stroke="#d3d8cf" stroke-width="1.6"/>
+<circle cx="106" cy="506" r="12" fill="#24634e" stroke="#24634e" stroke-width="1.6"/>
+<circle cx="106" cy="506" r="3" fill="#f8f6f0"/>
+<line x1="34" y1="549" x2="726" y2="549" stroke="#d3d8cf" stroke-width="1" />
+</svg>

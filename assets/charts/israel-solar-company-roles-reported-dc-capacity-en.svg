@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2061" viewBox="0 0 760 870" role="img" aria-labelledby="t d" xml:lang="en">
+<title id="t">How much solar do developers report?</title><desc id="d">How much solar do developers report? Selected Israeli disclosures on the DC nameplate scale. Portfolio figures and one named plant, across reporting dates. | Sources: Doral FY2025; Energix H1 2026; SolarQuarter (Ta’anach 1).; SPFI company capacity table (02) · checked 19–20 Dec 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="870" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="34" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">SPFI / DATA DESK</text>
+<text x="724" y="59" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">02</text>
+<text x="34" y="113" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">How much solar do</text>
+<text x="34" y="160" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">developers report?</text>
+<text x="34" y="199" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Selected Israeli disclosures on the DC nameplate scale.</text>
+<text x="34" y="226" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Portfolio figures and one named plant, across reporting dates.</text>
+<line x1="34" y1="750" x2="726" y2="750" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="34" y="773" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Excluded: rows without a stated DC basis or with mixed technologies.</text>
+<text x="34" y="797" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Stages, dates and coverage differ. Do not add these figures.</text>
+<text x="34" y="821" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Sources: Doral FY2025; Energix H1 2026; SolarQuarter (Ta’anach 1).</text>
+<text x="34" y="845" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">SPFI company capacity table (02) · checked 19–20 Dec 2026.</text>
+<text x="58" y="288" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="660" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">0</text>
+<line x1="58" y1="302" x2="58" y2="686" stroke="#d3d8cf" stroke-width="1" />
+<text x="273" y="288" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="660" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">300</text>
+<line x1="273" y1="302" x2="273" y2="686" stroke="#d3d8cf" stroke-width="1" />
+<text x="488" y="288" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="660" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">600</text>
+<line x1="488" y1="302" x2="488" y2="686" stroke="#d3d8cf" stroke-width="1" />
+<text x="703" y="288" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="660" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">900</text>
+<line x1="703" y1="302" x2="703" y2="686" stroke="#d3d8cf" stroke-width="1" />
+<text x="34" y="325" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Capacity (MWp or MW DC)</text>
+<text x="34" y="364" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="710" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Doral</text>
+<text x="34" y="393" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Connected portfolio · 31 Dec 2025</text>
+<rect x="58" y="410" width="645" height="13" rx="1" fill="#efeee7"/>
+<rect x="58" y="410" width="587.67" height="13" rx="1" fill="#24634e"/>
+<text x="655.67" y="427" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">820</text>
+<text x="34" y="475" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="710" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Energix</text>
+<text x="34" y="504" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Operating portfolio · 12 Aug 2026 report</text>
+<rect x="58" y="521" width="645" height="13" rx="1" fill="#efeee7"/>
+<rect x="58" y="521" width="378.4" height="13" rx="1" fill="#24634e"/>
+<text x="446.4" y="538" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">528</text>
+<text x="34" y="586" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="710" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Teralight · Ta’anach 1</text>
+<text x="34" y="615" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">One operating project · reported 10 Feb 2025</text>
+<rect x="58" y="632" width="645" height="13" rx="1" fill="#efeee7"/>
+<rect x="58" y="632" width="107.5" height="13" rx="1" fill="#24634e"/>
+<text x="175.5" y="649" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">≈150</text>
+<rect x="35" y="688" width="690" height="55" rx="4" fill="#d3e3d9"/>
+<text x="53" y="724" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="590" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">DC panel ratings are not AC grid connection limits.</text>
+</svg>
