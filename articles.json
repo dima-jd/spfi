@@ -2817,7 +2817,7 @@
         "src": "/assets/charts/electricity-authority-connection-rules-2026-connection-rules-status-en.svg",
         "afterParagraph": 0,
         "alt": {
-          "en": "Connection rules: decisions and drafts One transmission decision is in force. Two proposed changes were still drafts on 19 December. | Sources: Electricity Authority, Decision 75104 and low-voltage consultation;; Bizportal, urban premium consultation report. SPFI check: 19 Dec 2026."
+          "en": "Status of three Electricity Authority moves on 19 December 2026. In force: decision 75104 of 18 October 2026, a second transmission quota of 2,000 MW to June 2028. Still proposals: the low-voltage consultation of 19 October 2026, with a tariff cut of about 5% a year, and the urban premium consultation reported on 22 November 2026, with 6 agorot per kWh."
         },
         "caption": {
           "en": "Connection rules: decisions and drafts"
@@ -2833,7 +2833,7 @@
         "src": "/assets/charts/electricity-authority-connection-rules-2026-connection-rules-status-he.svg",
         "afterParagraph": 0,
         "alt": {
-          "he": "כללי חיבור לרשת: החלטות וטיוטות החלטה אחת על רשת ההולכה כבר בתוקף. שני שינויים מוצעים נותרו בגדר טיוטה ב־19 בדצמבר. | מקורות: רשות החשמל, החלטה 75104 ושימוע מתח נמוך;; ביזפורטל, דיווח על שימוע הפרמיה העירונית. בדיקת SPFI: 19 בדצמבר 2026."
+          "he": "מצב שלושה מהלכים של רשות החשמל ב-19 בדצמבר 2026. בתוקף: החלטה 75104 מ-18 באוקטובר 2026, מכסת הולכה שנייה של 2,000 מגה-וואט עד יוני 2028. עדיין הצעות: השימוע על המתח הנמוך מ-19 באוקטובר 2026, עם הפחתת תעריף של כ-5% בשנה, והשימוע על הפרמיה העירונית שדווח ב-22 בנובמבר 2026, עם 6 אגורות לקוט\"ש."
         },
         "caption": {
           "he": "כללי חיבור לרשת: החלטות וטיוטות"
@@ -5782,7 +5782,7 @@
         "src": "/assets/charts/israel-2035-renewable-policy-consultations-draft-scenarios-and-capacity-mix-en.svg",
         "afterParagraph": 3,
         "alt": {
-          "en": "Where could the next 14 GW go? Two 2035 consultations. The capacity mix below belongs to the Ministry draft, not the Authority recommendation. | Sources: Electricity Authority (Jan 2026); Energy Ministry draft; (May 2026), supplied tables 02–03, checked 19 Dec 2026."
+          "en": "The Electricity Authority recommends 35% renewables by 2035, about 22 GW. The Energy Ministry draft reaches about 26 GW with no binding share: about 8 GW installed, about 4 GW under construction and about 14 GW new. The new 14 GW splits into 5 GW over crops, 4.5 GW on the ground, 4 GW of dual use such as roofs and reservoirs, and 0.5 GW other."
         },
         "caption": {
           "en": "Where could the next 14 GW go?"
@@ -5798,7 +5798,7 @@
         "src": "/assets/charts/israel-2035-renewable-policy-consultations-draft-scenarios-and-capacity-mix-he.svg",
         "afterParagraph": 3,
         "alt": {
-          "he": "היכן עשויים להתווסף 14 ג׳יגה־ואט? שני שימועים ל־2035. חלוקת ההספק להלן שייכת לטיוטת המשרד, לא להמלצת רשות החשמל. | מקורות: רשות החשמל (ינואר 2026), טיוטת משרד האנרגיה; (מאי 2026), טבלאות 02–03 שסופקו; נבדק ב־19 בדצמבר 2026."
+          "he": "רשות החשמל ממליצה על 35% מתחדשות ב-2035, כ-22 ג'יגה-וואט. טיוטת משרד האנרגיה מגיעה לכ-26 ג'יגה-וואט בלי יעד מחייב: כ-8 מותקנים, כ-4 בהקמה וכ-14 חדשים. 14 הג'יגה-וואט החדשים מתחלקים ל-5 מעל גידולים, 4.5 קרקעיים, 4 בשימוש כפול כמו גגות ומאגרים, ו-0.5 אחר."
         },
         "caption": {
           "he": "היכן עשויים להתווסף 14 ג׳יגה־ואט?"
@@ -6406,7 +6406,7 @@
         "src": "/assets/charts/israel-agripv-evidence-gap-trial-findings-grid-en.svg",
         "afterParagraph": 1,
         "alt": {
-          "en": "What did the crop trials find? Each dot is one record in the evidence ledger. Crop, design and comparison differ from row to row. | Source: SPFI field-trials CSV · eight records · checked 19–20 Dec 2026."
+          "en": "Eight Israeli crop records and what each found. Lower yield in some shade or cover treatments: processing tomatoes at Bar-Ilan and greenhouse tomatoes at Kmehin. Depends on the comparison: tunnel tomatoes at Volcani with Ben-Gurion University, and lemon geranium on a Negev solar farm. Varied by row with no open-field control: wheat at Bar-Ilan. Lower but not statistically significant: grapes at Ma'ale Gilboa. No crop result published: Zemer and the national demonstration plots."
         },
         "caption": {
           "en": "What did the crop trials find?"
@@ -6422,7 +6422,7 @@
         "src": "/assets/charts/israel-agripv-evidence-gap-trial-findings-grid-he.svg",
         "afterParagraph": 1,
         "alt": {
-          "he": "מה מצאו ניסויי הגידולים? כל נקודה מייצגת רשומה אחת בטבלת הראיות. הגידול, המערך וההשוואה שונים מרשומה לרשומה. | מקור: טבלת הניסויים של SPFI, שמונה רשומות · נבדק ב־‪19–20‬ בדצמבר 2026."
+          "he": "שמונה רשומות של גידולים בישראל ומה כל אחת מצאה. יבול נמוך יותר בחלק מטיפולי ההצללה או הכיסוי: עגבניות תעשייה בבר-אילן ועגבניות חממה בכמהין. תלוי בהשוואה: עגבניות במנהרה בוולקני עם אוניברסיטת בן-גוריון, וגרניום לימוני בחוות סולארית בנגב. משתנה לפי שורה בלי ביקורת בשטח פתוח: חיטה בבר-אילן. נמוך יותר אך לא מובהק סטטיסטית: ענבים במעלה גלבוע. לא פורסמה תוצאת יבול: זמר והחלקות של תוכנית ההדגמה הארצית."
         },
         "caption": {
           "he": "מה מצאו ניסויי הגידולים?"
@@ -6470,7 +6470,7 @@
         "src": "/assets/charts/israel-agripv-evidence-gap-kmehin-cover-vs-yield-en.svg",
         "afterParagraph": 3,
         "alt": {
-          "en": "More panel cover, less yield at Kmehin Shiran tomatoes · one greenhouse season. Three treatment totals through the end of May. | Source: Amir, Miklin & Bustan, Kenes Media · 11 Jun 2026.; SPFI field-trials CSV · checked 19–20 Dec 2026."
+          "en": "Shiran greenhouse tomatoes at Kmehin, one season to the end of May: 16.2 tonnes per dunam with no panels, 13.4 under about 14% panel ground cover and 11.8 under about 28%."
         },
         "caption": {
           "en": "More panel cover, less yield at Kmehin"
@@ -6486,7 +6486,7 @@
         "src": "/assets/charts/israel-agripv-evidence-gap-kmehin-cover-vs-yield-he.svg",
         "afterParagraph": 3,
         "alt": {
-          "he": "יותר כיסוי פאנלים, פחות יבול בכמהין עגבניות מזן שירן · עונה אחת בחממה. סך היבול בכל אחד משלושת הטיפולים עד סוף מאי. | מקור: אמיר, מיקלין ובוסתן, כנס מדיה · 11 ביוני 2026.; טבלת הניסויים של SPFI · נבדק ב־‪19–20‬ בדצמבר 2026."
+          "he": "עגבניות חממה מזן שירן בכמהין, עונה אחת עד סוף מאי: 16.2 טון לדונם בלי פאנלים, 13.4 תחת כיסוי קרקע של כ-14% ו-11.8 תחת כ-28%."
         },
         "caption": {
           "he": "יותר כיסוי פאנלים, פחות יבול בכמהין"
@@ -6999,7 +6999,7 @@
         "src": "/assets/charts/israel-rooftop-solar-government-help-filing-cutoff-payment-clock-en.svg",
         "afterParagraph": 0,
         "alt": {
-          "en": "The filing date sets the rules Two payment clocks, not two guaranteed outcomes. The proposal was published in October 2026. | Source: Electricity Authority, Decision 70103 (13 Jan 2025);; low-voltage hearing (19 Oct 2026). SPFI data checked 19–20 Dec 2026."
+          "en": "Two payment clocks for a home roof. Requests filed by 31 December 2026 keep the tariff in force: paid for 26 years from the distributor's response, fixed and not linked to the consumer price index. Under the October 2026 draft, payments for new plants would end at the end of 2047."
         },
         "caption": {
           "en": "The filing date sets the rules"
@@ -7015,7 +7015,7 @@
         "src": "/assets/charts/israel-rooftop-solar-government-help-filing-cutoff-payment-clock-he.svg",
         "afterParagraph": 0,
         "alt": {
-          "he": "מועד הבקשה קובע את הכללים שתי דרכים לקביעת תקופת התשלום, לא שתי הבטחות. המועדים שבטיוטת אוקטובר טרם אושרו. | מקור: רשות החשמל, החלטה 70103 (13 בינואר 2025);; שימוע מתח נמוך (19 באוקטובר 2026). בדיקת SPFI: ‏19–20 בדצמבר 2026."
+          "he": "שני שעוני תשלום לגג ביתי. בקשות שהוגשו עד 31 בדצמבר 2026 שומרות את התעריף הנוכחי: תשלום ל-26 שנה מתשובת המחלק, קבוע ולא צמוד למדד. לפי הטיוטה של אוקטובר 2026, התשלומים למתקנים חדשים יסתיימו בסוף 2047."
         },
         "caption": {
           "he": "מועד הבקשה קובע את הכללים"
@@ -7031,7 +7031,7 @@
         "src": "/assets/charts/israel-rooftop-solar-government-help-roof-size-rate-comparison-en.svg",
         "afterParagraph": 1,
         "alt": {
-          "en": "Two rooftops, three rate points Agorot per kWh, averaged for each full system. Filed by 31 Dec 2026 vs two draft examples. | Source: Electricity Authority, Decision 70103 (13 Jan 2025);; low-voltage hearing (19 Oct 2026). SPFI data checked 19–20 Dec 2026."
+          "en": "Average rates in agorot per kWh. A 15 kW roof: 48 today, 45.44 in the draft for the first half of 2027 and 36.77 in 2030. A 100 kW roof: 38.91 today, 36.84 in the first half of 2027 and 29.81 in 2030. The draft figures are examples, not adopted rates."
         },
         "caption": {
           "en": "Two rooftops, three rate points"
@@ -7047,7 +7047,7 @@
         "src": "/assets/charts/israel-rooftop-solar-government-help-roof-size-rate-comparison-he.svg",
         "afterParagraph": 1,
         "alt": {
-          "he": "שני גדלים, שלוש נקודות תעריף אגורות לקוט״ש, בממוצע למערכת כולה. בקשות עד סוף 2026 מול שתי דוגמאות מהטיוטה. | מקור: רשות החשמל, החלטה 70103 (13 בינואר 2025);; שימוע מתח נמוך (19 באוקטובר 2026). בדיקת SPFI: ‏19–20 בדצמבר 2026."
+          "he": "תעריף ממוצע באגורות לקוט\"ש. גג של 15 קילו-וואט: 48 היום, 45.44 בטיוטה למחצית הראשונה של 2027 ו-36.77 ב-2030. גג של 100 קילו-וואט: 38.91 היום, 36.84 במחצית הראשונה של 2027 ו-29.81 ב-2030. נתוני הטיוטה הם דוגמאות, לא תעריפים שאושרו."
         },
         "caption": {
           "he": "שני גדלים, שלוש נקודות תעריף"
@@ -7254,7 +7254,7 @@
         "src": "/assets/charts/israel-solar-capacity-2025-four-counts-en.svg",
         "afterParagraph": 1,
         "alt": {
-          "en": "Four counts, four answers What the headline numbers actually measure. | Sources: IRENA statistics 2026; Energy Ministry draft, May 2026;; Authority register, Oct 2026; Calcalist, 11 Nov 2026.; SPFI supplied table 07 • Data checked 19–20 Dec 2026"
+          "en": "Four counts that measure different things. Installed at the end of 2025: IRENA counts 7,121 MW of solar PV, not counting 242 MW of mirror plants; the Energy Ministry draft gives about 8 GW of all renewables. Additions: the Electricity Authority register shows 1,287 MW of PV entering operation in 2025, and Authority data reported by Calcalist show 612 MW connected from January to September 2026."
         },
         "caption": {
           "en": "Four counts, four answers"
@@ -7270,7 +7270,7 @@
         "src": "/assets/charts/israel-solar-capacity-2025-four-counts-he.svg",
         "afterParagraph": 1,
         "alt": {
-          "he": "ארבע ספירות, ארבע תשובות מה באמת מודדים המספרים שבכותרות. | מקורות: נתוני אירנה ל־2026; טיוטת משרד האנרגיה, מאי 2026;; מרשם רשות החשמל, אוקטובר 2026; כלכליסט, 11 בנובמבר 2026.; טבלה 07 של SPFI • הנתונים נבדקו ב־19–20 בדצמבר 2026"
+          "he": "ארבע ספירות שמודדות דברים שונים. מותקן בסוף 2025: IRENA סופרת 7,121 מגה-וואט פוטו-וולטאי, בלי 242 מגה-וואט של תחנות מראות; טיוטת משרד האנרגיה מציינת כ-8 ג'יגה-וואט של כל המתחדשות. תוספות: מרשם רשות החשמל מראה 1,287 מגה-וואט פוטו-וולטאי שנכנסו להפעלה ב-2025, ונתוני הרשות שפרסם כלכליסט מראים 612 מגה-וואט שחוברו בינואר עד ספטמבר 2026."
         },
         "caption": {
           "he": "ארבע ספירות, ארבע תשובות"
@@ -7318,7 +7318,7 @@
         "src": "/assets/charts/israel-solar-capacity-2025-monthly-additions-en.svg",
         "afterParagraph": 3,
         "alt": {
-          "en": "When new solar came online Monthly PV capacity entering commercial operation. Same MW scale in every row; totals at the edge. | Source: Electricity Authority connected-facilities register;; October 2026 edition • SPFI supplied table 08"
+          "en": "Monthly PV capacity entering commercial operation, from the Electricity Authority register, October 2026 edition. Yearly totals: 513 MW in 2020, 932 in 2021, 1,037 in 2022, 871 in 2023, 967 in 2024, 1,287 in 2025 and 681 from January to October 2026."
         },
         "caption": {
           "en": "When new solar came online"
@@ -7334,7 +7334,7 @@
         "src": "/assets/charts/israel-solar-capacity-2025-monthly-additions-he.svg",
         "afterParagraph": 3,
         "alt": {
-          "he": "מתי נכנס סולארי חדש לפעולה הספק פוטו־וולטאי שנכנס להפעלה מסחרית מדי חודש. אותו סולם מגה־ואט בכל שורה; הסכום מופיע בצד. | מקור: מרשם מתקנים מחוברים של רשות החשמל;; מהדורת אוקטובר 2026 • טבלה 08 של SPFI"
+          "he": "הספק פוטו-וולטאי חודשי שנכנס להפעלה מסחרית, לפי מרשם רשות החשמל, מהדורת אוקטובר 2026. סיכומים שנתיים: 513 מגה-וואט ב-2020, 932 ב-2021, 1,037 ב-2022, 871 ב-2023, 967 ב-2024, 1,287 ב-2025 ו-681 בינואר עד אוקטובר 2026."
         },
         "caption": {
           "he": "מתי נכנס סולארי חדש לפעולה"
@@ -7752,7 +7752,7 @@
         "src": "/assets/charts/israel-solar-company-roles-roles-dot-matrix-en.svg",
         "afterParagraph": 1,
         "alt": {
-          "en": "Who does what in Israeli solar? Public and private actors named in the SPFI guide. | Source: SPFI company roles table (01) · 20 Dec 2026."
+          "en": "A grid of 30 companies and public bodies against the roles SPFI names them in. Developers and owners include Doral, Enlight, Energix, Nofar, OPC Energy, Shikun & Binui Energy, Mashek Energy, EDF, Teralight and PowerGen. Ecoppia does cleaning; Trina Solar, SolarEdge and Apollo Power make equipment; Doral, Cellcom Energy and nGrid supply electricity. Financiers include Israel Discount Bank, Migdal, Noy Fund, Meitav and Generation Capital. Israel Electric Corporation runs the grid, Noga the system, and four state bodies regulate."
         },
         "caption": {
           "en": "Who does what in Israeli solar?"
@@ -7768,7 +7768,7 @@
         "src": "/assets/charts/israel-solar-company-roles-roles-dot-matrix-he.svg",
         "afterParagraph": 1,
         "alt": {
-          "he": "מי עושה מה בסולאר בישראל? הגופים הציבוריים והעסקיים שמופיעים במדריך SPFI. | מקור: טבלת התפקידים של SPFI (01) · 20 בדצמבר 2026."
+          "he": "טבלה של 30 חברות וגופים ציבוריים מול התפקידים שבהם SPFI מציינת אותם. בין היזמים והבעלים: דוראל, אנלייט, אנרג'יקס, נופר, OPC, שיכון ובינוי אנרגיה, משק אנרגיה, EDF, טרה לייט ופאוורג'ן. אקופיה מנקה; טרינה סולאר, סולאראדג' ואפולו פאוור מייצרות ציוד; דוראל, סלקום אנרג'י ו-nGrid מספקות חשמל. בין המממנים: בנק דיסקונט, מגדל, קרן נוי, מיטב וג'נריישן קפיטל. חברת החשמל מפעילה את הרשת, נגה את המערכת, וארבעה גופי מדינה מסדירים."
         },
         "caption": {
           "he": "מי עושה מה בסולאר בישראל?"
@@ -7784,7 +7784,7 @@
         "src": "/assets/charts/israel-solar-company-roles-reported-dc-capacity-en.svg",
         "afterParagraph": 2,
         "alt": {
-          "en": "How much solar do developers report? Selected Israeli disclosures on the DC nameplate scale. Portfolio figures and one named plant, across reporting dates. | Sources: Doral FY2025; Energix H1 2026; SolarQuarter (Ta’anach 1).; SPFI company capacity table (02) · checked 19–20 Dec 2026."
+          "en": "Panel capacity three developers report, on one scale, at different dates and stages: Doral 820 MWp connected at 31 December 2025, Energix 528 MWp operating in its August 2026 report, and Teralight's Ta'anach 1 about 150 MW, one plant reported in February 2025. The figures should not be added."
         },
         "caption": {
           "en": "How much solar do developers report?"
@@ -7800,7 +7800,7 @@
         "src": "/assets/charts/israel-solar-company-roles-reported-dc-capacity-he.svg",
         "afterParagraph": 2,
         "alt": {
-          "he": "כמה סולאר מדווחות חברות הייזום? נתונים נבחרים בישראל לפי הספק פאנלים בזרם ישר. נתוני תיק מתקנים ומתקן מזוהה אחד, ממועדי דיווח שונים. | מקורות: דוראל 2025; אנרג׳יקס מחצית 1, 2026; סולארקוורטר (תענך 1).; טבלת ההספקים של SPFI (02) · נבדקה ב־19–20 בדצמבר 2026."
+          "he": "הספק פאנלים ששלושה יזמים מדווחים, בקנה מידה אחד, בתאריכים ושלבים שונים: דוראל 820 מגה-וואט שיא מחוברים ב-31 בדצמבר 2025, אנרג'יקס 528 מגה-וואט שיא בהפעלה בדוח אוגוסט 2026, ותענך 1 של טרה לייט כ-150 מגה-וואט, תחנה אחת שדווחה בפברואר 2025. אין לחבר את הנתונים."
         },
         "caption": {
           "he": "כמה סולאר מדווחות חברות הייזום?"
@@ -10054,97 +10054,7 @@
         }
       }
     ],
-    "tables": [
-      {
-        "afterParagraph": 0,
-        "caption": {
-          "en": "Ma'ale Gilboa step by step",
-          "he": "מעלה גלבוע צעד אחר צעד"
-        },
-        "headers": {
-          "en": [
-            "Date",
-            "Step",
-            "Source"
-          ],
-          "he": [
-            "תאריך",
-            "שלב",
-            "מקור"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "1 Aug 2021",
-              "Plan G/23188 approved, 148.8 dunams",
-              "Planning Administration agrivoltaic layer"
-            ],
-            [
-              "2024 season",
-              "First measured grape harvest, two plots, five vines per treatment",
-              "Ecology & Environment, Jul 2025"
-            ],
-            [
-              "Feb 2026",
-              "Forum report lists four pilots on about 150 dunams",
-              "Israeli AgriPV Forum"
-            ],
-            [
-              "17 Feb 2026",
-              "10 MW enters commercial operation, agrivoltaic pilot track",
-              "Electricity Authority register"
-            ],
-            [
-              "Jul 2026",
-              "30 tons of grapes harvested under panels",
-              "Doral via Ynet, 27 Jul 2026"
-            ],
-            [
-              "Dec 2026",
-              "Innovation Authority opens agrivoltaic pilot call; site a likely host",
-              "SPFI, 18 Dec 2026"
-            ]
-          ],
-          "he": [
-            [
-              "1 באוגוסט 2021",
-              "תוכנית ג/23188 אושרה, 148.8 דונם",
-              "השכבה האגרו-וולטאית של מינהל התכנון"
-            ],
-            [
-              "עונת 2024",
-              "בציר הענבים הראשון שנמדד, שתי חלקות, חמש גפנים לטיפול",
-              "אקולוגיה וסביבה, יולי 2025"
-            ],
-            [
-              "פברואר 2026",
-              "דוח הפורום מונה ארבעה פיילוטים על כ-150 דונם",
-              "פורום האגרו-וולטאי הישראלי"
-            ],
-            [
-              "17 בפברואר 2026",
-              "10 מגה-וואט נכנסים להפעלה מסחרית, מסלול פיילוט אגרו-וולטאי",
-              "מרשם רשות החשמל"
-            ],
-            [
-              "יולי 2026",
-              "30 טון ענבים נבצרו מתחת לפאנלים",
-              "דוראל דרך ynet, 27 ביולי 2026"
-            ],
-            [
-              "דצמבר 2026",
-              "רשות החדשנות פותחת קול קורא לפיילוטים; האתר מועמד סביר לאירוח",
-              "SPFI, 18 בדצמבר 2026"
-            ]
-          ]
-        },
-        "note": {
-          "en": "No source SPFI found gives yield per dunam for vines under panels or in open rows.",
-          "he": "אף מקור ש-SPFI מצאה אינו מציין יבול לדונם לגפנים מתחת לפאנלים או בשורות פתוחות."
-        }
-      }
-    ]
+    "tables": []
   },
   {
     "id": "masdar-malaysia-floating-solar-murum",
@@ -11946,7 +11856,7 @@
         "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-system-size-ceiling-en.svg",
         "afterParagraph": 1,
         "alt": {
-          "en": "The draft lowers the size ceiling Largest system eligible for the tariff, in kW. From 630 kW in 2027 to 300 kW in 2030 under the draft. | Source: Electricity Authority, low-voltage hearing (19 Oct 2026);; Decision 70103 (13 Jan 2025). SPFI data checked 19–20 Dec 2026."
+          "en": "Largest system eligible for the rooftop tariff: 630 kW in 2026 (in force) and 2027, then 520 kW in 2028, 410 kW in 2029 and 300 kW in 2030 under the October 2026 draft."
         },
         "caption": {
           "en": "The draft lowers the size ceiling"
@@ -11962,7 +11872,7 @@
         "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-system-size-ceiling-he.svg",
         "afterParagraph": 1,
         "alt": {
-          "he": "הטיוטה מקטינה את תקרת ההספק הספק המערכת הגדולה ביותר במסלול התעריף, בקילוואט. מ־630 קילוואט ב־2027 ל־300 ב־2030, לפי הטיוטה. | מקור: רשות החשמל, שימוע מתח נמוך (19 באוקטובר 2026);; החלטה 70103 (13 בינואר 2025). בדיקת SPFI: ‏19–20 בדצמבר 2026."
+          "he": "המערכת הגדולה ביותר שזכאית לתעריף הגגות: 630 קילו-וואט ב-2026 (בתוקף) וב-2027, ואז 520 ב-2028, 410 ב-2029 ו-300 ב-2030 לפי הטיוטה של אוקטובר 2026."
         },
         "caption": {
           "he": "הטיוטה מקטינה את תקרת ההספק"
@@ -11978,7 +11888,7 @@
         "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-rate-path-en.svg",
         "afterParagraph": 3,
         "alt": {
-          "en": "The draft starts below today’s rate Agorot per kWh. Only the examples in the supplied table are shown. No line is drawn through missing years. | Source: Electricity Authority, low-voltage hearing (19 Oct 2026);; Decision 70103 (13 Jan 2025). SPFI data checked 19–20 Dec 2026."
+          "en": "Rate examples in agorot per kWh. A 15 kW system: 48 in 2026 (in force), 45.44 in the first half of 2027 and 36.77 in 2030 under the draft. A 300 kW system: 33.97 in the first half of 2027 and 27.49 in 2030; today it is paid by bands of 48, 37.31 and 34.37 rather than one rate. The draft gives no examples for 2028 and 2029."
         },
         "caption": {
           "en": "The draft starts below today’s rate"
@@ -11994,7 +11904,7 @@
         "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-rate-path-he.svg",
         "afterParagraph": 3,
         "alt": {
-          "he": "תעריפי הטיוטה נמוכים יותר אגורות לקוט״ש. מוצגות רק הדוגמאות בטבלה שסופקה. אין קו המחבר בין שנים שחסר בהן נתון. | מקור: רשות החשמל, שימוע מתח נמוך (19 באוקטובר 2026);; החלטה 70103 (13 בינואר 2025). בדיקת SPFI: ‏19–20 בדצמבר 2026."
+          "he": "דוגמאות תעריף באגורות לקוט\"ש. מערכת של 15 קילו-וואט: 48 ב-2026 (בתוקף), 45.44 במחצית הראשונה של 2027 ו-36.77 ב-2030 לפי הטיוטה. מערכת של 300 קילו-וואט: 33.97 במחצית הראשונה של 2027 ו-27.49 ב-2030; היום היא מקבלת תשלום במדרגות של 48, 37.31 ו-34.37 ולא תעריף אחד. הטיוטה לא נותנת דוגמאות ל-2028 ול-2029."
         },
         "caption": {
           "he": "תעריפי הטיוטה נמוכים יותר"
@@ -12113,97 +12023,6 @@
         "note": {
           "en": "Dates from 2027 on are proposals or reported cut-offs, not final rules.",
           "he": "המועדים מ-2027 ואילך הם הצעות או מועדים מדווחים, לא כללים סופיים."
-        }
-      },
-      {
-        "afterParagraph": 3,
-        "caption": {
-          "en": "The proposed path by year",
-          "he": "המסלול המוצע לפי שנה"
-        },
-        "headers": {
-          "en": [
-            "Year of request",
-            "Largest system on the tariff",
-            "15 kW roof, example (agorot/kWh)",
-            "300 kW system, example (agorot/kWh)"
-          ],
-          "he": [
-            "שנת הבקשה",
-            "המערכת הגדולה ביותר בתעריף",
-            "גג 15 קילו-וואט, דוגמה (אגורות לקוט\"ש)",
-            "מערכת 300 קילו-וואט, דוגמה (אגורות לקוט\"ש)"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "2026 (in force)",
-              "630 kW",
-              "48 for the first 15 kW",
-              "Blended from 48, 37.31 and 34.37 by band"
-            ],
-            [
-              "2027",
-              "630 kW",
-              "45.44 (first half)",
-              "33.97 (first half)"
-            ],
-            [
-              "2028",
-              "520 kW",
-              "Not in the examples SPFI read",
-              "Not in the examples SPFI read"
-            ],
-            [
-              "2029",
-              "410 kW",
-              "Not in the examples SPFI read",
-              "Not in the examples SPFI read"
-            ],
-            [
-              "2030",
-              "300 kW",
-              "36.77",
-              "27.49"
-            ]
-          ],
-          "he": [
-            [
-              "2026 (בתוקף)",
-              "630 קילו-וואט",
-              "48 על 15 הקילו-וואט הראשונים",
-              "משוקלל מ-48, 37.31 ו-34.37 לפי מדרגה"
-            ],
-            [
-              "2027",
-              "630 קילו-וואט",
-              "45.44 (מחצית א')",
-              "33.97 (מחצית א')"
-            ],
-            [
-              "2028",
-              "520 קילו-וואט",
-              "לא בדוגמאות ש-SPFI קראה",
-              "לא בדוגמאות ש-SPFI קראה"
-            ],
-            [
-              "2029",
-              "410 קילו-וואט",
-              "לא בדוגמאות ש-SPFI קראה",
-              "לא בדוגמאות ש-SPFI קראה"
-            ],
-            [
-              "2030",
-              "300 קילו-וואט",
-              "36.77",
-              "27.49"
-            ]
-          ]
-        },
-        "note": {
-          "en": "The 2027 and 2030 rates are the Authority's illustrative examples, quoted as one blended rate for a system of that size.",
-          "he": "התעריפים ל-2027 ול-2030 הם דוגמאות להמחשה של הרשות, כתעריף משוקלל אחד למערכת בגודל הזה."
         }
       }
     ]
@@ -15031,7 +14850,7 @@
         "src": "/assets/charts/storage-policy-tama1-amendment-storage-routes-en.svg",
         "afterParagraph": 2,
         "alt": {
-          "en": "How storage gets built in Israel Tenders, grid quotas and self-consumption are different routes. Capacity figures describe different scopes; do not add them. | Sources: Energy Ministry draft (Nov 2026); Authority decisions; 70104 and 75104; Enerdata (Feb 2025). SPFI check: 19 Dec 2026."
+          "en": "Six routes to building storage in Israel. A state tender: 1,500 MW at 11 sites, four hours at full power, awarded February 2025, operation 2027 to 2028. The bilateral market: 2,000 MW with solar and 600 MW standalone, open. Decision 75104: a second 2,000 MW quota, in force from 18 October 2026 to June 2028. Local feeders: 2,500 MW plus 500 MW for the centre. Decision 70104: up to 8 MVA for businesses and farms. Pumped storage: 644 MW operating."
         },
         "caption": {
           "en": "How storage gets built in Israel"
@@ -15047,7 +14866,7 @@
         "src": "/assets/charts/storage-policy-tama1-amendment-storage-routes-he.svg",
         "afterParagraph": 2,
         "alt": {
-          "he": "איך מקימים מתקני אגירה בישראל מכרזים, מכסות רשת וצריכה עצמית הם מסלולים שונים. נתוני ההספק מתייחסים להיקפים שונים ואינם ניתנים לחיבור. | מקורות: טיוטת משרד האנרגיה (נוב׳ 2026); החלטות 70104 ו־75104;; אנרדאטה (פבר׳ 2025). נבדק ב־SPFI ב־19.12.2026."
+          "he": "שישה מסלולים להקמת אגירה בישראל. מכרז מדינה: 1,500 מגה-וואט ב-11 אתרים, ארבע שעות בהספק מלא, זכייה בפברואר 2025, הפעלה ב-2027 עד 2028. השוק הבילטרלי: 2,000 מגה-וואט עם סולארי ו-600 עצמאיים, פתוח. החלטה 75104: מכסה שנייה של 2,000 מגה-וואט, בתוקף מ-18 באוקטובר 2026 עד יוני 2028. קווי מתח גבוה מקומיים: 2,500 מגה-וואט ועוד 500 למרכז. החלטה 70104: עד 8 MVA לעסקים ולחקלאים. אגירה שאובה: 644 מגה-וואט פועלים."
         },
         "caption": {
           "he": "איך מקימים מתקני אגירה בישראל"
@@ -15063,7 +14882,7 @@
         "src": "/assets/charts/storage-policy-tama1-amendment-reported-project-storage-mwh-en.svg",
         "afterParagraph": 3,
         "alt": {
-          "en": "What companies report for Israeli storage projects Reported energy capacity (MWh), at different project stages. | Sources: company disclosures and reporting in SPFI table 07.; Source dates beside each project; SPFI check: 19 Dec 2026."
+          "en": "Storage that companies report for Israeli projects, at different stages: OPC's Ramat Beka about 4,200 MWh in development; Rapac and Shamir 974 MWh with financing closed; Shikun & Binui with Noy Fund about 460 MWh at Ashalim under construction; Energix's Yasif 400 MWh; Arava Power and Kibbutz Hatzerim more than 60 MWh. Reported apart: Doral's fleet 1,592 MWh connected at the end of 2025, Ormat with Allied 1,200 MWh due 2028, Nofar with Cellcom Energy about 500 MWh."
         },
         "caption": {
           "en": "What companies report for Israeli storage projects"
@@ -15079,7 +14898,7 @@
         "src": "/assets/charts/storage-policy-tama1-amendment-reported-project-storage-mwh-he.svg",
         "afterParagraph": 3,
         "alt": {
-          "he": "מה החברות מדווחות על מיזמי אגירה בישראל קיבולת אנרגיה מדווחת במגה־ואט־שעה, בשלבים שונים. | מקורות: דיווחי חברות ומקורות בטבלה 07 של SPFI.; תאריכי הדיווח ליד כל מיזם; נבדק ב־SPFI ב־19.12.2026."
+          "he": "אגירה שחברות מדווחות לפרויקטים בישראל, בשלבים שונים: רמת בקע של OPC כ-4,200 מגה-וואט-שעה בפיתוח; רפק ושמיר 974 מגה-וואט-שעה אחרי סגירה פיננסית; שיכון ובינוי עם קרן נוי כ-460 מגה-וואט-שעה באשלים בהקמה; יאסיף של אנרג'יקס 400; ארבה פאוור וקיבוץ חצרים יותר מ-60. בנפרד: צי דוראל 1,592 מגה-וואט-שעה מחוברים בסוף 2025, אורמת עם אלייד 1,200 עד 2028, נופר עם סלקום אנרג'י כ-500."
         },
         "caption": {
           "he": "מה החברות מדווחות על מיזמי אגירה בישראל"
