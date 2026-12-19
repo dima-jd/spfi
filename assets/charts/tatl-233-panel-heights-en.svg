@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="389" viewBox="0 0 560 389" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="389" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">How high the panels may go</text>
+<text x="24.0" y="68.5" font-size="15" fill="#666666" text-anchor="start">Maximum or default panel height, metres. TATL 233 figures are from the draft</text>
+<text x="24.0" y="88.8" font-size="15" fill="#666666" text-anchor="start">plan and the committee decision.</text>
+<rect x="24.0" y="96.8" width="12.0" height="12.0" fill="#84b9f3" rx="2"/>
+<text x="42.0" y="106.8" font-size="14" fill="#191919" text-anchor="start">Default today (pilot call)</text>
+<rect x="206.3" y="96.8" width="12.0" height="12.0" fill="#257de0" rx="2"/>
+<text x="224.3" y="106.8" font-size="14" fill="#191919" text-anchor="start">TATL 233</text>
+<text x="204.0" y="143.8" font-size="13.5" fill="#191919" text-anchor="end">Field crops, default</text>
+<path d="M214.0,124.8 H263.4 Q266.4,124.8 266.4,127.8 V145.8 Q266.4,148.8 263.4,148.8 H214.0 Z" fill="#84b9f3"/>
+<text x="272.4" y="143.8" font-size="13" fill="#191919" text-anchor="start">1.5 m</text>
+<text x="204.0" y="181.8" font-size="13.5" fill="#191919" text-anchor="end">Other uses, default</text>
+<path d="M214.0,162.8 H368.2 Q371.2,162.8 371.2,165.8 V183.8 Q371.2,186.8 368.2,186.8 H214.0 Z" fill="#84b9f3"/>
+<text x="377.2" y="181.8" font-size="13" fill="#191919" text-anchor="start">4.5 m</text>
+<text x="204.0" y="219.8" font-size="13.5" fill="#191919" text-anchor="end">TATL 233 as filed</text>
+<path d="M214.0,200.8 H368.2 Q371.2,200.8 371.2,203.8 V221.8 Q371.2,224.8 368.2,224.8 H214.0 Z" fill="#257de0"/>
+<text x="377.2" y="219.8" font-size="13" fill="#191919" text-anchor="start">4.5 m</text>
+<text x="204.0" y="257.8" font-size="13.5" fill="#191919" text-anchor="end">TATL 233 with condition</text>
+<path d="M214.0,238.8 H455.5 Q458.5,238.8 458.5,241.8 V259.8 Q458.5,262.8 455.5,262.8 H214.0 Z" fill="#257de0"/>
+<text x="464.5" y="257.8" font-size="13" fill="#191919" text-anchor="start">7.0 m</text>
+<line x1="214.0" y1="120.8" x2="214.0" y2="266.8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="298.3" font-size="13" fill="#666666" text-anchor="start">The committee raised the maximum to 7 m so orchards fit under the panels, with a 4.5 m</text>
+<text x="24.0" y="315.9" font-size="13" fill="#666666" text-anchor="start">minimum over orchards. The draft keeps the lowest panel edge at 1.5 m or more.</text>
+<text x="24.0" y="333.4" font-size="13" fill="#666666" text-anchor="start">Defaults are from the Innovation Authority&#x27;s AgriPV pilot call (Dec 2026).</text>
+<text x="24.0" y="352.3" font-size="12.5" fill="#666666" text-anchor="start">Sources: National Infrastructure Committee decision, 14 Dec 2026; TATL 233 draft plan, 8</text>
+<text x="24.0" y="369.2" font-size="12.5" fill="#666666" text-anchor="start">Dec 2026; Israel Innovation Authority pilot call. Chart: SPFI</text>
+</svg>

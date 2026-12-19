@@ -545,6 +545,13 @@
       "secondary"
     ]
   },
+  "rooftop-rates-germany-israel-2027": {
+    "section": "solar-in-numbers",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "rooftop-tariffs-2027-proposal": {
     "section": "solar-in-numbers",
     "scope": "israel",
@@ -655,6 +662,13 @@
     "scope": "international",
     "groups": [
       "trending"
+    ]
+  },
+  "tatl-233-agripv-nir-yitzhak-kerem-shalom": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   },
   "tidal-energy-forecast-2031-context": {

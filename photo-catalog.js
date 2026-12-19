@@ -1191,3 +1191,9 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "solar-2026-in-numbers": "commons-heggelbach-agrivoltaics-wheat"
 });
+
+// TATL 233 and rooftop rates, 19 Dec 2026: illustrative photos, not the sites or roofs in the stories
+Object.assign(assignments, {
+  "tatl-233-agripv-nir-yitzhak-kerem-shalom": "commons-agripv-announcements-by-stage",
+  "rooftop-rates-germany-israel-2027": "roof"
+});
