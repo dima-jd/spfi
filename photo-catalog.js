@@ -1197,3 +1197,570 @@ Object.assign(assignments, {
   "tatl-233-agripv-nir-yitzhak-kerem-shalom": "commons-agripv-announcements-by-stage",
   "rooftop-rates-germany-israel-2027": "roof"
 });
+
+// Round 67, 19 Dec 2026: new photos so no photo repeats across articles (image audit 2026-12-19)
+Object.assign(photos, {
+  "r67-aemo-demand-side-outlook-draft": {
+    "src": "./assets/photos/r67-aemo-demand-side-outlook-draft.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suburban_rooftop_solar_power_generation_in_Canberra,_Australia.jpg",
+    "credit": "Benlisquare",
+    "alt": {
+      "en": "Aerial view of suburban houses with rooftop solar panels in Canberra, Australia",
+      "he": "מבט מהאוויר על בתים בפרבר עם פאנלים סולאריים על הגגות בקנברה, אוסטרליה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-agripv-farm-changes-hands": {
+    "src": "./assets/photos/r67-agripv-farm-changes-hands.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_under_solar_panels_1.jpg",
+    "credit": "Aschroet",
+    "alt": {
+      "en": "Sheep grazing beside rows of solar panels on a farm in Germany",
+      "he": "כבשים רועות ליד שורות פאנלים סולאריים בחווה בגרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-agripv-largest-plans-map": {
+    "src": "./assets/photos/r67-agripv-largest-plans-map.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_35385_Fields_in_the_Negev.JPG",
+    "credit": "ilan sharif / PikiWiki Israel",
+    "alt": {
+      "en": "A ripe wheat field with an electricity pole in Israel, seen from a train",
+      "he": "שדה חיטה בשל עם עמוד חשמל בישראל, במבט מרכבת"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.5 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; frame cropped; resized for the web by SPFI."
+  },
+  "r67-agripv-legal-name-gsc-checklist": {
+    "src": "./assets/photos/r67-agripv-legal-name-gsc-checklist.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernte_Agrophotovoltaikanlage.jpg",
+    "credit": "Max Trommsdorff",
+    "alt": {
+      "en": "A combine harvester working under raised solar panels at Heggelbach, Germany",
+      "he": "קומביין עובד מתחת לפאנלים סולאריים מוגבהים בהגלבך, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resampled from 1280 px wide; resized for the web by SPFI."
+  },
+  "r67-agripv-research-plots-140-planned-12-active": {
+    "src": "./assets/photos/r67-agripv-research-plots-140-planned-12-active.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_-_51413380166.jpg",
+    "credit": "Nikita Mistry / UC Davis College of Engineering",
+    "alt": {
+      "en": "Crops growing under a wooden solar test frame with measuring equipment",
+      "he": "גידולים מתחת למסגרת ניסוי סולארית מעץ עם ציוד מדידה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-bar-ilan-wheat-light-across-solar-rows": {
+    "src": "./assets/photos/r67-bar-ilan-wheat-light-across-solar-rows.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2073-4395/16/16/1530",
+    "credit": "Yariv Ben Naim and Yigal Cohen / Agronomy (2026), Fig. 1B",
+    "alt": {
+      "en": "Aerial view of wheat plots between rows of tracking solar panels",
+      "he": "מבט מהאוויר על חלקות חיטה בין שורות של פאנלים סולאריים עוקבים"
+    },
+    "platform": "MDPI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 4.0 on MDPI; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-bavaria-grid-serving-battery-wutzldorf": {
+    "src": "./assets/photos/r67-bavaria-grid-serving-battery-wutzldorf.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesvolt_Batteriespeicher_in_Container.jpg",
+    "credit": "Tomás Freres",
+    "alt": {
+      "en": "Battery storage containers on a concrete pad in Germany",
+      "he": "מכולות אגירה של סוללות על משטח בטון בגרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-border-agripv-fields-plan-not-build": {
+    "src": "./assets/photos/r67-border-agripv-fields-plan-not-build.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:152260_kfar_blum_fields_-_with_the_golan_heights_in_the_b_PikiWiki_Israel.jpg",
+    "credit": "Lizzy Shaanan / PikiWiki Israel",
+    "alt": {
+      "en": "Green farm fields at Kfar Blum in the Upper Galilee",
+      "he": "שדות חקלאיים ירוקים בכפר בלום שבגליל העליון"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.5 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-california-solar-curtailment-april-2026": {
+    "src": "./assets/photos/r67-california-solar-curtailment-april-2026.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Topaz_Solar_Farm%2C_maintenance_of_a_huge_solar_farm_with_5_million_solar_panels_(1712).jpg",
+    "credit": "Sarah Swenty / USFWS",
+    "alt": {
+      "en": "Workers among rows of solar panel mounts at a large California solar farm",
+      "he": "עובדים בין שורות של מתקני פאנלים בחוות שמש גדולה בקליפורניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-ciminna-sicily-agripv-switched-on": {
+    "src": "./assets/photos/r67-ciminna-sicily-agripv-switched-on.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moutons_dans_la_centrale_photovoltaique_de_Tournus_1.jpg",
+    "credit": "Tangopaso",
+    "alt": {
+      "en": "A flock of sheep grazing among solar panels in France",
+      "he": "עדר כבשים רועה בין פאנלים סולאריים בצרפת"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "checkedAt": "2026-12-19",
+    "rights": "Public domain (PD-self) on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-counting-agripv-register-122-plans": {
+    "src": "./assets/photos/r67-counting-agripv-register-122-plans.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.pexels.com/photo/architecture-plan-on-wooden-surface-4792483/",
+    "credit": "Anete Lusina / Pexels",
+    "alt": {
+      "en": "A printed plan on a wooden table with a pen and a tape measure",
+      "he": "תוכנית מודפסת על שולחן עץ עם עט וסרט מדידה"
+    },
+    "platform": "Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "checkedAt": "2026-12-19",
+    "rights": "Pexels License on Pexels; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-dudaim-landfill-solar-storage-tender": {
+    "src": "./assets/photos/r67-dudaim-landfill-solar-storage-tender.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faria_000106_153918_493479_4578_(35502216164).jpg",
+    "credit": "Lucas Faria / U.S. Department of Energy",
+    "alt": {
+      "en": "Rows of solar panels on the grassy cap of a closed landfill in Massachusetts",
+      "he": "שורות פאנלים סולאריים על כיסוי הדשא של מטמנה סגורה במסצ'וסטס"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "checkedAt": "2026-12-19",
+    "rights": "Public domain (U.S. federal work) on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-eu-agrivoltaics-potential-ceiling": {
+    "src": "./assets/photos/r67-eu-agrivoltaics-potential-ceiling.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_2.jpg",
+    "credit": "Tobi Kellner",
+    "alt": {
+      "en": "Aerial view of raised solar panel rows over a grain field at Heggelbach, Germany",
+      "he": "מבט מהאוויר על שורות פאנלים מוגבהות מעל שדה דגן בהגלבך, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-feeder-last-kilowatt-allocation": {
+    "src": "./assets/photos/r67-feeder-last-kilowatt-allocation.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transformer_station_at_Emek_Hefer_(FL45798575).jpg",
+    "credit": "Danny Gotfried / Dan Hadani Collection / National Library of Israel / The Pritzker Family National Photography Collection",
+    "alt": {
+      "en": "A technician at the control panel of a transformer station in Emek Hefer, 1977",
+      "he": "טכנאי ליד לוח הבקרה של תחנת השנאה בעמק חפר, 1977"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-germany-bundestag-solar-feed-in-caps": {
+    "src": "./assets/photos/r67-germany-bundestag-solar-feed-in-caps.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_and_house_-_Smaack_-_201206.jpg",
+    "credit": "Smaack",
+    "alt": {
+      "en": "Solar panels on a house roof in Berlin under a blue sky",
+      "he": "פאנלים סולאריים על גג בית בברלין תחת שמיים כחולים"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-grapes-under-panels-gilboa-australia": {
+    "src": "./assets/photos/r67-grapes-under-panels-gilboa-australia.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2311-7524/11/2/160#fig_body_display_horticulturae-11-00160-f001",
+    "credit": "Andrea Magarelli, Andrea Mazzeo and Giuseppe Ferrara / Horticulturae (2025), Fig. 1",
+    "alt": {
+      "en": "Aerial view of an agrivoltaic vineyard trial in Puglia, Italy",
+      "he": "מבט מהאוויר על ניסוי כרם אגרו־וולטאי בפוליה, איטליה"
+    },
+    "platform": "MDPI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 4.0 on MDPI; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-hatzerim-kibbutz-battery-ngrid": {
+    "src": "./assets/photos/r67-hatzerim-kibbutz-battery-ngrid.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_cell_panel_in_Israel01.jpg",
+    "credit": "Юкатан",
+    "alt": {
+      "en": "Solar panels covering the roof of a cowshed in Israel",
+      "he": "פאנלים סולאריים מכסים גג של רפת בישראל"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-heat-pump-grant-proposal-consultation": {
+    "src": "./assets/photos/r67-heat-pump-grant-proposal-consultation.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fane_heat_pump_air._Water_for_heating_a_residential_home.jpg",
+    "credit": "Shixart1985",
+    "alt": {
+      "en": "Close-up of the fan grille of an air-to-water heat pump",
+      "he": "תקריב של רשת המאוורר של משאבת חום אוויר־מים"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-how-to-read-electricity-authority-register": {
+    "src": "./assets/photos/r67-how-to-read-electricity-authority-register.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%95%D7%A0%D7%94_%D7%97%D7%A9%D7%9E%D7%9C_%D7%9E%D7%AA%22%D7%9E_-_%D7%9E%D7%95%D7%A0%D7%94_%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A8%D7%90%D7%A9.jpg",
+    "credit": "Yoram Shoval",
+    "alt": {
+      "en": "An Israel Electric Corporation prepaid electricity meter",
+      "he": "מונה חשמל בתשלום מראש של חברת החשמל"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-innovation-authority-agripv-pilot-call": {
+    "src": "./assets/photos/r67-innovation-authority-agripv-pilot-call.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_-_51413384296.jpg",
+    "credit": "Nikita Mistry / UC Davis College of Engineering",
+    "alt": {
+      "en": "A researcher standing in a crop field beside an agrivoltaic test frame",
+      "he": "חוקר עומד בשדה גידולים ליד מסגרת ניסוי אגרו־וולטאית"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-israel-solar-month-by-month-2020-2026": {
+    "src": "./assets/photos/r67-israel-solar-month-by-month-2020-2026.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecological_Farm_Solar_Panel.jpg",
+    "credit": "Gellerj",
+    "alt": {
+      "en": "A tilted solar panel array at an ecological farm near Modi'in",
+      "he": "מערך פאנלים סולאריים מוטה בחווה אקולוגית ליד מודיעין"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-israel-solar-potential-by-region": {
+    "src": "./assets/photos/r67-israel-solar-potential-by-region.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg",
+    "credit": "David Shankbone",
+    "alt": {
+      "en": "Solar panel arrays at Israel's National Solar Energy Center in the Negev",
+      "he": "מערכי פאנלים סולאריים במרכז הלאומי לאנרגיה סולארית בנגב"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 3.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-kmehin-greenhouse-tomatoes-tracking-panels": {
+    "src": "./assets/photos/r67-kmehin-greenhouse-tomatoes-tracking-panels.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2311-7524/12/12/1571",
+    "credit": "Christopoulos et al. / Horticulturae (2026), Fig. 1",
+    "alt": {
+      "en": "Solar panels in the roof of a tomato greenhouse in Greece",
+      "he": "פאנלים סולאריים בגג חממת עגבניות ביוון"
+    },
+    "platform": "MDPI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 4.0 on MDPI; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resampled from 1538 px wide; resized for the web by SPFI."
+  },
+  "r67-municipal-solar-what-cities-buy": {
+    "src": "./assets/photos/r67-municipal-solar-what-cities-buy.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_National_Library_of_Israel_Complex_4.jpg",
+    "credit": "Chezki Mozes",
+    "alt": {
+      "en": "Aerial view of the Knesset in Jerusalem with solar panels on its roofs",
+      "he": "מבט מהאוויר על הכנסת בירושלים עם פאנלים סולאריים על גגותיה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-publish-the-megawatts": {
+    "src": "./assets/photos/r67-publish-the-megawatts.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:117301_solar_panels_near_route_6_PikiWiki_Israel.jpg",
+    "credit": "Davidi Vardi / PikiWiki Israel",
+    "alt": {
+      "en": "Solar panels on a roof behind fruit trees near Route 6",
+      "he": "פאנלים סולאריים על גג מאחורי עצי פרי ליד כביש 6"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.5 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-rahat-pvt-solar-heat-power-tender": {
+    "src": "./assets/photos/r67-rahat-pvt-solar-heat-power-tender.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAHP_-_PVT_Panels.jpg",
+    "credit": "Rich Skiz",
+    "alt": {
+      "en": "Hybrid solar panels that make both heat and power on a test rig in Milan",
+      "he": "פאנלים סולאריים היברידיים שמפיקים חום וחשמל על מתקן ניסוי במילאנו"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-ramat-beka-land-paid-not-built": {
+    "src": "./assets/photos/r67-ramat-beka-land-paid-not-built.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gevaot_Goral_Aerial_View.jpg",
+    "credit": "Amos Meron",
+    "alt": {
+      "en": "Aerial view of open hills at Gevaot Goral in the northern Negev",
+      "he": "מבט מהאוויר על גבעות פתוחות בגבעות גורל שבצפון הנגב"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-rooftop-rates-germany-israel-2027": {
+    "src": "./assets/photos/r67-rooftop-rates-germany-israel-2027.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solarhouse5254.JPG",
+    "credit": "יעקב",
+    "alt": {
+      "en": "Solar panels on the roof of a house in Tekuma, Israel",
+      "he": "פאנלים סולאריים על גג בית בתקומה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-solar-2026-in-numbers-battery-storage": {
+    "src": "./assets/photos/r67-solar-2026-in-numbers-battery-storage.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reid_Gardner_BESS.jpg",
+    "credit": "Sig. Chiocciola",
+    "alt": {
+      "en": "Rows of grid battery containers at the Reid Gardner site in Nevada",
+      "he": "שורות מכולות של סוללות רשת באתר ריד גרדנר בנבדה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-solar-2026-in-numbers-israel-city-solar": {
+    "src": "./assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_Yehud_01.jpg",
+    "credit": "Chenspec",
+    "alt": {
+      "en": "Solar panels on city rooftops in Yehud, Israel",
+      "he": "פאנלים סולאריים על גגות בעיר יהוד"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-solar-approval-what-it-binds": {
+    "src": "./assets/photos/r67-solar-approval-what-it-binds.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decatur_County_solar_plant_high_voltage_warning_sign.jpg",
+    "credit": "The Bushranger",
+    "alt": {
+      "en": "A high-voltage danger sign on the fence of a solar farm in Georgia, US",
+      "he": "שלט סכנת מתח גבוה על גדר של חוות שמש בג'ורג'יה, ארה\"ב"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom": {
+    "src": "./assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:106962_moshav_yated_-_weeding_onions_PikiWiki_Israel.jpg",
+    "credit": "Lizzy Shaanan / PikiWiki Israel",
+    "alt": {
+      "en": "Soldiers weeding an onion field at Moshav Yated near the Gaza border",
+      "he": "חיילים מנכשים שדה בצל במושב יתד ליד גבול עזה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.5 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  },
+  "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom-orchard": {
+    "src": "./assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom-orchard.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agri-PV-Anlage_Kressbronn.jpg",
+    "credit": "Lisamiri",
+    "alt": {
+      "en": "Apple trees in rows under raised solar panels at Kressbronn, Germany",
+      "he": "עצי תפוח בשורות מתחת לפאנלים סולאריים מוגבהים בקרסברון, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+  },
+  "r67-tomato-tunnel-organic-pv-two-summers": {
+    "src": "./assets/photos/r67-tomato-tunnel-organic-pv-two-summers.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2073-4395/16/13/1299",
+    "credit": "Field, Abernathy, Ravishankar, Cassity-Duffey and Vaughn / Agronomy (2026), Fig. 1B",
+    "alt": {
+      "en": "Tomato plants in a plastic high tunnel with thin solar strips above them",
+      "he": "שתילי עגבניות במנהרה גבוהה מפלסטיק עם רצועות סולאריות דקות מעליהם"
+    },
+    "platform": "MDPI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 4.0 on MDPI; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resampled from 998 px wide; resized for the web by SPFI."
+  },
+  "r67-winter-sunlight-haifa-bet-dagan": {
+    "src": "./assets/photos/r67-winter-sunlight-haifa-bet-dagan.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haifa_Israel_-_City_in_the_Clouds_(2092660231).jpg",
+    "credit": "David King",
+    "alt": {
+      "en": "Haifa under low clouds on an overcast winter day",
+      "he": "חיפה תחת עננים נמוכים ביום חורף מעונן"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-19",
+    "rights": "CC BY 2.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); unchanged original JPG; resized for the web by SPFI."
+  }
+});
+Object.assign(assignments, {
+  "aemo-demand-side-outlook-draft": "r67-aemo-demand-side-outlook-draft",
+  "agripv-farm-changes-hands": "r67-agripv-farm-changes-hands",
+  "agripv-largest-plans-map": "r67-agripv-largest-plans-map",
+  "agripv-legal-name-gsc-checklist": "r67-agripv-legal-name-gsc-checklist",
+  "agripv-research-plots-140-planned-12-active": "r67-agripv-research-plots-140-planned-12-active",
+  "bar-ilan-wheat-light-across-solar-rows": "r67-bar-ilan-wheat-light-across-solar-rows",
+  "bavaria-grid-serving-battery-wutzldorf": "r67-bavaria-grid-serving-battery-wutzldorf",
+  "border-agripv-fields-plan-not-build": "r67-border-agripv-fields-plan-not-build",
+  "california-solar-curtailment-april-2026": "r67-california-solar-curtailment-april-2026",
+  "ciminna-sicily-agripv-switched-on": "r67-ciminna-sicily-agripv-switched-on",
+  "counting-agripv-register-122-plans": "r67-counting-agripv-register-122-plans",
+  "dudaim-landfill-solar-storage-tender": "r67-dudaim-landfill-solar-storage-tender",
+  "eu-agrivoltaics-potential-ceiling": "r67-eu-agrivoltaics-potential-ceiling",
+  "feeder-last-kilowatt-allocation": "r67-feeder-last-kilowatt-allocation",
+  "germany-bundestag-solar-feed-in-caps": "r67-germany-bundestag-solar-feed-in-caps",
+  "grapes-under-panels-gilboa-australia": "r67-grapes-under-panels-gilboa-australia",
+  "hatzerim-kibbutz-battery-ngrid": "r67-hatzerim-kibbutz-battery-ngrid",
+  "heat-pump-grant-proposal-consultation": "r67-heat-pump-grant-proposal-consultation",
+  "how-to-read-electricity-authority-register": "r67-how-to-read-electricity-authority-register",
+  "innovation-authority-agripv-pilot-call": "r67-innovation-authority-agripv-pilot-call",
+  "israel-solar-month-by-month-2020-2026": "r67-israel-solar-month-by-month-2020-2026",
+  "israel-solar-potential-by-region": "r67-israel-solar-potential-by-region",
+  "kmehin-greenhouse-tomatoes-tracking-panels": "r67-kmehin-greenhouse-tomatoes-tracking-panels",
+  "municipal-solar-what-cities-buy": "r67-municipal-solar-what-cities-buy",
+  "publish-the-megawatts": "r67-publish-the-megawatts",
+  "rahat-pvt-solar-heat-power-tender": "r67-rahat-pvt-solar-heat-power-tender",
+  "ramat-beka-land-paid-not-built": "r67-ramat-beka-land-paid-not-built",
+  "rooftop-rates-germany-israel-2027": "r67-rooftop-rates-germany-israel-2027",
+  "solar-approval-what-it-binds": "r67-solar-approval-what-it-binds",
+  "tatl-233-agripv-nir-yitzhak-kerem-shalom": "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom",
+  "tomato-tunnel-organic-pv-two-summers": "r67-tomato-tunnel-organic-pv-two-summers",
+  "winter-sunlight-haifa-bet-dagan": "r67-winter-sunlight-haifa-bet-dagan"
+});
+// Round 67: no new photo found yet for these three, so they show none rather than repeat another article's photo.
+Object.assign(assignments, {
+  "masdar-malaysia-floating-solar-murum": null,
+  "portugal-apples-under-panels-preliminary": null,
+  "solar-sports-roofs-shade-first": null
+});
