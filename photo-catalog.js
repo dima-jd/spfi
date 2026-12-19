@@ -1353,7 +1353,7 @@ Object.assign(photos, {
     "src": "./assets/photos/r67-counting-agripv-register-122-plans.jpg",
     "w800": true,
     "sourceUrl": "https://www.pexels.com/photo/architecture-plan-on-wooden-surface-4792483/",
-    "credit": "Anete Lusina / Pexels",
+    "credit": "Anete Lusina",
     "alt": {
       "en": "A printed plan on a wooden table with a pen and a tape measure",
       "he": "תוכנית מודפסת על שולחן עץ עם עט וסרט מדידה"
