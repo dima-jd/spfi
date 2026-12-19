@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" xml:lang="en" width="1800" height="3178" viewBox="0 0 760 1342">
+<title id="title">Ashalim: mirrors, panels and what’s next</title><desc id="desc">Ashalim contractual generating capacities: CSP Plot A and B, 121 MW each, operating from Q2 2019; SolarPACES separately lists a 110 MW nominal power-cycle figure for Plot A. PV1, 30 MW, operating from 28 December 2017; PV2, 40 MW, operating from July 2023; PV3, 100 MW, under construction in the 2025 financial statements. A separate 150 MW photovoltaic and battery project is not yet reported operating; reports put storage energy at about 400 or about 460 MWh.</desc>
+<defs><pattern id="construction" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#dce8df"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#24634e" stroke-width="1.2"/></pattern></defs>
+<rect width="760" height="1342" fill="#f8f6f0"/>
+<line x1="36" y1="28" x2="724" y2="28" stroke="#24634e" stroke-width="3" />
+<text id="label-1" x="36" y="61" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">SPFI / DATA DESK</text>
+<text id="label-2" x="724" y="61" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">04</text>
+<text id="label-3" x="36" y="112" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Ashalim: mirrors, panels and</text>
+<text id="label-4" x="36" y="159" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">what’s next</text>
+<text id="label-5" x="36" y="206" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Five solar plants plus a separate solar-and-storage project.</text>
+<text id="label-6" x="36" y="235" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Operating, under construction and planned capacity are</text>
+<text id="label-7" x="36" y="264" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">shown separately.</text>
+<rect x="36" y="313" width="688" height="31" fill="#dce8df" stroke="none" rx="5"/>
+<text id="label-9" x="48" y="335" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">Operating · concentrating solar power</text>
+<rect x="36" y="360" width="688" height="88" fill="#ffffff" stroke="none" rx="8"/>
+<text id="label-11" x="54" y="387" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Plot A · Negev Energy</text>
+<text id="label-12" x="705" y="388" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">121 MW</text>
+<text id="label-13" x="54" y="411" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Parabolic troughs · operating from Q2 2019</text>
+<rect x="54" y="425" width="453.75" height="8" fill="#24634e" stroke="none" rx="2"/>
+<text id="label-15" x="53" y="469" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Separate basis: SolarPACES lists 110 MW nominal power-cycle capacity.</text>
+<rect x="36" y="505" width="688" height="88" fill="#ffffff" stroke="none" rx="8"/>
+<text id="label-17" x="54" y="532" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Plot B · Megalim</text>
+<text id="label-18" x="705" y="533" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">121 MW</text>
+<text id="label-19" x="54" y="556" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Solar tower · operating from Q2 2019</text>
+<rect x="54" y="570" width="453.75" height="8" fill="#24634e" stroke="none" rx="2"/>
+<rect x="36" y="615" width="688" height="31" fill="#dce8df" stroke="none" rx="5"/>
+<text id="label-22" x="48" y="637" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">Operating · photovoltaic fields</text>
+<rect x="36" y="662" width="688" height="88" fill="#ffffff" stroke="none" rx="8"/>
+<text id="label-24" x="54" y="689" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">PV1 · Ashalim Sun</text>
+<text id="label-25" x="705" y="690" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">30 MW</text>
+<text id="label-26" x="54" y="713" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Operating from 28 Dec 2017</text>
+<rect x="54" y="727" width="112.5" height="8" fill="#24634e" stroke="none" rx="2"/>
+<rect x="36" y="759" width="688" height="88" fill="#ffffff" stroke="none" rx="8"/>
+<text id="label-29" x="54" y="786" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">PV2 · Ashalim Solar Park</text>
+<text id="label-30" x="705" y="787" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">40 MW</text>
+<text id="label-31" x="54" y="810" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Operating from July 2023</text>
+<rect x="54" y="824" width="150.0" height="8" fill="#24634e" stroke="none" rx="2"/>
+<rect x="36" y="869" width="688" height="31" fill="#dce8df" stroke="none" rx="5"/>
+<text id="label-34" x="48" y="891" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">Under construction · photovoltaic field</text>
+<rect x="36" y="916" width="688" height="88" fill="#ffffff" stroke="none" rx="8"/>
+<text id="label-36" x="54" y="943" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">PV3 · Ashalim 3 Green Energy</text>
+<text id="label-37" x="705" y="944" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">100 MW</text>
+<text id="label-38" x="54" y="967" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Financial close in late 2025; project entered construction</text>
+<rect x="54" y="981" width="375.0" height="8" fill="url(#construction)" stroke="#24634e" rx="2"/>
+<rect x="36" y="1026" width="688" height="31" fill="#dce8df" stroke="none" rx="5"/>
+<text id="label-41" x="48" y="1048" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">Separate project · not reported operating</text>
+<rect x="36" y="1073" width="688" height="88" fill="#ffffff" stroke="none" rx="8"/>
+<text id="label-43" x="54" y="1100" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Solar PV + battery storage</text>
+<text id="label-44" x="705" y="1101" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">150 MW</text>
+<text id="label-45" x="54" y="1124" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Panel rating · storage reports differ: about 400 or 460 MWh</text>
+<rect x="54" y="1137" width="562.5" height="9" fill="#ffffff" stroke="#24634e" rx="2"/>
+<text id="label-47" x="36" y="1184" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Bars use one MW scale. Main five figures are contractual generation capacity.</text>
+<text id="label-48" x="36" y="1207" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">The separate 150 MW figure is a panel rating. MWh measures stored energy.</text>
+<line x1="36" y1="1238" x2="724" y2="1238" stroke="#d3d8cf" stroke-width="1.5" />
+<text id="label-50" x="36" y="1262" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Accountant General FY2025 financial statements, note 12, PDF pp. 162–163.</text>
+<text id="label-51" x="36" y="1286" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">SolarPACES/NLR (Plot A); Shikun &amp; Binui filing and earlier reporting (PV + battery).</text>
+<text id="label-52" x="36" y="1310" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">SPFI check: 20 Dec 2026</text>
+</svg>
