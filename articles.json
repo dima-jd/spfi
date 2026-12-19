@@ -4131,7 +4131,40 @@
         }
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r75-heat-pump-grant-proposal-consultation.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "A technician wiring the open casing of a heat-pump water heater, with its fan and compressor inside"
+        },
+        "caption": {
+          "en": "A heat-pump water heater being installed for testing at Oak Ridge National Laboratory in the US. Illustrative: not a model named in the Israeli draft."
+        },
+        "credit": "ENERGY.GOV / U.S. Department of Energy, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_heat_pump_water_heater_that_works_much_like_a_window_air_conditioner.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain (US government work) on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/r75-heat-pump-grant-proposal-consultation.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "טכנאי מחווט את המעטפת הפתוחה של דוד משאבת חום, עם המאוורר והמדחס שבתוכו"
+        },
+        "caption": {
+          "he": "דוד משאבת חום מותקן לבדיקה במעבדה הלאומית אוק רידג' בארה\"ב. להמחשה: לא דגם שמוזכר בטיוטה הישראלית."
+        },
+        "credit": "ENERGY.GOV / משרד האנרגיה האמריקאי, נחלת הכלל",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_heat_pump_water_heater_that_works_much_like_a_window_air_conditioner.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain (US government work) on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      }
+    ],
     "tables": [
       {
         "afterParagraph": 1,
@@ -4609,6 +4642,38 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      },
+      {
+        "src": "/assets/photos/r75-ila-land-records-solar.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "A paved path between low houses, palm trees and gardens at Kibbutz Magen"
+        },
+        "caption": {
+          "en": "Kibbutz Magen in the Eshkol region, February 2025. Location context only: the Magen 1 land parcel is not shown."
+        },
+        "credit": "Roded Shlomo / PikiWiki Israel, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:126356_kibbutz_magen_landscapes_PikiWiki_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/r75-ila-land-records-solar.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "שביל סלול בין בתים נמוכים, דקלים וגינות בקיבוץ מגן"
+        },
+        "caption": {
+          "he": "קיבוץ מגן במועצה האזורית אשכול, פברואר 2025. להקשר המקום בלבד: חלקת הקרקע של מגן 1 אינה מופיעה בתמונה."
+        },
+        "credit": "שלמה רודד / פיקיוויקי ישראל, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:126356_kibbutz_magen_landscapes_PikiWiki_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         }
       }
     ],
@@ -7244,7 +7309,40 @@
         }
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r75-israel-july-solar-data-window.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Close-up of the blue-grey cells and silver contact lines of a solar panel"
+        },
+        "caption": {
+          "en": "Solar cells on a panel at the National Solar Energy Center at Sde Boker in the Negev, 2009. Illustrative: not one of the units in Noga's files."
+        },
+        "credit": "David Shankbone / Wikimedia Commons, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_panel_at_the_National_Solar_Energy_Center_in_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 3.0 on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/r75-israel-july-solar-data-window.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "תקריב של התאים הכחולים-אפורים ופסי המגע הכסופים של פאנל סולארי"
+        },
+        "caption": {
+          "he": "תאים סולאריים על פאנל במרכז הלאומי לאנרגיה סולארית בשדה בוקר שבנגב, 2009. להמחשה: לא אחת היחידות שבקובצי נגה."
+        },
+        "credit": "David Shankbone / ויקישיתוף, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_panel_at_the_National_Solar_Energy_Center_in_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 3.0 on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      }
+    ],
     "date": "2026-12-20",
     "tables": [
       {
@@ -15067,6 +15165,38 @@
     ],
     "images": [
       {
+        "src": "/assets/photos/r75-solar-targets-vs-connections-2026.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "High-voltage power lines and a pylon over dry grass under a blue sky"
+        },
+        "caption": {
+          "en": "Power lines near Shoham Forest, central Israel, 2019. Illustrative: not a particular connection in the story."
+        },
+        "credit": "Davidi Vardi / PikiWiki Israel, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_76569_electricity_poles.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/r75-solar-targets-vs-connections-2026.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "קווי מתח גבוה ועמוד חשמל מעל עשב יבש תחת שמיים כחולים"
+        },
+        "caption": {
+          "he": "קווי חשמל ליד יער שוהם במרכז הארץ, 2019. להמחשה: לא חיבור מסוים מהכתבה."
+        },
+        "credit": "דוידי ורדי / פיקיוויקי ישראל, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_76569_electricity_poles.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
         "src": "/assets/charts/israel-solar-requests-vs-connections-2026-en.svg",
         "afterParagraph": 3,
         "alt": {
@@ -15911,7 +16041,40 @@
         }
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r75-tandem-module-record.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A researcher in a lab coat and gloves working at a bench in a solar-cell laboratory"
+        },
+        "caption": {
+          "en": "Perovskite solar-cell research at Stanford, from a 2016 video. Illustrative: not the record cells or modules in the table."
+        },
+        "credit": "Mark Shwartz / Stanford ENERGY, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scientist_working_in_a_laboratory.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; frame from a Stanford ENERGY video; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/r75-tandem-module-record.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "he": "חוקר בחלוק ובכפפות עובד ליד שולחן במעבדה לתאים סולאריים"
+        },
+        "caption": {
+          "he": "מחקר תאים סולאריים מפרובסקיט בסטנפורד, מתוך סרטון מ-2016. להמחשה: לא התאים או המודולים שבטבלה."
+        },
+        "credit": "Mark Shwartz / Stanford ENERGY, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scientist_working_in_a_laboratory.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; frame from a Stanford ENERGY video; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      }
+    ],
     "tables": [
       {
         "afterParagraph": 5,
