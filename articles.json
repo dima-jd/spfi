@@ -8659,6 +8659,316 @@
     "images": []
   },
   {
+    "id": "rooftop-rates-germany-israel-2027",
+    "topic": "industry",
+    "title": {
+      "en": "Germany fixes 7 cents for small roofs; Israel pays about twice that, for now",
+      "he": "גרמניה קבעה 7 סנט לגגות קטנים; ישראל משלמת בערך פי שניים, בינתיים"
+    },
+    "excerpt": {
+      "en": "Germany's new EEG pays small rooftop systems 7 euro cents per kWh in 2027, falling to 6 cents in 2030. Israel's current rate for roofs up to 15 kW is 48 agorot, about 13.3 cents, and even the Electricity Authority's draft for 2030 stays above 10 cents. SPFI compared the two like for like, with the caveat that Israel's new rates are not decided yet.",
+      "he": "חוק ה־EEG החדש של גרמניה משלם למערכות גג קטנות 7 סנט אירו לקילוואט־שעה ב־2027, ו־6 סנט ב־2030. התעריף הנוכחי בישראל לגגות עד 15 קילוואט הוא 48 אגורות, כ־13.3 סנט, וגם הטיוטה של רשות החשמל ל־2030 נשארת מעל 10 סנט. SPFI השוותה בין השניים באותם תנאים, בהסתייגות שהתעריפים החדשים בישראל עוד לא הוכרעו."
+    },
+    "body": {
+      "en": [
+        "On 18 December the Bundesrat let Germany's EEG 2027 and its grid connection package pass without sending them to the mediation committee, ZfK reported, eight days after the Bundestag voted. For small rooftops the outcome is now written into the law text the Bundesrat cleared. Systems under 20 kW on a building that start operating by the end of 2030 keep a fixed feed-in tariff for 20 years: 7 euro cents per kWh for systems started in 2027 or 2028, 6.5 cents in 2029 and 6 cents in 2030, after a deduction the law builds in. From 1 August 2027 the law also cuts the underlying rate by 1% every six months for new systems, so a roof started that August would get about 6.92 cents, by SPFI's calculation. Until 31 December a new German roof up to 10 kW still gets 7.70 cents for its surplus, or 12.22 cents if it exports everything, according to the rate table compiled by the German Solar Energy Society (DGS); the new law drops that full-export premium for small roofs. Israel's rooftop rates for 2027 are still a draft. The Electricity Authority's plenum discussed them on 16 December, and no decision has been published.",
+        "SPFI compared the rate each country pays per kilowatt-hour under its standard arrangement for small roofs. Euro figures are converted at the European Central Bank's reference rate for 17 December 2026, €1 = ₪3.6033, so one euro cent is about 3.6 agorot. Both rates are fixed in their own currency for the payment period. Germany pays its rate only on power fed into the grid; in Israel the payment depends on the settlement method the owner chooses with the distributor. So this is a comparison of payment rates, not of total household savings.",
+        "Israel's current rates come from Electricity Authority decision 70103 of 13 January 2025, for systems that use power on site and send the surplus to the grid. The rates are paid in steps, like tax brackets: the first 15 kW of a roof gets 48 agorot per kWh, about 13.3 euro cents; capacity from 15 to 100 kW gets 37.31 agorot for connection requests filed in 2026; 100 to 300 kW gets 34.37 and 300 to 630 kW 28.44. A new 100 kW roof therefore averages 38.91 agorot, about 10.8 cents. The tariff runs for 26 years from the distributor's response, is not linked to the consumer price index and applies to requests filed until 31 December 2026. A small Israeli roof connecting under today's rules earns almost twice Germany's 2027 rate, for six years longer.",
+        "The Authority's October draft lowers that. It would cut the rates by 5% a year to 2030 and link 40% of each rate to exchange rates, 20% to the dollar and 20% to the euro, because the equipment is imported; the formula would be reset every October for the next year's applicants. Its hearing gives worked examples, which it calls illustrative: a 15 kW home roof would average 45.44 agorot (12.6 cents) for requests in the first half of 2027, falling to 36.77 agorot (10.2 cents) in 2030; a 100 kW roof would average 36.84 agorot (10.2 cents), falling to 29.81 (8.3 cents). Payments would run only until the end of 2047, about 20 years for a 2027 connection. The largest roof that can get a tariff would shrink from 630 kW in 2027 to 300 kW in 2030, and from 1 January 2028 roofs above 15 kW would be queued for scarce grid connections by the lowest tariff they accept, while homes up to 15 kW stay outside that competition.",
+        "Even the draft's 2030 example for a home roof, 10.2 cents, is about 1.7 times Germany's 2030 rate of 6 cents, before Germany's half-yearly cuts. Germany is also nudging small owners away from the fixed tariff: the government says it pays a temporary bonus to systems that sell their power through direct marketing instead.",
+        "For mid-size roofs both countries are rationing the grid, in different ways. Under the German text, rooftop systems from 20 to under 50 kW get no fixed tariff at all, only the market value of their power passed through, and rooftop systems from 20 to under 100 kW must permanently limit what they feed into the grid to 50% of their capacity. Small roofs under 20 kW that take the fixed tariff face the same 50% limit until a smart meter is installed and tested. Israel's draft keeps a tariff for mid-size roofs but would make them compete for a connection. Germany limits how much power a connected roof may push into the grid. Israel's draft limits which roofs get connected at all.",
+        "Neither side is settled. The German law takes effect on 1 January 2027, but its new support rules may only be applied once the European Commission approves them under state-aid rules. Under the text, a system under 75 kW whose owner has not told the grid operator which payment route it chose counts as handing its power over for nothing, and the utilities' association BDEW warned that without approval grid operators could provisionally pay new systems under 75 kW a support of \"zero\", ZfK reports. In Israel, six environmental groups asked the new Energy Minister, Orit Farkash-Hacohen, to suspend the rooftop tariff cut, Greenpeace Israel said on 17 December. Connection requests filed by the end of 2026 keep the current tariff, Globes reported.",
+        "What SPFI does not know yet: Israel's final rates, their start date and whether the currency link stays; whether Brussels approves Germany's rules before 1 January and whether any delayed payments will be backdated; how far Germany's half-yearly cuts will take the 2029 and 2030 rates; and how the value of self-used power compares between the two countries in money. SPFI will update this comparison when the Authority publishes its decision."
+      ],
+      "he": [
+        "ב־18 בדצמבר אישר הבונדסרט את חוק ה־EEG 2027 של גרמניה ואת חבילת החיבורים לרשת בלי להעביר אותם לוועדת הגישור, כפי ש־ZfK דיווח, שמונה ימים אחרי ההצבעה בבונדסטאג. לגבי גגות קטנים התוצאה כתובה עכשיו בנוסח החוק שהבונדסרט אישר. מערכות של פחות מ־20 קילוואט על מבנה שיתחילו לפעול עד סוף 2030 ימשיכו לקבל תעריף הזנה קבוע ל־20 שנה: 7 סנט אירו לקילוואט־שעה למערכות שיופעלו ב־2027 או ב־2028, 6.5 סנט ב־2029 ו־6 סנט ב־2030, אחרי ניכוי שהחוק קובע. מ־1 באוגוסט 2027 החוק גם מוריד את התעריף הבסיסי ב־1% כל חצי שנה למערכות חדשות, כך שגג שיופעל באוגוסט ההוא יקבל כ־6.92 סנט, לפי החישוב של SPFI. עד 31 בדצמבר גג גרמני חדש של עד 10 קילוואט עדיין מקבל 7.70 סנט על העודפים, או 12.22 סנט אם הוא מזרים את כל החשמל לרשת, לפי טבלת התעריפים שריכזה האגודה הגרמנית לאנרגיה סולארית (DGS); החוק החדש מבטל את התוספת הזו לגגות קטנים. התעריפים לגגות בישראל ל־2027 הם עדיין טיוטה. מליאת רשות החשמל דנה בהם ב־16 בדצמבר, ולא פורסמה החלטה.",
+        "SPFI השוותה את התעריף שכל מדינה משלמת לקילוואט־שעה במסלול הרגיל שלה לגגות קטנים. הסכומים באירו הומרו לפי השער היציג של הבנק המרכזי האירופי ל־17 בדצמבר 2026, אירו אחד = 3.6033 ש\"ח, כך שסנט אירו אחד שווה כ־3.6 אגורות. שני התעריפים קבועים במטבע שלהם לאורך תקופת התשלום. גרמניה משלמת את התעריף רק על חשמל שמוזן לרשת; בישראל התשלום תלוי בשיטת ההתחשבנות שהבעלים בוחרים מול המחלק. לכן זו השוואה של תעריפי תשלום, לא של החיסכון הכולל למשק הבית.",
+        "התעריפים הנוכחיים בישראל נקבעו בהחלטת רשות החשמל 70103 מ־13 בינואר 2025, למתקנים שצורכים חשמל במקום ומעבירים את העודפים לרשת. התעריף משולם במדרגות, כמו מדרגות מס: 15 הקילוואט הראשונים של גג מקבלים 48 אגורות לקילוואט־שעה, כ־13.3 סנט אירו; ההספק שבין 15 ל־100 קילוואט מקבל 37.31 אגורות לבקשות חיבור שהוגשו ב־2026; בין 100 ל־300 קילוואט 34.37, ובין 300 ל־630 קילוואט 28.44. לכן גג חדש של 100 קילוואט מקבל בממוצע 38.91 אגורות, כ־10.8 סנט. התעריף משולם 26 שנה ממועד תשובת המחלק, אינו צמוד למדד, וחל על בקשות שיוגשו עד 31 בדצמבר 2026. גג קטן בישראל שמתחבר לפי הכללים של היום מקבל כמעט פי שניים מהתעריף הגרמני ל־2027, ולשש שנים יותר.",
+        "הטיוטה של הרשות מאוקטובר מורידה את זה. היא תפחית את התעריפים ב־5% בשנה עד 2030 ותצמיד 40% מכל תעריף לשערי החליפין, 20% לדולר ו־20% לאירו, כי הציוד מיובא; הנוסחה תתעדכן בכל אוקטובר למבקשים של השנה הבאה. השימוע נותן דוגמאות מחושבות, שהוא מגדיר להמחשה בלבד: גג ביתי של 15 קילוואט יקבל בממוצע 45.44 אגורות (12.6 סנט) לבקשות במחצית הראשונה של 2027, וירד ל־36.77 אגורות (10.2 סנט) ב־2030; גג של 100 קילוואט יקבל בממוצע 36.84 אגורות (10.2 סנט), וירד ל־29.81 (8.3 סנט). התשלומים יימשכו רק עד סוף 2047, כ־20 שנה לחיבור ב־2027. הגג הגדול ביותר שיכול לקבל תעריף יקטן מ־630 קילוואט ב־2027 ל־300 קילוואט ב־2030, ומ־1 בינואר 2028 גגות של יותר מ־15 קילוואט ייכנסו לתור על חיבורים מוגבלים לרשת לפי התעריף הנמוך ביותר שהם מוכנים לקבל, ובתים עד 15 קילוואט יישארו מחוץ לתחרות הזו.",
+        "גם הדוגמה של הטיוטה לגג ביתי ב־2030, 10.2 סנט, גבוהה פי 1.7 בערך מהתעריף הגרמני ל־2030, 6 סנט, עוד לפני ההפחתות החצי־שנתיות בגרמניה. גרמניה גם דוחפת בעלי מערכות קטנות להתרחק מהתעריף הקבוע: לפי הממשלה, היא משלמת בונוס זמני למערכות שמוכרות את החשמל בשיווק ישיר במקום.",
+        "בגגות בינוניים שתי המדינות מקצות את הרשת, בדרכים שונות. לפי הנוסח הגרמני, מערכות גג של 20 עד פחות מ־50 קילוואט לא מקבלות תעריף קבוע בכלל, אלא רק את ערך השוק של החשמל שלהן, ומערכות גג של 20 עד פחות מ־100 קילוואט חייבות להגביל לצמיתות את ההזנה לרשת ל־50% מההספק שלהן. גגות קטנים של פחות מ־20 קילוואט שבוחרים בתעריף הקבוע כפופים לאותה מגבלה של 50% עד שמותקן ונבדק מונה חכם. הטיוטה הישראלית שומרת תעריף לגגות בינוניים אבל תחייב אותם להתחרות על חיבור. גרמניה מגבילה כמה חשמל גג מחובר יכול להזרים לרשת. הטיוטה הישראלית מגבילה אילו גגות יחוברו בכלל.",
+        "אף צד לא סגור. החוק הגרמני נכנס לתוקף ב־1 בינואר 2027, אבל כללי התמיכה החדשים שלו יכולים לחול רק אחרי שהנציבות האירופית תאשר אותם לפי כללי הסיוע הממשלתי. לפי הנוסח, מערכת של פחות מ־75 קילוואט שבעליה לא הודיעו למפעיל הרשת איזה מסלול תשלום בחרו נחשבת כמי שמוסרת את החשמל בלי תמורה, ואיגוד חברות האנרגיה BDEW הזהיר שבלי אישור, מפעילי הרשת יוכלו לשלם באופן זמני למערכות חדשות של פחות מ־75 קילוואט תמיכה של \"אפס\", לפי ZfK. בישראל, שישה ארגוני סביבה ביקשו משרת האנרגיה החדשה, אורית פרקש־הכהן, להשהות את הקיצוץ בתעריף לגגות, לפי גרינפיס ישראל ב־17 בדצמבר. בקשות חיבור שיוגשו עד סוף 2026 ישמרו על התעריף הנוכחי, לפי גלובס.",
+        "מה SPFI עוד לא יודעת: מה יהיו התעריפים הסופיים בישראל, מתי ייכנסו לתוקף והאם ההצמדה למטבע תישאר; האם בריסל תאשר את הכללים הגרמניים לפני 1 בינואר והאם תשלומים שיתעכבו ישולמו רטרואקטיבית; עד כמה ההפחתות החצי־שנתיות בגרמניה יורידו את התעריפים של 2029 ו־2030; ואיך משווים בכסף את ערך החשמל שנצרך בבית בשתי המדינות. SPFI תעדכן את ההשוואה כשהרשות תפרסם את החלטתה."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636",
+        "name": "German federal government — EEG reform and grid package, 18 Dec 2026 (German)"
+      },
+      {
+        "url": "https://dserver.bundestag.de/brd/2026/0735-26.pdf",
+        "name": "Bundesrat — Drucksache 735/26, the EEG law as passed by the Bundestag, 11 Dec 2026 (German)"
+      },
+      {
+        "url": "https://www.zfk.de/politik/deutschland/bundesrat-eeg-netzanschlusspaket-energiegesetze-eu-genehmigung",
+        "name": "ZfK — EEG 2027 passes the Bundesrat; payments depend on EU approval, Dec 2026 (German)"
+      },
+      {
+        "url": "https://www.dgs.de/wp-content/uploads/2026/08/260801_dgs_arbeitshilfe_eeg_verguetungssaetze.pdf",
+        "name": "DGS — EEG feed-in rates from 1 Aug 2026 (German)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+      },
+      {
+        "url": "https://ecot.co.il/blog/solar-tariff-hearing-2027-electricity-authority",
+        "name": "Ecot — the Authority's 19 Oct 2026 rooftop hearing and its tables, 25 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — preview of the 16 Dec plenum, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.greenpeace.org/israel/news/87483/",
+        "name": "Greenpeace Israel — groups ask the Energy Minister to suspend two proposals, 17 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-ils.en.html",
+        "name": "European Central Bank — euro reference rate for the shekel, 17 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-germany-bundestag-solar-feed-in-caps/",
+        "name": "SPFI — Germany votes to cap how much new solar can feed into the grid, 10 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-rooftop-tariffs-2027-proposal/",
+        "name": "SPFI — the 2027 rooftop tariff proposal, 30 Jul 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/rooftop-rates-germany-israel-2027-en.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Bar chart in euro cents per kWh: Germany up to 10 kW until 31 Dec 2026 7.7; Germany under 20 kW 7.0 in 2027 and 6.0 in 2030; Israel up to 15 kW today 13.3; Israel draft 15 kW roof 12.6 in early 2027 and 10.2 in 2030; Israel 100 kW roof today 10.8; Israel draft 100 kW roof 8.3 in 2030."
+        },
+        "caption": {
+          "en": "What a rooftop kilowatt-hour earns in Germany and in Israel, in euro cents. Israel's draft figures are worked examples from the October hearing, not decided rates."
+        },
+        "credit": "SPFI chart; data: Bundesrat, DGS, Electricity Authority, ECB",
+        "sourceUrl": "https://dserver.bundestag.de/brd/2026/0735-26.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Rooftop rates, Germany and Israel",
+            "he": "תעריפי גגות, גרמניה וישראל"
+          },
+          "headers": {
+            "en": [
+              "Case",
+              "Euro cents/kWh",
+              "Agorot/kWh",
+              "Paid for",
+              "Status"
+            ],
+            "he": [
+              "מקרה",
+              "סנט אירו לקוט\"ש",
+              "אגורות לקוט\"ש",
+              "משך התשלום",
+              "מעמד"
+            ]
+          },
+          "rows": [
+            [
+              "Germany, up to 10 kW, until 31 Dec 2026, surplus",
+              "7.70",
+              "27.7",
+              "20 years",
+              "current"
+            ],
+            [
+              "Germany, under 20 kW, 2027-28",
+              "7.0",
+              "25.2",
+              "20 years",
+              "adopted"
+            ],
+            [
+              "Germany, under 20 kW, 2029",
+              "6.5",
+              "23.4",
+              "20 years",
+              "adopted"
+            ],
+            [
+              "Germany, under 20 kW, 2030",
+              "6.0",
+              "21.6",
+              "20 years",
+              "adopted"
+            ],
+            [
+              "Israel, up to 15 kW, 2026 requests",
+              "13.3",
+              "48",
+              "26 years",
+              "current"
+            ],
+            [
+              "Israel, 100 kW roof, 2026 requests (average)",
+              "10.8",
+              "38.91",
+              "26 years",
+              "current"
+            ],
+            [
+              "Israel draft, 15 kW roof, H1 2027",
+              "12.6",
+              "45.44",
+              "to end-2047",
+              "example"
+            ],
+            [
+              "Israel draft, 15 kW roof, 2030",
+              "10.2",
+              "36.77",
+              "to end-2047",
+              "example"
+            ],
+            [
+              "Israel draft, 100 kW roof, H1 2027",
+              "10.2",
+              "36.84",
+              "to end-2047",
+              "example"
+            ],
+            [
+              "Israel draft, 100 kW roof, 2030",
+              "8.3",
+              "29.81",
+              "to end-2047",
+              "example"
+            ]
+          ],
+          "note": "Converted at €1 = ₪3.6033 (ECB reference rate, 17 Dec 2026). Germany's new rates still need EU state-aid approval, and from August 2027 fall 1% every six months for new systems."
+        }
+      },
+      {
+        "src": "/assets/charts/rooftop-rates-germany-israel-2027-he.svg",
+        "afterParagraph": 4,
+        "alt": {
+          "he": "תרשים עמודות בסנט אירו לקילוואט־שעה: גרמניה עד 10 קילוואט עד 31 בדצמבר 2026 7.7; גרמניה עד 20 קילוואט 7.0 ב־2027 ו־6.0 ב־2030; ישראל עד 15 קילוואט היום 13.3; ישראל טיוטה גג 15 קילוואט 12.6 בתחילת 2027 ו־10.2 ב־2030; ישראל גג 100 קילוואט היום 10.8; ישראל טיוטה גג 100 קילוואט 8.3 ב־2030."
+        },
+        "caption": {
+          "he": "כמה מקבל קילוואט־שעה מגג בגרמניה ובישראל, בסנט אירו. נתוני הטיוטה הישראלית הם דוגמאות מחושבות מהשימוע של אוקטובר, לא תעריפים שהוכרעו."
+        },
+        "credit": "תרשים SPFI; נתונים: הבונדסרט, DGS, רשות החשמל, הבנק המרכזי האירופי",
+        "sourceUrl": "https://dserver.bundestag.de/brd/2026/0735-26.pdf",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Rooftop rates, Germany and Israel",
+            "he": "תעריפי גגות, גרמניה וישראל"
+          },
+          "headers": {
+            "en": [
+              "Case",
+              "Euro cents/kWh",
+              "Agorot/kWh",
+              "Paid for",
+              "Status"
+            ],
+            "he": [
+              "מקרה",
+              "סנט אירו לקוט\"ש",
+              "אגורות לקוט\"ש",
+              "משך התשלום",
+              "מעמד"
+            ]
+          },
+          "rows": [
+            [
+              "גרמניה, עד 10 קילוואט, עד 31 בדצמבר 2026, עודפים",
+              "7.70",
+              "27.7",
+              "20 שנה",
+              "נוכחי"
+            ],
+            [
+              "גרמניה, עד 20 קילוואט, 2027-28",
+              "7.0",
+              "25.2",
+              "20 שנה",
+              "אושר"
+            ],
+            [
+              "גרמניה, עד 20 קילוואט, 2029",
+              "6.5",
+              "23.4",
+              "20 שנה",
+              "אושר"
+            ],
+            [
+              "גרמניה, עד 20 קילוואט, 2030",
+              "6.0",
+              "21.6",
+              "20 שנה",
+              "אושר"
+            ],
+            [
+              "ישראל, עד 15 קילוואט, בקשות 2026",
+              "13.3",
+              "48",
+              "26 שנה",
+              "נוכחי"
+            ],
+            [
+              "ישראל, גג 100 קילוואט, בקשות 2026 (ממוצע)",
+              "10.8",
+              "38.91",
+              "26 שנה",
+              "נוכחי"
+            ],
+            [
+              "ישראל טיוטה, גג 15 קילוואט, מחצית א' 2027",
+              "12.6",
+              "45.44",
+              "עד סוף 2047",
+              "דוגמה"
+            ],
+            [
+              "ישראל טיוטה, גג 15 קילוואט, 2030",
+              "10.2",
+              "36.77",
+              "עד סוף 2047",
+              "דוגמה"
+            ],
+            [
+              "ישראל טיוטה, גג 100 קילוואט, מחצית א' 2027",
+              "10.2",
+              "36.84",
+              "עד סוף 2047",
+              "דוגמה"
+            ],
+            [
+              "ישראל טיוטה, גג 100 קילוואט, 2030",
+              "8.3",
+              "29.81",
+              "עד סוף 2047",
+              "דוגמה"
+            ]
+          ],
+          "note": "הומר לפי אירו = 3.6033 ש\"ח (השער היציג של הבנק המרכזי האירופי, 17 בדצמבר 2026). התעריפים החדשים בגרמניה עדיין דורשים אישור סיוע ממשלתי של האיחוד האירופי, ומאוגוסט 2027 יורדים ב־1% כל חצי שנה למערכות חדשות."
+        }
+      }
+    ]
+  },
+  {
     "id": "rooftop-tariffs-2027-proposal",
     "topic": "industry",
     "title": {
@@ -11578,6 +11888,350 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": "tatl-233-agripv-nir-yitzhak-kerem-shalom",
+    "topic": "agripv",
+    "title": {
+      "en": "A 100 MW AgriPV plan near Gaza moves toward public objections, with taller panels for orchards",
+      "he": "תוכנית אגרו־וולטאית של 100 מגה־ואט ליד עזה מתקדמת לקראת השגות הציבור, עם פאנלים גבוהים יותר למטעים"
+    },
+    "excerpt": {
+      "en": "On 14 December the National Infrastructure Committee unanimously decided to send TATL 233, a joint agrivoltaic plan of Kibbutz Nir Yitzhak and Kibbutz Kerem Shalom, to district comments and public objections. The referral comes with seven conditions, objections are not open yet, and one condition lets the panels rise to 7 metres so orchards fit underneath.",
+      "he": "ב־14 בדצמבר החליטה הוועדה לתשתיות לאומיות פה אחד להעביר את תת\"ל 233, תוכנית אגרו־וולטאית משותפת לקיבוץ ניר יצחק ולקיבוץ כרם שלום, להערות הוועדות המחוזיות ולהשגות הציבור. ההעברה מותנית בשבעה תיקונים, ההשגות עוד לא נפתחו, ואחד התנאים מאפשר להגביה את הפאנלים עד 7 מטרים כדי שמטעים ייכנסו מתחתם."
+    },
+    "body": {
+      "en": [
+        "On 14 December the National Infrastructure Committee decided to send national infrastructure plan TATL 233 to the district planning committees for comments and to the public for objections. The plan would put an agrivoltaic installation, solar panels above working farmland, near Kibbutz Nir Yitzhak in the Eshkol region close to Gaza, as a joint project of Nir Yitzhak and Kibbutz Kerem Shalom. The developer is Mashek Energy, together with the two kibbutzim through their joint agricultural partnership. Funder, which reported the decision on 17 December, puts the plan at about 100 MW and calls it the first agrivoltaic plan of this scale that the committee has advanced.",
+        "The decision does not open the objection period yet. SPFI has read the committee's decision document for the meeting, number 2026025, and the draft plan of 8 December, in copies its researcher took from the government planning register. The committee voted unanimously to refer the plan \"subject to submission of the documents and the following corrections\" (translated by SPFI), and listed seven. Besides the height change below, the developer must add a duty to consult the water company Mekorot about planned Shafdan wastewater pipelines along the plan's eastern and southern edges, allow agricultural fencing, update the infrastructure appendix, make the technical, legal and environmental corrections the committee's advisers ask for, and give the local planning committees a full indemnity. On 19 December the register still showed online objections as not active, the researcher reports; SPFI could not open the register itself.",
+        "One condition goes to the heart of agrivoltaics. The committee told the developer to change the maximum panel height in the plan's building table \"to 7 m instead of 4.5 m\", so that the installation can also be combined with orchards (translated by SPFI). It also asked for a minimum height of 4.5 metres where panels stand over orchards, and a clause that lets panels go lower: over field crops after consulting the Ministry of Agriculture, and elsewhere only with the ministry's approval. The 8 December draft already says the lowest edge of a panel may never be less than 1.5 metres above the ground. For comparison, the Innovation Authority's AgriPV pilot call lists today's default heights as 1.5 metres for field crops and 4.5 metres elsewhere. In SPFI's view a 7-metre structure will need more steel and stronger foundations than a lower one, so the change is likely to show up in the project's cost.",
+        "The size needs care. The draft plan gives its area as 999.896 dunam, about 100 hectares, and describes a plant of about 100 MW on about 1,000 dunam. Funder wrote that about 1,000 dunam \"will continue to be farmed\". Those are different claims: the plan area also holds structures, roads and two set-aside plots, a 15-dunam research plot required under TAMA 1/24, the national plan for agrivoltaics, and a control plot of at least 2% of the farmed area for comparing yields and nature. Neither the draft nor Funder says how much of the area will be under panels, or whether the 100 MW is panel capacity (DC) or grid capacity (AC).",
+        "The draft plan places the project in the Eshkol Regional Council, on land of Kibbutz Nir Yitzhak. It borders an approved plan to expand Nir Yitzhak's existing solar plant and an approved plan for a high-voltage storage facility, and would use the transformer station approved for that storage site. Funder adds that the existing rows of trees would stay as windbreaks and a landscape buffer. \"We are committed to keep investing in the Tkuma region and to advance with the kibbutzim projects that will help them recover,\" Avner Arad, Mashek Energy's chief executive, told Funder (translated by SPFI). The two kibbutzim said in a joint statement: \"We welcome the advancement of the plan to the stage of public objections\" (translated by SPFI).",
+        "Both kibbutzim lie in the area the state calls the Tkuma region, and both were badly hit in the war, Funder notes. Nir Yitzhak has been through an argument over solar on farmland before. In July 2025 the Committee for the Preservation of Agricultural Land and Open Spaces approved conventional solar fields on 250 dunam for four Gaza-border kibbutzim, Nir Yitzhak among them, but required any expansion towards 400 dunam to be agrivoltaic, Globes reported. In March 2026 the Planning Administration's appeals committee overturned that requirement and let the solar fields go ahead, according to the law firm Barnea Jaffa Lande. The draft plan borders an approved expansion of Nir Yitzhak's solar plant; SPFI has not confirmed whether that expansion is the field from the appeal.",
+        "TATL 233 is further along than the other border agrivoltaic projects SPFI has covered. In November the government allowed PowerGen and Nofar Energy to prepare national infrastructure plans for fields at Gesher HaZiv and Eilon in the north and at Shokeda near Gaza; SPFI described that on 12 December as a fast track to plan, not to build. In February the government allowed Enlight to plan 300 MW of agrivoltaics near the Gaza border, TaiyangNews reported. TATL 233 has a plan number and a committee decision, which none of those had when SPFI wrote about them.",
+        "What happens next follows the route for national infrastructure plans. The developer files the documents and corrections the committee asked for. The plan is then published, the district committees comment and the public can object. The committee hears the objections and decides whether to recommend the plan, and the government approves it. Building permits, a grid connection and construction come after that. None of these later steps has a date yet.",
+        "The objection documents are where the plan's farming promise can be tested. The Ministry of Agriculture already commented on the plan; the committee found that most of its points concerned the plan documents rather than the agricultural appendix, and left them unchanged, because an updated agricultural appendix must be filed with the building permit application and the ministry will give its opinion then. SPFI suggests readers look for four things: which crops are planned, and whether they are orchards that need the full 7 metres; what share of the plan area will be under panels and what share under crops; the agricultural appendix and how yields will be measured and reported; and how and when the plant would connect to the grid and to storage.",
+        "What SPFI does not know yet: whether the 100 MW is AC or DC; how much of the 999.896 dunam will be under panels and how much cropped; which crops or orchards are planned; when objections will open and for how long; who will object; the grid connection date; and the wording of the corrected plan, which the developer has not filed yet."
+      ],
+      "he": [
+        "ב־14 בדצמבר החליטה הוועדה לתשתיות לאומיות להעביר את תוכנית התשתית הלאומית תת\"ל 233 להערות הוועדות המחוזיות ולהשגות הציבור. התוכנית מבקשת להקים מתקן אגרו־וולטאי, פאנלים סולאריים מעל אדמה חקלאית מעובדת, במרחב קיבוץ ניר יצחק באזור אשכול, סמוך לעזה, כפרויקט משותף של ניר יצחק וקיבוץ כרם שלום. היזמית היא משק אנרגיה, יחד עם שני הקיבוצים דרך השותפות החקלאית המשותפת שלהם. Funder, שדיווח על ההחלטה ב־17 בדצמבר, מעמיד את התוכנית על כ־100 מגה־ואט ומכנה אותה התוכנית האגרו־וולטאית הראשונה בהיקף כזה שהוועדה מקדמת.",
+        "ההחלטה עוד לא פותחת את תקופת ההשגות. SPFI קראה את מסמך ההחלטות של הוועדה מהישיבה מספר 2026025 ואת טיוטת התוכנית מ־8 בדצמבר, בעותקים שהחוקר של SPFI הוריד ממערכת התכנון הממשלתית. הוועדה החליטה פה אחד להעביר את התוכנית \"בכפוף להגשת המסמכים ולתיקונים הבאים\", ומנתה שבעה. מלבד שינוי הגובה שמתואר בהמשך, היזמית צריכה להוסיף חובת היוועצות עם מקורות לגבי קווי השפד\"ן המתוכננים לעבור בגבול המזרחי והדרומי של התוכנית, לאפשר גידור חקלאי, לעדכן את נספח הבינוי והתשתיות, לבצע את התיקונים הטכניים, המשפטיים והסביבתיים שיועצי הוועדה ידרשו, ולהגיש כתב שיפוי בהיקף של 100% לטובת הוועדות המקומיות. ב־19 בדצמבר המערכת עדיין הציגה את ההשגות המקוונות כלא פעילות, לפי החוקר; SPFI לא הצליחה לפתוח את המערכת בעצמה.",
+        "אחד התנאים נוגע בלב האגרו־וולטאיקה. הוועדה הורתה לתקן את הגובה המקסימלי עבור הפאנלים בטבלת הבינוי של התוכנית \"ל־7 מ' במקום 4.5 מ'\", כדי לאפשר גם מתקן אגרו בשילוב עם מטעים. היא גם ביקשה לקבוע גובה מינימלי של 4.5 מטרים עבור מטעים, וסעיף שמאפשר להנמיך את הפאנלים: מעל גד\"ש אחרי היוועצות עם משרד החקלאות, ובשטח אחר רק באישור המשרד. טיוטת התוכנית מ־8 בדצמבר כבר קובעת שהקצה התחתון של פאנל לא יהיה נמוך מ־1.5 מטרים מפני הקרקע בשום מצב הפעלה. לשם השוואה, הקול הקורא של רשות החדשנות לפיילוטים אגרו־וולטאיים מציין כגבהי ברירת מחדל היום 1.5 מטרים לגידולי שדה ו־4.5 מטרים במקרים אחרים. לדעת SPFI מבנה בגובה 7 מטרים ידרוש יותר פלדה ויסודות חזקים יותר ממבנה נמוך, ולכן השינוי צפוי להשפיע על עלות הפרויקט.",
+        "צריך להיזהר עם ההיקף. טיוטת התוכנית מציינת שטח של 999.896 דונם, כ־100 הקטאר, ומתארת תחנה של כ־100 מגה־ואט על כ־1,000 דונם. Funder כתב שכ־1,000 דונם \"ימשיכו להיות מעובדים\". אלה שתי טענות שונות: שטח התוכנית כולל גם מבנים, דרכים ושתי חלקות ייעודיות, חלקת מחקר של 15 דונם שנדרשת לפי תמ\"א 1/24, התוכנית הארצית לאגרו־וולטאיקה, וחלקת ביקורת של 2% לפחות מהשטח המעובד להשוואת יבולים וטבע. לא הטיוטה ולא Funder אומרים כמה מהשטח יהיה תחת פאנלים, או אם 100 המגה־ואט הם הספק פאנלים (DC) או הספק לרשת (AC).",
+        "טיוטת התוכנית ממקמת את הפרויקט במועצה האזורית אשכול, במרחב קיבוץ ניר יצחק. היא משיקה לתוכנית מאושרת להרחבת המתקן הסולארי הקיים של ניר יצחק ולתוכנית מאושרת למתקן אגירה במתח עליון, ותשתמש במתקני ההשנאה שאושרו לאתר האגירה. Funder מוסיף ששורות העצים הקיימות יישמרו כשוברי רוח וכחיץ נופי. \"אנחנו מחויבים להמשיך להשקיע בחבל תקומה ולקדם עם הקיבוצים מיזמים שיסייעו בשיקומם\", אמר ל־Funder אבנר ארד, מנכ\"ל משק אנרגיה. שני הקיבוצים מסרו בהודעה משותפת: \"אנו מברכים על קידום התוכנית לשלב השגות הציבור\".",
+        "שני הקיבוצים נמצאים באזור שהמדינה מכנה חבל תקומה, ושניהם נפגעו קשות במלחמה, כפי ש־Funder מציין. ניר יצחק כבר עבר ויכוח על סולאר על אדמה חקלאית. ביולי 2025 אישרה הוועדה לשמירה על קרקע חקלאית ושטחים פתוחים שדות סולאריים רגילים על 250 דונם לארבעה קיבוצים בעוטף עזה, ובהם ניר יצחק, אבל דרשה שכל הרחבה לכיוון 400 דונם תהיה אגרו־וולטאית, לפי גלובס. במרץ 2026 ביטלה ועדת הערר של מינהל התכנון את הדרישה הזו ואפשרה לשדות הסולאריים להתקדם, לפי משרד עורכי הדין ברנע יפה לנדה. טיוטת התוכנית משיקה להרחבה מאושרת של המתקן הסולארי של ניר יצחק; SPFI לא אימתה אם ההרחבה הזו היא השדה מהערר.",
+        "תת\"ל 233 מתקדמת יותר מהפרויקטים האגרו־וולטאיים האחרים בקו העימות ש־SPFI סיקרה. בנובמבר התירה הממשלה לפאוורג'ן ולנופר אנרג'י להכין תוכניות תשתית לאומיות לשדות בגשר הזיו ובאילון בצפון ובשוקדה ליד עזה; SPFI תיארה זאת ב־12 בדצמבר כמסלול מהיר לתכנון, לא להקמה. בפברואר התירה הממשלה לאנלייט לתכנן 300 מגה־ואט אגרו־וולטאיים ליד גבול עזה, לפי TaiyangNews. לתת\"ל 233 יש מספר תוכנית והחלטת ועדה, דבר שלא היה לאף אחד מהם כש־SPFI כתבה עליהם.",
+        "מה שיקרה עכשיו הולך לפי המסלול של תוכניות תשתית לאומיות. היזמית מגישה את המסמכים והתיקונים שהוועדה ביקשה. אחר כך התוכנית מתפרסמת, הוועדות המחוזיות מעירות והציבור יכול להגיש השגות. הוועדה שומעת את ההשגות ומחליטה אם להמליץ על התוכנית, והממשלה מאשרת אותה. היתרי בנייה, חיבור לרשת והקמה באים רק אחר כך. לאף אחד מהשלבים האלה אין עדיין תאריך.",
+        "מסמכי ההשגות הם המקום שבו אפשר לבחון את ההבטחה החקלאית של התוכנית. משרד החקלאות כבר העיר על התוכנית; הוועדה מצאה שרוב הערותיו נוגעות למסמכי התוכנית ולא לנספח החקלאי, והשאירה אותם ללא שינוי, כי נספח חקלאי מעודכן יוגש עם הבקשה להיתר בנייה והמשרד יחווה את דעתו אז. SPFI מציעה לקוראים לחפש ארבעה דברים: אילו גידולים מתוכננים, והאם אלה מטעים שצריכים את מלוא 7 המטרים; איזה חלק משטח התוכנית יהיה תחת פאנלים ואיזה תחת גידולים; הנספח החקלאי ואיך היבולים יימדדו וידווחו; ואיך ומתי המתקן יחובר לרשת ולאגירה.",
+        "מה SPFI עוד לא יודעת: אם 100 המגה־ואט הם AC או DC; כמה מתוך 999.896 הדונם יהיו תחת פאנלים וכמה יעובדו; אילו גידולים או מטעים מתוכננים; מתי ייפתחו ההשגות ולכמה זמן; מי יגיש השגות; מועד החיבור לרשת; והנוסח של התוכנית המתוקנת, שהיזמית עוד לא הגישה."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://www.funder.co.il/article/218186",
+        "name": "Funder — National Infrastructure Committee recommends moving Mashek Energy's 100 MW agrivoltaic project to public objections, 17 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001516210",
+        "name": "Globes — Committee nixes solar fields in Gaza border settlements, 16 Jul 2025"
+      },
+      {
+        "url": "https://barlaw.co.il/practice_areas/infrastructure/energy/client_updates/four-gaza-envelope-kibbutzim-prevail-in-appeal-to-establish-solar-field-projects/",
+        "name": "Barnea Jaffa Lande — Four Gaza envelope kibbutzim prevail in appeal, 23 Mar 2026"
+      },
+      {
+        "url": "https://taiyangnews.info/markets/israel-sets-agrivoltaics-standards-supports-enlights-300-mw-near-gaza",
+        "name": "TaiyangNews — Israel sets agrivoltaics standards; supports Enlight's 300 MW near Gaza, 24 Feb 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-border-agripv-fields-plan-not-build/",
+        "name": "SPFI — Two border solar fields get a fast track to plan, not to build, 12 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+        "name": "SPFI — Innovation Authority AgriPV pilot call (default heights), 18 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/charts/tatl-233-panel-heights-en.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Bar chart of panel heights in metres: field crops default 1.5, other uses default 4.5, TATL 233 as filed 4.5, TATL 233 with the committee condition 7."
+        },
+        "caption": {
+          "en": "The committee's condition raises TATL 233's maximum panel height from 4.5 to 7 metres, above today's default heights."
+        },
+        "credit": "SPFI chart; data: National Infrastructure Committee decision and TATL 233 draft plan; Innovation Authority",
+        "sourceUrl": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Panel heights (m)",
+            "he": "גובה פאנלים (מ')"
+          },
+          "headers": {
+            "en": [
+              "Case",
+              "Metres",
+              "Source"
+            ],
+            "he": [
+              "מקרה",
+              "מטרים",
+              "מקור"
+            ]
+          },
+          "rows": [
+            [
+              "Field crops, default",
+              "1.5",
+              "Innovation Authority pilot call"
+            ],
+            [
+              "Other uses, default",
+              "4.5",
+              "Innovation Authority pilot call"
+            ],
+            [
+              "TATL 233 as filed",
+              "4.5",
+              "Draft plan, 8 Dec 2026"
+            ],
+            [
+              "TATL 233 with condition",
+              "7",
+              "Committee decision, 14 Dec 2026"
+            ]
+          ],
+          "note": "The decision also sets a 4.5 m minimum over orchards; the draft keeps the lowest panel edge at 1.5 m or more."
+        }
+      },
+      {
+        "src": "/assets/charts/tatl-233-panel-heights-he.svg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "תרשים עמודות של גובה פאנלים במטרים: גידולי שדה ברירת מחדל 1.5, שימושים אחרים ברירת מחדל 4.5, תת\"ל 233 כפי שהוגשה 4.5, תת\"ל 233 עם תנאי הוועדה 7."
+        },
+        "caption": {
+          "he": "התנאי של הוועדה מעלה את גובה הפאנלים המרבי בתת\"ל 233 מ־4.5 ל־7 מטרים, מעל גבהי ברירת המחדל של היום."
+        },
+        "credit": "תרשים SPFI; נתונים: החלטת הוועדה לתשתיות לאומיות וטיוטת תת\"ל 233; רשות החדשנות",
+        "sourceUrl": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Panel heights (m)",
+            "he": "גובה פאנלים (מ')"
+          },
+          "headers": {
+            "en": [
+              "Case",
+              "Metres",
+              "Source"
+            ],
+            "he": [
+              "מקרה",
+              "מטרים",
+              "מקור"
+            ]
+          },
+          "rows": [
+            [
+              "גידולי שדה, ברירת מחדל",
+              "1.5",
+              "קול קורא של רשות החדשנות"
+            ],
+            [
+              "שימושים אחרים, ברירת מחדל",
+              "4.5",
+              "קול קורא של רשות החדשנות"
+            ],
+            [
+              "תת\"ל 233 כפי שהוגשה",
+              "4.5",
+              "טיוטת התוכנית, 8 בדצמבר 2026"
+            ],
+            [
+              "תת\"ל 233 עם התנאי",
+              "7",
+              "החלטת הוועדה, 14 בדצמבר 2026"
+            ]
+          ],
+          "note": "ההחלטה גם קובעת מינימום של 4.5 מ' מעל מטעים; בטיוטה הקצה התחתון של פאנל נשאר 1.5 מ' לפחות."
+        }
+      },
+      {
+        "src": "/assets/charts/tatl-233-planning-stages-en.svg",
+        "afterParagraph": 8,
+        "alt": {
+          "en": "Step diagram with seven steps: 1 plan prepared and filed, done; 2 on 14 Dec 2026 the committee refers it for comments and objections with conditions, done; 3 developer files documents and corrections, now; 4 plan published for district comments and public objections; 5 committee hears objections and decides whether to recommend; 6 government approves; 7 permits, grid connection, construction."
+        },
+        "caption": {
+          "en": "The steps a national infrastructure plan goes through, simplified. TATL 233 is at step 3: the developer files documents and seven corrections."
+        },
+        "credit": "SPFI diagram; data: National Infrastructure Committee decision; Funder",
+        "sourceUrl": "https://www.funder.co.il/article/218186",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Where TATL 233 stands",
+            "he": "איפה עומדת תת\"ל 233"
+          },
+          "headers": {
+            "en": [
+              "Step",
+              "Status"
+            ],
+            "he": [
+              "שלב",
+              "מצב"
+            ]
+          },
+          "rows": [
+            [
+              "1. Plan prepared and filed",
+              "done"
+            ],
+            [
+              "2. Committee refers for comments and objections, with conditions (14 Dec 2026)",
+              "done"
+            ],
+            [
+              "3. Developer files documents and corrections",
+              "now"
+            ],
+            [
+              "4. Plan published; district comments and public objections",
+              "ahead"
+            ],
+            [
+              "5. Committee hears objections, decides whether to recommend",
+              "ahead"
+            ],
+            [
+              "6. Government approves",
+              "ahead"
+            ],
+            [
+              "7. Permits, grid connection, construction",
+              "ahead"
+            ]
+          ],
+          "note": "Steps 3 to 7 have no dates yet."
+        }
+      },
+      {
+        "src": "/assets/charts/tatl-233-planning-stages-he.svg",
+        "afterParagraph": 8,
+        "alt": {
+          "he": "תרשים שלבים עם שבעה שלבים: 1 התוכנית הוכנה והוגשה, בוצע; 2 ב־14 בדצמבר 2026 הוועדה מעבירה להערות ולהשגות בתנאים, בוצע; 3 היזמית מגישה מסמכים ותיקונים, עכשיו; 4 התוכנית מתפרסמת להערות מחוזיות ולהשגות הציבור; 5 הוועדה שומעת השגות ומחליטה אם להמליץ; 6 הממשלה מאשרת; 7 היתרים, חיבור לרשת, הקמה."
+        },
+        "caption": {
+          "he": "השלבים שעוברת תוכנית תשתית לאומית, בפישוט. תת\"ל 233 נמצאת בשלב 3: היזמית מגישה מסמכים ושבעה תיקונים."
+        },
+        "credit": "תרשים SPFI; נתונים: החלטת הוועדה לתשתיות לאומיות; Funder",
+        "sourceUrl": "https://www.funder.co.il/article/218186",
+        "rights": {
+          "status": "cleared",
+          "note": "SPFI original chart from public data"
+        },
+        "table": {
+          "caption": {
+            "en": "Where TATL 233 stands",
+            "he": "איפה עומדת תת\"ל 233"
+          },
+          "headers": {
+            "en": [
+              "Step",
+              "Status"
+            ],
+            "he": [
+              "שלב",
+              "מצב"
+            ]
+          },
+          "rows": [
+            [
+              "1. התוכנית הוכנה והוגשה",
+              "בוצע"
+            ],
+            [
+              "2. הוועדה מעבירה להערות ולהשגות, בתנאים (14 בדצמבר 2026)",
+              "בוצע"
+            ],
+            [
+              "3. היזמית מגישה מסמכים ותיקונים",
+              "עכשיו"
+            ],
+            [
+              "4. התוכנית מתפרסמת; הערות מחוזיות והשגות הציבור",
+              "בהמשך"
+            ],
+            [
+              "5. הוועדה שומעת השגות ומחליטה אם להמליץ",
+              "בהמשך"
+            ],
+            [
+              "6. הממשלה מאשרת",
+              "בהמשך"
+            ],
+            [
+              "7. היתרים, חיבור לרשת, הקמה",
+              "בהמשך"
+            ]
+          ],
+          "note": "לשלבים 3 עד 7 אין עדיין תאריכים."
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Fruit trees growing in rows under raised solar panels in Israel"
+        },
+        "caption": {
+          "en": "An agrivoltaic orchard in Israel, 2021. Illustrative: not the TATL 233 site, and not a picture of what the plan will look like."
+        },
+        "credit": "Kinglir2026 / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "he": "עצי פרי בשורות מתחת לפאנלים סולאריים מוגבהים בישראל"
+        },
+        "caption": {
+          "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה בלבד: לא האתר של תת\"ל 233, ולא תמונה של איך התוכנית תיראה."
+        },
+        "credit": "Kinglir2026 / ויקישיתוף, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
+        }
+      }
+    ]
   },
   {
     "id": "tidal-energy-forecast-2031-context",

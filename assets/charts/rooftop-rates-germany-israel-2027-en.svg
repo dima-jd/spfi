@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="539" viewBox="0 0 560 539" role="img" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="560" height="539" fill="#ffffff"/>
+<text x="24.0" y="44.2" font-size="21" fill="#191919" text-anchor="start" font-weight="700">What a rooftop kilowatt-hour earns: Germany and</text>
+<text x="24.0" y="70.5" font-size="21" fill="#191919" text-anchor="start" font-weight="700">Israel</text>
+<text x="24.0" y="94.8" font-size="15" fill="#666666" text-anchor="start">Euro cents per kWh. Israeli rates converted at €1 = ₪3.6033 (ECB, 17 Dec</text>
+<text x="24.0" y="115.0" font-size="15" fill="#666666" text-anchor="start">2026). Israel&#x27;s draft figures are worked examples, not decided rates.</text>
+<rect x="24.0" y="123.0" width="12.0" height="12.0" fill="#00b894" rx="2"/>
+<text x="42.0" y="133.0" font-size="14" fill="#191919" text-anchor="start">Germany, today</text>
+<rect x="158.6" y="123.0" width="12.0" height="12.0" fill="#f47230" rx="2"/>
+<text x="176.6" y="133.0" font-size="14" fill="#191919" text-anchor="start">Germany, new law</text>
+<rect x="309.4" y="123.0" width="12.0" height="12.0" fill="#257de0" rx="2"/>
+<text x="327.4" y="133.0" font-size="14" fill="#191919" text-anchor="start">Israel, current</text>
+<rect x="431.0" y="123.0" width="12.0" height="12.0" fill="#84b9f3" rx="2"/>
+<text x="449.0" y="133.0" font-size="14" fill="#191919" text-anchor="start">Israel, draft</text>
+<text x="274.0" y="166.0" font-size="13.5" fill="#191919" text-anchor="end">Germany, up to 10 kW, until 31 Dec 2026</text>
+<path d="M284.0,151.0 H359.1 Q362.1,151.0 362.1,154.0 V168.0 Q362.1,171.0 359.1,171.0 H284.0 Z" fill="#00b894"/>
+<text x="368.1" y="166.0" font-size="13" fill="#191919" text-anchor="start">7.7 ct</text>
+<text x="274.0" y="198.0" font-size="13.5" fill="#191919" text-anchor="end">Germany, under 20 kW, 2027</text>
+<path d="M284.0,183.0 H352.0 Q355.0,183.0 355.0,186.0 V200.0 Q355.0,203.0 352.0,203.0 H284.0 Z" fill="#f47230"/>
+<text x="361.0" y="198.0" font-size="13" fill="#191919" text-anchor="start">7.0 ct</text>
+<text x="274.0" y="230.0" font-size="13.5" fill="#191919" text-anchor="end">Germany, under 20 kW, 2030</text>
+<path d="M284.0,215.0 H341.9 Q344.9,215.0 344.9,218.0 V232.0 Q344.9,235.0 341.9,235.0 H284.0 Z" fill="#f47230"/>
+<text x="350.9" y="230.0" font-size="13" fill="#191919" text-anchor="start">6.0 ct</text>
+<text x="274.0" y="262.0" font-size="13.5" fill="#191919" text-anchor="end">Israel, up to 15 kW, today</text>
+<path d="M284.0,247.0 H415.9 Q418.9,247.0 418.9,250.0 V264.0 Q418.9,267.0 415.9,267.0 H284.0 Z" fill="#257de0"/>
+<text x="424.9" y="262.0" font-size="13" fill="#191919" text-anchor="start">13.3 ct (48 ag)</text>
+<text x="274.0" y="294.0" font-size="13.5" fill="#191919" text-anchor="end">Israel draft, 15 kW roof, early 2027</text>
+<path d="M284.0,279.0 H408.8 Q411.8,279.0 411.8,282.0 V296.0 Q411.8,299.0 408.8,299.0 H284.0 Z" fill="#84b9f3"/>
+<text x="417.8" y="294.0" font-size="13" fill="#191919" text-anchor="start">12.6 ct (45.44 ag)</text>
+<text x="274.0" y="326.0" font-size="13.5" fill="#191919" text-anchor="end">Israel draft, 15 kW roof, 2030</text>
+<path d="M284.0,311.0 H384.5 Q387.5,311.0 387.5,314.0 V328.0 Q387.5,331.0 384.5,331.0 H284.0 Z" fill="#84b9f3"/>
+<text x="393.5" y="326.0" font-size="13" fill="#191919" text-anchor="start">10.2 ct (36.77 ag)</text>
+<text x="274.0" y="358.0" font-size="13.5" fill="#191919" text-anchor="end">Israel, 100 kW roof, today</text>
+<path d="M284.0,343.0 H390.5 Q393.5,343.0 393.5,346.0 V360.0 Q393.5,363.0 390.5,363.0 H284.0 Z" fill="#257de0"/>
+<text x="399.5" y="358.0" font-size="13" fill="#191919" text-anchor="start">10.8 ct (38.91 ag)</text>
+<text x="274.0" y="390.0" font-size="13.5" fill="#191919" text-anchor="end">Israel draft, 100 kW roof, 2030</text>
+<path d="M284.0,375.0 H365.2 Q368.2,375.0 368.2,378.0 V392.0 Q368.2,395.0 365.2,395.0 H284.0 Z" fill="#84b9f3"/>
+<text x="374.2" y="390.0" font-size="13" fill="#191919" text-anchor="start">8.3 ct (29.81 ag)</text>
+<line x1="284.0" y1="147.0" x2="284.0" y2="399.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="430.6" font-size="13" fill="#666666" text-anchor="start">Germany pays 20 years from start-up; Israel pays 26 years today and would pay only</text>
+<text x="24.0" y="448.1" font-size="13" fill="#666666" text-anchor="start">until end-2047 under the draft. Germany&#x27;s 2030 rate is before its 1% half-yearly cuts.</text>
+<text x="24.0" y="465.7" font-size="13" fill="#666666" text-anchor="start">Israeli 100 kW figures are averages across tariff steps. Germany pays only for power fed</text>
+<text x="24.0" y="483.2" font-size="13" fill="#666666" text-anchor="start">into the grid.</text>
+<text x="24.0" y="502.1" font-size="12.5" fill="#666666" text-anchor="start">Sources: Bundesrat Drucksache 735/26; DGS rate table (Aug 2026); Electricity Authority</text>
+<text x="24.0" y="519.0" font-size="12.5" fill="#666666" text-anchor="start">decision 70103 and hearing of 19 Oct 2026; ECB. Chart: SPFI</text>
+</svg>
