@@ -4063,38 +4063,186 @@
       "he": "מוצע מענק של 1,200 ש\"ח למשאבת חום, אבל עוד אי אפשר להגיש"
     },
     "excerpt": {
-      "en": "The Energy Ministry proposes NIS 1,200 per home for swapping an electric water heater for a heat pump, from a NIS 50 million budget. Comments are open until 31 December; there is no application form yet.",
-      "he": "משרד האנרגיה מציע 1,200 ש\"ח לדירה על החלפת דוד חשמל במשאבת חום, מתקציב של 50 מיליון ש\"ח. ההערות פתוחות עד 31 בדצמבר; עדיין אין טופס בקשה."
+      "en": "The Energy Ministry's draft offers NIS 1,200 per home for swapping an electric-only water heater for a heat pump, from NIS 50 million over several years. Comments close on 31 December 2026; on 20 December there was still no decision and no application form.",
+      "he": "טיוטת משרד האנרגיה מציעה 1,200 ש\"ח לדירה על החלפת דוד חשמלי בלבד במשאבת חום, מתקציב של 50 מיליון ש\"ח לכמה שנים. ההערות נסגרות ב-31 בדצמבר 2026; ב-20 בדצמבר עדיין לא הייתה החלטה ולא טופס בקשה."
     },
     "body": {
       "en": [
-        "On 9 December the Energy Ministry published a proposal to pay NIS 1,200 per home for replacing an electric water heater with a heat pump, as ice reported. The budget is NIS 50 million, enough for about 40,000 households. The public can comment until 31 December 2026.",
-        "The proposal is a draft. The plan has not been approved, there is no start date and there is no form for applying. Eligibility terms have not been set; the coverage mentions an idea to give priority to welfare and public-housing households. Anyone who replaces a water heater now should not assume they will be paid for it later.",
-        "Why it belongs on a solar site: most Israeli homes heat water with a solar water heater, and the grant is aimed at the minority that rely on an electric element alone. By the ministry’s figure, the 40,000 homes the budget covers are about a tenth of those.",
-        "The interesting design choice is the target. The grant goes to homes without working solar water heating, often apartments where the roof is shared or full. That makes it a programme about electricity demand and household bills rather than about solar panels.",
-        "What SPFI does not know yet: who will be eligible and how homes will be chosen; whether the grant will require a certified installer or a minimum efficiency; when, or whether, applications will open; and how the ministry counted the homes that heat water only with electricity."
+        "On 9 December 2026 the Energy Ministry put out for public comment a draft policy to pay NIS 1,200 per home for replacing an electric water heater with a heat-pump water heater. The draft budgets NIS 50 million over several years, enough for about 40,000 replacements. The consultation page lists 31 December 2026 as the last day for comments.",
+        "It is a proposal, not a programme. When SPFI checked on 20 December the consultation was still open, and the ministry had published no decision, no opening date and no application form. Anyone replacing a water heater now should not assume they will be paid for it later.",
+        "Who it is for. The draft aims the grant at existing homes that heat water with an electric element only and where a solar water heater is not a practical option, often apartments whose roof is shared or full. It mentions higher support for low-income households as an option to examine; it does not set a higher grant for them.",
+        "Why it belongs on a solar site: most Israeli homes heat water with a solar water heater, and the grant targets the minority that cannot. A [[heat-pump|heat pump]] moves heat from the air into the water, so it uses much less electricity than a heating element for the same hot water. That makes this a programme about household electricity demand and bills rather than about solar panels.",
+        "What it might save. The draft models the extra cost of a heat pump over a new electric heater, after the grant, and how long the lower bills take to repay it: 1.7 to 2.7 years for a home with medium hot-water use and 2.4 to 4.0 years for low use. These are the ministry's model results, not a promise for any one home; the actual [[payback|payback]] depends on the device, the installation and how much hot water the household uses.",
+        "What SPFI does not know yet: whether the grant will be approved after the comments; who will check eligibility and how homes will be chosen; whether it will require a certified installer or a minimum efficiency; when, or whether, applications will open; and how the ministry counted the homes that heat water only with electricity. SPFI will look again in January."
       ],
       "he": [
-        "ב־9 בדצמבר פרסם משרד האנרגיה הצעה לשלם 1,200 ש\"ח לדירה על החלפת דוד חשמל במשאבת חום, כפי שדיווח אתר ice. התקציב הוא 50 מיליון ש\"ח, מספיק לכ־40,000 משקי בית. הציבור יכול להגיש הערות עד 31 בדצמבר 2026.",
-        "ההצעה היא טיוטה. התוכנית לא אושרה, אין מועד התחלה ואין טופס להגשת בקשה. תנאי הזכאות לא נקבעו; בדיווחים מוזכר רעיון לתת עדיפות לאוכלוסיות רווחה ודיור ציבורי. מי שמחליף דוד עכשיו לא צריך להניח שיקבל על כך תשלום בהמשך.",
-        "למה זה שייך לאתר סולארי: רוב הבתים בישראל מחממים מים בדוד שמש, והמענק מכוון למיעוט שנשען על גוף חימום חשמלי בלבד. לפי נתון המשרד, 40,000 הבתים שהתקציב מכסה הם כעשירית מהם.",
-        "הבחירה המעניינת היא קהל היעד. המענק הולך לבתים בלי חימום סולארי פועל, לעיתים קרובות דירות שבהן הגג משותף או מלא. זה הופך אותו לתוכנית על ביקוש לחשמל ועל חשבונות של משקי בית יותר מאשר על פאנלים סולאריים.",
-        "מה SPFI עוד לא יודעת: מי יהיה זכאי ואיך ייבחרו הבתים; אם המענק ידרוש מתקין מוסמך או נצילות מינימלית; מתי, ואם בכלל, תיפתח ההגשה; ואיך המשרד ספר את הבתים שמחממים מים בחשמל בלבד."
+        "ב-9 בדצמבר 2026 פרסם משרד האנרגיה להערות הציבור טיוטת מדיניות לתשלום של 1,200 ש\"ח לדירה על החלפת דוד חשמל בדוד משאבת חום. הטיוטה מקצה 50 מיליון ש\"ח לכמה שנים, מספיק לכ-40,000 החלפות. בעמוד השימוע מצוין 31 בדצמבר 2026 כיום האחרון להערות.",
+        "זו הצעה, לא תוכנית. כש-SPFI בדקה ב-20 בדצמבר, השימוע עדיין היה פתוח, והמשרד לא פרסם החלטה, מועד פתיחה או טופס בקשה. מי שמחליף דוד עכשיו לא צריך להניח שיקבל על כך תשלום בהמשך.",
+        "למי זה מיועד. הטיוטה מכוונת את המענק לדירות קיימות שמחממות מים בגוף חימום חשמלי בלבד, ושבהן דוד שמש אינו אפשרות מעשית, לעיתים קרובות דירות שבהן הגג משותף או מלא. היא מזכירה תמיכה גבוהה יותר למשקי בית מעוטי הכנסה כאפשרות לבחינה; היא אינה קובעת להם מענק גבוה יותר.",
+        "למה זה שייך לאתר סולארי: רוב הבתים בישראל מחממים מים בדוד שמש, והמענק מכוון למיעוט שאינו יכול. [[heat-pump|משאבת חום]] מעבירה חום מהאוויר אל המים, ולכן היא צורכת הרבה פחות חשמל מגוף חימום לאותם מים חמים. זה הופך את התוכנית לתוכנית על ביקוש החשמל ועל החשבונות של משקי הבית, יותר מאשר על פאנלים סולאריים.",
+        "כמה זה עשוי לחסוך. הטיוטה מחשבת את העלות הנוספת של משאבת חום לעומת דוד חשמל חדש, אחרי המענק, ובכמה זמן החשבונות הנמוכים מחזירים אותה: 1.7 עד 2.7 שנים לדירה עם צריכת מים חמים בינונית, ו-2.4 עד 4.0 שנים לצריכה נמוכה. אלה תוצאות המודל של המשרד, לא הבטחה לדירה מסוימת; [[payback|תקופת ההחזר]] בפועל תלויה במכשיר, בהתקנה ובכמות המים החמים שמשק הבית צורך.",
+        "מה SPFI עוד לא יודעת: אם המענק יאושר אחרי ההערות; מי יבדוק זכאות ואיך ייבחרו הבתים; אם יידרשו מתקין מוסמך או נצילות מינימלית; מתי, ואם בכלל, תיפתח ההגשה; ואיך המשרד ספר את הבתים שמחממים מים בחשמל בלבד. SPFI תבדוק שוב בינואר."
       ]
     },
     "type": {
       "en": "Policy explainer",
       "he": "הסבר מדיניות"
     },
-    "date": "2026-12-09",
+    "date": "2026-12-20",
     "sources": [
       {
+        "url": "https://www.gov.il/he/pages/heat-pump-policy-091226",
+        "name": "Energy Ministry — heat-pump water heater policy, public consultation page, 9 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/heat-pump-policy-091226/he/heat-pump-policy-091226.pdf",
+        "name": "Energy Ministry — draft heat-pump policy, pp. 2 and 15–16 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/news-091226",
+        "name": "Energy Ministry — announcement, 9 Dec 2026 (Hebrew)"
+      },
+      {
         "url": "https://www.ice.co.il/consumerism/news/article/1140837",
-        "name": "ice — Energy Ministry proposes NIS 1,200 grant to replace electric water heaters with heat pumps, 9 Dec 2026 (Hebrew)"
+        "name": "ice — Energy Ministry proposes NIS 1,200 grant to replace electric water heaters"
       }
     ],
-    "glossary": [],
-    "images": []
+    "glossary": [
+      {
+        "id": "heat-pump",
+        "term": {
+          "en": "Heat pump",
+          "he": "משאבת חום"
+        },
+        "definition": {
+          "en": "A device that moves heat from the outside air into water, using electricity to run a compressor rather than to heat the water directly.",
+          "he": "מכשיר שמעביר חום מהאוויר בחוץ אל המים, ומשתמש בחשמל כדי להפעיל מדחס ולא כדי לחמם את המים ישירות."
+        }
+      },
+      {
+        "id": "payback",
+        "term": {
+          "en": "Payback period",
+          "he": "תקופת החזר"
+        },
+        "definition": {
+          "en": "How long the savings on bills take to cover the extra cost of a purchase.",
+          "he": "כמה זמן החיסכון בחשבונות מכסה את העלות הנוספת של רכישה."
+        }
+      }
+    ],
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "What the heat-pump draft proposes",
+          "he": "מה טיוטת משאבות החום מציעה"
+        },
+        "headers": {
+          "en": [
+            "Item",
+            "Draft of 9 Dec 2026",
+            "Where in the draft"
+          ],
+          "he": [
+            "נושא",
+            "טיוטה מ-9 בדצמבר 2026",
+            "איפה בטיוטה"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Grant",
+              "NIS 1,200 per eligible existing home",
+              "pp. 15–16"
+            ],
+            [
+              "Budget",
+              "NIS 50 million over several years",
+              "pp. 15–16"
+            ],
+            [
+              "Homes covered",
+              "About 40,000 replacements",
+              "pp. 15–16"
+            ],
+            [
+              "Who",
+              "Homes heating water with electricity only, where solar water heating is not feasible",
+              "pp. 15–16"
+            ],
+            [
+              "Low-income homes",
+              "Higher support is an option to examine, not a set benefit",
+              "pp. 15–16"
+            ],
+            [
+              "Payback after the grant, against a new electric heater",
+              "1.7–2.7 years at medium hot-water use; 2.4–4.0 at low use (model)",
+              "p. 2"
+            ],
+            [
+              "Comments",
+              "Until 31 Dec 2026",
+              "Consultation page"
+            ],
+            [
+              "Status on 20 Dec 2026",
+              "Draft; no decision, start date or application form",
+              "Consultation page"
+            ]
+          ],
+          "he": [
+            [
+              "מענק",
+              "1,200 ש\"ח לדירה קיימת זכאית",
+              "עמ' 15–16"
+            ],
+            [
+              "תקציב",
+              "50 מיליון ש\"ח לכמה שנים",
+              "עמ' 15–16"
+            ],
+            [
+              "דירות",
+              "כ-40,000 החלפות",
+              "עמ' 15–16"
+            ],
+            [
+              "למי",
+              "דירות שמחממות מים בחשמל בלבד, שבהן דוד שמש אינו אפשרי",
+              "עמ' 15–16"
+            ],
+            [
+              "משקי בית מעוטי הכנסה",
+              "תמיכה גבוהה יותר היא אפשרות לבחינה, לא הטבה שנקבעה",
+              "עמ' 15–16"
+            ],
+            [
+              "החזר אחרי המענק, מול דוד חשמל חדש",
+              "1.7–2.7 שנים בצריכה בינונית; 2.4–4.0 בצריכה נמוכה (מודל)",
+              "עמ' 2"
+            ],
+            [
+              "הערות",
+              "עד 31 בדצמבר 2026",
+              "עמוד השימוע"
+            ],
+            [
+              "מצב ב-20 בדצמבר 2026",
+              "טיוטה; אין החלטה, מועד התחלה או טופס בקשה",
+              "עמוד השימוע"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Figures from the ministry's draft; payback years are model results, not a guarantee for any home.",
+          "he": "הנתונים מטיוטת המשרד; שנות ההחזר הן תוצאות מודל, לא הבטחה לדירה מסוימת."
+        }
+      }
+    ]
   },
   {
     "id": "how-to-read-electricity-authority-register",
@@ -4309,36 +4457,90 @@
       "he": "שביל הניירת של הקרקע"
     },
     "excerpt": {
-      "en": "Before a solar field appears in the news, it appears in a land record. Israel Land Authority notices from October and November 2026 show where projects are quietly moving.",
-      "he": "לפני ששדה סולארי מופיע בחדשות, הוא מופיע ברישום קרקע. הודעות רמ\"י מאוקטובר–נובמבר 2026 מראות לאן פרויקטים נעים בשקט."
+      "en": "Before a solar field appears in the news, it appears in a land record. Ten Israel Land Authority notices from August to November 2026, set out in a dated table, show where projects are moving, and what a land notice does and does not prove.",
+      "he": "לפני ששדה סולארי מופיע בחדשות, הוא מופיע ברישום קרקע. עשר הודעות של רשות מקרקעי ישראל מאוגוסט עד נובמבר 2026, בטבלה מתוארכת, מראות לאן פרויקטים נעים, ומה הודעת קרקע מוכיחה ומה לא."
     },
     "body": {
       "en": [
-        "Most Israeli land is state land, managed by the Israel Land Authority (ILA). Before anyone can build on it, the ILA must grant a right: a short [[use-authorisation|use authorisation]], a lease, or a [[development-to-lease|development agreement]] that turns into a lease once the project is built. Many of these are signed without a public tender, and the ILA publishes a notice of each one. Those notices are a quiet early signal of where solar is heading.",
-        "The rules behind the records. ILA policy lets an agricultural settlement build ground-mounted solar on up to 250 dunams of its land, and AgriPV on up to 500 dunams. Settlements on the “[[confrontation-line|confrontation line]]” near the borders get more: up to 400 dunams of ground solar and up to 1,500 dunams of AgriPV through joint ventures, until the end of 2028. A November 2025 ILA management decision proposed letting them convert unused ground-solar quota into AgriPV, one-for-one. It still needed the ILA Council’s approval.",
-        "The big records. The radar flagged two large development-to-lease agreements with Shikun & Binui Energy partnerships in the Eshkol region near Gaza. Tze’elim covers about 882,000 m² (882 dunams) under National Infrastructure Plan 51, with consideration of about NIS 33 million. Magen 1 covers about 180,000 m². A separate authorisation at Kibbutz Eilot in the Arava covers about 251,000 m² for AgriPV.",
-        "The small records. Between 1 and 19 November, notices appeared for Nir Israel, Rosh Hanikra, Nahalal, Hazorim, Olesh and Kfar Yehoshua. Most cover about 1,000 m²; Rosh Hanikra covers about 4,700 m². None says what will be built: a roof, a yard array, a field system or a farm structure.",
-        "A land right is not a permit, a grid connection or a construction start. The notices omit capacity, technology, developer plans and whether farming continues. Their value is as a map: matched to parcels, plans and satellite images, they show which villages are moving towards solar, and where large projects will claim open land, before any press release.",
+        "Most Israeli land is state land, managed by the Israel Land Authority (ILA). Before anyone can build on it, the ILA must grant a right: a short [[use-authorisation|use authorisation]], a lease, or a [[development-to-lease|development agreement]] that turns into a lease once the project is built. Many of these are given without a public tender, and the ILA first publishes a notice that it intends to allocate the land. Those notices are an early signal of where solar is heading.",
+        "The rules behind the records. ILA policy lets an agricultural settlement build ground-mounted solar on up to 250 dunams of its land, and AgriPV on up to 500 dunams. Settlements on the “[[confrontation-line|confrontation line]]” near the borders get more: up to 400 dunams of ground solar and, under ILA Procedure 37.21B, up to 1,500 dunams of AgriPV in total through qualifying joint ventures, until the end of 2028. A November 2025 ILA management decision, and a proposal to the ILA Council in March 2026, would let them convert unused ground-solar quota into AgriPV, one dunam for one. SPFI has not found a record that the Council approved it.",
+        "The big records. Two large development agreements leading to a lease are in the Eshkol region near Gaza, with partnerships of Shikun & Binui Energy. Tze'elim covers about 882 dunams under National Infrastructure Plan 51, with a stated transaction value of about NIS 33.4 million including VAT. Magen 1 covers about 180 dunams, about NIS 5.9 million. A use authorisation at Eilot in the Arava, published on 19 August, covers about 251 dunams, about NIS 1.7 million.",
+        "The small records. Between 18 October and 19 November, notices appeared for Nir Israel (two parcels), Rosh Hanikra, Nahalal, Hazore'im, Olesh and Kfar Yehoshua. Most cover about one dunam, for NIS 29,000 to 47,000; Rosh Hanikra covers about 4.7 dunams. None says what will be built: a roof, a yard array, a field system or a farm structure.",
+        "A notice is not a signed deal. Each of the ten is a notice of intent to allocate without a tender, so it does not prove that the agreement was signed. Nor is a land right a permit, a grid connection or a construction start. The notices omit capacity, technology, developer plans and whether farming continues, and the land area and price say nothing about megawatts. Their value is as a map: matched to parcels, plans and satellite images, they show which villages are moving towards solar, and where large projects will claim open land, before any press release.",
+        "Competitive land tenders leave a different record. In January 2023 the ILA announced that Solegreen had won two southern sites in its renewable-energy tenders, Ramat Beka 1003A and Ramat Hovav plot 1, about 1,400 and 1,446 dunams; the roughly 280 MW in that announcement covers both sites together. That is an award, a later stage than the notices in the table.",
         "SPFI will treat each record as the first line of a project file, then look for the plan, the permit and the connection."
       ],
       "he": [
-        "רוב הקרקע בישראל היא קרקע מדינה שמנהלת רשות מקרקעי ישראל. לפני שמישהו בונה עליה, רמ\"י צריכה להעניק זכות: [[use-authorisation|הרשאה לשימוש]], חכירה, או [[development-to-lease|הסכם פיתוח]] שהופך לחכירה אחרי ההקמה. רבות מהן נחתמות ללא מכרז, ורמ\"י מפרסמת הודעה על כל אחת. ההודעות האלה הן סימן מוקדם ושקט לכיוון שאליו נע הסולאר.",
-        "הכללים שמאחורי הרישומים. מדיניות רמ\"י מאפשרת לישוב חקלאי להקים סולאר קרקעי על עד 250 דונם מאדמותיו, ואגרו-וולטאי על עד 500 דונם. ישובי [[confrontation-line|קו העימות]] מקבלים יותר: עד 400 דונם סולאר קרקעי ועד 1,500 דונם אגרו-וולטאי במיזם משותף, עד סוף 2028. החלטת הנהלת רמ\"י מנובמבר 2025 הציעה לאפשר להם להמיר מכסת סולאר קרקעי שלא נוצלה לאגרו-וולטאי, דונם תמורת דונם, בכפוף לאישור מועצת רמ\"י.",
-        "הרישומים הגדולים. הרדאר סימן שני הסכמי פיתוח לחכירה גדולים עם שותפויות של שיכון ובינוי אנרגיה במועצה האזורית אשכול. צאלים משתרע על כ-882 דונם מכוח תת\"ל 51, בתמורה של כ-33 מיליון ש\"ח. מגן 1 משתרע על כ-180 דונם. הרשאה נפרדת בקיבוץ אילות שבערבה מכסה כ-251 דונם לאגרו-וולטאי.",
-        "הרישומים הקטנים. בין 1 ל-19 בנובמבר פורסמו הודעות על ניר ישראל, ראש הנקרה, נהלל, חזורים, עולש וכפר יהושע. רובן מכסות כדונם אחד; ראש הנקרה מכסה כ-4.7 דונם. אף אחת לא מפרטת מה ייבנה: גג, מערכ בחצר, מערכת שדה או מבנה חקלאי.",
-        "זכות בקרקע אינה היתר, חיבור לרשת או תחילת בנייה. ההודעות לא מציינות הספק, טכנולוגיה, תכניות יזם או האם החקלאות ממשיכה. ערכן הוא כמפה: כשמצלבים אותן עם חלקות, תכניות ותצלומי לווין, הן מראות אילו ישובים נעים לסולאר, ואיפה פרויקטים גדולים יתפסו שטח פתוח — לפני כל הודעה לעיתונות.",
-        "SPFI יתייחס לכל רישום כשורה הראשונה בתיק פרויקט, ויחפש אחריה את התכנית, ההיתר והחיבור."
+        "רוב הקרקע בישראל היא קרקע מדינה שמנהלת רשות מקרקעי ישראל. לפני שמישהו בונה עליה, רמ\"י צריכה להעניק זכות: [[use-authorisation|הרשאה לשימוש]], חכירה, או [[development-to-lease|הסכם פיתוח]] שהופך לחכירה אחרי ההקמה. רבות מהזכויות האלה ניתנות ללא מכרז פומבי, ורמ\"י מפרסמת קודם הודעה על כוונה להקצות את הקרקע. ההודעות האלה הן סימן מוקדם לכיוון שאליו נע הסולארי.",
+        "הכללים שמאחורי הרישומים. מדיניות רמ\"י מאפשרת לישוב חקלאי להקים סולארי קרקעי על עד 250 דונם מאדמותיו, ואגרו-וולטאי על עד 500 דונם. ישובי [[confrontation-line|קו העימות]] מקבלים יותר: עד 400 דונם סולארי קרקעי, ולפי נוהל רמ\"י 37.21ב עד 1,500 דונם אגרו-וולטאי בסך הכול במיזמים משותפים שעומדים בתנאים, עד סוף 2028. החלטת הנהלת רמ\"י מנובמבר 2025, והצעה למועצת רמ\"י ממרץ 2026, יאפשרו להם להמיר מכסת סולארי קרקעי שלא נוצלה לאגרו-וולטאי, דונם תמורת דונם. SPFI לא מצאה תיעוד שהמועצה אישרה זאת.",
+        "הרישומים הגדולים. שני הסכמי פיתוח לחכירה גדולים נמצאים במועצה האזורית אשכול, עם שותפויות של שיכון ובינוי אנרגיה. צאלים משתרע על כ-882 דונם מכוח תת\"ל 51, בשווי עסקה מוצהר של כ-33.4 מיליון ש\"ח כולל מע\"מ. מגן 1 משתרע על כ-180 דונם, כ-5.9 מיליון ש\"ח. הרשאה לשימוש באילות שבערבה, שפורסמה ב-19 באוגוסט, מכסה כ-251 דונם, כ-1.7 מיליון ש\"ח.",
+        "הרישומים הקטנים. בין 18 באוקטובר ל-19 בנובמבר פורסמו הודעות על ניר ישראל (שתי חלקות), ראש הנקרה, נהלל, הזורעים, עולש וכפר יהושע. רובן מכסות כדונם אחד, ב-29,000 עד 47,000 ש\"ח; ראש הנקרה מכסה כ-4.7 דונם. אף אחת לא מפרטת מה ייבנה: גג, מערך בחצר, מערכת שדה או מבנה חקלאי.",
+        "הודעה אינה עסקה חתומה. כל אחת מעשר ההודעות היא הודעה על כוונה להקצות ללא מכרז, ולכן אינה מוכיחה שההסכם נחתם. גם זכות בקרקע אינה היתר, חיבור לרשת או תחילת בנייה. ההודעות לא מציינות הספק, טכנולוגיה, תכניות יזם או האם החקלאות ממשיכה, ושטח הקרקע ומחירה אינם אומרים דבר על מגה-וואטים. ערכן הוא כמפה: כשמצלבים אותן עם חלקות, תכניות ותצלומי לוויין, הן מראות אילו ישובים נעים לסולארי, ואיפה פרויקטים גדולים יתפסו שטח פתוח, לפני כל הודעה לעיתונות.",
+        "מכרזי קרקע תחרותיים משאירים רישום אחר. בינואר 2023 הודיעה רמ\"י שסולגרין זכתה בשני אתרים בדרום במכרזי האנרגיה המתחדשת שלה, רמת בקע 1003א ורמת חובב מגרש 1, כ-1,400 וכ-1,446 דונם; כ-280 המגה-וואט שבהודעה מתייחסים לשני האתרים יחד. זו זכייה, שלב מאוחר יותר מההודעות שבטבלה.",
+        "SPFI תתייחס לכל רישום כשורה הראשונה בתיק פרויקט, ותחפש אחריה את התכנית, ההיתר והחיבור."
       ]
     },
     "type": {
       "en": "Data explainer",
       "he": "הסבר נתונים"
     },
-    "date": "2026-11-15",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.gov.il/BlobFolder/policy/hanhala-5875/he/council_hanhala_hanhala-5875.pdf",
         "name": "Israel Land Authority — Management decision 5875 on AgriPV quotas for confrontation-line settlements (12 Nov 2025, PDF)"
+      },
+      {
+        "url": "https://www.gov.il/blobFolder/policy/3721b-procedure/he/Procedures_37.21b.pdf",
+        "name": "Israel Land Authority — Procedure 37.21B, §6.2.6.7, joint ventures on the confrontation line (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/council-discuss-26032026/he/council_suggestions_26032026_S9.24.pdf",
+        "name": "Israel Land Authority — proposal to the Council, March 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/renewalenergy-pr-04012023",
+        "name": "Israel Land Authority — renewable-energy tender winners, 4 Jan 2023 (Hebrew)"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000621074",
+        "name": "ILA notice 4000621074 — Eilot, 19 Aug 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000622910",
+        "name": "ILA notice 4000622910 — Nir Israel, 18 Oct 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623243",
+        "name": "ILA notice 4000623243 — Tze'elim, 25 Oct 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623509",
+        "name": "ILA notice 4000623509 — Nir Israel, 1 Nov 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623712",
+        "name": "ILA notice 4000623712 — Rosh Hanikra, 3 Nov 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623793",
+        "name": "ILA notice 4000623793 — Nahalal, 4 Nov 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624084",
+        "name": "ILA notice 4000624084 — Hazore'im, 10 Nov 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624088",
+        "name": "ILA notice 4000624088 — Olesh, 11 Nov 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624331",
+        "name": "ILA notice 4000624331 — Magen 1, 15 Nov 2026"
+      },
+      {
+        "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624617",
+        "name": "ILA notice 4000624617 — Kfar Yehoshua, 19 Nov 2026"
       }
     ],
     "glossary": [
@@ -4379,7 +4581,7 @@
     "images": [
       {
         "src": "/assets/charts/ila-solar-land-quotas-en.svg",
-        "afterParagraph": 2,
+        "afterParagraph": 1,
         "alt": {
           "en": "Grouped bar chart of maximum dunam per settlement. Ground-mounted solar: 250 for an agricultural settlement, 400 on the confrontation line. Agrivoltaics: 500 and 1,500."
         },
@@ -4395,7 +4597,7 @@
       },
       {
         "src": "/assets/charts/ila-solar-land-quotas-he.svg",
-        "afterParagraph": 2,
+        "afterParagraph": 1,
         "alt": {
           "he": "תרשים עמודות מקובצות של מקסימום דונם ליישוב. סולארי קרקעי: 250 ליישוב חקלאי, 400 בקו העימות. אגרו־וולטאי: 500 ו־1,500."
         },
@@ -4407,6 +4609,203 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": {
+          "en": "ILA notices of intent to allocate land without a tender, August to November 2026",
+          "he": "הודעות רמ\"י על כוונה להקצות קרקע ללא מכרז, אוגוסט עד נובמבר 2026"
+        },
+        "headers": {
+          "en": [
+            "Place",
+            "Published",
+            "Notice no.",
+            "Area (dunams)",
+            "Stated value incl. VAT (NIS)",
+            "Proposed right"
+          ],
+          "he": [
+            "מקום",
+            "פורסם",
+            "מס' הודעה",
+            "שטח (דונם)",
+            "שווי מוצהר כולל מע\"מ (ש\"ח)",
+            "הזכות המוצעת"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Eilot",
+              "19 Aug 2026",
+              "4000621074",
+              "251.1",
+              "1,713,189",
+              "Use authorisation"
+            ],
+            [
+              "Nir Israel (separate parcel)",
+              "18 Oct 2026",
+              "4000622910",
+              "1.0",
+              "31,736",
+              "Lease without development"
+            ],
+            [
+              "Tze'elim",
+              "25 Oct 2026",
+              "4000623243",
+              "882.3",
+              "33,366,704",
+              "Development agreement leading to lease"
+            ],
+            [
+              "Nir Israel",
+              "1 Nov 2026",
+              "4000623509",
+              "1.0",
+              "31,770",
+              "Lease without development"
+            ],
+            [
+              "Rosh Hanikra",
+              "3 Nov 2026",
+              "4000623712",
+              "4.7",
+              "55,100",
+              "Use authorisation"
+            ],
+            [
+              "Nahalal",
+              "4 Nov 2026",
+              "4000623793",
+              "1.0",
+              "31,045",
+              "Use authorisation"
+            ],
+            [
+              "Hazore'im",
+              "10 Nov 2026",
+              "4000624084",
+              "1.0",
+              "46,576",
+              "Use authorisation"
+            ],
+            [
+              "Olesh",
+              "11 Nov 2026",
+              "4000624088",
+              "1.0",
+              "29,376",
+              "Lease without development"
+            ],
+            [
+              "Magen 1",
+              "15 Nov 2026",
+              "4000624331",
+              "180.2",
+              "5,872,693",
+              "Development agreement leading to lease"
+            ],
+            [
+              "Kfar Yehoshua",
+              "19 Nov 2026",
+              "4000624617",
+              "0.9",
+              "47,093",
+              "Use authorisation"
+            ]
+          ],
+          "he": [
+            [
+              "אילות",
+              "19 באוגוסט 2026",
+              "4000621074",
+              "251.1",
+              "1,713,189",
+              "הרשאה לשימוש"
+            ],
+            [
+              "ניר ישראל (חלקה נפרדת)",
+              "18 באוקטובר 2026",
+              "4000622910",
+              "1.0",
+              "31,736",
+              "חכירה ללא פיתוח"
+            ],
+            [
+              "צאלים",
+              "25 באוקטובר 2026",
+              "4000623243",
+              "882.3",
+              "33,366,704",
+              "הסכם פיתוח לחכירה"
+            ],
+            [
+              "ניר ישראל",
+              "1 בנובמבר 2026",
+              "4000623509",
+              "1.0",
+              "31,770",
+              "חכירה ללא פיתוח"
+            ],
+            [
+              "ראש הנקרה",
+              "3 בנובמבר 2026",
+              "4000623712",
+              "4.7",
+              "55,100",
+              "הרשאה לשימוש"
+            ],
+            [
+              "נהלל",
+              "4 בנובמבר 2026",
+              "4000623793",
+              "1.0",
+              "31,045",
+              "הרשאה לשימוש"
+            ],
+            [
+              "הזורעים",
+              "10 בנובמבר 2026",
+              "4000624084",
+              "1.0",
+              "46,576",
+              "הרשאה לשימוש"
+            ],
+            [
+              "עולש",
+              "11 בנובמבר 2026",
+              "4000624088",
+              "1.0",
+              "29,376",
+              "חכירה ללא פיתוח"
+            ],
+            [
+              "מגן 1",
+              "15 בנובמבר 2026",
+              "4000624331",
+              "180.2",
+              "5,872,693",
+              "הסכם פיתוח לחכירה"
+            ],
+            [
+              "כפר יהושע",
+              "19 בנובמבר 2026",
+              "4000624617",
+              "0.9",
+              "47,093",
+              "הרשאה לשימוש"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Notices of intent, not signed agreements. Area and value come from each notice's transaction details, checked on 20 Dec 2026; they are not capacity, cost of building or proof of a lease. Plans named in the notices: Tze'elim, National Infrastructure Plan 51; Magen 1, 651-0773119; Eilot, 608-0847293.",
+          "he": "הודעות על כוונה, לא הסכמים חתומים. השטח והשווי לקוחים מפרטי העסקה בכל הודעה, ונבדקו ב-20 בדצמבר 2026; הם אינם הספק, עלות הקמה או הוכחה לחכירה. תכניות שמופיעות בהודעות: צאלים, תת\"ל 51; מגן 1, 651-0773119; אילות, 608-0847293."
         }
       }
     ]
@@ -6772,14 +7171,16 @@
         "Noga describes this series as [[half-hour|half-hourly data]]. Our check found 48 records for every listed unit on every day, with no duplicate date-time-unit keys. That is useful evidence of a complete table at its stated recording frequency. It does not independently prove that every measurement is accurate, or that the table includes every solar installation in Israel. Small rooftop systems cannot simply be assumed to appear in a series labeled high voltage.",
         "There is a second lesson in the column headings. The numeric field is called “PV,” without an explicit MW or MWh unit in the CSV header. We therefore make no conversion to a national energy total. As a limited comparison, setting the sum of that field in July 2025 to an [[index|index]] of 100 gives 99.58 in July 2026, assuming its measurement basis is unchanged. This is a calculation on the published field, not an official growth statistic.",
         "The names also need checking. Both files contain 174 unit names, but an exact text comparison initially finds a mismatch: “SOLAR EIN HAROD” becomes “Solar Ein Harod.” Ignoring capitalization makes the name lists match. That small editorial check prevents a spelling change from being reported as a newly connected plant. Matching names still cannot establish whether equipment was expanded or measurements were revised.",
-        "A useful monthly report must therefore keep its [[coverage|coverage]] beside its result. These files support a reproducible look at a defined group of facilities. They do not explain a change through weather, curtailment or maintenance, and they do not establish Israel’s overall solar electricity share. For future reports, a verified unit definition and the appropriate nationwide series would allow the next step from this bounded data notebook to national energy totals."
+        "A useful monthly report must therefore keep its [[coverage|coverage]] beside its result. These files support a reproducible look at a defined group of facilities. They do not explain a change through weather, curtailment or maintenance, and they do not establish Israel’s overall solar electricity share. For future reports, a verified unit definition and the appropriate nationwide series would allow the next step from this bounded data notebook to national energy totals.",
+        "Where this note fits. It describes production data for one group of large plants. For how much new solar connects each month, and in which segments, SPFI uses the Electricity Authority's register instead, set out in SPFI's month-by-month story, listed in the sources. The two sources answer different questions and should not be mixed. SPFI checked both July files again on 20 December 2026 and found the same counts."
       ],
       "he": [
         "לפני כותרת חודשית על חשמל סולארי יש משימה פחות גלויה: להבין מה הגיליון באמת מודד. SPFI בדקה את קובצי הנתונים הגולמיים של נגה לפוטו־וולטאיקה ביולי 2025 וביולי 2026. בכל קובץ יש 258,912 רשומות, המכסות 31 ימים ו־174 יחידות ייצור בעלות שם. התצפיות פותחות חלון מפורט לחלק ממערך השמש בישראל, אך כותרת האוסף קובעת גבול מהותי: מדובר במתקנים פוטו־וולטאיים במתח גבוה בלבד.",
         "נגה מתארת את הסדרה כ[[half-hour|נתונים חצי־שעתיים]]. הבדיקה שלנו מצאה 48 רשומות לכל יחידה בכל יום, ללא כפילות של צירוף תאריך, שעה ויחידה. זהו סימן שימושי לשלמות הטבלה בתדירות הדיווח שלה. הוא אינו מוכיח באופן עצמאי שכל מדידה מדויקת, או שכל מתקן סולארי בישראל נכלל בטבלה. אי אפשר להניח שמערכות קטנות על גגות מופיעות בסדרה שמוגדרת כמתח גבוה.",
         "שיעור נוסף נמצא בכותרות העמודות. השדה המספרי נקרא PV, ללא יחידת מגה־ואט או מגה־ואט־שעה מפורשת בכותרת ה־CSV. לכן איננו ממירים אותו לסך אנרגיה ארצי. בהשוואה מוגבלת, הצבת סכום השדה ביולי 2025 כ[[index|מדד]] של 100 נותנת 99.58 ביולי 2026, בהנחה שבסיס המדידה נשאר זהה. זהו חישוב על השדה שפורסם, ולא נתון צמיחה רשמי.",
         "גם השמות דורשים בדיקה. בשני הקבצים יש 174 שמות יחידות, אבל השוואת טקסט מדויקת מוצאת תחילה הבדל: SOLAR EIN HAROD הפך ל־Solar Ein Harod. כאשר מתעלמים מגודל האותיות באנגלית, רשימות השמות תואמות. בדיקת עריכה קטנה כזאת מונעת הצגה של שינוי כתיב כמתקן שחובר זה עתה. עם זאת, שמות תואמים אינם מוכיחים שלא הורחב הציוד או שלא תוקנו המדידות.",
-        "דיווח חודשי מועיל צריך אפוא להציג את [[coverage|היקף הכיסוי]] לצד התוצאה. הקבצים מאפשרים בחינה שניתנת לשחזור של קבוצת מתקנים מוגדרת. הם אינם מסבירים שינוי באמצעות מזג אוויר, הגבלת ייצור או תחזוקה, ואינם קובעים מהו חלקו הכולל של החשמל הסולארי בישראל. בדוחות הבאים, הגדרה מאומתת של יחידת המדידה וסדרה ארצית מתאימה יאפשרו להתקדם ממחברת הנתונים המוגבלת הזאת לסיכומי אנרגיה ארציים."
+        "דיווח חודשי מועיל צריך אפוא להציג את [[coverage|היקף הכיסוי]] לצד התוצאה. הקבצים מאפשרים בחינה שניתנת לשחזור של קבוצת מתקנים מוגדרת. הם אינם מסבירים שינוי באמצעות מזג אוויר, הגבלת ייצור או תחזוקה, ואינם קובעים מהו חלקו הכולל של החשמל הסולארי בישראל. בדוחות הבאים, הגדרה מאומתת של יחידת המדידה וסדרה ארצית מתאימה יאפשרו להתקדם ממחברת הנתונים המוגבלת הזאת לסיכומי אנרגיה ארציים.",
+        "איפה ההערה הזאת משתלבת. היא מתארת נתוני ייצור של קבוצה אחת של מתקנים גדולים. כדי לדעת כמה סולארי חדש מתחבר בכל חודש, ובאילו מקטעים, SPFI משתמשת במרשם של רשות החשמל, כפי שמוצג בכתבת החודש-אחר-חודש של SPFI, שמופיעה במקורות. שני המקורות עונים על שאלות שונות ואין לערבב ביניהם. SPFI בדקה שוב את שני קובצי יולי ב-20 בדצמבר 2026 ומצאה את אותן ספירות."
       ]
     },
     "type": {
@@ -6802,6 +7203,10 @@
       {
         "url": "https://www.noga-iso.co.il/media/314hhms2/prod_stations_pv_web_31072026.csv",
         "name": "Noga — July 2026 source CSV"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-solar-month-by-month-2020-2026/",
+        "name": "SPFI — Israeli solar month by month, 14 Dec 2026"
       }
     ],
     "glossary": [
@@ -6839,7 +7244,99 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "Noga's July PV files, as SPFI counted them",
+          "he": "קובצי ה-PV של נגה ליולי, כפי ש-SPFI ספרה אותם"
+        },
+        "headers": {
+          "en": [
+            "Check",
+            "July 2025",
+            "July 2026"
+          ],
+          "he": [
+            "בדיקה",
+            "יולי 2025",
+            "יולי 2026"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Data rows (header not counted)",
+              "258,912",
+              "258,912"
+            ],
+            [
+              "Days",
+              "31",
+              "31"
+            ],
+            [
+              "Named units",
+              "174",
+              "174"
+            ],
+            [
+              "Rows per unit per day",
+              "48 (half-hours)",
+              "48 (half-hours)"
+            ],
+            [
+              "Duplicate date, time and unit",
+              "None",
+              "None"
+            ],
+            [
+              "Sum of the PV field, index",
+              "100",
+              "99.58"
+            ]
+          ],
+          "he": [
+            [
+              "שורות נתונים (בלי שורת הכותרת)",
+              "258,912",
+              "258,912"
+            ],
+            [
+              "ימים",
+              "31",
+              "31"
+            ],
+            [
+              "יחידות בעלות שם",
+              "174",
+              "174"
+            ],
+            [
+              "שורות ליחידה ליום",
+              "48 (חצאי שעה)",
+              "48 (חצאי שעה)"
+            ],
+            [
+              "כפילות של תאריך, שעה ויחידה",
+              "אין",
+              "אין"
+            ],
+            [
+              "סכום שדה PV, מדד",
+              "100",
+              "99.58"
+            ]
+          ]
+        },
+        "note": {
+          "en": "High-voltage PV units only. The PV field has no stated unit, so the sums are compared as an index and not converted to MW or MWh. Checked 20 Dec 2026.",
+          "he": "יחידות פוטו-וולטאיות במתח גבוה בלבד. לשדה PV אין יחידה מוצהרת, ולכן הסכומים מושווים כמדד ולא מומרים למגה-וואט או למגה-וואט-שעה. נבדק ב-20 בדצמבר 2026."
+        }
+      }
+    ]
   },
   {
     "id": "israel-rooftop-solar-government-help",
@@ -14475,32 +14972,34 @@
       "he": "יעדים מול ביצוע"
     },
     "excerpt": {
-      "en": "Israel plans to triple its renewable capacity by 2035. In 2026 it is on track to connect less solar than in any year since 2020, while rooftop homes boom.",
-      "he": "ישראל מתכננת לשלש את ההספק המתחדש עד 2035. ב-2026 היא צפויה לחבר פחות סולאר מבכל שנה מאז 2020, בזמן שהגגות הביתיים מזנקים."
+      "en": "Israel plans to triple its renewable capacity by 2035. In 2026 it is on track to connect less solar than in any year since 2020, while home roofs boom. A table by register segment shows where the 681 MW that entered operation by October went.",
+      "he": "ישראל מתכננת לשלש את ההספק המתחדש עד 2035. ב-2026 היא צפויה לחבר פחות סולארי מבכל שנה מאז 2020, בזמן שהגגות הביתיים מזנקים. טבלה לפי מקטעי המרשם מראה לאן הלכו 681 המגה-וואט שנכנסו להפעלה עד אוקטובר."
     },
     "body": {
       "en": [
         "Israel’s solar story in 2026 is two numbers moving in opposite directions.",
         "The ambition. In May 2026 the Energy Ministry published a draft national strategy aiming for about 26 GW of renewable capacity by 2035, up from roughly 8 GW at the end of 2025. Almost all of it would be solar. At a November conference the ministry’s director-general framed the near-term goals as 18% renewable electricity by the end of 2026 and about 10 GW of storage by 2030, with more than NIS 40 billion for the grid.",
-        "The delivery. On 11 November Calcalist reported Electricity Authority data showing only 612 MW of solar connected in the first nine months of 2026, with the year expected to end below 850 MW. That would be the weakest year since 2020, after a record 2025. Connection requests rose to 7,246 MW, but 54% of the requested capacity was refused, reportedly because of [[grid-congestion|grid limits]]. The Authority blames mainly war-related delays to high-voltage projects. The ministry calls the grid “the main barrier”. By the end of 2025 renewables covered more than 16% of electricity consumption, according to the ministry’s draft 2035 plan; industry figures now expect the 30% target to slip from 2030 to around 2032.",
+        "The delivery. On 11 November Calcalist reported Electricity Authority data showing only 612 MW of solar connected in the first nine months of 2026, with the year expected to end below 850 MW. That would be the weakest year since 2020, after a record 2025. Connection requests rose to 7,246 MW, but 54% of the requested capacity was refused, reportedly because of [[grid-congestion|grid limits]]. The Authority blames mainly war-related delays to high-voltage projects. The ministry calls the grid “the main barrier”. Renewables covered 16.7% of electricity consumption in 2025, according to the Electricity Authority’s tables of June 2026, and the ministry’s own draft expects the 30% target to be reached about two years after 2030.",
+        "The register tells the same story by type. Counting plants by the date they entered commercial operation, the Electricity Authority’s register shows 681 MW of solar from January to 30 October 2026, against 1,034 MW in the same months of 2025 and 1,287 MW in all of 2025. Most of the 2026 capacity is [[dual-use|dual use]], such as roofs: 413 MW across 9,972 entries. Sixteen solar plants with storage add 257 MW of panels. Two entries labelled agrivoltaic add 10.6 MW. The register counts entries, not sites, and does not say whether its figures are AC or DC. It is a different count from the 612 MW that Calcalist reported, and its November and December figures are not in yet.",
         "The exception is the home roof. Small rooftop systems connected about 134 MW in nine months, according to the same report. Ministry figures show almost 5,000 household systems connected in the first half of 2026, up 37% on the year before, and more than 40,000 homes now generating. Owners are rushing to lock in current tariffs before they close to new entrants at the end of 2026.",
         "The cities in between. The State Comptroller’s June 2026 audit found that about 60% of local authorities’ solar potential is in built-up areas, yet only about 15% of it had been realised by the end of 2023. The audit lists the reasons: no municipal targets, slow grant payments (about NIS 39 million of NIS 248 million paid by June 2025), and 80% of authorities outside the ministry’s support programme. Only one municipal energy corporation had been approved.",
-        "The pattern suggests the bottleneck is no longer panels or public interest. It is wires, permits and municipal capacity. SPFI will track connections by segment each quarter against the 2035 path."
+        "The pattern suggests the bottleneck is no longer panels or public interest. It is wires, permits and municipal capacity. SPFI will track connections by segment each quarter against the 2035 path. The full-year 2026 figure is not out yet; SPFI will add it when the register’s year-end edition appears."
       ],
       "he": [
         "סיפור הסולאר הישראלי ב-2026 הוא שני מספרים שנעים לכיוונים הפוכים.",
         "השאפה. במאי 2026 פרסם משרד האנרגיה טיוטת תוכנית אסטרטגית לאומית עם יעד של כ-26 ג'יגה-וואט אנרגיה מתחדשת עד 2035, לעומת כ-8 ג'יגה-וואט בסוף 2025. כמעט הכול סולארי. בכנס בנובמבר הציג מנכ\"ל המשרד יעדים קרובים: 18% חשמל מתחדש עד סוף 2026, כ-10 ג'יגה-וואט אגירה עד 2030, ויותר מ-40 מיליארד ש\"ח לרשת.",
-        "הביצוע. ב-11 בנובמבר דיווח כלכליסט על נתוני רשות החשמל: רק 612 מגה-וואט סולארי חוברו בתשעת החודשים הראשונים של 2026, והשנה צפויה להסתיים מתחת ל-850. זו תהיה השנה החלשה ביותר מאז 2020, אחרי שנת שיא ב-2025. בקשות החיבור עלו ל-7,246 מגה-וואט, אבל 54% מההספק המבוקש נדחה, לפי הדיווח בגלל [[grid-congestion|מגבלות רשת]]. רשות החשמל מייחסת את הירידה בעיקר לעיכובים במתקני מתח עליון בשל המלחמה. המשרד מכנה את הרשת “החסם המרכזי”. בסוף 2025 כיסו המתחדשות יותר מ-16% מצריכת החשמל, לפי טיוטת תוכנית 2035 של המשרד, ובענף מעריכים כי יעד 30% יידחה מ-2030 לסביבות 2032.",
+        "הביצוע. ב-11 בנובמבר דיווח כלכליסט על נתוני רשות החשמל: רק 612 מגה-וואט סולארי חוברו בתשעת החודשים הראשונים של 2026, והשנה צפויה להסתיים מתחת ל-850. זו תהיה השנה החלשה ביותר מאז 2020, אחרי שנת שיא ב-2025. בקשות החיבור עלו ל-7,246 מגה-וואט, אבל 54% מההספק המבוקש נדחה, לפי הדיווח בגלל [[grid-congestion|מגבלות רשת]]. רשות החשמל מייחסת את הירידה בעיקר לעיכובים במתקני מתח עליון בשל המלחמה. המשרד מכנה את הרשת “החסם המרכזי”. המתחדשות כיסו 16.7% מצריכת החשמל ב-2025, לפי הטבלאות של רשות החשמל מיוני 2026, וטיוטת המשרד עצמה צופה שיעד 30% יושג כשנתיים אחרי 2030.",
+        "המרשם מספר את אותו סיפור לפי סוג. כשסופרים מתקנים לפי מועד הכניסה להפעלה מסחרית, מרשם רשות החשמל מראה 681 מגה-וואט סולארי מינואר עד 30 באוקטובר 2026, לעומת 1,034 מגה-וואט באותם חודשים ב-2025 ו-1,287 מגה-וואט בכל 2025. רוב ההספק של 2026 הוא [[dual-use|שימוש כפול]], כמו גגות: 413 מגה-וואט ב-9,972 רשומות. שישה-עשר מתקנים סולאריים עם אגירה מוסיפים 257 מגה-וואט של פאנלים. שתי רשומות שמסווגות אגרו-וולטאיות מוסיפות 10.6 מגה-וואט. המרשם סופר רשומות, לא אתרים, ואינו מציין אם הנתונים הם AC או DC. זו ספירה שונה מ-612 המגה-וואט שדיווח כלכליסט, ונתוני נובמבר ודצמבר עוד לא נכנסו אליו.",
         "החריג הוא הגג הביתי. מערכות גג קטנות חוברו בהיקף של כ-134 מגה-וואט בתשעה חודשים, לפי אותו דיווח. לפי נתוני המשרד, כמעט 5,000 מערכות ביתיות חוברו במחצית הראשונה של 2026, עלייה של 37%, ויותר מ-40 אלף בתים כבר מייצרים חשמל. בעלי הבתים ממהרים לנעול את התעריפים הנוכחיים לפני שייסגרו למצטרפים חדשים בסוף 2026.",
         "הערים שבאמצע. דוח מבקר המדינה מיוני 2026 מצא שכ-60% מהפוטנציאל הסולארי של הרשויות נמצא במרחב הבנוי, אבל רק כ-15% ממנו מומש עד סוף 2023. הדוח מפרט את הסיבות: אין יעדים לרשויות, המענקים משולמים לאט (כ-39 מיליון מתוך 248 מיליון ש\"ח עד יוני 2025), ו-80% מהרשויות אינן משתתפות בתוכנית התמיכה של המשרד. רק תאגיד אנרגיה עירוני אחד אושר.",
-        "התמונה מרמזת שצוואר הבקבוק כבר אינו הפאנלים או העניין הציבורי, אלא הקווים, ההיתרים והיכולת העירונית. SPFI יעקוב אחר החיבורים לפי מקטע בכל רבעון, מול מסלול 2035."
+        "התמונה מרמזת שצוואר הבקבוק כבר אינו הפאנלים או העניין הציבורי, אלא הקווים, ההיתרים והיכולת העירונית. SPFI יעקוב אחר החיבורים לפי מקטע בכל רבעון, מול מסלול 2035. נתון השנה המלאה של 2026 עוד לא פורסם; SPFI תוסיף אותו כשתופיע מהדורת סוף השנה של המרשם."
       ]
     },
     "type": {
       "en": "Data explainer",
       "he": "הסבר נתונים"
     },
-    "date": "2026-11-11",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.calcalist.co.il/article/by11lekz0zl",
@@ -14517,6 +15016,18 @@
       {
         "url": "https://www.bizportal.co.il/energy/news/article/20042366",
         "name": "Bizportal — 37% jump in household solar connections"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/bipua2024",
+        "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
+        "name": "Electricity Authority — selected tables from the state of the electricity sector report, 15 Jun 2026, p. 13 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-solar-month-by-month-2020-2026/",
+        "name": "SPFI — Israeli solar month by month, 14 Dec 2026"
       }
     ],
     "glossary": [
@@ -14540,6 +15051,17 @@
         "definition": {
           "en": "a shortage of capacity on lines and substations to carry new generation.",
           "he": "מחסור בקיבולת בקווים ובתחנות המשנה להעברת ייצור חדש."
+        }
+      },
+      {
+        "id": "dual-use",
+        "term": {
+          "en": "Dual use",
+          "he": "שימוש כפול"
+        },
+        "definition": {
+          "en": "Solar built on a surface that already serves another purpose, such as a roof, a reservoir or a car park, rather than on open land.",
+          "he": "סולארי שנבנה על משטח שכבר משמש למטרה אחרת, כמו גג, מאגר מים או חניון, ולא על שטח פתוח."
         }
       }
     ],
@@ -14606,6 +15128,117 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": {
+          "en": "Solar entering commercial operation in 2026, by register segment",
+          "he": "סולארי שנכנס להפעלה מסחרית ב-2026, לפי מקטע במרשם"
+        },
+        "headers": {
+          "en": [
+            "Register segment",
+            "Entries",
+            "MW"
+          ],
+          "he": [
+            "מקטע במרשם",
+            "רשומות",
+            "מגה-וואט"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Dual use",
+              "9,972",
+              "412.9"
+            ],
+            [
+              "Solar with storage (panel rating)",
+              "16",
+              "256.7"
+            ],
+            [
+              "Labelled agrivoltaic",
+              "2",
+              "10.6"
+            ],
+            [
+              "Ground-mounted",
+              "1",
+              "0.8"
+            ],
+            [
+              "Other solar",
+              "1",
+              "0.5"
+            ],
+            [
+              "All solar, 1 Jan to 30 Oct 2026",
+              "9,992",
+              "681.4"
+            ],
+            [
+              "For comparison: 1 Jan to 30 Oct 2025",
+              "—",
+              "1,033.7"
+            ],
+            [
+              "For comparison: all of 2025",
+              "—",
+              "1,286.5"
+            ]
+          ],
+          "he": [
+            [
+              "שימוש כפול",
+              "9,972",
+              "412.9"
+            ],
+            [
+              "סולארי עם אגירה (הספק פאנלים)",
+              "16",
+              "256.7"
+            ],
+            [
+              "מסווג אגרו-וולטאי",
+              "2",
+              "10.6"
+            ],
+            [
+              "קרקעי",
+              "1",
+              "0.8"
+            ],
+            [
+              "סולארי אחר",
+              "1",
+              "0.5"
+            ],
+            [
+              "כל הסולארי, 1 בינואר עד 30 באוקטובר 2026",
+              "9,992",
+              "681.4"
+            ],
+            [
+              "להשוואה: 1 בינואר עד 30 באוקטובר 2025",
+              "—",
+              "1,033.7"
+            ],
+            [
+              "להשוואה: כל 2025",
+              "—",
+              "1,286.5"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Electricity Authority register, October 2026 edition, by actual date of commercial operation; checked 20 Dec 2026. Entries are not sites; AC or DC is not stated; later corrections can add rows. Storage MWh is not counted here.",
+          "he": "מרשם רשות החשמל, מהדורת אוקטובר 2026, לפי מועד ההפעלה המסחרית בפועל; נבדק ב-20 בדצמבר 2026. רשומות אינן אתרים; לא מצוין אם AC או DC; תיקונים מאוחרים יכולים להוסיף שורות. מגה-וואט-שעה של אגירה אינם נספרים כאן."
         }
       }
     ]
@@ -15180,8 +15813,8 @@
       "he": "שתי שכבות של אור: איך קוראים שיא של פאנל סולארי"
     },
     "excerpt": {
-      "en": "Trinasolar reports a 907-watt tandem module. The result is a useful opening into how solar cells share the spectrum—and what still separates a test from a dependable product.",
-      "he": "טרינה סולאר מדווחת על מודול טנדם בהספק 907 ואט. זו הזדמנות להבין איך תאים חולקים ביניהם את אור השמש, ומה מפריד בין תוצאת בדיקה למוצר אמין."
+      "en": "Trinasolar's 907-watt tandem module in June was followed by an independently confirmed 35.5% tandem cell from LONGi. A dated table sets the records side by side, by device class, and explains what still separates a test result from a dependable product.",
+      "he": "אחרי המודול של טרינה סולאר בהספק 907 ואט ביוני הגיע תא טנדם של לונג'י בנצילות 35.5%, שאומתה באופן עצמאי. טבלה מתוארכת מציבה את השיאים זה לצד זה, לפי סוג המתקן, ומסבירה מה עוד מפריד בין תוצאת בדיקה למוצר אמין."
     },
     "body": {
       "en": [
@@ -15189,21 +15822,25 @@
         "A [[tandem|tandem solar cell]] divides the task between complementary materials. Perovskite can absorb wavelengths that suit it while silicon handles others. DOE describes this layered approach as a way to collect more of the sunlight reaching the same surface.",
         "That is why [[efficiency|conversion efficiency]] matters alongside watts. A larger panel can produce more power simply because it catches more sunlight. Efficiency asks how much of the arriving solar energy becomes electricity. Measurements made under controlled light and temperature let researchers compare devices. Outdoors, changing sunlight and cell temperature change the result, so a headline wattage cannot tell a household its annual electricity production.",
         "Scaling the result means keeping a perovskite coating uniform across a whole module. DOE identifies this as a manufacturing challenge. The next question is repeatability: can a factory make a dependable series of devices, rather than one outstanding example?",
-        "Finally comes [[durability|durability]]: keeping useful performance through weather and time. DOE's commercialisation targets treat outdoor tests, repeated samples and stability as distinct requirements alongside efficiency. For a buyer, the useful next chapter would contain that evidence together with manufacturing and warranty details. A strong test result gives researchers a direction; a dependable solar product must carry that advantage into ordinary working years."
+        "Finally comes [[durability|durability]]: keeping useful performance through weather and time. DOE's commercialisation targets treat outdoor tests, repeated samples and stability as distinct requirements alongside efficiency. For a buyer, the useful next chapter would contain that evidence together with manufacturing and warranty details. A strong test result gives researchers a direction; a dependable solar product must carry that advantage into ordinary working years.",
+        "Records have moved since June, and they only compare within the same kind of device. On 14 July LONGi announced a perovskite–silicon research cell at 35.5% efficiency on about 1 cm², which ESTI, the European Commission's test centre, had measured in April. The December 2026 edition of the solar cell efficiency tables by Green and colleagues lists it, and lists two LONGi tandem modules measured by Fraunhofer ISE: 31.6% on about 0.16 m², and 29.4% on about 1.68 m². A cell, a small module and a full-size module are different classes, so the table keeps them apart. Fraunhofer's own record module, listed at 34.4% in the tables and announced at 34.2% in February, is a different technology, built from III–V semiconductors on germanium, and is not a perovskite–silicon result.",
+        "Solar's 2026 in numbers, SPFI's round-up of the year, sets these results beside the year's other solar figures; it is listed in the sources."
       ],
       "he": [
         "שיא סולארי מגיע בדרך כלל בצורת מספר גדול, אבל כדי להבין אותו צריך להכיר את המתקן שנבדק. ב־9 ביוני 2026 הודיעה טרינה סולאר על מודול המשלב פרובסקיט וסיליקון, בהספק 907 ואט ובנצילות של 29.2% ביחס למלוא שטחו. לדברי היצרנית, המדידות אומתו בידי TÜV SÜD. זהו הישג בפיתוח מודול; ההודעה אינה קובעת מחיר, מועד אספקה או ביצועים לאורך שנים בחוץ.",
         "[[tandem|תא סולארי בטנדם]] מחלק את העבודה בין חומרים משלימים. הפרובסקיט קולט אורכי גל המתאימים לו, והסיליקון מטפל באחרים. משרד האנרגיה האמריקאי מתאר את המבנה השכבתי כדרך לנצל יותר מאור השמש המגיע לאותו משטח.",
         "לכן חשוב לקרוא גם את [[efficiency|נצילות ההמרה]], ולא רק את מספר הוואטים. פאנל גדול יותר יכול להפיק הספק גבוה יותר פשוט מפני שהוא קולט יותר אור. הנצילות בוחנת איזה חלק מהאנרגיה המגיעה אליו הופך לחשמל. תאורה וטמפרטורה מבוקרות מאפשרות להשוות בין מתקנים. בשטח, עוצמת האור וטמפרטורת התא משתנות, ולכן ההספק שבכותרת אינו תחזית לייצור החשמל השנתי של בית.",
         "הגדלת קנה המידה מחייבת ציפוי פרובסקיט אחיד לאורך המודול. משרד האנרגיה מזהה בכך אתגר ייצור. השאלה הבאה היא עקביות: האם מפעל יכול לייצר סדרה אמינה של מתקנים, מעבר לדוגמה מוצלחת אחת? זהו המבחן המחבר בין עבודה בחומר לבין עבודה בקו הייצור.",
-        "בהמשך ניצבת [[durability|עמידות לאורך זמן]]: שמירה על ביצועים מועילים מול מזג האוויר והשנים. יעדי המסחור של משרד האנרגיה מתייחסים לבדיקות חוץ, לריבוי דוגמאות וליציבות כדרישות נפרדות לצד הנצילות. מבחינת הרוכש, הפרק הבא צריך לכלול ראיות כאלה וגם פרטי ייצור ואחריות. תוצאת בדיקה טובה מסמנת כיוון למחקר; מוצר סולארי אמין צריך לשמר את היתרון בשנות העבודה הרגילות שלו."
+        "בהמשך ניצבת [[durability|עמידות לאורך זמן]]: שמירה על ביצועים מועילים מול מזג האוויר והשנים. יעדי המסחור של משרד האנרגיה מתייחסים לבדיקות חוץ, לריבוי דוגמאות וליציבות כדרישות נפרדות לצד הנצילות. מבחינת הרוכש, הפרק הבא צריך לכלול ראיות כאלה וגם פרטי ייצור ואחריות. תוצאת בדיקה טובה מסמנת כיוון למחקר; מוצר סולארי אמין צריך לשמר את היתרון בשנות העבודה הרגילות שלו.",
+        "השיאים זזו מאז יוני, והם ברי השוואה רק בתוך אותו סוג מתקן. ב-14 ביולי הודיעה לונג'י על תא מחקר של פרובסקיט וסיליקון בנצילות 35.5% על כסנטימטר מרובע אחד, שמרכז הבדיקות של הנציבות האירופית, ESTI, מדד באפריל. מהדורת דצמבר 2026 של טבלאות הנצילות של גרין ועמיתיו מציינת אותו, ומציינת גם שני מודולי טנדם של לונג'י שמדד מכון פראונהופר ISE: 31.6% על כ-0.16 מ\"ר, ו-29.4% על כ-1.68 מ\"ר. תא, מודול קטן ומודול בגודל מלא הם סוגים שונים, ולכן הטבלה מפרידה ביניהם. מודול השיא של פראונהופר עצמו, שמופיע בטבלאות ב-34.4% והוכרז בפברואר ב-34.2%, הוא טכנולוגיה אחרת, מוליכים למחצה מסוג III–V על גרמניום, ואינו תוצאה של פרובסקיט וסיליקון.",
+        "הסיכום השנתי של SPFI, הסולארי של 2026 במספרים, מציב את התוצאות האלה לצד שאר הנתונים הסולאריים של השנה; הוא מופיע במקורות."
       ]
     },
     "type": {
       "en": "Technology explained",
       "he": "טכנולוגיה בגובה העיניים"
     },
-    "date": "2026-06-09",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.trinasolar.com/en-glb/newsroom202606091645/",
@@ -15220,6 +15857,22 @@
       {
         "url": "https://www.energy.gov/cmei/systems/summary-performance-targets-perovskite-pv-research-development-and-demonstration",
         "name": "US Department of Energy — perovskite commercialisation performance targets"
+      },
+      {
+        "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+        "name": "LONGi — perovskite–silicon tandem cell at 35.5%, 14 Jul 2026"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.joule.2026.102753",
+        "name": "Green et al. — Solar cell efficiency tables, version 69, Joule, Dec 2026, tables 4 and 5"
+      },
+      {
+        "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/fraunhoferise-achieves-record-efficiencies-for-tandem-photovoltaic-modules.html",
+        "name": "Fraunhofer ISE — record efficiencies for tandem modules, 17 Feb 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-solar-2026-in-numbers/",
+        "name": "SPFI — Solar's 2026 in numbers, 18 Dec 2026"
       }
     ],
     "telegram": "https://t.me/Solarnews/2731",
@@ -15258,7 +15911,98 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 5,
+        "caption": {
+          "en": "Perovskite–silicon tandem results, by device class",
+          "he": "תוצאות טנדם של פרובסקיט וסיליקון, לפי סוג מתקן"
+        },
+        "headers": {
+          "en": [
+            "Device",
+            "Efficiency",
+            "Area",
+            "Measured by",
+            "Reported"
+          ],
+          "he": [
+            "מתקן",
+            "נצילות",
+            "שטח",
+            "נמדד על ידי",
+            "דווח"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "LONGi research cell",
+              "35.5% ± 1.1 points",
+              "1.003 cm²",
+              "ESTI, Apr 2026",
+              "Announced 14 Jul 2026; efficiency tables, Dec 2026"
+            ],
+            [
+              "LONGi research module",
+              "31.6% ± 0.9 points",
+              "1,648.4 cm²",
+              "Fraunhofer ISE, Apr 2026",
+              "Efficiency tables, Dec 2026"
+            ],
+            [
+              "LONGi large module",
+              "29.4% ± 0.9 points",
+              "16,766 cm²",
+              "Fraunhofer ISE, Nov 2025",
+              "Efficiency tables, Dec 2026"
+            ],
+            [
+              "Trinasolar large module",
+              "29.2% full area; 907 W",
+              "Not given in the announcement",
+              "TÜV SÜD, according to Trinasolar",
+              "Company announcement, 9 Jun 2026"
+            ]
+          ],
+          "he": [
+            [
+              "תא מחקר של לונג'י",
+              "35.5% ± 1.1 נקודות",
+              "1.003 סמ\"ר",
+              "ESTI, אפריל 2026",
+              "הודעה ב-14 ביולי 2026; טבלאות הנצילות, דצמבר 2026"
+            ],
+            [
+              "מודול מחקר של לונג'י",
+              "31.6% ± 0.9 נקודות",
+              "1,648.4 סמ\"ר",
+              "פראונהופר ISE, אפריל 2026",
+              "טבלאות הנצילות, דצמבר 2026"
+            ],
+            [
+              "מודול גדול של לונג'י",
+              "29.4% ± 0.9 נקודות",
+              "16,766 סמ\"ר",
+              "פראונהופר ISE, נובמבר 2025",
+              "טבלאות הנצילות, דצמבר 2026"
+            ],
+            [
+              "מודול גדול של טרינה סולאר",
+              "29.2% על מלוא השטח; 907 ואט",
+              "לא צוין בהודעה",
+              "TÜV SÜD, לדברי טרינה סולאר",
+              "הודעת החברה, 9 ביוני 2026"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Areas are the designated illumination areas in the efficiency tables. Compare rows of the same class only; the Trinasolar result was not in the tables SPFI read.",
+          "he": "השטחים הם שטחי ההארה המוגדרים בטבלאות הנצילות. יש להשוות רק שורות מאותו סוג; התוצאה של טרינה סולאר לא הופיעה בטבלאות ש-SPFI קראה."
+        }
+      }
+    ]
   },
   {
     "id": "tatl-233-agripv-nir-yitzhak-kerem-shalom",
