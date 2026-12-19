@@ -15,6 +15,7 @@ import {storyArt} from './photo-renderer.js';
 import {sections} from './israel-sections.js';
 import {renderArticleBody,bindArticleInteractions} from './article-reader.js';
 import {actors,faqs,sources} from './content.js';
+import {trackArticle} from './analytics.js';
 const text=(en,he)=>({en,he});
 const words={nav:text(['Stories','Map','About'],['כתבות','מפה','אודות']),title:text('Solar knowledge.<br><em>For everyone.</em>','ידע סולארי.<br><em>בשביל כולם.</em>'),intro:text('The ideas, people and evidence shaping solar power in Israel. From the laboratory to the rooftop—and the field in between.','הרעיונות, האנשים והראיות שמעצבים את האנרגיה הסולארית בישראל. מהמעבדה לגג — ולשדה שביניהם.'),journal:text('Stories','כתבות'),journalSub:text('Solar, seen through projects, people, research, and everyday life.','השמש דרך פרויקטים, אנשים, מחקר וחיי היומיום.'),all:text('All stories','כל הכתבות'),read:text('Read the story','לקריאת הכתבה'),search:text('Search the journal…','חיפוש בכתבות…'),source:text('Sources and further reading','מקורות וקריאה נוספת'),checked:text('Source checked','המקור נבדק'),learn:text('A little clarity goes a long way.','קצת בהירות עושה הבדל גדול.'),people:text('Organisations working with solar','ארגונים העוסקים באנרגיה סולארית'),actorSub:text('Organisations in Israel and around the world. Explore their work through their own websites.','ארגונים בישראל ובעולם. הכירו את עבודתם דרך האתרים שלהם.'),visit:text('Visit organisation website ↗','לאתר הארגון ↖'),more:text('Show more stories','עוד כתבות'),none:text('No stories in this section yet. Explore another section from the navigation.','עדיין אין כתבות במדור הזה. בחרו מדור אחר בניווט.')};
 const topics={all:words.all,agripv:text('Agrivoltaics','אגרו־וולטאיקה'),research:text('Research & technology','מחקר וטכנולוגיה'),industry:text('Industry & policy','תעשייה ומדיניות'),people:text('People & communities','אנשים וקהילות'),environment:text('Environment','סביבה'),storage:text('Storage & grids','אגירה ורשתות')};
@@ -31,14 +32,16 @@ const mapURL=()=>location.hostname==='spfi.co.il'?(lang==='he'?'https://agripv.s
 let agripvInfo={plans:117,projects:9,candidates:500,asOf:'2026-11-22'};
 const agripvNum=n=>Number(n).toLocaleString(lang==='he'?'he-IL':'en-GB');
 const agripvAsOf=()=>{const d=new Date(agripvInfo.asOf+'T12:00:00Z');const s=Number.isNaN(d.getTime())?agripvInfo.asOf:d.toLocaleDateString(lang==='he'?'he-IL':'en-GB',{day:'numeric',month:'long',year:'numeric'});return t(text(`Data as of ${s}`,`נתונים נכונים ל־${s}`));};
-fetch('https://agripv.spfi.co.il/data/provenance.json').then(r=>r.ok?r.json():null).then(p=>{if(!p?.counts)return;agripvInfo={...agripvInfo,...p.counts,asOf:String(p.planningRetrievedAt||p.assembledAt||agripvInfo.asOf).slice(0,10)};document.querySelectorAll('[data-agripv-count]').forEach(el=>{const v=agripvInfo[el.dataset.agripvCount];if(v!=null)el.textContent=agripvNum(v);});document.querySelectorAll('[data-agripv-asof]').forEach(el=>{el.textContent=agripvAsOf();});}).catch(()=>{});
+const loadAgripvInfo=()=>fetch('https://agripv.spfi.co.il/data/provenance.json').then(r=>r.ok?r.json():null).then(p=>{if(!p?.counts)return;agripvInfo={...agripvInfo,...p.counts,asOf:String(p.planningRetrievedAt||p.assembledAt||agripvInfo.asOf).slice(0,10)};document.querySelectorAll('[data-agripv-count]').forEach(el=>{const v=agripvInfo[el.dataset.agripvCount];if(v!=null)el.textContent=agripvNum(v);});document.querySelectorAll('[data-agripv-asof]').forEach(el=>{el.textContent=agripvAsOf();});}).catch(()=>{});
 const page=Object.hasOwn(editorialPages,document.documentElement.dataset.page)?document.documentElement.dataset.page:'';
 const article=document.documentElement.dataset.article||'';
+// Article pages arrive with the full story in their HTML. It is shown at once, and the story archive (articles.json) loads afterwards for related cards.
+const early=readStaticArticle();
 const isHome=()=>topic==='all'&&section==='all'&&!page&&!article;
 let cleanupRails=()=>{};
 let cleanupNavigation=()=>{};
 const withSite=x=>/SPFI/.test(x)?x:x+' — SPFI';
-const pageTitle=()=>article?(t(stories.find(s=>s.id===article)?.title||text('Story','כתבה'))+' — SPFI'):section!=='all'?t(sections[section])+' — SPFI':topic!=='all'?t(sectionPages[topic])+' — SPFI':page?withSite(t(editorialPages[page])):t(text('SPFI — Solar Platform for Israel','SPFI — הפלטפורמה הסולארית של ישראל'));
+const pageTitle=()=>article?(stories.some(s=>s.id===article)||!early?t(stories.find(s=>s.id===article)?.title||text('Story','כתבה'))+' — SPFI':early.docTitle):section!=='all'?t(sections[section])+' — SPFI':topic!=='all'?t(sectionPages[topic])+' — SPFI':page?withSite(t(editorialPages[page])):t(text('SPFI — Solar Platform for Israel','SPFI — הפלטפורמה הסולארית של ישראל'));
 const external=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
 document.addEventListener('click',e=>{const skip=e.target.closest?.('a.skip');const main=document.getElementById('main');if(!skip||!main)return;e.preventDefault();if(!main.hasAttribute('tabindex'))main.setAttribute('tabindex','-1');main.focus();main.scrollIntoView();});
 function render(){const keepMainFocus=!!document.activeElement?.closest?.('#main');cleanupRails();cleanupNavigation();document.body.classList.add('magazine-version');document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';document.title=pageTitle();document.getElementById('app').innerHTML=`
@@ -61,10 +64,74 @@ function render(){const keepMainFocus=!!document.activeElement?.closest?.('#main
  cleanupRails=bindHorizontalRails(document.getElementById('app'),lang);
 }
 function bindStoryLinks(){document.querySelectorAll('[data-story]').forEach(b=>b.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openStory(b.dataset.story);});}
-function openStory(id,navigate=true){const s=stories.find(s=>s.id===id);if(!s)return;const refs=(s.sources||[]).map(k=>typeof k==='string'?sources[k]:k).filter(Boolean);const target=document.getElementById(article?'article-page-content':'reader-content');if(!target)return;target.innerHTML=`<div class="reader-toolbar"><a href="./index.html?lang=${lang}" id="reader-back">${t(text("← Back to SPFI","חזרה ל־SPFI →"))}</a>${article?'':`<div class="language"><button data-reader-lang="en" lang="en" aria-pressed="${lang==='en'}">EN</button><button data-reader-lang="he" lang="he" aria-pressed="${lang==='he'}">עברית</button></div>`}</div><span class="tag">${t(topics[s.topic])}</span>${groupsFor(metadata[s.id]).map(id=>`<span class="tag">${esc(t(articleGroups[id]))}</span>`).join('')}<h1 id="reader-title" class="reader-title">${esc(t(s.title))}</h1>${groupsFor(metadata[s.id]).filter(id=>id!=='secondary').map(id=>`<p class="minor">${esc(t(groupDescriptions[id]))}</p>`).join('')}<p class="reader-lead">${esc(t(s.excerpt))}</p>${s.date?`<p class="minor">${t(text('Source publication','פרסום המקור'))}: ${esc(readableDate(s.date,lang))}</p>`:''}${storyArt(s.id,lang)}<div class="reader-copy">${renderArticleBody(s,lang)}</div><div class="source-links"><strong>${t(words.source)}</strong>${refs.map(r=>external(r.url,r.name)).join('')}${s.telegram?external(s.telegram,t(text('Discovered via Telegram','נמצא דרך טלגרם'))):''}<p class="minor">${t(text('SPFI editorial adaptation. Follow the original links for the full reporting and supporting evidence.','עיבוד מערכתי של SPFI. הדיווח המלא והראיות התומכות זמינים בקישורי המקור.'))}</p></div><p class="article-correction"><strong>${lang==='he'?'מצאתם טעות?':'Found a mistake?'}</strong> ${correctionMail(lang,`https://spfi.co.il/${lang}/article-${s.id}/`,t(s.title))?`<a href="${esc(correctionMail(lang,`https://spfi.co.il/${lang}/article-${s.id}/`,t(s.title)))}">${lang==='he'?'שליחת תיקון בדוא״ל':'Email a correction'}</a> · `:''}<a href="/${lang}/corrections/">${lang==='he'?'איך מטפלים בתיקונים':'How corrections work'}</a></p>`;if(article){const extras=articleExtras(s,stories,metadata,lang);target.innerHTML=`<div class="article-columns"><div class="article-main">${target.innerHTML}${extras.related}</div>${extras.sidebar}</div>`;}if(!article)document.getElementById('reader-back').onclick=e=>{e.preventDefault();dialog.close();};document.querySelectorAll('[data-reader-lang]').forEach(b=>b.onclick=()=>{if(routeLanguage){switchLanguage(b.dataset.readerLang);return;}lang=b.dataset.readerLang;try{localStorage.setItem('spfi-language',lang);}catch{}document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';render();openStory(id,false);});localizeLinks(target,lang);bindArticleInteractions(target,s,lang);if(article){const u=new URL(location.href);if(routeLanguage)u.searchParams.delete('lang');else u.searchParams.set('lang',lang);history.replaceState(null,'',u);document.title=t(s.title)+' — SPFI';return;}if(!document.getElementById('reader').open)document.getElementById('reader').showModal();document.getElementById('reader').scrollTop=0;const u=new URL(location.href);u.searchParams.set('article',id);u.searchParams.set('lang',lang);if(navigate&&new URLSearchParams(location.search).get('article')!==id)history.pushState({spfiReader:true},'',u);else history.replaceState(history.state,'',u);document.title=t(s.title)+' — SPFI';}
+// One story view, used by the reader dialog, the article page and the article page's first paint.
+// p.topic '' leaves the topic tag out; p.date null keeps one hidden line for the date until the archive arrives.
+const correctionHTML=(id,title)=>{const mail=correctionMail(lang,`https://spfi.co.il/${lang}/article-${id}/`,title);return `<p class="article-correction"><strong>${lang==='he'?'מצאתם טעות?':'Found a mistake?'}</strong> ${mail?`<a href="${esc(mail)}">${lang==='he'?'שליחת תיקון בדוא״ל':'Email a correction'}</a> · `:''}<a href="/${lang}/corrections/">${lang==='he'?'איך מטפלים בתיקונים':'How corrections work'}</a></p>`;};
+const storyParts=s=>({id:s.id,topic:s.topic,groups:groupsFor(metadata[s.id]),title:esc(t(s.title)),lead:esc(t(s.excerpt)),date:s.date?readableDate(s.date,lang):'',copy:renderArticleBody(s,lang),refs:(s.sources||[]).map(k=>typeof k==='string'?sources[k]:k).filter(Boolean),telegram:s.telegram||'',correction:correctionHTML(s.id,t(s.title))});
+const dateLabel=()=>t(text('Source publication','פרסום המקור'));
+function storyMarkup(p){return `<div class="reader-toolbar"><a href="./index.html?lang=${lang}" id="reader-back">${t(text("← Back to SPFI","חזרה ל־SPFI →"))}</a>${article?'':`<div class="language"><button data-reader-lang="en" lang="en" aria-pressed="${lang==='en'}">EN</button><button data-reader-lang="he" lang="he" aria-pressed="${lang==='he'}">עברית</button></div>`}</div>${p.topic?`<span class="tag">${t(topics[p.topic])}</span>`:''}${p.groups.map(id=>`<span class="tag">${esc(t(articleGroups[id]))}</span>`).join('')}<h1 id="reader-title" class="reader-title">${p.title}</h1>${p.groups.filter(id=>id!=='secondary').map(id=>`<p class="minor" data-part="note">${esc(t(groupDescriptions[id]))}</p>`).join('')}<p class="reader-lead">${p.lead}</p>${p.date===null?`<p class="minor" data-part="date" aria-hidden="true" style="visibility:hidden">${dateLabel()}: …</p>`:p.date?`<p class="minor" data-part="date">${dateLabel()}: ${esc(p.date)}</p>`:''}${storyArt(p.id,lang)}<div class="reader-copy">${p.copy}</div><div class="source-links"><strong>${t(words.source)}</strong>${p.refs.map(r=>external(r.url,r.name)).join('')}${p.telegram?external(p.telegram,t(text('Discovered via Telegram','נמצא דרך טלגרם'))):''}<p class="minor">${t(text('SPFI editorial adaptation. Follow the original links for the full reporting and supporting evidence.','עיבוד מערכתי של SPFI. הדיווח המלא והראיות התומכות זמינים בקישורי המקור.'))}</p></div>${p.correction}`;}
+// The article as the server sent it: title, lead, body (figures, tables, glossary) and source links. Read before the first render replaces it.
+function readStaticArticle(){
+ if(!article||!routeLanguage||document.documentElement.lang!==routeLanguage)return null;
+ const el=document.querySelector('#app main article');const h1=el?.querySelector(':scope>h1');const lead=h1?.nextElementSibling;
+ if(!h1||lead?.tagName!=='P')return null;
+ const links=el.querySelector(':scope>.source-links');const copy=[];
+ for(let n=lead.nextElementSibling;n&&n!==links&&!n.matches('.article-correction');n=n.nextElementSibling)copy.push(n.outerHTML);
+ return {title:h1.innerHTML,titleText:h1.textContent,lead:lead.innerHTML,copy:copy.join(''),refs:links?[...links.querySelectorAll('a[href]')].map(a=>({url:a.getAttribute('href'),name:a.textContent})):[],docTitle:document.title};
+}
+const ARTICLE_PARTS=['.tag','p[data-part="note"]','p[data-part="date"]','.reader-copy','.source-links','.article-correction','.article-related'];
+const partHTML=(root,sel)=>[...root.querySelectorAll(`:scope>${sel}`)].map(n=>n.outerHTML).join('');
+let earlySnapshot=null;
+function showEarly(e){
+ const target=document.getElementById('article-page-content');if(!target)return false;
+ const extras=articleExtras({id:article,glossary:[],body:{},images:[]},[],metadata,lang);
+ target.innerHTML=`<div class="article-columns"><div class="article-main">${storyMarkup({id:article,topic:'',groups:groupsFor(metadata[article]),title:e.title,lead:e.lead,date:null,copy:e.copy,refs:e.refs,telegram:'',correction:correctionHTML(article,e.titleText)})}${extras.related}</div>${extras.sidebar}</div>`;
+ localizeLinks(target,lang);bindArticleInteractions(target,null,lang);
+ const main=target.querySelector('.article-main');earlySnapshot=Object.fromEntries(ARTICLE_PARTS.map(sel=>[sel,partHTML(main,sel)]));earlySnapshot.urgent=target.querySelector('.article-urgent ol')?.outerHTML||'';
+ const u=new URL(location.href);u.searchParams.delete('lang');history.replaceState(null,'',u);
+ return true;
+}
+// When the archive arrives, only the parts that differ from the first paint are replaced: topic tag, date, body if the HTML copy is older, sources, related cards, urgent list. The top photo is never touched.
+function upgradeArticle(s){
+ const target=document.getElementById('article-page-content');const main=target?.querySelector('.article-main');
+ if(!main||!earlySnapshot){openStory(s.id,false);return;}
+ const extras=articleExtras(s,stories,metadata,lang);const tpl=document.createElement('template');
+ tpl.innerHTML=`<div class="article-columns"><div class="article-main">${storyMarkup(storyParts(s))}${extras.related}</div>${extras.sidebar}</div>`;
+ const next=tpl.content.firstElementChild;localizeLinks(next,lang);const nextMain=next.querySelector('.article-main');
+ const anchor={'.tag':()=>main.querySelector(':scope>.reader-title'),'p[data-part="note"]':()=>main.querySelector(':scope>.reader-title').nextElementSibling,'p[data-part="date"]':()=>main.querySelector(':scope>.reader-lead').nextElementSibling,'.article-related':()=>null};
+ for(const sel of ARTICLE_PARTS){
+  if(partHTML(nextMain,sel)===earlySnapshot[sel])continue;
+  const old=[...main.querySelectorAll(`:scope>${sel}`)];const neu=[...nextMain.querySelectorAll(`:scope>${sel}`)];
+  const ref=old[0]||(anchor[sel]?anchor[sel]():null);
+  neu.forEach(n=>main.insertBefore(n,ref));old.forEach(n=>n.remove());
+  if(sel==='.reader-copy'&&neu[0])bindArticleInteractions(neu[0],null,lang);
+ }
+ const urgent=next.querySelector('.article-urgent ol'),liveUrgent=target.querySelector('.article-urgent ol');
+ if(urgent&&liveUrgent&&urgent.outerHTML!==earlySnapshot.urgent)liveUrgent.replaceWith(urgent);
+ trackArticle(target,s,lang);document.title=t(s.title)+' — SPFI';
+}
+// The archive is large, so it waits until the top photo has loaded (or three seconds) and does not compete with it for bandwidth.
+const heroSettled=()=>new Promise(resolve=>{
+ const img=document.querySelector('#article-page-content .story-photo img');let done=false;
+ const finish=()=>{if(done)return;done=true;clearTimeout(timer);setTimeout(resolve,0);};const timer=setTimeout(finish,3000);
+ if(!img||img.complete)finish();else{img.addEventListener('load',finish,{once:true});img.addEventListener('error',finish,{once:true});}
+});
+function openStory(id,navigate=true){const s=stories.find(s=>s.id===id);if(!s)return;const target=document.getElementById(article?'article-page-content':'reader-content');if(!target)return;target.innerHTML=storyMarkup(storyParts(s));;if(article){const extras=articleExtras(s,stories,metadata,lang);target.innerHTML=`<div class="article-columns"><div class="article-main">${target.innerHTML}${extras.related}</div>${extras.sidebar}</div>`;}if(!article)document.getElementById('reader-back').onclick=e=>{e.preventDefault();dialog.close();};document.querySelectorAll('[data-reader-lang]').forEach(b=>b.onclick=()=>{if(routeLanguage){switchLanguage(b.dataset.readerLang);return;}lang=b.dataset.readerLang;try{localStorage.setItem('spfi-language',lang);}catch{}document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';render();openStory(id,false);});localizeLinks(target,lang);bindArticleInteractions(target,s,lang);if(article){const u=new URL(location.href);if(routeLanguage)u.searchParams.delete('lang');else u.searchParams.set('lang',lang);history.replaceState(null,'',u);document.title=t(s.title)+' — SPFI';return;}if(!document.getElementById('reader').open)document.getElementById('reader').showModal();document.getElementById('reader').scrollTop=0;const u=new URL(location.href);u.searchParams.set('article',id);u.searchParams.set('lang',lang);if(navigate&&new URLSearchParams(location.search).get('article')!==id)history.pushState({spfiReader:true},'',u);else history.replaceState(history.state,'',u);document.title=t(s.title)+' — SPFI';}
 const dialog=document.getElementById('reader');document.getElementById('close-reader').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{const u=new URL(location.href);u.searchParams.delete('article');history.replaceState(null,'',u);document.title=pageTitle();});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+if(isHome()||page==='learn')loadAgripvInfo();
+let earlyShown=false;
+if(early){
+ // Only the small section list is awaited; the server HTML stays on screen meanwhile.
+ try{const r=await Promise.race([fetch('./article-sections.json'),new Promise((_,reject)=>setTimeout(reject,1500))]);if(r.ok)metadata=await r.json();}catch{}
+ render();earlyShown=showEarly(early);
+}
+if(earlyShown){
+ loadState='early';await heroSettled();
+ try{const [response,sectionResponse]=await Promise.all([fetch('./articles.json'),Object.keys(metadata).length?null:fetch('./article-sections.json')]);if(!response.ok||sectionResponse&&!sectionResponse.ok)throw Error('Content unavailable');stories=await response.json();if(sectionResponse)metadata=await sectionResponse.json();loadState='ready';const s=stories.find(s=>s.id===article);if(s)upgradeArticle(s);}catch{}
+}else{
 render();
 try{const [response,sectionResponse]=await Promise.all([fetch('./articles.json'),fetch('./article-sections.json')]);if(!response.ok||!sectionResponse.ok)throw Error('Content unavailable');stories=await response.json();metadata=await sectionResponse.json();loadState='ready';render();}catch{loadState='error';if(Object.hasOwn(readerPages,page))render();else document.getElementById('main').innerHTML='<p role="alert">'+t(text('Stories could not load. Reload to try again.','לא ניתן לטעון את הכתבות. נסו לרענן.'))+'</p>';}
 const selected=article||new URLSearchParams(location.search).get('article');if(selected){if(stories.some(s=>s.id===selected))openStory(selected,false);else if(loadState==='ready')document.getElementById('main').innerHTML='<h1>'+t(text('This article is not available','הכתבה אינה זמינה'))+'</h1>';}
-if(location.hash&&!selected)document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+}
+if(location.hash&&!(article||new URLSearchParams(location.search).get('article')))document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 window.addEventListener('popstate',()=>{const id=new URLSearchParams(location.search).get('article');if(id)openStory(id,false);else if(dialog.open)dialog.close();});
