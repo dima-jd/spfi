@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2629" viewBox="0 0 760 1110" role="img" aria-labelledby="t d" xml:lang="en">
+<title id="t">Ashalim: mirrors, panels and the next project</title><desc id="d">Ashalim: mirrors, panels and the next project Operating plants and planned capacity, by technology. | Sources: SolarPACES/NREL; Israel Electricity Authority;; SolarQuarter; Xinhua via The Star. Checked 19 Dec 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="1110" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="34" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">SPFI / DATA DESK</text>
+<text x="724" y="59" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">04</text>
+<text x="34" y="113" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Ashalim: mirrors, panels</text>
+<text x="34" y="160" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">and the next project</text>
+<text x="34" y="199" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Operating plants and planned capacity, by technology.</text>
+<line x1="34" y1="1014" x2="726" y2="1014" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="34" y="1037" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">MW measures power. MWh measures stored energy.</text>
+<text x="34" y="1061" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Sources: SolarPACES/NREL; Israel Electricity Authority;</text>
+<text x="34" y="1085" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">SolarQuarter; Xinhua via The Star. Checked 19 Dec 2026.</text>
+<text x="34" y="240" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">OPERATING · CONCENTRATING SOLAR POWER</text>
+<rect x="34" y="256" width="692" height="100" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="58" y="285" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Plot A · Negev Energy</text>
+<text x="58" y="315" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Parabolic troughs · since 2019</text>
+<text x="702" y="290" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">110 MW</text>
+<rect x="58" y="332" width="462" height="8" rx="4" fill="#24634e"/>
+<rect x="34" y="371" width="692" height="100" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="58" y="400" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Plot B · Megalim</text>
+<text x="58" y="430" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Solar tower · since 2019</text>
+<text x="702" y="405" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">121 MW</text>
+<rect x="58" y="447" width="508.2" height="8" rx="4" fill="#24634e"/>
+<text x="34" y="489" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Bars compare reported generation capacity on the same scale.</text>
+<text x="34" y="540" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">PHOTOVOLTAIC PLANTS</text>
+<rect x="34" y="556" width="692" height="85" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="58" y="585" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Ashalim Solar Park · EDF</text>
+<text x="58" y="615" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Online July 2023 · AC/DC basis not stated</text>
+<text x="702" y="590" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">40 MW</text>
+<rect x="34" y="654" width="692" height="85" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="58" y="683" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Second PV plant</text>
+<text x="58" y="713" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Capacity and start date not confirmed by SPFI</text>
+<text x="34" y="780" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="740" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">PLANNED · NOT OPERATING</text>
+<rect x="34" y="796" width="692" height="154" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="58" y="825" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">Solar PV plus battery storage</text>
+<text x="58" y="855" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Panel rating; not operating plant output</text>
+<text x="702" y="826" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">150 MW</text>
+<line x1="58" y1="880" x2="702" y2="880" stroke="#d3d8cf" stroke-width="1" />
+<text x="58" y="918" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">Storage energy · reports differ</text>
+<text x="702" y="919" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">≈400 / ≈460 MWh</text>
+</svg>

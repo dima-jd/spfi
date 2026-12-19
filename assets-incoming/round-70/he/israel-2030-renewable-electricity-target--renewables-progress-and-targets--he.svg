@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2072" viewBox="0 0 760 875" role="img" aria-labelledby="t d" xml:lang="he">
+<title id="t">שיעור המתחדשות עלה, אבל יעד 2025 הוחמץ</title><desc id="d">שיעור המתחדשות עלה, אבל יעד 2025 הוחמץ שיעור המתחדשות מתוך צריכת החשמל. הקו מחבר את ארבע שנות המדידה שסופקו. | מקורות: רשות החשמל (ספט׳ 2025), טיוטת המשרד (מאי 2026),; החלטה 465 (אוק׳ 2020) ויעד המשרד (נוב׳ 2026). נבדק: 19 בדצמבר 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="875" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="726" y="59" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מערכת הנתונים של SPFI</text>
+<text x="36" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">01</text>
+<text x="726" y="113" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">שיעור המתחדשות עלה,</text>
+<text x="726" y="160" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">אבל יעד 2025 הוחמץ</text>
+<text x="726" y="199" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">שיעור המתחדשות מתוך צריכת החשמל.</text>
+<text x="726" y="226" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">הקו מחבר את ארבע שנות המדידה שסופקו.</text>
+<line x1="34" y1="779" x2="726" y2="779" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="726" y="802" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">הנתונים שסופקו אינם מציינים מועד חדש להגעה ל־30%.</text>
+<text x="726" y="826" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מקורות: רשות החשמל (ספט׳ 2025), טיוטת המשרד (מאי 2026),</text>
+<text x="726" y="850" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">החלטה 465 (אוק׳ 2020) ויעד המשרד (נוב׳ 2026). נבדק: 19 בדצמבר 2026.</text>
+<rect x="425.17" y="286" width="268.83" height="334" rx="0" fill="#edf1eb"/>
+<line x1="96" y1="620" x2="696" y2="620" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="626" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">0%</text>
+<line x1="96" y1="569.39" x2="696" y2="569.39" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="575.39" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">5%</text>
+<line x1="96" y1="518.79" x2="696" y2="518.79" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="524.79" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">10%</text>
+<line x1="96" y1="468.18" x2="696" y2="468.18" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="474.18" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">15%</text>
+<line x1="96" y1="417.58" x2="696" y2="417.58" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="423.58" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">20%</text>
+<line x1="96" y1="366.97" x2="696" y2="366.97" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="372.97" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">25%</text>
+<line x1="96" y1="316.36" x2="696" y2="316.36" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="77" y="322.36" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="510" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">30%</text>
+<line x1="96" y1="620" x2="96" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="96" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2018</text>
+<line x1="194.33" y1="620" x2="194.33" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="194.33" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2020</text>
+<line x1="292.67" y1="620" x2="292.67" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="292.67" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2022</text>
+<line x1="391" y1="620" x2="391" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="391" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2024</text>
+<line x1="489.33" y1="620" x2="489.33" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="489.33" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2026</text>
+<line x1="587.67" y1="620" x2="587.67" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="587.67" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2028</text>
+<line x1="686" y1="620" x2="686" y2="627" stroke="#1e281f" stroke-width="1.1" />
+<text x="686" y="652" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="560" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">2030</text>
+<path d="M96 589.64 L194.33 559.27 L292.67 518.79 L391 472.23" stroke="#24634e" stroke-width="4.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="96" cy="589.64" r="6" fill="#24634e"/>
+<text x="118" y="575.64" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="650" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">≈3%</text>
+<circle cx="194.33" cy="559.27" r="6" fill="#24634e"/>
+<text x="188.33" y="545.27" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="650" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">≈6%</text>
+<circle cx="292.67" cy="518.79" r="6" fill="#24634e"/>
+<text x="286.67" y="504.79" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="650" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">≈10%</text>
+<circle cx="391" cy="472.23" r="6" fill="#24634e"/>
+<text x="385" y="458.23" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="650" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">≈14.6%</text>
+<line x1="425.17" y1="316.36" x2="696" y2="316.36" stroke="#24634e" stroke-width="2.2" stroke-dasharray="6 6" />
+<rect x="679" y="309.36" width="14" height="14" rx="1" fill="#f8f6f0" stroke="#24634e" stroke-width="2.2"/>
+<text x="677" y="297.36" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="23" font-weight="730" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">יעד 30%</text>
+<rect x="433.17" y="410.58" width="14" height="14" rx="1" fill="#f8f6f0" stroke="#24634e" stroke-width="2.2"/>
+<text x="427.17" y="404.58" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="23" font-weight="725" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">יעד 20% הוחמץ</text>
+<path d="M434.1666666666667 460.06060606060606 L440.1666666666667 453.06060606060606 L446.1666666666667 460.06060606060606" stroke="#24634e" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="440.17" y1="454.06" x2="440.17" y2="480.06" stroke="#24634e" stroke-width="1.3" stroke-dasharray="3 4" />
+<text x="449.17" y="487.06" lang="he" text-anchor="end" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="650" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">יותר מ־16%</text>
+<path d="M489.3333333333333 430.8181818181818 L496.3333333333333 437.8181818181818 L489.3333333333333 444.8181818181818 L482.3333333333333 437.8181818181818 Z" stroke="#24634e" stroke-width="2.2" fill="#f8f6f0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="503.33" y="433.82" lang="he" text-anchor="end" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="650" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">יעד 18%</text>
+<text x="726" y="717" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="640" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">● נמדד    ⌃ רף תחתון לאומדן    ◇ יעד משרד    □ יעד ממשלה</text>
+</svg>

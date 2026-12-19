@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2629" viewBox="0 0 760 1110" role="img" aria-labelledby="t d" xml:lang="he">
+<title id="t">אשלים: מראות, פאנלים והפרויקט הבא</title><desc id="d">אשלים: מראות, פאנלים והפרויקט הבא המתקנים הפעילים וההספק המתוכנן, לפי טכנולוגיה. | מקורות: SolarPACES/NREL ורשות החשמל;; SolarQuarter ושינחואה דרך The Star. נבדק ב־19 בדצמבר 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="1110" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="726" y="59" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מערכת הנתונים של SPFI</text>
+<text x="36" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">04</text>
+<text x="726" y="113" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">אשלים: מראות, פאנלים</text>
+<text x="726" y="160" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">והפרויקט הבא</text>
+<text x="726" y="199" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">המתקנים הפעילים וההספק המתוכנן, לפי טכנולוגיה.</text>
+<line x1="34" y1="1014" x2="726" y2="1014" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="726" y="1037" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מגה־ואט מודד הספק. מגה־ואט־שעה מודד אנרגיה אגורה.</text>
+<text x="726" y="1061" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מקורות: SolarPACES/NREL ורשות החשמל;</text>
+<text x="726" y="1085" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">SolarQuarter ושינחואה דרך The Star. נבדק ב־19 בדצמבר 2026.</text>
+<text x="726" y="240" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">פעיל · אנרגיה תרמו־סולארית מרוכזת</text>
+<rect x="34" y="256" width="692" height="100" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="702" y="285" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מגרש A · נגב אנרגיה</text>
+<text x="702" y="315" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">שקתות פרבוליות · משנת 2019</text>
+<text x="58" y="290" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">110 MW</text>
+<rect x="240" y="332" width="462" height="8" rx="4" fill="#24634e"/>
+<rect x="34" y="371" width="692" height="100" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="702" y="400" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מגרש B · מגלים</text>
+<text x="702" y="430" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מגדל שמש · משנת 2019</text>
+<text x="58" y="405" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">121 MW</text>
+<rect x="193.8" y="447" width="508.2" height="8" rx="4" fill="#24634e"/>
+<text x="726" y="489" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="520" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">העמודות משוות הספק ייצור מדווח באותו קנה מידה.</text>
+<text x="726" y="540" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מתקנים פוטו־וולטאיים</text>
+<rect x="34" y="556" width="692" height="85" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="702" y="585" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">אשלים סולאר פארק · EDF</text>
+<text x="702" y="615" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">פעיל מיולי 2023 · בסיס הדיווח AC/DC לא צוין</text>
+<text x="58" y="590" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">40 MW</text>
+<rect x="34" y="654" width="692" height="85" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="702" y="683" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מתקן פוטו־וולטאי שני</text>
+<text x="702" y="713" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">ההספק ומועד ההפעלה לא אומתו על ידי SPFI</text>
+<text x="726" y="780" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מתוכנן · לא פעיל</text>
+<rect x="34" y="796" width="692" height="154" rx="9" fill="#ffffff" stroke="#d3d8cf" stroke-width="1"/>
+<text x="702" y="825" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">פאנלים סולאריים ואגירת סוללות</text>
+<text x="702" y="855" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="510" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">הספק פאנלים, לא הספק של מתקן פעיל</text>
+<text x="58" y="826" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">150 MW</text>
+<line x1="58" y1="880" x2="702" y2="880" stroke="#d3d8cf" stroke-width="1" />
+<text x="702" y="918" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="520" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">אנרגיה אגורה · הדיווחים חלוקים</text>
+<text x="58" y="919" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">≈400 / ≈460 MWh</text>
+</svg>

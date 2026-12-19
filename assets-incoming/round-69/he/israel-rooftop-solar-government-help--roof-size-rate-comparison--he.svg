@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2049" viewBox="0 0 760 865" role="img" aria-labelledby="t d" xml:lang="he">
+<title id="t">שני גדלים, שלוש נקודות תעריף</title><desc id="d">שני גדלים, שלוש נקודות תעריף אגורות לקוט״ש, בממוצע למערכת כולה. בקשות עד סוף 2026 מול שתי דוגמאות מהטיוטה. | מקור: רשות החשמל, החלטה 70103 (13 בינואר 2025);; שימוע מתח נמוך (19 באוקטובר 2026). בדיקת SPFI: ‏19–20 בדצמבר 2026.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="865" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="726" y="59" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מערכת הנתונים של SPFI</text>
+<text x="36" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">05</text>
+<text x="726" y="113" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">שני גדלים, שלוש נקודות תעריף</text>
+<text x="726" y="152" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">אגורות לקוט״ש, בממוצע למערכת כולה.</text>
+<text x="726" y="179" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">בקשות עד סוף 2026 מול שתי דוגמאות מהטיוטה.</text>
+<line x1="34" y1="769" x2="726" y2="769" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="726" y="792" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">אלה תעריפי תשלום, לא שנות החזר השקעה.</text>
+<text x="726" y="816" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מקור: רשות החשמל, החלטה 70103 (13 בינואר 2025);</text>
+<text x="726" y="840" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">שימוע מתח נמוך (19 באוקטובר 2026). בדיקת SPFI: ‏19–20 בדצמבר 2026.</text>
+<rect x="34" y="221" width="692" height="227" rx="13" fill="#ffffff" stroke="#d3d8cf" stroke-width="1.1"/>
+<text x="692" y="259" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="28" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מערכת של 15 קילוואט</text>
+<line x1="312" y1="285" x2="312" y2="409" stroke="#d3d8cf" stroke-width="1" stroke-dasharray="3 4" />
+<text x="312" y="434" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">0</text>
+<line x1="481" y1="285" x2="481" y2="409" stroke="#d3d8cf" stroke-width="1" stroke-dasharray="3 4" />
+<text x="481" y="434" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">25</text>
+<line x1="650" y1="285" x2="650" y2="409" stroke="#d3d8cf" stroke-width="1" stroke-dasharray="3 4" />
+<text x="650" y="434" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">50</text>
+<text x="285" y="311" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="630" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">בתוקף</text>
+<line x1="312" y1="305" x2="636.48" y2="305" stroke="#24634e" stroke-width="4" />
+<circle cx="636.48" cy="305" r="7" fill="#24634e" stroke="#24634e" stroke-width="2.5"/>
+<text x="651.48" y="311" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">48</text>
+<text x="285" y="353" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="480" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">טיוטה: מחצית א׳ 2027</text>
+<line x1="312" y1="347" x2="619.17" y2="347" stroke="#4e5e52" stroke-width="2" stroke-dasharray="5 5" />
+<circle cx="619.17" cy="347" r="7" fill="#ffffff" stroke="#24634e" stroke-width="2.5"/>
+<text x="634.17" y="353" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">45.44</text>
+<text x="285" y="395" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="480" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">טיוטה: 2030</text>
+<line x1="312" y1="389" x2="560.57" y2="389" stroke="#4e5e52" stroke-width="2" stroke-dasharray="5 5" />
+<circle cx="560.57" cy="389" r="7" fill="#ffffff" stroke="#24634e" stroke-width="2.5"/>
+<text x="575.57" y="395" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">36.77</text>
+<rect x="34" y="481" width="692" height="227" rx="13" fill="#ffffff" stroke="#d3d8cf" stroke-width="1.1"/>
+<text x="692" y="519" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="28" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מערכת של 100 קילוואט</text>
+<line x1="312" y1="545" x2="312" y2="669" stroke="#d3d8cf" stroke-width="1" stroke-dasharray="3 4" />
+<text x="312" y="694" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">0</text>
+<line x1="481" y1="545" x2="481" y2="669" stroke="#d3d8cf" stroke-width="1" stroke-dasharray="3 4" />
+<text x="481" y="694" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">25</text>
+<line x1="650" y1="545" x2="650" y2="669" stroke="#d3d8cf" stroke-width="1" stroke-dasharray="3 4" />
+<text x="650" y="694" lang="en" text-anchor="middle" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="520" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">50</text>
+<text x="285" y="571" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="630" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">בתוקף</text>
+<line x1="312" y1="565" x2="575.03" y2="565" stroke="#24634e" stroke-width="4" />
+<circle cx="575.03" cy="565" r="7" fill="#24634e" stroke="#24634e" stroke-width="2.5"/>
+<text x="590.03" y="571" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">38.91</text>
+<text x="285" y="613" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="480" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">טיוטה: מחצית א׳ 2027</text>
+<line x1="312" y1="607" x2="561.04" y2="607" stroke="#4e5e52" stroke-width="2" stroke-dasharray="5 5" />
+<circle cx="561.04" cy="607" r="7" fill="#ffffff" stroke="#24634e" stroke-width="2.5"/>
+<text x="576.04" y="613" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">36.84</text>
+<text x="285" y="655" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="480" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">טיוטה: 2030</text>
+<line x1="312" y1="649" x2="513.52" y2="649" stroke="#4e5e52" stroke-width="2" stroke-dasharray="5 5" />
+<circle cx="513.52" cy="649" r="7" fill="#ffffff" stroke="#24634e" stroke-width="2.5"/>
+<text x="528.52" y="655" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e281f" direction="ltr" style="unicode-bidi:isolate">29.81</text>
+<text x="726" y="762" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="21" font-weight="630" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">●  תעריף בתוקף    ○  דוגמה מהטיוטה</text>
+</svg>

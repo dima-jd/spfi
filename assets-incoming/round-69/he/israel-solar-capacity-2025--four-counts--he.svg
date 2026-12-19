@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2837" viewBox="0 0 760 1198" role="img" aria-labelledby="t d" xml:lang="he">
+<title id="t">ארבע ספירות, ארבע תשובות</title><desc id="d">ארבע ספירות, ארבע תשובות מה באמת מודדים המספרים שבכותרות. | מקורות: נתוני אירנה ל־2026; טיוטת משרד האנרגיה, מאי 2026;; מרשם רשות החשמל, אוקטובר 2026; כלכליסט, 11 בנובמבר 2026.; טבלה 07 של SPFI • הנתונים נבדקו ב־19–20 בדצמבר 2026</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e8eeea"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#a5bcac" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="760" height="1198" rx="0" fill="#f8f6f0"/>
+<line x1="34" y1="28" x2="726" y2="28" stroke="#24634e" stroke-width="3" />
+<text x="726" y="59" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="740" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מערכת הנתונים של SPFI</text>
+<text x="36" y="59" lang="en" text-anchor="start" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="580" fill="#4e5e52" direction="ltr" style="unicode-bidi:isolate">09</text>
+<text x="726" y="113" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="42" font-weight="740" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">ארבע ספירות, ארבע תשובות</text>
+<text x="726" y="152" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="22" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מה באמת מודדים המספרים שבכותרות.</text>
+<line x1="34" y1="1078" x2="726" y2="1078" stroke="#d3d8cf" stroke-width="1.4" />
+<text x="726" y="1101" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="19" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">ההגדרות והתקופות שונות: אין לחבר או לחסר בין הספירות.</text>
+<text x="726" y="1125" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מקורות: נתוני אירנה ל־2026; טיוטת משרד האנרגיה, מאי 2026;</text>
+<text x="726" y="1149" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">מרשם רשות החשמל, אוקטובר 2026; כלכליסט, 11 בנובמבר 2026.</text>
+<text x="726" y="1173" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="18" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">טבלה 07 של SPFI • הנתונים נבדקו ב־19–20 בדצמבר 2026</text>
+<text x="726" y="202" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">הספק מותקן  /  סוף 2025</text>
+<rect x="34" y="218" width="692" height="176" rx="6" fill="#efeee7" stroke="#d3d8cf" stroke-width="1"/>
+<text x="700" y="252" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="670" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">אירנה</text>
+<text x="700" y="319" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="53" font-weight="720" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">7,121</text>
+<text x="539" y="319" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="650" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מגה־ואט</text>
+<text x="700" y="352" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="24" font-weight="560" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">הספק פוטו־וולטאי מותקן נטו בסוף 2025</text>
+<text x="700" y="379" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">לא כולל 242 מגה־ואט של אנרגיה תרמו־סולארית.</text>
+<rect x="34" y="406" width="692" height="176" rx="6" fill="#efeee7" stroke="#d3d8cf" stroke-width="1"/>
+<text x="700" y="440" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="670" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">טיוטת משרד האנרגיה</text>
+<text x="700" y="507" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="53" font-weight="720" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">≈8</text>
+<text x="609" y="507" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="650" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">ג׳יגה־ואט</text>
+<text x="700" y="540" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="24" font-weight="560" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">כלל ההספק המתחדש בסוף 2025</text>
+<text x="700" y="567" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">כמעט כולו סולארי, אך לא פוטו־וולטאי בלבד.</text>
+<text x="726" y="633" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="21" font-weight="700" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">תוספות  /  תקופות שונות</text>
+<rect x="34" y="649" width="692" height="176" rx="6" fill="#efeee7" stroke="#d3d8cf" stroke-width="1"/>
+<text x="700" y="683" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="670" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">מרשם רשות החשמל</text>
+<text x="700" y="750" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="53" font-weight="720" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">1,287</text>
+<text x="539" y="750" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="650" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מגה־ואט</text>
+<text x="700" y="783" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="24" font-weight="560" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">פוטו־וולטאי שנכנס להפעלה מסחרית ב־2025</text>
+<text x="700" y="810" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">שנה קלנדרית מלאה, לא כלל ההספק המותקן.</text>
+<rect x="34" y="837" width="692" height="176" rx="6" fill="#efeee7" stroke="#d3d8cf" stroke-width="1"/>
+<text x="700" y="871" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="670" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">נתוני הרשות לפי כלכליסט</text>
+<text x="700" y="938" lang="en" text-anchor="end" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="53" font-weight="720" fill="#24634e" direction="ltr" style="unicode-bidi:isolate">612</text>
+<text x="592" y="938" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="25" font-weight="650" fill="#24634e" direction="rtl" style="unicode-bidi:isolate">מגה־ואט</text>
+<text x="700" y="971" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="24" font-weight="560" fill="#1e281f" direction="rtl" style="unicode-bidi:isolate">סולארי שחובר בינואר–ספטמבר 2026</text>
+<text x="700" y="998" lang="he" text-anchor="start" font-family="Noto Sans Hebrew, Arial, sans-serif" font-size="20" font-weight="460" fill="#4e5e52" direction="rtl" style="unicode-bidi:isolate">חיבורים בתשעה חודשים; לא תחזית.</text>
+</svg>
