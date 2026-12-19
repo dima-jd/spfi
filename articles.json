@@ -2307,53 +2307,84 @@
     "id": "dimona-edf-financial-close",
     "topic": "industry",
     "title": {
-      "en": "Dimona solar project clears a financing milestone",
-      "he": "הפרויקט הסולארי בדימונה עבר אבן דרך במימון"
+      "en": "Dimona: Israel's cheapest solar tender, from award to power in 2028",
+      "he": "דימונה: מכרז הסולארי הזול בישראל, מהזכייה ועד חשמל ב-2028"
     },
     "excerpt": {
-      "en": "A project participant reports financial close for the planned 265 MW facility. The announcement advances the construction story; it does not establish electricity generation.",
-      "he": "גורם המעורב בפרויקט מדווח על סגירה פיננסית למתקן המתוכנן בהספק 265 מגה־ואט. ההודעה מקדמת את סיפור ההקמה, אך אינה מעידה על ייצור חשמל."
+      "en": "EDF won the state's Dimona tender in August 2024 with a price below 6.5 agorot per kWh and closed financing in May 2026. The 265 MW field on about 3,000 dunams is due to produce power in late 2028 or early 2029, without storage. SPFI sets it beside the other state solar tenders.",
+      "he": "EDF זכתה במכרז המדינה בדימונה באוגוסט 2024 במחיר של פחות מ-6.5 אגורות לקוט\"ש וסגרה מימון במאי 2026. השדה של 265 מגה-וואט על כ-3,000 דונם אמור לייצר חשמל בסוף 2028 או בתחילת 2029, בלי אגירה. SPFI מציבה אותו לצד מכרזי הסולארי האחרים של המדינה."
     },
     "body": {
       "en": [
-        "Near Dimona, a planned solar field has reached a milestone that happens before electricity reaches the grid. In a 24 June 2026 announcement, Firon, the law firm representing EDF power solutions Israel, reported [[financial-close|financial close]] for the project. This SPFI briefing adapts a participant’s announcement and adds context; Firon’s involvement is part of the attribution, not an independent inspection of the site.",
-        "Firon describes a 265 MW photovoltaic facility covering roughly 3,000 dunams, with construction expected to take about two years and operation under a public–private partnership for approximately 25 years. These are the participant’s project specifications and estimates. The announcement does not identify the AC or DC basis of the capacity figure, so this account keeps its original unit and does not convert it into annual generation.",
-        "Why does financing deserve attention? The World Bank’s PPP guidance explains that financial close is reached when agreements and their conditions allow the private project company to access financing. Winning a tender and securing usable financing are therefore different steps. For a reader following a project over time, the milestone helps explain how a proposal can move toward construction without treating a funding announcement as proof of completed work.",
-        "The planned technology is [[photovoltaics|photovoltaics]]: solar cells absorb light and produce electrical current. A capacity figure describes power, whereas electricity accumulated over time is energy. A large number in megawatts cannot, by itself, tell readers how much electricity the facility will deliver in a particular month. That requires operating information that this announcement does not provide.",
-        "Globes had reported the financing milestone on 3 May 2026 and described the initial phase as being without storage. Its earlier publication and Firon’s later notice should not be mistaken for two separate financings. The sources establish an announced financing step; current construction progress, commissioning and measured output remain separate questions. As those records become available, they can show what followed the announcement."
+        "Near Dimona, the state is building what will be Israel's largest solar field through a [[ppp|public-private partnership]]. EDF Renewables won the tender, issued by the Finance Ministry's Accountant General, in August 2024. The field is 265 MW on about 3,000 dunams; Enerdata reported it at about 300 MW when the tender was awarded, and the later figure is used here. EDF will design, finance, build and run it for 25 years, and then hand it to the state. Globes reported financial close on 3 May 2026, and the plant is expected to produce power in late 2028 or early 2029.",
+        "The price is the story. EDF's bid was below 6.5 agorot per kWh, about 2.2 US cents, according to Power Technology. Globes called it the lowest price ever in Israel, and compared it with about NIS 0.20 per kWh for a typical solar field with storage.",
+        "It is the second attempt. In 2023 Shikun & Binui Energy won an earlier Dimona tender at about 8.6 agorot per kWh, then withdrew and paid the state a fine of about NIS 20 million, Globes reported. The tender was reissued, and the price fell by about a quarter.",
+        "What [[financial-close|financial close]] means. Winning a tender gives the right to build; financial close means the loan agreements and their conditions are signed, so the project company can draw the money. Globes reported it on 3 May 2026, the Energy and Finance ministries and the Electricity Authority approved the final agreement, and Firon, the law firm advising EDF, announced it on 24 June. These are reports of one financing, not two.",
+        "What the plant will and will not do. The first phase has no storage, so it will sell power only in daylight, when solar is already plentiful. Power Technology reported that First Solar will supply the panels. Globes estimated the field at about 0.5% of Israel's electricity consumption, based on the Electricity Authority's demand forecasts. The sources do not say whether 265 MW is panel (DC) or grid (AC) capacity. Construction was due to start straight after financial close and take about two years. SPFI has found no public report of construction progress since May 2026.",
+        "Dimona sits in a short line of state solar tenders, set out in the table. Each fixed a price for 25 years, and the price shows how quickly solar got cheaper: from about 0.76 shekels per kWh for the Ashalim mirror plants in 2019 to about 8 agorot for Ashalim's panel field in 2023 and below 6.5 agorot at Dimona. The newer tenders add storage. The Israel Land Authority sold land for solar with storage at Ramat Beka in 2024, and in 2025 the Electricity Authority awarded 1,500 MW of batteries in its own tender.",
+        "What SPFI will watch: the start of construction and the first panels on site; whether a later phase adds storage; and the Ashalim industrial zone, where Globes reported that about 800 MW of solar fields are expected next to the existing tower plant."
       ],
       "he": [
-        "ליד דימונה, שדה סולארי מתוכנן הגיע לאבן דרך המתרחשת עוד לפני שהחשמל מגיע לרשת. בהודעה מ־24 ביוני 2026 דיווח משרד עורכי הדין פירון, המייצג את EDF power solutions Israel, על [[financial-close|סגירה פיננסית]] לפרויקט. סקירה זו של SPFI מעבדת הודעה של גורם המעורב בפרויקט ומוסיפה הסבר; מעורבותו של פירון היא חלק מייחוס המידע, ולא בדיקה עצמאית של האתר.",
-        "פירון מתאר מתקן פוטו־וולטאי בהספק 265 מגה־ואט, על פני כ־3,000 דונם, עם תקופת הקמה מוערכת של כשנתיים והפעלה במסגרת שותפות ציבורית־פרטית למשך כ־25 שנה. אלה נתוני הפרויקט וההערכות שמסר הגורם המעורב בו. ההודעה אינה מציינת אם ההספק נמדד בצד זרם החילופין או הזרם הישר, ולכן הנתון נשמר כפי שנמסר ואינו מומר לייצור שנתי.",
-        "מדוע המימון חשוב לסיפור? לפי מדריך השותפויות הציבוריות־פרטיות של הבנק העולמי, סגירה פיננסית מתקיימת כאשר ההסכמים ותנאיהם מאפשרים לחברת הפרויקט הפרטית להשתמש במימון. זכייה במכרז והשגת מימון זמין הן אפוא שלבים שונים. למי שעוקב אחר הפרויקט לאורך זמן, אבן הדרך מסבירה כיצד הצעה יכולה להתקדם להקמה, בלי להפוך הודעת מימון להוכחה שהעבודות הושלמו.",
-        "הטכנולוגיה המתוכננת היא [[photovoltaics|פוטו־וולטאית]]: תאים סולאריים קולטים אור ומפיקים זרם חשמלי. נתון ההספק מתאר קצב, ואילו החשמל המצטבר לאורך זמן הוא אנרגיה. מספר גדול במגה־ואט אינו מגלה לבדו כמה חשמל יספק המתקן בחודש מסוים. לשם כך דרושים נתוני הפעלה שההודעה אינה מספקת.",
-        "גלובס דיווח על אבן הדרך במימון כבר ב־3 במאי 2026, ותיאר שלב ראשון ללא אגירה. אין לפרש את הדיווח המוקדם ואת ההודעה המאוחרת של פירון כשתי עסקאות מימון נפרדות. המקורות מבססים הודעה על התקדמות במימון; מצב העבודות העדכני, הכניסה לפעולה והתפוקה הנמדדת הם שאלות נפרדות. מסמכים שיתפרסמו בהמשך יוכלו להראות מה התרחש אחרי ההודעה."
+        "ליד דימונה המדינה מקימה את מה שיהיה השדה הסולארי הגדול בישראל, ב[[ppp|שותפות ציבורית-פרטית]]. EDF אנרגיות מתחדשות זכתה במכרז, שפרסם החשב הכללי במשרד האוצר, באוגוסט 2024. השדה הוא 265 מגה-וואט על כ-3,000 דונם; Enerdata דיווחה עליו כעל כ-300 מגה-וואט כשהמכרז הוכרע, וכאן משמש הנתון המאוחר. EDF תתכנן, תממן, תקים ותפעיל אותו 25 שנה, ואז תעביר אותו למדינה. גלובס דיווח על סגירה פיננסית ב-3 במאי 2026, והמתקן צפוי לייצר חשמל בסוף 2028 או בתחילת 2029.",
+        "המחיר הוא הסיפור. ההצעה של EDF הייתה פחות מ-6.5 אגורות לקוט\"ש, כ-2.2 סנט אמריקאי, לפי Power Technology. גלובס כינה אותו המחיר הנמוך ביותר אי פעם בישראל, והשווה אותו לכ-20 אגורות לקוט\"ש בשדה סולארי טיפוסי עם אגירה.",
+        "זה הניסיון השני. ב-2023 זכתה שיכון ובינוי אנרגיה במכרז קודם בדימונה בכ-8.6 אגורות לקוט\"ש, ואז פרשה ושילמה למדינה קנס של כ-20 מיליון ש\"ח, לפי גלובס. המכרז פורסם מחדש, והמחיר ירד בכרבע.",
+        "מה פירוש [[financial-close|סגירה פיננסית]]. זכייה במכרז נותנת את הזכות לבנות; סגירה פיננסית פירושה שהסכמי ההלוואה ותנאיהם נחתמו, כך שחברת הפרויקט יכולה למשוך את הכסף. גלובס דיווח עליה ב-3 במאי 2026, משרדי האנרגיה והאוצר ורשות החשמל אישרו את ההסכם הסופי, ומשרד עורכי הדין פירון, שייעץ ל-EDF, הודיע עליה ב-24 ביוני. אלה דיווחים על מימון אחד, לא שניים.",
+        "מה המתקן יעשה ומה לא. בשלב הראשון אין אגירה, ולכן הוא ימכור חשמל רק באור יום, כשסולארי כבר זמין בשפע. Power Technology דיווח ש-First Solar תספק את הפאנלים. גלובס העריך שהשדה יספק כ-0.5% מצריכת החשמל בישראל, לפי תחזיות הביקוש של רשות החשמל. המקורות אינם מציינים אם 265 מגה-וואט הם הספק פאנלים (DC) או הספק לרשת (AC). ההקמה הייתה אמורה להתחיל מיד אחרי הסגירה הפיננסית ולהימשך כשנתיים. SPFI לא מצאה דיווח פומבי על התקדמות ההקמה מאז מאי 2026.",
+        "דימונה נמצאת בשורה קצרה של מכרזי סולארי של המדינה, המוצגים בטבלה. כל אחד קבע מחיר ל-25 שנה, והמחיר מראה כמה מהר הסולארי הוזל: מכ-0.76 ש\"ח לקוט\"ש לתחנות המראות באשלים ב-2019 לכ-8 אגורות לשדה הפאנלים באשלים ב-2023 ולפחות מ-6.5 אגורות בדימונה. המכרזים החדשים מוסיפים אגירה. רשות מקרקעי ישראל מכרה ב-2024 קרקע לסולארי עם אגירה ברמת בקע, וב-2025 הכריזה רשות החשמל על זוכים ב-1,500 מגה-וואט של סוללות במכרז משלה.",
+        "מה SPFI תעקוב אחריו: תחילת ההקמה והפאנלים הראשונים באתר; האם שלב מאוחר יותר יוסיף אגירה; ואזור התעשייה אשלים, שבו לפי גלובס צפויים כ-800 מגה-וואט של שדות סולאריים ליד תחנת המגדל הקיימת."
       ]
     },
     "type": {
-      "en": "Announcement · SPFI adaptation",
-      "he": "הודעה · עיבוד SPFI"
+      "en": "Project profile",
+      "he": "פרופיל פרויקט"
     },
-    "date": "2026-06-24",
+    "date": "2026-12-20",
     "sources": [
       {
-        "url": "https://www.firon.co.il/home/new-solar-power-plant-in-dimona/",
-        "name": "Firon — project participant announcement, 24 June 2026"
+        "url": "https://en.globes.co.il/en/article-1001541830",
+        "name": "Idan Eretz, Globes — EDF closes financing for Israel's biggest solar field, 3 May 2026"
       },
       {
-        "url": "https://en.globes.co.il/en/article-edf-closes-financing-for-israels-biggest-solar-energy-field-1001541830",
-        "name": "Globes — Idan Eretz, 3 May 2026"
+        "url": "https://finance.yahoo.com/sectors/energy/articles/israel-biggest-solar-power-plant-093101951.html",
+        "name": "Power Technology via Yahoo Finance — Israel's biggest solar power plant receives final approval, 4 May 2026"
+      },
+      {
+        "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-300-mw-solar-project-edf-negev-desert.html",
+        "name": "Enerdata — Israel awards solar project to EDF in the Negev, 26 Aug 2024"
+      },
+      {
+        "url": "https://www.firon.co.il/home/new-solar-power-plant-in-dimona/",
+        "name": "Firon — new solar power plant in Dimona, 24 Jun 2026"
       },
       {
         "url": "https://ppp.worldbank.org/achieving-contract-effectiveness-and-financial-close",
-        "name": "World Bank — financial close explained"
+        "name": "World Bank PPP Resource Center — contract effectiveness and financial close"
       },
       {
-        "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics",
-        "name": "US Department of Energy — photovoltaic cell basics"
+        "url": "https://spfi.co.il/en/article-ashalim-megalim-mirrors-to-steam/",
+        "name": "SPFI — Ashalim: Israel's mirror plants, the solar fields beside them and what comes next (sources for the Ashalim rows)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-ramat-beka-land-paid-not-built/",
+        "name": "SPFI — Ramat Beka: paying for the land is not building the plant, 7 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-storage-policy-tama1-amendment/",
+        "name": "SPFI — Israel's batteries: from about 1 GW today to a planned 9 GW by 2030"
       }
     ],
     "glossary": [
+      {
+        "id": "ppp",
+        "term": {
+          "en": "Public-private partnership",
+          "he": "שותפות ציבורית-פרטית"
+        },
+        "definition": {
+          "en": "A contract in which a private company builds and runs a public asset for a set period and is paid under fixed terms, then hands it back.",
+          "he": "חוזה שבו חברה פרטית מקימה ומפעילה נכס ציבורי לתקופה קבועה ומקבלת תשלום לפי תנאים קבועים, ואז מחזירה אותו."
+        }
+      },
       {
         "id": "financial-close",
         "term": {
@@ -2361,23 +2392,145 @@
           "he": "סגירה פיננסית"
         },
         "definition": {
-          "en": "The stage when financing agreements and their conditions permit access to project funding.",
-          "he": "השלב שבו הסכמי המימון ותנאיהם מאפשרים להשתמש במימון הפרויקט."
-        }
-      },
-      {
-        "id": "photovoltaics",
-        "term": {
-          "en": "Photovoltaics",
-          "he": "פוטו־וולטאיקה"
-        },
-        "definition": {
-          "en": "Conversion of light into electricity by solar cells.",
-          "he": "המרת אור לחשמל באמצעות תאים סולאריים."
+          "en": "The point at which a project's loan agreements and their conditions are signed, so it can draw the money to build.",
+          "he": "השלב שבו הסכמי ההלוואה של פרויקט ותנאיהם נחתמים, כך שהוא יכול למשוך את הכסף להקמה."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 5,
+        "caption": {
+          "en": "State solar tenders and their prices",
+          "he": "מכרזי סולארי של המדינה והמחירים שלהם"
+        },
+        "headers": {
+          "en": [
+            "Project",
+            "Winner",
+            "Size",
+            "Price",
+            "Status"
+          ],
+          "he": [
+            "פרויקט",
+            "זוכה",
+            "היקף",
+            "מחיר",
+            "מעמד"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Ashalim Plot A, mirror plant",
+              "Negev Energy, Noy Fund",
+              "110 MW",
+              "0.76 shekels per kWh, 25 years",
+              "Operating since 2019"
+            ],
+            [
+              "Ashalim Plot B, Megalim tower",
+              "BrightSource, GE, Noy Fund",
+              "121 MW",
+              "0.79 shekels per kWh, 25 years",
+              "Operating since 2019"
+            ],
+            [
+              "Ashalim photovoltaic field",
+              "EDF Renewables Israel",
+              "40 MW",
+              "About 8 agorot per kWh, 25 years",
+              "Operating since July 2023"
+            ],
+            [
+              "Dimona, first tender",
+              "Shikun & Binui Energy",
+              "Not reported",
+              "About 8.6 agorot per kWh",
+              "Won 2023, withdrawn; fine about NIS 20 m"
+            ],
+            [
+              "Dimona, second tender",
+              "EDF Renewables",
+              "265 MW, about 3,000 dunams",
+              "Below 6.5 agorot per kWh, 25 years",
+              "Financial close May 2026; power late 2028 or early 2029"
+            ],
+            [
+              "Ramat Beka, Israel Land Authority land",
+              "OPC Energy (80%)",
+              "Up to about 600 MW with about 4,200 MWh",
+              "Land tender, no power tariff",
+              "Land paid Dec 2026; financial close expected 2027"
+            ],
+            [
+              "Ashalim solar and storage",
+              "Shikun & Binui Energy, Noy Fund",
+              "150 MW with about 400–460 MWh",
+              "Not published",
+              "Agreement Dec 2025; construction from 2026"
+            ]
+          ],
+          "he": [
+            [
+              "אשלים מגרש A, תחנת מראות",
+              "נגב אנרגיה, קרן נוי",
+              "110 מגה-וואט",
+              "0.76 ש\"ח לקוט\"ש, 25 שנה",
+              "פועל מאז 2019"
+            ],
+            [
+              "אשלים מגרש B, מגדל מגלים",
+              "BrightSource, GE, קרן נוי",
+              "121 מגה-וואט",
+              "0.79 ש\"ח לקוט\"ש, 25 שנה",
+              "פועל מאז 2019"
+            ],
+            [
+              "שדה פוטו-וולטאי באשלים",
+              "EDF אנרגיות מתחדשות ישראל",
+              "40 מגה-וואט",
+              "כ-8 אגורות לקוט\"ש, 25 שנה",
+              "פועל מאז יולי 2023"
+            ],
+            [
+              "דימונה, מכרז ראשון",
+              "שיכון ובינוי אנרגיה",
+              "לא דווח",
+              "כ-8.6 אגורות לקוט\"ש",
+              "זכתה ב-2023, פרשה; קנס כ-20 מיליון ש\"ח"
+            ],
+            [
+              "דימונה, מכרז שני",
+              "EDF אנרגיות מתחדשות",
+              "265 מגה-וואט, כ-3,000 דונם",
+              "פחות מ-6.5 אגורות לקוט\"ש, 25 שנה",
+              "סגירה פיננסית מאי 2026; חשמל סוף 2028 או תחילת 2029"
+            ],
+            [
+              "רמת בקע, קרקע רשות מקרקעי ישראל",
+              "או.פי.סי אנרג'יה (80%)",
+              "עד כ-600 מגה-וואט עם כ-4,200 מגה-וואט-שעה",
+              "מכרז קרקע, בלי תעריף חשמל",
+              "הקרקע שולמה בדצמבר 2026; סגירה פיננסית צפויה ב-2027"
+            ],
+            [
+              "אשלים סולארי ואגירה",
+              "שיכון ובינוי אנרגיה, קרן נוי",
+              "150 מגה-וואט עם כ-400–460 מגה-וואט-שעה",
+              "לא פורסם",
+              "הסכם בדצמבר 2025; הקמה מ-2026"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Prices are those reported for each tender and are not adjusted for inflation. The 2025 storage tender (1,500 MW) is covered in SPFI's storage explainer.",
+          "he": "המחירים כפי שדווחו לכל מכרז ואינם מתואמים לאינפלציה. מכרז האגירה של 2025 (1,500 מגה-וואט) מוסבר בכתבת האגירה של SPFI."
+        }
+      }
+    ]
   },
   {
     "id": "dudaim-landfill-solar-storage-tender",
@@ -5742,35 +5895,33 @@
     "id": "israel-agricultural-research-institutions-guide",
     "topic": "research",
     "title": {
-      "en": "A reader’s guide to agricultural R&D institutions in Israel",
-      "he": "מדריך לקורא: מוסדות מחקר ופיתוח חקלאי בישראל"
+      "en": "Who researches farming under solar in Israel: the institutes and what they have published",
+      "he": "מי חוקר חקלאות מתחת לסולארי בישראל: המכונים ומה הם פרסמו"
     },
     "excerpt": {
-      "en": "Seven entries, different roles: national research, regional trials, laboratory services and a supporting foundation—with links to check the work behind each name.",
-      "he": "שבע רשומות, תפקידים שונים: מחקר ארצי, ניסויים אזוריים, שירותי מעבדה וקרן תומכת — עם קישורים לבדיקת העבודה שמאחורי כל שם."
+      "en": "Israel's agrivoltaic research runs through the Volcani Institute, regional R&D centres from the Galilee to the Arava, and two universities. SPFI lists who runs solar trials, on which crops, with which developers, and which of them have published results.",
+      "he": "המחקר האגרו-וולטאי בישראל עובר דרך מכון וולקני, מרכזי מו\"פ אזוריים מהגליל ועד הערבה, ושתי אוניברסיטאות. SPFI מפרטת מי מריץ ניסויים סולאריים, על אילו גידולים, עם אילו יזמים, ומי מהם פרסם תוצאות."
     },
     "body": {
       "en": [
-        "Where does a grower turn when an agricultural question needs more than a product brochure? Israel’s research landscape includes national institutes, regional trial centres, laboratories and organisations that support their work. This selected guide starts with IsraelAgri’s R&D directory and checks institutional websites to explain seven entries. It is a route into the evidence, not a ranking or a complete register of Israeli research.",
-        "1. Agricultural Research Organization — Volcani Institute. Its official overview describes six institutes covering plants, animals, plant protection, soil and water, food and postharvest science, and agricultural engineering. This breadth makes it a starting point for finding a research discipline or team. Volcani also operates Neve Yaar and Gilat: these centres belong to the same organisation, rather than representing additional independent national institutes.",
-        "2. Gilat Research Center. Listed separately in the original directory, Gilat is part of Volcani. Its work addresses agriculture in arid and semi-arid conditions, including soil, water, crops, plant protection and food quality. For readers following field results, the useful connection is between the growing environment and the experiment: a finding needs its crop, water conditions and method alongside it.",
-        "3. Central & Northern Arava-Tamar R&D. The centre’s website organises work into areas including vegetables, orchards, soil and water, postharvest research and aquaculture. It also provides routes to reports and climate information. Those separate resources help readers move from a broad institutional description to a particular question about cultivation or regional conditions.",
-        "4. Southern Arava R&D. This is a separate regional centre, not another name for Central & Northern Arava-Tamar R&D. Its website offers research archives, meteorology and a soil, water and plant testing laboratory. A laboratory service and a published research finding serve different purposes; readers should identify which kind of information they are using.",
-        "5. Ramat Negev R&D. Its public site provides research, work programmes, seasonal summaries and meteorological information, including material on greenhouse tomato irrigation. Frontier describes itself as the centre’s innovation and [[commercialisation|commercialisation]] arm. Keeping that relationship visible helps distinguish the research centre from the organisation helping technologies reach users and markets.",
-        "6. Zemach Agricultural Technologies. The organisation reached through the directory’s Zemach Nisyonot link describes three main activities: [[applied-research|applied agricultural research]], soil, water and plant-nutrition laboratory services, and agricultural technology development and validation. Its website also separates field services from the research farm. This is a useful distinction when looking for a trial report rather than a service provider.",
-        "7. ICA in Israel. ICA is included here as a supporting foundation, not a laboratory or experimental station. Its published programme includes research and innovative projects addressing agricultural challenges in Israel’s geographic periphery. A funding relationship does not itself establish an experimental result or endorse a particular technology.",
-        "For an AgriPV question, use this guide to locate relevant agricultural expertise, then ask for the specific trial and its evidence. Inclusion does not establish that an institution runs a solar pilot, accepts external projects or offers a particular service today. This is a selected, checked subset of the source directory; follow the named institutional links below for research and current enquiries, rather than relying on old phone numbers copied between directories."
+        "Where does a grower turn when a question about panels over crops needs more than a developer's brochure? Israel's agricultural research runs through one national institute, a network of regional R&D centres and a few universities. The Israeli AgriPV Forum's February 2026 status report lists about ten active agrivoltaic sites, about ten more under construction and more in planning, most of them run with a developer. It reports no results. The table shows which institutions SPFI found running solar trials, and which have published what they measured.",
+        "The national institute. The Agricultural Research Organization, the Volcani Institute, has six institutes covering plants, animals, plant protection, soil and water, food and postharvest science, and agricultural engineering. It also runs the Neve Yaar and Gilat research centres; Gilat works on agriculture in dry and semi-arid conditions. Volcani's agricultural engineering researchers, with Ben-Gurion University, tested organic solar film on a tomato tunnel in 2018 and 2019. Against bare plastic the tomatoes yielded more; against a shade screen, about the same.",
+        "The regional centres run most field trials. Ramat Negev R&D reported a greenhouse trial at Moshav Kmehin in June 2026, where tomatoes under 15% and 30% panel cover gave about 17% and 27% less marketable fruit than a plot without panels, mostly in winter. The forum lists its wine-grape pilots with Agrilight as well. Northern R&D, part of MIGAL, carries out the table-grape research at Ma'ale Gilboa with KKL-JNF and Doral. Southern Arava R&D hosts field crops such as corn and onion under panels with Doral, Central and Northern Arava-Tamar R&D is building a greenhouse vegetable site, and Shamir R&D has an orchard pilot. Each Arava centre is separate, with its own reports and climate data.",
+        "Two universities publish. Bar-Ilan University runs an agrivoltaic research farm in Ramat Gan with Doral, where wheat yield between solar trackers ranged from 2.96 to 6.04 tonnes per hectare across 19 rows, following the light. Ben-Gurion University works on the panels rather than the crops: its researchers follow perovskite solar cells outdoors through the seasons, testing how they hold up in heat and changing light.",
+        "Who pays and coordinates. The AgriPV Forum brings together the Ministry of Agriculture and Food Security, Pi Fund, Yad HaNadiv, the Jerusalem College of Technology, NZO and GrowingIL. KKL-JNF's science committee funds and initiates pilots, and the Ma'ale Gilboa vineyard research had European PRIMA support. ICA in Israel funds agricultural projects in the periphery. A funder is not a laboratory: its support does not by itself establish a result or endorse a technology.",
+        "Other institutions matter for questions next to solar. Zemach Agricultural Technologies offers [[applied-research|applied research]], laboratory testing of soil, water and plant nutrition, and technology validation. Ramat Negev R&D's commercial arm, Frontier, helps technologies reach users; keeping the two apart shows which is research and which is business. Laboratory services and published findings serve different purposes, so a reader should know which one they are using.",
+        "How to use this guide. Start with the crop and the region, find the centre that works there, then ask for the specific trial: the panel layout, the comparison plot, the number of seasons and how yield was measured. Of the sites in the forum's list, SPFI has found published results from only a handful. Inclusion here does not mean an institution runs a solar pilot today or accepts outside projects.",
+        "What SPFI does not know yet: results from the Arava and Shamir sites and from the Ramat Negev grape pilots; whether the Ma'ale Gilboa 2025 and 2026 seasons were measured against open vines; and which institutes will host trials under the Innovation Authority's 2027 pilot call."
       ],
       "he": [
-        "לאן פונה חקלאי כששאלה מקצועית דורשת יותר מעלון מוצר? מערך המחקר החקלאי כולל מכונים ארציים, מרכזי ניסויים אזוריים, מעבדות וגופים התומכים בפעילותם. מדריך נבחר זה מתחיל ברשימת המו״פ של IsraelAgri ובודק אתרי מוסדות כדי להסביר שבע רשומות. זו נקודת כניסה למקורות הידע, לא דירוג ולא רשימה מלאה של מוסדות המחקר בישראל.",
-        "1. מינהל המחקר החקלאי — מכון וולקני. התיאור הרשמי מציג שישה מכונים העוסקים בצמחים, בבעלי חיים, בהגנת הצומח, בקרקע ובמים, במזון ובתוצרת לאחר הקטיף ובהנדסה חקלאית. רוחב התחומים מאפשר להתחיל בחיפוש אחר תחום מחקר או צוות מתאים. וולקני מפעיל גם את מרכזי נווה יער וגילת: אלה חלקים של אותו ארגון, ולא מכונים ארציים עצמאיים נוספים.",
-        "2. מרכז מחקר גילת. גילת מופיע בנפרד במדריך המקורי, אך הוא חלק ממכון וולקני. עבודתו עוסקת בחקלאות בתנאים מדבריים ומדבריים למחצה, ובהם קרקע, מים, גידולים, הגנת הצומח ואיכות מזון. לקוראים הבוחנים תוצאות מהשטח, חשוב הקשר בין סביבת הגידול לניסוי: יש לקרוא ממצא לצד הגידול שנבדק, תנאי המים ושיטת המחקר.",
-        "3. מו״פ ערבה תיכונה וצפונית־תמר. אתר המרכז מחלק את העבודה לתחומים ובהם ירקות, מטעים, קרקע ומים, מחקר לאחר הקטיף וחקלאות מים. הוא מציע גם גישה לדוחות ולמידע אקלימי. ההפרדה בין המשאבים מסייעת לעבור מתיאור כללי של המוסד לשאלה מסוימת על שיטות גידול או על תנאי האזור.",
-        "4. מו״פ ערבה דרומית. זהו מרכז אזורי נפרד, ולא שם נוסף למו״פ ערבה תיכונה וצפונית־תמר. האתר מציע ארכיון מחקרים, מידע מטאורולוגי ומעבדה לבדיקות קרקע, מים וצמחים. שירות מעבדה וממצא מחקרי שפורסם ממלאים תפקידים שונים; כדאי לזהות איזה סוג מידע עומד בפני הקורא.",
-        "5. מו״פ רמת הנגב. האתר הציבורי מציג מחקרים, תוכניות עבודה, סיכומי עונה ומידע מטאורולוגי, ובכלל זה חומר על השקיית עגבניות בחממות. Frontier מציגה את עצמה כזרוע החדשנות ו[[commercialisation|המסחור]] של המרכז. הבחנה זו מסייעת להפריד בין מרכז המחקר לבין הגוף המסייע לטכנולוגיות להגיע למשתמשים ולשווקים.",
-        "6. צמח טכנולוגיות חקלאיות. הגוף שאליו מפנה הקישור ״צמח ניסיונות״ במדריך מציג שלושה תחומי פעילות מרכזיים: [[applied-research|מחקר חקלאי יישומי]], שירותי מעבדה לקרקע, למים ולהזנת צמחים, ופיתוח ובחינה של טכנולוגיות חקלאיות. האתר מבחין גם בין שירותי השדה לחוות המחקר. ההבחנה מועילה כאשר מחפשים דוח ניסוי, ולא ספק שירות.",
-        "7. יק״א בישראל. יק״א נכללת כאן כקרן תומכת, ולא כמעבדה או כתחנת ניסויים. התוכנית שפרסמה כוללת מחקר ופרויקטים חדשניים המתמודדים עם אתגרי החקלאות בפריפריה הגאוגרפית בישראל. קשר של מימון אינו מוכיח כשלעצמו תוצאה ניסויית ואינו מהווה אישור לטכנולוגיה מסוימת.",
-        "בשאלה על אגרו־וולטאי, אפשר להשתמש במדריך לאיתור מומחיות חקלאית רלוונטית, ואז לבקש את הניסוי המסוים ואת הראיות שלו. הכללת מוסד אינה מעידה שהוא מפעיל פיילוט סולארי, מקבל פרויקטים חיצוניים או מציע כיום שירות מסוים. זו רשימה נבחרת שנבדקה מתוך מדריך המקור; למחקרים ולבירורים עדכניים, השתמשו בקישורים המזוהים של המוסדות למטה במקום להסתמך על מספרי טלפון ישנים המועתקים בין מדריכים."
+        "לאן פונה מגדל כשהשאלה על פאנלים מעל גידולים דורשת יותר מעלון של יזם? המחקר החקלאי בישראל עובר דרך מכון לאומי אחד, רשת של מרכזי מו\"פ אזוריים וכמה אוניברסיטאות. דוח תמונת המצב של פורום האגרו-וולטאי הישראלי מפברואר 2026 מונה כעשרה אתרים אגרו-וולטאיים פעילים, כעשרה נוספים בהקמה ועוד בתכנון, רובם עם יזם. הוא אינו מדווח על תוצאות. הטבלה מראה אילו מוסדות SPFI מצאה מריצים ניסויים סולאריים, ומי מהם פרסם את מה שמדד.",
+        "המכון הלאומי. מינהל המחקר החקלאי, מכון וולקני, כולל שישה מכונים: צמחים, בעלי חיים, הגנת הצומח, קרקע ומים, מזון ואחרי קטיף, והנדסה חקלאית. הוא מפעיל גם את מרכזי המחקר נווה יער וגילת; גילת עוסק בחקלאות בתנאים יבשים וצחיחים למחצה. חוקרי ההנדסה החקלאית של וולקני, עם אוניברסיטת בן-גוריון, בחנו ב-2018 וב-2019 יריעה סולארית אורגנית על מנהרת עגבניות. מול פלסטיק חשוף העגבניות הניבו יותר; מול רשת הצללה, בערך אותו דבר.",
+        "המרכזים האזוריים מריצים את רוב ניסויי השדה. מו\"פ רמת הנגב דיווח ביוני 2026 על ניסוי בחממה במושב כמהין, שבו עגבניות מתחת לכיסוי פאנלים של 15% ו-30% נתנו כ-17% ו-27% פחות פרי משווק מחלקה בלי פאנלים, בעיקר בחורף. הפורום מונה גם את פיילוטי ענבי היין שלו עם אגרילייט. מו\"פ צפון, חלק ממיגל, מבצע את מחקר ענבי המאכל במעלה גלבוע עם קק\"ל ודוראל. מו\"פ ערבה דרומית מארח גידולי שדה כמו תירס ובצל מתחת לפאנלים עם דוראל, מו\"פ ערבה תיכונה וצפונית-תמר מקים אתר ירקות בחממה, ולמו\"פ שמיר יש פיילוט במטע. כל מרכז בערבה נפרד, עם דוחות ונתוני אקלים משלו.",
+        "שתי אוניברסיטאות מפרסמות. אוניברסיטת בר-אילן מפעילה חוות מחקר אגרו-וולטאית ברמת גן עם דוראל, שבה יבול החיטה בין עוקבי שמש נע בין 2.96 ל-6.04 טון להקטר ב-19 שורות, בהתאם לאור. אוניברסיטת בן-גוריון עובדת על הפאנלים ולא על הגידולים: החוקרים שלה עוקבים אחרי תאי שמש פרובסקייטיים בחוץ לאורך העונות, ובודקים איך הם עומדים בחום ובאור משתנה.",
+        "מי מממן ומתאם. פורום האגרו-וולטאי מאגד את משרד החקלאות וביטחון המזון, קרן פי, יד הנדיב, המרכז האקדמי לב, NZO ו-GrowingIL. הוועדה המדעית של קק\"ל מממנת ויוזמת פיילוטים, ומחקר הכרם במעלה גלבוע קיבל תמיכה מהתוכנית האירופית PRIMA. ICA בישראל מממנת פרויקטים חקלאיים בפריפריה. מממן אינו מעבדה: התמיכה שלו אינה מוכיחה כשלעצמה תוצאה ואינה ממליצה על טכנולוגיה.",
+        "מוסדות נוספים חשובים לשאלות שליד הסולארי. צמח טכנולוגיות חקלאיות מציעה [[applied-research|מחקר יישומי]], בדיקות מעבדה של קרקע, מים והזנת צמחים, ותיקוף טכנולוגיות. הזרוע העסקית של מו\"פ רמת הנגב, פרונטיר, עוזרת לטכנולוגיות להגיע למשתמשים; ההפרדה ביניהם מראה מה מחקר ומה עסק. שירותי מעבדה וממצאים שפורסמו משרתים מטרות שונות, ולכן קורא צריך לדעת באיזה מהם הוא משתמש.",
+        "איך להשתמש במדריך. מתחילים מהגידול ומהאזור, מוצאים את המרכז שעובד שם, ואז מבקשים את הניסוי המסוים: פריסת הפאנלים, חלקת ההשוואה, מספר העונות ואיך נמדד היבול. מבין האתרים ברשימת הפורום, SPFI מצאה תוצאות שפורסמו רק מקומץ. הופעה כאן אינה אומרת שמוסד מריץ היום פיילוט סולארי או מקבל פרויקטים מבחוץ.",
+        "מה SPFI עוד לא יודעת: תוצאות מאתרי הערבה ושמיר ומפיילוטי הענבים ברמת הנגב; האם עונות 2025 ו-2026 במעלה גלבוע נמדדו מול גפנים פתוחות; ואילו מכונים יארחו ניסויים במסגרת הקול הקורא של רשות החדשנות ל-2027."
       ]
     },
     "type": {
@@ -5779,20 +5930,40 @@
     },
     "sources": [
       {
-        "url": "https://israelagri.com/rd-institutions/",
-        "name": "IsraelAgri — R&D directory"
+        "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+        "name": "Israeli AgriPV Forum — status of agrivoltaics in Israel, Feb 2026 (PDF, Hebrew), pp. 3, 18, 37–38"
       },
       {
         "url": "https://www.agri.gov.il/en/about/",
-        "name": "Volcani Institute — About"
+        "name": "Agricultural Research Organization, Volcani Institute — about"
       },
       {
         "url": "https://www.agri.gov.il/en/research-centers/gilat-farm/",
-        "name": "Volcani — Gilat Research Center"
+        "name": "Volcani Institute — Gilat Research Center"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.biosystemseng.2020.06.007",
+        "name": "Friman-Peretz et al. — tunnel greenhouse shaded by organic PV modules, Biosystems Engineering 197 (2020)"
+      },
+      {
+        "url": "https://kenes-media.com/%d7%91%d7%97%d7%99%d7%a0%d7%aa-%d7%91%d7%99%d7%a6%d7%95%d7%a2%d7%99-%d7%a2%d7%92%d7%91%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%9e%d7%9e%d7%94-%d7%aa%d7%97%d7%aa-%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%90%d7%92/",
+        "name": "Amir, Miklin and Bustan — greenhouse tomatoes under an agrivoltaic cover, Kenes Media, 11 Jun 2026 (Hebrew)"
+      },
+      {
+        "url": "https://magazine.isees.org.il/?p=60300",
+        "name": "Ecology & Environment — 2024 grape harvest under panels at Ma'ale Gilboa, Jul 2025 (Hebrew)"
+      },
+      {
+        "url": "https://doi.org/10.3390/agronomy16161530",
+        "name": "Ben Naim and Cohen — wheat beneath a tracking agrivoltaic system, Agronomy 16 (2026), CC BY 4.0"
+      },
+      {
+        "url": "https://www.bgu.ac.il/en/researcher/materials-for-solar-energy/",
+        "name": "Ben-Gurion University — Visoly-Fisher group, materials for solar energy"
       },
       {
         "url": "https://en.agri.arava.co.il/",
-        "name": "Central & Northern Arava-Tamar R&D"
+        "name": "Central and Northern Arava-Tamar R&D"
       },
       {
         "url": "https://aravard.org.il/en/home/",
@@ -5804,7 +5975,7 @@
       },
       {
         "url": "https://www.frontierng.com/services",
-        "name": "Frontier RNG — services and relationship to Ramat Negev R&D"
+        "name": "Frontier — services"
       },
       {
         "url": "https://zemachtech.co.il/en/home/",
@@ -5812,7 +5983,15 @@
       },
       {
         "url": "https://ica-israel.org/",
-        "name": "ICA in Israel — foundation and agricultural research support"
+        "name": "ICA in Israel"
+      },
+      {
+        "url": "https://www.kkl.org.il/files/About-us/bids/pro231125_3.pdf",
+        "name": "KKL-JNF — science committee record on the Ma'ale Gilboa vineyard pilot (PDF, Hebrew)"
+      },
+      {
+        "url": "https://israelagri.com/rd-institutions/",
+        "name": "IsraelAgri — R&D institutions directory"
       }
     ],
     "glossary": [
@@ -5823,23 +6002,160 @@
           "he": "מחקר יישומי"
         },
         "definition": {
-          "en": "Research designed to answer a practical problem or test a usable approach.",
-          "he": "מחקר שנועד לענות על בעיה מעשית או לבחון גישה שניתן ליישם."
-        }
-      },
-      {
-        "id": "commercialisation",
-        "term": {
-          "en": "Commercialisation",
-          "he": "מסחור"
-        },
-        "definition": {
-          "en": "The process of bringing research-based knowledge or technology into products or services.",
-          "he": "התהליך שבו ידע או טכנולוגיה המבוססים על מחקר הופכים למוצרים או לשירותים."
+          "en": "Research aimed at a practical question, such as how a crop performs under a given setup.",
+          "he": "מחקר שמכוון לשאלה מעשית, כמו איך גידול מתפקד במערך מסוים."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "Solar and agrivoltaic research SPFI found at Israeli institutions",
+          "he": "מחקר סולארי ואגרו-וולטאי ש-SPFI מצאה במוסדות בישראל"
+        },
+        "headers": {
+          "en": [
+            "Institution",
+            "Where",
+            "Crop or topic",
+            "Published result",
+            "Partner"
+          ],
+          "he": [
+            "מוסד",
+            "איפה",
+            "גידול או נושא",
+            "תוצאה שפורסמה",
+            "שותף"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Volcani, agricultural engineering, with Ben-Gurion University",
+              "Tunnel greenhouse",
+              "Tomatoes under organic solar film",
+              "More than bare plastic in 2018; about the same as a shade screen in 2019 (2020 paper)",
+              "—"
+            ],
+            [
+              "Ramat Negev R&D",
+              "Moshav Kmehin greenhouse; vineyard pilots",
+              "Tomatoes; wine grapes",
+              "Tomatoes: about 17% and 27% less marketable fruit under 15% and 30% cover (Jun 2026)",
+              "Agrilight (grapes)"
+            ],
+            [
+              "Northern R&D (MIGAL)",
+              "Kibbutz Ma'ale Gilboa",
+              "Table grapes, lychee, mango",
+              "2024 grapes: lower yield, not statistically significant (Jul 2025)",
+              "KKL-JNF, Doral"
+            ],
+            [
+              "Bar-Ilan University",
+              "Research farm, Ramat Gan",
+              "Wheat under trackers; field crops, pineapple",
+              "Wheat 2.96 to 6.04 t/ha across 19 rows (2026 paper)",
+              "Doral"
+            ],
+            [
+              "Southern Arava R&D",
+              "Southern Arava",
+              "Field crops such as corn and onion",
+              "None found",
+              "Doral"
+            ],
+            [
+              "Central and Northern Arava-Tamar R&D",
+              "Central Arava",
+              "Greenhouse vegetables",
+              "None found; site under construction",
+              "—"
+            ],
+            [
+              "Shamir R&D",
+              "Upper Galilee",
+              "Orchard",
+              "None found",
+              "Doral"
+            ],
+            [
+              "Ben-Gurion University",
+              "Outdoor test sites",
+              "Perovskite solar cells through the seasons",
+              "Stability papers from 2018 on",
+              "—"
+            ]
+          ],
+          "he": [
+            [
+              "וולקני, הנדסה חקלאית, עם אוניברסיטת בן-גוריון",
+              "מנהרת גידול",
+              "עגבניות מתחת ליריעה סולארית אורגנית",
+              "יותר מפלסטיק חשוף ב-2018; בערך כמו רשת הצללה ב-2019 (מאמר 2020)",
+              "—"
+            ],
+            [
+              "מו\"פ רמת הנגב",
+              "חממה במושב כמהין; פיילוטים בכרמים",
+              "עגבניות; ענבי יין",
+              "עגבניות: כ-17% ו-27% פחות פרי משווק תחת כיסוי של 15% ו-30% (יוני 2026)",
+              "אגרילייט (ענבים)"
+            ],
+            [
+              "מו\"פ צפון (מיגל)",
+              "קיבוץ מעלה גלבוע",
+              "ענבי מאכל, ליצ'י, מנגו",
+              "ענבים 2024: יבול נמוך יותר, לא מובהק סטטיסטית (יולי 2025)",
+              "קק\"ל, דוראל"
+            ],
+            [
+              "אוניברסיטת בר-אילן",
+              "חוות מחקר, רמת גן",
+              "חיטה בין עוקבי שמש; גידולי שדה, אננס",
+              "חיטה 2.96 עד 6.04 טון להקטר ב-19 שורות (מאמר 2026)",
+              "דוראל"
+            ],
+            [
+              "מו\"פ ערבה דרומית",
+              "ערבה דרומית",
+              "גידולי שדה כמו תירס ובצל",
+              "לא נמצאה",
+              "דוראל"
+            ],
+            [
+              "מו\"פ ערבה תיכונה וצפונית-תמר",
+              "ערבה תיכונה",
+              "ירקות בחממה",
+              "לא נמצאה; האתר בהקמה",
+              "—"
+            ],
+            [
+              "מו\"פ שמיר",
+              "גליל עליון",
+              "מטע",
+              "לא נמצאה",
+              "דוראל"
+            ],
+            [
+              "אוניברסיטת בן-גוריון",
+              "אתרי ניסוי בחוץ",
+              "תאי שמש פרובסקייטיים לאורך העונות",
+              "מאמרי יציבות מ-2018 ואילך",
+              "—"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Sites and partners from the Israeli AgriPV Forum's February 2026 report and the papers cited; results only where SPFI read them first-hand.",
+          "he": "אתרים ושותפים מדוח פורום האגרו-וולטאי הישראלי מפברואר 2026 ומהמאמרים המצוטטים; תוצאות רק היכן ש-SPFI קראה אותן ממקור ראשון."
+        }
+      }
+    ]
   },
   {
     "id": "israel-agripv-evidence-gap",
@@ -8742,62 +9058,97 @@
     "id": "ketura-solar-cleaning-service",
     "topic": "industry",
     "title": {
-      "en": "The work after installation: cleaning solar panels at Ketura",
-      "he": "העבודה שאחרי ההקמה: ניקוי פאנלים בקטורה"
+      "en": "After the ribbon: who keeps Israeli solar clean, watched and running",
+      "he": "אחרי הטקס: מי שומר על הסולארי הישראלי נקי, מנוטר ופועל"
     },
     "excerpt": {
-      "en": "Ecoppia's 2014 Ketura Sun deployment offers an Israeli case study in the service work behind solar electricity, where dust, water and maintenance meet.",
-      "he": "התקנת הרובוטים של אקופיה בקטורה סאן ב־2014 היא מקרה ישראלי שממחיש את עבודת השירות מאחורי החשמל הסולארי, במפגש שבין אבק, מים ותחזוקה."
+      "en": "A solar field earns only if it is kept clean, watched and repaired for 25 years. From waterless robots at Ketura in the Arava to council contracts that set output tests, SPFI looks at who does the upkeep in Israel and what the public documents say about it.",
+      "he": "שדה סולארי מרוויח רק אם שומרים עליו נקי, מנוטר ומתוקן במשך 25 שנה. מרובוטים שמנקים בלי מים בקטורה שבערבה ועד חוזים של רשויות שקובעים מבחני תפוקה, SPFI בודקת מי מבצע את התחזוקה בישראל ומה המסמכים הציבוריים אומרים עליה."
     },
     "body": {
       "en": [
-        "A solar field does not finish its engineering story when its panels are connected. At Ketura Sun in the Arava, a second task became the focus of a 2014 deployment: keeping the panel surfaces clean. Ecoppia's announcement described nearly one hundred E4 robots cleaning the field nightly without water. This historical case shows a different part of Israel's solar industry—the service that helps installed equipment keep doing its job.",
-        "That job begins with [[soiling|soiling]], the deposits that prevent some light from reaching the solar cells. Research on photovoltaic glass treats cleaning as a problem that changes with the site. A five-year field study reported by the US national laboratory compared dry brushing, water spray and wet cleaning against uncleaned samples across several climates. It also examined [[abrasion|abrasion]], because removing dirt and preserving the surface are related engineering questions.",
-        "Ecoppia's current technology description connects the cleaning hardware to remote supervision. The company describes robots with their own solar module and battery, together with alerts and the ability for authorised operators to start or cancel cleaning remotely. [[remote-monitoring|Remote monitoring]] therefore remains part of the service even when movement is autonomous. The cleaning machine is one component in a system that also needs communications and attention to faults.",
-        "Time matters when reading a company profile. Ecoppia's current about page says Eco-Ops, led by members of its management, acquired the business in 2024, and lists an Israeli office at Bat Hefer. A 2014 field announcement establishes a historical deployment; it does not identify today's site contract or prove every current performance claim. Company history and present service responsibility should be checked separately.",
-        "For an operator considering cleaning services, Ketura offers a useful starting question: what task needs to be done here, and how will success be measured? Recovered production, resource use, equipment compatibility and service response belong in the same conversation. Neither a dusty photograph nor a robot demonstration supplies the full answer. The lasting value of this Israeli example is that it puts routine care alongside panels and inverters in the story of solar power."
+        "A solar plant is built in months and has to run for 25 years. Over that time three jobs decide how much it earns: keeping the panels clean, watching the output so faults are found quickly, and repairing what breaks. Together they are called [[om|operations and maintenance]]. Israel's desert sites made the first job unusually visible, and the country's council tenders now write the other two into contracts.",
+        "Cleaning started as a desert problem. Dust and sand on the glass, called [[soiling|soiling]], stop some light from reaching the cells. In 2014 Ecoppia announced that nearly one hundred of its E4 robots were cleaning the Ketura Sun field in the Arava every night without water. In January 2017 PV Tech reported that Ecoppia had deployed its robots at the 40 MW Ketura Solar plant on the Jordanian border, owned by EDF Renewable Energy and Arava Power, where fast recovery after sandstorms keeps the cost of power down.",
+        "Ecoppia grew from those sites. It listed on the Tel Aviv Stock Exchange in December 2020, raising more than US$82.5 million, and said it held agreements covering more than 16 GW. Its own page now says that Eco-Ops, led by members of its management, bought the business in 2024, and lists an Israeli office at Bat Hefer. Its robots carry their own small panel and battery and report alerts, and authorised operators can start or cancel a cleaning run remotely.",
+        "Cleaning has a cost as well as a benefit. A five-year field study by the US national laboratory compared dry brushing, water spray and wet cleaning with uncleaned samples across several climates, and also measured [[abrasion|abrasion]], the wear that repeated cleaning causes to the glass coating. The right method and frequency depend on the site's dust, rain and water price, so the measure of success is recovered output against cost and wear, not a clean-looking panel.",
+        "Watching is the second job. [[remote-monitoring|Remote monitoring]] logs each system's output and alerts the operator when it drops. Large developers often keep this in-house: Nofar lists construction and O&M among its own jobs in Israel. For homes and small businesses, the inverter maker's online portal is usually the only monitoring there is, and nobody may be looking at it.",
+        "Councils now write upkeep into their tenders, as the table shows. Rahat's economic company asks the contractor to maintain its roof for 24 months after handover, log currents, voltages, sunlight and panel temperature every 15 minutes, and meet a guaranteed performance ratio set at 95% of the design model each year. Sdot Negev Regional Council is paying a contractor to take over rooftop systems that were built and never connected, finish them and run them for five years for a share of revenue. That tender shows what happens when nobody owns the second and third jobs.",
+        "What to ask any operator: how often the panels are cleaned and how, with how much water; who watches the output and how fast a fault is fixed; what the contract promises in output, and who checks it. SPFI did not find a public count of Israeli O&M companies, and the Electricity Authority's register does not name who maintains each plant."
       ],
       "he": [
-        "הסיפור ההנדסי של שדה סולארי אינו מסתיים בחיבור הפאנלים. בקטורה סאן שבערבה, משימה נוספת עמדה במרכז התקנה ב־2014: שמירה על ניקיון פני הפאנלים. בהודעת אקופיה תוארו כמעט מאה רובוטים מדגם E4, שניקו את השדה מדי לילה ללא מים. המקרה ההיסטורי מציג חלק אחר בענף הסולארי הישראלי—השירות שמסייע לציוד שכבר הותקן להמשיך לבצע את עבודתו.",
-        "המשימה מתחילה ב[[soiling|הצטברות לכלוך]], כלומר משקעים שמונעים מחלק מהאור להגיע לתאים. מחקר בזכוכית פוטו־וולטאית מתייחס לניקוי כבעיה המשתנה בין אתרים. מחקר שדה בן חמש שנים, המתואר בידי המעבדה הלאומית האמריקאית, השווה הברשה יבשה, התזת מים וניקוי רטוב לדוגמאות שלא נוקו, בכמה אזורי אקלים. הוא בחן גם [[abrasion|שחיקה]], משום שהסרת לכלוך ושמירה על המשטח הן שאלות הנדסיות קשורות.",
-        "תיאור הטכנולוגיה הנוכחי של אקופיה מחבר את חומרת הניקוי לפיקוח מרחוק. החברה מתארת רובוטים בעלי מודול סולארי וסוללה משלהם, התראות ואפשרות למפעילים מורשים להפעיל או לבטל ניקוי מרחוק. [[remote-monitoring|ניטור מרחוק]] נשאר אפוא חלק מהשירות גם כשהתנועה אוטונומית. מכונת הניקוי היא רכיב בתוך מערכת שזקוקה גם לתקשורת ולטיפול בתקלות.",
-        "לזמן יש חשיבות כשקוראים פרופיל חברה. בעמוד אודות הנוכחי מציינת אקופיה כי Eco-Ops, בהובלת חברים בהנהלתה, רכשה את הפעילות ב־2024, ומפרטת משרד ישראלי בבת חפר. הודעה על שדה מ־2014 מעידה על התקנה היסטורית; היא אינה מזהה את חוזה השירות הנוכחי באתר או מוכיחה כל טענת ביצועים עכשווית. את היסטוריית החברה ואת האחריות הנוכחית לשירות צריך לבדוק בנפרד.",
-        "עבור מפעיל הבוחן שירותי ניקוי, קטורה מציעה שאלת פתיחה שימושית: איזו משימה צריך לבצע כאן, ואיך נמדוד הצלחה? הייצור שהוחזר, השימוש במשאבים, ההתאמה לציוד והתגובה לתקלות שייכים לאותה שיחה. צילום של אבק או הדגמת רובוט אינם מספקים לבדם תשובה מלאה. ערכו המתמשך של המקרה הישראלי הוא בהצבת הטיפול השוטף לצד הפאנלים והממירים בסיפורו של החשמל הסולארי."
+        "מתקן סולארי נבנה בחודשים וצריך לפעול 25 שנה. לאורך הזמן הזה שלוש עבודות קובעות כמה הוא מרוויח: לשמור על הפאנלים נקיים, לנטר את התפוקה כדי שתקלות יימצאו מהר, ולתקן את מה שנשבר. יחד קוראים להן [[om|תפעול ותחזוקה]]. אתרי המדבר בישראל הבליטו במיוחד את העבודה הראשונה, ומכרזי הרשויות כותבים היום את שתי האחרות לתוך החוזים.",
+        "הניקוי התחיל כבעיה מדברית. אבק וחול על הזכוכית, שנקראים [[soiling|לכלוך]], מונעים מחלק מהאור להגיע לתאים. ב-2014 הודיעה אקופיה שכמעט מאה רובוטים מדגם E4 שלה מנקים מדי לילה את שדה קטורה סאן בערבה, בלי מים. בינואר 2017 דיווח PV Tech שאקופיה פרסה את הרובוטים שלה במתקן קטורה סולאר, 40 מגה-וואט על גבול ירדן, בבעלות EDF אנרגיה מתחדשת וערבה פאוור, שבו התאוששות מהירה אחרי סופות חול שומרת על עלות החשמל נמוכה.",
+        "אקופיה צמחה מהאתרים האלה. היא נרשמה למסחר בבורסה בתל אביב בדצמבר 2020, גייסה יותר מ-82.5 מיליון דולר, ואמרה שיש לה הסכמים בהיקף של יותר מ-16 ג'יגה-וואט. העמוד שלה מציין היום ש-Eco-Ops, בהובלת חברי ההנהלה, רכשה את העסק ב-2024, ומציג משרד ישראלי בבת חפר. הרובוטים נושאים פאנל וסוללה קטנים משלהם ומדווחים התרעות, ומפעילים מורשים יכולים להתחיל או לבטל ניקוי מרחוק.",
+        "לניקוי יש עלות וגם תועלת. מחקר שדה של חמש שנים של המעבדה הלאומית האמריקאית השווה הברשה יבשה, ריסוס מים וניקוי רטוב לדגימות שלא נוקו בכמה אקלימים, ומדד גם [[abrasion|שחיקה]], הבלאי שניקוי חוזר גורם לציפוי הזכוכית. השיטה והתדירות הנכונות תלויות באבק, בגשם ובמחיר המים באתר, ולכן מדד ההצלחה הוא תפוקה שהוחזרה מול עלות ובלאי, לא פאנל שנראה נקי.",
+        "הניטור הוא העבודה השנייה. [[remote-monitoring|ניטור מרחוק]] רושם את התפוקה של כל מערכת ומתריע למפעיל כשהיא יורדת. יזמים גדולים מחזיקים זאת לרוב אצלם: נופר מונה הקמה ותפעול ותחזוקה בין העבודות שהיא עושה בעצמה בישראל. בבתים ובעסקים קטנים, הפורטל המקוון של יצרן הממיר הוא בדרך כלל הניטור היחיד, וייתכן שאיש אינו מסתכל עליו.",
+        "רשויות כותבות היום את התחזוקה לתוך המכרזים, כפי שהטבלה מראה. החברה הכלכלית רהט דורשת מהקבלן לתחזק את הגג שלה 24 חודשים אחרי המסירה, לרשום זרמים, מתחים, קרינה וטמפרטורת פאנלים כל 15 דקות, ולעמוד ביחס ביצועים מובטח שנקבע על 95% ממודל התכנון בכל שנה. המועצה האזורית שדות נגב משלמת לקבלן כדי שייקח לידיו מערכות גגות שנבנו ומעולם לא חוברו, ישלים אותן ויפעיל אותן חמש שנים תמורת חלק מההכנסות. המכרז הזה מראה מה קורה כשאף אחד אינו אחראי לעבודה השנייה והשלישית.",
+        "מה לשאול כל מפעיל: כל כמה זמן ואיך מנקים את הפאנלים, ובכמה מים; מי מנטר את התפוקה וכמה מהר מתוקנת תקלה; מה החוזה מבטיח בתפוקה, ומי בודק זאת. SPFI לא מצאה ספירה ציבורית של חברות תפעול ותחזוקה בישראל, ומרשם רשות החשמל אינו מציין מי מתחזק כל מתקן."
       ]
     },
     "type": {
-      "en": "Technology explained",
-      "he": "טכנולוגיה בגובה העיניים"
+      "en": "Explainer",
+      "he": "כתבת הסבר"
     },
-    "date": "2014-03-21",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.ecoppia.com/media/press/?ContentID=38046",
-        "name": "Ecoppia — Ketura Sun deployment announcement"
+        "name": "Ecoppia — E4 robots at Ketura Sun, press release, 2014"
       },
       {
-        "url": "https://research-hub.nlr.gov/en/publications/soiling-cleaning-and-abrasion-the-results-of-the-five-year-photov/",
-        "name": "National Laboratory of the Rockies (research conducted as NREL) — five-year glass cleaning field study"
+        "url": "https://www.pv-tech.org/ecoppia-installs-cleaning-robots-for-40mw-solar-plant-on-israel-jordan-bord",
+        "name": "PV Tech — Ecoppia installs cleaning robots for 40 MW plant on the Israel-Jordan border, 16 Jan 2017"
       },
       {
-        "url": "https://www.ecoppia.com/technology",
-        "name": "Ecoppia / Eco-Ops — current cleaning technology description"
+        "url": "https://www.pv-tech.org/robotic-solar-cleaning-specialist-ecoppia-lands-us82-5m-in-ipo",
+        "name": "PV Tech — Ecoppia lands US$82.5m in Tel Aviv IPO, 1 Dec 2020"
       },
       {
         "url": "https://www.ecoppia.com/about",
-        "name": "Ecoppia / Eco-Ops — company history and office listing"
+        "name": "Ecoppia — about (Eco-Ops acquisition 2024, Bat Hefer office)"
+      },
+      {
+        "url": "https://www.ecoppia.com/technology",
+        "name": "Ecoppia — technology"
+      },
+      {
+        "url": "https://research-hub.nlr.gov/en/publications/soiling-cleaning-and-abrasion-the-results-of-the-five-year-photov/",
+        "name": "US national laboratory — soiling, cleaning and abrasion: five-year photovoltaic glass study"
+      },
+      {
+        "url": "https://www.nofar-energy.com/world-wide/israel",
+        "name": "Nofar Energy — Israel page (read 19 Dec 2026)"
+      },
+      {
+        "url": "https://www.sdotnegev.org.il/uploads/n/1788081151.8703.pdf",
+        "name": "Sdot Negev Regional Council — tender for operating existing rooftop PV systems, Aug 2026 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-municipal-solar-what-cities-buy/",
+        "name": "SPFI — When a city buys solar, what is it actually buying? 19 Dec 2026 (sources for the Rahat and Givat Shmuel tenders)"
       }
     ],
     "glossary": [
       {
+        "id": "om",
+        "term": {
+          "en": "Operations and maintenance",
+          "he": "תפעול ותחזוקה"
+        },
+        "definition": {
+          "en": "The work of keeping a plant producing after it is built: cleaning, monitoring and repairs.",
+          "he": "העבודה של שמירה על מתקן מייצר אחרי שנבנה: ניקוי, ניטור ותיקונים."
+        }
+      },
+      {
         "id": "soiling",
         "term": {
           "en": "Soiling",
-          "he": "הצטברות לכלוך"
+          "he": "לכלוך"
         },
         "definition": {
-          "en": "Deposits on a panel surface that reduce the light reaching its cells.",
-          "he": "משקעים על פני פאנל המפחיתים את האור המגיע לתאים."
+          "en": "Dust, sand and dirt on the panel glass that block some of the light.",
+          "he": "אבק, חול ולכלוך על זכוכית הפאנל שחוסמים חלק מהאור."
         }
       },
       {
@@ -8807,8 +9158,8 @@
           "he": "שחיקה"
         },
         "definition": {
-          "en": "Surface wear caused by friction or particles; cleaning methods must consider it.",
-          "he": "בלאי של משטח עקב חיכוך או חלקיקים, שיש להביא בחשבון בבחירת שיטת ניקוי."
+          "en": "Wear on the glass or its coating caused by repeated cleaning.",
+          "he": "בלאי של הזכוכית או הציפוי שלה שנגרם מניקוי חוזר."
         }
       },
       {
@@ -8818,12 +9169,117 @@
           "he": "ניטור מרחוק"
         },
         "definition": {
-          "en": "Receiving operating data and alerts without standing beside the equipment.",
-          "he": "קבלת נתוני פעילות והתראות בלי לעמוד ליד הציוד."
+          "en": "Software that logs a plant's output and alerts the operator when it falls.",
+          "he": "תוכנה שרושמת את תפוקת המתקן ומתריעה למפעיל כשהיא יורדת."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 5,
+        "caption": {
+          "en": "Upkeep in public documents",
+          "he": "תחזוקה במסמכים ציבוריים"
+        },
+        "headers": {
+          "en": [
+            "Who",
+            "What it covers",
+            "Terms",
+            "Source date"
+          ],
+          "he": [
+            "מי",
+            "מה זה מכסה",
+            "תנאים",
+            "תאריך המקור"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Ecoppia at Ketura Sun",
+              "Nightly waterless robot cleaning",
+              "Nearly 100 E4 robots",
+              "2014"
+            ],
+            [
+              "Ecoppia at Ketura Solar, 40 MW",
+              "Robot cleaning after sandstorms",
+              "Owners EDF Renewable Energy and Arava Power",
+              "Jan 2017"
+            ],
+            [
+              "Rahat Economic Company, tender 14/2026",
+              "Maintenance and monitoring of a 200 kW PVT roof",
+              "24 months plus a defect year; 15-minute logging; yearly ratio at 95% of design",
+              "Dec 2026"
+            ],
+            [
+              "Sdot Negev Regional Council",
+              "Take over, connect and run existing rooftop systems",
+              "Five years for a share of revenue",
+              "Aug 2026"
+            ],
+            [
+              "Givat Shmuel, tender 90/2026",
+              "Design, build and maintain solar and storage",
+              "Terms in paid documents",
+              "Dec 2026"
+            ],
+            [
+              "Nofar Energy, Israel",
+              "Construction and O&M done in-house",
+              "Not published",
+              "Page undated, read Dec 2026"
+            ]
+          ],
+          "he": [
+            [
+              "אקופיה בקטורה סאן",
+              "ניקוי לילי ברובוטים בלי מים",
+              "כמעט 100 רובוטים מדגם E4",
+              "2014"
+            ],
+            [
+              "אקופיה בקטורה סולאר, 40 מגה-וואט",
+              "ניקוי ברובוטים אחרי סופות חול",
+              "הבעלים EDF אנרגיה מתחדשת וערבה פאוור",
+              "ינואר 2017"
+            ],
+            [
+              "החברה הכלכלית רהט, מכרז 14/2026",
+              "תחזוקה וניטור של גג PVT של 200 קילו-וואט",
+              "24 חודשים ועוד שנת בדק; רישום כל 15 דקות; יחס שנתי של 95% מהתכנון",
+              "דצמבר 2026"
+            ],
+            [
+              "מועצה אזורית שדות נגב",
+              "קבלת מערכות גגות קיימות, חיבורן והפעלתן",
+              "חמש שנים תמורת חלק מההכנסות",
+              "אוגוסט 2026"
+            ],
+            [
+              "גבעת שמואל, מכרז 90/2026",
+              "תכנון, הקמה ותחזוקה של סולארי ואגירה",
+              "התנאים במסמכים בתשלום",
+              "דצמבר 2026"
+            ],
+            [
+              "נופר אנרג'י, ישראל",
+              "הקמה ותפעול ותחזוקה בתוך החברה",
+              "לא פורסם",
+              "עמוד ללא תאריך, נקרא בדצמבר 2026"
+            ]
+          ]
+        },
+        "note": {
+          "en": "The register of connected facilities does not name maintenance contractors, so this is a sample, not a market list.",
+          "he": "מרשם המתקנים המחוברים אינו מציין קבלני תחזוקה, ולכן זו דוגמה ולא רשימת שוק."
+        }
+      }
+    ]
   },
   {
     "id": "kibbutz-assembly-solar-land-deals",
@@ -9016,64 +9472,85 @@
     "id": "maale-gilboa-grapes-first-season",
     "topic": "agripv",
     "title": {
-      "en": "Ma'ale Gilboa's grapes put solar shade to a field test",
-      "he": "ענבי מעלה גלבוע מעמידים את הצל הסולארי למבחן בשדה"
+      "en": "Ma'ale Gilboa: Israel's best-documented agrivoltaic farm and what its grapes show so far",
+      "he": "מעלה גלבוע: החווה האגרו-וולטאית המתועדת ביותר בישראל ומה הענבים שלה מראים עד כה"
     },
     "excerpt": {
-      "en": "An early harvest study shows why a farming partnership needs careful crop measurements.",
-      "he": "מחקר מבציר מוקדם ממחיש מדוע שותפות חקלאית זקוקה למדידות קפדניות של הגידול."
+      "en": "At Kibbutz Ma'ale Gilboa, a 10 MW solar plant above grapes, lychee and mango entered commercial operation in February 2026 under the agrivoltaic pilot track. The first measured grape season showed lower but not significantly different yields; the July 2026 harvest of 30 tons came with no comparison to open vines.",
+      "he": "בקיבוץ מעלה גלבוע נכנס בפברואר 2026 להפעלה מסחרית מתקן סולארי של 10 מגה-וואט מעל ענבים, ליצ'י ומנגו, במסלול הפיילוט האגרו-וולטאי. עונת הענבים הראשונה שנמדדה הראתה יבול נמוך יותר אך לא שונה באופן מובהק; בציר יולי 2026, 30 טון, הגיע בלי השוואה לגפנים פתוחות."
     },
     "body": {
       "en": [
-        "At Ma'ale Gilboa, growing grapes and generating electricity have become a shared practical investigation. KKL-JNF's science-committee record describes a vineyard pilot with the kibbutz and agricultural research by MIGAL, supported through the European PRIMA programme. The partnership places farming within the experiment itself: a solar installation has to be understood through the crop growing beneath it.",
-        "Doral's project description identifies a wider mix including grapes, lychees and mangoes. [[agrivoltaics|Agrivoltaics]] brings these farming choices into the design conversation. For a grower, selecting a layout means asking how the crop will be managed beneath it, and what evidence will help judge the result. A mixed planting programme also makes it important to keep findings attached to the crop actually studied.",
-        "A July 2025 report in Ecology & Environment describes the 2024 grape harvest from two plots, with five vines per treatment and uncovered [[control-rows|control rows]]. Covered vines had lower measured yields, but treatment differences were not statistically significant because variability was high. More heat damage appeared under panels placed across the rows; restricted heat movement was suggested as a possible explanation, not demonstrated as the cause.",
-        "[[statistical-significance|Statistical significance]] deserves a careful reading here. The American Statistical Association warns that a significance threshold does not measure the size or importance of an effect. An inconclusive test cannot certify equal performance. For this field story, the observed direction and the uncertainty belong together; readers should resist turning either an encouraging or disappointing observation into a universal verdict.",
-        "The value for other farming communities lies in seeing what was tested and what remains to learn. A future comparison could follow crop performance through additional seasons while recording the particular panel arrangement and farm practices. It should also distinguish harvest results from electricity income. Bringing those accounts together would help a grower assess the whole operation without losing sight of the agricultural work that makes the shared use meaningful."
+        "Kibbutz Ma'ale Gilboa, above the Beit She'an valley, is where Israeli agrivoltaics has gone furthest. A solar plant built with Doral above table grapes, lychee and mango entered commercial operation on 17 February 2026, according to the Electricity Authority's register, which lists it at 10 MW under the agrivoltaic pilot track. The site has been studied since 2024 and harvested in 2026. It is the best Israeli example of farming under panels, and still a small body of evidence.",
+        "The site in documents. The Planning Administration's agrivoltaic layer holds plan G/23188 for the kibbutz, covering 148.8 dunams, approved in the official gazette on 1 August 2021. Its capacity appears in three versions: 12 MW in the plan with no AC or DC stated, 9 MWp in a developer disclosure, and 10 MWp on Doral's project page. The Israeli AgriPV Forum's February 2026 status report lists four official pilots on about 150 dunams, with table grapes, lychee, mango and field crops. Before the panels, the land grew sweet corn, wheat and potatoes, Ynet reported.",
+        "Who studies it. KKL-JNF initiated the research and led the table-grape pilot, according to the forum's report, with Ma'ale Gilboa Energy and Doral as operators and researchers from Northern R&D doing the field work. KKL-JNF's science-committee record describes the vineyard pilot with MIGAL, supported through the European PRIMA programme. KKL-JNF's chief scientist, Dr. Doron Markel, says the aim is to improve how sunlight is shared between the panels and the plants.",
+        "The first measured season. A July 2025 report in the Israeli journal Ecology & Environment describes the 2024 grape harvest from two plots, with five vines per treatment and uncovered [[control-rows|control rows]]. Covered vines had lower measured yields, but the differences were not [[statistical-significance|statistically significant]] because variability was high. More heat damage appeared under panels set across the rows; restricted movement of hot air was suggested as a cause. Five vines per group is a small sample, and an inconclusive test cannot show that yields are equal.",
+        "The 2026 harvest. In July 2026 Doral and the kibbutz picked 30 tons of grapes from vines under the panels, which Doral called an Israeli record for agrivoltaic farming. Ynet reported the figure on 27 July. The report gives no planted area, no variety, no yield per dunam and no comparison with open vines, so 30 tons is a harvest total, not a result. Doral said it chose vines deliberately as one of the hardest crops to grow in that climate.",
+        "Why it matters beyond the kibbutz. Ma'ale Gilboa is one of the few sites where panels, crops and a research team are all in place. When the Innovation Authority opened its call for agrivoltaic pilots in December 2026, SPFI found it the strongest candidate host plot. Doral is also planning about 150 MW and 800 MWh of agrivoltaics at nearby Hadarei She'an. What is learned at Ma'ale Gilboa will shape how those larger fields are designed.",
+        "What SPFI does not know yet: the grape yield per dunam in 2025 and 2026 under panels and in open rows; whether the 2025 season was measured; results for lychee and mango; how much water the vines used; and which of the three capacity figures is right. SPFI's comparison with Australian vineyard trials is in \"Grapes under panels: a record in Gilboa, a trial in Australia\"."
       ],
       "he": [
-        "במעלה גלבוע, גידול ענבים וייצור חשמל הפכו לבדיקה מעשית משותפת. בפרוטוקול ועדת המדע והסביבה של קק״ל מתואר ניסוי בכרם עם הקיבוץ, שמחקרו החקלאי מבוצע בידי מכון מיג״ל, בתמיכת תוכנית PRIMA האירופית. השותפות מכניסה את החקלאות אל תוך הניסוי עצמו: כדי להבין את המתקן הסולארי צריך לבחון גם את הגידול שמתפתח מתחתיו.",
-        "תיאור המיזם של דוראל מציין מגוון רחב יותר, הכולל ענבים, ליצ'י ומנגו. [[agrivoltaics|אגרו־וולטאיקה]] מכניסה את הבחירות החקלאיות האלה אל שיחת התכנון. עבור המגדל, בחירת התצורה כוללת שאלות על הטיפול בגידול שמתחתיה ועל הראיות שבעזרתן ייבחן התוצר. תוכנית הכוללת כמה גידולים מחייבת גם להקפיד שכל ממצא יוצג ביחס לגידול שבאמת נבדק, ולא יועבר אוטומטית לאחרים.",
-        "מאמר מיולי 2025 בכתב העת אקולוגיה וסביבה מתאר את בציר 2024 משתי חלקות, עם חמש גפנים לכל טיפול ו[[control-rows|שורות ביקורת]] ללא כיסוי. בגפנים המכוסות נמדד יבול נמוך יותר, אך ההבדלים בין הטיפולים לא היו מובהקים סטטיסטית בשל שונות גבוהה. תחת פאנלים שהוצבו לרוחב השורות נצפו יותר נזקי חום; הגבלת תנועת החום הוצעה כהסבר אפשרי, ולא הוכחה כסיבה.",
-        "את המושג [[statistical-significance|מובהקות סטטיסטית]] חשוב לקרוא בזהירות. האגודה האמריקאית לסטטיסטיקה מזהירה שסף מובהקות אינו מודד את גודל ההשפעה או את חשיבותה. מבחן שאינו מכריע אינו מאשר שהביצועים שווים. בסיפור השדה הזה, כיוון התצפית ואי־הוודאות שייכים לאותה תמונה; אין להפוך תצפית מעודדת או מאכזבת לפסק דין גורף על הטכנולוגיה כולה.",
-        "הערך לקהילות חקלאיות אחרות טמון באפשרות לראות מה נבדק ומה עוד צריך ללמוד. השוואה עתידית תוכל לעקוב אחר ביצועי הגידול בעונות נוספות, תוך תיעוד תצורת הפאנלים והפעולות החקלאיות. חשוב גם להבחין בין תוצאות הבציר לבין ההכנסה מחשמל. חיבור החשבונות האלה יסייע למגדל להעריך את הפעילות כולה, בלי לאבד את העבודה החקלאית שמעניקה לשימוש המשותף את משמעותו."
+        "קיבוץ מעלה גלבוע, מעל עמק בית שאן, הוא המקום שבו האגרו-וולטאי הישראלי התקדם הכי רחוק. מתקן סולארי שנבנה עם דוראל מעל ענבי מאכל, ליצ'י ומנגו נכנס להפעלה מסחרית ב-17 בפברואר 2026, לפי מרשם רשות החשמל, שמציג אותו ב-10 מגה-וואט במסלול הפיילוט האגרו-וולטאי. האתר נחקר מאז 2024 ונבצר ב-2026. זו הדוגמה הישראלית הטובה ביותר לחקלאות מתחת לפאנלים, ועדיין גוף ראיות קטן.",
+        "האתר במסמכים. השכבה האגרו-וולטאית של מינהל התכנון כוללת את תוכנית ג/23188 של הקיבוץ, על 148.8 דונם, שאושרה ברשומות ב-1 באוגוסט 2021. ההספק מופיע בשלוש גרסאות: 12 מגה-וואט בתוכנית בלי ציון AC או DC, 9 מגה-וואט שיא בגילוי של היזם, ו-10 מגה-וואט שיא בעמוד הפרויקט של דוראל. דוח תמונת המצב של פורום האגרו-וולטאי הישראלי מפברואר 2026 מונה ארבעה פיילוטים רשמיים על כ-150 דונם, עם ענבי מאכל, ליצ'י, מנגו וגידולי שדה. לפני הפאנלים גידלו בשטח תירס מתוק, חיטה ותפוחי אדמה, לפי ynet.",
+        "מי חוקר אותו. קק\"ל יזמה את המחקר והובילה את פיילוט ענבי המאכל, לפי דוח הפורום, כשמעלה גלבוע אנרגיה ודוראל מפעילות וחוקרי מו\"פ צפון עושים את עבודת השדה. רישום הוועדה המדעית של קק\"ל מתאר את פיילוט הכרם עם מיגל, בתמיכת התוכנית האירופית PRIMA. המדען הראשי של קק\"ל, ד\"ר דורון מרקל, אומר שהמטרה היא לשפר את חלוקת אור השמש בין הפאנלים לצמחים.",
+        "העונה הראשונה שנמדדה. דוח מיולי 2025 בכתב העת אקולוגיה וסביבה מתאר את בציר הענבים של 2024 משתי חלקות, עם חמש גפנים לכל טיפול ו[[control-rows|שורות ביקורת]] לא מכוסות. לגפנים המכוסות היה יבול נמדד נמוך יותר, אבל ההבדלים לא היו [[statistical-significance|מובהקים סטטיסטית]] בגלל שונות גבוהה. יותר נזקי חום הופיעו מתחת לפאנלים שהוצבו לרוחב השורות; הוצע שתנועה מוגבלת של אוויר חם היא הסיבה. חמש גפנים לקבוצה הן מדגם קטן, ומבחן לא חד-משמעי אינו יכול להראות שהיבולים שווים.",
+        "בציר 2026. ביולי 2026 בצרו דוראל והקיבוץ 30 טון ענבים מגפנים מתחת לפאנלים, מה שדוראל כינתה שיא ישראלי בחקלאות אגרו-וולטאית. ynet דיווח על הנתון ב-27 ביולי. הדיווח אינו מציין שטח נטוע, זן, יבול לדונם או השוואה לגפנים פתוחות, ולכן 30 טון הם סך בציר, לא תוצאה. דוראל אמרה שבחרה בגפנים בכוונה, כאחד הגידולים הקשים ביותר לגידול באקלים הזה.",
+        "למה זה חשוב מעבר לקיבוץ. מעלה גלבוע הוא אחד האתרים המעטים שבהם פאנלים, גידולים וצוות מחקר נמצאים כולם במקום. כשרשות החדשנות פתחה בדצמבר 2026 את הקול הקורא לפיילוטים אגרו-וולטאיים, SPFI מצאה בו את המועמד החזק ביותר לחלקה מארחת. דוראל מתכננת גם כ-150 מגה-וואט ו-800 מגה-וואט-שעה של אגרו-וולטאי בהדרי שאן הסמוכה. מה שיילמד במעלה גלבוע יעצב את תכנון השדות הגדולים האלה.",
+        "מה SPFI עוד לא יודעת: יבול הענבים לדונם ב-2025 וב-2026 מתחת לפאנלים ובשורות הפתוחות; האם עונת 2025 נמדדה; תוצאות לליצ'י ולמנגו; כמה מים צרכו הגפנים; ואיזה משלושת נתוני ההספק נכון. ההשוואה של SPFI לניסויי כרמים באוסטרליה נמצאת בכתבה \"ענבים מתחת לפאנלים: שיא בגלבוע, ניסוי באוסטרליה\"."
       ]
     },
     "type": {
-      "en": "Explainer",
-      "he": "כתבת הסבר"
+      "en": "Site profile",
+      "he": "פרופיל אתר"
     },
-    "date": "2025-07-15",
+    "date": "2026-12-20",
     "sources": [
       {
-        "url": "https://magazine.isees.org.il/?p=60300",
-        "name": "Ecology & Environment — Bar-Yosef and colleagues, Ma'ale Gilboa first-year findings"
+        "url": "https://www.gov.il/he/pages/bipua2024",
+        "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration — AGRO agrivoltaic layer, plan G/23188 (read 13 Dec 2026)"
+      },
+      {
+        "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+        "name": "Israeli AgriPV Forum — status of agrivoltaics in Israel, Feb 2026 (PDF, Hebrew), pp. 18 and 37"
       },
       {
         "url": "https://www.kkl.org.il/files/About-us/bids/pro231125_3.pdf",
-        "name": "KKL-JNF — environment and science committee record"
+        "name": "KKL-JNF — science committee record on the Ma'ale Gilboa vineyard pilot (PDF, Hebrew)"
+      },
+      {
+        "url": "https://magazine.isees.org.il/?p=60300",
+        "name": "Ecology & Environment — 2024 grape harvest under panels at Ma'ale Gilboa, Jul 2025 (Hebrew)"
+      },
+      {
+        "url": "https://www.ynetnews.com/environment/article/h12h08nrfg",
+        "name": "Ynet — first grape harvest under solar panels at Ma'ale Gilboa, 27 Jul 2026"
       },
       {
         "url": "https://doral-energy.com/en/projects/maale-gilboa-agro/",
-        "name": "Doral — Ma'ale Gilboa project description"
+        "name": "Doral — Ma'ale Gilboa agrivoltaic project page"
+      },
+      {
+        "url": "https://www.bizportal.co.il/capitalmarket/news/article/20044523",
+        "name": "Bizportal — Doral expands Hadarei She'an, 12 Oct 2026 (Hebrew)"
       },
       {
         "url": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
-        "name": "American Statistical Association — significance and p-values statement"
+        "name": "American Statistical Association — statement on p-values"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-grapes-under-panels-gilboa-australia/",
+        "name": "SPFI — Grapes under panels: a record in Gilboa, a trial in Australia, 13 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+        "name": "SPFI — An AgriPV call to test the rules in the field, 18 Dec 2026"
       }
     ],
     "glossary": [
-      {
-        "id": "agrivoltaics",
-        "term": {
-          "en": "Agrivoltaics",
-          "he": "אגרו־וולטאיקה"
-        },
-        "definition": {
-          "en": "Farming and solar electricity generation sharing an area.",
-          "he": "שילוב חקלאות וייצור חשמל סולארי באותו שטח."
-        }
-      },
       {
         "id": "control-rows",
         "term": {
@@ -9081,8 +9558,8 @@
           "he": "שורות ביקורת"
         },
         "definition": {
-          "en": "Rows kept without the tested treatment to support comparison.",
-          "he": "שורות שאינן מקבלות את הטיפול הנבדק ומשמשות להשוואה."
+          "en": "Rows grown without panels in the same field, so that results under panels can be compared with them.",
+          "he": "שורות שגדלות בלי פאנלים באותה שדה, כדי שאפשר יהיה להשוות אליהן את התוצאות מתחת לפאנלים."
         }
       },
       {
@@ -9092,12 +9569,103 @@
           "he": "מובהקות סטטיסטית"
         },
         "definition": {
-          "en": "A test result judged against a statistical threshold; it does not describe effect size.",
-          "he": "תוצאת מבחן הנבחנת מול סף סטטיסטי; היא אינה מתארת את גודל ההשפעה."
+          "en": "A test of whether a difference is larger than chance would explain; it does not measure how big or important the difference is.",
+          "he": "מבחן שבודק אם הבדל גדול ממה שמקריות יכולה להסביר; הוא אינו מודד כמה ההבדל גדול או חשוב."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "Ma'ale Gilboa step by step",
+          "he": "מעלה גלבוע צעד אחר צעד"
+        },
+        "headers": {
+          "en": [
+            "Date",
+            "Step",
+            "Source"
+          ],
+          "he": [
+            "תאריך",
+            "שלב",
+            "מקור"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "1 Aug 2021",
+              "Plan G/23188 approved, 148.8 dunams",
+              "Planning Administration agrivoltaic layer"
+            ],
+            [
+              "2024 season",
+              "First measured grape harvest, two plots, five vines per treatment",
+              "Ecology & Environment, Jul 2025"
+            ],
+            [
+              "Feb 2026",
+              "Forum report lists four pilots on about 150 dunams",
+              "Israeli AgriPV Forum"
+            ],
+            [
+              "17 Feb 2026",
+              "10 MW enters commercial operation, agrivoltaic pilot track",
+              "Electricity Authority register"
+            ],
+            [
+              "Jul 2026",
+              "30 tons of grapes harvested under panels",
+              "Doral via Ynet, 27 Jul 2026"
+            ],
+            [
+              "Dec 2026",
+              "Innovation Authority opens agrivoltaic pilot call; site a likely host",
+              "SPFI, 18 Dec 2026"
+            ]
+          ],
+          "he": [
+            [
+              "1 באוגוסט 2021",
+              "תוכנית ג/23188 אושרה, 148.8 דונם",
+              "השכבה האגרו-וולטאית של מינהל התכנון"
+            ],
+            [
+              "עונת 2024",
+              "בציר הענבים הראשון שנמדד, שתי חלקות, חמש גפנים לטיפול",
+              "אקולוגיה וסביבה, יולי 2025"
+            ],
+            [
+              "פברואר 2026",
+              "דוח הפורום מונה ארבעה פיילוטים על כ-150 דונם",
+              "פורום האגרו-וולטאי הישראלי"
+            ],
+            [
+              "17 בפברואר 2026",
+              "10 מגה-וואט נכנסים להפעלה מסחרית, מסלול פיילוט אגרו-וולטאי",
+              "מרשם רשות החשמל"
+            ],
+            [
+              "יולי 2026",
+              "30 טון ענבים נבצרו מתחת לפאנלים",
+              "דוראל דרך ynet, 27 ביולי 2026"
+            ],
+            [
+              "דצמבר 2026",
+              "רשות החדשנות פותחת קול קורא לפיילוטים; האתר מועמד סביר לאירוח",
+              "SPFI, 18 בדצמבר 2026"
+            ]
+          ]
+        },
+        "note": {
+          "en": "No source SPFI found gives yield per dunam for vines under panels or in open rows.",
+          "he": "אף מקור ש-SPFI מצאה אינו מציין יבול לדונם לגפנים מתחת לפאנלים או בשורות פתוחות."
+        }
+      }
+    ]
   },
   {
     "id": "masdar-malaysia-floating-solar-murum",
@@ -9230,44 +9798,68 @@
     "id": "municipal-solar-framework-tenders",
     "topic": "industry",
     "title": {
-      "en": "One tender, many surfaces",
-      "he": "מכרז אחד, הרבה משטחים"
+      "en": "Councils buy solar in bulk: Israel's municipal energy tenders in 2026",
+      "he": "רשויות קונות סולארי בסיטונאות: מכרזי האנרגיה העירוניים של 2026"
     },
     "excerpt": {
-      "en": "Israeli councils have stopped buying solar one roof at a time. Framework tenders now bundle farms, reservoirs, cycle paths and batteries, and one shows what happens when nobody finishes the job.",
-      "he": "רשויות בישראל הפסיקו לרכוש סולאר גג אחר גג. מכרזי מסגרת מאגדים שדות, מאגרים, שבילי אופניים וסוללות — ואחד מהם מראה מה קורה כשאיש לא מסיים את העבודה."
+      "en": "In 2026 Israeli councils moved from buying one solar roof to hiring one contractor for many sites. SPFI lists eight municipal energy tenders, from a framework of up to NIS 1 billion for 16 authorities to a council paying a contractor to connect roofs that were built and never switched on.",
+      "he": "ב-2026 עברו רשויות בישראל מקניית גג סולארי אחד לשכירת קבלן אחד לאתרים רבים. SPFI מונה שמונה מכרזי אנרגיה עירוניים, ממכרז מסגרת של עד מיליארד ש\"ח ל-16 רשויות ועד מועצה שמשלמת לקבלן כדי לחבר גגות שנבנו ומעולם לא הופעלו."
     },
     "body": {
       "en": [
-        "A few years ago a council bought a solar system for the school roof. In 2026 councils are increasingly buying a contractor for everything at once. The legal tool is a [[framework-tender|framework tender]]: one competition picks a supplier, and each council later orders individual projects from it, with no obligation to order any.",
-        "The largest example SPFI found is the Coastal Plain municipal cluster. In July 2026 Golden Energy reported that its subsidiary Elgy Power had won the cluster’s framework as sole supplier for 16 local authorities, municipal companies, local planning committees and cooperatives. The scope reads like a catalogue of surfaces: AgriPV on farmland, floating PV on reservoirs, storage yards and solar roofs over cycle paths. The ceiling is up to NIS 1 billion over 36 months. The company estimates about 150 MW of potential. That is the winner’s estimate, not an order book.",
-        "The pattern repeats. Tamar Regional Council, by the Dead Sea, opened a framework for PV, storage and solar canopies in October 2026; the radar reports its deadline extended to 13 December. Kafr Qasim tendered “energy independence” projects with a corrected pack due 25 November. Savyon is buying a high-voltage battery facility, due 1 December. Emek HaYarden, Merom HaGalil and Sdot Dan have run similar combined energy tenders.",
-        "The most revealing document comes from Sdot Negev Regional Council. Its August 2026 tender seeks a contractor to take over rooftop PV systems that are already built. Some have never been connected to the grid, so they produce no electricity and no income. The contractor would inspect them, finish approvals, connect them and run them for five years, paid a share of revenue.",
-        "That is the risk inside every framework. Procurement is the easy part; permits, connection, operation and maintenance decide whether a roof produces anything. A council with one energy manager and twenty sites can sign a framework in a week and still have panels sitting idle years later.",
-        "SPFI’s questions for each framework are therefore practical. Which [[call-off-order|call-off orders]] have been signed? Which sites are connected? Who reports output, and to whom?"
+        "A few years ago a council bought a solar system for a school roof. In 2026 councils increasingly hire one contractor for everything at once. The usual tool is a [[framework-tender|framework tender]]: one competition picks a supplier, and each council later orders individual projects from it, with no obligation to order any. The pressure is real. The State Comptroller found in 2026 that local authorities had about 2,700 MW of solar against a potential of 11,400 MW by 2023, and that no renewable targets had been set for them at all.",
+        "The largest framework SPFI found is the Coastal Plain municipal cluster. In July 2026 Golden Energy reported that its subsidiary Allegri Power had won the cluster's tender as sole supplier for 16 local authorities, plus municipal companies, local planning committees and cooperatives. The scope covers agrivoltaics on farmland, floating panels on reservoirs, storage and solar roofs over cycle paths. The ceiling is up to NIS 1 billion before VAT over 36 months, with an option to extend. The company estimates about 150 MW of potential and a build cost of NIS 5 to 7 million per MW. The tender commits no one to order anything, so that is the winner's estimate, not an order book.",
+        "Smaller councils use other models. The Emek HaYarden development company ran a framework for solar, batteries, car chargers and energy monitoring across council property. Its survey estimates about 2,086 kWp of panels (834 kW of grid capacity) and 5,629 kWh of storage, and the supplier keeps ownership of the systems for the whole contract. Bids closed on 6 August 2026. Hof Ashkelon Regional Council's tender 11/2026 asked a developer to build solar canopies over three sports courts and pay the council rent, with a grant of NIS 300,000 per court. It gave 10 extra points to a bidder who would build even if the grid operator said no, and 5 to one who would build if allowed only zero export.",
+        "The most revealing document comes from Sdot Negev Regional Council. Its August 2026 tender seeks a contractor to take over rooftop systems that are already built. Some have never been connected to the grid, so they produce no electricity and no income. The contractor would inspect them, finish the approvals, connect them and run them for five years in return for a share of revenue.",
+        "A second wave opened in December. Givat Shmuel, Netanya, Rahat's economic company and Tel Aviv–Yafo published energy tenders with bids due between 29 December and 20 January. SPFI's feature \"When a city buys solar, what is it actually buying?\" compares what each one leaves unsaid. The table here lists all eight tenders with their dates and status.",
+        "The tenders follow three models. In the first, the council buys and owns the system, as Rahat and Netanya do. In the second, the supplier owns the panels and the council earns rent or cheaper power, as in Emek HaYarden and Hof Ashkelon. In the third, the council buys a price list and orders later, as in the Coastal Plain cluster and Givat Shmuel. Each model puts the risk of a slow or limited grid connection on someone different, and few of the public notices say who.",
+        "That is the risk inside every framework. Procurement is the easy part; permits, connection, operation and maintenance decide whether a roof produces anything. A council with one energy manager and twenty sites can sign a framework in a week and still have panels sitting idle years later, as Sdot Negev shows. SPFI's questions for each tender are practical: which [[call-off-order|call-off orders]] were signed, which sites are connected, and who reports output, and to whom.",
+        "Correction: an earlier version of this story, published in August 2026, named the Coastal Plain winner as Elgy Power. Golden Energy's subsidiary is Allegri Power, as Bizportal and Funder report. Earlier mentions of tenders by Tamar, Kafr Qasim and Savyon have been removed until SPFI can link to their documents."
       ],
       "he": [
-        "לפני כמה שנים רשות קנתה מערכת סולארית לגג בית הספר. ב-2026 רשויות קונות יותר ויותר קבלן לכל הפרויקטים יחד. הכלי המשפטי הוא [[framework-tender|מכרז מסגרת]]: תחרות אחת בוחרת ספק, וכל רשות מזמינה ממנו בהמשך פרויקטים נפרדים, ללא חובה להזמין דבר.",
-        "הדוגמה הגדולה ביותר שמצא SPFI היא אשכול רשויות מישור החוף. ביולי 2026 דיווחה גולדן אנרג'י שהחברה הבת אלג'י פאוור זכתה כזוכה יחידה במכרז המסגרת עבור 16 רשויות, תאגידים עירוניים, ועדות מקומיות ואגודות. ההיקף נקרא כמו קטלוג של משטחים: אגרו-וולטאי בקרקע חקלאית, סולאר צף על מאגרים, מתקני אגירה וקירוי שבילי אופניים. התקרה היא עד מיליארד ש\"ח ל-36 חודשים, והחברה מעריכה פוטנציאל של כ-150 מגה-וואט. זו הערכת הזוכה, לא צבר הזמנות.",
-        "הדפוס חוזר. המועצה האזורית תמר, ליד ים המלח, פתחה באוקטובר 2026 מכרז מסגרת למערכות פוטו-וולטאיות, אגירה וקירויים סולאריים, ולפי הרדאר המועד נדחה ל-13 בדצמבר. כפר קאסם פרסמה מכרז לפרויקטי “עצמאות אנרגטית” עם מסמכים מתוקנים ל-25 בנובמבר. סביון רוכשת מתקן אגירה במתח גבוה עד 1 בדצמבר. עמק הירדן, מרום הגליל ושדות דן פרסמו מכרזי אנרגיה משולבים דומים.",
-        "המסמך המאלף ביותר מגיע מהמועצה האזורית שדות נגב. מכרז מאוגוסט 2026 מחפש קבלן שיקבל אחריות על מערכות סולאריות על גגות שכבר נבנו. חלקן מעולם לא חוברו לרשת, ולכן אינן מייצרות חשמל ואינן מכניסות כסף. הקבלן יבדוק אותן, ישלים אישורים, יחבר ויפעיל למשך חמש שנים, תמורת חלק מההכנסות.",
-        "זה הסיכון בכל מכרז מסגרת. הרכש הוא החלק הקל; היתרים, חיבור, תפעול ותחזוקה קובעים אם גג מייצר משהו. רשות עם ממונה אנרגיה אחד ועשרים אתרים יכולה לחתום על מסגרת בשבוע, ועדיין לראות פאנלים עומדים בטלים שנים אחר כך.",
-        "לכן השאלות של SPFI לכל מסגרת מעשיות: אילו [[call-off-order|הזמנות עבודה]] נחתמו? אילו אתרים מחוברים? מי מדווח על התפוקה, ולמי?"
+        "לפני כמה שנים מועצה קנתה מערכת סולארית לגג של בית ספר. ב-2026 רשויות שוכרות יותר ויותר קבלן אחד לכל העבודה בבת אחת. הכלי המקובל הוא [[framework-tender|מכרז מסגרת]]: תחרות אחת בוחרת ספק, וכל רשות מזמינה ממנו בהמשך פרויקטים בודדים, בלי חובה להזמין משהו. הלחץ אמיתי. מבקר המדינה מצא ב-2026 שלרשויות המקומיות היו כ-2,700 מגה-וואט של סולארי מול פוטנציאל של 11,400 מגה-וואט עד 2023, ושלא נקבעו להן יעדי אנרגיה מתחדשת כלל.",
+        "מכרז המסגרת הגדול ביותר ש-SPFI מצאה הוא של אשכול רשויות מישור החוף. ביולי 2026 דיווחה גולדן אנרג'י שהחברה הבת אלגרי פאוור זכתה כזוכה יחידה במכרז האשכול עבור 16 רשויות מקומיות, וגם תאגידים עירוניים, ועדות מקומיות ואגודות. ההיקף כולל אגרו-וולטאי בקרקע חקלאית, פאנלים צפים על מאגרים, אגירה וקירוי סולארי של שבילי אופניים. התקרה היא עד מיליארד ש\"ח לפני מע\"מ ל-36 חודשים, עם אופציה להארכה. החברה מעריכה פוטנציאל של כ-150 מגה-וואט ועלות הקמה של 5 עד 7 מיליון ש\"ח למגה-וואט. המכרז אינו מחייב איש להזמין דבר, ולכן זו הערכת הזוכה, לא צבר הזמנות.",
+        "רשויות קטנות יותר משתמשות במודלים אחרים. החברה לפיתוח עמק הירדן ערכה מכרז מסגרת לסולארי, סוללות, עמדות טעינה וניטור אנרגיה בנכסי המועצה. הסקר שלה מעריך כ-2,086 קילו-וואט שיא של פאנלים (834 קילו-וואט הספק לרשת) ו-5,629 קילו-וואט-שעה של אגירה, והספק נשאר בעל המערכות לאורך כל ההתקשרות. ההגשה נסגרה ב-6 באוגוסט 2026. מכרז 11/2026 של המועצה האזורית חוף אשקלון ביקש מיזם להקים קירוי סולארי מעל שלושה מגרשי ספורט ולשלם למועצה דמי שכירות, עם מענק של 300,000 ש\"ח למגרש. הוא נתן 10 נקודות נוספות למציע שיבנה גם אם מנהל הרשת יסרב, ו-5 למי שיבנה אם יאושר לו רק אפס הזרמה.",
+        "המסמך החושפני ביותר מגיע מהמועצה האזורית שדות נגב. המכרז שלה מאוגוסט 2026 מחפש קבלן שייקח לידיו מערכות גגות שכבר נבנו. חלקן מעולם לא חוברו לרשת, ולכן אינן מייצרות חשמל ואינן מכניסות כסף. הקבלן יבדוק אותן, ישלים את האישורים, יחבר אותן ויפעיל אותן חמש שנים תמורת חלק מההכנסות.",
+        "גל שני נפתח בדצמבר. גבעת שמואל, נתניה, החברה הכלכלית רהט ועיריית תל אביב-יפו פרסמו מכרזי אנרגיה עם מועדי הגשה בין 29 בדצמבר ל-20 בינואר. הכתבה של SPFI \"כשעיר קונה סולארי, מה היא קונה בפועל?\" משווה את מה שכל אחד מהם משאיר בלי מענה. הטבלה כאן מציגה את כל שמונת המכרזים עם התאריכים והמעמד שלהם.",
+        "המכרזים פועלים לפי שלושה מודלים. בראשון הרשות קונה את המערכת ומחזיקה בה, כמו ברהט ובנתניה. בשני הספק מחזיק בפאנלים והרשות מקבלת שכירות או חשמל זול יותר, כמו בעמק הירדן ובחוף אשקלון. בשלישי הרשות קונה מחירון ומזמינה בהמשך, כמו באשכול מישור החוף ובגבעת שמואל. כל מודל מטיל את הסיכון של חיבור איטי או מוגבל לרשת על גורם אחר, ומעט מההודעות הפומביות אומרות על מי.",
+        "זה הסיכון שבכל מכרז מסגרת. הרכש הוא החלק הקל; היתרים, חיבור, הפעלה ותחזוקה קובעים אם גג מייצר משהו. רשות עם מנהל אנרגיה אחד ועשרים אתרים יכולה לחתום על מכרז מסגרת בשבוע ועדיין להחזיק פאנלים מושבתים שנים אחר כך, כפי ששדות נגב מראה. השאלות של SPFI לכל מכרז מעשיות: אילו [[call-off-order|הזמנות עבודה]] נחתמו, אילו אתרים חוברו, ומי מדווח על הייצור, ולמי.",
+        "תיקון: גרסה קודמת של הכתבה, שפורסמה באוגוסט 2026, ציינה את הזוכה במכרז מישור החוף כאלג'י פאוור. החברה הבת של גולדן אנרג'י היא אלגרי פאוור, כפי שמדווחים ביזפורטל ופאנדר. אזכורים קודמים של מכרזים בתמר, בכפר קאסם ובסביון הוסרו עד ש-SPFI תוכל לקשר למסמכים שלהם."
       ]
     },
     "type": {
       "en": "Policy explainer",
       "he": "הסבר מדיניות"
     },
-    "date": "2026-08-15",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://www.bizportal.co.il/energy/news/article/20036099",
-        "name": "Bizportal — Golden Energy wins solar framework for 16 local authorities (16 Jul 2026)"
+        "name": "Mendi Hanig, Bizportal — Golden Energy's Allegri Power wins the Coastal Plain cluster framework, 16 Jul 2026 (Hebrew)"
+      },
+      {
+        "url": "https://funder.co.il/article/205572",
+        "name": "Funder — Golden Energy turns development into a growth engine, 16 Jul 2026 (Hebrew)"
+      },
+      {
+        "url": "https://j-v.org.il/uploads/n/1785769571.5266.pdf",
+        "name": "Jordan Valley Development Company — integrated framework tender for energy independence and efficiency, update notice (PDF, Hebrew)"
+      },
+      {
+        "url": "https://hof-ashkelon.org.il/uploads/n/1779953066.9623.pdf",
+        "name": "Hof Ashkelon Regional Council — tender 11/2026, solar canopies over sports courts, clarifications (PDF, Hebrew)"
       },
       {
         "url": "https://www.sdotnegev.org.il/uploads/n/1788081151.8703.pdf",
-        "name": "Sdot Negev Regional Council — Tender 44/26 for existing rooftop PV (Aug 2026, PDF)"
+        "name": "Sdot Negev Regional Council — tender for operating existing rooftop PV systems, Aug 2026 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+        "name": "State Comptroller — Solar energy systems in the urban space, local government report 2026 (summary, Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-municipal-solar-what-cities-buy/",
+        "name": "SPFI — When a city buys solar, what is it actually buying? 19 Dec 2026 (sources for the Givat Shmuel, Netanya, Rahat and Tel Aviv tenders)"
       }
     ],
     "glossary": [
@@ -9278,8 +9870,8 @@
           "he": "מכרז מסגרת"
         },
         "definition": {
-          "en": "a procurement that selects a supplier for future orders without committing to any specific project.",
-          "he": "רכש שבוחר ספק להזמנות עתידיות בלי להתחייב לפרויקט מסוים."
+          "en": "One competition that picks a supplier and a price list; councils then order individual projects, with no duty to order any.",
+          "he": "תחרות אחת שבוחרת ספק ומחירון; הרשויות מזמינות אחר כך פרויקטים בודדים, בלי חובה להזמין."
         }
       },
       {
@@ -9289,12 +9881,141 @@
           "he": "הזמנת עבודה"
         },
         "definition": {
-          "en": "a specific project ordered under a framework.",
-          "he": "פרויקט מסוים שמוזמן במסגרת מכרז מסגרת."
+          "en": "A specific order placed under a framework, naming the site, the work and the price.",
+          "he": "הזמנה מסוימת במסגרת מכרז מסגרת, הכוללת את האתר, העבודה והמחיר."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": {
+          "en": "Municipal energy tenders SPFI has read, 2026",
+          "he": "מכרזי אנרגיה עירוניים ש-SPFI קראה, 2026"
+        },
+        "headers": {
+          "en": [
+            "Body and tender",
+            "What it buys",
+            "Scale",
+            "Dates and status"
+          ],
+          "he": [
+            "גוף ומכרז",
+            "מה הוא קונה",
+            "היקף",
+            "מועדים ומעמד"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Coastal Plain cluster, 16 authorities",
+              "Framework: solar, storage, agrivoltaics, floating panels, canopies",
+              "Up to NIS 1 bn over 36 months; winner estimates about 150 MW",
+              "Awarded July 2026 to Allegri Power (Golden Energy)"
+            ],
+            [
+              "Hof Ashkelon Regional Council, 11/2026",
+              "Solar canopies over sports courts; developer pays rent",
+              "Three courts; NIS 300,000 grant per court",
+              "Bids closed 14 June 2026"
+            ],
+            [
+              "Emek HaYarden development company",
+              "Framework: solar, storage, chargers, monitoring; supplier owns systems",
+              "About 2,086 kWp and 5,629 kWh, estimated",
+              "Bids closed 6 Aug 2026"
+            ],
+            [
+              "Sdot Negev Regional Council",
+              "Take over, connect and run existing rooftop systems for 5 years",
+              "Existing roofs, some never connected",
+              "Tender published Aug 2026"
+            ],
+            [
+              "Netanya, 77/26",
+              "Design and build solar and storage on municipal roofs",
+              "Sites not named in the notice",
+              "Bids due 30 Dec 2026"
+            ],
+            [
+              "Tel Aviv–Yafo, 134/2026",
+              "Energy monitoring and remote control of air conditioning",
+              "About 1,700 units at about 23 sites",
+              "Bids due 29 Dec 2026"
+            ],
+            [
+              "Rahat Economic Company, 14/2026",
+              "PVT roof making electricity and hot water",
+              "Up to 200 kW",
+              "Bids due 10 Jan 2027"
+            ],
+            [
+              "Givat Shmuel, 90/2026",
+              "Framework: solar and storage at several sites",
+              "Sites and capacity not named; price only",
+              "Bids due 20 Jan 2027"
+            ]
+          ],
+          "he": [
+            [
+              "אשכול רשויות מישור החוף, 16 רשויות",
+              "מסגרת: סולארי, אגירה, אגרו-וולטאי, פאנלים צפים, קירוי",
+              "עד מיליארד ש\"ח ל-36 חודשים; הזוכה מעריך כ-150 מגה-וואט",
+              "הוכרז ביולי 2026: אלגרי פאוור (גולדן אנרג'י)"
+            ],
+            [
+              "מועצה אזורית חוף אשקלון, 11/2026",
+              "קירוי סולארי מעל מגרשי ספורט; היזם משלם שכירות",
+              "שלושה מגרשים; מענק 300,000 ש\"ח למגרש",
+              "ההגשה נסגרה ב-14 ביוני 2026"
+            ],
+            [
+              "החברה לפיתוח עמק הירדן",
+              "מסגרת: סולארי, אגירה, עמדות טעינה, ניטור; הספק מחזיק במערכות",
+              "כ-2,086 קילו-וואט שיא ו-5,629 קילו-וואט-שעה, בהערכה",
+              "ההגשה נסגרה ב-6 באוגוסט 2026"
+            ],
+            [
+              "מועצה אזורית שדות נגב",
+              "קבלת מערכות גגות קיימות, חיבורן והפעלתן ל-5 שנים",
+              "גגות קיימים, חלקם מעולם לא חוברו",
+              "המכרז פורסם באוגוסט 2026"
+            ],
+            [
+              "נתניה, 77/26",
+              "תכנון והקמה של סולארי ואגירה על גגות עירוניים",
+              "האתרים לא צוינו בהודעה",
+              "הגשה עד 30 בדצמבר 2026"
+            ],
+            [
+              "תל אביב-יפו, 134/2026",
+              "ניטור אנרגיה ושליטה מרחוק במיזוג",
+              "כ-1,700 יחידות בכ-23 אתרים",
+              "הגשה עד 29 בדצמבר 2026"
+            ],
+            [
+              "החברה הכלכלית רהט, 14/2026",
+              "גג PVT שמייצר חשמל ומים חמים",
+              "עד 200 קילו-וואט",
+              "הגשה עד 10 בינואר 2027"
+            ],
+            [
+              "גבעת שמואל, 90/2026",
+              "מסגרת: סולארי ואגירה בכמה אתרים",
+              "אתרים והספק לא צוינו; מחיר בלבד",
+              "הגשה עד 20 בינואר 2027"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Dates as published by each body; deadlines can move. SPFI has not seen award notices for the tenders that have closed, except the Coastal Plain cluster.",
+          "he": "המועדים כפי שפורסמו על ידי כל גוף; מועדים יכולים לזוז. SPFI לא ראתה הודעות זכייה במכרזים שנסגרו, מלבד אשכול מישור החוף."
+        }
+      }
+    ]
   },
   {
     "id": "municipal-solar-what-cities-buy",
