@@ -3283,14 +3283,16 @@
         "Open the official calculator linked below. Choose the building type: detached, shared or other. Enter the address or cadastral block and parcel, then choose the matching search result. The separate government solar map credits the Ministry with defining the information and the Survey of Israel with processing it. A location-based estimate connects the question to a particular roof; it is still useful to check that the selected building is the one you mean.",
         "The calculator asks whether you already have an installer’s quote. Choosing yes reveals fields for installed system power and total system cost including VAT. Enter the corresponding figures from the proposal, keeping the units consistent. This lets you ask a more precise question than “Is solar profitable?”: what does this particular proposal assume about the equipment and its cost? The distinction between a model input and a confirmed project specification matters.",
         "Two units help make the numbers readable. A [[kilowatt|kilowatt]] measures power, while a [[kilowatt-hour|kilowatt-hour]] measures energy over time. In a simplified example, a device supplying one kilowatt steadily for three hours delivers three kilowatt-hours. This is an illustration of the units, not a forecast for your roof. A solar system’s rated power cannot be multiplied by every hour of the year as though its output stayed constant.",
-        "Finally, treat any estimate as an invitation to compare assumptions. Imagine two proposals with the same installation price: they can still differ in what maintenance, monitoring or later replacement is included. Keep those questions beside the calculator result and ask the installer to explain any difference between their proposal and the model. The useful outcome is a clearer discussion of the roof and the offer, rather than a number detached from the conditions that produced it."
+        "Finally, treat any estimate as an invitation to compare assumptions. Imagine two proposals with the same installation price: they can still differ in what maintenance, monitoring or later replacement is included. Keep those questions beside the calculator result and ask the installer to explain any difference between their proposal and the model. The useful outcome is a clearer discussion of the roof and the offer, rather than a number detached from the conditions that produced it.",
+        "Update, 20 December 2026: the calculator does not know which tariff a roof will get. Connection requests filed by 31 December 2026 keep today's rate of 48 agorot per kWh for the first 15 kW, paid for 26 years; the Electricity Authority's draft for 2027 pays less and only until the end of 2047. Ask the installer which rate the quote assumes. SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" has the details."
       ],
       "he": [
         "גג יכול להיראות גדול מהרחוב, ובכל זאת להשאיר את בעליו עם שאלה קטנה: מאיפה מתחילים? משרד האנרגיה והתשתיות מציע מחשבון רשמי למערכות סולאריות על גגות. ערכו הוא כנקודת מוצא לבדיקה. [[estimate|אומדן]] יכול לעזור לארגן שיחה, אך את המספר שעל המסך צריך לקרוא לצד הנתונים שהוזנו וההנחות שמאחוריו. כך אפשר להתקדם משאלה כללית לשיחה ממוקדת על הגג המסוים.",
         "פותחים את המחשבון הרשמי שבקישור למטה. בוחרים את סוג המבנה: צמוד קרקע, משותף או אחר. מקלידים כתובת או גוש וחלקה, ובוחרים את התוצאה המתאימה ברשימה. במפת השמש הממשלתית הנפרדת מצוין שמשרד האנרגיה הגדיר את המידע ושהמרכז למיפוי ישראל עיבד אותו. אומדן המבוסס על מיקום מחבר את השאלה לגג מסוים; עדיין כדאי לוודא שהמבנה שנבחר הוא המבנה שאליו התכוונתם.",
         "המחשבון שואל אם כבר התקבלה הצעת מחיר ממתקין. בחירה בכן פותחת שדות להספק המותקן ולעלות הכוללת של המערכת, כולל מע״מ. מזינים את הנתונים המתאימים מההצעה, תוך הקפדה על יחידות תואמות. כך אפשר לשאול שאלה מדויקת יותר מהאם סולארי משתלם: מה ההצעה המסוימת הזאת מניחה לגבי הציוד ועלותו? חשוב להבחין בין נתון שמזינים למודל לבין מפרט של פרויקט שכבר נבדק ואושר.",
         "שתי יחידות עוזרות להבין את המספרים. [[kilowatt|קילוואט]] מודד הספק, ואילו [[kilowatt-hour|קילוואט־שעה]] מודד אנרגיה לאורך זמן. בדוגמה פשוטה, מתקן שמספק קילוואט אחד ברציפות במשך שלוש שעות מספק שלושה קילוואט־שעה. זו המחשה של היחידות, ולא תחזית לגג שלכם. אי אפשר להכפיל את ההספק הנקוב של מערכת סולארית בכל שעות השנה כאילו התפוקה שלה נשארת קבועה.",
-        "לבסוף, מתייחסים לכל אומדן כהזמנה להשוות הנחות. דמיינו שתי הצעות עם אותו מחיר התקנה: הן עדיין עשויות להבדיל זו מזו בשאלה אילו שירותי תחזוקה, ניטור או החלפת רכיבים בהמשך כלולים במחיר. שומרים את השאלות לצד תוצאת המחשבון ומבקשים מהמתקין להסביר פערים בין ההצעה למודל. התוצאה המועילה היא שיחה ברורה יותר על הגג ועל ההצעה, ולא מספר שמנותק מהתנאים שהולידו אותו."
+        "לבסוף, מתייחסים לכל אומדן כהזמנה להשוות הנחות. דמיינו שתי הצעות עם אותו מחיר התקנה: הן עדיין עשויות להבדיל זו מזו בשאלה אילו שירותי תחזוקה, ניטור או החלפת רכיבים בהמשך כלולים במחיר. שומרים את השאלות לצד תוצאת המחשבון ומבקשים מהמתקין להסביר פערים בין ההצעה למודל. התוצאה המועילה היא שיחה ברורה יותר על הגג ועל ההצעה, ולא מספר שמנותק מהתנאים שהולידו אותו.",
+        "עדכון, 20 בדצמבר 2026: המחשבון לא יודע איזה תעריף הגג יקבל. בקשות חיבור שיוגשו עד 31 בדצמבר 2026 שומרות על התעריף הנוכחי, 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, ל-26 שנה; הטיוטה של רשות החשמל ל-2027 משלמת פחות ורק עד סוף 2047. כדאי לשאול את המתקין לאיזה תעריף ההצעה מניחה. הפרטים במדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\"."
       ]
     },
     "type": {
@@ -3309,6 +3311,18 @@
       {
         "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
         "name": "EIA — understanding kW and kWh"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
@@ -4848,14 +4862,16 @@
         "The launch identified several tools: proposed tariff arrangements, tax-related changes, simpler connection procedures and public information. These were presented as parts of the programme, with different stages of decision-making. A [[tariff|tariff]] concerns payment for electricity; a connection procedure concerns permission and technical steps. Putting both under the word support can obscure the practical difference. One affects the financial calculation, while the other affects whether a project can proceed.",
         "The programme continued beyond its launch announcement. On 16 February 2026, the ministry published a report page again identifying the 100,000 additional-roof objective for 2030. In July 2026, a separate campaign directed residents towards information and calculation tools. This sequence shows a programme being communicated and developed over time. It does not, on its own, provide a verified count of completed installations or establish which announced tools apply to a particular building.",
         "A roof count also leaves an important question unanswered: how much electricity can those roofs produce? [[installed-capacity|Installed capacity]] and [[electricity-output|electricity output]] answer different questions. Imagine two groups containing the same number of roofs, but with different system sizes. The counts match, yet the generating equipment need not match. Actual output adds another measurement. This is an illustrative comparison, not a forecast of the programme’s results.",
-        "For a household or building committee, the programme is best read as a framework around a specific decision. What does the proposed system include, who will own it, what remains to be approved, and which costs and responsibilities continue after installation? For national progress, the matching questions are how many additional systems connect, what capacity they add and what they generate. Those records would turn the headline number into a picture of working residential solar."
+        "For a household or building committee, the programme is best read as a framework around a specific decision. What does the proposed system include, who will own it, what remains to be approved, and which costs and responsibilities continue after installation? For national progress, the matching questions are how many additional systems connect, what capacity they add and what they generate. Those records would turn the headline number into a picture of working residential solar.",
+        "Update, 20 December 2026: more than 40,000 homes now generate solar power, and almost 5,000 household systems connected in the first half of 2026, 37% more than a year earlier, according to Energy Ministry figures reported by Bizportal. Since 11 December 2025, every new house needs at least 5 kW of solar to get a building permit. Roofs that file a connection request by 31 December 2026 keep the current tariff. SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" sets out the rates and the draft for 2027."
       ],
       "he": [
         "תוכנית חשמל לאומית יכולה להתחיל בהחלטה מקומית מאוד: האם גג של בית מגורים ישמש גם לייצור חשמל. ב־18 בפברואר 2025 השיק משרד האנרגיה בישראל את תוכנית 100 אלף הגגות הסולאריים, לבתים פרטיים ולבניינים משותפים. המטרה הייתה להוסיף 100 אלף גגות סולאריים למגורים עד 2030. זהו יעד להתקנות נוספות, ולא הודעה שכל המערכות האלה כבר קיימות או מחוברות לרשת.",
         "בהשקה הוצגו כמה כלים: מסלולי תעריף מוצעים, שינויים הקשורים למיסוי, פישוט הליכי חיבור והנגשת מידע. הם הוצגו כחלקי תוכנית שנמצאים בשלבים שונים של קבלת החלטות. [[tariff|תעריף]] עוסק בתשלום עבור חשמל; הליך חיבור עוסק באישורים ובצעדים טכניים. כשמכנים את שניהם תמיכה, קל להחמיץ את ההבדל המעשי. האחד משנה את החישוב הכספי, והאחר משפיע על האפשרות לקדם את הפרויקט.",
         "התוכנית נמשכה גם לאחר הודעת ההשקה. ב־16 בפברואר 2026 פרסם המשרד עמוד דוח שהציג שוב את היעד של 100 אלף גגות נוספים עד 2030. ביולי 2026 הפנה קמפיין נפרד תושבים לכלי מידע וחישוב. הרצף הזה מתאר תוכנית שמתפתחת ומוסברת לציבור לאורך זמן. הוא אינו מספק כשלעצמו ספירה מאומתת של מתקנים שהושלמו, ואינו קובע אילו מהכלים שהוכרזו חלים על בניין מסוים.",
         "ספירת גגות משאירה גם שאלה חשובה ללא תשובה: כמה חשמל הם יכולים לייצר? [[installed-capacity|הספק מותקן]] ו[[electricity-output|תפוקת חשמל]] עונים על שאלות שונות. אפשר לדמיין שתי קבוצות עם אותו מספר גגות, אך עם מערכות בגדלים שונים. הספירה זהה, אולם היקף ציוד הייצור אינו בהכרח זהה. התפוקה בפועל מוסיפה מדידה נוספת. זו השוואה להמחשה, ולא תחזית לתוצאות התוכנית.",
-        "עבור משק בית או ועד בניין, כדאי לקרוא את התוכנית כמסגרת להחלטה מסוימת: מה כוללת המערכת המוצעת, מי יהיה בעליה, מה עדיין דורש אישור ואילו עלויות ואחריות יימשכו אחרי ההתקנה? ברמה הלאומית, השאלות המקבילות הן כמה מערכות נוספות מתחברות, איזה הספק הן מוסיפות וכמה הן מייצרות. נתונים כאלה יהפכו את המספר שבכותרת לתמונה של ייצור סולארי פועל בבתי מגורים."
+        "עבור משק בית או ועד בניין, כדאי לקרוא את התוכנית כמסגרת להחלטה מסוימת: מה כוללת המערכת המוצעת, מי יהיה בעליה, מה עדיין דורש אישור ואילו עלויות ואחריות יימשכו אחרי ההתקנה? ברמה הלאומית, השאלות המקבילות הן כמה מערכות נוספות מתחברות, איזה הספק הן מוסיפות וכמה הן מייצרות. נתונים כאלה יהפכו את המספר שבכותרת לתמונה של ייצור סולארי פועל בבתי מגורים.",
+        "עדכון, 20 בדצמבר 2026: יותר מ-40,000 בתים מייצרים כיום חשמל סולארי, וכמעט 5,000 מערכות ביתיות חוברו במחצית הראשונה של 2026, 37% יותר מבשנה הקודמת, לפי נתוני משרד האנרגיה שפרסם ביזפורטל. מאז 11 בדצמבר 2025 כל בית חדש צריך לפחות 5 קילו-וואט סולארי כדי לקבל היתר בנייה. גגות שמגישים בקשת חיבור עד 31 בדצמבר 2026 שומרים על התעריף הנוכחי. המדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\" מפרט את התעריפים ואת הטיוטה ל-2027."
       ]
     },
     "type": {
@@ -4874,6 +4890,22 @@
       {
         "url": "https://www.gov.il/he/pages/news-260726",
         "name": "Ministry of Energy and Infrastructure — July information campaign"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20042366",
+        "name": "Bizportal — 37% jump in household solar connections (Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001528846",
+        "name": "Globes — Rooftop solar panels become mandatory on new houses, 10 Dec 2025"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
@@ -5184,36 +5216,44 @@
     "id": "israel-agripv-evidence-gap",
     "topic": "research",
     "title": {
-      "en": "Israel’s AgriPV evidence gap",
-      "he": "פער הראיות באגרו-וולטאי"
+      "en": "Israel's AgriPV evidence: what the field trials show, and what is missing",
+      "he": "הראיות לאגרו-וולטאיקה בישראל: מה מראים הניסויים בשטח, ומה חסר"
     },
     "excerpt": {
-      "en": "Israel is writing AgriPV rules for thousands of dunams. The public, measured evidence for how Israeli crops behave under panels still fits on a few pages.",
-      "he": "ישראל כותבת כללי אגרו-וולטאי לאלפי דונמים. הראיות הציבוריות והמדודות על גידולים ישראליים מתחת לפאנלים עדיין נכנסות בכמה עמודים."
+      "en": "Israel's rules assume a crop under solar panels keeps at least 75% of its yield. SPFI lined up every Israeli field result it has reported on. They agree on one thing, that yield follows light, and leave most of the questions a farmer or a regulator would ask still open.",
+      "he": "הכללים בישראל מניחים שגידול מתחת לפאנלים סולאריים שומר על 75% לפחות מהיבול. SPFI ריכזה את כל תוצאות השטח הישראליות שדיווחה עליהן. הן מסכימות על דבר אחד, שהיבול הולך אחרי האור, ומשאירות פתוחות את רוב השאלות שחקלאי או רגולטור היו שואלים."
     },
     "body": {
       "en": [
-        "The new AgriPV procedure will judge farms against yield norms (see “AgriPV gets a referee”). That raises a simple question: what do we actually know about Israeli crops under Israeli panels?",
-        "The clearest result is about tomatoes. In 2022 and 2023, researchers at Bar-Ilan University grew [[processing-tomato|processing tomatoes]] in seven rows between two PV arrays and measured what happened at different distances from the panels. The study was published in Scientific Reports in December 2025. According to Tomato News’s summary, rows in heavy shade directly under the panels yielded 40–55% less than open field. Moderately shaded rows lost about 10–20%, and rows in near-full sun lost little or nothing. Sugar content stayed mostly stable, but [[dry-matter|dry matter]] fell in heavy shade, which matters to paste processors. Shaded plants also had weaker roots and more powdery mildew. With electricity income counted, revenue per area was nine to ten times that of tomatoes alone.",
-        "That combination is the honest picture: AgriPV can make a field far more profitable while making part of it agriculturally worse. Under the draft rules, the bottom rows could decide a project’s tariff.",
-        "The largest programme has not published results. Israel’s national pilot was announced as about 120 AgriPV pilot plots with roughly $5 million of government support. A 2026 status report by the Israeli Agrivoltaic Forum and the Heschel Center counts 140 planned research plots, 12 of them reported active (see “140 research plots planned, 12 reported active”). The radar cites an Israel–Germany workshop summary describing nine technologies across those plots. SPFI found no public site list, protocol or interim dataset.",
-        "Greenhouses offer a different route. The EU-funded REGACE project hangs PV inside existing greenhouses. An August 2025 summary by Tel Aviv University’s Liron Amdur reports about 48 kg of steel per kW in the research greenhouses versus about 103 kg/kW in Israeli open-field AgriPV, and investment of about €921/kW in the greenhouses. For open-field AgriPV it gives about €1,200/kW, an average from a worldwide literature review, not an Israeli figure. A model farm at Zemer has two 500 m² greenhouses of tomatoes and cucumbers under monitored PV since July 2025. No yield figures have been published yet.",
-        "The gap matters because regulation is moving faster than evidence. Crop-specific results should come before crop-specific rules. SPFI would like to see the national pilot publish its plots, crops, geometry and raw results, including the combinations that failed."
+        "Israel's agrivoltaic rules lean on one number. TAMA 1/24 expects the crop under the panels to keep at least 75% of its yield, and the Agriculture Ministry's draft procedure from September 2026 would cut a project's tariff when it falls short. So what do Israeli crops actually do under Israeli panels? SPFI has now reported on seven Israeli field results and on the national pilot programme. The table sets them side by side: what was grown, where, against what comparison, what came out and how strong the evidence is.",
+        "The one steady finding is that yield follows light. In Bar-Ilan University's [[processing-tomato|processing tomato]] trials of 2022 and 2023, rows in heavy shade under the panels yielded 40–55% less than open field, moderately shaded rows 10–20% less, and rows in near-full sun little or nothing less. Wheat in the 2025–26 season at Bar-Ilan's farm in Ramat Gan ran from an estimated 2.96 tonnes per hectare in the most shaded row to 6.04 in the brightest, and yield tracked measured light with a correlation of 0.862. In a Negev solar farm, lemon geranium gave biomass equal to 51 tonnes per hectare in the sunny strip, 38 in partial shade and 23 in deep shade. Inside a single field, the spread between rows was larger than any average.",
+        "Shade can also help, mostly in heat. A Volcani Center and Ben-Gurion University tunnel covered by organic solar film beat bare plastic in the summer of 2018, with fruit of 101 grams against 81. In 2019, against a tunnel with a conventional 25% shade screen, it only matched it: 119 grams against 123. The geranium under panels needed 30% less water while establishing and 11.3% less once mature, and the panels above the planted plots produced about 1% more electricity and ran up to 3.5°C cooler than above bare ground. The lesson for growers who already shade their crops is that panels compete with a shade net, not with full sun.",
+        "Timing matters as much as tonnage. In the Kmehin greenhouse trial in Ramat Negev, marketable tomato yield to the end of May was 16.2 tonnes per dunam without panels, 13.4 under 15% cover and 11.8 under 30% cover, about 17% and 27% less. The plot without panels was already picking in January, when neither panel treatment had fruit; by April and May the panel plots picked as much or slightly more. Part of the crop moved later, into months when prices may differ. None of the Israeli reports prices the harvest.",
+        "The evidence is thin by any scientific standard. The Ma'ale Gilboa vineyard study compared five vines per treatment in its 2024 harvest and found lower yields under the panels that were not statistically significant, with more heat damage where panels crossed the rows. Kmehin had four beds per treatment and one reported season. The film tunnel had one tunnel per treatment, and its comparison changed between summers. The wheat grew in containers with no open-field control beside it, against a 5.5-tonne commercial norm from outside the trial, and Doral funded the study. Only the tomato and tunnel results appeared in peer-reviewed journals with more than one season.",
+        "Greenhouses are a separate route. The EU-funded REGACE project hangs panels inside existing greenhouses, and its model farm at Zemer has run two 500 m² greenhouses of tomatoes and cucumbers under monitored panels since July 2025. A Tel Aviv University summary puts the steel at about 48 kg per kW there, against about 103 kg in Israeli open-field AgriPV. No yields have been published yet.",
+        "The largest programme has published nothing. The national demonstration programme approved in August 2023 listed 140 planned research plots. The 2026 status report of the Israeli Agrivoltaic Forum and the Heschel Center counts 12 active plots and gives no results. Meanwhile the Planning Administration's register listed 122 agrivoltaic plans on 13 December 2026, each assuming that its crop can hold its yield.",
+        "The money makes the gap matter. In the Bar-Ilan tomato trial, revenue per area with electricity counted was nine to ten times that of tomatoes alone. Under the draft procedure, the shaded rows of a field could decide its tariff. The Innovation Authority's AgriPV pilot call, open until 17 February 2027, lists the 75% threshold itself among the rules a pilot may test. The trials so far point to norms that differ by crop, season and position under the panels, not one national percentage.",
+        "What would close the gap is ordinary research practice. The national programme could publish its plot list, crops, panel height and cover, and raw yields, including the combinations that failed. Each trial needs an open-field control in the same season, more than one replicate, a full year of electricity data and the price of the crop. Results in one common format would let regulators set crop norms from Israeli data instead of from assumptions.",
+        "What SPFI does not know yet: which 12 plots are active and when they were counted; whether any field crop has been measured under panels for more than two seasons in Israel; what the Ma'ale Gilboa vineyard yielded per dunam in 2026 against open vines; and whether the final procedure keeps a single 75% figure."
       ],
       "he": [
-        "הנוהל האגרו-וולטאי החדש ישפוט משקים מול נורמות יבול (ראו „לאגרו-וולטאי יש שופט”). מכאן שאלה פשוטה: מה באמת ידוע על גידולים ישראליים מתחת לפאנלים ישראליים?",
-        "התוצאה הברורה ביותר עוסקת בעגבניות. ב-2022 ו-2023 גידלו חוקרים באוניברסיטת בר-אילן [[processing-tomato|עגבניות תעשייה]] בשבע שורות בין שני מערכי פאנלים, ומדדו מה קורה במרחקים שונים מהם. המחקר פורסם ב-Scientific Reports בדצמבר 2025. לפי סיכום של Tomato News, שורות בצל כבד מתחת לפאנלים הניבו 40%–55% פחות משדה פתוח. שורות בצל בינוני איבדו כ-10%–20%, ושורות בשמש כמעט מלאה כמעט לא איבדו. תכולת הסוכר נשארה יציבה, אבל [[dry-matter|החומר היבש]] ירד בצל כבד — נתון חשוב למפעלי רסק. לצמחים המוצלים היו גם שורשים חלשים יותר ויותר קמחון. כשמוסיפים את הכנסות החשמל, ההכנסה ליחידת שטח הייתה פי תשעה עד עשרה מעגבניות בלבד.",
-        "זו התמונה הכנה: אגרו-וולטאי יכול להפוך שדה לרווחי בהרבה, ובאותו זמן לפגוע בחקלאות בחלק ממנו. לפי טיוטת הכללים, השורות החלשות עלולות לקבוע את התעריף של המתקן כולו.",
-        "התוכנית הגדולה ביותר לא פרסמה תוצאות. הפיילוט הלאומי הוכרז כ-120 חלקות פיילוט אגרו-וולטאיות עם כ-5 מיליון דולר תמיכה ממשלתית. דוח מצב לשנת 2026 של הפורום הישראלי לאגרו-וולטאי ומרכז השל מונה 140 חלקות מחקר מתוכננות, מהן 12 שדווחו כפעילות (ראו “140 חלקות מחקר תוכננו, 12 דווחו כפעילות”). הרדאר מצטט סיכום סדנה ישראלית-גרמנית שמתאר תשע טכנולוגיות בחלקות אלה. SPFI לא מצאה רשימת אתרים, פרוטוקול או נתוני ביניים פומביים.",
-        "חממות מציעות דרך אחרת. פרויקט REGACE במימון האיחוד האירופי תולה פאנלים בתוך חממות קיימות. סיכום מאוגוסט 2025 של לירון אמדור מאוניברסיטת תל אביב מדווח על כ-48 ק\"ג פלדה לקילוואט בחממות המחקר, לעומת כ-103 ק\"ג באגרו-וולטאי בשדה פתוח בישראל, ועל השקעה של כ-921 אירו לקילוואט בחממות. לאגרו-וולטאי בשדה פתוח הסיכום מביא כ-1,200 אירו לקילוואט, ממוצע מסקירת ספרות עולמית ולא נתון ישראלי. במשק הדגמה בזמר פועלות מיולי 2025 שתי חממות של 500 מ\"ר עם עגבניות ומלפפונים מתחת לפאנלים מנוטרים. נתוני יבול עדיין לא פורסמו.",
-        "הפער חשוב כי הרגולציה מתקדמת מהר יותר מהראיות. תוצאות לפי גידול צריכות לבוא לפני כללים לפי גידול. SPFI רוצה לראות את הפיילוט הלאומי מפרסם חלקות, גידולים, גיאומטריה ותוצאות גולמיות — כולל השילובים שנכשלו."
+        "הכללים לאגרו-וולטאיקה בישראל נשענים על מספר אחד. תמ\"א 1/24 מצפה שהגידול מתחת לפאנלים ישמור על 75% לפחות מהיבול, וטיוטת הנוהל שפרסם משרד החקלאות בספטמבר 2026 תקצץ בתעריף של פרויקט שלא עומד בכך. אז מה בפועל קורה לגידולים ישראליים מתחת לפאנלים ישראליים? SPFI דיווחה עד היום על שבע תוצאות שטח ישראליות ועל תוכנית הפיילוט הלאומית. הטבלה מציבה אותן זו לצד זו: מה גודל, איפה, מול איזו השוואה, מה יצא ועד כמה הראיה חזקה.",
+        "הממצא היציב היחיד הוא שהיבול הולך אחרי האור. בניסויי [[processing-tomato|עגבניות התעשייה]] של אוניברסיטת בר-אילן ב-2022 וב-2023, שורות בצל כבד מתחת לפאנלים הניבו 40%–55% פחות משדה פתוח, שורות בצל בינוני 10%–20% פחות, ושורות בשמש כמעט מלאה כמעט לא פחות. חיטה בעונת 2025–26 בחווה של בר-אילן ברמת גן נעה מיבול מוערך של 2.96 טון להקטר בשורה המוצלת ביותר עד 6.04 בשורה המוארת ביותר, והיבול עקב אחרי האור הנמדד במתאם של 0.862. בחווה סולארית בנגב נתן גרניום לימוני ביומסה בשיעור של 51 טון להקטר ברצועה השמשית, 38 בצל חלקי ו-23 בצל עמוק. בתוך שדה אחד, הפער בין השורות היה גדול מכל ממוצע.",
+        "צל יכול גם לעזור, בעיקר בחום. מנהרה של מרכז וולקני ואוניברסיטת בן-גוריון שכוסתה בסרט סולארי אורגני גברה על פלסטיק חשוף בקיץ 2018, עם פרי של 101 גרם מול 81. ב-2019, מול מנהרה עם רשת הצללה רגילה של 25%, היא רק השתוותה אליה: 119 גרם מול 123. הגרניום מתחת לפאנלים דרש 30% פחות מים בזמן הביסוס ו-11.3% פחות בבגרות, והפאנלים מעל החלקות המעובדות ייצרו כ-1% יותר חשמל ופעלו בטמפרטורה נמוכה בעד 3.5 מעלות לעומת פאנלים מעל קרקע חשופה. המסקנה לחקלאים שכבר מצלים את הגידול: הפאנלים מתחרים ברשת הצללה, לא בשמש מלאה.",
+        "התזמון חשוב כמו הטונאז'. בניסוי החממה בכמהין שברמת נגב, יבול העגבניות השיווקי עד סוף מאי היה 16.2 טון לדונם בלי פאנלים, 13.4 בכיסוי של 15% ו-11.8 בכיסוי של 30%, כ-17% ו-27% פחות. החלקה בלי הפאנלים כבר קטפה בינואר, כשבשתי חלקות הפאנלים לא היה פרי; באפריל ובמאי קטפו חלקות הפאנלים כמותה או מעט יותר. חלק מהיבול זז מאוחר יותר, לחודשים שבהם המחיר עשוי להיות שונה. אף אחד מהדיווחים הישראליים לא מתמחר את היבול.",
+        "הראיות דלות בכל קנה מידה מדעי. מחקר הכרם במעלה גלבוע השווה חמש גפנים לכל טיפול בבציר 2024 ומצא יבול נמוך יותר מתחת לפאנלים, שאינו מובהק סטטיסטית, ויותר נזקי חום היכן שהפאנלים חצו את השורות. בכמהין היו ארבע ערוגות לכל טיפול ועונה מדווחת אחת. במנהרת הסרט הייתה מנהרה אחת לכל טיפול, וההשוואה התחלפה בין הקיצים. החיטה גדלה במכלים בלי חלקת ביקורת בשדה פתוח לצידה, מול נורמה מסחרית של 5.5 טון מחוץ לניסוי, ודוראל מימנה את המחקר. רק תוצאות העגבניות והמנהרה פורסמו בכתבי עת שפיטים עם יותר מעונה אחת.",
+        "חממות הן מסלול נפרד. פרויקט REGACE במימון האיחוד האירופי תולה פאנלים בתוך חממות קיימות, ובחוות המודל שלו בזמר פועלות מאז יולי 2025 שתי חממות של 500 מ\"ר עם עגבניות ומלפפונים מתחת לפאנלים מנוטרים. סיכום של אוניברסיטת תל אביב מעריך את הפלדה שם בכ-48 ק\"ג לקילו-וואט, לעומת כ-103 ק\"ג באגרו-וולטאיקה בשדה פתוח בישראל. נתוני יבול עדיין לא פורסמו.",
+        "התוכנית הגדולה ביותר לא פרסמה דבר. תוכנית ההדגמה הלאומית שאושרה באוגוסט 2023 מנתה 140 חלקות מחקר מתוכננות. דוח המצב לשנת 2026 של פורום האגרו-וולטאי הישראלי ומרכז השל סופר 12 חלקות פעילות ואינו מציג תוצאות. בינתיים מרשם מינהל התכנון מנה ב-13 בדצמבר 2026 ‏122 תוכניות אגרו-וולטאיות, וכל אחת מהן מניחה שהגידול שלה ישמור על היבול.",
+        "הכסף הוא מה שהופך את הפער לחשוב. בניסוי העגבניות של בר-אילן, ההכנסה ליחידת שטח כשהחשמל נספר הייתה פי תשעה עד עשרה מהכנסה מעגבניות בלבד. לפי טיוטת הנוהל, השורות המוצלות של שדה עלולות לקבוע את התעריף שלו. קול הקורא של רשות החדשנות לפיילוטים אגרו-וולטאיים, הפתוח עד 17 בפברואר 2027, מונה את סף ה-75% עצמו בין הכללים שפיילוט רשאי לבחון. הניסויים עד כה מצביעים על נורמות שמשתנות לפי גידול, עונה ומיקום מתחת לפאנלים, ולא על אחוז ארצי אחד.",
+        "מה שיסגור את הפער הוא פרקטיקה מחקרית רגילה. התוכנית הלאומית יכולה לפרסם את רשימת החלקות, הגידולים, גובה הפאנלים ושיעור הכיסוי, ואת נתוני היבול הגולמיים, כולל השילובים שנכשלו. כל ניסוי צריך חלקת ביקורת בשדה פתוח באותה עונה, יותר מחזרה אחת, שנה מלאה של נתוני חשמל ואת מחיר היבול. תוצאות בפורמט אחיד יאפשרו לרגולטורים לקבוע נורמות לגידולים לפי נתונים ישראליים ולא לפי הנחות.",
+        "מה SPFI עוד לא יודעת: אילו 12 חלקות פעילות ומתי נספרו; האם גידול שדה כלשהו נמדד בישראל מתחת לפאנלים יותר משתי עונות; מה הניב הכרם במעלה גלבוע לדונם ב-2026 לעומת גפנים פתוחות; והאם הנוהל הסופי ישמור על נתון אחד של 75%."
       ]
     },
     "type": {
       "en": "Research explained",
       "he": "מחקר בגובה העיניים"
     },
-    "date": "2025-12-19",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://now.solar/2025/12/20/agri-photovoltaic-technology-allows-dual-use-of-land-for-tomato-production-and-electricity-generation-scientific-reports-nature/",
@@ -5221,19 +5261,51 @@
       },
       {
         "url": "https://tomatonews.com/?p=153526",
-        "name": "Sophie Colvine, Tomato News — summary of the Bar-Ilan trials (19 Dec 2025)"
+        "name": "Sophie Colvine, Tomato News — summary of the Bar-Ilan tomato trials (19 Dec 2025)"
+      },
+      {
+        "url": "https://doi.org/10.3390/agronomy16161530",
+        "name": "Ben Naim and Cohen — Cumulative PAR predicts wheat productivity beneath a tracking agrivoltaic system, Agronomy 16(16) 1530 (Aug 2026)"
+      },
+      {
+        "url": "https://kenes-media.com/%d7%91%d7%97%d7%99%d7%a0%d7%aa-%d7%91%d7%99%d7%a6%d7%95%d7%a2%d7%99-%d7%a2%d7%92%d7%91%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%9e%d7%9e%d7%94-%d7%aa%d7%97%d7%aa-%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%90%d7%92/",
+        "name": "Amir, Miklin and Bustan — Greenhouse tomato performance under an agrivoltaic cover, Kenes Media vegetable bulletin (11 Jun 2026)"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.biosystemseng.2020.06.007",
+        "name": "Friman-Peretz et al. — Microclimate and crop performance in a tunnel greenhouse shaded by organic photovoltaic modules, Biosystems Engineering 197 (2020)"
+      },
+      {
+        "url": "https://israelagri.com/?p=5502",
+        "name": "Teitel, Friman-Peretz and Ozer — Agrivoltaics in protected cultivation, Israel Agriculture (2022)"
+      },
+      {
+        "url": "https://www.moprn.org/sites/default/files/research/file/ImprovingElectricalEfficiencyinPVFarmwithAg_Geoteva_AGRIVOLTAICS2021.pdf",
+        "name": "Leaf, Kaye, Ben-Altabet, Penny, Meninger and Erell — Improvement of electrical efficiency in a PV solar farm utilizing agriculture (AgriVoltaics 2021)"
+      },
+      {
+        "url": "https://magazine.isees.org.il/?p=60300",
+        "name": "Ecology & Environment — Bar-Yosef and colleagues, Ma'ale Gilboa first-year findings (Jul 2025)"
       },
       {
         "url": "https://israelagri.com/?p=11143",
-        "name": "Liron Amdur, IsraelAgri — Evaluating the sustainability of agrovoltaic systems (31 Aug 2025)"
-      },
-      {
-        "url": "https://www.israel21c.org/?p=133359",
-        "name": "ISRAEL21c — government invests in 120 agrivoltaic pilots"
+        "name": "Liron Amdur, IsraelAgri — Evaluating the sustainability of agrivoltaic systems (31 Aug 2025)"
       },
       {
         "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
         "name": "Israeli Agrivoltaic Forum and Heschel Center — Agrivoltaics in Israel: Current Status 2026 (Hebrew)"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration AGRO layer, read 13 Dec 2026"
+      },
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+        "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft optimal-cultivation procedure (17 Sep 2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+        "name": "SPFI — Innovation Authority AgriPV pilot call, 18 Dec 2026"
       }
     ],
     "glossary": [
@@ -5244,30 +5316,8 @@
           "he": "עגבניות תעשייה"
         },
         "definition": {
-          "en": "tomatoes grown for paste and sauce, harvested by machine.",
+          "en": "Tomatoes grown for paste and sauce, harvested by machine.",
           "he": "עגבניות שמגדלים לרסק ולרטבים ונקטפות במכונה."
-        }
-      },
-      {
-        "id": "dry-matter",
-        "term": {
-          "en": "Dry matter",
-          "he": "חומר יבש"
-        },
-        "definition": {
-          "en": "the solid share of fruit after water is removed.",
-          "he": "החלק המוצק של הפרי לאחר הוצאת המים."
-        }
-      },
-      {
-        "id": "land-equivalent-ratio",
-        "term": {
-          "en": "Land Equivalent Ratio",
-          "he": "יחס שוויון קרקע (LER)"
-        },
-        "definition": {
-          "en": "how much land separate farming and solar would need to match the combined output of one AgriPV site.",
-          "he": "כמה קרקע היו דורשים חקלאות וסולאר נפרדים כדי להשתוות לתפוקה המשולבת של אתר אגרו-וולטאי אחד."
         }
       }
     ],
@@ -5306,7 +5356,7 @@
       },
       {
         "src": "/assets/charts/regace-greenhouse-vs-open-field-en.svg",
-        "afterParagraph": 5,
+        "afterParagraph": 6,
         "alt": {
           "en": "Two bar charts. Steel in the mounting structure: 48 kg per kW in the research greenhouses against 103 in Israeli open-field agrivoltaics. Investment: 921 euros per kW against 1,200, a worldwide literature average."
         },
@@ -5322,7 +5372,7 @@
       },
       {
         "src": "/assets/charts/regace-greenhouse-vs-open-field-he.svg",
-        "afterParagraph": 5,
+        "afterParagraph": 6,
         "alt": {
           "he": "שני תרשימי עמודות. ברזל במבנה הנשיאה: 48 ק״ג לקילוואט בחממות המחקר מול 103 באגרו־וולטאיקה בשדה פתוח בישראל. השקעה: 921 אירו לקילוואט מול 1,200, ממוצע מהספרות העולמית."
         },
@@ -5334,6 +5384,171 @@
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
+        }
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "Israeli field results on crops under solar panels, as reported by 20 December 2026",
+          "he": "תוצאות שטח ישראליות על גידולים מתחת לפאנלים סולאריים, כפי שדווחו עד 20 בדצמבר 2026"
+        },
+        "headers": {
+          "en": [
+            "Crop",
+            "Where and when",
+            "Set-up",
+            "Compared with",
+            "Result",
+            "Strength of evidence"
+          ],
+          "he": [
+            "גידול",
+            "איפה ומתי",
+            "מערך",
+            "מול מה",
+            "תוצאה",
+            "חוזק הראיה"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Processing tomatoes",
+              "Bar-Ilan University, 2022 and 2023",
+              "Seven rows between two solar arrays",
+              "Open field",
+              "Heavy shade 40–55% less; moderate shade 10–20% less; near-full sun little or no loss",
+              "Two seasons; peer-reviewed (Scientific Reports, Dec 2025)"
+            ],
+            [
+              "Wheat (Negev variety)",
+              "Bar-Ilan farm, Ramat Gan, 2025–26",
+              "19 rows of containers across an 8 m corridor between trackers 1.7 m high",
+              "No open-field control; a 5.5 t/ha commercial norm from outside the trial",
+              "Estimated 2.96 to 6.04 t/ha by row; yield tracked light (r = 0.862)",
+              "One season in containers; peer-reviewed (Agronomy, Aug 2026); funded by Doral"
+            ],
+            [
+              "Greenhouse tomatoes (Shiran)",
+              "Moshav Kmehin, Ramat Negev, season from Sep 2024",
+              "Tracking panels over the gutters, about 14% and 28% ground cover",
+              "Plot without panels in the same greenhouse",
+              "16.2, 13.4 and 11.8 t per dunam to end May (17% and 27% less); no January harvest under panels",
+              "One season, four beds per treatment; extension bulletin (Jun 2026)"
+            ],
+            [
+              "Tunnel tomatoes",
+              "Volcani Center with Ben-Gurion University, summers 2018 and 2019",
+              "Organic solar film on about 37% of the roof, about 23% shade",
+              "2018: bare plastic; 2019: 25% shade screen",
+              "2018: higher yield, fruit 101 g vs 81 g; 2019: about equal, 119 g vs 123 g",
+              "One tunnel per treatment; peer-reviewed (Biosystems Engineering, 2020)"
+            ],
+            [
+              "Lemon geranium",
+              "Commercial solar farm in the Negev, 2020–21",
+              "Crops planted between existing fixed panels, lowest edge 0.7 m",
+              "Bare-ground plot",
+              "Biomass 51, 38 and 23 t/ha in sun, partial and deep shade; 11–30% less water; panels about 1% more electricity",
+              "One farm, three plots; conference paper (2021)"
+            ],
+            [
+              "Grapes",
+              "Kibbutz Ma'ale Gilboa, 2024 harvest",
+              "Vines under panels in two plots",
+              "Uncovered control rows",
+              "Lower yield under panels, not statistically significant; more heat damage where panels crossed rows",
+              "Five vines per treatment; Ecology & Environment (Jul 2025)"
+            ],
+            [
+              "Tomatoes and cucumbers",
+              "REGACE model farm, Zemer, since Jul 2025",
+              "Panels inside two 500 m² greenhouses",
+              "Not reported",
+              "No yields published",
+              "Project summary only (Aug 2025)"
+            ],
+            [
+              "Many crops",
+              "National demonstration programme, approved Aug 2023",
+              "140 planned research plots",
+              "Not reported",
+              "12 plots reported active; no results published",
+              "Status report (Forum and Heschel Center, 2026)"
+            ]
+          ],
+          "he": [
+            [
+              "עגבניות תעשייה",
+              "אוניברסיטת בר-אילן, 2022 ו-2023",
+              "שבע שורות בין שני מערכים סולאריים",
+              "שדה פתוח",
+              "צל כבד 40%–55% פחות; צל בינוני 10%–20% פחות; שמש כמעט מלאה מעט או ללא ירידה",
+              "שתי עונות; כתב עת שפיט (Scientific Reports, דצמבר 2025)"
+            ],
+            [
+              "חיטה (זן נגב)",
+              "חוות בר-אילן, רמת גן, 2025–26",
+              "19 שורות מכלים במעבר של 8 מ' בין עוקבים בגובה 1.7 מ'",
+              "ללא ביקורת בשדה פתוח; נורמה מסחרית של 5.5 טון להקטר מחוץ לניסוי",
+              "מוערך 2.96 עד 6.04 טון להקטר לפי שורה; היבול עקב אחרי האור (r = 0.862)",
+              "עונה אחת במכלים; כתב עת שפיט (Agronomy, אוגוסט 2026); מימון דוראל"
+            ],
+            [
+              "עגבניות חממה (שירן)",
+              "מושב כמהין, רמת נגב, עונה מספטמבר 2024",
+              "פאנלים עוקבים מעל המרזבים, כיסוי קרקע של כ-14% וכ-28%",
+              "חלקה בלי פאנלים באותה חממה",
+              "16.2, 13.4 ו-11.8 טון לדונם עד סוף מאי (17% ו-27% פחות); בלי קטיף בינואר מתחת לפאנלים",
+              "עונה אחת, ארבע ערוגות לטיפול; עלון הדרכה (יוני 2026)"
+            ],
+            [
+              "עגבניות במנהרה",
+              "מרכז וולקני עם אוניברסיטת בן-גוריון, קיץ 2018 ו-2019",
+              "סרט סולארי אורגני על כ-37% מהגג, הצללה של כ-23%",
+              "2018: פלסטיק חשוף; 2019: רשת הצללה 25%",
+              "2018: יבול גבוה יותר, פרי 101 גרם מול 81; 2019: דומה, 119 גרם מול 123",
+              "מנהרה אחת לטיפול; כתב עת שפיט (Biosystems Engineering, 2020)"
+            ],
+            [
+              "גרניום לימוני",
+              "חווה סולארית מסחרית בנגב, 2020–21",
+              "גידולים בין פאנלים קבועים קיימים, קצה תחתון בגובה 0.7 מ'",
+              "חלקה עם קרקע חשופה",
+              "ביומסה 51, 38 ו-23 טון להקטר בשמש, בצל חלקי ובצל עמוק; 11%–30% פחות מים; הפאנלים כ-1% יותר חשמל",
+              "חווה אחת, שלוש חלקות; מאמר כנס (2021)"
+            ],
+            [
+              "ענבים",
+              "קיבוץ מעלה גלבוע, בציר 2024",
+              "גפנים מתחת לפאנלים בשתי חלקות",
+              "שורות ביקורת לא מכוסות",
+              "יבול נמוך יותר מתחת לפאנלים, לא מובהק; יותר נזקי חום היכן שהפאנלים חצו שורות",
+              "חמש גפנים לטיפול; אקולוגיה וסביבה (יולי 2025)"
+            ],
+            [
+              "עגבניות ומלפפונים",
+              "חוות המודל של REGACE, זמר, מאז יולי 2025",
+              "פאנלים בתוך שתי חממות של 500 מ\"ר",
+              "לא דווח",
+              "לא פורסמו נתוני יבול",
+              "סיכום פרויקט בלבד (אוגוסט 2025)"
+            ],
+            [
+              "גידולים רבים",
+              "תוכנית ההדגמה הלאומית, אושרה באוגוסט 2023",
+              "140 חלקות מחקר מתוכננות",
+              "לא דווח",
+              "12 חלקות דווחו כפעילות; לא פורסמו תוצאות",
+              "דוח מצב (הפורום ומרכז השל, 2026)"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Each row is one study as reported; the rows use different crops, designs and comparisons and cannot be averaged. t/ha is tonnes per hectare; a dunam is a tenth of a hectare.",
+          "he": "כל שורה היא מחקר אחד כפי שדווח; השורות שונות בגידול, במערך ובהשוואה ואי אפשר למצע אותן. דונם הוא עשירית הקטר."
         }
       }
     ]
@@ -5502,63 +5717,116 @@
     "id": "israel-rooftop-solar-government-help",
     "topic": "people",
     "title": {
-      "en": "A solar roof in Israel: what government help can do",
-      "he": "גג סולארי בישראל: מה הסיוע הממשלתי יכול לעשות"
+      "en": "Solar on your roof in Israel: what applies in 2026 and what changes in 2027",
+      "he": "סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027"
     },
     "excerpt": {
-      "en": "The 2026 campaign points homeowners towards information, planning tools and regulatory guidance. Turning that help into a working roof still requires a project-specific decision.",
-      "he": "הקמפיין של 2026 מפנה בעלי בתים למידע, לכלי תכנון ולהכוונה רגולטורית. הדרך ממידע למערכת פועלת עדיין דורשת בדיקה של הפרויקט המסוים."
+      "en": "A home roof that files its connection request by 31 December 2026 keeps today's tariff of 48 agorot per kWh for 26 years. The Electricity Authority's draft for 2027 pays less, for fewer years. Here is what applies now, what the draft would change and the official tools for checking a roof.",
+      "he": "גג ביתי שמגיש בקשת חיבור עד 31 בדצמבר 2026 שומר על התעריף הנוכחי, 48 אגורות לקוט\"ש ל-26 שנה. הטיוטה של רשות החשמל ל-2027 משלמת פחות, לפחות שנים. כך נראה מה שחל עכשיו, מה הטיוטה תשנה ואילו כלים רשמיים יש לבדיקת גג."
     },
     "body": {
       "en": [
-        "For a homeowner considering solar, the first useful government service may be a clearer route through the paperwork. On 26 July 2026, the Energy Ministry launched a campaign aimed at private houses and shared apartment buildings. It directed residents to a roof calculator and an information portal, while highlighting remuneration arrangements available through the end of 2026. That dated campaign is a starting point for checking the applicable rules, not a personalised promise of income.",
-        "The ministry’s website begins with a [[feasibility|feasibility assessment]] of the particular roof before the household contacts an installer. This is the point to turn a broad ambition into a specific project. What can actually be installed, what would it cost, and what assumptions sit behind the expected income? Asking those questions gives the later commercial discussion a firmer foundation.",
-        "A separate tool, the ministry’s Mitkhadeshet portal, focuses on the regulatory journey. When inspected in September 2026, it was labelled as a pilot and covered rooftop systems up to 630 kilowatts. A short questionnaire leads towards a task list; the portal describes its purpose as gathering requirements, forms, costs and processing times. It also offers a way to report specific obstacles. This is administrative guidance, with the final requirements depending on the proposed installation.",
-        "Public support also includes rules that can reduce project costs. The State Comptroller’s June 2026 review describes planning and tax-related relief for rooftop solar, alongside continued financial and organisational barriers. These are different instruments from a universal cash grant. A [[tariff|tariff]] determines payment under an applicable electricity arrangement; an exemption can remove a particular charge. Before treating either as household income, the owner needs the relevant conditions and a written project offer.",
-        "The most useful next step is to turn the guidance into questions for the project team: what equipment fits, which approvals remain, what costs recur, and who maintains the system? If electricity during an outage matters, ask specifically about [[backup-power|backup power]]: the official site describes combining storage with a hybrid inverter for that purpose. A calculator estimate can begin the discussion. A clearly specified, properly connected system is what eventually turns the roof into an electricity source."
+        "The date that matters for a home roof this month is the connection request, not the installation. Connection requests filed by the end of 2026 keep the current tariff, Globes reported on 15 December. Under the Electricity Authority's decision 70103, that means 48 agorot per kWh for the first 15 kW of a roof, paid for 26 years from the distributor's response and not linked to the consumer price index. For 2027 the Authority has proposed lower rates, partly linked to exchange rates and paid only until the end of 2047. Its plenum discussed them on 16 December, and no decision had been published by 19 December.",
+        "The [[tariff|tariff]] works in steps, like tax brackets. A roof is paid 48 agorot per kWh for its first 15 kW, 37.31 agorot for capacity from 15 to 100 kW on requests filed in 2026, 34.37 from 100 to 300 kW and 28.44 from 300 to 630 kW. A 100 kW roof therefore averages 38.91 agorot. How much of that becomes income depends on the settlement method the owner chooses with the distributor, because power used at home and power sent to the grid can be treated differently.",
+        "The October draft would cut the rates by 5% a year to 2030 and link 40% of each rate to exchange rates, 20% to the dollar and 20% to the euro. The Authority's own worked examples, which it calls illustrative, give a 15 kW home roof an average of 45.44 agorot for requests in the first half of 2027, falling to 36.77 in 2030. The largest roof that can get a tariff would shrink from 630 kW to 300 kW by 2030. From January 2028 roofs above 15 kW would compete for scarce room on the local line by the lowest tariff they accept, while homes up to 15 kW stay outside that contest (see \"Who gets the last kilowatt on a crowded feeder?\"). On 17 December six environmental groups asked the Energy Minister to suspend the cut, Greenpeace Israel said.",
+        "Many owners are moving now. More than 40,000 homes generate solar power, and almost 5,000 household systems connected in the first half of 2026, 37% more than a year earlier, according to Energy Ministry figures reported by Bizportal. Small rooftop systems connected about 134 MW in the first nine months of the year, Calcalist reported, while large projects struggled with grid limits. The ministry's 100,000 roofs programme, launched on 18 February 2025, aims for 100,000 more residential solar roofs by 2030.",
+        "New buildings no longer have a choice. Since 11 December 2025, Planning Administration regulations make solar a condition of a building permit for every new house, at least 5 kW, Globes reported. Non-residential buildings with roofs over 250 m² must install 1 kW for every 20 m² of roof, up to 15 kW. Sheds without walls, buildings on the first line to the sea, preserved buildings and low roofs are exempt.",
+        "The state offers three tools for checking a roof. The ministry's calculator asks for the building type and the address or block and parcel, and can compare an installer's quote: enter its system size and total price including VAT. The solar potential map, processed by the Survey of Israel, shows the modelled potential of a roof. The Mitkhadeshet portal, a pilot for rooftop systems up to 630 kW when SPFI checked it, turns a short questionnaire into a list of requirements, forms, costs and processing times, and lets users report a specific obstacle.",
+        "Apartment buildings are harder. A shared roof needs the residents' agreement and a way to split costs and income; Sun for Everyone, a nonprofit initiative of the Israeli Energy Forum with KKL-JNF and the Energy Ministry, guides building committees through that sequence. Plug-in panels for balconies, common in Germany, have no legal route in Israel yet: the ministry's May 2026 draft plan only lists examining them. The State Comptroller's June 2026 audit found that about 15% of local authorities' solar potential in built-up areas had been used by the end of 2023.",
+        "Before signing, five questions are worth asking an installer. When will the connection request be filed, and does the offer depend on that date? Which settlement method does the offer assume? What is the system's size in kW, and its total price including VAT? Who maintains the panels and the inverter, and for how long? If power during outages matters, does the offer include storage with a hybrid inverter, which the ministry's site describes for [[backup-power|backup power]]?",
+        "What SPFI does not know yet: the final 2027 rates and their start date; whether the currency link and the 2047 end date survive; whether the minister acts on the groups' request; and how many requests were filed in December to beat the deadline. SPFI will update this guide when the Authority publishes its decision."
       ],
       "he": [
-        "עבור בעלת בית או בעל בית ששוקלים התקנה סולארית, השירות הממשלתי הראשון שעשוי לעזור הוא דרך ברורה יותר בתוך הניירת. ב־26 ביולי 2026 השיק משרד האנרגיה קמפיין לבתים פרטיים ולבניינים משותפים. הוא הפנה את התושבים למחשבון גגות ולפורטל מידע, והדגיש הסדרי תגמול הזמינים עד סוף 2026. ההודעה המתוארכת הזאת היא נקודת מוצא לבדיקת הכללים החלים, ולא הבטחה אישית להכנסה מהגג.",
-        "אתר המשרד מתחיל ב[[feasibility|בדיקת היתכנות]] של הגג המסוים לפני שמשק הבית פונה למתקין. זהו השלב שבו אפשר להפוך שאיפה כללית לפרויקט מוגדר. מה אפשר להתקין בפועל, כמה יעלה המהלך ואילו הנחות עומדות מאחורי ההכנסה הצפויה? השאלות האלה יוצרות בסיס ברור יותר לדיון המסחרי שיבוא בהמשך, ומסייעות לבעלי הבית להבין איזו הצעה הם מבקשים לקבל ובאילו נקודות עדיין חסר להם מידע.",
-        "כלי נפרד, פורטל ״מתחדשת״ של המשרד, מתמקד במסלול הרגולטורי. בבדיקה בספטמבר 2026 הוא הוצג כפורטל בהרצה, המיועד למערכות על גגות בהספק של עד 630 קילוואט. שאלון קצר מוביל לרשימת משימות; הפורטל מתאר את תפקידו כריכוז דרישות, טפסים, עלויות וזמני טיפול. הוא גם מאפשר לדווח על חסמים נקודתיים. זהו כלי להכוונה מנהלית, כאשר הדרישות הסופיות תלויות במערכת המבוקשת ובמאפייניה.",
-        "התמיכה הציבורית כוללת גם כללים שעשויים להפחית עלויות. סקירת מבקר המדינה מיוני 2026 מתארת הקלות תכנוניות והקלות הקשורות למיסוי של מערכות על גגות, לצד חסמים כספיים וארגוניים שנותרו. אלה כלים שונים ממענק כספי אחיד לכולם. [[tariff|תעריף]] קובע את התשלום לפי הסדר חשמל מסוים; פטור עשוי לבטל חיוב מסוים. לפני שמחשיבים אחד מהם כהכנסה למשק הבית, צריך לבדוק את התנאים הרלוונטיים ולקבל הצעה כתובה לפרויקט.",
-        "הצעד הבא המועיל ביותר הוא להפוך את ההכוונה לשאלות לצוות הפרויקט: איזה ציוד מתאים, אילו אישורים חסרים, אילו הוצאות יחזרו ומי יתחזק את המערכת? אם חשוב שהבית יקבל חשמל גם בהפסקה, כדאי לשאול במפורש על [[backup-power|חשמל לגיבוי]]: האתר הרשמי מתאר שילוב של אגירה וממיר היברידי למטרה זו. אומדן ממחשבון יכול לפתוח את השיחה. מערכת שהוגדרה היטב וחוברה כנדרש היא שתהפוך לבסוף את הגג למקור חשמל."
+        "התאריך שקובע החודש לגג ביתי הוא בקשת החיבור, לא ההתקנה. לפי גלובס מ-15 בדצמבר, בקשות חיבור שיוגשו עד סוף 2026 ישמרו על התעריף הנוכחי. לפי החלטה 70103 של רשות החשמל, המשמעות היא 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים של הגג, שמשולמים 26 שנה ממועד תשובת המחלק ואינם צמודים למדד המחירים לצרכן. ל-2027 הציעה הרשות תעריפים נמוכים יותר, צמודים בחלקם לשערי מטבע ומשולמים רק עד סוף 2047. המליאה שלה דנה בהם ב-16 בדצמבר, ועד 19 בדצמבר לא פורסמה החלטה.",
+        "ה[[tariff|תעריף]] עובד במדרגות, כמו מדרגות מס. גג מקבל 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, 37.31 אגורות על הספק שבין 15 ל-100 קילו-וואט בבקשות שהוגשו ב-2026, 34.37 בין 100 ל-300 קילו-וואט ו-28.44 בין 300 ל-630 קילו-וואט. לכן גג של 100 קילו-וואט מקבל בממוצע 38.91 אגורות. כמה מזה הופך להכנסה תלוי בשיטת ההתחשבנות שהבעלים בוחר מול המחלק, כי חשמל שנצרך בבית וחשמל שנשלח לרשת יכולים להיות מטופלים אחרת.",
+        "טיוטת אוקטובר תקצץ את התעריפים ב-5% בשנה עד 2030 ותצמיד 40% מכל תעריף לשערי מטבע, 20% לדולר ו-20% לאירו. בדוגמאות של הרשות עצמה, שהיא מגדירה להמחשה, גג ביתי של 15 קילו-וואט יקבל בממוצע 45.44 אגורות בבקשות במחצית הראשונה של 2027, ו-36.77 ב-2030. הגג הגדול ביותר שיכול לקבל תעריף יצטמצם מ-630 ל-300 קילו-וואט עד 2030. מינואר 2028 גגות מעל 15 קילו-וואט יתחרו על מקום פנוי בקו המקומי לפי התעריף הנמוך ביותר שהם מוכנים לקבל, ובתים עד 15 קילו-וואט יישארו מחוץ לתחרות (ראו \"מי מקבל את הקילוואט האחרון בקו עמוס?\"). ב-17 בדצמבר ביקשו שישה ארגוני סביבה משרת האנרגיה להשהות את הקיצוץ, לפי גרינפיס ישראל.",
+        "בעלי גגות רבים זזים עכשיו. יותר מ-40,000 בתים מייצרים חשמל סולארי, וכמעט 5,000 מערכות ביתיות חוברו במחצית הראשונה של 2026, 37% יותר מבשנה הקודמת, לפי נתוני משרד האנרגיה שפרסם ביזפורטל. מערכות גגות קטנות חיברו כ-134 מגה-וואט בתשעת החודשים הראשונים של השנה, לפי כלכליסט, בזמן שפרויקטים גדולים נתקלו במגבלות רשת. תוכנית 100 אלף הגגות של המשרד, שהושקה ב-18 בפברואר 2025, מכוונת ל-100,000 גגות סולאריים נוספים בבתי מגורים עד 2030.",
+        "לבניינים חדשים כבר אין ברירה. מאז 11 בדצמבר 2025 תקנות מינהל התכנון הופכות מערכת סולארית לתנאי להיתר בנייה בכל בית חדש, לפחות 5 קילו-וואט, לפי גלובס. מבנים שאינם למגורים עם גג של יותר מ-250 מ\"ר צריכים להתקין קילו-וואט אחד לכל 20 מ\"ר גג, עד 15 קילו-וואט. סככות בלי קירות, מבנים בקו הראשון לים, מבנים לשימור וגגות נמוכים פטורים.",
+        "המדינה מציעה שלושה כלים לבדיקת גג. המחשבון של המשרד מבקש את סוג המבנה ואת הכתובת או הגוש והחלקה, ויכול להשוות הצעת מתקין: מזינים את גודל המערכת ואת המחיר הכולל כולל מע\"מ. מפת הפוטנציאל הסולארי, בעיבוד המרכז למיפוי ישראל, מציגה את הפוטנציאל המחושב של גג. פורטל \"מתחדשת\", פיילוט למערכות גג עד 630 קילו-וואט כשבדקנו אותו, הופך שאלון קצר לרשימת דרישות, טפסים, עלויות וזמני טיפול, ומאפשר לדווח על חסם מסוים.",
+        "בבנייני דירות זה קשה יותר. גג משותף דורש הסכמת הדיירים ודרך לחלק עלויות והכנסות; \"שמש לכולם\", יוזמה ללא מטרות רווח של פורום האנרגיה הישראלי עם קק\"ל ומשרד האנרגיה, מלווה ועדי בתים בתהליך. לפאנלים למרפסת, הנפוצים בגרמניה, עדיין אין מסלול חוקי בישראל: טיוטת התוכנית של המשרד ממאי 2026 רק מציינת בחינה שלהם. דוח מבקר המדינה מיוני 2026 מצא שעד סוף 2023 נוצלו כ-15% מהפוטנציאל הסולארי של הרשויות המקומיות בשטחים בנויים.",
+        "לפני חתימה כדאי לשאול את המתקין חמש שאלות. מתי תוגש בקשת החיבור, והאם ההצעה תלויה במועד הזה? איזו שיטת התחשבנות ההצעה מניחה? מה גודל המערכת בקילו-וואט ומה המחיר הכולל כולל מע\"מ? מי מתחזק את הפאנלים ואת הממיר, ולכמה זמן? ואם חשוב שיהיה חשמל בהפסקות, האם ההצעה כוללת אגירה עם ממיר היברידי, שאתר המשרד מתאר עבור [[backup-power|חשמל לגיבוי]]?",
+        "מה SPFI עוד לא יודעת: התעריפים הסופיים ל-2027 ומועד תחילתם; האם ההצמדה למטבע ומועד הסיום ב-2047 יישארו; האם השרה תיענה לבקשת הארגונים; וכמה בקשות הוגשו בדצמבר כדי להקדים את המועד. SPFI תעדכן את המדריך כשהרשות תפרסם את החלטתה."
       ]
     },
     "type": {
-      "en": "Explainer",
-      "he": "כתבת הסבר"
+      "en": "Guide",
+      "he": "מדריך"
     },
     "sources": [
       {
-        "url": "https://www.gov.il/he/pages/news-260726",
-        "name": "Ministry of Energy and Infrastructure — rooftop campaign"
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — preview of the Electricity Authority's 16 Dec plenum; requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
       },
       {
-        "url": "https://renewable.energy.gov.il/",
-        "name": "Ministry of Energy and Infrastructure — national renewable-energy website"
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+      },
+      {
+        "url": "https://ecot.co.il/blog/solar-tariff-hearing-2027-electricity-authority",
+        "name": "Ecot — the Authority's 19 Oct 2026 rooftop hearing and its tables, 25 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "name": "Electricity Authority — low-voltage consultation, full text (Oct 2026, Hebrew)"
+      },
+      {
+        "url": "https://www.greenpeace.org/israel/news/87483/",
+        "name": "Greenpeace Israel — groups ask the Energy Minister to suspend two proposals, 17 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20042366",
+        "name": "Bizportal — 37% jump in household solar connections (Hebrew)"
+      },
+      {
+        "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low, 11 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/news-180225",
+        "name": "Ministry of Energy and Infrastructure — 100,000 solar roofs programme launch, 18 Feb 2025 (Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001528846",
+        "name": "Globes — Rooftop solar panels become mandatory on new houses, 10 Dec 2025"
+      },
+      {
+        "url": "https://renewable.energy.gov.il/simulator",
+        "name": "Open the official government roof calculator / פתיחת המחשבון הממשלתי"
+      },
+      {
+        "url": "https://www.govmap.gov.il/sites/energy/energy.html",
+        "name": "Survey of Israel and Ministry of Energy — solar-potential map"
       },
       {
         "url": "https://renewable.energy.gov.il/portal/",
         "name": "Ministry of Energy and Infrastructure — Mitkhadeshet portal"
       },
       {
+        "url": "https://renewable.energy.gov.il/",
+        "name": "Ministry of Energy and Infrastructure — national renewable-energy website"
+      },
+      {
+        "url": "https://sunforeveryone.org/",
+        "name": "Sun for Everyone — programme and process"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+        "name": "Ministry of Energy and Infrastructure — draft renewable energy plan for 2035, May 2026 (Hebrew)"
+      },
+      {
         "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
-        "name": "State Comptroller — urban solar audit"
+        "name": "State Comptroller — solar energy systems in the urban space, Jun 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-feeder-last-kilowatt-allocation/",
+        "name": "SPFI — Who gets the last kilowatt on a crowded feeder?, 19 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-rooftop-rates-germany-israel-2027/",
+        "name": "SPFI — Germany fixes 7 cents for small roofs; Israel pays about twice that, for now, 19 Dec 2026"
       }
     ],
     "glossary": [
-      {
-        "id": "feasibility",
-        "term": {
-          "en": "Feasibility assessment",
-          "he": "בדיקת היתכנות"
-        },
-        "definition": {
-          "en": "An initial check of whether a proposed project can work technically and economically at its particular site.",
-          "he": "בדיקה ראשונית האם פרויקט יכול להתאים טכנית וכלכלית לאתר המסוים."
-        }
-      },
       {
         "id": "tariff",
         "term": {
@@ -5566,8 +5834,8 @@
           "he": "תעריף"
         },
         "definition": {
-          "en": "A defined rate used to calculate payment for electricity under a particular arrangement.",
-          "he": "מחיר מוגדר המשמש לחישוב תשלום עבור חשמל במסגרת הסדר מסוים."
+          "en": "The rate paid for electricity under an applicable arrangement, here per kWh of solar output.",
+          "he": "המחיר שמשולם עבור חשמל לפי הסדר מסוים, כאן לכל קוט\"ש של ייצור סולארי."
         }
       },
       {
@@ -5577,38 +5845,144 @@
           "he": "חשמל לגיבוי"
         },
         "definition": {
-          "en": "Electricity supplied to selected loads when the normal grid supply is unavailable, using equipment designed for that operation.",
-          "he": "חשמל המסופק לצרכנים שנבחרו כאשר אספקת הרשת אינה זמינה, באמצעות ציוד שתוכנן לכך."
+          "en": "Electricity available to a home during a grid outage, usually from a battery with suitable inverter equipment.",
+          "he": "חשמל שזמין לבית בזמן הפסקה ברשת, בדרך כלל מסוללה עם ממיר מתאים."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "A home roof in Israel: requests filed in 2026 against the Electricity Authority's October draft",
+          "he": "גג ביתי בישראל: בקשות שהוגשו ב-2026 מול טיוטת אוקטובר של רשות החשמל"
+        },
+        "headers": {
+          "en": [
+            "Item",
+            "Requests filed by 31 Dec 2026 (decision 70103)",
+            "October 2026 draft for 2027–2030"
+          ],
+          "he": [
+            "נושא",
+            "בקשות עד 31 בדצמבר 2026 (החלטה 70103)",
+            "טיוטת אוקטובר 2026 לשנים 2027–2030"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Rate for the first 15 kW",
+              "48 agorot per kWh",
+              "Example: 15 kW roof averages 45.44 agorot (first half 2027), 36.77 (2030)"
+            ],
+            [
+              "Average for a 100 kW roof",
+              "38.91 agorot per kWh",
+              "Example: 36.84 agorot (first half 2027), 29.81 (2030)"
+            ],
+            [
+              "Change over time",
+              "Fixed; not linked to the consumer price index",
+              "Cut 5% a year to 2030; 40% linked to the dollar and the euro"
+            ],
+            [
+              "Paid until",
+              "26 years from the distributor's response",
+              "End of 2047"
+            ],
+            [
+              "Largest roof with a tariff",
+              "630 kW",
+              "630 kW in 2027, falling to 300 kW in 2030"
+            ],
+            [
+              "Getting room on a full line",
+              "Queue",
+              "From 1 Jan 2028, roofs above 15 kW compete by lowest tariff; up to 15 kW stay out"
+            ],
+            [
+              "Status",
+              "In force",
+              "Draft; plenum discussed 16 Dec 2026, no decision published by 19 Dec"
+            ]
+          ],
+          "he": [
+            [
+              "תעריף ל-15 הקילו-וואט הראשונים",
+              "48 אגורות לקוט\"ש",
+              "דוגמה: גג 15 קילו-וואט בממוצע 45.44 אגורות (מחצית א' 2027), 36.77 (2030)"
+            ],
+            [
+              "ממוצע לגג של 100 קילו-וואט",
+              "38.91 אגורות לקוט\"ש",
+              "דוגמה: 36.84 אגורות (מחצית א' 2027), 29.81 (2030)"
+            ],
+            [
+              "שינוי לאורך זמן",
+              "קבוע; לא צמוד למדד המחירים לצרכן",
+              "קיצוץ של 5% בשנה עד 2030; 40% צמוד לדולר ולאירו"
+            ],
+            [
+              "משולם עד",
+              "26 שנה ממועד תשובת המחלק",
+              "סוף 2047"
+            ],
+            [
+              "הגג הגדול ביותר שמקבל תעריף",
+              "630 קילו-וואט",
+              "630 קילו-וואט ב-2027, יורד ל-300 ב-2030"
+            ],
+            [
+              "מקום בקו מלא",
+              "תור",
+              "מ-1 בינואר 2028 גגות מעל 15 קילו-וואט מתחרים לפי התעריף הנמוך; עד 15 קילו-וואט מחוץ לתחרות"
+            ],
+            [
+              "סטטוס",
+              "בתוקף",
+              "טיוטה; המליאה דנה ב-16 בדצמבר 2026, לא פורסמה החלטה עד 19 בדצמבר"
+            ]
+          ]
+        },
+        "note": {
+          "en": "The draft figures are the Authority's illustrative examples from its hearing, not final rates. Agorot are hundredths of a shekel.",
+          "he": "נתוני הטיוטה הם דוגמאות להמחשה מהשימוע של הרשות, לא תעריפים סופיים."
+        }
+      }
+    ]
   },
   {
     "id": "israel-solar-capacity-2025",
     "topic": "industry",
     "title": {
-      "en": "Israel’s 2025 solar capacity: reading the rise beyond the headline",
-      "he": "ההספק הסולארי בישראל ב־2025: לקרוא מעבר לכותרת"
+      "en": "How much solar does Israel have? Four counts, four answers",
+      "he": "כמה סולארי יש בישראל? ארבע ספירות, ארבע תשובות"
     },
     "excerpt": {
-      "en": "IRENA records 7,121 MW of photovoltaic capacity at the end of 2025. The increase is substantial, but the table also carries clues about what the numbers can tell us.",
-      "he": "IRENA מציגה 7,121 מגה־ואט של הספק פוטו־וולטאי בסוף 2025. העלייה משמעותית, אבל בטבלה יש גם פרטים שחשובים להבנת המספרים."
+      "en": "IRENA counts 7,121 MW of solar panels in Israel at the end of 2025. The Energy Ministry speaks of about 8 GW of renewables. The Electricity Authority's register shows 1,287 MW entering operation in 2025 alone. SPFI sets the counts side by side and explains what each one measures.",
+      "he": "IRENA סופרת 7,121 מגה-וואט של פאנלים סולאריים בישראל בסוף 2025. משרד האנרגיה מדבר על כ-8 ג'יגה-וואט של מתחדשות. מרשם רשות החשמל מראה 1,287 מגה-וואט שנכנסו להפעלה ב-2025 לבדה. SPFI מציבה את הספירות זו לצד זו ומסבירה מה כל אחת מודדת."
     },
     "body": {
       "en": [
-        "A year of solar development can be condensed into a single line in a statistical table. In IRENA’s Renewable capacity statistics 2026, Israel’s photovoltaic total rises from 5,363 megawatts in 2024 to 7,121 in 2025. The difference is 1,758 MW, or about 32.8%, calculated by SPFI from the published figures. That is a change in the reported national stock of equipment, rather than a direct measurement of electricity delivered to homes.",
-        "The key term is [[capacity|installed capacity]]. IRENA describes its measure as maximum net generating capacity, generally recorded at the end of the calendar year. The figures are rounded to whole megawatts. Think of this as a photograph of the generating fleet at a particular date: useful for tracking its size, but unable to show how many hours each plant operated or how much electricity passed through the grid during the year.",
-        "Even the word solar needs a boundary. The 7,121 MW figure refers to [[photovoltaics|photovoltaics]], the technology that converts light directly into electricity. A separate IRENA table records 242 MW of concentrated solar power for Israel in 2025. Adding the two gives 7,363 MW of solar capacity. Keeping these technologies separate helps readers compare like with like instead of treating every solar headline as if it counted the same equipment.",
-        "Small letters beside the values deserve attention too. IRENA marks the 2024 PV figure with “u,” identifying an unofficial source, and the 2025 figure with “o,” identifying an official source. This does not invalidate the comparison, but it means the 32.8% rise should be described as growth in this published series. The table alone cannot separate physical additions from any revisions or changes in reporting coverage between the two observations.",
-        "The next question is [[generation|generation]]: how much energy did those installations actually produce? That requires a separate electricity dataset, measured over a period rather than at year end. This annual snapshot therefore establishes a clear baseline for following Israel’s solar sector, while leaving national electricity shares and avoided emissions to reports that measure them. Capacity statistics and table definitions: IRENA (2026), Renewable capacity statistics 2026, © IRENA 2026."
+        "The answer depends on which table you open. IRENA's capacity statistics put Israel's solar panels at 7,121 MW at the end of 2025. The Energy Ministry's draft plan for 2035 puts renewable capacity at roughly 8 GW at the end of 2025, almost all of it solar. The Electricity Authority's register of connected facilities shows 1,287 MW of panels entering commercial operation in 2025 alone, its largest year. Each figure is right about what it counts. None of them can stand in for another.",
+        "IRENA measures the stock. It records maximum net [[installed-capacity|installed capacity]], generally at the end of the calendar year, rounded to whole megawatts. Israel's figure rose from 5,363 MW in 2024 to 7,121 in 2025, a rise of 1,758 MW or about 32.8% by SPFI's arithmetic. IRENA marks the 2024 figure as coming from an unofficial source and the 2025 figure from an official one, so part of the rise may reflect a change in source rather than new panels. Concentrated solar power, the mirror plants at Ashalim, is counted separately at 242 MW.",
+        "The register measures additions. Each row gives a capacity and a date of actual commercial operation. Added up by month from the October 2026 edition, 513 MW entered operation in 2020, 932 in 2021, 1,037 in 2022, 871 in 2023, 967 in 2024 and 1,287 in 2025. For January to October 2026 the file counts 681 MW, against 1,034 for the same months of 2025. Projects can enter the register months after they start, so recent months usually grow in later editions. The register does not subtract systems that were removed or resized, so its totals are not the size of the fleet.",
+        "Reports from the Authority's data point the same way for 2026. Calcalist reported on 11 November that 612 MW of solar connected in the first nine months of 2026, with the year expected to end below 850 MW, the weakest year since 2020. Connection requests rose to 7,246 MW, but 54% of the requested capacity was refused, reportedly because of grid limits. Small rooftop systems added about 134 MW in those nine months.",
+        "The two growth figures for 2025 do not match: IRENA's stock rose by 1,758 MW, while the register shows 1,287 MW entering operation. Several things could explain the gap, from IRENA's change of source to rows still missing from the register, or a mix of panel (DC) and grid (AC) ratings. SPFI has not resolved it, and the honest course is to name the measure each time a number is used.",
+        "Capacity is not electricity. A megawatt of panels produces far more in July than in January; IMS readings show a winter day in Haifa brings about a third of July's sunlight. For the share of electricity, the ministry's draft plan says renewables covered more than 16% of consumption at the end of 2025, and the ministry's director-general set a goal of 18% for the end of 2026. The government's target, set in Resolution 465, remains 30% of generation in 2030.",
+        "What SPFI does not know yet: how much 2026 will grow once late rows arrive; how much of IRENA's 2025 rise was new capacity rather than a change in source; how much of the national total sits on roofs rather than in fields; and how much electricity the fleet produced in 2026."
       ],
       "he": [
-        "שנה של פיתוח סולארי יכולה להצטמצם לשורה אחת בטבלה סטטיסטית. בדוח Renewable capacity statistics 2026 של IRENA, ההספק הפוטו־וולטאי בישראל עולה מ־5,363 מגה־ואט ב־2024 ל־7,121 ב־2025. ההפרש הוא 1,758 מגה־ואט, או כ־32.8%, לפי חישוב SPFI מתוך הנתונים שפורסמו. זהו שינוי במצבת הציוד הארצית המדווחת, ולא מדידה ישירה של החשמל שהגיע לבתים.",
-        "המונח המרכזי הוא [[capacity|הספק מותקן]]. IRENA מגדירה את המדד כהספק הייצור המרבי נטו, הנמדד בדרך כלל בסוף השנה האזרחית. הנתונים מעוגלים למגה־ואט שלם. אפשר לחשוב עליהם כתצלום של מתקני הייצור במועד מסוים: הוא עוזר לעקוב אחר גודל המערך, אך אינו מראה כמה שעות פעל כל מתקן או כמה חשמל עבר ברשת לאורך השנה.",
-        "גם המילה סולארי דורשת הגדרה. הנתון של 7,121 מגה־ואט מתייחס ל[[photovoltaics|פוטו־וולטאיקה]], הטכנולוגיה שממירה אור ישירות לחשמל. בטבלה נפרדת של IRENA נרשמים לישראל 242 מגה־ואט של אנרגיה סולארית מרוכזת ב־2025. חיבור שני הנתונים נותן 7,363 מגה־ואט סולאריים. ההפרדה בין הטכנולוגיות מאפשרת להשוות נתונים מקבילים, במקום להניח שכל כותרת על שמש סופרת את אותו הציוד.",
-        "גם לאותיות הקטנות ליד הערכים יש משמעות. IRENA מסמנת את נתון הפוטו־וולטאיקה של 2024 באות u, המציינת מקור לא רשמי, ואת הנתון של 2025 באות o, המציינת מקור רשמי. הדבר אינו מבטל את ההשוואה, אך מחייב לתאר את העלייה של 32.8% כגידול בסדרה שפורסמה. הטבלה לבדה אינה מאפשרת להפריד בין תוספת פיזית של מתקנים לבין תיקונים אפשריים או שינוי בהיקף הדיווח בין שתי התצפיות.",
-        "השאלה הבאה היא [[generation|ייצור חשמל]]: כמה אנרגיה הפיקו המתקנים בפועל? לשם כך נדרש מאגר נתונים נפרד, שמודד חשמל לאורך תקופה ולא במועד סיום השנה. הסקירה השנתית מספקת אפוא נקודת מוצא ברורה למעקב אחר הענף בישראל, ואילו את חלקו בייצור הארצי ואת הפליטות שנחסכו יש לבחון בדוחות שמודדים אותם. נתוני ההספק והגדרות הטבלאות: IRENA (2026), Renewable capacity statistics 2026, © IRENA 2026."
+        "התשובה תלויה בטבלה שפותחים. נתוני הקיבולת של IRENA מעמידים את הפאנלים הסולאריים בישראל על 7,121 מגה-וואט בסוף 2025. טיוטת התוכנית של משרד האנרגיה ל-2035 מעמידה את ההספק המתחדש על כ-8 ג'יגה-וואט בסוף 2025, כמעט כולו סולארי. מרשם המתקנים המחוברים של רשות החשמל מראה 1,287 מגה-וואט של פאנלים שנכנסו להפעלה מסחרית ב-2025 לבדה, השנה הגדולה ביותר בו. כל נתון נכון לגבי מה שהוא סופר. אף אחד מהם אינו יכול להחליף את האחר.",
+        "IRENA מודדת את המלאי. היא רושמת [[installed-capacity|הספק מותקן]] נטו מרבי, בדרך כלל בסוף השנה הקלנדרית, מעוגל למגה-וואט שלם. הנתון לישראל עלה מ-5,363 מגה-וואט ב-2024 ל-7,121 ב-2025, עלייה של 1,758 מגה-וואט או כ-32.8% לפי חישוב SPFI. IRENA מסמנת את נתון 2024 כמקור לא רשמי ואת נתון 2025 כמקור רשמי, כך שחלק מהעלייה עשוי לשקף החלפת מקור ולא פאנלים חדשים. אנרגיה סולארית מרוכזת, תחנות המראות באשלים, נספרת בנפרד, 242 מגה-וואט.",
+        "המרשם מודד תוספות. כל שורה מציינת הספק ותאריך הפעלה מסחרית בפועל. בסיכום חודשי של מהדורת אוקטובר 2026, 513 מגה-וואט נכנסו להפעלה ב-2020, 932 ב-2021, 1,037 ב-2022, 871 ב-2023, 967 ב-2024 ו-1,287 ב-2025. לינואר עד אוקטובר 2026 הקובץ סופר 681 מגה-וואט, לעומת 1,034 באותם חודשים ב-2025. פרויקטים יכולים להיכנס למרשם חודשים אחרי שהחלו לפעול, ולכן החודשים האחרונים בדרך כלל גדלים במהדורות הבאות. המרשם אינו מפחית מערכות שפורקו או שגודלן שונה, ולכן הסכומים שלו אינם גודל הצי.",
+        "דיווחים מנתוני הרשות מצביעים על אותו כיוון ב-2026. כלכליסט דיווח ב-11 בנובמבר ש-612 מגה-וואט סולאריים חוברו בתשעת החודשים הראשונים של 2026, ושהשנה צפויה להסתיים מתחת ל-850 מגה-וואט, השנה החלשה ביותר מאז 2020. בקשות החיבור עלו ל-7,246 מגה-וואט, אבל 54% מההספק המבוקש נדחה, לפי הדיווח בגלל מגבלות רשת. מערכות גגות קטנות הוסיפו כ-134 מגה-וואט באותם תשעה חודשים.",
+        "שני נתוני הצמיחה ל-2025 אינם תואמים: המלאי של IRENA עלה ב-1,758 מגה-וואט, והמרשם מראה 1,287 מגה-וואט שנכנסו להפעלה. כמה דברים יכולים להסביר את הפער, מהחלפת המקור אצל IRENA ועד שורות שעדיין חסרות במרשם, או ערבוב של הספק פאנלים (DC) והספק לרשת (AC). SPFI לא יישבה את הפער, והדרך הישרה היא לציין את סוג המדידה בכל פעם שמשתמשים במספר.",
+        "הספק אינו חשמל. מגה-וואט של פאנלים מייצר הרבה יותר ביולי מאשר בינואר; קריאות השירות המטאורולוגי מראות שיום חורף בחיפה מביא כשליש מאור השמש של יולי. לגבי נתח החשמל, טיוטת התוכנית של המשרד קובעת שמתחדשות כיסו יותר מ-16% מהצריכה בסוף 2025, ומנכ\"ל המשרד הציב יעד של 18% לסוף 2026. היעד בהחלטת הממשלה נשאר 30% מהייצור ב-2030.",
+        "מה SPFI עוד לא יודעת: כמה 2026 תגדל כשיגיעו שורות מאוחרות; כמה מהעלייה של IRENA ב-2025 הייתה הספק חדש ולא החלפת מקור; כמה מהסך הארצי נמצא על גגות ולא בשדות; וכמה חשמל ייצר הצי ב-2026."
       ]
     },
     "type": {
@@ -5621,49 +5995,51 @@
         "name": "IRENA — Renewable capacity statistics 2026, © IRENA 2026"
       },
       {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+        "name": "Energy Ministry — national strategic plan for renewables to 2035, draft, May 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/bipua2024",
+        "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition (SPFI calculation by month of commercial operation)"
+      },
+      {
+        "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low, 11 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-solar-month-by-month-2020-2026/",
+        "name": "SPFI — Israeli solar month by month, 14 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-winter-sunlight-haifa-bet-dagan/",
+        "name": "SPFI — A winter day in Haifa brings about a third of July's sunlight, 14 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-solar-targets-vs-connections-2026/",
+        "name": "SPFI — Targets against delivery, 11 Nov 2026"
+      },
+      {
         "url": "https://www.eia.gov/tools/faqs/faq.php?id=101&t=3",
         "name": "EIA — Capacity and electricity generation"
       }
     ],
     "glossary": [
       {
-        "id": "capacity",
+        "id": "installed-capacity",
         "term": {
           "en": "Installed capacity",
           "he": "הספק מותקן"
         },
         "definition": {
-          "en": "The rated power of generating equipment; it does not state the energy produced over a year.",
-          "he": "ההספק הנקוב של מתקני הייצור; הוא אינו מציין כמה אנרגיה הופקה בשנה."
-        }
-      },
-      {
-        "id": "photovoltaics",
-        "term": {
-          "en": "Photovoltaics (PV)",
-          "he": "פוטו־וולטאיקה"
-        },
-        "definition": {
-          "en": "Technology that converts light directly into electricity using solar cells.",
-          "he": "טכנולוגיה שממירה אור ישירות לחשמל באמצעות תאים סולאריים."
-        }
-      },
-      {
-        "id": "generation",
-        "term": {
-          "en": "Electricity generation",
-          "he": "ייצור חשמל"
-        },
-        "definition": {
-          "en": "Electrical energy produced during a period, usually expressed in kWh, MWh or GWh.",
-          "he": "אנרגיה חשמלית שהופקה בתקופה מסוימת, בדרך כלל בקוט״ש, במגה־ואט־שעה או בגיגה־ואט־שעה."
+          "en": "The rated power of equipment in place at a given date, not the electricity it produces over time.",
+          "he": "ההספק הנקוב של ציוד מותקן בתאריך מסוים, לא החשמל שהוא מייצר לאורך זמן."
         }
       }
     ],
     "images": [
       {
         "src": "/assets/charts/irena-israel-pv-2016-2025-en.svg",
-        "afterParagraph": 1,
+        "afterParagraph": 2,
         "alt": {
           "en": "Column chart of Israel’s solar PV capacity in megawatts: 900 in 2016, 1,000 in 2017, 1,340 in 2018, 1,890 in 2019, 2,410 in 2020, 3,349 in 2021, 4,390 in 2022, 5,274 in 2023 (all IRENA estimates), 5,363 in 2024 (unofficial source) and 7,121 in 2025 (official source)."
         },
@@ -5679,7 +6055,7 @@
       },
       {
         "src": "/assets/charts/irena-israel-pv-2016-2025-he.svg",
-        "afterParagraph": 1,
+        "afterParagraph": 2,
         "alt": {
           "he": "תרשים עמודות של ההספק הפוטו־וולטאי בישראל במגה־ואט: 900 ב־2016, 1,000 ב־2017, 1,340 ב־2018, 1,890 ב־2019, 2,410 ב־2020, 3,349 ב־2021, 4,390 ב־2022, 5,274 ב־2023 (כולם הערכות IRENA), 5,363 ב־2024 (מקור לא רשמי) ו־7,121 ב־2025 (מקור רשמי)."
         },
@@ -5693,55 +6069,321 @@
           "note": "SPFI original chart from public data"
         }
       }
+    ],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "Israel's solar in numbers: what each count measures",
+          "he": "הסולארי בישראל במספרים: מה כל ספירה מודדת"
+        },
+        "headers": {
+          "en": [
+            "Count",
+            "Figure",
+            "What it measures",
+            "As of"
+          ],
+          "he": [
+            "ספירה",
+            "נתון",
+            "מה היא מודדת",
+            "נכון ל-"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "IRENA, solar PV",
+              "7,121 MW (5,363 MW a year earlier)",
+              "Net installed capacity at year end",
+              "End of 2025"
+            ],
+            [
+              "IRENA, concentrated solar power",
+              "242 MW",
+              "Mirror plants, counted apart from PV",
+              "End of 2025"
+            ],
+            [
+              "Energy Ministry draft 2035 plan",
+              "About 8 GW",
+              "Renewable capacity, almost all solar",
+              "End of 2025"
+            ],
+            [
+              "Electricity Authority register",
+              "1,287 MW",
+              "PV entering commercial operation during 2025",
+              "October 2026 edition"
+            ],
+            [
+              "Electricity Authority register",
+              "681 MW (1,034 MW a year earlier)",
+              "PV entering commercial operation, Jan to Oct 2026",
+              "October 2026 edition"
+            ],
+            [
+              "Authority data reported by Calcalist",
+              "612 MW; year expected below 850 MW",
+              "Solar connected, Jan to Sep 2026",
+              "11 Nov 2026"
+            ],
+            [
+              "Energy Ministry draft 2035 plan",
+              "More than 16%",
+              "Renewables' share of electricity consumption",
+              "End of 2025"
+            ]
+          ],
+          "he": [
+            [
+              "IRENA, סולארי פוטו-וולטאי",
+              "7,121 מגה-וואט (5,363 שנה קודם)",
+              "הספק מותקן נטו בסוף השנה",
+              "סוף 2025"
+            ],
+            [
+              "IRENA, אנרגיה סולארית מרוכזת",
+              "242 מגה-וואט",
+              "תחנות מראות, נספרות בנפרד מפוטו-וולטאי",
+              "סוף 2025"
+            ],
+            [
+              "טיוטת תוכנית 2035 של משרד האנרגיה",
+              "כ-8 ג'יגה-וואט",
+              "הספק מתחדש, כמעט כולו סולארי",
+              "סוף 2025"
+            ],
+            [
+              "מרשם רשות החשמל",
+              "1,287 מגה-וואט",
+              "פוטו-וולטאי שנכנס להפעלה מסחרית במהלך 2025",
+              "מהדורת אוקטובר 2026"
+            ],
+            [
+              "מרשם רשות החשמל",
+              "681 מגה-וואט (1,034 שנה קודם)",
+              "פוטו-וולטאי שנכנס להפעלה מסחרית, ינואר עד אוקטובר 2026",
+              "מהדורת אוקטובר 2026"
+            ],
+            [
+              "נתוני הרשות לפי כלכליסט",
+              "612 מגה-וואט; השנה צפויה מתחת ל-850",
+              "סולארי שחובר, ינואר עד ספטמבר 2026",
+              "11 בנובמבר 2026"
+            ],
+            [
+              "טיוטת תוכנית 2035 של משרד האנרגיה",
+              "יותר מ-16%",
+              "נתח המתחדשות בצריכת החשמל",
+              "סוף 2025"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Stock and additions are different measures; the rows cannot be added or subtracted from each other.",
+          "he": "מלאי ותוספות הם מדידות שונות; אי אפשר לחבר או לחסר את השורות זו מזו."
+        }
+      }
     ]
   },
   {
     "id": "israel-solar-company-roles",
     "topic": "industry",
     "title": {
-      "en": "Who does what in Israeli solar?",
-      "he": "מי עושה מה בענף הסולארי בישראל?"
+      "en": "Who does what in Israeli solar: the companies behind each job",
+      "he": "מי עושה מה בסולארי הישראלי: החברות שמאחורי כל תפקיד"
     },
     "excerpt": {
-      "en": "Enlight, Doral and Nofar illustrate the different jobs behind a solar project. A useful company guide starts with responsibilities rather than a league table.",
-      "he": "אנלייט, דוראל ונופר מדגימות את התפקידים השונים שמאחורי פרויקט סולארי. מדריך שימושי לחברות מתחיל בתחומי אחריות, לפני דירוגים."
+      "en": "An Israeli solar project passes through a dozen hands, from the developer that finds the land to the operator that balances the grid. SPFI names the companies in each role and sets out what the largest players report about their Israeli megawatts, with dates and units.",
+      "he": "פרויקט סולארי בישראל עובר דרך תריסר ידיים, מהיזם שמוצא את הקרקע ועד המפעיל שמאזן את הרשת. SPFI מציגה את החברות בכל תפקיד ואת מה שהשחקניות הגדולות מדווחות על המגה-וואטים שלהן בישראל, עם תאריכים ויחידות."
     },
     "body": {
       "en": [
-        "A company name on a solar site tells only part of its story. Who developed the project, who built it, who owns it, and who answers when production falls? Three companies with documented Israeli activity—Enlight, Doral and Nofar—offer a starting point for understanding these roles. They are selected as examples of overlapping activities, not as a ranking of size, service or investment quality.",
-        "Enlight presents its work as a chain running from development and engineering through finance, construction management and asset ownership. Its solar-project directory includes Israeli sites such as Halutziot and Orvim alongside projects abroad. That geography matters when reading a company portfolio: a global total does not describe Israel alone. A [[developer|developer]] can connect many stages of a project without manufacturing the panels it installs.",
-        "Doral describes Israeli activities on commercial roofs, water reservoirs, fish ponds and land, together with storage. Its separate electricity-supply business adds another role: contracting to sell electricity to customers. The distinction helps explain why two companies discussing solar may be offering different things. One conversation concerns hosting a generating installation; another concerns purchasing electricity. The exact relationship belongs in the project or supply agreement.",
-        "Nofar's Israel page explicitly combines development, ownership, [[epc|EPC]] and [[om|operations and maintenance]]. It lists rooftop, reservoir and land-based systems as well as storage. EPC covers engineering, procurement and construction; O&M concerns the operating years that follow. The page also groups some capacity figures as connected and ready to connect. That wording is a reason to check status before comparing portfolios, rather than counting every listed megawatt as already producing.",
-        "For a roof owner or local organisation, the practical next step is to map the offer onto those responsibilities. Who is the contracting party, who maintains the equipment, and which obligations survive a change of owner? For readers following the industry, dated project records and consistent categories are more informative than an unexplained top-ten list. A good company profile makes the work and accountability visible before it compares scale."
+        "Israel had 7,121 MW of solar panels at the end of 2025, according to IRENA's capacity statistics. Behind each megawatt sits a chain of jobs. Someone found the land or the roof, someone financed it, someone built it, someone owns it and sells the power, and state companies decide whether the grid can take it. In Israel one company often holds several of those jobs at once, which makes portfolios hard to compare. This guide names the companies in each role and lists what the largest players report about Israel. The figures are their own, taken from filings and releases, each with its date and unit. Companies count in different ways, so the table below is a guide to scale, not a ranking.",
+        "[[developer|Developers]] and [[ipp|independent power producers]] carry most of the risk. They secure land or roofs, take a project through planning and grid approval, raise the money, then own the plant for 20 to 25 years and sell its electricity under a fixed tariff, a tender price or a contract with a supplier. The listed leaders are Doral, Enlight, Energix and Nofar. OPC Energy and Shikun & Binui Energy, best known for gas-fired power stations, are building large solar and storage parks. Mashek Energy develops both. EDF power solutions Israel, part of the French utility EDF, won the state tender for the Dimona field. Teralight, Rapac Energy and PowerGen, the energy arm of the Generation Capital fund, are among the newer large owners.",
+        "Of the companies that publish Israeli figures, Doral reports the largest connected capacity: 820 MWp of panels and 1,592 MWh of storage at the end of 2025, with another 297 MWp and 1,130 MWh ready to connect. Enlight does not publish an Israeli megawatt total. It says a quarter of its 4.0 [[fgw|FGW]] operating portfolio is in Israel, which SPFI works out as about 1 FGW, a unit that mixes generation and storage. Energix reports 528 MWp and 411 MWh operating in Israel in its August report. Nofar's Israel page gives 339 MW connected and ready to connect, including 100 MW of floating solar, but carries no date. No public register ranks owners: the Electricity Authority's list of connected facilities gives capacity and dates, not company names.",
+        "Several of the largest single projects belong to companies outside that group. Teralight's Ta'anach 1, about 150 MW in the Jezreel Valley, entered commercial operation in early 2025; Teralight holds 51% and the insurer Migdal 49%. EDF's 265 MW field near Dimona reached financial close in May 2026, with power expected in late 2028 or early 2029. OPC's Ramat Beka, 600 MW of panels with about 4,200 MWh of storage, expects financial close in the first half of 2027. Rapac Energy and Shamir Energy closed NIS 800 million of financing from Israel Discount Bank in February 2026 for 174 MW and 974 MWh south of Beersheba. Ownership is still moving: in July 2026 Generation Capital agreed to buy Shikun & Binui Energy for NIS 4.45 billion, a deal that needs the Electricity Authority's approval.",
+        "[[epc|EPC]] contractors design the plant, buy its equipment and build it. [[om|Operations and maintenance]] teams keep it running afterwards. The big developers do part of this themselves: Nofar's Israel page lists EPC and O&M among its own jobs, and Enlight describes managing construction in-house. Many smaller installers serve homes and businesses. Public tenders show what a builder must prove. Rahat's December tender for a solar-heat roof asked for contractor classification 160 or 191 and at least 200 kW built or maintained since 2022. The register of connected facilities does not name builders, so there is no public count of who built what.",
+        "Most panels on Israeli roofs and fields are made with Chinese technology. Ta'anach 1 used about 230,000 Trina Solar modules on Trina trackers, a supply deal Trina called the largest of its kind in Israel in 2023. Israeli makers work around the panel. SolarEdge, a Nasdaq-listed Israeli company, makes inverters and power optimizers; in December 2024 it closed its utility-scale battery division to focus on solar. Apollo Power makes lightweight flexible panels, and its subsidiary SolarPaint reported a NIS 3.8 million order in October 2026 for canopies over Tel Aviv sports courts. Ecoppia makes robots that clean panels without water.",
+        "Storage is where the next money is going. Ormat and Allied Infrastructure won two 15-year tolling agreements for 300 MW and 1,200 MWh of batteries, due to operate in 2028. Enlight began building the Ohad high-voltage storage project, 193 FMW, in the third quarter of 2026. Energix lists the 400 MWh Yasif battery among projects under construction or about to start. Nofar reported in November that its first Israeli storage project had connected, and it has signed a 15-year deal to sell Cellcom Energy power from about 100 MW and 500 MWh of planned batteries. Arava Power and Kibbutz Hatzerim plan a battery of more than 60 MWh inside the kibbutz's own network. The country's two pumped-storage plants, Gilboa at 300 MW and Kochav HaYarden at 344 MW, predate all of them.",
+        "[[agripv|AgriPV]], panels above working farmland, has its own cast. Doral runs the vineyard site at Ma'ale Gilboa, which the register lists at 10 MW from February 2026, and in October reported permission to plan about 150 MW and 800 MWh of AgriPV at Hadarei She'an. In November the cabinet let PowerGen plan a field on land of Gesher HaZiv and Eilon, and Nofar one at Shokeda. On 14 December the National Infrastructure Committee moved Mashek Energy's plan of about 100 MW at Nir Yitzhak towards public objections. Kibbutzim and moshavim supply the land and sometimes take a share in the project; under the Registrar of Cooperative Societies' 2026 procedure, such a deal needs a vote of the general assembly.",
+        "Electricity suppliers sell power to customers, and the panels behind it may belong to someone else. Doral runs a supply business alongside its plants. Cellcom Energy buys storage-backed power from Nofar. nGrid will supply Kibbutz Hatzerim and buy the output of its battery, pricing electricity for each of the day's 48 half-hours. For a business choosing a supplier, the contract that matters is the supply agreement, not the name on the solar field.",
+        "The money comes from banks, insurers and funds. Israel Discount Bank financed Rapac's Negev project. Migdal owns 49% of Ta'anach 1. Noy Fund owns half of Shikun & Binui's new 150 MW Ashalim project and the Megalim solar tower at Ashalim. Meitav agreed in July to invest NIS 200 million for 8.7% of Nofar Israel, which values Nofar's Israeli arm at about NIS 2.3 billion by SPFI's arithmetic. Mutual funds hold the listed developers: Funder counted 152 funds holding Mashek Energy shares.",
+        "The state decides whether any of this connects. The Israel Electric Corporation runs the transmission and distribution lines and connects new plants. Noga, a government company created in the 2018 reform, took over system operation from it and runs the wholesale market. The Electricity Authority sets tariffs and connection quotas and publishes the register. The Energy Ministry sets targets, the Israel Land Authority allocates state land and the Planning Administration keeps the AgriPV plan register. A few kibbutzim, Hatzerim among them, run their own local networks. In the first nine months of 2026, Calcalist reported, 54% of the solar capacity that asked to connect was refused, reportedly because of grid limits.",
+        "Read the table with three cautions. Units differ: MWp is panel capacity (DC), MW AC is what reaches the grid, and FGW is Enlight's own unit, gigawatts plus gigawatt-hours divided by 3.5. Stages differ: connected, ready to connect, under construction and pre-construction are separate steps, and companies group them in different ways. Dates differ, from December 2025 to November 2026. The rows should not be added together.",
+        "What SPFI does not know yet: Enlight's Israeli operating capacity in MW and MWh; a dated figure for Nofar Israel; whether Teralight's Ta'anach 2 connected in the second half of 2026 as planned; and who owns the tens of thousands of rooftop systems on Israeli homes, which no public list shows. SPFI will update this guide as companies report. Corrections from the companies themselves are welcome."
       ],
       "he": [
-        "שם החברה המופיע באתר סולארי מספר רק חלק מהסיפור. מי יזם את הפרויקט, מי בנה אותו, מי מחזיק בו ומי מטפל בירידה בייצור? שלוש חברות בעלות פעילות ישראלית מתועדת—אנלייט, דוראל ונופר—מציעות נקודת פתיחה להבנת התפקידים. הן נבחרו כדוגמאות לפעילויות שחופפות בחלקן, ולא כדירוג של גודל, איכות שירות או כדאיות השקעה.",
-        "אנלייט מציגה שרשרת פעילות הכוללת ייזום והנדסה, מימון, ניהול הקמה ובעלות על נכסים. במאגר הפרויקטים הסולאריים שלה מופיעים אתרים ישראליים כמו חלוציות ועורבים, לצד פרויקטים בחו״ל. הגאוגרפיה חשובה בקריאת תיק פעילות: נתון עולמי אינו מתאר את ישראל לבדה. [[developer|יזם]] יכול לחבר בין שלבים רבים בפרויקט בלי לייצר בעצמו את הפאנלים המותקנים בו.",
-        "דוראל מתארת פעילות ישראלית על גגות מסחריים, מאגרי מים, בריכות דגים וקרקע, לצד אגירה. עסקי אספקת החשמל שהיא מציגה בנפרד מוסיפים תפקיד נוסף: התקשרות למכירת חשמל ללקוחות. ההבחנה מסבירה מדוע שתי חברות המדברות על סולארי עשויות להציע דברים שונים. שיחה אחת עוסקת בהקמת מתקן ייצור אצל בעל נכס; אחרת ברכישת חשמל. את היחסים המדויקים צריך למצוא בהסכם הפרויקט או האספקה.",
-        "עמוד ישראל של נופר משלב במפורש ייזום, בעלות, [[epc|תכנון, רכש והקמה]] ו[[om|הפעלה ותחזוקה]]. החברה מציינת מערכות על גגות, מאגרים וקרקע וכן אגירה. EPC מתייחס להנדסה, לרכש ולבנייה; O&M לשנות הפעילות שאחריהן. העמוד גם מאגד חלק מנתוני ההספק תחת מחוברים ומוכנים לחיבור. הניסוח הזה מצדיק בדיקת סטטוס לפני השוואת תיקים, במקום לספור כל מגה־ואט שמופיע כמייצר בפועל.",
-        "עבור בעל גג או ארגון מקומי, הצעד המעשי הבא הוא להתאים את ההצעה לתחומי האחריות האלה. מי הצד החתום, מי מתחזק את הציוד ואילו התחייבויות נמשכות אם הבעלות מתחלפת? עבור מי שעוקבים אחר הענף, רישומי פרויקטים מתוארכים וקטגוריות עקביות מועילים יותר מרשימת עשר מובילות ללא הסבר. פרופיל חברה טוב מבהיר תחילה את העבודה והאחריות, ורק אחר כך משווה היקפים."
+        "לפי נתוני הקיבולת של IRENA, בסוף 2025 היו בישראל 7,121 מגה-וואט של פאנלים סולאריים. מאחורי כל מגה-וואט עומדת שרשרת של תפקידים. מישהו מצא את הקרקע או את הגג, מישהו מימן, מישהו בנה, מישהו מחזיק במתקן ומוכר את החשמל, וחברות ממשלתיות מחליטות אם הרשת יכולה לקלוט אותו. בישראל חברה אחת מחזיקה לעיתים קרובות בכמה מהתפקידים האלה יחד, ולכן קשה להשוות בין תיקי פעילות. המדריך הזה מציג את החברות בכל תפקיד ואת מה שהשחקניות הגדולות מדווחות על פעילותן בישראל. הנתונים הם של החברות עצמן, מתוך דוחות והודעות, כל אחד עם התאריך והיחידה שלו. החברות סופרות בדרכים שונות, ולכן הטבלה שלהלן מראה סדרי גודל ואינה דירוג.",
+        "[[developer|יזמים]] ו[[ipp|יצרני חשמל פרטיים]] נושאים ברוב הסיכון. הם משיגים קרקע או גגות, מעבירים את הפרויקט תכנון ואישור חיבור לרשת, מגייסים את הכסף, ואז מחזיקים במתקן 20 עד 25 שנה ומוכרים את החשמל בתעריף קבוע, במחיר מכרז או בחוזה עם ספק. המובילות הנסחרות הן דוראל, אנלייט, אנרג'יקס ונופר. או.פי.סי אנרג'יה ושיכון ובינוי אנרגיה, המוכרות בעיקר מתחנות כוח בגז, בונות פארקים גדולים של סולארי ואגירה. משק אנרגיה מפתחת את שני הסוגים. EDF power solutions ישראל, חלק מחברת החשמל הצרפתית EDF, זכתה במכרז המדינה לשדה בדימונה. טרהלייט, רפק אנרגיה ופאוורג'ן, זרוע האנרגיה של קרן ג'נריישן קפיטל, הן מהבעלים הגדולים החדשים יותר.",
+        "מבין החברות שמפרסמות נתונים לישראל, דוראל מדווחת על ההספק המחובר הגדול ביותר: 820 מגה-וואט שיא של פאנלים ו-1,592 מגה-וואט-שעה של אגירה בסוף 2025, ועוד 297 מגה-וואט שיא ו-1,130 מגה-וואט-שעה מוכנים לחיבור. אנלייט אינה מפרסמת סך מגה-וואט לישראל. היא מציינת שרבע מתיק המתקנים הפעילים שלה, 4.0 [[fgw|FGW]], נמצא בישראל, ולפי חישוב של SPFI זה כ-1 FGW, יחידה שמערבת ייצור ואגירה. אנרג'יקס מדווחת בדוח אוגוסט על 528 מגה-וואט שיא ו-411 מגה-וואט-שעה פעילים בישראל. בעמוד ישראל של נופר מופיעים 339 מגה-וואט מחוברים ומוכנים לחיבור, כולל 100 מגה-וואט סולארי צף, אבל בלי תאריך. אין מרשם ציבורי שמדרג בעלים: רשימת המתקנים המחוברים של רשות החשמל מציגה הספק ותאריכים, לא שמות חברות.",
+        "כמה מהפרויקטים הבודדים הגדולים ביותר שייכים לחברות מחוץ לקבוצה הזאת. תענך 1 של טרהלייט, כ-150 מגה-וואט בעמק יזרעאל, נכנס להפעלה מסחרית בתחילת 2025; לטרהלייט 51% ולחברת הביטוח מגדל 49%. השדה של EDF ליד דימונה, 265 מגה-וואט, הגיע לסגירה פיננסית במאי 2026, והחשמל צפוי בסוף 2028 או בתחילת 2029. רמת בקע של או.פי.סי, 600 מגה-וואט של פאנלים עם כ-4,200 מגה-וואט-שעה אגירה, צופה סגירה פיננסית במחצית הראשונה של 2027. רפק אנרגיה ושמיר אנרגיה סגרו בפברואר 2026 מימון של 800 מיליון ש\"ח מבנק דיסקונט ל-174 מגה-וואט ו-974 מגה-וואט-שעה דרומית לבאר שבע. גם הבעלות עדיין זזה: ביולי 2026 הסכימה ג'נריישן קפיטל לרכוש את שיכון ובינוי אנרגיה תמורת 4.45 מיליארד ש\"ח, עסקה הטעונה אישור רשות החשמל.",
+        "קבלני [[epc|תכנון, רכש והקמה]] מתכננים את המתקן, קונים את הציוד ובונים אותו. צוותי [[om|הפעלה ותחזוקה]] מחזיקים אותו פועל אחר כך. היזמים הגדולים עושים חלק מזה בעצמם: בעמוד ישראל של נופר מופיעים הקמה ותחזוקה בין תפקידיה, ואנלייט מתארת ניהול הקמה בבית. מתקינים קטנים רבים משרתים בתים ועסקים. מכרזים ציבוריים מראים מה קבלן צריך להוכיח: מכרז רהט מדצמבר לגג שמייצר חשמל וחום דרש סיווג קבלני 160 או 191 ולפחות 200 קילו-וואט שהוקמו או תוחזקו מאז 2022. מרשם המתקנים המחוברים אינו מציין קבלנים, ולכן אין ספירה ציבורית של מי בנה מה.",
+        "רוב הפאנלים על גגות ושדות בישראל מיוצרים בטכנולוגיה סינית. בתענך 1 הותקנו כ-230,000 מודולים של טרינה סולאר על עוקבים של טרינה, עסקת אספקה שטרינה כינתה ב-2023 הגדולה מסוגה בישראל. יצרנים ישראלים פועלים סביב הפאנל. סולאראדג', חברה ישראלית הנסחרת בנאסד\"ק, מייצרת ממירים ומייעלי הספק; בדצמבר 2024 סגרה את חטיבת הסוללות לרשת כדי להתמקד בסולארי. אפולו פאוור מייצרת פאנלים גמישים וקלים, וחברת הבת שלה סולארפיינט דיווחה באוקטובר 2026 על הזמנה של 3.8 מיליון ש\"ח לקירוי מגרשי ספורט בתל אביב. אקופיה מייצרת רובוטים שמנקים פאנלים בלי מים.",
+        "האגירה היא המקום שאליו הולך הכסף הבא. אורמת ואלייד תשתיות זכו בשני הסכמי הפעלה ל-15 שנה ל-300 מגה-וואט ו-1,200 מגה-וואט-שעה של סוללות, שצפויות לפעול ב-2028. אנלייט החלה ברבעון השלישי של 2026 לבנות את פרויקט האגירה במתח עליון אוהד, 193 FMW. אנרג'יקס מונה את סוללת יאסיף, 400 מגה-וואט-שעה, בין הפרויקטים בהקמה או לקראתה. נופר דיווחה בנובמבר שפרויקט האגירה הישראלי הראשון שלה חובר, והיא חתמה על עסקה ל-15 שנה למכירת חשמל לסלקום אנרג'י מכ-100 מגה-וואט ו-500 מגה-וואט-שעה של סוללות מתוכננות. ערבה פאוור וקיבוץ חצרים מתכננים סוללה של יותר מ-60 מגה-וואט-שעה בתוך רשת החשמל של הקיבוץ. שתי תחנות האגירה השאובה בארץ, גלבוע 300 מגה-וואט וכוכב הירדן 344 מגה-וואט, קדמו לכולן.",
+        "ל[[agripv|אגרו-וולטאיקה]], פאנלים מעל שטח חקלאי פעיל, יש שחקנים משלה. דוראל מפעילה את אתר הכרם במעלה גלבוע, שהמרשם מציג כ-10 מגה-וואט מפברואר 2026, ובאוקטובר דיווחה על היתר לתכנן כ-150 מגה-וואט ו-800 מגה-וואט-שעה אגרו-וולטאיים בהדרי שאן. בנובמבר התירה הממשלה לפאוורג'ן לתכנן שדה על אדמות גשר הזיו ואילון, ולנופר שדה בשוקדה. ב-14 בדצמבר העבירה הוועדה לתשתיות לאומיות את תוכנית משק אנרגיה, כ-100 מגה-וואט בניר יצחק, לקראת הגשת התנגדויות. קיבוצים ומושבים מספקים את הקרקע ולעיתים מקבלים חלק בפרויקט; לפי נוהל רשם האגודות השיתופיות מ-2026, עסקה כזו טעונה הצבעה של האספה הכללית.",
+        "ספקי חשמל מוכרים חשמל ללקוחות, והפאנלים שמאחוריו יכולים להיות של מישהו אחר. דוראל מפעילה עסק אספקה לצד המתקנים שלה. סלקום אנרג'י קונה מנופר חשמל שמגובה באגירה. nGrid תספק את קיבוץ חצרים ותקנה את תפוקת הסוללה שלו, ותתמחר חשמל לכל אחת מ-48 חצאי השעה ביממה. לעסק שבוחר ספק, החוזה שקובע הוא הסכם האספקה, לא השם על השדה הסולארי.",
+        "הכסף מגיע מבנקים, מחברות ביטוח ומקרנות. בנק דיסקונט מימן את הפרויקט של רפק בנגב. מגדל מחזיקה 49% מתענך 1. קרן נוי מחזיקה מחצית מפרויקט אשלים החדש של שיכון ובינוי, 150 מגה-וואט, ואת מגדל השמש מגלים באשלים. מיטב הסכימה ביולי להשקיע 200 מיליון ש\"ח תמורת 8.7% מנופר ישראל, כלומר שווי של כ-2.3 מיליארד ש\"ח לזרוע הישראלית של נופר, לפי חישוב של SPFI. קרנות נאמנות מחזיקות במניות היזמים הנסחרים: Funder מנה 152 קרנות שמחזיקות במניות משק אנרגיה.",
+        "המדינה מחליטה אם משהו מזה יתחבר. חברת החשמל מפעילה את קווי ההולכה והחלוקה ומחברת מתקנים חדשים. נגה, חברה ממשלתית שהוקמה ברפורמה של 2018, קיבלה ממנה את ניהול המערכת ומפעילה את השוק הסיטונאי. רשות החשמל קובעת תעריפים ומכסות חיבור ומפרסמת את המרשם. משרד האנרגיה קובע יעדים, רשות מקרקעי ישראל מקצה קרקע של המדינה ומינהל התכנון מחזיק את מרשם התוכניות האגרו-וולטאיות. כמה קיבוצים, ביניהם חצרים, מפעילים רשת מקומית משלהם. בתשעת החודשים הראשונים של 2026, לפי כלכליסט, 54% מההספק הסולארי שביקש להתחבר נדחה, לפי הדיווח בגלל מגבלות רשת.",
+        "כדאי לקרוא את הטבלה בשלוש הסתייגויות. היחידות שונות: MWp הוא הספק הפאנלים (DC), MW AC הוא מה שמגיע לרשת, ו-FGW היא יחידה של אנלייט, ג'יגה-וואט ועוד ג'יגה-וואט-שעה חלקי 3.5. השלבים שונים: מחובר, מוכן לחיבור, בהקמה ולפני הקמה הם צעדים נפרדים, והחברות מקבצות אותם בדרכים שונות. גם התאריכים שונים, מדצמבר 2025 עד נובמבר 2026. אין לחבר את השורות זו לזו.",
+        "מה SPFI עוד לא יודעת: ההספק הפעיל של אנלייט בישראל במגה-וואט ובמגה-וואט-שעה; נתון מתוארך לנופר ישראל; האם תענך 2 של טרהלייט התחבר במחצית השנייה של 2026 כמתוכנן; ומי מחזיק בעשרות אלפי המערכות על גגות בתים בישראל, שאף רשימה ציבורית אינה מציגה. SPFI תעדכן את המדריך ככל שהחברות ידווחו. תיקונים מהחברות עצמן יתקבלו בברכה."
       ]
     },
     "type": {
-      "en": "Technology explained",
-      "he": "טכנולוגיה בגובה העיניים"
+      "en": "Guide",
+      "he": "מדריך"
     },
     "sources": [
       {
-        "url": "https://enlightenergy.com/data/solar/",
-        "name": "Enlight Renewable Energy — solar project directory and activity navigation"
+        "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
+        "name": "IRENA — Renewable capacity statistics 2026 (Israel PV 7,121 MW in 2025), © IRENA 2026"
       },
       {
-        "url": "https://doral-energy.com/en/solutions/solar-energy-and-storage/",
-        "name": "Doral Energy — Israeli solar and storage activities"
+        "url": "https://doral-energy.com/wp-content/uploads/2026/05/DORAL-Earnings-Presentation-2025_eng_20.4.26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+        "name": "Doral — Q4 and full year 2025 earnings presentation, 20 Apr 2026 (Israel figures as of 31 Dec 2025)"
       },
       {
         "url": "https://doral-energy.com/en/solutions/green-electricity-provider/",
         "name": "Doral Energy — electricity supply activities"
       },
       {
+        "url": "https://doral-energy.com/projects/%D7%9E%D7%90%D7%92%D7%A8-%D7%91%D7%97%D7%9F-%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%93%D7%95%D7%A8%D7%90%D7%9C/",
+        "name": "Doral — Bahan reservoir project"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/0001922641/000117891326004975/exhibit_99-1.htm",
+        "name": "Enlight Renewable Energy — third quarter 2026 results, Form 6-K exhibit 99.1, 3 Nov 2026"
+      },
+      {
+        "url": "https://enlightenergy.com/data/solar/",
+        "name": "Enlight Renewable Energy — solar project directory"
+      },
+      {
+        "url": "https://energix-group.com/wp-content/uploads/2026/08/P1765402-00.pdf",
+        "name": "Energix — quarterly report for the six months to 30 Jun 2026 (English translation), approved 12 Aug 2026"
+      },
+      {
         "url": "https://www.nofar-energy.com/world-wide/israel",
-        "name": "Nofar Energy — Israel business and project roles"
+        "name": "Nofar Energy — Israel page (read 19 Dec 2026)"
+      },
+      {
+        "url": "https://funder.co.il/article/216116",
+        "name": "Funder — Nofar Energy's third quarter 2026, 26 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://solarquarter.com/2026/07/06/nofar-energy-signs-15-year-electricity-storage-deal-with-cellcom-energy-in-israel/",
+        "name": "SolarQuarter — Nofar Energy signs 15-year electricity storage deal with Cellcom Energy, 6 Jul 2026"
+      },
+      {
+        "url": "https://dealroom.co/news/140376-meitav-to-invest-65m-in-nofar-israel-for-8-7-stake/",
+        "name": "Dealroom — Meitav to invest NIS 200 million in Nofar Israel for 8.7%, 22 Jul 2026"
+      },
+      {
+        "url": "https://solarquarter.com/2025/02/10/teralight-begins-commercial-operation-of-150-mw-taanach-1-solar-project-expands-renewable-energy-in-israel/",
+        "name": "SolarQuarter — Teralight begins commercial operation of Ta'anach 1, 10 Feb 2025"
+      },
+      {
+        "url": "https://www.aap.com.au/aapreleases/cision20230709ae52669",
+        "name": "Trina Solar — module and tracker deal with Teralight for Ta'anach, 10 Jul 2023"
+      },
+      {
+        "url": "https://www.prnewswire.com/il/news-releases/opc-energy-reports-strong-third-quarter-2026-financial-results-with-a-54-rise-in-consolidated-ebitda-to-237-million-and-adjusted-net-income-surging-121-to-126-million-302934795.html",
+        "name": "OPC Energy — third quarter 2026 results, 10 Nov 2026"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001550783",
+        "name": "Globes — Generation Capital wins battle for Shikun & Binui Energy, 29 Jul 2026"
+      },
+      {
+        "url": "https://solarquarter.com/2026/01/09/shikun-binui-energy-to-develop-150-mw-solar-storage-project-in-israels-ashalim-region",
+        "name": "SolarQuarter — Shikun & Binui Energy and Noy Fund's 150 MW Ashalim project, 9 Jan 2026"
+      },
+      {
+        "url": "https://www.funder.co.il/article/216154",
+        "name": "Funder — Mashek Energy's third quarter 2026, 27 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.funder.co.il/article/218186",
+        "name": "Funder — committee moves Mashek Energy's 100 MW agrivoltaic plan towards objections, 17 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001541830",
+        "name": "Globes — EDF closes financing for Israel's biggest solar field, 3 May 2026"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001533778",
+        "name": "Globes — Rapac Energy and Shamir Energy close financing for Negev solar and storage, 3 Feb 2026"
+      },
+      {
+        "url": "https://www.bizportal.co.il/capitalmarket/news/article/20025712",
+        "name": "Bizportal — PowerGen buys Yevulei Shemesh, 1 Jan 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.energy-storage.news/ormat-technologies-awarded-tolling-agreements-for-two-israeli-bess-totalling-300mw-1200mwh",
+        "name": "Energy-Storage.News — Ormat awarded tolling agreements for 300 MW / 1,200 MWh in Israel, 20 Feb 2025"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-china-solar-technology-export-controls/",
+        "name": "SPFI — China locks up the recipe, not the panels, 19 Oct 2026"
+      },
+      {
+        "url": "https://www.noyfund.co.il/projects",
+        "name": "Noy Fund — projects, including Megalim at Ashalim"
+      },
+      {
+        "url": "https://www.pv-tech.org/solaredge-battery-closures-focus-core-solar-solar-tied-batteries-ceo",
+        "name": "PV Tech — SolarEdge closes its storage division to focus on solar, 4 Dec 2024"
+      },
+      {
+        "url": "https://tlvonline.co.il/%D7%A7%D7%99%D7%A8%D7%95%D7%99-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99-%D7%9E%D7%92%D7%A8%D7%A9%D7%99-%D7%A1%D7%A4%D7%95%D7%A8%D7%98/",
+        "name": "Tel Aviv Online — NIS 3.8 million order for solar canopies on Tel Aviv courts, 25 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.ecoppia.com/about",
+        "name": "Ecoppia — company page"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+        "name": "Globes — Hatzerim, Arava Power and nGrid battery deal, 9 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.funder.co.il/article/217402",
+        "name": "Funder — Arava Power, Kibbutz Hatzerim and nGrid sign 20-year agreements, 9 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/capitalmarket/news/article/20044523",
+        "name": "Bizportal — Doral expands Hadarei She'an, 12 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://now.solar/2026/11/12/cabinet-approves-3-power-plants-2-solar-farms-globes-israel-business-news/",
+        "name": "Globes via Now.Solar — Cabinet approves 3 power plants, 2 solar farms, 11 Nov 2026"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/bipua2024",
+        "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "name": "Ministry of Energy and Infrastructure — energy storage policy, draft for comment, Nov 2026 (pumped storage figures)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/procurement-procedure-agudot/he/pirsomim_Agudot-web_Procurement-Procedure-agudot230926.pdf",
+        "name": "Registrar of Cooperative Societies — cooperative engagement procedure 2026"
+      },
+      {
+        "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+        "name": "Rahat Economic Company — framework tender 14/2026, entry conditions §12"
+      },
+      {
+        "url": "https://www.jewishpress.com/news/business-economy/iec-transfers-systems-operation-unit-to-noga/2021/11/01",
+        "name": "Jewish Press — IEC transfers its system operation unit to Noga"
+      },
+      {
+        "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+        "name": "Calcalist — solar connections in 2026 at a historic low, 11 Nov 2026 (Hebrew)"
       }
     ],
     "glossary": [
@@ -5754,6 +6396,28 @@
         "definition": {
           "en": "An organisation that advances a project from an opportunity towards a buildable, financed installation.",
           "he": "גוף המקדם הזדמנות לפרויקט לקראת מתקן שאפשר לממן ולהקים."
+        }
+      },
+      {
+        "id": "ipp",
+        "term": {
+          "en": "Independent power producer",
+          "he": "יצרן חשמל פרטי"
+        },
+        "definition": {
+          "en": "A private company that owns a power plant and sells its electricity, rather than a state utility.",
+          "he": "חברה פרטית שמחזיקה בתחנת כוח ומוכרת את החשמל שלה, ולא חברת חשמל ממשלתית."
+        }
+      },
+      {
+        "id": "fgw",
+        "term": {
+          "en": "FGW",
+          "he": "FGW"
+        },
+        "definition": {
+          "en": "Enlight's portfolio unit: gigawatts of generation plus gigawatt-hours of storage divided by 3.5. It is not a measure of grid capacity.",
+          "he": "יחידת התיק של אנלייט: ג'יגה-וואט של ייצור ועוד ג'יגה-וואט-שעה של אגירה חלקי 3.5. זו אינה מידה של הספק לרשת."
         }
       },
       {
@@ -5775,11 +6439,365 @@
         },
         "definition": {
           "en": "The monitoring, servicing and repairs needed during a system's operating life.",
-          "he": "הניטור, השירות והתיקונים הנדרשים במהלך שנות הפעילות של המערכת."
+          "he": "הניטור, השירות והתיקונים הנדרשים לאורך חיי המערכת."
+        }
+      },
+      {
+        "id": "agripv",
+        "term": {
+          "en": "AgriPV",
+          "he": "אגרו-וולטאיקה"
+        },
+        "definition": {
+          "en": "Solar panels built above land that keeps being farmed.",
+          "he": "פאנלים סולאריים שמוקמים מעל קרקע שממשיכה להיות מעובדת."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "date": "2026-12-20",
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "The jobs in an Israeli solar project and who does them",
+          "he": "התפקידים בפרויקט סולארי בישראל ומי ממלא אותם"
+        },
+        "headers": {
+          "en": [
+            "Role",
+            "What they do",
+            "Examples in Israel"
+          ],
+          "he": [
+            "תפקיד",
+            "מה הם עושים",
+            "דוגמאות בישראל"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Developer and owner",
+              "Finds land or roofs, gets planning and grid approval, raises money, owns the plant and sells its power",
+              "Doral, Enlight, Energix, Nofar, OPC Energy, Shikun & Binui Energy, Mashek Energy, EDF power solutions Israel, Teralight, PowerGen"
+            ],
+            [
+              "Builder (EPC) and installer",
+              "Designs the plant, buys the equipment and builds it",
+              "Developers' own construction teams, such as Nofar's and Enlight's; local installers for homes and businesses"
+            ],
+            [
+              "Operations, maintenance and cleaning",
+              "Monitors, repairs and cleans the plant for 20 to 25 years",
+              "Nofar (own O&M); Ecoppia (cleaning robots)"
+            ],
+            [
+              "Equipment maker",
+              "Makes panels, inverters, trackers and batteries",
+              "Trina Solar (Ta'anach 1 modules and trackers); SolarEdge (inverters, optimizers); Apollo Power (lightweight panels)"
+            ],
+            [
+              "Storage owner",
+              "Owns batteries that move solar power to the evening or serve the grid",
+              "Ormat with Allied Infrastructure; Enlight; Energix; Doral; Nofar; Arava Power with Kibbutz Hatzerim"
+            ],
+            [
+              "AgriPV partner",
+              "Builds panels over working farmland with a kibbutz or moshav",
+              "Doral (Ma'ale Gilboa, Hadarei She'an); Nofar (Shokeda); PowerGen (Gesher HaZiv, Eilon); Mashek Energy (Nir Yitzhak)"
+            ],
+            [
+              "Electricity supplier",
+              "Sells electricity to customers under contract",
+              "Doral; Cellcom Energy; nGrid"
+            ],
+            [
+              "Financier",
+              "Lends to or invests in projects and companies",
+              "Israel Discount Bank; Migdal; Noy Fund; Meitav; Generation Capital"
+            ],
+            [
+              "Grid operator",
+              "Runs transmission and distribution lines and connects plants",
+              "Israel Electric Corporation; a few kibbutz networks, such as Hatzerim"
+            ],
+            [
+              "System operator",
+              "Balances supply and demand and runs the wholesale market",
+              "Noga"
+            ],
+            [
+              "Regulators and the state",
+              "Set tariffs, quotas and targets; allocate land; keep planning records",
+              "Electricity Authority; Energy Ministry; Israel Land Authority; Planning Administration"
+            ]
+          ],
+          "he": [
+            [
+              "יזם ובעלים",
+              "מוצא קרקע או גגות, משיג אישורי תכנון וחיבור, מגייס כסף, מחזיק במתקן ומוכר את החשמל",
+              "דוראל, אנלייט, אנרג'יקס, נופר, או.פי.סי אנרג'יה, שיכון ובינוי אנרגיה, משק אנרגיה, EDF power solutions ישראל, טרהלייט, פאוורג'ן"
+            ],
+            [
+              "קבלן הקמה (EPC) ומתקין",
+              "מתכנן את המתקן, קונה את הציוד ובונה אותו",
+              "צוותי ההקמה של היזמים עצמם, כמו של נופר ושל אנלייט; מתקינים מקומיים לבתים ולעסקים"
+            ],
+            [
+              "הפעלה, תחזוקה וניקוי",
+              "מנטר, מתקן ומנקה את המתקן לאורך 20 עד 25 שנה",
+              "נופר (תחזוקה עצמית); אקופיה (רובוטים לניקוי)"
+            ],
+            [
+              "יצרן ציוד",
+              "מייצר פאנלים, ממירים, עוקבים וסוללות",
+              "טרינה סולאר (מודולים ועוקבים לתענך 1); סולאראדג' (ממירים ומייעלי הספק); אפולו פאוור (פאנלים קלים)"
+            ],
+            [
+              "בעלי אגירה",
+              "מחזיקים בסוללות שמעבירות חשמל סולארי לערב או משרתות את הרשת",
+              "אורמת עם אלייד תשתיות; אנלייט; אנרג'יקס; דוראל; נופר; ערבה פאוור עם קיבוץ חצרים"
+            ],
+            [
+              "שותף אגרו-וולטאי",
+              "מקים פאנלים מעל שטח חקלאי פעיל עם קיבוץ או מושב",
+              "דוראל (מעלה גלבוע, הדרי שאן); נופר (שוקדה); פאוורג'ן (גשר הזיו, אילון); משק אנרגיה (ניר יצחק)"
+            ],
+            [
+              "ספק חשמל",
+              "מוכר חשמל ללקוחות בחוזה",
+              "דוראל; סלקום אנרג'י; nGrid"
+            ],
+            [
+              "מממן",
+              "מלווה לפרויקטים ולחברות או משקיע בהם",
+              "בנק דיסקונט; מגדל; קרן נוי; מיטב; ג'נריישן קפיטל"
+            ],
+            [
+              "מפעיל הרשת",
+              "מפעיל קווי הולכה וחלוקה ומחבר מתקנים",
+              "חברת החשמל; כמה רשתות קיבוציות, כמו חצרים"
+            ],
+            [
+              "מנהל המערכת",
+              "מאזן בין ייצור לצריכה ומפעיל את השוק הסיטונאי",
+              "נגה"
+            ],
+            [
+              "רגולטורים והמדינה",
+              "קובעים תעריפים, מכסות ויעדים; מקצים קרקע; מנהלים רישומי תכנון",
+              "רשות החשמל; משרד האנרגיה; רשות מקרקעי ישראל; מינהל התכנון"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Roles overlap: most large developers also build, own and maintain their plants.",
+          "he": "התפקידים חופפים: רוב היזמים הגדולים גם בונים, מחזיקים ומתחזקים את המתקנים שלהם."
+        }
+      },
+      {
+        "afterParagraph": 3,
+        "caption": {
+          "en": "What the largest players report about their Israeli solar and storage",
+          "he": "מה השחקניות הגדולות מדווחות על הסולארי והאגירה שלהן בישראל"
+        },
+        "headers": {
+          "en": [
+            "Company",
+            "Listed",
+            "Israeli capacity as the company reports it",
+            "Israeli projects named",
+            "As of"
+          ],
+          "he": [
+            "חברה",
+            "נסחרת",
+            "הספק בישראל כפי שהחברה מדווחת",
+            "פרויקטים בישראל",
+            "נכון ל-"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "Doral",
+              "Tel Aviv",
+              "Connected 820 MWp + 1,592 MWh; ready to connect 297 MWp + 1,130 MWh; under or near construction 190 MWp + 1,044 MWh",
+              "Hadarei She'an, Ma'ale Gilboa, Bahan reservoir",
+              "31 Dec 2025"
+            ],
+            [
+              "Enlight",
+              "Tel Aviv, Nasdaq",
+              "Operating: 25% of a 4.0 FGW group portfolio, about 1 FGW (SPFI's arithmetic); under construction about 370 FMW; pre-construction about 572 FMW",
+              "Ohad storage (193 FMW) and Nahal Oz (56 FMW) under construction; Halutziot, Orvim",
+              "3 Nov 2026"
+            ],
+            [
+              "Energix",
+              "Tel Aviv",
+              "Operating 528 MWp + 411 MWh; under or near construction 17 MWp + 530 MWh; in development 430 MWp + 1,760 MWh",
+              "Yasif storage (400 MWh)",
+              "12 Aug 2026"
+            ],
+            [
+              "Nofar (Nofar Israel)",
+              "Tel Aviv (Nofar Energy)",
+              "Connected and ready to connect 339 MW, including 100 MW floating; no Israeli storage total given",
+              "Kibbutz Shuval storage; Shokeda AgriPV plan",
+              "Page undated, read 19 Dec 2026"
+            ],
+            [
+              "Teralight",
+              "Tel Aviv",
+              "Ta'anach 1 about 150 MW DC operating (51%; Migdal 49%); Ta'anach 2 104 MW + about 440 MWh and Maglan 340 MW + 1,110 MWh planned; all stages about 2,200 MW + 4,629 MWh",
+              "Ta'anach 1 and 2, Maglan",
+              "10 Feb 2025"
+            ],
+            [
+              "OPC Energy",
+              "Tel Aviv",
+              "Ramat Beka 600 MW + about 4,200 MWh in advanced development; financial close expected in the first half of 2027",
+              "Ramat Beka",
+              "10 Nov 2026"
+            ],
+            [
+              "Shikun & Binui Energy",
+              "Tel Aviv; sale to Generation Capital agreed",
+              "3.2 GW power portfolio including gas plants, no solar split given; Ashalim 150 MW + about 460 MWh with Noy Fund",
+              "Ashalim",
+              "29 Jul 2026"
+            ],
+            [
+              "Mashek Energy",
+              "Tel Aviv",
+              "Renewables and storage pipeline about 2,700 MW AC + about 14,100 MWh at all stages",
+              "Nir Yitzhak AgriPV plan, about 100 MW",
+              "27 Nov 2026"
+            ],
+            [
+              "EDF power solutions Israel",
+              "No (part of EDF)",
+              "Dimona 265 MW, financial close May 2026, power expected late 2028 or early 2029",
+              "Dimona",
+              "3 May 2026"
+            ],
+            [
+              "Rapac Energy with Shamir Energy",
+              "Not checked",
+              "174 MW + 974 MWh south of Beersheba, financial close February 2026",
+              "Negev project, not named",
+              "3 Feb 2026"
+            ],
+            [
+              "PowerGen (Generation Capital)",
+              "Tel Aviv (Generation Capital)",
+              "About 44 MW operating after buying Yevulei Shemesh; about 150 MW + 850 MWh in advanced development",
+              "Gesher HaZiv and Eilon AgriPV plan",
+              "1 Jan 2026"
+            ],
+            [
+              "Ormat with Allied Infrastructure",
+              "Not checked",
+              "300 MW / 1,200 MWh of batteries under two 15-year tolling agreements, operation expected 2028",
+              "Two sites, not named",
+              "20 Feb 2025"
+            ]
+          ],
+          "he": [
+            [
+              "דוראל",
+              "תל אביב",
+              "מחובר 820 MWp + 1,592 MWh; מוכן לחיבור 297 MWp + 1,130 MWh; בהקמה או לקראתה 190 MWp + 1,044 MWh",
+              "הדרי שאן, מעלה גלבוע, מאגר בחן",
+              "31 בדצמבר 2025"
+            ],
+            [
+              "אנלייט",
+              "תל אביב, נאסד\"ק",
+              "פעיל: 25% מתיק קבוצתי של 4.0 FGW, כ-1 FGW (חישוב SPFI); בהקמה כ-370 FMW; לפני הקמה כ-572 FMW",
+              "אגירה באוהד (193 FMW) ונחל עוז (56 FMW) בהקמה; חלוציות, עורבים",
+              "3 בנובמבר 2026"
+            ],
+            [
+              "אנרג'יקס",
+              "תל אביב",
+              "פעיל 528 MWp + 411 MWh; בהקמה או לקראתה 17 MWp + 530 MWh; בפיתוח 430 MWp + 1,760 MWh",
+              "אגירה ביאסיף (400 MWh)",
+              "12 באוגוסט 2026"
+            ],
+            [
+              "נופר (נופר ישראל)",
+              "תל אביב (נופר אנרג'י)",
+              "מחובר ומוכן לחיבור 339 MW, כולל 100 MW צף; אין סך אגירה לישראל",
+              "אגירה בקיבוץ שובל; תוכנית אגרו-וולטאית בשוקדה",
+              "עמוד ללא תאריך, נקרא ב-19 בדצמבר 2026"
+            ],
+            [
+              "טרהלייט",
+              "תל אביב",
+              "תענך 1 כ-150 MW DC פעיל (51%; מגדל 49%); תענך 2 104 MW + כ-440 MWh ומגלן 340 MW + 1,110 MWh מתוכננים; בכל השלבים כ-2,200 MW + 4,629 MWh",
+              "תענך 1 ו-2, מגלן",
+              "10 בפברואר 2025"
+            ],
+            [
+              "או.פי.סי אנרג'יה",
+              "תל אביב",
+              "רמת בקע 600 MW + כ-4,200 MWh בפיתוח מתקדם; סגירה פיננסית צפויה במחצית הראשונה של 2027",
+              "רמת בקע",
+              "10 בנובמבר 2026"
+            ],
+            [
+              "שיכון ובינוי אנרגיה",
+              "תל אביב; סוכמה מכירה לג'נריישן קפיטל",
+              "תיק ייצור של 3.2 GW כולל תחנות גז, בלי פילוח לסולארי; אשלים 150 MW + כ-460 MWh עם קרן נוי",
+              "אשלים",
+              "29 ביולי 2026"
+            ],
+            [
+              "משק אנרגיה",
+              "תל אביב",
+              "צבר מתחדשות ואגירה של כ-2,700 MW AC + כ-14,100 MWh בכל השלבים",
+              "תוכנית אגרו-וולטאית בניר יצחק, כ-100 MW",
+              "27 בנובמבר 2026"
+            ],
+            [
+              "EDF power solutions ישראל",
+              "לא (חלק מ-EDF)",
+              "דימונה 265 MW, סגירה פיננסית במאי 2026, חשמל צפוי בסוף 2028 או בתחילת 2029",
+              "דימונה",
+              "3 במאי 2026"
+            ],
+            [
+              "רפק אנרגיה עם שמיר אנרגיה",
+              "לא נבדק",
+              "174 MW + 974 MWh דרומית לבאר שבע, סגירה פיננסית בפברואר 2026",
+              "פרויקט בנגב, ללא שם",
+              "3 בפברואר 2026"
+            ],
+            [
+              "פאוורג'ן (ג'נריישן קפיטל)",
+              "תל אביב (ג'נריישן קפיטל)",
+              "כ-44 MW פעיל לאחר רכישת יבולי שמש; כ-150 MW + 850 MWh בפיתוח מתקדם",
+              "תוכנית אגרו-וולטאית בגשר הזיו ואילון",
+              "1 בינואר 2026"
+            ],
+            [
+              "אורמת עם אלייד תשתיות",
+              "לא נבדק",
+              "300 MW / 1,200 MWh סוללות בשני הסכמי הפעלה ל-15 שנה, הפעלה צפויה ב-2028",
+              "שני אתרים, ללא שם",
+              "20 בפברואר 2025"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Company figures from filings and releases, not checked against the Electricity Authority's register. MWp is panel (DC) capacity; MW AC is grid capacity; FGW is Enlight's unit (GW + GWh / 3.5). Figures cover whole projects unless the company says otherwise. Do not add the rows together.",
+          "he": "נתוני החברות מתוך דוחות והודעות, לא הוצלבו עם מרשם רשות החשמל. MWp הוא הספק הפאנלים (DC); MW AC הוא הספק לרשת; FGW היא יחידה של אנלייט (GW + GWh / 3.5). הנתונים מתייחסים לפרויקטים במלואם אלא אם החברה ציינה אחרת. אין לחבר את השורות."
+        }
+      }
+    ]
   },
   {
     "id": "israel-solar-month-by-month-2020-2026",
@@ -8972,73 +9990,296 @@
     "id": "rooftop-tariffs-2027-proposal",
     "topic": "industry",
     "title": {
-      "en": "A rooftop tariff proposal raises a question: what is solar electricity worth, and when?",
-      "he": "הצעה לתעריפי גגות מעלה שאלה: כמה שווה חשמל סולארי, ומתי?"
+      "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
+      "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
     },
     "excerpt": {
-      "en": "A reported change for 2027 is a reason to examine payment rules and energy timing—not a confirmed new tariff.",
-      "he": "שינוי שדווח לקראת 2027 מצדיק בחינה של כללי התשלום ועיתוי הייצור — אך אינו תעריף חדש ומאושר."
+      "en": "In July a press report floated NIS 0.35 per kWh for rooftop solar from 2027. The Electricity Authority's October proposal went further: lower rates each year, a partial link to the dollar and euro, payments that stop in 2047 and a contest for grid room from 2028. Here is the timeline and what is still open.",
+      "he": "ביולי דווח בעיתונות על 35 אגורות לקוט\"ש לסולארי על גגות מ-2027. הצעת רשות החשמל מאוקטובר הלכה רחוק יותר: תעריפים יורדים מדי שנה, הצמדה חלקית לדולר ולאירו, תשלומים שמסתיימים ב-2047 ותחרות על מקום ברשת מ-2028. הנה לוח הזמנים ומה שעדיין פתוח."
     },
     "body": {
       "en": [
-        "For someone considering panels on a roof, a price per unit of electricity can seem like the whole story. On 30 July 2026, Globes reporter Idan Eretz described a possible Israeli rooftop payment of NIS 0.35 per kilowatt-hour from 2027. His report presented an unsettled proposal, not a final regulatory decision. This article explains that dated report; it does not establish today’s applicable rate.",
-        "The equipment and the payment rule answer different questions. A [[pv|photovoltaic]] cell converts incoming light into electricity: absorbed energy sets electric charges in motion. A rooftop installation brings panels together with other system components. None of that physical description tells a reader which contract applies. SPFI’s reading question is therefore simple: does a quoted figure describe what the equipment produces, or what someone has agreed to pay for it?",
-        "Timing adds another distinction. Solar output changes with sunlight, while demand follows its own pattern. [[storage|Energy storage]] can move some energy from a period of generation to a later period of use. The US Department of Energy explains that this flexibility comes with conversion losses; electricity placed in a battery is not all returned as useful output.",
-        "Power and energy are also different quantities. A battery’s power rating concerns how quickly it can deliver energy; its energy capacity concerns how much it holds. Those measurements help explain why the mere presence of a battery says little about the length of service it can provide. A price comparison that ignores the service being compared leaves an important question unanswered.",
-        "The editorial conclusion is to keep three documents conceptually separate: the news report describing a proposal, the eventual regulatory decision, and the terms for a particular installation. The first cannot substitute for the other two. This is a guide to reading the announcement, not a calculation of household returns or a recommendation to sign before a deadline."
+        "On 30 July 2026 Globes reported that the Electricity Authority was weighing a rooftop solar rate of about NIS 0.35 per kWh from 2027. That was a report about a proposal. The Authority's own proposal came on 19 October, in a consultation on extending its low-voltage rules to the end of 2030. As of 19 December no final decision had been published. The table sets out the steps so far and the dates still ahead.",
+        "The proposal changes five things. It cuts the [[tariff|tariff]] by about 5% a year from 2027, in two steps during 2027. It links 40% of the rate to exchange rates, 20% to the dollar and 20% to the euro, because panels and inverters are imported. It shrinks the largest system that can take the tariff from 630 kW in 2027 to 520 in 2028, 410 in 2029 and 300 in 2030; larger systems would sell in the market. It ends payments for every new plant at the end of 2047, instead of after a fixed number of years. And from 1 January 2028 it replaces the queue for scarce room on a local line with a contest in which projects above 15 kW offer a discount on their tariff.",
+        "The Authority's examples, which it marks as illustrations, show the direction. A 15 kW home roof would average 45.44 agorot per kWh for requests in the first half of 2027 and 36.77 in 2030. A 300 kW system would go from 33.97 to 27.49. The binding rates would come from a formula reset each year. Today, under decision 70103, the first 15 kW of a roof earns 48 agorot for 26 years.",
+        "The year-end date matters for three reasons. Connection requests filed by 31 December 2026 keep the current tariff, Globes reported. Under the proposals, plants that get a distributor's answer before 1 January 2027 would keep the extra payment for storage attached to solar for their whole tariff period, and plants that join the urban premium under the current rules by the end of 2026 would keep it until 2042, against 2037 for new entrants.",
+        "Readers who want more depth have three places to go. \"Who gets the last kilowatt on a crowded feeder?\" explains the contest from 2028. \"Germany fixes 7 cents for small roofs; Israel pays about twice that, for now\" compares the rates with Germany's new law. \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" is the practical guide for home owners.",
+        "What SPFI does not know yet: when the Authority will publish a decision and from what date it applies; whether it keeps the currency link, the 2047 end date and the contest; whether the Energy Minister acts on the request of six environmental groups, reported on 17 December, to suspend the cut; and how many requests were filed before the deadline."
       ],
       "he": [
-        "למי ששוקל להתקין פאנלים על גג, מחיר ליחידת חשמל עשוי להיראות כמו הסיפור כולו. ב־30 ביולי 2026 דיווח עידן ארץ בגלובס על אפשרות לתשלום של 0.35 ש״ח לקילוואט־שעה בגגות בישראל החל מ־2027. הדיווח תיאר הצעה שטרם הוכרעה, ולא החלטה רגולטורית סופית. כתבה זו מסבירה את הדיווח המתוארך; היא אינה קובעת מהו התעריף החל כיום.",
-        "הציוד וכלל התשלום עונים על שאלות שונות. תא [[pv|פוטו־וולטאי]] ממיר אור לחשמל: האנרגיה הנקלטת מניעה מטענים חשמליים. מערכת על גג משלבת פאנלים עם רכיבים נוספים. התיאור הפיזיקלי הזה אינו מלמד איזה חוזה חל על המתקן. לכן שאלת הקריאה של SPFI פשוטה: האם המספר המוצג מתאר את מה שהציוד מייצר, או את מה שמישהו התחייב לשלם עבורו?",
-        "גם לעיתוי יש משמעות. התפוקה הסולארית משתנה עם אור השמש, ואילו הביקוש משתנה לפי דפוס משלו. [[storage|אגירת אנרגיה]] יכולה להעביר חלק מהאנרגיה משעת הייצור לשעת שימוש מאוחרת יותר. משרד האנרגיה האמריקאי מסביר שהגמישות הזאת כרוכה באובדני המרה: לא כל החשמל שנכנס לסוללה חוזר ממנה כאנרגיה שימושית.",
-        "גם הספק ואנרגיה הם גדלים שונים. הספק הסוללה מתאר את קצב מסירת האנרגיה, וקיבולת האנרגיה מתארת כמה היא יכולה להכיל. ההבחנה מסבירה מדוע עצם קיומה של סוללה אינו מעיד כמה זמן תוכל לספק שירות. השוואת מחירים שמתעלמת מהשירות המושווה משאירה שאלה חשובה ללא תשובה.",
-        "המסקנה המערכתית היא להבחין בין שלושה מסמכים: דיווח חדשותי על הצעה, ההחלטה הרגולטורית שתתקבל, והתנאים של מתקן מסוים. הראשון אינו תחליף לשניים האחרים. זהו מדריך לקריאת ההודעה, ולא חישוב תשואה למשק בית או המלצה לחתום לפני מועד מסוים."
+        "ב-30 ביולי 2026 דיווח גלובס שרשות החשמל שוקלת תעריף של כ-35 אגורות לקוט\"ש לסולארי על גגות מ-2027. זה היה דיווח על הצעה. ההצעה של הרשות עצמה פורסמה ב-19 באוקטובר, בשימוע על הארכת הסדרת המתח הנמוך עד סוף 2030. עד 19 בדצמבר לא פורסמה החלטה סופית. הטבלה מציגה את הצעדים עד כה ואת המועדים שעוד לפנינו.",
+        "ההצעה משנה חמישה דברים. היא מקצצת את ה[[tariff|תעריף]] בכ-5% בשנה מ-2027, בשני שלבים במהלך 2027. היא מצמידה 40% מהתעריף לשערי מטבע, 20% לדולר ו-20% לאירו, כי הפאנלים והממירים מיובאים. היא מצמצמת את המערכת הגדולה ביותר שיכולה לקבל תעריף מ-630 קילו-וואט ב-2027 ל-520 ב-2028, 410 ב-2029 ו-300 ב-2030; מערכות גדולות יותר ימכרו בשוק. היא מסיימת את התשלומים לכל מתקן חדש בסוף 2047, במקום אחרי מספר קבוע של שנים. ומ-1 בינואר 2028 היא מחליפה את התור על מקום פנוי בקו מקומי בתחרות, שבה פרויקטים מעל 15 קילו-וואט מציעים הנחה על התעריף שלהם.",
+        "הדוגמאות של הרשות, שהיא מסמנת כהמחשה, מראות את הכיוון. גג ביתי של 15 קילו-וואט יקבל בממוצע 45.44 אגורות לקוט\"ש בבקשות במחצית הראשונה של 2027 ו-36.77 ב-2030. מערכת של 300 קילו-וואט תרד מ-33.97 ל-27.49. התעריפים המחייבים ייקבעו בנוסחה שמתעדכנת מדי שנה. כיום, לפי החלטה 70103, 15 הקילו-וואט הראשונים של גג מקבלים 48 אגורות ל-26 שנה.",
+        "מועד סוף השנה חשוב משלוש סיבות. בקשות חיבור שיוגשו עד 31 בדצמבר 2026 ישמרו על התעריף הנוכחי, לפי גלובס. לפי ההצעות, מתקנים שיקבלו תשובת מחלק לפני 1 בינואר 2027 ישמרו את התשלום הנוסף על אגירה הצמודה לסולארי לכל תקופת התעריף, ומתקנים שיצטרפו לפרמיה העירונית לפי הכללים הנוכחיים עד סוף 2026 ישמרו אותה עד 2042, לעומת 2037 למצטרפים חדשים.",
+        "מי שרוצה להעמיק יכול לפנות לשלושה מקומות. \"מי מקבל את הקילוואט האחרון בקו עמוס?\" מסביר את התחרות מ-2028. \"גרמניה קובעת 7 סנט לגגות קטנים; ישראל משלמת בערך פי שניים, בינתיים\" משווה את התעריפים לחוק הגרמני החדש. \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\" הוא המדריך המעשי לבעלי בתים.",
+        "מה SPFI עוד לא יודעת: מתי הרשות תפרסם החלטה וממתי היא תחול; האם תישאר ההצמדה למטבע, מועד הסיום ב-2047 והתחרות; האם שרת האנרגיה תיענה לבקשת שישה ארגוני סביבה, שדווחה ב-17 בדצמבר, להשהות את הקיצוץ; וכמה בקשות הוגשו לפני המועד."
       ]
     },
     "type": {
       "en": "Policy explainer",
       "he": "הסבר מדיניות"
     },
-    "date": "2026-07-30",
+    "date": "2026-12-20",
     "sources": [
       {
         "url": "https://en.globes.co.il/en/article-rooftop-solar-panel-tariffs-to-fall-sharply-in-2027-1001550895",
-        "name": "Idan Eretz, Globes — reported 2027 rooftop tariff proposal"
+        "name": "Idan Eretz, Globes — rooftop solar panel tariffs to fall sharply in 2027, 30 Jul 2026"
       },
       {
-        "url": "https://www.energy.gov/cmei/systems/how-does-solar-work",
-        "name": "US Department of Energy — How Does Solar Work?"
+        "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+        "name": "Electricity Authority — consultation on extending low-voltage regulation and a competitive allocation mechanism, 19 Oct 2026 (Hebrew)"
       },
       {
-        "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics",
-        "name": "US Department of Energy — Solar Energy and Storage Basics"
+        "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_dehia_shim_mangenon_17112026.pdf",
+        "name": "Electricity Authority — notice moving the comment deadline to 17 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://ecot.co.il/blog/solar-tariff-hearing-2027-electricity-authority",
+        "name": "Ecot — the Authority's rooftop hearing and its tables, 25 Oct 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20049538",
+        "name": "Bizportal — the Authority extends the solar urban premium but shortens payment, 22 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+        "name": "Globes — preview of the 16 Dec plenum, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.greenpeace.org/israel/news/87483/",
+        "name": "Greenpeace Israel — groups ask the Energy Minister to suspend two proposals, 17 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-feeder-last-kilowatt-allocation/",
+        "name": "SPFI — Who gets the last kilowatt on a crowded feeder?, 19 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-rooftop-rates-germany-israel-2027/",
+        "name": "SPFI — Germany fixes 7 cents for small roofs; Israel pays about twice that, for now, 19 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
       {
-        "id": "pv",
+        "id": "tariff",
         "term": {
-          "en": "Photovoltaic",
-          "he": "פוטו־וולטאי"
+          "en": "Tariff",
+          "he": "תעריף"
         },
         "definition": {
-          "en": "Converting light into electricity in a solar cell.",
-          "he": "המרת אור לחשמל בתא סולארי."
-        }
-      },
-      {
-        "id": "storage",
-        "term": {
-          "en": "Energy storage",
-          "he": "אגירת אנרגיה"
-        },
-        "definition": {
-          "en": "Keeping energy in another form so it can be used later.",
-          "he": "שמירת אנרגיה בצורה אחרת כדי להשתמש בה מאוחר יותר."
+          "en": "The rate paid for each kWh of solar output under an applicable arrangement.",
+          "he": "המחיר שמשולם לכל קוט\"ש של ייצור סולארי לפי הסדר מסוים."
         }
       }
     ],
-    "images": []
+    "images": [],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": {
+          "en": "The 2027 rooftop tariff: steps so far and dates ahead",
+          "he": "תעריף הגגות ל-2027: הצעדים עד כה והמועדים הבאים"
+        },
+        "headers": {
+          "en": [
+            "Date",
+            "What happened or is due"
+          ],
+          "he": [
+            "תאריך",
+            "מה קרה או צפוי"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "30 Jul 2026",
+              "Globes reports a possible rate of about NIS 0.35 per kWh from 2027"
+            ],
+            [
+              "19 Oct 2026",
+              "Electricity Authority publishes its low-voltage consultation with the tariff path and the contest"
+            ],
+            [
+              "17 Nov 2026",
+              "Comment deadline, after the Authority moved it"
+            ],
+            [
+              "23 Nov 2026",
+              "Separate consultation on the urban premium closes"
+            ],
+            [
+              "16 Dec 2026",
+              "Authority's plenum discusses the rates; no decision published by 19 Dec"
+            ],
+            [
+              "17 Dec 2026",
+              "Six environmental groups ask the Energy Minister to suspend the cut"
+            ],
+            [
+              "31 Dec 2026",
+              "Last day to file a connection request that keeps the current tariff"
+            ],
+            [
+              "1 Jan 2027",
+              "Proposed: plants answered by the distributor from this date no longer get the storage supplement"
+            ],
+            [
+              "1 Jan 2028",
+              "Proposed start of the contest for scarce grid room, roofs above 15 kW"
+            ],
+            [
+              "31 Dec 2047",
+              "Proposed end of payments for every new plant"
+            ]
+          ],
+          "he": [
+            [
+              "30 ביולי 2026",
+              "גלובס מדווח על תעריף אפשרי של כ-35 אגורות לקוט\"ש מ-2027"
+            ],
+            [
+              "19 באוקטובר 2026",
+              "רשות החשמל מפרסמת את השימוע על המתח הנמוך עם מסלול התעריף והתחרות"
+            ],
+            [
+              "17 בנובמבר 2026",
+              "המועד האחרון להערות, לאחר שהרשות דחתה אותו"
+            ],
+            [
+              "23 בנובמבר 2026",
+              "שימוע נפרד על הפרמיה העירונית נסגר"
+            ],
+            [
+              "16 בדצמבר 2026",
+              "מליאת הרשות דנה בתעריפים; לא פורסמה החלטה עד 19 בדצמבר"
+            ],
+            [
+              "17 בדצמבר 2026",
+              "שישה ארגוני סביבה מבקשים משרת האנרגיה להשהות את הקיצוץ"
+            ],
+            [
+              "31 בדצמבר 2026",
+              "היום האחרון להגשת בקשת חיבור ששומרת על התעריף הנוכחי"
+            ],
+            [
+              "1 בינואר 2027",
+              "מוצע: מתקנים שיקבלו תשובת מחלק מהמועד הזה לא יקבלו את התוספת על אגירה"
+            ],
+            [
+              "1 בינואר 2028",
+              "מועד התחלה מוצע לתחרות על מקום ברשת, לגגות מעל 15 קילו-וואט"
+            ],
+            [
+              "31 בדצמבר 2047",
+              "מועד סיום מוצע לתשלומים לכל מתקן חדש"
+            ]
+          ]
+        },
+        "note": {
+          "en": "Dates from 2027 on are proposals or reported cut-offs, not final rules.",
+          "he": "המועדים מ-2027 ואילך הם הצעות או מועדים מדווחים, לא כללים סופיים."
+        }
+      },
+      {
+        "afterParagraph": 3,
+        "caption": {
+          "en": "The proposed path by year",
+          "he": "המסלול המוצע לפי שנה"
+        },
+        "headers": {
+          "en": [
+            "Year of request",
+            "Largest system on the tariff",
+            "15 kW roof, example (agorot/kWh)",
+            "300 kW system, example (agorot/kWh)"
+          ],
+          "he": [
+            "שנת הבקשה",
+            "המערכת הגדולה ביותר בתעריף",
+            "גג 15 קילו-וואט, דוגמה (אגורות לקוט\"ש)",
+            "מערכת 300 קילו-וואט, דוגמה (אגורות לקוט\"ש)"
+          ]
+        },
+        "rows": {
+          "en": [
+            [
+              "2026 (in force)",
+              "630 kW",
+              "48 for the first 15 kW",
+              "Blended from 48, 37.31 and 34.37 by band"
+            ],
+            [
+              "2027",
+              "630 kW",
+              "45.44 (first half)",
+              "33.97 (first half)"
+            ],
+            [
+              "2028",
+              "520 kW",
+              "Not in the examples SPFI read",
+              "Not in the examples SPFI read"
+            ],
+            [
+              "2029",
+              "410 kW",
+              "Not in the examples SPFI read",
+              "Not in the examples SPFI read"
+            ],
+            [
+              "2030",
+              "300 kW",
+              "36.77",
+              "27.49"
+            ]
+          ],
+          "he": [
+            [
+              "2026 (בתוקף)",
+              "630 קילו-וואט",
+              "48 על 15 הקילו-וואט הראשונים",
+              "משוקלל מ-48, 37.31 ו-34.37 לפי מדרגה"
+            ],
+            [
+              "2027",
+              "630 קילו-וואט",
+              "45.44 (מחצית א')",
+              "33.97 (מחצית א')"
+            ],
+            [
+              "2028",
+              "520 קילו-וואט",
+              "לא בדוגמאות ש-SPFI קראה",
+              "לא בדוגמאות ש-SPFI קראה"
+            ],
+            [
+              "2029",
+              "410 קילו-וואט",
+              "לא בדוגמאות ש-SPFI קראה",
+              "לא בדוגמאות ש-SPFI קראה"
+            ],
+            [
+              "2030",
+              "300 קילו-וואט",
+              "36.77",
+              "27.49"
+            ]
+          ]
+        },
+        "note": {
+          "en": "The 2027 and 2030 rates are the Authority's illustrative examples, quoted as one blended rate for a system of that size.",
+          "he": "התעריפים ל-2027 ול-2030 הם דוגמאות להמחשה של הרשות, כתעריף משוקלל אחד למערכת בגודל הזה."
+        }
+      }
+    ]
   },
   {
     "id": "shade-crops-weather",
@@ -11325,14 +12566,16 @@
         "What would happen on one of those roofs? A solar panel contains cells that turn light into electricity. The electricity comes out in a form called direct current. An [[inverter|inverter]] changes it into alternating current, the form normally used by the electricity network. Think of the inverter as a translator between two electrical forms. It changes the form of the electricity; it does not create the sunlight or the energy.",
         "The [[grid|grid]] connects places that make electricity with places that use it. You can picture it as a network of roads, except that electricity moves through wires rather than cars moving along streets. The people operating the network must keep electricity supply and use in balance. A rooftop system therefore becomes part of something larger than the house beneath it. Having panels and connecting them to that shared network are different parts of the job.",
         "So what does the government do? Its July 2026 rooftop campaign points residents towards information and a calculator. These tools can help adults begin asking questions about a project. A [[programme-target|programme target]] is not a delivery notice saying free panels will arrive at every home. Think of the difference between a school organising a science fair and each team completing its own experiment: guidance helps, but the individual work still has to happen.",
-        "A family can start with a few ordinary questions: which part of our roof could we use, what would the system cost, and who would look after it? Adults and qualified professionals then work through the building, equipment and connection details. You do not need to climb onto a roof or touch any wires to understand the idea. Following one roof from a question to a working system is already a good way to understand the national plan."
+        "A family can start with a few ordinary questions: which part of our roof could we use, what would the system cost, and who would look after it? Adults and qualified professionals then work through the building, equipment and connection details. You do not need to climb onto a roof or touch any wires to understand the idea. Following one roof from a question to a working system is already a good way to understand the national plan.",
+        "For grown-ups who want the numbers: SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" explains the current payment for rooftop power and what is proposed for 2027 (updated 20 December 2026)."
       ],
       "he": [
         "דמיינו כיתה שמציבה לעצמה מטרה לקרוא יחד מאה ספרים. כתיבת המטרה על הלוח אינה אומרת שהספרים כבר נקראו. התוכנית של ישראל ל־100,000 גגות סולאריים נוספים עד 2030 פועלת בצורה דומה: היא קובעת יעד להרבה פרויקטים נפרדים. בכל גג עדיין צריכים אנשים להפוך את התוכנית לדבר ממשי. המספר מסמן לאן התוכנית רוצה להגיע, ולא כמה מערכות כבר הושלמו.",
         "מה יקרה על אחד הגגות האלה? פאנל סולארי מכיל תאים שהופכים אור לחשמל. החשמל יוצא בצורה שנקראת זרם ישר. [[inverter|ממיר]] משנה אותו לזרם חילופין, הצורה שבה משתמשת בדרך כלל רשת החשמל. אפשר לחשוב על הממיר כעל מתורגמן בין שתי צורות של חשמל. הוא משנה את צורת החשמל; הוא אינו יוצר את אור השמש או את האנרגיה.",
         "[[grid|רשת החשמל]] מחברת בין מקומות שמייצרים חשמל למקומות שמשתמשים בו. אפשר לדמיין אותה כרשת של כבישים, אלא שהחשמל עובר בחוטים במקום שמכוניות ייסעו ברחובות. האנשים שמפעילים את הרשת צריכים לשמור על איזון בין אספקת החשמל לשימוש בו. לכן מערכת על גג הופכת לחלק ממשהו גדול יותר מהבית שמתחתיה. התקנת פאנלים וחיבורם לרשת המשותפת הם חלקים שונים של העבודה.",
         "אז מה הממשלה עושה? הקמפיין שלה לגגות מיולי 2026 מפנה תושבים למידע ולמחשבון. הכלים האלה יכולים לעזור למבוגרים להתחיל לשאול שאלות על פרויקט. [[programme-target|יעד של תוכנית]] אינו הודעת משלוח שמבטיחה פאנלים בחינם לכל בית. חשבו על ההבדל בין בית ספר שמארגן יריד מדע לבין כל צוות שמשלים את הניסוי שלו: הכוונה עוזרת, אבל עדיין צריך לבצע את העבודה בכל פרויקט בנפרד.",
-        "משפחה יכולה להתחיל בכמה שאלות רגילות: באיזה חלק של הגג נוכל להשתמש, כמה תעלה המערכת ומי יטפל בה? מבוגרים ואנשי מקצוע מוסמכים בודקים אחר כך את פרטי המבנה, הציוד והחיבור. לא צריך לטפס על גג או לגעת בחוטים כדי להבין את הרעיון. מעקב אחר גג אחד, משאלה ראשונה ועד מערכת פועלת, הוא כבר דרך טובה להבין את התוכנית הלאומית ואת העבודה שמאחוריה."
+        "משפחה יכולה להתחיל בכמה שאלות רגילות: באיזה חלק של הגג נוכל להשתמש, כמה תעלה המערכת ומי יטפל בה? מבוגרים ואנשי מקצוע מוסמכים בודקים אחר כך את פרטי המבנה, הציוד והחיבור. לא צריך לטפס על גג או לגעת בחוטים כדי להבין את הרעיון. מעקב אחר גג אחד, משאלה ראשונה ועד מערכת פועלת, הוא כבר דרך טובה להבין את התוכנית הלאומית ואת העבודה שמאחוריה.",
+        "למבוגרים שרוצים את המספרים: המדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\" מסביר את התשלום הנוכחי על חשמל מהגג ומה מוצע ל-2027 (עודכן ב-20 בדצמבר 2026)."
       ]
     },
     "type": {
@@ -11355,6 +12598,10 @@
       {
         "url": "https://www.gov.il/he/pages/news-260726",
         "name": "Ministry of Energy — July 2026 rooftop campaign"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
+        "name": "SPFI — Solar on your roof in Israel: what applies in 2026 and what changes in 2027"
       }
     ],
     "glossary": [
