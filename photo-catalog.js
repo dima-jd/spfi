@@ -1779,6 +1779,10 @@ Object.assign(photos, {
   "r85-star-catcher-kennedy-laser-test": {
     "src": "./assets/photos/r85-star-catcher-kennedy-laser-test.jpg",
     "w800": true,
+    "note": {
+      "en": "Star Catcher’s laser test on the former shuttle runway at Kennedy Space Center, 2025.",
+      "he": "ניסוי הלייזר של Star Catcher על מסלול המעבורות לשעבר במרכז החלל קנדי, 2025."
+    },
     "sourceUrl": "https://www.star-catcher.com/media",
     "credit": "Image courtesy of Star Catcher",
     "alt": {
