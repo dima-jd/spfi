@@ -1,4 +1,5 @@
 import {trackArticle} from './analytics.js';
+import {articleChart} from './article-charts.js';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const local=(value,lang)=>value?.[lang]??'';
 const safeURL=value=>{
@@ -51,7 +52,7 @@ export function renderArticleBody(article,lang='en'){
   return `<figure class="article-figure"><img src="${escape(src)}" alt="${escape(local(x.alt,lang))}" loading="lazy" decoding="async"><figcaption>${escape(local(x.caption,lang))}${credit?` <span class="image-credit">${lang==='he'?'קרדיט:':'Credit:'} ${source?`<a href="${escape(source)}" target="_blank" rel="noopener noreferrer">${credit}</a>`:credit}</span>`:''}</figcaption></figure>`+chartTable(x.table,lang);
  }).join('');
  const glossary=terms.size?`<details class="article-glossary"><summary>${lang==='he'?'מונחים בכתבה':'Words in this story'} (${terms.size})</summary><dl>${[...terms.values()].map(x=>`<dt>${escape(local(x.term,lang))}</dt><dd>${escape(local(x.definition,lang))}</dd>`).join('')}</dl></details>`:'';
- const tables=after=>(article.tables||[]).filter(x=>x.afterParagraph===after).map(x=>articleTable(x,lang)).join('');
+ const tables=after=>(article.charts||[]).filter(x=>x.afterParagraph===after).map(x=>articleChart(x,lang)).join('')+(article.tables||[]).filter(x=>x.afterParagraph===after).map(x=>articleTable(x,lang)).join('');
  return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${tables(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${figures(i+1)}${tables(i+1)}`).join('')}${mapLinks(article,lang)}${glossary}`;
 }
 export function bindArticleInteractions(root, article, language){
