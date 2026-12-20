@@ -126,3 +126,4 @@
 .list-text{display:grid;font-size:15px;line-height:1.4}.list-text strong{font-weight:600}.list-text span{font-size:13px;color:var(--muted)}
 .list-value{font:500 16px/1.2 'Space Grotesk','Assistant',sans-serif;text-align:end;white-space:nowrap;color:var(--ink)}
 @media(max-width:420px){.list-value{white-space:normal;max-width:9em}}
+[dir=rtl] .dot-value,[dir=rtl] .dot-gap,[dir=rtl] .dots-ref span,[dir=rtl] .dots-axis span,[dir=rtl] .columns-label{direction:rtl;unicode-bidi:isolate}

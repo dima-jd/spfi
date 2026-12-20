@@ -6482,7 +6482,7 @@
           {
             "min": 0,
             "max": 33,
-            "height": 240,
+            "height": 260,
             "series": [
               {
                 "tone": "accent",
