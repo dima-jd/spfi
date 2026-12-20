@@ -83,6 +83,13 @@
       "secondary"
     ]
   },
+  "asia-agrivoltaics-plans-vs-built": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "australia-solar-panel-recycling-collection": {
     "section": null,
     "scope": "international",
@@ -196,6 +203,13 @@
     ]
   },
   "egypt-desert-solar-water-pilot": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "eki-labs-vertical-agripv-public-loan": {
     "section": null,
     "scope": "international",
     "groups": [
@@ -440,6 +454,13 @@
       "secondary"
     ]
   },
+  "korea-agrivoltaic-permits-23-years": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "landfill-solar-share-of-site-us": {
     "section": null,
     "scope": "international",
@@ -566,6 +587,20 @@
       "secondary"
     ]
   },
+  "row-crops-under-panels-land-arithmetic": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "saint-loup-senonchamps-agripv-objections": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "shade-crops-weather": {
     "section": null,
     "scope": "international",
@@ -602,6 +637,13 @@
     ]
   },
   "solar-carports-netherlands-seattle": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "solar-grazing-cattle-sheep-business": {
     "section": null,
     "scope": "international",
     "groups": [

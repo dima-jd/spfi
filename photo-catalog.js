@@ -1663,6 +1663,96 @@ Object.assign(photos, {
     "checkedAt": "2026-12-19",
     "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
   },
+  "r77-korea-agrivoltaic-permits-23-years": {
+    "src": "./assets/photos/r77-korea-agrivoltaic-permits-23-years.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2077-0472/14/6/920",
+    "credit": "Hyun Jo et al. / Agriculture (2024)",
+    "alt": {
+      "en": "Rice growing beside rows of upright bifacial solar panels at a research field in Gunwi, South Korea",
+      "he": "אורז שגדל לצד שורות של פאנלים סולאריים דו־פניים זקופים בשדה מחקר בגונווי, דרום קוריאה"
+    },
+    "platform": "MDPI journal Agriculture",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 4.0 (journal article, Fig. 1 photo panel); licence read on the article page 20 Dec 2026; cropped to one photo panel and resized for the web by SPFI. Illustrative: a 2024 research field, not a project permitted under the new decree."
+  },
+  "r77-row-crops-under-panels-land-arithmetic": {
+    "src": "./assets/photos/r77-row-crops-under-panels-land-arithmetic.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2073-4395/16/16/1530",
+    "credit": "Yariv Ben Naim and Yigal Cohen / Agronomy (2026)",
+    "alt": {
+      "en": "Aerial view of single-axis solar trackers with wheat rows between them at the Bar-Ilan University research farm in Ramat Gan",
+      "he": "מבט אווירי על עוקבי שמש חד־ציריים ושורות חיטה ביניהם בחוות המחקר של אוניברסיטת בר־אילן ברמת גן"
+    },
+    "platform": "MDPI journal Agronomy",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 4.0 (journal article, Fig. 1 panel A); licence read on the article page 20 Dec 2026; cropped to panel A and resized for the web by SPFI. Israeli research site, not the US sites discussed in the perspective."
+  },
+  "r77-saint-loup-senonchamps-agripv-objections": {
+    "src": "./assets/photos/r77-saint-loup-senonchamps-agripv-objections.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_under_solar_panels_1.jpg",
+    "credit": "Aschroet",
+    "alt": {
+      "en": "Sheep grazing beside rows of solar panels on a grey day at Roßleben, Germany",
+      "he": "כבשים רועות לצד שורות פאנלים סולאריים ביום אפור ברוסלבן, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC0 1.0 on Wikimedia Commons; file page checked 20 Dec 2026; resized for the web by SPFI. Illustrative: Roßleben, Thuringia, not Saint-Loup or Senonchamps."
+  },
+  "r77-asia-agrivoltaics-plans-vs-built": {
+    "src": "./assets/photos/r77-asia-agrivoltaics-plans-vs-built.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_Sharing_Power_Plant_in_Inashiki,_Ibaraki_05.jpg",
+    "credit": "Σ64",
+    "alt": {
+      "en": "Raised solar panel frames on slender posts above a green paddy field in Inashiki, Japan",
+      "he": "מסגרות פאנלים סולאריים מוגבהות על עמודים דקים מעל שדה אורז ירוק באינאשיקי, יפן"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 4.0 (also GFDL) on Wikimedia Commons; file page checked 20 Dec 2026; resized for the web by SPFI. Illustrative: Japan, not the Indian, Bangladeshi or Korean projects."
+  },
+  "r77-solar-grazing-cattle-sheep-business": {
+    "src": "./assets/photos/r77-solar-grazing-cattle-sheep-business.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.flickr.com/photos/agrisolarclearinghouse/52341263610/",
+    "credit": "AgriSolar Clearinghouse",
+    "alt": {
+      "en": "Black cattle standing under raised solar panels at Grafton Solar at Knowlton Farms",
+      "he": "בקר שחור עומד מתחת לפאנלים סולאריים מוגבהים ב־Grafton Solar בחוות נולטון"
+    },
+    "platform": "Flickr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 2.0 on Flickr; photo page checked 20 Dec 2026; web copy at the largest size available. Illustrative: Grafton Solar at Knowlton Farms, not Colorado or Iowa."
+  },
+  "r77-eki-labs-vertical-agripv-public-loan": {
+    "src": "./assets/photos/r77-eki-labs-vertical-agripv-public-loan.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_picture_of_an_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Aasen,_Donaueschingen_Germany.jpg",
+    "credit": "Tobi Kellner",
+    "alt": {
+      "en": "Aerial view of long rows of upright bifacial solar panels with grassland between them near Aasen, Germany",
+      "he": "מבט אווירי על שורות ארוכות של פאנלים סולאריים דו־פניים זקופים עם אדמת מרעה ביניהם ליד אאזן, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; file page checked 20 Dec 2026; resized for the web by SPFI and shared under the same licence. Illustrative: a Next2Sun plant near Aasen, not an Eki Labs project."
+  },
   "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom": {
     "src": "./assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom.jpg",
     "w800": true,
@@ -1768,4 +1858,18 @@ Object.assign(assignments, {
 // Companion radar story, 20 Dec 2026: text-only until licensed photos are supplied
 Object.assign(assignments, {
   "japan-ohisama-satellite-to-ground-test": null
+});
+
+// Round 77 AgriPV news, 20 Dec 2026: licensed photos from round 79, illustrative unless the caption says otherwise
+Object.assign(assignments, {
+  "korea-agrivoltaic-permits-23-years": "r77-korea-agrivoltaic-permits-23-years",
+  "row-crops-under-panels-land-arithmetic": "r77-row-crops-under-panels-land-arithmetic",
+  "saint-loup-senonchamps-agripv-objections": "r77-saint-loup-senonchamps-agripv-objections",
+  "asia-agrivoltaics-plans-vs-built": "r77-asia-agrivoltaics-plans-vs-built"
+});
+
+// Round 77 AgriPV news batch 2, 20 Dec 2026: licensed photos from round 79, illustrative
+Object.assign(assignments, {
+  "solar-grazing-cattle-sheep-business": "r77-solar-grazing-cattle-sheep-business",
+  "eki-labs-vertical-agripv-public-loan": "r77-eki-labs-vertical-agripv-public-loan"
 });
