@@ -963,6 +963,79 @@
     "images": []
   },
   {
+    "id": "apollo-iko-first-roofing-order",
+    "topic": "industry",
+    "title": {
+      "en": "Apollo’s first roofing order moves solar into the shingle aisle",
+      "he": "ההזמנה הראשונה של אפולו מכניסה את הסולארי למדף הרעפים"
+    },
+    "excerpt": {
+      "en": "Israel’s Apollo Power has a first commercial order, worth about $1 million, from Canadian roofing maker IKO, for delivery in Q2 2027. The order is a sales signal. Certified, installed roofs are the proof still to come.",
+      "he": "אפולו פאוור הישראלית קיבלה הזמנה מסחרית ראשונה, בהיקף של כמיליון דולר, מיצרנית הגגות הקנדית IKO, לאספקה ברבעון השני של 2027. ההזמנה היא סימן מכירות. גגות מותקנים עם אישורים הם ההוכחה שעוד לפנינו."
+    },
+    "body": {
+      "en": [
+        "On 18 December 2026, Apollo Power, the Tel Aviv-listed maker of flexible solar panels, told the Tel Aviv Stock Exchange it had received a first commercial order from IKO Industries, a family-owned Canadian group that makes roofing and insulation products. The order, received on 17 December, is worth about US$1 million, roughly NIS 3.3 million. Apollo says delivery is planned for the second quarter of 2027.",
+        "The product is the interesting part. According to the filing and the company’s description of it, it uses Apollo’s flexible solar cells and is installed directly on the roof next to ordinary asphalt shingles. It is meant to be the roof covering and the power source at once, with no separate mounting frame. Apollo expects a commercial launch in North America in the first quarter of 2027.",
+        "That positioning changes who the buyer is. A conventional rooftop system is sold by a solar installer and fixed over a finished roof. A product sold with a roofing manufacturer enters the roofing supply chain, and [[bipv|building-integrated solar]] is judged by roofing questions: does it keep water out, how does it perform in fire tests, and who honours the warranty when a leak appears. The order comes under an existing agreement with IKO to develop, make, sell and distribute an innovative solar product for North American construction, which Apollo has already described in its 2025 annual report.",
+        "The order does not answer those questions yet. The reports name no roofing certification for the product, no price per square metre, no installed roof and no measured output. Apollo itself calls the delivery timing, completion of production, final payment and launch date forward-looking and uncertain, and lists market uptake and US tariffs, regulation and tax incentives among the risks.",
+        "The useful test is a sequence of separate proofs: an order, then product listings and roofing certifications in the markets of sale, then delivered product in Q2 2027, then installed roofs with a named installer and a warranty that covers both the weather barrier and the electricity, and finally a season of metered output. Only the first step is on record today.",
+        "The order sits beside Apollo’s other recent US moves, all reported by the company: a solar construction contract worth about US$4.65 million for a Rhode Island project, a larger agreement with convenience-store operator ARKO (GPM) that the company estimates at about US$53 million, and two non-binding memoranda in November, including one with US module maker Heliene for manufacturing from 2028. These are agreements and estimates, not booked revenue.",
+        "SPFI’s earlier piece on Apollo’s lightweight panels and roof load explains why weight matters on thin industrial roofs; it is listed in the sources. We will update this story when certifications or first installations appear."
+      ],
+      "he": [
+        "ב־18 בדצמבר 2026 דיווחה אפולו פאוור, יצרנית הפאנלים הסולאריים הגמישים הנסחרת בתל אביב, לבורסה על קבלת הזמנה מסחרית ראשונה מ־IKO Industries, קבוצה קנדית בבעלות משפחתית המייצרת מוצרי איטום ובידוד לגגות. ההזמנה, שהתקבלה ב־17 בדצמבר, היא בהיקף של כמיליון דולר, כ־3.3 מיליון ש\"ח. לדברי אפולו, האספקה מתוכננת לרבעון השני של 2027.",
+        "המוצר הוא החלק המעניין. לפי הדיווח ותיאור החברה, הוא מבוסס על התאים הסולאריים הגמישים של אפולו ומותקן ישירות על הגג לצד רעפי אספלט רגילים. הוא נועד לשמש בו־זמנית כחיפוי הגג וכמקור חשמל, בלי קונסטרוקציה נפרדת. אפולו צופה השקה מסחרית בצפון אמריקה ברבעון הראשון של 2027.",
+        "המיצוב הזה משנה את זהות הקונה. מערכת גג רגילה נמכרת על ידי מתקין סולארי ומקובעת מעל גג גמור. מוצר שנמכר יחד עם יצרנית גגות נכנס לשרשרת האספקה של הגגות, ו[[bipv|סולארי משולב מבנה]] נבחן בשאלות של גגות: האם הוא אוטם מים, איך הוא עומד בבדיקות אש, ומי מכבד את האחריות כשמופיעה נזילה. ההזמנה ניתנה במסגרת התקשרות קיימת עם IKO לפיתוח, ייצור, מכירה והפצה של מוצר סולארי חדשני לתחום הבנייה בצפון אמריקה, שאפולו כבר תיארה בדוח השנתי שלה לשנת 2025.",
+        "ההזמנה עדיין אינה עונה על השאלות האלה. הדיווחים אינם מציינים אישור תקינה לגגות עבור המוצר, מחיר למ\"ר, גג מותקן או ייצור שנמדד. אפולו עצמה מגדירה את מועד האספקה, השלמת הייצור, התמורה הסופית ומועד ההשקה כמידע צופה פני עתיד שאינו ודאי, ומונה את קצב האימוץ בשוק ואת המכסים, הרגולציה ותמריצי המס בארה\"ב בין הסיכונים.",
+        "המבחן המועיל הוא רצף של הוכחות נפרדות: הזמנה, אחריה רישום המוצר ואישורי תקינה לגגות בשווקי היעד, אחריה אספקה בפועל ברבעון השני של 2027, אחריה גגות מותקנים עם מתקין מזוהה ואחריות שמכסה גם את האיטום וגם את החשמל, ולבסוף עונה שלמה של ייצור מדוד. רק הצעד הראשון מתועד כיום.",
+        "ההזמנה מצטרפת למהלכים האחרונים של אפולו בארה\"ב, שעליהם דיווחה החברה עצמה: חוזה הקמה סולארי בהיקף של כ־4.65 מיליון דולר לפרויקט ברוד איילנד, הסכם גדול יותר עם מפעילת חנויות הנוחות ARKO (GPM) שהחברה מעריכה בכ־53 מיליון דולר, ושני מזכרי הבנות לא מחייבים מנובמבר, ביניהם מזכר עם יצרנית המודולים האמריקאית Heliene לייצור החל מ־2028. אלה הסכמים והערכות, לא הכנסות שנרשמו.",
+        "הכתבה הקודמת של SPFI על הפאנלים הקלים של אפולו ועל העומס על הגג מסבירה מדוע משקל חשוב בגגות תעשייה דקים; היא מופיעה במקורות. נעדכן את הכתבה כשיופיעו אישורי תקינה או התקנות ראשונות."
+      ]
+    },
+    "type": {
+      "en": "Company report · SPFI analysis",
+      "he": "דיווח חברה · ניתוח SPFI"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://maya.tase.co.il/he/reports/companies/1789661",
+        "name": "Apollo Power — immediate report to the Tel Aviv Stock Exchange on the IKO order (18 Dec 2026, in Hebrew)"
+      },
+      {
+        "url": "https://il.investing.com/news/global-filings/article-93CH-1061455",
+        "name": "Investing.com Israel — summary of Apollo Power’s 18 Dec 2026 report on the IKO order"
+      },
+      {
+        "url": "https://www.funder.co.il/article/218284",
+        "name": "Funder — Apollo Power enters the residential roofing market (18 Dec 2026)"
+      },
+      {
+        "url": "https://funder.co.il/article/215506",
+        "name": "Funder — Apollo Power memoranda with Heliene and a US developer (23 Nov 2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-apollo-lightweight-solar-roof-load/",
+        "name": "SPFI — Apollo’s lightweight panels put roof load in the spotlight"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "bipv",
+        "term": {
+          "en": "Building-integrated solar (BIPV)",
+          "he": "סולארי משולב מבנה (BIPV)"
+        },
+        "definition": {
+          "en": "Solar modules that also serve as part of the building, such as roofing, cladding or glazing.",
+          "he": "מודולים סולאריים שמשמשים גם כחלק מהמבנה, למשל כחיפוי גג, חיפוי קיר או זיגוג."
+        }
+      }
+    ],
+    "images": []
+  },
+  {
     "id": "apollo-lightweight-solar-roof-load",
     "topic": "research",
     "title": {
@@ -4959,6 +5032,75 @@
         }
       }
     ]
+  },
+  {
+    "id": "heliatek-helianova-bonded-facade",
+    "topic": "research",
+    "title": {
+      "en": "A solar module you bond to the wall: Heliatek’s HeliaNova",
+      "he": "מודול סולארי שמדביקים לקיר: HeliaNova של הליאטק"
+    },
+    "excerpt": {
+      "en": "Heliatek has started selling a 1.6 kg perovskite module that bonds onto existing cladding. The specification is clear. Certification, expected in 2027, and years of outdoor data are what turn a launch into a building product.",
+      "he": "הליאטק החלה למכור מודול פרובסקיט במשקל 1.6 ק\"ג שמודבק על חיפוי קיים. המפרט ברור. אישורי התקינה, הצפויים ב־2027, ושנים של נתוני שטח הם מה שיהפכו השקה למוצר בנייה."
+    },
+    "body": {
+      "en": [
+        "On 17 December 2026, Dresden-based Heliatek put HeliaNova on sale: a thin, flexible module built on [[perovskite|perovskite]] solar cells and designed to be bonded straight onto a building’s existing skin. The first units are on a facade at SCHÄFER WERKE, a steel-processing group headquartered in Neunkirchen, Germany, installed by K.W.O. Energiezentrale of Dresden. Neither company has published the size or output of that installation.",
+        "The datasheet gives 105 W per module, 15.5% aperture efficiency and 136 W per square metre. Each module measures 1,245 by 620 mm, is 2.5 mm thick and weighs 1.6 kg, about 2 kg per square metre. A factory-applied acrylic foam tape bonds it over its whole back, so there is no drilling and no frame. It can follow surfaces curved in one direction, down to a 120 cm radius.",
+        "Weight is the selling point. Many facades and lightweight roofs were never designed to carry framed glass modules and their rails. A bonded film puts generation onto surfaces that would otherwise stay empty. Heliatek previously sold organic solar film under the HeliaSol name, and says the new module roughly doubles that product’s efficiency.",
+        "Some of the paperwork is still ahead. The module safety and design-qualification standards, IEC 61730 and IEC 61215, are listed as expected in 2027, and so are its fire classifications under the European EN 13501 and US UL 790 schemes. Heliatek offers a 5-year product warranty and a 20-year performance warranty. Long-term outdoor stability is perovskite’s open question across the industry; SPFI’s explainer on tandem module records sets out why lab efficiency and service life are separate tests.",
+        "A bonded module is also not a cladding replacement. It sits on a wall that already keeps the weather out. That splits responsibility three ways: the facade warranty stays with whoever built the wall, the module warranty with Heliatek, and the bond between them with the installer. For a building owner, the first question is who answers if the tape lets go or the cladding underneath needs repair.",
+        "For Israeli owners of buildings with lightweight roofs or large blank walls, the choice is practical: an adhesive retrofit on existing cladding, or a new solar envelope built as part of the wall. Either route will be judged on the same evidence: completed certification, a fire rating accepted for that building type, and a year of metered output from a real facade.",
+        "We will update this story when Heliatek publishes the size and output of the SCHÄFER WERKE installation, or when the 2027 certificates are issued."
+      ],
+      "he": [
+        "ב־17 בדצמבר 2026 החלה הליאטק מדרזדן למכור את HeliaNova: מודול דק וגמיש המבוסס על תאי [[perovskite|פרובסקיט]], שנועד להדבקה ישירה על המעטפת הקיימת של מבנה. היחידות הראשונות הותקנו על חזית של SCHÄFER WERKE, קבוצת עיבוד פלדה שמטה בנויקירכן בגרמניה, בידי K.W.O. Energiezentrale מדרזדן. אף אחת מהחברות לא פרסמה את גודל ההתקנה או את הייצור שלה.",
+        "לפי דף הנתונים, ההספק הוא 105 ואט למודול, נצילות הצמצם 15.5% וההספק לשטח 136 ואט למ\"ר. מידות כל מודול 1,245 על 620 מ\"מ, עוביו 2.5 מ\"מ ומשקלו 1.6 ק\"ג, כ־2 ק\"ג למ\"ר. סרט קצף אקרילי שמוחל במפעל מדביק אותו לכל אורך גבו, ולכן אין צורך בקידוח או במסגרת. הוא יכול להתאים למשטחים מעוגלים בכיוון אחד, עד רדיוס של 120 ס\"מ.",
+        "המשקל הוא נקודת המכירה. חזיתות רבות וגגות קלים לא תוכננו לשאת מודולי זכוכית ממוסגרים ואת המסילות שלהם. סרט מודבק מוסיף ייצור חשמל למשטחים שאחרת היו נשארים ריקים. בעבר מכרה הליאטק סרט סולארי אורגני בשם HeliaSol, ולדבריה המודול החדש מכפיל בערך את הנצילות של אותו מוצר.",
+        "חלק מהניירת עוד לפנינו. תקני הבטיחות והתכנון של מודולים, IEC 61730 ו־IEC 61215, מופיעים כצפויים ב־2027, וכך גם סיווגי האש לפי השיטה האירופית EN 13501 והאמריקאית UL 790. הליאטק נותנת אחריות של 5 שנים למוצר ו־20 שנה לביצועים. יציבות לאורך שנים בשטח היא השאלה הפתוחה של הפרובסקיט בכל התעשייה; ההסבר של SPFI על שיאי מודולי טנדם מראה מדוע נצילות במעבדה ואורך חיים הם מבחנים נפרדים.",
+        "מודול מודבק גם אינו תחליף לחיפוי. הוא יושב על קיר שכבר אוטם את המבנה מפני מזג האוויר. כך האחריות מתפצלת לשלושה: האחריות לחזית נשארת אצל מי שבנה את הקיר, האחריות למודול אצל הליאטק, וההדבקה ביניהם אצל המתקין. עבור בעל המבנה, השאלה הראשונה היא מי אחראי אם ההדבקה משתחררת או אם החיפוי שמתחת צריך תיקון.",
+        "עבור בעלי מבנים בישראל עם גגות קלים או קירות ריקים גדולים, הבחירה מעשית: הדבקה בדיעבד על חיפוי קיים, או מעטפת סולארית חדשה שנבנית כחלק מהקיר. כל אחת מהדרכים תיבחן לפי אותן ראיות: אישורי תקינה שהושלמו, סיווג אש שמתקבל לאותו סוג מבנה, ושנה של ייצור מדוד מחזית אמיתית.",
+        "נעדכן את הכתבה כשהליאטק תפרסם את גודל ההתקנה ב־SCHÄFER WERKE ואת הייצור שלה, או כשיונפקו אישורי 2027."
+      ]
+    },
+    "type": {
+      "en": "Technology explained",
+      "he": "טכנולוגיה בגובה העיניים"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.heliatek.com/en/media/news/detail/heliatek-launches-worlds-first-lightweight-perovskite-module/",
+        "name": "Heliatek — HeliaNova launch (17 Dec 2026)"
+      },
+      {
+        "url": "https://www.heliatek.com/en/products/helianova/",
+        "name": "Heliatek — HeliaNova product data (checked 20 Dec 2026)"
+      },
+      {
+        "url": "https://www.solarworld.news/heliatek-launches-105-w-helia-nova-flexible-perovskite-module",
+        "name": "SolarWorld News — Heliatek launches 105 W HeliaNova (18 Dec 2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-tandem-module-record/",
+        "name": "SPFI — Two layers of sunlight: reading a solar-module record"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "perovskite",
+        "term": {
+          "en": "Perovskite solar cell",
+          "he": "תא סולארי מפרובסקיט"
+        },
+        "definition": {
+          "en": "A solar cell made from a family of crystal materials that can be coated in thin layers; long-term outdoor stability is still being proven.",
+          "he": "תא סולארי העשוי ממשפחת חומרים גבישיים שאפשר לצפות בשכבות דקות; היציבות שלו לאורך שנים בשטח עדיין נבחנת."
+        }
+      }
+    ],
+    "images": []
   },
   {
     "id": "how-to-read-electricity-authority-register",
@@ -14134,6 +14276,69 @@
     ]
   },
   {
+    "id": "mvrdv-sun-rock-taipower-solar-shell",
+    "topic": "industry",
+    "title": {
+      "en": "Sun Rock: a power company’s building wrapped in 2,270 solar panels",
+      "he": "סאן רוק: בניין של חברת חשמל עטוף ב־2,270 פאנלים סולאריים"
+    },
+    "excerpt": {
+      "en": "MVRDV has finished building Taipower’s Sun Rock in Changhua, with solar panels on almost every outer surface. Its yearly output and grid surplus are design estimates until the building runs and meters them.",
+      "he": "MVRDV סיימה לבנות את סאן רוק של חברת החשמל של טייוואן בצ'אנגחואה, עם פאנלים סולאריים כמעט על כל משטח חיצוני. הייצור השנתי והעודף לרשת הם הערכות תכנון, עד שהבניין יפעל וימדוד אותם."
+    },
+    "body": {
+      "en": [
+        "On 17 December 2026, the Dutch architects MVRDV and Taiwan’s Y.C. Hsu Architect & Associates said they had completed construction of Sun Rock, a building for Taipower, Taiwan’s state-owned power company, in the Changhua Coastal Industrial Park. Its 12,900 square metres hold offices, a maintenance workshop and storage for energy equipment, including transformers, sensors and wind turbine parts.",
+        "The shape is the statement. A rounded, pleated shell carries 2,270 [[bipv|building-integrated]] solar panels on every outer surface except the larger windows and entrances. MVRDV founding partner Winy Maas calls the building “an example of what I like to call architectural hyperbole”, and hopes it will lead people to ask for more solar panels on neighbouring buildings.",
+        "The architects expect about 1 million kWh a year, and say nearly half of that, about 0.5 million kWh, is intended for the grid. Those are design figures. The announcement and the architectural press describe completed construction; neither reports a commissioning date, a grid connection or a first month of metered output.",
+        "The numbers deserve care because panels on walls and curved surfaces face many directions. Steep and vertical panels generally collect less sunlight over a year than panels tilted toward the sun, and parts of a curved shell shade one another. The design estimate should already account for that; only metering will show how close the building gets. The second figure to watch is upkeep, because cleaning and replacing panels on a curved shell is a different job from servicing a flat roof.",
+        "For Israel, the comparison is with dense projects where the roof is small relative to the floor area below it. A solar envelope adds generating surface, but the business case rests on measured kilowatt-hours and maintenance costs, not on renderings.",
+        "SPFI will revisit Sun Rock when Taipower or the architects publish operating data. A first-year meter reading would turn this from an architecture story into a performance story."
+      ],
+      "he": [
+        "ב־17 בדצמבר 2026 הודיעו משרד האדריכלים ההולנדי MVRDV ומשרד Y.C. Hsu Architect & Associates מטייוואן כי השלימו את בניית סאן רוק, בניין עבור Taipower, חברת החשמל הממשלתית של טייוואן, בפארק התעשייה החופי של צ'אנגחואה. ב־12,900 המ\"ר שלו יש משרדים, סדנת תחזוקה ומחסנים לציוד אנרגיה, ובהם שנאים, חיישנים וחלקי טורבינות רוח.",
+        "הצורה היא ההצהרה. מעטפת מעוגלת ומקופלת נושאת 2,270 פאנלים סולאריים [[bipv|משולבי מבנה]] על כל משטח חיצוני, מלבד החלונות הגדולים והכניסות. השותף המייסד של MVRDV, ויני מאס, מכנה את הבניין \"דוגמה למה שאני אוהב לקרוא לו הגזמה אדריכלית\", ומקווה שיעודד אנשים לדרוש יותר פאנלים סולאריים על בניינים סמוכים.",
+        "האדריכלים צופים כמיליון קוט\"ש בשנה, ולדבריהם כמחצית מזה, כ־0.5 מיליון קוט\"ש, מיועדת לרשת. אלה נתוני תכנון. ההודעה והעיתונות האדריכלית מתארות סיום בנייה; אף אחת מהן אינה מדווחת על מועד הפעלה, חיבור לרשת או חודש ראשון של ייצור מדוד.",
+        "צריך לקרוא את המספרים בזהירות, כי פאנלים על קירות ועל משטחים מעוגלים פונים לכיוונים רבים. פאנלים תלולים ואנכיים קולטים בדרך כלל פחות אור שמש בשנה מפאנלים המוטים לעבר השמש, וחלקים של מעטפת מעוגלת מצלים זה על זה. הערכת התכנון אמורה לכלול זאת כבר; רק מדידה תראה עד כמה הבניין מתקרב אליה. הנתון השני שכדאי לעקוב אחריו הוא התחזוקה, כי ניקוי והחלפה של פאנלים על מעטפת מעוגלת הם עבודה שונה מטיפול בגג שטוח.",
+        "בישראל, ההשוואה היא לפרויקטים צפופים שבהם הגג קטן ביחס לשטח הרצפות שמתחתיו. מעטפת סולארית מוסיפה משטח ייצור, אבל המודל העסקי נשען על קוט\"ש מדודים ועל עלויות תחזוקה, לא על הדמיות.",
+        "SPFI תחזור לסאן רוק כש־Taipower או האדריכלים יפרסמו נתוני הפעלה. קריאת מונה של השנה הראשונה תהפוך את הסיפור הזה מסיפור אדריכלי לסיפור ביצועים."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.mvrdv.com/news/4938/mvrdv-completes-construction-of-sun-rock-a-built-manifesto-for-taiwans-energy-transition",
+        "name": "MVRDV — completion of Sun Rock (17 Dec 2026)"
+      },
+      {
+        "url": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan",
+        "name": "ArchDaily — MVRDV and Y.C. Hsu complete Sun Rock (18 Dec 2026)"
+      },
+      {
+        "url": "https://www.energy.gov/cmei/systems/articles/expanding-solar-energy-opportunities-rooftops-building-integration",
+        "name": "US Department of Energy — solar beyond rooftops: building integration"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "bipv",
+        "term": {
+          "en": "Building-integrated solar (BIPV)",
+          "he": "סולארי משולב מבנה (BIPV)"
+        },
+        "definition": {
+          "en": "Solar modules that also serve as part of the building, such as roofing, cladding or glazing.",
+          "he": "מודולים סולאריים שמשמשים גם כחלק מהמבנה, למשל כחיפוי גג, חיפוי קיר או זיגוג."
+        }
+      }
+    ],
+    "images": []
+  },
+  {
     "id": "negev-solar-farm-crops-between-rows",
     "topic": "agripv",
     "title": {
@@ -20784,5 +20989,64 @@
         }
       }
     ]
+  },
+  {
+    "id": "wuhan-library-longi-curved-roof",
+    "topic": "industry",
+    "title": {
+      "en": "Solar modules follow the curves of Wuhan’s new library roof",
+      "he": "מודולים סולאריים בעקבות הקימורים של גג הספרייה החדשה בווהאן"
+    },
+    "excerpt": {
+      "en": "LONGi has supplied custom all-black modules for the curved roof of the new Wuhan Library. They cover about half the roof and are meant to supply about 30% of its electricity, a design figure until the building opens and meters it.",
+      "he": "לונג'י סיפקה מודולים שחורים בהתאמה אישית לגג המעוגל של הספרייה החדשה בווהאן. הם מכסים כמחצית מהגג ואמורים לספק כ־30% מהחשמל שלה, נתון תכנוני עד שהבניין ייפתח וימדוד אותו."
+    },
+    "body": {
+      "en": [
+        "Trade reports on 18 December 2026 said LONGi has installed custom solar modules on the roof of the new Wuhan Library in Hubei province, China. They are all-black [[back-contact|back-contact]] modules with no visible gridlines on the front, and TaiyangNews reports that each one was individually modelled, numbered and placed to follow the roof’s double curve.",
+        "The building is large. According to Jimu News in March 2026, the complex covers about 142,300 square metres over two underground and ten above-ground floors in Wuhan’s Wangjiadun central business district. It combines the library with a local gazetteer museum, an intangible heritage museum and an archaeology exhibition centre, and its roof is shaped to recall the meeting of the Yangtze and Han rivers.",
+        "The plan puts solar on about half of the roof area, expected to meet about 30% of the building’s annual electricity use. Neither the trade report nor the local coverage gives a module count, an installed capacity or a module area. The building is described as in the final stages of construction, with handover expected at the end of 2026.",
+        "Custom geometry is the hard part of solar on landmark buildings. Each module has a fixed shape, so a curved roof needs many shapes or many angles. Numbering and placing modules one by one, as reported here, is closer to cladding work than to a standard solar installation. All-black back-contact modules are also chosen for how they look, which matters when the roof is part of the architecture.",
+        "Installed modules are not yet a working power plant. There is no commissioning record, no capacity figure and no metered output. The reports also do not say whether the modules form the roof’s weatherproof layer or sit on top of it, which decides who maintains what.",
+        "For Israeli municipalities planning public buildings, the precedent is about process: a solar layer designed with the roof from the start, with each module’s place fixed in the drawings. The 30% figure becomes evidence once the library publishes a year of consumption and generation data."
+      ],
+      "he": [
+        "דיווחים בעיתונות המקצועית ב־18 בדצמבר 2026 מסרו כי לונג'י התקינה מודולים סולאריים בהתאמה אישית על גג הספרייה החדשה של ווהאן שבמחוז חוביי בסין. אלה מודולים שחורים לחלוטין בטכנולוגיית [[back-contact|מגע אחורי]], בלי קווי מוליכים גלויים בחזית, ולפי TaiyangNews כל מודול תוכנן, מוספר ומוקם בנפרד כדי להתאים לקימור הכפול של הגג.",
+        "הבניין גדול. לפי אתר Jimu News במרץ 2026, המתחם משתרע על כ־142,300 מ\"ר בשתי קומות תת־קרקעיות ועשר קומות מעל הקרקע, ברובע העסקים המרכזי ואנגג'יאדון בווהאן. הוא משלב את הספרייה עם מוזיאון לתיעוד מקומי, מוזיאון למורשת בלתי מוחשית ומרכז תצוגה ארכאולוגי, והגג שלו מעוצב בהשראת מפגש נהרות היאנגצה והאן.",
+        "התוכנית מציבה פאנלים על כמחצית משטח הגג, ואלה צפויים לספק כ־30% מצריכת החשמל השנתית של הבניין. לא הדיווח המקצועי ולא הסיקור המקומי מציינים את מספר המודולים, את ההספק המותקן או את שטח המודולים. הבניין מתואר כנמצא בשלבי בנייה אחרונים, והמסירה צפויה בסוף 2026.",
+        "גאומטריה מותאמת היא החלק הקשה בסולארי על בנייני ציון דרך. לכל מודול צורה קבועה, ולכן גג מעוגל דורש צורות רבות או זוויות רבות. מספור והצבה של מודולים אחד אחד, כפי שדווח כאן, קרובים יותר לעבודת חיפוי מאשר להתקנה סולארית רגילה. מודולים שחורים במגע אחורי נבחרים גם בזכות המראה, וזה חשוב כשהגג הוא חלק מהאדריכלות.",
+        "מודולים מותקנים הם עדיין לא תחנת כוח פעילה. אין תיעוד הפעלה, אין נתון הספק ואין ייצור מדוד. הדיווחים גם אינם מציינים אם המודולים הם שכבת האיטום של הגג או יושבים מעליה, וזה מה שקובע מי מתחזק מה.",
+        "עבור רשויות מקומיות בישראל שמתכננות מבני ציבור, התקדים נוגע לתהליך: שכבה סולארית שתוכננה יחד עם הגג מההתחלה, כשמקומו של כל מודול קבוע בתוכניות. נתון ה־30% יהפוך לראיה כשהספרייה תפרסם שנה של נתוני צריכה וייצור."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-18-2026",
+        "name": "TaiyangNews — LONGi’s all-black BC modules for the new Wuhan Library (18 Dec 2026)"
+      },
+      {
+        "url": "https://www.ctdsb.net/c1740_202603/2673670.html",
+        "name": "Jimu News — new Wuhan Library construction update, in Chinese (1 Mar 2026)"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "back-contact",
+        "term": {
+          "en": "Back-contact module",
+          "he": "מודול במגע אחורי"
+        },
+        "definition": {
+          "en": "A solar module whose cells carry all their electrical contacts on the back, leaving the front free of metal lines.",
+          "he": "מודול סולארי שכל המגעים החשמליים של התאים בו נמצאים בצד האחורי, כך שהחזית נקייה מקווי מתכת."
+        }
+      }
+    ],
+    "images": []
   }
 ]
