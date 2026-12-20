@@ -1776,6 +1776,21 @@ Object.assign(photos, {
     "checkedAt": "2026-12-20",
     "rights": "CC BY 4.0 on Wikimedia Commons (own work by 4300streetcar, 23 Jul 2026); file page checked by SPFI 20 Dec 2026; resized for the web by SPFI."
   },
+  "r85-star-catcher-kennedy-laser-test": {
+    "src": "./assets/photos/r85-star-catcher-kennedy-laser-test.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.star-catcher.com/media",
+    "credit": "Image courtesy of Star Catcher",
+    "alt": {
+      "en": "Infrared view of a laser beam crossing a grass field at night along the former shuttle runway at Kennedy Space Center",
+      "he": "מבט אינפרה־אדום על אלומת לייזר שחוצה שדה דשא בלילה לאורך מסלול המעבורות לשעבר במרכז החלל קנדי"
+    },
+    "platform": "Star Catcher media page",
+    "license": "Star Catcher media assets terms",
+    "licenseUrl": "https://www.star-catcher.com/media-assets-terms-of-use",
+    "checkedAt": "2026-12-20",
+    "rights": "Star Catcher press image \"Record Breaking Optical Power Beaming - Infrared\". Media assets terms read 20 Dec 2026: news reporting and education allowed, visible credit to Star Catcher required, no changes beyond cropping, resizing and formatting. Resized for the web by SPFI."
+  },
   "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom": {
     "src": "./assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom.jpg",
     "w800": true,
@@ -1908,4 +1923,9 @@ Object.assign(assignments, {
 // SPARC fusion feature, Dec 2026: licensed photos (CC BY 4.0, Wikimedia Commons)
 Object.assign(assignments, {
   "cfs-sparc-fusion-tokamak-2027": "r84-cfs-sparc-fusion-tokamak-2027"
+});
+
+// Star Catcher feature, 20 Dec 2026: Star Catcher press image, credited as its media terms require
+Object.assign(assignments, {
+  "star-catcher-laser-power-beaming-kennedy-protostar": "r85-star-catcher-kennedy-laser-test"
 });
