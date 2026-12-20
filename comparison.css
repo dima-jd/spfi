@@ -29,3 +29,5 @@
 #about h3{margin:28px 0 8px;font-size:20px}
 #about .about-list{padding-inline-start:20px;line-height:1.6}
 #about .about-list li{margin:8px 0}
+
+.mag-placeholder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.mag-placeholder i{display:block;height:120px;background:linear-gradient(90deg,#eef2f3 0,#f7f9fa 50%,#eef2f3 100%);background-size:200% 100%;animation:mag-wait 1.4s ease-in-out infinite}@keyframes mag-wait{to{background-position:-200% 0}}@media (prefers-reduced-motion:reduce){.mag-placeholder i{animation:none}}@media (max-width:760px){.mag-placeholder{grid-template-columns:1fr}.mag-placeholder i+i{display:none}}
