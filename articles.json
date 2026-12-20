@@ -1033,7 +1033,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Solar panels on city rooftops in Yehud, Israel"
+        },
+        "caption": {
+          "en": "Solar panels on rooftops in Yehud, January 2024. Illustrative: not an Apollo or IKO product."
+        },
+        "credit": "Chenspec / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_Yehud_01.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+        }
+      },
+      {
+        "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "פאנלים סולאריים על גגות בעיר יהוד"
+        },
+        "caption": {
+          "he": "פאנלים סולאריים על גגות ביהוד, ינואר 2024. להמחשה בלבד: לא מוצר של אפולו או של IKO."
+        },
+        "credit": "Chenspec / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_Yehud_01.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
+        }
+      }
+    ]
   },
   {
     "id": "apollo-lightweight-solar-roof-load",
@@ -5100,7 +5133,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "A gloved hand holding a small dark perovskite solar module in front of lab equipment"
+        },
+        "caption": {
+          "en": "A research-scale perovskite module made at SPECIFIC in Wales, 2018. Illustrative: not a Heliatek product."
+        },
+        "credit": "Nejaby / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_Module_SPECIFIC.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
+        }
+      },
+      {
+        "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "he": "יד בכפפה מחזיקה מודול סולארי פרובסקיט כהה וקטן מול ציוד מעבדה"
+        },
+        "caption": {
+          "he": "מודול פרובסקיט בקנה מידה מחקרי שנבנה ב־SPECIFIC בוויילס, 2018. להמחשה בלבד: לא מוצר של הליאטק."
+        },
+        "credit": "Nejaby / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_Module_SPECIFIC.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
+        }
+      }
+    ]
   },
   {
     "id": "how-to-read-electricity-authority-register",
@@ -14336,7 +14402,40 @@
         }
       }
     ],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r80-mvrdv-sun-rock-taipower-solar-shell.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Sun Rock's rounded shell covered in rows of solar panels, with the sun setting over the sea behind it"
+        },
+        "caption": {
+          "en": "Sun Rock in the Changhua Coastal Industrial Park, Taiwan, MVRDV with Y.C. Hsu Architect & Associates."
+        },
+        "credit": "Sun Rock, Changhua / MVRDV / photograph by Shephotoerd",
+        "sourceUrl": "https://www.mvrdv.com/projects/754/sun-rock",
+        "rights": {
+          "status": "cleared",
+          "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
+        }
+      },
+      {
+        "src": "/assets/photos/r80-mvrdv-sun-rock-taipower-solar-shell.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "he": "המעטפת המעוגלת של סאן רוק מכוסה בשורות של פאנלים סולאריים, והשמש שוקעת מעל הים מאחוריה"
+        },
+        "caption": {
+          "he": "סאן רוק בפארק התעשייה החופי של צ'אנגחואה, טייוואן, MVRDV עם Y.C. Hsu Architect & Associates."
+        },
+        "credit": "Sun Rock, Changhua / MVRDV / צילום: Shephotoerd",
+        "sourceUrl": "https://www.mvrdv.com/projects/754/sun-rock",
+        "rights": {
+          "status": "cleared",
+          "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
+        }
+      }
+    ]
   },
   {
     "id": "negev-solar-farm-crops-between-rows",
