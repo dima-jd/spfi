@@ -69,6 +69,13 @@
       "secondary"
     ]
   },
+  "apollo-iko-first-roofing-order": {
+    "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "apollo-lightweight-solar-roof-load": {
     "section": "innovation-research",
     "scope": "israel",
@@ -300,6 +307,13 @@
       "secondary"
     ]
   },
+  "heliatek-helianova-bonded-facade": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "how-to-read-electricity-authority-register": {
     "section": null,
     "scope": "israel",
@@ -499,6 +513,13 @@
   "municipal-solar-what-cities-buy": {
     "section": "companies-services",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "mvrdv-sun-rock-taipower-solar-shell": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -758,6 +779,13 @@
   "winter-sunlight-haifa-bet-dagan": {
     "section": null,
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "wuhan-library-longi-curved-roof": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]

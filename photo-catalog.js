@@ -1873,3 +1873,11 @@ Object.assign(assignments, {
   "solar-grazing-cattle-sheep-business": "r77-solar-grazing-cattle-sheep-business",
   "eki-labs-vertical-agripv-public-loan": "r77-eki-labs-vertical-agripv-public-loan"
 });
+
+// Companion radar stories (four), 20 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "apollo-iko-first-roofing-order": null,
+  "heliatek-helianova-bonded-facade": null,
+  "mvrdv-sun-rock-taipower-solar-shell": null,
+  "wuhan-library-longi-curved-roof": null
+});
