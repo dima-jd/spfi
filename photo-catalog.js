@@ -1757,6 +1757,25 @@ Object.assign(photos, {
     "checkedAt": "2026-12-20",
     "rights": "CC BY-SA 4.0 on Wikimedia Commons; file page checked 20 Dec 2026; resized for the web by SPFI and shared under the same licence. Illustrative: a Next2Sun plant near Aasen, not an Eki Labs project."
   },
+  "r84-cfs-sparc-fusion-tokamak-2027": {
+    "src": "./assets/photos/r84-cfs-sparc-fusion-tokamak-2027.jpg",
+    "note": {
+      "en": "Commonwealth Fusion Systems' headquarters in Devens, Massachusetts, in July 2026. SPARC is being assembled on the same campus.",
+      "he": "מטה Commonwealth Fusion Systems בדבנס, מסצ׳וסטס, ביולי 2026. ‏SPARC מורכבת באותו קמפוס."
+    },
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commonwealth_Fusion_Systems_headquarters,_Devens,_MA_July_2026_1.jpg",
+    "credit": "4300streetcar",
+    "alt": {
+      "en": "A two-storey grey office building with a red entrance block and the Commonwealth Fusion Systems sign, behind a curved driveway and young trees under a clear sky",
+      "he": "בניין משרדים אפור בן שתי קומות עם חזית כניסה אדומה ושלט Commonwealth Fusion Systems, מאחורי דרך גישה מעוקלת ועצים צעירים תחת שמיים בהירים"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 4.0 on Wikimedia Commons (own work by 4300streetcar, 23 Jul 2026); file page checked by SPFI 20 Dec 2026; resized for the web by SPFI."
+  },
   "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom": {
     "src": "./assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom.jpg",
     "w800": true,
@@ -1884,4 +1903,9 @@ Object.assign(assignments, {
   "heliatek-helianova-bonded-facade": null,
   "mvrdv-sun-rock-taipower-solar-shell": null,
   "wuhan-library-longi-curved-roof": null
+});
+
+// SPARC fusion feature, Dec 2026: licensed photos (CC BY 4.0, Wikimedia Commons)
+Object.assign(assignments, {
+  "cfs-sparc-fusion-tokamak-2027": "r84-cfs-sparc-fusion-tokamak-2027"
 });
