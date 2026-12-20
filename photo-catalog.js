@@ -1764,3 +1764,8 @@ Object.assign(assignments, {
   "portugal-apples-under-panels-preliminary": null,
   "solar-sports-roofs-shade-first": null
 });
+
+// Companion radar story, 20 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "japan-ohisama-satellite-to-ground-test": null
+});
