@@ -1680,6 +1680,10 @@ Object.assign(photos, {
   },
   "r77-row-crops-under-panels-land-arithmetic": {
     "src": "./assets/photos/r77-row-crops-under-panels-land-arithmetic.jpg",
+    "note": {
+      "en": "Bar-Ilan University's agrivoltaic research farm in Ramat Gan, from the wheat study (Fig. 1A); not the US sites in the npj perspective.",
+      "he": "חוות המחקר האגרו־וולטאית של אוניברסיטת בר־אילן ברמת גן, מתוך מחקר החיטה (איור 1A); לא האתרים בארה\"ב שבמאמר העמדה ב־npj."
+    },
     "w800": true,
     "sourceUrl": "https://www.mdpi.com/2073-4395/16/16/1530",
     "credit": "Yariv Ben Naim and Yigal Cohen / Agronomy (2026)",
@@ -1691,7 +1695,7 @@ Object.assign(photos, {
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "checkedAt": "2026-12-20",
-    "rights": "CC BY 4.0 (journal article, Fig. 1 panel A); licence read on the article page 20 Dec 2026; cropped to panel A and resized for the web by SPFI. Israeli research site, not the US sites discussed in the perspective."
+    "rights": "CC BY 4.0 (journal article, Fig. 1 panel A); licence read on the article page 20 Dec 2026; cropped to panel A and resized for the web by SPFI. Israeli research site discussed in the story; not the US sites discussed in the perspective."
   },
   "r77-saint-loup-senonchamps-agripv-objections": {
     "src": "./assets/photos/r77-saint-loup-senonchamps-agripv-objections.jpg",
