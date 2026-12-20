@@ -1143,40 +1143,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/ashalim-megalim-mirrors-to-steam-plants-by-technology-en.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "en": "Ashalim contractual generating capacities: CSP Plot A and B, 121 MW each, operating from Q2 2019; SolarPACES separately lists a 110 MW nominal power-cycle figure for Plot A. PV1, 30 MW, operating from 28 December 2017; PV2, 40 MW, operating from July 2023; PV3, 100 MW, under construction in the 2025 financial statements. A separate 150 MW photovoltaic and battery project is not yet reported operating; reports put storage energy at about 400 or about 460 MWh."
-        },
-        "caption": {
-          "en": "Ashalim: mirrors, panels and what’s next"
-        },
-        "credit": "SPFI chart; data: Accountant General 2025 financial statements; SolarPACES; Shikun & Binui Energy",
-        "sourceUrl": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/financial-reports-2025/he/financial-reports_financial-reports-2025-AccessibleFile.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/ashalim-megalim-mirrors-to-steam-plants-by-technology-he.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "he": "הספקי הייצור החוזיים באשלים: פלוט A ופלוט B, 121 מגה-וואט בכל אחת, בפעולה מהרבעון השני של 2019; SolarPACES מציג בנפרד 110 מגה-וואט כהספק נומינלי של מחזור ההספק לפלוט A. תחנת PV1, 30 מגה-וואט, בפעולה מ־28 בדצמבר 2017; PV2, 40 מגה-וואט, בפעולה מיולי 2023; PV3, 100 מגה-וואט, בהקמה לפי דוחות 2025. בפרויקט נפרד של 150 מגה-וואט סולארי עם סוללות לא דווחה הפעלה; אנרגיית האגירה שדווחה היא כ־400 או כ־460 מגה-וואט-שעה."
-        },
-        "caption": {
-          "he": "אשלים: מראות, פאנלים ומה הלאה"
-        },
-        "credit": "SPFI chart; data: Accountant General 2025 financial statements; SolarPACES; Shikun & Binui Energy",
-        "sourceUrl": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/financial-reports-2025/he/financial-reports_financial-reports-2025-AccessibleFile.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "date": "2026-12-20",
     "tables": [
       {
@@ -1309,6 +1276,158 @@
           "en": "Contracted capacities, dates and concession companies from the state's 2025 financial statements, note 12; licence figures from the Electricity Authority's December 2026 table, which are licensed values, not operating capacity. Mirror-plant technology, owners and prices from SolarPACES; PV2's price from the Electricity Authority; the new plant from SolarQuarter and Xinhua, which give different storage figures.",
           "he": "הספקים חוזיים, מועדים וחברות הזיכיון מהדוחות הכספיים של המדינה ל-2025, ביאור 12; נתוני רישיון מטבלת רשות החשמל מדצמבר 2026, שהם ערכי רישיון ולא הספק פועל. הטכנולוגיה, הבעלים והמחירים של תחנות המראות מ-SolarPACES; המחיר של PV2 מרשות החשמל; המתקן החדש מ-SolarQuarter ושינחואה, שמציינים נתוני אגירה שונים."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 0,
+        "kind": "bars",
+        "title": {
+          "en": "Ashalim's two mirror plants still make up most of its operating capacity",
+          "he": "שתי תחנות המראות באשלים עדיין מהוות את רוב ההספק הפועל שלה"
+        },
+        "subtitle": {
+          "en": "Contracted capacity, MW, on one scale",
+          "he": "הספק חוזי, במגה-וואט, על סקאלה אחת"
+        },
+        "max": 150,
+        "groups": [
+          {
+            "label": {
+              "en": "Operating, mirror plants",
+              "he": "פועלות, תחנות מראות"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Plot A, Negev Energy",
+                  "he": "מגרש A, נגב אנרגיה"
+                },
+                "detail": {
+                  "en": "troughs with heat storage, since Q2 2019",
+                  "he": "שקתות עם אגירת חום, מרבעון 2 של 2019"
+                },
+                "value": 121,
+                "display": {
+                  "en": "121 MW",
+                  "he": "121 מגה-וואט"
+                },
+                "tone": "warm"
+              },
+              {
+                "name": {
+                  "en": "Plot B, Megalim",
+                  "he": "מגרש B, מגלים"
+                },
+                "detail": {
+                  "en": "solar tower, since Q2 2019",
+                  "he": "מגדל סולארי, מרבעון 2 של 2019"
+                },
+                "value": 121,
+                "display": {
+                  "en": "121 MW",
+                  "he": "121 מגה-וואט"
+                },
+                "tone": "warm"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Operating, solar panels",
+              "he": "פועלות, פאנלים סולאריים"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "PV1, Ashalim Sun",
+                  "he": "PV1, אשלים סאן"
+                },
+                "detail": {
+                  "en": "since 28 Dec 2017",
+                  "he": "מ-28 בדצמבר 2017"
+                },
+                "value": 30,
+                "display": {
+                  "en": "30 MW",
+                  "he": "30 מגה-וואט"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "PV2, Ashalim Solar Park",
+                  "he": "PV2, אשלים סולאר פארק"
+                },
+                "detail": {
+                  "en": "since July 2023",
+                  "he": "מיולי 2023"
+                },
+                "value": 40,
+                "display": {
+                  "en": "40 MW",
+                  "he": "40 מגה-וואט"
+                },
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Not operating yet",
+              "he": "עדיין לא פועלים"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "PV3, Ashalim 3 Green Energy",
+                  "he": "PV3, אשלים 3 אנרגיה ירוקה"
+                },
+                "detail": {
+                  "en": "under construction; financial close end of 2025",
+                  "he": "בהקמה; סגירה פיננסית בסוף 2025"
+                },
+                "value": 100,
+                "display": {
+                  "en": "100 MW",
+                  "he": "100 מגה-וואט"
+                },
+                "tone": "accent",
+                "hollow": true
+              },
+              {
+                "name": {
+                  "en": "Solar and storage, Shikun & Binui with Noy Fund",
+                  "he": "סולארי ואגירה, שיכון ובינוי עם קרן נוי"
+                },
+                "detail": {
+                  "en": "panel rating; storage about 400–460 MWh",
+                  "he": "הספק פאנלים; אגירה כ-400–460 מגה-וואט-שעה"
+                },
+                "value": 150,
+                "display": {
+                  "en": "150 MW",
+                  "he": "150 מגה-וואט"
+                },
+                "tone": "context",
+                "hollow": true
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "SolarPACES lists Plot A at 110 MW nominal. The licence table gives the solar and storage plant 80 MW and 462.8 MWh.",
+          "he": "SolarPACES מציין למגרש A הספק נומינלי של 110 מגה-וואט. בטבלת הרישיונות למתקן הסולארי והאגירה 80 מגה-וואט ו-462.8 מגה-וואט-שעה."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Accountant General 2025 financial statements; SolarPACES; Shikun & Binui Energy",
+              "he": "הדוחות הכספיים של החשב הכללי ל-2025; SolarPACES; שיכון ובינוי אנרגיה"
+            },
+            "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/financial-reports-2025/he/financial-reports_financial-reports-2025-AccessibleFile.pdf"
+          }
+        ]
       }
     ]
   },
@@ -2462,40 +2581,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/dimona-edf-financial-close-nominal-prices-by-technology-en.svg",
-        "afterParagraph": 5,
-        "alt": {
-          "en": "Two panels with separate scales show nominal prices. Ashalim’s mirror plants with heat storage, operating from 2019: 76 and 79 agorot per kWh. PV: Ashalim about 8 (2023 start), first Dimona bid about 8.6 (2023, withdrawn), second Dimona bid below 6.5 (2024 award; the exact price was not reported). These are not price points for an identical service."
-        },
-        "caption": {
-          "en": "What did the solar price buy?"
-        },
-        "credit": "SPFI chart; data: SolarPACES; Electricity Authority via SolarQuarter; Globes",
-        "sourceUrl": "https://en.globes.co.il/en/article-1001541830",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/dimona-edf-financial-close-nominal-prices-by-technology-he.svg",
-        "afterParagraph": 5,
-        "alt": {
-          "he": "שני לוחות בקני מידה שונים מציגים מחירים נומינליים. תחנות המראות באשלים, עם אגירת חום, נכנסו לפעולה ב־2019: 76 ו־79 אגורות לקוט״ש. בפוטו-וולטאי: אשלים כ־8 (הפעלה ב־2023), מכרז דימונה ראשון כ־8.6 (2023, נסוגו ממנו), מכרז שני בדימונה פחות מ־6.5 (זכייה ב־2024, המחיר המדויק לא פורסם). אין מדובר במחירים למוצר זהה."
-        },
-        "caption": {
-          "he": "מה קיבלו בתמורה למחיר הסולארי?"
-        },
-        "credit": "SPFI chart; data: SolarPACES; Electricity Authority via SolarQuarter; Globes",
-        "sourceUrl": "https://en.globes.co.il/en/article-1001541830",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "tables": [
       {
         "afterParagraph": 5,
@@ -2641,6 +2727,133 @@
           "en": "Prices are those reported for each tender and are not adjusted for inflation. The 2025 storage tender (1,500 MW) is covered in SPFI's storage explainer.",
           "he": "המחירים כפי שדווחו לכל מכרז ואינם מתואמים לאינפלציה. מכרז האגירה של 2025 (1,500 מגה-וואט) מוסבר בכתבת האגירה של SPFI."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 5,
+        "kind": "bars",
+        "title": {
+          "en": "Ashalim's mirror plants were contracted at about ten times the price of later solar fields",
+          "he": "תחנות המראות באשלים נחתמו במחיר גבוה פי עשרה בערך משדות הסולארי שבאו אחריהן"
+        },
+        "subtitle": {
+          "en": "Reported nominal prices, agorot per kWh, on one scale. Mirror plants store heat, so they sell a different product.",
+          "he": "מחירים נומינליים שדווחו, באגורות לקוט\"ש, על סקאלה אחת. תחנות המראות אוגרות חום, ולכן מוכרות מוצר אחר."
+        },
+        "max": 80,
+        "groups": [
+          {
+            "label": {
+              "en": "Mirror plants with heat storage",
+              "he": "תחנות מראות עם אגירת חום"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Ashalim A",
+                  "he": "אשלים A"
+                },
+                "detail": {
+                  "en": "operating since 2019",
+                  "he": "פועלת מאז 2019"
+                },
+                "value": 76,
+                "display": {
+                  "en": "76",
+                  "he": "76"
+                },
+                "tone": "warm"
+              },
+              {
+                "name": {
+                  "en": "Ashalim B, Megalim",
+                  "he": "אשלים B, מגלים"
+                },
+                "detail": {
+                  "en": "operating since 2019",
+                  "he": "פועלת מאז 2019"
+                },
+                "value": 79,
+                "display": {
+                  "en": "79",
+                  "he": "79"
+                },
+                "tone": "warm"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Solar panel fields",
+              "he": "שדות פאנלים סולאריים"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Ashalim PV2",
+                  "he": "אשלים PV2"
+                },
+                "detail": {
+                  "en": "operating since 2023",
+                  "he": "פועלת מאז 2023"
+                },
+                "value": 8,
+                "display": {
+                  "en": "≈8",
+                  "he": "כ-8"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Dimona, first tender",
+                  "he": "דימונה, מכרז ראשון"
+                },
+                "detail": {
+                  "en": "2023 award, withdrawn",
+                  "he": "זכייה ב-2023, בוטלה"
+                },
+                "value": 8.6,
+                "display": {
+                  "en": "≈8.6",
+                  "he": "כ-8.6"
+                },
+                "tone": "context",
+                "hollow": true
+              },
+              {
+                "name": {
+                  "en": "Dimona, second tender",
+                  "he": "דימונה, מכרז שני"
+                },
+                "detail": {
+                  "en": "2024 award; exact price not reported",
+                  "he": "זכייה ב-2024; המחיר המדויק לא פורסם"
+                },
+                "value": 6.5,
+                "display": {
+                  "en": "below 6.5",
+                  "he": "פחות מ-6.5"
+                },
+                "tone": "accent"
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Prices are not adjusted for inflation. Dimona's 6.5 is an upper limit, not the winning price.",
+          "he": "המחירים אינם מתואמים לאינפלציה. 6.5 בדימונה הוא גבול עליון, לא המחיר הזוכה."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "SolarPACES; Electricity Authority via SolarQuarter; Globes",
+              "he": "SolarPACES; רשות החשמל לפי SolarQuarter; גלובס"
+            },
+            "url": "https://en.globes.co.il/en/article-1001541830"
+          }
+        ]
       }
     ]
   },
@@ -2796,7 +3009,7 @@
     },
     "body": {
       "en": [
-        "In Israeli solar the panels are rarely the hard part. The hard part is the right to send power into a crowded grid and be paid for it. Between 18 October and 22 November 2026 the Electricity Authority published one decision and two proposals that change those rights for large plants, mid-size roofs and projects in cities. As of 19 December only the first is in force. The table shows where each one stands.",
+        "In Israeli solar the panels are rarely the hard part. The hard part is the right to send power into a crowded grid and be paid for it. Between 18 October and 22 November 2026 the Electricity Authority published one decision and two proposals that change those rights for large plants, mid-size roofs and projects in cities. As of 19 December only the first is in force. The chart below shows where each one stands.",
         "Large plants get a second quota. [[decision-75104|Decision 75104]], adopted on 18 October, opens a second quota of 2,000 MW for renewable plants with storage, and for storage alone, connected to the high-voltage transmission grid. It lasts until it fills or until 30 June 2028. The first quota of 2,000 MW, set in decision 71101 of 19 May 2025, runs to 30 June 2027, and the decision expects more projects to finish their studies than it can hold. The decision says connection studies already cover about 2,500 MW of solar-plus-storage plants and about 800 MW of storage alone; developers withdrew two storage plants of 300 MW in total.",
         "The second quota asks for more solar per megawatt of connection. A plant must now have at least as much panel (DC) capacity as its connection size. In the first quota a 100 MW connection could carry, for example, 50 MW of panels and a large battery. A developer whose project no longer fits can give up its connection commitment and get 90% of what it paid for it back.",
         "The grid can now say no for a while. Many connection studies limit how much a plant may export or charge until a planned grid project is finished. The decision calls this a [[constraint-period|constraint period]]. During it the plant is not paid for energy it could not produce. In plain terms, a megawatt of connection no longer guarantees a megawatt of income.",
@@ -2807,7 +3020,7 @@
         "What SPFI does not know yet: when the low-voltage and urban decisions will be published and whether they keep the 2028 contest and the 2037 end date; how much of the second quota will fill before June 2028; and how long constraint periods will last in practice. SPFI's guide to the 2027 rooftop tariff covers the small-roof side in detail."
       ],
       "he": [
-        "בסולארי בישראל הפאנלים הם לרוב לא החלק הקשה. החלק הקשה הוא הזכות להזרים חשמל לרשת עמוסה ולקבל עליו תשלום. בין 18 באוקטובר ל-22 בנובמבר 2026 פרסמה רשות החשמל החלטה אחת ושתי הצעות שמשנות את הזכויות האלה למתקנים גדולים, לגגות בינוניים ולפרויקטים בערים. נכון ל-19 בדצמבר רק הראשונה בתוקף. הטבלה מראה איפה כל אחת עומדת.",
+        "בסולארי בישראל הפאנלים הם לרוב לא החלק הקשה. החלק הקשה הוא הזכות להזרים חשמל לרשת עמוסה ולקבל עליו תשלום. בין 18 באוקטובר ל-22 בנובמבר 2026 פרסמה רשות החשמל החלטה אחת ושתי הצעות שמשנות את הזכויות האלה למתקנים גדולים, לגגות בינוניים ולפרויקטים בערים. נכון ל-19 בדצמבר רק הראשונה בתוקף. התרשים שלמטה מראה איפה כל אחת עומדת.",
         "מתקנים גדולים מקבלים מכסה שנייה. [[decision-75104|החלטה 75104]], שהתקבלה ב-18 באוקטובר, פותחת מכסה שנייה של 2,000 מגה-וואט למתקנים מתחדשים עם אגירה, ולאגירה בלבד, המחוברים לרשת ההולכה במתח עליון. היא תקפה עד שתתמלא או עד 30 ביוני 2028. המכסה הראשונה, 2,000 מגה-וואט, שנקבעה בהחלטה 71101 מ-19 במאי 2025, תקפה עד 30 ביוני 2027, וההחלטה צופה שיותר פרויקטים יסיימו סקרים ממה שהיא יכולה להכיל. ההחלטה מציינת שסקרי החיבור כבר כוללים כ-2,500 מגה-וואט של מתקנים סולאריים עם אגירה וכ-800 מגה-וואט של אגירה בלבד; יזמים משכו שני מתקני אגירה בהיקף כולל של 300 מגה-וואט.",
         "המכסה השנייה דורשת יותר סולארי לכל מגה-וואט של חיבור. מתקן חייב כעת הספק פאנלים (DC) לפחות בגודל החיבור שלו. במכסה הראשונה חיבור של 100 מגה-וואט יכול היה לשאת, למשל, 50 מגה-וואט של פאנלים וסוללה גדולה. יזם שהפרויקט שלו כבר לא מתאים יכול לוותר על התחייבות החיבור ולקבל בחזרה 90% ממה ששילם עליה.",
         "הרשת יכולה עכשיו לסרב לזמן מה. סקרי חיבור רבים מגבילים כמה מתקן רשאי להזרים או לטעון עד שיושלם פרויקט רשת מתוכנן. ההחלטה קוראת לזה [[constraint-period|תקופת מגבלה]]. במהלכה המתקן אינו מקבל פיצוי על אנרגיה שלא יכול היה לייצר. במילים פשוטות, מגה-וואט של חיבור כבר אינו מבטיח מגה-וואט של הכנסה.",
@@ -2891,147 +3104,268 @@
         }
       }
     ],
-    "images": [
+    "images": [],
+    "tables": [],
+    "charts": [
       {
-        "src": "/assets/charts/electricity-authority-connection-rules-2026-connection-rules-status-en.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "en": "Status of three Electricity Authority moves on 19 December 2026. In force: decision 75104 of 18 October 2026, a second transmission quota of 2,000 MW to June 2028. Still proposals: the low-voltage consultation of 19 October 2026, with a tariff cut of about 5% a year, and the urban premium consultation reported on 22 November 2026, with 6 agorot per kWh."
+        "afterParagraph": 1,
+        "kind": "status",
+        "title": {
+          "en": "One rule is in force; two are still proposals",
+          "he": "כלל אחד בתוקף, שניים עדיין הצעות"
         },
-        "caption": {
-          "en": "Connection rules: decisions and drafts"
+        "subtitle": {
+          "en": "Electricity Authority moves, October to November 2026",
+          "he": "מהלכי רשות החשמל, אוקטובר עד נובמבר 2026"
         },
-        "credit": "SPFI chart; data: Electricity Authority decision 75104 and low-voltage consultation",
-        "sourceUrl": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/electricity-authority-connection-rules-2026-connection-rules-status-he.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "he": "מצב שלושה מהלכים של רשות החשמל ב-19 בדצמבר 2026. בתוקף: החלטה 75104 מ-18 באוקטובר 2026, מכסת הולכה שנייה של 2,000 מגה-וואט עד יוני 2028. עדיין הצעות: השימוע על המתח הנמוך מ-19 באוקטובר 2026, עם הפחתת תעריף של כ-5% בשנה, והשימוע על הפרמיה העירונית שדווח ב-22 בנובמבר 2026, עם 6 אגורות לקוט\"ש."
-        },
-        "caption": {
-          "he": "כללי חיבור לרשת: החלטות וטיוטות"
-        },
-        "credit": "SPFI chart; data: Electricity Authority decision 75104 and low-voltage consultation",
-        "sourceUrl": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/low-voltage-tariff-ceiling-2027-2030-en.svg",
-        "afterParagraph": 5,
-        "alt": {
-          "en": "Column chart of the proposed ceiling in kilowatts: 630 in 2027, 520 in 2028, 410 in 2029 and 300 in 2030."
-        },
-        "caption": {
-          "en": "Proposed ceiling for the tariff and premium routes, 2027–2030."
-        },
-        "credit": "SPFI chart; data: Electricity Authority consultation",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/low-voltage-tariff-ceiling-2027-2030-he.svg",
-        "afterParagraph": 5,
-        "alt": {
-          "he": "תרשים עמודות של התקרה המוצעת בקילוואט: 630 ב־2027, 520 ב־2028, 410 ב־2029 ו־300 ב־2030."
-        },
-        "caption": {
-          "he": "התקרה המוצעת למסלול התעריפי והפרמיאלי, 2027–2030."
-        },
-        "credit": "SPFI chart; data: Electricity Authority consultation",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
-    "tables": [
-      {
-        "afterParagraph": 0,
-        "caption": {
-          "en": "Three Electricity Authority moves, October to November 2026",
-          "he": "שלושה מהלכים של רשות החשמל, אוקטובר עד נובמבר 2026"
-        },
-        "headers": {
-          "en": [
-            "Move",
-            "Date",
-            "Who it affects",
-            "Main change",
-            "Status on 19 Dec"
-          ],
-          "he": [
-            "מהלך",
-            "תאריך",
-            "את מי זה משנה",
-            "השינוי העיקרי",
-            "מעמד ב-19 בדצמבר"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "Decision 75104",
-              "18 Oct 2026",
-              "Large plants on the transmission grid, with or without storage",
-              "Second 2,000 MW quota to June 2028; no pay during constraint periods; lower credit for extra storage",
-              "In force"
-            ],
-            [
-              "Low-voltage consultation",
-              "19 Oct 2026",
-              "Roofs and plants on local lines, up to 630 kW",
-              "Tariff cut about 5% a year; size cap down to 300 kW by 2030; discount contest from 2028",
-              "Proposal; no decision found"
-            ],
-            [
-              "Urban premium consultation",
-              "Reported 22 Nov 2026",
-              "New solar in built-up areas",
-              "6 agorot per kWh until 2037 for new entrants; no standalone storage",
-              "Proposal; comments closed 23 Nov"
+        "items": [
+          {
+            "tone": "in-force",
+            "date": {
+              "en": "18 Oct 2026",
+              "he": "18 באוקטובר 2026"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "name": {
+              "en": "Decision 75104",
+              "he": "החלטה 75104"
+            },
+            "facts": [
+              {
+                "label": {
+                  "en": "Who it affects",
+                  "he": "את מי זה משנה"
+                },
+                "value": {
+                  "en": "Large plants on the transmission grid, with or without storage",
+                  "he": "מתקנים גדולים ברשת ההולכה, עם או בלי אגירה"
+                }
+              },
+              {
+                "label": {
+                  "en": "Main change",
+                  "he": "השינוי העיקרי"
+                },
+                "value": {
+                  "en": "Second 2,000 MW quota to June 2028; no pay during constraint periods; lower credit for extra storage",
+                  "he": "מכסה שנייה של 2,000 מגה-וואט עד יוני 2028; אין תשלום בתקופות מגבלה; מקדם נמוך יותר לאגירה נוספת"
+                }
+              }
             ]
-          ],
-          "he": [
-            [
-              "החלטה 75104",
-              "18 באוקטובר 2026",
-              "מתקנים גדולים ברשת ההולכה, עם או בלי אגירה",
-              "מכסה שנייה של 2,000 מגה-וואט עד יוני 2028; אין תשלום בתקופות מגבלה; מקדם נמוך יותר לאגירה נוספת",
-              "בתוקף"
+          },
+          {
+            "tone": "proposal",
+            "date": {
+              "en": "19 Oct 2026",
+              "he": "19 באוקטובר 2026"
+            },
+            "status": {
+              "en": "Proposal",
+              "he": "הצעה"
+            },
+            "name": {
+              "en": "Low-voltage consultation",
+              "he": "שימוע מתח נמוך"
+            },
+            "facts": [
+              {
+                "label": {
+                  "en": "Who it affects",
+                  "he": "את מי זה משנה"
+                },
+                "value": {
+                  "en": "Roofs and plants on local lines, up to 630 kW",
+                  "he": "גגות ומתקנים בקווים מקומיים, עד 630 קילו-וואט"
+                }
+              },
+              {
+                "label": {
+                  "en": "Main change",
+                  "he": "השינוי העיקרי"
+                },
+                "value": {
+                  "en": "Tariff cut about 5% a year; size cap down to 300 kW by 2030; discount contest from 2028",
+                  "he": "קיצוץ תעריף כ-5% בשנה; תקרת גודל יורדת ל-300 קילו-וואט עד 2030; תחרות הנחות מ-2028"
+                }
+              }
             ],
-            [
-              "שימוע מתח נמוך",
-              "19 באוקטובר 2026",
-              "גגות ומתקנים בקווים מקומיים, עד 630 קילו-וואט",
-              "קיצוץ תעריף כ-5% בשנה; תקרת גודל יורדת ל-300 קילו-וואט עד 2030; תחרות הנחות מ-2028",
-              "הצעה; לא נמצאה החלטה"
+            "statusNote": {
+              "en": "No decision found by 19 Dec",
+              "he": "לא נמצאה החלטה עד 19 בדצמבר"
+            }
+          },
+          {
+            "tone": "proposal",
+            "date": {
+              "en": "Reported 22 Nov 2026",
+              "he": "דווח ב-22 בנובמבר 2026"
+            },
+            "status": {
+              "en": "Proposal",
+              "he": "הצעה"
+            },
+            "name": {
+              "en": "Urban premium consultation",
+              "he": "שימוע פרמיה עירונית"
+            },
+            "facts": [
+              {
+                "label": {
+                  "en": "Who it affects",
+                  "he": "את מי זה משנה"
+                },
+                "value": {
+                  "en": "New solar in built-up areas",
+                  "he": "סולארי חדש באזורים בנויים"
+                }
+              },
+              {
+                "label": {
+                  "en": "Main change",
+                  "he": "השינוי העיקרי"
+                },
+                "value": {
+                  "en": "6 agorot per kWh until 2037 for new entrants; no standalone storage",
+                  "he": "6 אגורות לקוט\"ש עד 2037 למצטרפים חדשים; בלי אגירה עצמאית"
+                }
+              }
             ],
-            [
-              "שימוע פרמיה עירונית",
-              "דווח ב-22 בנובמבר 2026",
-              "סולארי חדש באזורים בנויים",
-              "6 אגורות לקוט\"ש עד 2037 למצטרפים חדשים; בלי אגירה עצמאית",
-              "הצעה; ההערות נסגרו ב-23 בנובמבר"
-            ]
-          ]
-        },
+            "statusNote": {
+              "en": "Comments closed 23 Nov; no decision found by 19 Dec",
+              "he": "ההערות נסגרו ב-23 בנובמבר; לא נמצאה החלטה עד 19 בדצמבר"
+            }
+          }
+        ],
         "note": {
-          "en": "SPFI checked the Authority's decisions for later changes on 19 December 2026.",
-          "he": "SPFI בדקה את החלטות הרשות לשינויים מאוחרים ב-19 בדצמבר 2026."
-        }
+          "en": "Status checked 19 Dec 2026.",
+          "he": "המעמד נבדק ב-19 בדצמבר 2026."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Decision 75104",
+              "he": "החלטה 75104"
+            },
+            "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf"
+          },
+          {
+            "label": {
+              "en": "low-voltage consultation",
+              "he": "שימוע מתח נמוך"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+          },
+          {
+            "label": {
+              "en": "Bizportal, 22 Nov",
+              "he": "ביזפורטל, 22 בנובמבר"
+            },
+            "url": "https://www.bizportal.co.il/energy/news/article/20049538"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "kind": "units",
+        "title": {
+          "en": "Only about 40 of 100 MW would count at peak",
+          "he": "רק כ-40 מתוך 100 מגה-וואט ייספרו בשעת השיא"
+        },
+        "subtitle": {
+          "en": "The Authority's example: a four-hour plant with a 100 MW connection and 60 MW of panels",
+          "he": "הדוגמה של הרשות: מתקן ארבע שעות עם חיבור של 100 מגה-וואט ו-60 מגה-וואט של פאנלים"
+        },
+        "groups": [
+          {
+            "tone": "accent",
+            "size": 60,
+            "filled": 36,
+            "label": {
+              "en": "First 60 MW, up to the panel size:",
+              "he": "60 המגה-וואט הראשונים, עד גודל הפאנלים:"
+            },
+            "detail": {
+              "en": "60% counts, about 36 MW",
+              "he": "60% נספרים, כ-36 מגה-וואט"
+            }
+          },
+          {
+            "tone": "warm",
+            "size": 40,
+            "filled": 4,
+            "label": {
+              "en": "Other 40 MW of storage:",
+              "he": "40 מגה-וואט האגירה הנוספים:"
+            },
+            "detail": {
+              "en": "about 11% counts, about 4 MW",
+              "he": "כ-11% נספרים, כ-4 מגה-וואט"
+            }
+          }
+        ],
+        "key": {
+          "en": "One square is 1 MW of connection. Filled squares are the capacity credit, rounded.",
+          "he": "כל ריבוע הוא מגה-וואט אחד של חיבור. ריבוע מלא הוא מקדם הזמינות, בעיגול."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority, Decision 75104",
+              "he": "רשות החשמל, החלטה 75104"
+            },
+            "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "kind": "columns",
+        "title": {
+          "en": "The tariff size cap would fall by more than half by 2030",
+          "he": "תקרת הגודל לתעריף תרד ביותר מחצי עד 2030"
+        },
+        "subtitle": {
+          "en": "Largest system that could take the tariff or premium route, kW (proposal)",
+          "he": "המערכת הגדולה ביותר שתוכל לבחור במסלול התעריפי או הפרמיאלי, בקילו-וואט (הצעה)"
+        },
+        "points": [
+          {
+            "label": "2027",
+            "value": 630,
+            "tone": "context"
+          },
+          {
+            "label": "2028",
+            "value": 520,
+            "tone": "context"
+          },
+          {
+            "label": "2029",
+            "value": 410,
+            "tone": "context"
+          },
+          {
+            "label": "2030",
+            "value": 300,
+            "tone": "accent"
+          }
+        ],
+        "annotation": {
+          "en": "Larger systems would sell in the market. This is a proposal for comment, not a decision.",
+          "he": "מערכות גדולות יותר ימכרו בשוק. זו הצעה להערות הציבור, לא החלטה."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority, low-voltage consultation, 19 Oct 2026, section 19",
+              "he": "רשות החשמל, שימוע מתח נמוך, 19 באוקטובר 2026, סעיף 19"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+          }
+        ]
       }
     ]
   },
@@ -6097,42 +6431,179 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/israel-2030-renewable-electricity-target-renewables-progress-and-targets-en.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "en": "Measured renewables as a share of electricity consumption: about 3% in 2018, 6% in 2020, 10% in 2022, 14.6% in 2024 (rounded readings from an earlier report), and 16.7% in 2025 (Electricity Authority, Selected Tables, 15 June 2026, p. 13). The 2025 target of 20% was missed by 3.3 percentage points. A separate 18% ministry goal for 2026 and 30% government target for 2030 are not measurements."
-        },
-        "caption": {
-          "en": "Renewables rose, but Israel missed the 2025 goal"
-        },
-        "credit": "SPFI chart; data: Electricity Authority sector report and selected tables; Government Resolution 465",
-        "sourceUrl": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-2030-renewable-electricity-target-renewables-progress-and-targets-he.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "he": "החלק הנמדד של מתחדשות בצריכת החשמל: כ־3% ב־2018, כ־6% ב־2020, כ־10% ב־2022 וכ־14.6% ב־2024 (ערכים מקורבים מהדוח הקודם), ו־16.7% בשנת 2025 (רשות החשמל, לוחות נבחרים, 15 ביוני 2026, עמ׳ 13). יעד 2025, שעמד על 20%, הוחמץ ב־3.3 נקודות אחוז. יעד המשרד ל־2026 (18%) ויעד הממשלה ל־2030 (30%) אינם מדידות."
-        },
-        "caption": {
-          "he": "שיעור המתחדשות עלה, אבל יעד 2025 הוחמץ"
-        },
-        "credit": "SPFI chart; data: Electricity Authority sector report and selected tables; Government Resolution 465",
-        "sourceUrl": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "date": "2026-12-20",
-    "tables": []
+    "tables": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "dots",
+        "title": {
+          "en": "Renewables reached 16.7% in 2025, short of the 20% target",
+          "he": "המתחדשות הגיעו ל-16.7% ב-2025, מתחת ליעד של 20%"
+        },
+        "subtitle": {
+          "en": "Renewables as a share of electricity consumption",
+          "he": "נתח המתחדשות בצריכת החשמל"
+        },
+        "xmin": 2018,
+        "xmax": 2030,
+        "ticks": [
+          {
+            "x": 2018,
+            "label": "2018"
+          },
+          {
+            "x": 2020,
+            "label": "2020"
+          },
+          {
+            "x": 2022,
+            "label": "2022"
+          },
+          {
+            "x": 2024,
+            "label": "2024"
+          },
+          {
+            "x": 2026,
+            "label": "2026"
+          },
+          {
+            "x": 2028,
+            "label": "2028"
+          },
+          {
+            "x": 2030,
+            "label": "2030"
+          }
+        ],
+        "panels": [
+          {
+            "min": 0,
+            "max": 33,
+            "height": 240,
+            "series": [
+              {
+                "tone": "accent",
+                "line": true,
+                "points": [
+                  {
+                    "x": 2018,
+                    "v": 3,
+                    "display": {
+                      "en": "≈3%",
+                      "he": "כ-3%"
+                    }
+                  },
+                  {
+                    "x": 2020,
+                    "v": 6,
+                    "display": {
+                      "en": "≈6%",
+                      "he": "כ-6%"
+                    }
+                  },
+                  {
+                    "x": 2022,
+                    "v": 10,
+                    "display": {
+                      "en": "≈10%",
+                      "he": "כ-10%"
+                    }
+                  },
+                  {
+                    "x": 2024,
+                    "v": 14.6,
+                    "display": {
+                      "en": "≈14.6%",
+                      "he": "כ-14.6%"
+                    }
+                  },
+                  {
+                    "x": 2025,
+                    "v": 16.7,
+                    "display": {
+                      "en": "16.7%",
+                      "he": "16.7%"
+                    },
+                    "label": "end",
+                    "strong": true
+                  }
+                ]
+              },
+              {
+                "tone": "warm",
+                "hollow": true,
+                "points": [
+                  {
+                    "x": 2025,
+                    "v": 20,
+                    "display": {
+                      "en": "20% target",
+                      "he": "יעד 20%"
+                    },
+                    "label": "start"
+                  }
+                ]
+              },
+              {
+                "tone": "second",
+                "hollow": true,
+                "points": [
+                  {
+                    "x": 2030,
+                    "v": 30,
+                    "display": {
+                      "en": "30% target",
+                      "he": "יעד 30%"
+                    },
+                    "label": "start"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "tone": "accent",
+            "label": {
+              "en": "Measured",
+              "he": "נמדד"
+            }
+          },
+          {
+            "tone": "second",
+            "hollow": true,
+            "label": {
+              "en": "Government target, not a measurement",
+              "he": "יעד ממשלתי, לא מדידה"
+            }
+          }
+        ],
+        "note": {
+          "en": "2018 to 2024 are rounded readings from an earlier Authority report. A separate ministry goal of 18% for 2026 is not shown.",
+          "he": "2018 עד 2024 הם ערכים מעוגלים מדוח קודם של הרשות. יעד נפרד של המשרד, 18% ל-2026, אינו מוצג."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority selected tables, 15 Jun 2026, p. 13",
+              "he": "רשות החשמל, לוחות נבחרים, 15 ביוני 2026, עמ' 13"
+            },
+            "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf"
+          },
+          {
+            "label": {
+              "en": "Government Resolution 465",
+              "he": "החלטת ממשלה 465"
+            },
+            "url": ""
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "israel-2035-renewable-policy-consultations",
@@ -6225,40 +6696,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/israel-2035-renewable-policy-consultations-draft-scenarios-and-capacity-mix-en.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "en": "The Electricity Authority recommends 35% renewables by 2035, about 22 GW. The Energy Ministry draft reaches about 26 GW with no binding share: about 8 GW installed, about 4 GW under construction and about 14 GW new. The new 14 GW splits into 5 GW over crops, 4.5 GW on the ground, 4 GW of dual use such as roofs and reservoirs, and 0.5 GW other."
-        },
-        "caption": {
-          "en": "Where could the next 14 GW go?"
-        },
-        "credit": "SPFI chart; data: Electricity Authority and Energy Ministry 2035 consultations",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-2035-renewable-policy-consultations-draft-scenarios-and-capacity-mix-he.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "he": "רשות החשמל ממליצה על 35% מתחדשות ב-2035, כ-22 ג'יגה-וואט. טיוטת משרד האנרגיה מגיעה לכ-26 ג'יגה-וואט בלי יעד מחייב: כ-8 מותקנים, כ-4 בהקמה וכ-14 חדשים. 14 הג'יגה-וואט החדשים מתחלקים ל-5 מעל גידולים, 4.5 קרקעיים, 4 בשימוש כפול כמו גגות ומאגרים, ו-0.5 אחר."
-        },
-        "caption": {
-          "he": "היכן עשויים להתווסף 14 ג׳יגה־ואט?"
-        },
-        "credit": "SPFI chart; data: Electricity Authority and Energy Ministry 2035 consultations",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "date": "2026-12-20",
     "tables": [
       {
@@ -6439,6 +6877,165 @@
           "he": "נתונים מעוגלים מהטיוטה. 8 הג'יגה-וואט המותקנים ו-4 הג'יגה-וואט בהקמה נוספים עליהם."
         }
       }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 3,
+        "kind": "stack",
+        "title": {
+          "en": "In the ministry draft, about 14 of the 26 GW for 2035 is new",
+          "he": "בטיוטת המשרד, כ-14 מתוך 26 הג'יגה-וואט ל-2035 הם חדשים"
+        },
+        "subtitle": {
+          "en": "Gigawatts of renewable capacity, rounded, on one scale",
+          "he": "ג'יגה-וואט של הספק מתחדש, בעיגול, על סקאלה אחת"
+        },
+        "max": 26,
+        "rows": [
+          {
+            "label": {
+              "en": "Energy Ministry draft",
+              "he": "טיוטת משרד האנרגיה"
+            },
+            "total": {
+              "en": "about 26 GW, no binding share",
+              "he": "כ-26 ג'יגה-וואט, בלי יעד מחייב"
+            },
+            "segments": [
+              {
+                "v": 8,
+                "display": {
+                  "en": "≈8",
+                  "he": "כ-8"
+                },
+                "label": {
+                  "en": "installed",
+                  "he": "מותקנים"
+                },
+                "tone": "context"
+              },
+              {
+                "v": 4,
+                "display": {
+                  "en": "≈4",
+                  "he": "כ-4"
+                },
+                "label": {
+                  "en": "being built",
+                  "he": "בהקמה"
+                },
+                "tone": "second"
+              },
+              {
+                "v": 14,
+                "display": {
+                  "en": "≈14",
+                  "he": "כ-14"
+                },
+                "label": {
+                  "en": "new",
+                  "he": "חדשים"
+                },
+                "tone": "warm"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Where the new ≈14 GW would go",
+              "he": "לאן ילכו כ-14 הג'יגה-וואט החדשים"
+            },
+            "segments": [
+              {
+                "v": 5,
+                "display": {
+                  "en": "5",
+                  "he": "5"
+                },
+                "label": {
+                  "en": "over crops",
+                  "he": "מעל גידולים"
+                },
+                "tone": "accent"
+              },
+              {
+                "v": 4.5,
+                "display": {
+                  "en": "4.5",
+                  "he": "4.5"
+                },
+                "label": {
+                  "en": "on the ground, capped",
+                  "he": "קרקעי, בתקרה"
+                },
+                "tone": "warm"
+              },
+              {
+                "v": 4,
+                "display": {
+                  "en": "4",
+                  "he": "4"
+                },
+                "label": {
+                  "en": "roofs, reservoirs and similar",
+                  "he": "גגות, מאגרים ודומיהם"
+                },
+                "tone": "second"
+              },
+              {
+                "v": 0.5,
+                "display": {
+                  "en": "0.5",
+                  "he": "0.5"
+                },
+                "label": {
+                  "en": "other",
+                  "he": "אחר"
+                },
+                "tone": "context"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Electricity Authority recommendation",
+              "he": "המלצת רשות החשמל"
+            },
+            "total": {
+              "en": "35% renewables, about 22 GW",
+              "he": "35% מתחדשות, כ-22 ג'יגה-וואט"
+            },
+            "segments": [
+              {
+                "v": 22,
+                "display": {
+                  "en": "≈22",
+                  "he": "כ-22"
+                },
+                "label": {
+                  "en": "in that outlook",
+                  "he": "בתחזית הזו"
+                },
+                "tone": "context",
+                "hollow": true
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "The capacity mix belongs to the ministry draft, not to the Authority's recommendation.",
+          "he": "החלוקה לפי סוג שייכת לטיוטת המשרד, לא להמלצת הרשות."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority, Jan 2026, and Energy Ministry draft, May 2026",
+              "he": "רשות החשמל, ינואר 2026, וטיוטת משרד האנרגיה, מאי 2026"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf"
+          }
+        ]
+      }
     ]
   },
   {
@@ -6557,40 +7154,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/israel-agricultural-research-institutions-guide-crop-evidence-by-institution-en.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "en": "SPFI found published crop results for four entries: Volcani with Ben-Gurion (tomatoes), Ramat Negev (tomatoes), MIGAL (table grapes) and Bar-Ilan (wheat). The sources reviewed did not give crop results for Southern Arava, Central and Northern Arava-Tamar or Shamir (reported topics: field crops, greenhouse vegetables and an orchard). Ben-Gurion’s separately listed lab work concerns perovskite-cell stability, not crop yield."
-        },
-        "caption": {
-          "en": "Where did we find crop results?"
-        },
-        "credit": "SPFI chart; data: Israeli AgriPV Forum and the studies listed below",
-        "sourceUrl": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-agricultural-research-institutions-guide-crop-evidence-by-institution-he.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "he": "בארבע רשומות נמצאו תוצאות מפורסמות על גידולים: וולקני עם בן-גוריון (עגבניות), רמת הנגב (עגבניות), מיגל (ענבי מאכל) ובר-אילן (חיטה). במקורות שנבדקו לא נמצאו תוצאות גידול לערבה הדרומית, לערבה התיכונה והצפונית-תמר ולשמיר (הנושאים: גידולי שדה, ירקות בחממה ומטע). רשומת בן-גוריון הנפרדת מתייחסת ליציבות תאי פרובסקייט ולא ליבול."
-        },
-        "caption": {
-          "he": "איפה נמצאו תוצאות על גידולים?"
-        },
-        "credit": "SPFI chart; data: Israeli AgriPV Forum and the studies listed below",
-        "sourceUrl": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "date": "2026-12-20",
     "tables": [
       {
@@ -6738,6 +7302,142 @@
           "he": "אתרים ושותפים מדוח פורום האגרו-וולטאי הישראלי מפברואר 2026 ומהמאמרים המצוטטים; תוצאות רק היכן ש-SPFI קראה אותן ממקור ראשון."
         }
       }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 0,
+        "kind": "groups",
+        "title": {
+          "en": "Four of eight research entries have published crop results",
+          "he": "בארבע משמונה רשומות המחקר פורסמו תוצאות על גידולים"
+        },
+        "subtitle": {
+          "en": "What the sources SPFI read document; this is not a ranking of the institutions",
+          "he": "מה שהמקורות ש-SPFI קראה מתעדים; זה לא דירוג של המוסדות"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Published crop result found",
+              "he": "נמצאה תוצאה מפורסמת על גידול"
+            },
+            "tone": "accent",
+            "items": [
+              {
+                "name": {
+                  "en": "Volcani with Ben-Gurion University",
+                  "he": "וולקני עם אוניברסיטת בן-גוריון"
+                },
+                "detail": {
+                  "en": "Tomatoes",
+                  "he": "עגבניות"
+                }
+              },
+              {
+                "name": {
+                  "en": "Ramat Negev R&D",
+                  "he": "מו\"פ רמת הנגב"
+                },
+                "detail": {
+                  "en": "Tomatoes",
+                  "he": "עגבניות"
+                }
+              },
+              {
+                "name": {
+                  "en": "Northern R&D (MIGAL)",
+                  "he": "מו\"פ צפון (מיגל)"
+                },
+                "detail": {
+                  "en": "Table grapes",
+                  "he": "ענבי מאכל"
+                }
+              },
+              {
+                "name": {
+                  "en": "Bar-Ilan University",
+                  "he": "אוניברסיטת בר-אילן"
+                },
+                "detail": {
+                  "en": "Wheat",
+                  "he": "חיטה"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "No crop result found in the sources checked",
+              "he": "לא נמצאה תוצאה על גידול במקורות שנבדקו"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Southern Arava R&D",
+                  "he": "מו\"פ ערבה דרומית"
+                },
+                "detail": {
+                  "en": "Field crops",
+                  "he": "גידולי שדה"
+                }
+              },
+              {
+                "name": {
+                  "en": "Central and Northern Arava-Tamar R&D",
+                  "he": "מו\"פ ערבה תיכונה וצפונית-תמר"
+                },
+                "detail": {
+                  "en": "Greenhouse vegetables",
+                  "he": "ירקות בחממה"
+                }
+              },
+              {
+                "name": {
+                  "en": "Shamir R&D",
+                  "he": "מו\"פ שמיר"
+                },
+                "detail": {
+                  "en": "Orchard",
+                  "he": "מטע"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Solar materials research, not a crop trial",
+              "he": "מחקר חומרים סולאריים, לא ניסוי גידולים"
+            },
+            "tone": "muted",
+            "items": [
+              {
+                "name": {
+                  "en": "Ben-Gurion University",
+                  "he": "אוניברסיטת בן-גוריון"
+                },
+                "detail": {
+                  "en": "Perovskite solar cells",
+                  "he": "תאי שמש פרובסקייטיים"
+                }
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Checked 19 Dec 2026.",
+          "he": "נבדק ב-19 בדצמבר 2026."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Israeli AgriPV Forum and the studies listed below",
+              "he": "פורום האגרו-וולטאי והמחקרים המפורטים למטה"
+            },
+            "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf"
+          }
+        ]
+      }
     ]
   },
   {
@@ -6851,38 +7551,6 @@
     ],
     "images": [
       {
-        "src": "/assets/charts/israel-agripv-evidence-gap-trial-findings-grid-en.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "en": "Eight Israeli crop records and what each found. Lower yield in some shade or cover treatments: processing tomatoes at Bar-Ilan and greenhouse tomatoes at Kmehin. Depends on the comparison: tunnel tomatoes at Volcani with Ben-Gurion University, and lemon geranium on a Negev solar farm. Varied by row with no open-field control: wheat at Bar-Ilan. Lower but not statistically significant: grapes at Ma'ale Gilboa. No crop result published: Zemer and the national demonstration plots."
-        },
-        "caption": {
-          "en": "What did the crop trials find?"
-        },
-        "credit": "SPFI chart; data: published Israeli AgriPV trials listed below",
-        "sourceUrl": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-agripv-evidence-gap-trial-findings-grid-he.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "he": "שמונה רשומות של גידולים בישראל ומה כל אחת מצאה. יבול נמוך יותר בחלק מטיפולי ההצללה או הכיסוי: עגבניות תעשייה בבר-אילן ועגבניות חממה בכמהין. תלוי בהשוואה: עגבניות במנהרה בוולקני עם אוניברסיטת בן-גוריון, וגרניום לימוני בחוות סולארית בנגב. משתנה לפי שורה בלי ביקורת בשטח פתוח: חיטה בבר-אילן. נמוך יותר אך לא מובהק סטטיסטית: ענבים במעלה גלבוע. לא פורסמה תוצאת יבול: זמר והחלקות של תוכנית ההדגמה הארצית."
-        },
-        "caption": {
-          "he": "מה מצאו ניסויי הגידולים?"
-        },
-        "credit": "SPFI chart; data: published Israeli AgriPV trials listed below",
-        "sourceUrl": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
         "src": "/assets/charts/tomato-yield-loss-by-shade-en.svg",
         "afterParagraph": 2,
         "alt": {
@@ -6909,38 +7577,6 @@
         },
         "credit": "SPFI chart; data: Tomato News summary of Naim, Ladell & Cohen",
         "sourceUrl": "https://tomatonews.com/?p=153526",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-agripv-evidence-gap-kmehin-cover-vs-yield-en.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "en": "Shiran greenhouse tomatoes at Kmehin, one season to the end of May: 16.2 tonnes per dunam with no panels, 13.4 under about 14% panel ground cover and 11.8 under about 28%."
-        },
-        "caption": {
-          "en": "More panel cover, less yield at Kmehin"
-        },
-        "credit": "SPFI chart; data: Leaf et al., Ramat Negev R&D",
-        "sourceUrl": "https://www.moprn.org/",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-agripv-evidence-gap-kmehin-cover-vs-yield-he.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "he": "עגבניות חממה מזן שירן בכמהין, עונה אחת עד סוף מאי: 16.2 טון לדונם בלי פאנלים, 13.4 תחת כיסוי קרקע של כ-14% ו-11.8 תחת כ-28%."
-        },
-        "caption": {
-          "he": "יותר כיסוי פאנלים, פחות יבול בכמהין"
-        },
-        "credit": "SPFI chart; data: Leaf et al., Ramat Negev R&D",
-        "sourceUrl": "https://www.moprn.org/",
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
@@ -7142,6 +7778,211 @@
           "en": "Each row is one study as reported; the rows use different crops, designs and comparisons and cannot be averaged. t/ha is tonnes per hectare; a dunam is a tenth of a hectare.",
           "he": "כל שורה היא מחקר אחד כפי שדווח; השורות שונות בגידול, במערך ובהשוואה ואי אפשר למצע אותן. דונם הוא עשירית הקטר."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "groups",
+        "title": {
+          "en": "Eight Israeli crop records give five different kinds of answer",
+          "he": "שמונה רשומות גידול בישראל נותנות חמישה סוגי תשובה"
+        },
+        "subtitle": {
+          "en": "What each record found. Crops, designs and comparisons differ, so this is not a pooled result.",
+          "he": "מה מצאה כל רשומה. הגידולים, המערכים וההשוואות שונים, ולכן זו לא תוצאה מאוחדת."
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Lower yield in some shade or cover treatments",
+              "he": "יבול נמוך יותר בחלק מטיפולי ההצללה או הכיסוי"
+            },
+            "tone": "warm",
+            "items": [
+              {
+                "name": {
+                  "en": "Processing tomatoes",
+                  "he": "עגבניות תעשייה"
+                },
+                "detail": {
+                  "en": "Bar-Ilan University, 2022–23",
+                  "he": "אוניברסיטת בר-אילן, 2022–23"
+                }
+              },
+              {
+                "name": {
+                  "en": "Greenhouse tomatoes",
+                  "he": "עגבניות חממה"
+                },
+                "detail": {
+                  "en": "Kmehin, 2024–25",
+                  "he": "כמהין, 2024–25"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Depends on the comparison",
+              "he": "תלוי בהשוואה"
+            },
+            "tone": "second",
+            "items": [
+              {
+                "name": {
+                  "en": "Tunnel tomatoes",
+                  "he": "עגבניות במנהרה"
+                },
+                "detail": {
+                  "en": "Volcani with Ben-Gurion University, 2018–19",
+                  "he": "וולקני עם אוניברסיטת בן-גוריון, 2018–19"
+                }
+              },
+              {
+                "name": {
+                  "en": "Lemon geranium",
+                  "he": "גרניום לימוני"
+                },
+                "detail": {
+                  "en": "Negev solar farm, 2020–21",
+                  "he": "חווה סולארית בנגב, 2020–21"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Varied by row, no open-field control",
+              "he": "משתנה לפי שורה, בלי ביקורת בשדה פתוח"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Wheat",
+                  "he": "חיטה"
+                },
+                "detail": {
+                  "en": "Bar-Ilan farm, 2025–26",
+                  "he": "חוות בר-אילן, 2025–26"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Lower, but not statistically significant",
+              "he": "נמוך יותר, אך לא מובהק סטטיסטית"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Grapes",
+                  "he": "ענבים"
+                },
+                "detail": {
+                  "en": "Ma'ale Gilboa, 2024",
+                  "he": "מעלה גלבוע, 2024"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "No crop result published",
+              "he": "לא פורסמה תוצאת יבול"
+            },
+            "tone": "muted",
+            "items": [
+              {
+                "name": {
+                  "en": "Tomatoes and cucumbers",
+                  "he": "עגבניות ומלפפונים"
+                },
+                "detail": {
+                  "en": "Zemer, since 2025",
+                  "he": "זמר, מאז 2025"
+                }
+              },
+              {
+                "name": {
+                  "en": "Many crops",
+                  "he": "גידולים רבים"
+                },
+                "detail": {
+                  "en": "National demonstration plots",
+                  "he": "חלקות תוכנית ההדגמה הארצית"
+                }
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Details for each record are in the table below. Checked 20 Dec 2026.",
+          "he": "הפרטים לכל רשומה בטבלה שלמטה. נבדק ב-20 בדצמבר 2026."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Israeli AgriPV Forum status report, 2026, and the studies listed below",
+              "he": "דוח המצב של פורום האגרו-וולטאי, 2026, והמחקרים המפורטים למטה"
+            },
+            "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "kind": "columns",
+        "title": {
+          "en": "More panel cover, less tomato yield at Kmehin",
+          "he": "יותר כיסוי פאנלים, פחות עגבניות בכמהין"
+        },
+        "subtitle": {
+          "en": "Shiran greenhouse tomatoes, one season to the end of May, tonnes per dunam",
+          "he": "עגבניות חממה מזן שירן, עונה אחת עד סוף מאי, טון לדונם"
+        },
+        "points": [
+          {
+            "label": {
+              "en": "No panels",
+              "he": "בלי פאנלים"
+            },
+            "value": 16.2,
+            "tone": "context"
+          },
+          {
+            "label": {
+              "en": "About 14% cover",
+              "he": "כיסוי כ-14%"
+            },
+            "value": 13.4,
+            "tone": "context"
+          },
+          {
+            "label": {
+              "en": "About 28% cover",
+              "he": "כיסוי כ-28%"
+            },
+            "value": 11.8,
+            "tone": "accent"
+          }
+        ],
+        "annotation": {
+          "en": "17% and 27% less than the plot without panels. Panel ground cover is not the same as light lost.",
+          "he": "17% ו-27% פחות מהחלקה בלי פאנלים. כיסוי הקרקע בפאנלים אינו זהה לאובדן האור."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Amir, Miklin and Bustan, Ramat Negev R&D, 11 Jun 2026",
+              "he": "עמיר, מיקלין ובוסתן, מו\"פ רמת הנגב, 11 ביוני 2026"
+            },
+            "url": "https://www.moprn.org/"
+          }
+        ]
       }
     ]
   },
@@ -7573,72 +8414,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/israel-rooftop-solar-government-help-filing-cutoff-payment-clock-en.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "en": "Two payment clocks for a home roof. Requests filed by 31 December 2026 keep the tariff in force: paid for 26 years from the distributor's response, fixed and not linked to the consumer price index. Under the October 2026 draft, payments for new plants would end at the end of 2047."
-        },
-        "caption": {
-          "en": "The filing date sets the rules"
-        },
-        "credit": "SPFI chart; data: Electricity Authority decision 70103 and Oct 2026 consultation",
-        "sourceUrl": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-rooftop-solar-government-help-filing-cutoff-payment-clock-he.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "he": "שני שעוני תשלום לגג ביתי. בקשות שהוגשו עד 31 בדצמבר 2026 שומרות את התעריף הנוכחי: תשלום ל-26 שנה מתשובת המחלק, קבוע ולא צמוד למדד. לפי הטיוטה של אוקטובר 2026, התשלומים למתקנים חדשים יסתיימו בסוף 2047."
-        },
-        "caption": {
-          "he": "מועד הבקשה קובע את הכללים"
-        },
-        "credit": "SPFI chart; data: Electricity Authority decision 70103 and Oct 2026 consultation",
-        "sourceUrl": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-rooftop-solar-government-help-roof-size-rate-comparison-en.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "en": "Average rates in agorot per kWh. A 15 kW roof: 48 today, 45.44 in the draft for the first half of 2027 and 36.77 in 2030. A 100 kW roof: 38.91 today, 36.84 in the first half of 2027 and 29.81 in 2030. The draft figures are examples, not adopted rates."
-        },
-        "caption": {
-          "en": "Two rooftops, three rate points"
-        },
-        "credit": "SPFI chart; data: Electricity Authority decision 70103",
-        "sourceUrl": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-rooftop-solar-government-help-roof-size-rate-comparison-he.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "he": "תעריף ממוצע באגורות לקוט\"ש. גג של 15 קילו-וואט: 48 היום, 45.44 בטיוטה למחצית הראשונה של 2027 ו-36.77 ב-2030. גג של 100 קילו-וואט: 38.91 היום, 36.84 במחצית הראשונה של 2027 ו-29.81 ב-2030. נתוני הטיוטה הם דוגמאות, לא תעריפים שאושרו."
-        },
-        "caption": {
-          "he": "שני גדלים, שלוש נקודות תעריף"
-        },
-        "credit": "SPFI chart; data: Electricity Authority decision 70103",
-        "sourceUrl": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "date": "2026-12-20",
     "tables": [
       {
@@ -7740,6 +8516,247 @@
           "he": "נתוני הטיוטה הם דוגמאות להמחשה מהשימוע של הרשות, לא תעריפים סופיים."
         }
       }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 0,
+        "kind": "figures",
+        "title": {
+          "en": "Requests filed by 31 December 2026 keep today's tariff",
+          "he": "בקשות שיוגשו עד 31 בדצמבר 2026 ישמרו על התעריף של היום"
+        },
+        "subtitle": {
+          "en": "The filing date decides which payment rules a home roof gets",
+          "he": "מועד ההגשה קובע לפי אילו כללים ישולם לגג ביתי"
+        },
+        "groups": [
+          {
+            "items": [
+              {
+                "value": {
+                  "en": "31 Dec 2026",
+                  "he": "31.12.2026"
+                },
+                "label": {
+                  "en": "Last day to file under the current tariff",
+                  "he": "היום האחרון להגשה לפי התעריף הנוכחי"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "26 years",
+                  "he": "26 שנה"
+                },
+                "label": {
+                  "en": "Paid from the distributor's response, in force today",
+                  "he": "תשלום ממועד תשובת המחלק, בתוקף היום"
+                },
+                "note": {
+                  "en": "Fixed rate, not linked to the price index",
+                  "he": "תעריף קבוע, לא צמוד למדד"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "End of 2047",
+                  "he": "סוף 2047"
+                },
+                "label": {
+                  "en": "Proposed end of payments for new plants, October draft",
+                  "he": "מועד סיום מוצע לתשלומים למתקנים חדשים, טיוטת אוקטובר"
+                },
+                "note": {
+                  "en": "Not adopted; rates in the draft are examples",
+                  "he": "לא אושר; התעריפים בטיוטה הם דוגמאות"
+                },
+                "tone": "warm"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority Decision 70103",
+              "he": "רשות החשמל, החלטה 70103"
+            },
+            "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf"
+          },
+          {
+            "label": {
+              "en": "low-voltage consultation, 19 Oct 2026",
+              "he": "שימוע מתח נמוך, 19 באוקטובר 2026"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 1,
+        "kind": "dots",
+        "title": {
+          "en": "Under the draft, both roof sizes would earn about 23% less by 2030",
+          "he": "לפי הטיוטה, שני גדלי הגג ירוויחו כ-23% פחות עד 2030"
+        },
+        "subtitle": {
+          "en": "Average rate in agorot per kWh. Today is for requests filed by 31 Dec 2026.",
+          "he": "תעריף ממוצע באגורות לקוט\"ש. \"היום\" הוא לבקשות שיוגשו עד 31 בדצמבר 2026."
+        },
+        "xmin": 0,
+        "xmax": 2,
+        "ticks": [
+          {
+            "x": 0,
+            "label": {
+              "en": "Today",
+              "he": "היום"
+            }
+          },
+          {
+            "x": 1,
+            "label": {
+              "en": "2027 H1",
+              "he": "מחצית א' 2027"
+            }
+          },
+          {
+            "x": 2,
+            "label": {
+              "en": "2030",
+              "he": "2030"
+            }
+          }
+        ],
+        "panels": [
+          {
+            "label": {
+              "en": "15 kW roof",
+              "he": "גג של 15 קילו-וואט"
+            },
+            "min": 20,
+            "max": 54,
+            "series": [
+              {
+                "tone": "accent",
+                "points": [
+                  {
+                    "x": 0,
+                    "v": 48,
+                    "display": {
+                      "en": "48",
+                      "he": "48"
+                    }
+                  }
+                ]
+              },
+              {
+                "tone": "warm",
+                "hollow": true,
+                "line": true,
+                "points": [
+                  {
+                    "x": 1,
+                    "v": 45.44,
+                    "display": {
+                      "en": "45.44",
+                      "he": "45.44"
+                    }
+                  },
+                  {
+                    "x": 2,
+                    "v": 36.77,
+                    "display": {
+                      "en": "36.77",
+                      "he": "36.77"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "100 kW roof",
+              "he": "גג של 100 קילו-וואט"
+            },
+            "min": 20,
+            "max": 54,
+            "series": [
+              {
+                "tone": "accent",
+                "points": [
+                  {
+                    "x": 0,
+                    "v": 38.91,
+                    "display": {
+                      "en": "38.91",
+                      "he": "38.91"
+                    }
+                  }
+                ]
+              },
+              {
+                "tone": "warm",
+                "hollow": true,
+                "line": true,
+                "points": [
+                  {
+                    "x": 1,
+                    "v": 36.84,
+                    "display": {
+                      "en": "36.84",
+                      "he": "36.84"
+                    }
+                  },
+                  {
+                    "x": 2,
+                    "v": 29.81,
+                    "display": {
+                      "en": "29.81",
+                      "he": "29.81"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "tone": "accent",
+            "label": {
+              "en": "Tariff in force",
+              "he": "התעריף בתוקף"
+            }
+          },
+          {
+            "tone": "warm",
+            "hollow": true,
+            "label": {
+              "en": "Draft example, not adopted",
+              "he": "דוגמה מהטיוטה, לא אושרה"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority Decision 70103",
+              "he": "רשות החשמל, החלטה 70103"
+            },
+            "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf"
+          },
+          {
+            "label": {
+              "en": "low-voltage consultation, 19 Oct 2026",
+              "he": "שימוע מתח נמוך, 19 באוקטובר 2026"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+          }
+        ]
+      }
     ]
   },
   {
@@ -7830,38 +8847,6 @@
     ],
     "images": [
       {
-        "src": "/assets/charts/israel-solar-capacity-2025-four-counts-en.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "en": "Four counts that measure different things. Installed at the end of 2025: IRENA counts 7,121 MW of solar PV, not counting 242 MW of mirror plants; the Energy Ministry draft gives about 8 GW of all renewables. Additions: the Electricity Authority register shows 1,287 MW of PV entering operation in 2025, and Authority data reported by Calcalist show 612 MW connected from January to September 2026."
-        },
-        "caption": {
-          "en": "Four counts, four answers"
-        },
-        "credit": "SPFI chart; data: IRENA; Energy Ministry draft; Electricity Authority register; Calcalist",
-        "sourceUrl": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-solar-capacity-2025-four-counts-he.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "he": "ארבע ספירות שמודדות דברים שונים. מותקן בסוף 2025: IRENA סופרת 7,121 מגה-וואט פוטו-וולטאי, בלי 242 מגה-וואט של תחנות מראות; טיוטת משרד האנרגיה מציינת כ-8 ג'יגה-וואט של כל המתחדשות. תוספות: מרשם רשות החשמל מראה 1,287 מגה-וואט פוטו-וולטאי שנכנסו להפעלה ב-2025, ונתוני הרשות שפרסם כלכליסט מראים 612 מגה-וואט שחוברו בינואר עד ספטמבר 2026."
-        },
-        "caption": {
-          "he": "ארבע ספירות, ארבע תשובות"
-        },
-        "credit": "SPFI chart; data: IRENA; Energy Ministry draft; Electricity Authority register; Calcalist",
-        "sourceUrl": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
         "src": "/assets/charts/irena-israel-pv-2016-2025-en.svg",
         "afterParagraph": 2,
         "alt": {
@@ -7888,38 +8873,6 @@
         },
         "credit": "SPFI chart; data: IRENA, © IRENA 2026",
         "sourceUrl": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-solar-capacity-2025-monthly-additions-en.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "en": "Monthly PV capacity entering commercial operation, from the Electricity Authority register, October 2026 edition. Yearly totals: 513 MW in 2020, 932 in 2021, 1,037 in 2022, 871 in 2023, 967 in 2024, 1,287 in 2025 and 681 from January to October 2026."
-        },
-        "caption": {
-          "en": "When new solar came online"
-        },
-        "credit": "SPFI chart; data: Electricity Authority register of connected facilities",
-        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-solar-capacity-2025-monthly-additions-he.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "he": "הספק פוטו-וולטאי חודשי שנכנס להפעלה מסחרית, לפי מרשם רשות החשמל, מהדורת אוקטובר 2026. סיכומים שנתיים: 513 מגה-וואט ב-2020, 932 ב-2021, 1,037 ב-2022, 871 ב-2023, 967 ב-2024, 1,287 ב-2025 ו-681 בינואר עד אוקטובר 2026."
-        },
-        "caption": {
-          "he": "מתי נכנס סולארי חדש לפעולה"
-        },
-        "credit": "SPFI chart; data: Electricity Authority register of connected facilities",
-        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
         "rights": {
           "status": "cleared",
           "note": "SPFI original chart from public data"
@@ -8054,6 +9007,374 @@
           "en": "Stock and additions are different measures; the rows cannot be added or subtracted from each other.",
           "he": "מלאי ותוספות הם מדידות שונות; אי אפשר לחבר או לחסר את השורות זו מזו."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "figures",
+        "title": {
+          "en": "Four counts of Israeli solar measure four different things",
+          "he": "ארבע ספירות של הסולארי בישראל מודדות ארבעה דברים שונים"
+        },
+        "subtitle": {
+          "en": "Different scopes and periods, so they can't be added or subtracted",
+          "he": "היקפים ותקופות שונים, ולכן אי אפשר לחבר או לחסר ביניהן"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Installed at the end of 2025",
+              "he": "מותקן בסוף 2025"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "7,121",
+                  "he": "7,121"
+                },
+                "unit": {
+                  "en": "MW",
+                  "he": "מגה-וואט"
+                },
+                "label": {
+                  "en": "Solar PV, IRENA",
+                  "he": "פוטו-וולטאי, IRENA"
+                },
+                "note": {
+                  "en": "Leaves out 242 MW of mirror plants",
+                  "he": "בלי 242 מגה-וואט של תחנות מראות"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "≈8",
+                  "he": "כ-8"
+                },
+                "unit": {
+                  "en": "GW",
+                  "he": "ג'יגה-וואט"
+                },
+                "label": {
+                  "en": "All renewables, Energy Ministry draft",
+                  "he": "כל המתחדשות, טיוטת משרד האנרגיה"
+                },
+                "note": {
+                  "en": "Almost all solar, but not a PV-only count",
+                  "he": "כמעט הכול סולארי, אבל לא ספירה של פוטו-וולטאי בלבד"
+                },
+                "tone": "context"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Added during a period",
+              "he": "נוסף במהלך תקופה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "1,287",
+                  "he": "1,287"
+                },
+                "unit": {
+                  "en": "MW",
+                  "he": "מגה-וואט"
+                },
+                "label": {
+                  "en": "PV entering operation in 2025, Authority register",
+                  "he": "פוטו-וולטאי שנכנס להפעלה ב-2025, מרשם הרשות"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "612",
+                  "he": "612"
+                },
+                "unit": {
+                  "en": "MW",
+                  "he": "מגה-וואט"
+                },
+                "label": {
+                  "en": "Solar connected, Jan to Sep 2026",
+                  "he": "סולארי שחובר, ינואר עד ספטמבר 2026"
+                },
+                "note": {
+                  "en": "Authority data reported by Calcalist",
+                  "he": "נתוני הרשות כפי שפורסמו בכלכליסט"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "IRENA statistics 2026",
+              "he": "סטטיסטיקת IRENA לשנת 2026"
+            },
+            "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf"
+          },
+          {
+            "label": {
+              "en": "Energy Ministry draft, May 2026",
+              "he": "טיוטת משרד האנרגיה, מאי 2026"
+            },
+            "url": ""
+          },
+          {
+            "label": {
+              "en": "Authority register, Oct 2026",
+              "he": "מרשם הרשות, אוקטובר 2026"
+            },
+            "url": "https://www.gov.il/he/pages/bipua2024"
+          },
+          {
+            "label": {
+              "en": "Calcalist, 11 Nov 2026",
+              "he": "כלכליסט, 11 בנובמבר 2026"
+            },
+            "url": ""
+          }
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "kind": "monthly",
+        "title": {
+          "en": "2025 added the most solar; 2026 is running well behind it",
+          "he": "2025 הוסיפה הכי הרבה סולארי; 2026 מפגרת הרבה מאחוריה"
+        },
+        "subtitle": {
+          "en": "PV capacity entering commercial operation each month, MW. Green marks months of 150 MW or more.",
+          "he": "הספק פוטו-וולטאי שנכנס להפעלה מסחרית בכל חודש, במגה-וואט. ירוק מסמן חודשים של 150 מגה-וואט ומעלה."
+        },
+        "months": [
+          {
+            "en": "J",
+            "he": "1"
+          },
+          {
+            "en": "F",
+            "he": "2"
+          },
+          {
+            "en": "M",
+            "he": "3"
+          },
+          {
+            "en": "A",
+            "he": "4"
+          },
+          {
+            "en": "M",
+            "he": "5"
+          },
+          {
+            "en": "J",
+            "he": "6"
+          },
+          {
+            "en": "J",
+            "he": "7"
+          },
+          {
+            "en": "A",
+            "he": "8"
+          },
+          {
+            "en": "S",
+            "he": "9"
+          },
+          {
+            "en": "O",
+            "he": "10"
+          },
+          {
+            "en": "N",
+            "he": "11"
+          },
+          {
+            "en": "D",
+            "he": "12"
+          }
+        ],
+        "totalLabel": {
+          "en": "Year",
+          "he": "שנה"
+        },
+        "highlightFrom": 150,
+        "max": 225,
+        "rows": [
+          {
+            "label": "2020",
+            "values": [
+              40,
+              33,
+              57,
+              46,
+              40,
+              52,
+              37,
+              33,
+              29,
+              30,
+              37,
+              78
+            ],
+            "total": {
+              "en": "513",
+              "he": "513"
+            }
+          },
+          {
+            "label": "2021",
+            "values": [
+              25,
+              35,
+              117,
+              52,
+              45,
+              53,
+              77,
+              62,
+              90,
+              95,
+              144,
+              137
+            ],
+            "total": {
+              "en": "932",
+              "he": "932"
+            }
+          },
+          {
+            "label": "2022",
+            "values": [
+              59,
+              72,
+              93,
+              61,
+              120,
+              63,
+              78,
+              100,
+              98,
+              77,
+              120,
+              95
+            ],
+            "total": {
+              "en": "1,037",
+              "he": "1,037"
+            }
+          },
+          {
+            "label": "2023",
+            "values": [
+              55,
+              81,
+              41,
+              30,
+              46,
+              65,
+              100,
+              80,
+              156,
+              34,
+              84,
+              99
+            ],
+            "total": {
+              "en": "871",
+              "he": "871"
+            }
+          },
+          {
+            "label": "2024",
+            "values": [
+              74,
+              50,
+              64,
+              49,
+              56,
+              186,
+              89,
+              111,
+              75,
+              86,
+              37,
+              89
+            ],
+            "total": {
+              "en": "967",
+              "he": "967"
+            }
+          },
+          {
+            "label": "2025",
+            "values": [
+              225,
+              49,
+              63,
+              60,
+              177,
+              87,
+              63,
+              61,
+              209,
+              40,
+              98,
+              155
+            ],
+            "total": {
+              "en": "1,287",
+              "he": "1,287"
+            }
+          },
+          {
+            "label": "2026",
+            "values": [
+              58,
+              59,
+              56,
+              49,
+              70,
+              64,
+              143,
+              80,
+              35,
+              68,
+              null,
+              null
+            ],
+            "total": {
+              "en": "681",
+              "he": "681"
+            }
+          }
+        ],
+        "annotation": {
+          "en": "The 2026 row runs to October: 681 MW, against 1,034 MW in the same months of 2025.",
+          "he": "שורת 2026 מגיעה עד אוקטובר: 681 מגה-וואט, לעומת 1,034 מגה-וואט באותם חודשים ב-2025."
+        },
+        "note": {
+          "en": "October 2026 edition; recent months may be revised.",
+          "he": "מהדורת אוקטובר 2026; ייתכנו עדכונים בחודשים האחרונים."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority register of connected facilities",
+              "he": "מרשם המתקנים המחוברים של רשות החשמל"
+            },
+            "url": "https://www.gov.il/he/pages/bipua2024"
+          }
+        ]
       }
     ]
   },
@@ -8334,72 +9655,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/israel-solar-company-roles-roles-dot-matrix-en.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "en": "A grid of 30 companies and public bodies against the roles SPFI names them in. Developers and owners include Doral, Enlight, Energix, Nofar, OPC Energy, Shikun & Binui Energy, Mashek Energy, EDF, Teralight and PowerGen. Ecoppia does cleaning; Trina Solar, SolarEdge and Apollo Power make equipment; Doral, Cellcom Energy and nGrid supply electricity. Financiers include Israel Discount Bank, Migdal, Noy Fund, Meitav and Generation Capital. Israel Electric Corporation runs the grid, Noga the system, and four state bodies regulate."
-        },
-        "caption": {
-          "en": "Who does what in Israeli solar?"
-        },
-        "credit": "SPFI chart; data: company websites and filings listed below",
-        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-solar-company-roles-roles-dot-matrix-he.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "he": "טבלה של 30 חברות וגופים ציבוריים מול התפקידים שבהם SPFI מציינת אותם. בין היזמים והבעלים: דוראל, אנלייט, אנרג'יקס, נופר, OPC, שיכון ובינוי אנרגיה, משק אנרגיה, EDF, טרה לייט ופאוורג'ן. אקופיה מנקה; טרינה סולאר, סולאראדג' ואפולו פאוור מייצרות ציוד; דוראל, סלקום אנרג'י ו-nGrid מספקות חשמל. בין המממנים: בנק דיסקונט, מגדל, קרן נוי, מיטב וג'נריישן קפיטל. חברת החשמל מפעילה את הרשת, נגה את המערכת, וארבעה גופי מדינה מסדירים."
-        },
-        "caption": {
-          "he": "מי עושה מה בסולאר בישראל?"
-        },
-        "credit": "SPFI chart; data: company websites and filings listed below",
-        "sourceUrl": "https://www.gov.il/he/pages/bipua2024",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-solar-company-roles-reported-dc-capacity-en.svg",
-        "afterParagraph": 2,
-        "alt": {
-          "en": "Panel capacity three developers report, on one scale, at different dates and stages: Doral 820 MWp connected at 31 December 2025, Energix 528 MWp operating in its August 2026 report, and Teralight's Ta'anach 1 about 150 MW, one plant reported in February 2025. The figures should not be added."
-        },
-        "caption": {
-          "en": "How much solar do developers report?"
-        },
-        "credit": "SPFI chart; data: Doral FY2025 presentation; Energix H1 2026 report; SolarQuarter",
-        "sourceUrl": "https://energix-group.com/wp-content/uploads/2026/08/P1765402-00.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/israel-solar-company-roles-reported-dc-capacity-he.svg",
-        "afterParagraph": 2,
-        "alt": {
-          "he": "הספק פאנלים ששלושה יזמים מדווחים, בקנה מידה אחד, בתאריכים ושלבים שונים: דוראל 820 מגה-וואט שיא מחוברים ב-31 בדצמבר 2025, אנרג'יקס 528 מגה-וואט שיא בהפעלה בדוח אוגוסט 2026, ותענך 1 של טרה לייט כ-150 מגה-וואט, תחנה אחת שדווחה בפברואר 2025. אין לחבר את הנתונים."
-        },
-        "caption": {
-          "he": "כמה סולאר מדווחות חברות הייזום?"
-        },
-        "credit": "SPFI chart; data: Doral FY2025 presentation; Energix H1 2026 report; SolarQuarter",
-        "sourceUrl": "https://energix-group.com/wp-content/uploads/2026/08/P1765402-00.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "date": "2026-12-20",
     "tables": [
       {
@@ -8741,6 +9997,511 @@
           "en": "Company figures from filings and releases, not checked against the Electricity Authority's register. MWp is panel (DC) capacity; MW AC is grid capacity; FGW is Enlight's unit (GW + GWh / 3.5). Figures cover whole projects unless the company says otherwise. Do not add the rows together.",
           "he": "נתוני החברות מתוך דוחות והודעות, לא הוצלבו עם מרשם רשות החשמל. MWp הוא הספק הפאנלים (DC); MW AC הוא הספק לרשת; FGW היא יחידה של אנלייט (GW + GWh / 3.5). הנתונים מתייחסים לפרויקטים במלואם אלא אם החברה ציינה אחרת. אין לחבר את השורות."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "matrix",
+        "title": {
+          "en": "Several developers also own storage, work with farms or sell electricity",
+          "he": "כמה יזמים גם מחזיקים אגירה, עובדים עם חקלאים או מוכרים חשמל"
+        },
+        "subtitle": {
+          "en": "Roles each company or public body is named in, in the table below",
+          "he": "התפקידים שבהם כל חברה או גוף ציבורי מוזכרים בטבלה שלמטה"
+        },
+        "sections": [
+          {
+            "label": {
+              "en": "Projects and suppliers",
+              "he": "פרויקטים וספקים"
+            },
+            "columns": [
+              {
+                "key": "dev",
+                "label": {
+                  "en": "Own",
+                  "he": "ייזום"
+                }
+              },
+              {
+                "key": "epc",
+                "label": {
+                  "en": "Build",
+                  "he": "הקמה"
+                }
+              },
+              {
+                "key": "om",
+                "label": {
+                  "en": "Run",
+                  "he": "תפעול"
+                }
+              },
+              {
+                "key": "kit",
+                "label": {
+                  "en": "Kit",
+                  "he": "ציוד"
+                }
+              },
+              {
+                "key": "store",
+                "label": {
+                  "en": "Store",
+                  "he": "אגירה"
+                }
+              },
+              {
+                "key": "agri",
+                "label": {
+                  "en": "Agri",
+                  "he": "אגרו"
+                }
+              },
+              {
+                "key": "supply",
+                "label": {
+                  "en": "Sell",
+                  "he": "אספקה"
+                }
+              }
+            ],
+            "rows": [
+              {
+                "name": {
+                  "en": "Doral",
+                  "he": "דוראל"
+                },
+                "marks": [
+                  "dev",
+                  "store",
+                  "agri",
+                  "supply"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Enlight",
+                  "he": "אנלייט"
+                },
+                "marks": [
+                  "dev",
+                  "epc",
+                  "store"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Energix",
+                  "he": "אנרג'יקס"
+                },
+                "marks": [
+                  "dev",
+                  "store"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Nofar",
+                  "he": "נופר"
+                },
+                "marks": [
+                  "dev",
+                  "epc",
+                  "om",
+                  "store",
+                  "agri"
+                ]
+              },
+              {
+                "name": {
+                  "en": "OPC Energy",
+                  "he": "או.פי.סי אנרג'יה"
+                },
+                "marks": [
+                  "dev"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Shikun & Binui",
+                  "he": "שיכון ובינוי"
+                },
+                "marks": [
+                  "dev"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Mashek Energy",
+                  "he": "משק אנרגיה"
+                },
+                "marks": [
+                  "dev",
+                  "agri"
+                ]
+              },
+              {
+                "name": {
+                  "en": "EDF Israel",
+                  "he": "EDF ישראל"
+                },
+                "marks": [
+                  "dev"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Teralight",
+                  "he": "טרהלייט"
+                },
+                "marks": [
+                  "dev"
+                ]
+              },
+              {
+                "name": {
+                  "en": "PowerGen",
+                  "he": "פאוורג'ן"
+                },
+                "marks": [
+                  "dev",
+                  "agri"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Ecoppia",
+                  "he": "אקופיה"
+                },
+                "marks": [
+                  "om"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Trina Solar",
+                  "he": "טרינה סולאר"
+                },
+                "marks": [
+                  "kit"
+                ]
+              },
+              {
+                "name": {
+                  "en": "SolarEdge",
+                  "he": "סולאראדג'"
+                },
+                "marks": [
+                  "kit"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Apollo Power",
+                  "he": "אפולו פאוור"
+                },
+                "marks": [
+                  "kit"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Ormat, Allied",
+                  "he": "אורמת, אלייד"
+                },
+                "marks": [
+                  "store"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Arava Power, Hatzerim",
+                  "he": "ערבה פאוור, חצרים"
+                },
+                "marks": [
+                  "store"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Cellcom Energy",
+                  "he": "סלקום אנרג'י"
+                },
+                "marks": [
+                  "supply"
+                ]
+              },
+              {
+                "name": {
+                  "en": "nGrid",
+                  "he": "nGrid"
+                },
+                "marks": [
+                  "supply"
+                ]
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Money, networks and the state",
+              "he": "כסף, רשתות והמדינה"
+            },
+            "columns": [
+              {
+                "key": "fin",
+                "label": {
+                  "en": "Finance",
+                  "he": "מימון"
+                }
+              },
+              {
+                "key": "grid",
+                "label": {
+                  "en": "Grid",
+                  "he": "רשת"
+                }
+              },
+              {
+                "key": "sys",
+                "label": {
+                  "en": "System",
+                  "he": "מערכת"
+                }
+              },
+              {
+                "key": "state",
+                "label": {
+                  "en": "Rules",
+                  "he": "הסדרה"
+                }
+              }
+            ],
+            "rows": [
+              {
+                "name": {
+                  "en": "Israel Discount Bank",
+                  "he": "בנק דיסקונט"
+                },
+                "marks": [
+                  "fin"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Migdal",
+                  "he": "מגדל"
+                },
+                "marks": [
+                  "fin"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Noy Fund",
+                  "he": "קרן נוי"
+                },
+                "marks": [
+                  "fin"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Meitav",
+                  "he": "מיטב"
+                },
+                "marks": [
+                  "fin"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Generation Capital",
+                  "he": "ג'נריישן קפיטל"
+                },
+                "marks": [
+                  "fin"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Israel Electric Corporation",
+                  "he": "חברת החשמל"
+                },
+                "marks": [
+                  "grid"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Hatzerim network",
+                  "he": "הרשת של חצרים"
+                },
+                "marks": [
+                  "grid"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Noga",
+                  "he": "נגה"
+                },
+                "marks": [
+                  "sys"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Electricity Authority",
+                  "he": "רשות החשמל"
+                },
+                "marks": [
+                  "state"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Energy Ministry",
+                  "he": "משרד האנרגיה"
+                },
+                "marks": [
+                  "state"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Israel Land Authority",
+                  "he": "רשות מקרקעי ישראל"
+                },
+                "marks": [
+                  "state"
+                ]
+              },
+              {
+                "name": {
+                  "en": "Planning Administration",
+                  "he": "מינהל התכנון"
+                },
+                "marks": [
+                  "state"
+                ]
+              }
+            ]
+          }
+        ],
+        "key": {
+          "en": "Own: develop and own plants. Build: design and construction. Run: operations, maintenance and cleaning. Kit: equipment maker. Store: storage owner. Agri: AgriPV partner. Sell: electricity supplier. Rules: regulators and the state. An empty dot is not proof that a company doesn't do that job.",
+          "he": "ייזום: יזם ובעלים. הקמה: תכנון והקמה. תפעול: תפעול, תחזוקה וניקוי. ציוד: יצרן ציוד. אגירה: בעלי אגירה. אגרו: שותף אגרו-וולטאי. אספקה: ספק חשמל. הסדרה: רגולטורים והמדינה. עיגול ריק אינו הוכחה שהחברה לא עושה את העבודה הזו."
+        },
+        "note": {
+          "en": "Checked 20 Dec 2026.",
+          "he": "נבדק ב-20 בדצמבר 2026."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "company websites and filings listed in this story",
+              "he": "אתרי החברות והדיווחים המפורטים בכתבה"
+            },
+            "url": ""
+          }
+        ]
+      },
+      {
+        "afterParagraph": 2,
+        "kind": "bars",
+        "title": {
+          "en": "Three developers, three different counts of panel capacity",
+          "he": "שלושה יזמים, שלוש ספירות שונות של הספק פאנלים"
+        },
+        "subtitle": {
+          "en": "DC panel capacity as each company reports it, at different dates and stages",
+          "he": "הספק פאנלים (DC) כפי שכל חברה מדווחת, בתאריכים ובשלבים שונים"
+        },
+        "groups": [
+          {
+            "bars": [
+              {
+                "name": {
+                  "en": "Doral",
+                  "he": "דוראל"
+                },
+                "detail": {
+                  "en": "connected portfolio, 31 Dec 2025",
+                  "he": "תיק מחובר, 31 בדצמבר 2025"
+                },
+                "value": 820,
+                "display": {
+                  "en": "820 MWp",
+                  "he": "820 מגה-וואט שיא"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Energix",
+                  "he": "אנרג'יקס"
+                },
+                "detail": {
+                  "en": "operating portfolio, report of 12 Aug 2026",
+                  "he": "תיק בהפעלה, דוח 12 באוגוסט 2026"
+                },
+                "value": 528,
+                "display": {
+                  "en": "528 MWp",
+                  "he": "528 מגה-וואט שיא"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Teralight's Ta'anach 1",
+                  "he": "תענך 1 של טרהלייט"
+                },
+                "detail": {
+                  "en": "one plant, reported 10 Feb 2025",
+                  "he": "מתקן אחד, דווח ב-10 בפברואר 2025"
+                },
+                "value": 150,
+                "display": {
+                  "en": "≈150 MW",
+                  "he": "כ-150 מגה-וואט"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "annotation": {
+          "en": "Two portfolios and one plant, at different dates. Don't add them, and don't read them as grid connection limits.",
+          "he": "שני תיקים ומתקן אחד, בתאריכים שונים. אין לחבר אותם, ואין לקרוא אותם כמגבלת חיבור לרשת."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Doral FY2025 presentation",
+              "he": "מצגת דוראל לשנת 2025"
+            },
+            "url": ""
+          },
+          {
+            "label": {
+              "en": "Energix H1 2026 report",
+              "he": "דוח אנרג'יקס למחצית הראשונה של 2026"
+            },
+            "url": "https://energix-group.com/wp-content/uploads/2026/08/P1765402-00.pdf"
+          },
+          {
+            "label": {
+              "en": "SolarQuarter",
+              "he": "SolarQuarter"
+            },
+            "url": ""
+          }
+        ]
       }
     ]
   },
@@ -10174,40 +11935,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/ketura-solar-cleaning-service-maintenance-disclosure-en.svg",
-        "afterParagraph": 5,
-        "alt": {
-          "en": "Six examples of solar upkeep evidence. Deployment reports: nearly 100 E4 cleaners at Ketura Sun, and robot cleaning at the separate 40 MW Ketura Solar plant. Public tender requirements: Rahat specifies 24 months plus a defects year, 15-minute logs and a yearly ratio at 95% of design; Sdot Negev seeks five years of operations for a revenue share. Givat Shmuel’s terms are in paid documents; Nofar says O&M is in-house but does not publish terms."
-        },
-        "caption": {
-          "en": "What do the documents tell us about upkeep?"
-        },
-        "credit": "SPFI chart; data: Ecoppia; PV Tech; municipal tenders",
-        "sourceUrl": "https://www.pv-tech.org/ecoppia-installs-cleaning-robots-for-40mw-solar-plant-on-israel-jordan-bord",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/ketura-solar-cleaning-service-maintenance-disclosure-he.svg",
-        "afterParagraph": 5,
-        "alt": {
-          "he": "שש דוגמאות לראיות על תחזוקת מתקנים סולאריים. דיווחי התקנה: כמעט 100 רובוטי E4 בקטורה סאן, וניקוי רובוטי באתר הנפרד קטורה סולאר בהספק 40 מגה-וואט. דרישות מכרז פומביות: ברהט 24 חודשים ועוד שנת בדק, רישום כל 15 דקות ויחס שנתי של 95% מהתכנון; בשדות נגב מבקשים חמש שנות תפעול תמורת חלק מההכנסות. התנאים בגבעת שמואל מופיעים במסמכים בתשלום. נופר מדווחת על תפעול ותחזוקה בתוך החברה, ללא פרסום תנאים."
-        },
-        "caption": {
-          "he": "מה המסמכים מספרים על התחזוקה?"
-        },
-        "credit": "SPFI chart; data: Ecoppia; PV Tech; municipal tenders",
-        "sourceUrl": "https://www.pv-tech.org/ecoppia-installs-cleaning-robots-for-40mw-solar-plant-on-israel-jordan-bord",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "tables": [
       {
         "afterParagraph": 5,
@@ -10311,6 +12039,146 @@
           "en": "The register of connected facilities does not name maintenance contractors, so this is a sample, not a market list.",
           "he": "מרשם המתקנים המחוברים אינו מציין קבלני תחזוקה, ולכן זו דוגמה ולא רשימת שוק."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 5,
+        "kind": "groups",
+        "title": {
+          "en": "Of six upkeep records, only the two tenders state terms",
+          "he": "משש רשומות התחזוקה, רק שני המכרזים מפרטים תנאים"
+        },
+        "subtitle": {
+          "en": "Deployment reports, tender terms and closed terms are different kinds of evidence",
+          "he": "דיווחי הפעלה, תנאי מכרז ותנאים סגורים הם סוגים שונים של ראיות"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Cleaning in use, as reported",
+              "he": "ניקוי בשימוש, לפי הדיווח"
+            },
+            "tone": "accent",
+            "items": [
+              {
+                "name": {
+                  "en": "Ketura Sun, Ecoppia",
+                  "he": "קטורה סאן, אקופיה"
+                },
+                "detail": {
+                  "en": "Nightly waterless robot cleaning, 2014",
+                  "he": "ניקוי לילי ברובוטים בלי מים, 2014"
+                },
+                "value": {
+                  "en": "≈100 robots",
+                  "he": "כ-100 רובוטים"
+                }
+              },
+              {
+                "name": {
+                  "en": "Ketura Solar, Ecoppia",
+                  "he": "קטורה סולאר, אקופיה"
+                },
+                "detail": {
+                  "en": "Robot cleaning after sandstorms, Jan 2017",
+                  "he": "ניקוי ברובוטים אחרי סופות חול, ינואר 2017"
+                },
+                "value": {
+                  "en": "40 MW plant",
+                  "he": "מתקן של 40 מגה-וואט"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Terms written into public tenders",
+              "he": "תנאים במכרזים פומביים"
+            },
+            "tone": "second",
+            "items": [
+              {
+                "name": {
+                  "en": "Rahat Economic Company",
+                  "he": "החברה הכלכלית רהט"
+                },
+                "detail": {
+                  "en": "15-minute logs; yearly output at 95% of design",
+                  "he": "רישום כל 15 דקות; תפוקה שנתית של 95% מהתכנון"
+                },
+                "value": {
+                  "en": "24 months + defects year",
+                  "he": "24 חודשים + שנת בדק"
+                }
+              },
+              {
+                "name": {
+                  "en": "Sdot Negev Regional Council",
+                  "he": "מועצה אזורית שדות נגב"
+                },
+                "detail": {
+                  "en": "Running existing systems for a revenue share",
+                  "he": "הפעלת מערכות קיימות תמורת חלק מההכנסות"
+                },
+                "value": {
+                  "en": "5 years",
+                  "he": "5 שנים"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Terms not public",
+              "he": "התנאים לא פומביים"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Givat Shmuel",
+                  "he": "גבעת שמואל"
+                },
+                "detail": {
+                  "en": "Design, build and maintain solar and storage",
+                  "he": "תכנון, הקמה ותחזוקה של סולארי ואגירה"
+                },
+                "value": {
+                  "en": "paid documents",
+                  "he": "מסמכים בתשלום"
+                }
+              },
+              {
+                "name": {
+                  "en": "Nofar Energy",
+                  "he": "נופר אנרג'י"
+                },
+                "detail": {
+                  "en": "Operations and maintenance in-house",
+                  "he": "תפעול ותחזוקה בתוך החברה"
+                },
+                "value": {
+                  "en": "not published",
+                  "he": "לא פורסם"
+                }
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "The Authority's register does not name maintenance contractors, so this is not a market count.",
+          "he": "מרשם הרשות לא מציין קבלני תחזוקה, ולכן זו לא ספירה של השוק."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Ecoppia; PV Tech; Rahat, Sdot Negev and Givat Shmuel tenders; Nofar",
+              "he": "אקופיה; PV Tech; מכרזי רהט, שדות נגב וגבעת שמואל; נופר"
+            },
+            "url": "https://www.pv-tech.org/ecoppia-installs-cleaning-robots-for-40mw-solar-plant-on-israel-jordan-bord"
+          }
+        ]
       }
     ]
   },
@@ -10607,41 +12475,123 @@
         }
       }
     ],
-    "images": [
+    "images": [],
+    "tables": [],
+    "charts": [
       {
-        "src": "/assets/charts/maale-gilboa-grapes-first-season-project-timeline-en.svg",
         "afterParagraph": 0,
-        "alt": {
-          "en": "Six milestones at Ma’ale Gilboa: the 148.8-dunam plan was approved in August 2021; first measured grape harvest in the 2024 season; four pilots on about 150 dunams listed in February 2026; 10 MW in commercial operation from 17 February 2026; 30 tons of grapes harvested under panels as reported in July; December pilot call, with the site considered a possible host by SPFI. The July total is not a comparison of yield per dunam."
+        "kind": "status",
+        "title": {
+          "en": "Ma'ale Gilboa: four and a half years from plan approval to grid power",
+          "he": "מעלה גלבוע: ארבע שנים וחצי מאישור התוכנית ועד חשמל לרשת"
         },
-        "caption": {
-          "en": "Ma’ale Gilboa, step by step"
+        "subtitle": {
+          "en": "Milestones as reported; the spacing is not to scale",
+          "he": "ציוני דרך כפי שדווחו; המרווחים אינם בקנה מידה"
         },
-        "credit": "SPFI chart; data: Planning Administration AGRO layer; Ecology & Environment; Israeli AgriPV Forum",
-        "sourceUrl": "https://magazine.isees.org.il/?p=60300",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/maale-gilboa-grapes-first-season-project-timeline-he.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "he": "שישה ציוני דרך במעלה גלבוע: התוכנית ל־148.8 דונם אושרה באוגוסט 2021; הבציר הראשון שנמדד היה בעונת 2024; בפברואר 2026 פורסם דיווח על ארבעה פיילוטים בכ־150 דונם; הפעלה מסחרית בהספק 10 מגה-וואט מ־17 בפברואר 2026; ביולי דווח על 30 טון ענבים תחת הפאנלים; בדצמבר פורסם קול קורא, והאתר הוזכר ב־SPFI כאתר אפשרי. הכמות מיולי אינה השוואת יבול לדונם."
-        },
-        "caption": {
-          "he": "מעלה גלבוע, שלב אחר שלב"
-        },
-        "credit": "SPFI chart; data: Planning Administration AGRO layer; Ecology & Environment; Israeli AgriPV Forum",
-        "sourceUrl": "https://magazine.isees.org.il/?p=60300",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
+        "items": [
+          {
+            "tone": "accent",
+            "date": {
+              "en": "Aug 2021",
+              "he": "אוגוסט 2021"
+            },
+            "name": {
+              "en": "Plan approved for 148.8 dunams",
+              "he": "התוכנית ל-148.8 דונם אושרה"
+            },
+            "statusNote": {
+              "en": "Planning Administration, plan G/23188",
+              "he": "מינהל התכנון, תוכנית ג/23188"
+            }
+          },
+          {
+            "tone": "accent",
+            "date": {
+              "en": "2024 season",
+              "he": "עונת 2024"
+            },
+            "name": {
+              "en": "First measured grape harvest",
+              "he": "הבציר הראשון שנמדד"
+            },
+            "statusNote": {
+              "en": "Two plots, five vines per treatment",
+              "he": "שתי חלקות, חמש גפנים לטיפול"
+            }
+          },
+          {
+            "tone": "accent",
+            "date": {
+              "en": "Feb 2026",
+              "he": "פברואר 2026"
+            },
+            "name": {
+              "en": "Four pilots on about 150 dunams",
+              "he": "ארבעה פיילוטים בכ-150 דונם"
+            },
+            "statusNote": {
+              "en": "Israeli AgriPV Forum report",
+              "he": "דוח פורום האגרו-וולטאי"
+            }
+          },
+          {
+            "tone": "accent",
+            "date": {
+              "en": "17 Feb 2026",
+              "he": "17 בפברואר 2026"
+            },
+            "name": {
+              "en": "10 MW in commercial operation",
+              "he": "10 מגה-וואט בהפעלה מסחרית"
+            },
+            "statusNote": {
+              "en": "Electricity Authority register, pilot track",
+              "he": "מרשם רשות החשמל, מסלול פיילוט"
+            }
+          },
+          {
+            "tone": "accent",
+            "date": {
+              "en": "Jul 2026",
+              "he": "יולי 2026"
+            },
+            "name": {
+              "en": "30 tonnes of grapes harvested under the panels",
+              "he": "30 טון ענבים נקטפו מתחת לפאנלים"
+            },
+            "statusNote": {
+              "en": "Doral via Ynet; a harvest total, not a yield per dunam",
+              "he": "דוראל לפי ynet; סך הבציר, לא יבול לדונם"
+            }
+          },
+          {
+            "tone": "proposal",
+            "date": {
+              "en": "Dec 2026",
+              "he": "דצמבר 2026"
+            },
+            "name": {
+              "en": "New pilot call opens",
+              "he": "קול קורא חדש לפיילוטים נפתח"
+            },
+            "statusNote": {
+              "en": "SPFI sees the site as a possible host; it has not been selected",
+              "he": "SPFI רואה באתר מארח אפשרי; הוא לא נבחר"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Planning Administration AGRO layer; Ecology & Environment; Israeli AgriPV Forum; Electricity Authority; Ynet",
+              "he": "שכבת AGRO של מינהל התכנון; אקולוגיה וסביבה; פורום האגרו-וולטאי; רשות החשמל; ynet"
+            },
+            "url": "https://magazine.isees.org.il/?p=60300"
+          }
+        ]
       }
-    ],
-    "tables": []
+    ]
   },
   {
     "id": "masdar-malaysia-floating-solar-murum",
@@ -10862,40 +12812,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/municipal-solar-framework-tenders-tender-stages-en.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "en": "Eight local energy tenders are grouped by event as of 19 December 2026. Coastal Plain was awarded in July. Hof Ashkelon and Emek HaYarden bids closed on 14 June and 6 August, respectively, with no award found. Sdot Negev was published in August. The listed deadlines for Tel Aviv, Netanya, Rahat and Givat Shmuel are 29 December, 30 December, 10 January and 20 January, respectively."
-        },
-        "caption": {
-          "en": "What stage did the tenders reach?"
-        },
-        "credit": "SPFI chart; data: tender notices; Bizportal; Funder",
-        "sourceUrl": "https://www.bizportal.co.il/energy/news/article/20036099",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/municipal-solar-framework-tenders-tender-stages-he.svg",
-        "afterParagraph": 0,
-        "alt": {
-          "he": "שמונה מכרזי אנרגיה מקומיים מוצגים לפי שלב, נכון ל־19 בדצמבר 2026. הזוכה במישור החוף הוכרז ביולי. ההגשה בחוף אשקלון ובעמק הירדן נסגרה ב־14 ביוני וב־6 באוגוסט בהתאמה, ולא נמצאה הודעת זכייה. מכרז שדות נגב פורסם באוגוסט. מועדי ההגשה שפורסמו לתל אביב, נתניה, רהט וגבעת שמואל הם 29 בדצמבר, 30 בדצמבר, 10 בינואר ו־20 בינואר, בהתאמה."
-        },
-        "caption": {
-          "he": "לאיזה שלב הגיעו המכרזים?"
-        },
-        "credit": "SPFI chart; data: tender notices; Bizportal; Funder",
-        "sourceUrl": "https://www.bizportal.co.il/energy/news/article/20036099",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "tables": [
       {
         "afterParagraph": 0,
@@ -11023,6 +12940,183 @@
           "en": "Dates as published by each body; deadlines can move. SPFI has not seen award notices for the tenders that have closed, except the Coastal Plain cluster.",
           "he": "המועדים כפי שפורסמו על ידי כל גוף; מועדים יכולים לזוז. SPFI לא ראתה הודעות זכייה במכרזים שנסגרו, מלבד אשכול מישור החוף."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 0,
+        "kind": "groups",
+        "title": {
+          "en": "One of eight local energy tenders has a winner so far",
+          "he": "רק לאחד משמונה מכרזי האנרגיה המקומיים יש זוכה עד כה"
+        },
+        "subtitle": {
+          "en": "Where each tender stood on 19 December 2026",
+          "he": "היכן עמד כל מכרז ב-19 בדצמבר 2026"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Winner announced",
+              "he": "הוכרז זוכה"
+            },
+            "tone": "accent",
+            "items": [
+              {
+                "name": {
+                  "en": "Coastal Plain cluster",
+                  "he": "אשכול מישור החוף"
+                },
+                "detail": {
+                  "en": "Awarded to Allegri Power",
+                  "he": "הוכרז: אלגרי פאוור"
+                },
+                "value": {
+                  "en": "Jul 2026",
+                  "he": "יולי 2026"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Bids closed, no award found",
+              "he": "ההגשה נסגרה, לא נמצא זוכה"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Hof Ashkelon",
+                  "he": "חוף אשקלון"
+                },
+                "detail": {
+                  "en": "Solar canopies over sports courts",
+                  "he": "קירוי סולארי למגרשי ספורט"
+                },
+                "value": {
+                  "en": "14 Jun 2026",
+                  "he": "14 ביוני 2026"
+                }
+              },
+              {
+                "name": {
+                  "en": "Emek HaYarden",
+                  "he": "עמק הירדן"
+                },
+                "detail": {
+                  "en": "Solar, storage, charging and monitoring",
+                  "he": "סולארי, אגירה, טעינה וניטור"
+                },
+                "value": {
+                  "en": "6 Aug 2026",
+                  "he": "6 באוגוסט 2026"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Tender published",
+              "he": "המכרז פורסם"
+            },
+            "tone": "muted",
+            "items": [
+              {
+                "name": {
+                  "en": "Sdot Negev",
+                  "he": "שדות נגב"
+                },
+                "detail": {
+                  "en": "Running existing rooftop systems",
+                  "he": "הפעלת מערכות גגות קיימות"
+                },
+                "value": {
+                  "en": "Aug 2026",
+                  "he": "אוגוסט 2026"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Bids due",
+              "he": "מועד הגשה"
+            },
+            "tone": "second",
+            "items": [
+              {
+                "name": {
+                  "en": "Tel Aviv–Yafo",
+                  "he": "תל אביב-יפו"
+                },
+                "detail": {
+                  "en": "Energy monitoring and air-conditioning control",
+                  "he": "ניטור אנרגיה ושליטה במיזוג"
+                },
+                "value": {
+                  "en": "29 Dec 2026",
+                  "he": "29 בדצמבר 2026"
+                }
+              },
+              {
+                "name": {
+                  "en": "Netanya",
+                  "he": "נתניה"
+                },
+                "detail": {
+                  "en": "Solar and storage on municipal roofs",
+                  "he": "סולארי ואגירה על גגות עירוניים"
+                },
+                "value": {
+                  "en": "30 Dec 2026",
+                  "he": "30 בדצמבר 2026"
+                }
+              },
+              {
+                "name": {
+                  "en": "Rahat",
+                  "he": "רהט"
+                },
+                "detail": {
+                  "en": "One roof for electricity and hot water",
+                  "he": "גג אחד לחשמל ולמים חמים"
+                },
+                "value": {
+                  "en": "10 Jan 2027",
+                  "he": "10 בינואר 2027"
+                }
+              },
+              {
+                "name": {
+                  "en": "Givat Shmuel",
+                  "he": "גבעת שמואל"
+                },
+                "detail": {
+                  "en": "Solar and storage at several sites",
+                  "he": "סולארי ואגירה בכמה אתרים"
+                },
+                "value": {
+                  "en": "20 Jan 2027",
+                  "he": "20 בינואר 2027"
+                }
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Deadlines can change. This is a sample, not a full register of tenders.",
+          "he": "מועדים עשויים להשתנות. זה מדגם, לא רשימה מלאה של מכרזים."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "tender notices; Bizportal and Funder",
+              "he": "הודעות המכרזים; ביזפורטל ופאנדר"
+            },
+            "url": "https://www.bizportal.co.il/energy/news/article/20036099"
+          }
+        ]
       }
     ]
   },
@@ -12438,72 +14532,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-system-size-ceiling-en.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "en": "Largest system eligible for the rooftop tariff: 630 kW in 2026 (in force) and 2027, then 520 kW in 2028, 410 kW in 2029 and 300 kW in 2030 under the October 2026 draft."
-        },
-        "caption": {
-          "en": "The draft lowers the size ceiling"
-        },
-        "credit": "SPFI chart; data: Electricity Authority low-voltage consultation, Oct 2026",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-system-size-ceiling-he.svg",
-        "afterParagraph": 1,
-        "alt": {
-          "he": "המערכת הגדולה ביותר שזכאית לתעריף הגגות: 630 קילו-וואט ב-2026 (בתוקף) וב-2027, ואז 520 ב-2028, 410 ב-2029 ו-300 ב-2030 לפי הטיוטה של אוקטובר 2026."
-        },
-        "caption": {
-          "he": "הטיוטה מקטינה את תקרת ההספק"
-        },
-        "credit": "SPFI chart; data: Electricity Authority low-voltage consultation, Oct 2026",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-rate-path-en.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "en": "Rate examples in agorot per kWh. A 15 kW system: 48 in 2026 (in force), 45.44 in the first half of 2027 and 36.77 in 2030 under the draft. A 300 kW system: 33.97 in the first half of 2027 and 27.49 in 2030; today it is paid by bands of 48, 37.31 and 34.37 rather than one rate. The draft gives no examples for 2028 and 2029."
-        },
-        "caption": {
-          "en": "The draft starts below today’s rate"
-        },
-        "credit": "SPFI chart; data: Electricity Authority low-voltage consultation, Oct 2026",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/rooftop-tariffs-2027-proposal-proposed-rate-path-he.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "he": "דוגמאות תעריף באגורות לקוט\"ש. מערכת של 15 קילו-וואט: 48 ב-2026 (בתוקף), 45.44 במחצית הראשונה של 2027 ו-36.77 ב-2030 לפי הטיוטה. מערכת של 300 קילו-וואט: 33.97 במחצית הראשונה של 2027 ו-27.49 ב-2030; היום היא מקבלת תשלום במדרגות של 48, 37.31 ו-34.37 ולא תעריף אחד. הטיוטה לא נותנת דוגמאות ל-2028 ול-2029."
-        },
-        "caption": {
-          "he": "תעריפי הטיוטה נמוכים יותר"
-        },
-        "credit": "SPFI chart; data: Electricity Authority low-voltage consultation, Oct 2026",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      }
-    ],
+    "images": [],
     "tables": [
       {
         "afterParagraph": 1,
@@ -12611,6 +14640,242 @@
           "en": "Dates from 2027 on are proposals or reported cut-offs, not final rules.",
           "he": "המועדים מ-2027 ואילך הם הצעות או מועדים מדווחים, לא כללים סופיים."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "columns",
+        "title": {
+          "en": "The draft would cut the largest eligible roof from 630 to 300 kW",
+          "he": "הטיוטה תקטין את הגג הגדול ביותר הזכאי מ-630 ל-300 קילו-וואט"
+        },
+        "subtitle": {
+          "en": "Largest system eligible for the rooftop tariff, kW. 2026 is in force; 2027 to 2030 are the October draft.",
+          "he": "המערכת הגדולה ביותר שזכאית לתעריף הגגות, בקילו-וואט. 2026 בתוקף; 2027 עד 2030 לפי טיוטת אוקטובר."
+        },
+        "points": [
+          {
+            "label": "2026",
+            "value": 630,
+            "tone": "second"
+          },
+          {
+            "label": "2027",
+            "value": 630,
+            "tone": "context"
+          },
+          {
+            "label": "2028",
+            "value": 520,
+            "tone": "context"
+          },
+          {
+            "label": "2029",
+            "value": 410,
+            "tone": "context"
+          },
+          {
+            "label": "2030",
+            "value": 300,
+            "tone": "accent"
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority, low-voltage consultation, 19 Oct 2026",
+              "he": "רשות החשמל, שימוע מתח נמוך, 19 באוקטובר 2026"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "kind": "dots",
+        "title": {
+          "en": "The draft starts below today's 48 agorot and keeps falling to 2030",
+          "he": "הטיוטה מתחילה מתחת ל-48 האגורות של היום וממשיכה לרדת עד 2030"
+        },
+        "subtitle": {
+          "en": "Rate examples in agorot per kWh. The 2027 points are for the first half.",
+          "he": "דוגמאות תעריף באגורות לקוט\"ש. נקודות 2027 הן למחצית הראשונה."
+        },
+        "xmin": 0,
+        "xmax": 4,
+        "ticks": [
+          {
+            "x": 0,
+            "label": "2026"
+          },
+          {
+            "x": 1,
+            "label": "2027"
+          },
+          {
+            "x": 2,
+            "label": "2028"
+          },
+          {
+            "x": 3,
+            "label": "2029"
+          },
+          {
+            "x": 4,
+            "label": "2030"
+          }
+        ],
+        "panels": [
+          {
+            "label": {
+              "en": "15 kW system",
+              "he": "מערכת של 15 קילו-וואט"
+            },
+            "min": 20,
+            "max": 54,
+            "series": [
+              {
+                "tone": "accent",
+                "points": [
+                  {
+                    "x": 0,
+                    "v": 48,
+                    "display": {
+                      "en": "48",
+                      "he": "48"
+                    }
+                  }
+                ]
+              },
+              {
+                "tone": "warm",
+                "hollow": true,
+                "line": true,
+                "points": [
+                  {
+                    "x": 1,
+                    "v": 45.44,
+                    "display": {
+                      "en": "45.44",
+                      "he": "45.44"
+                    }
+                  },
+                  {
+                    "x": 2,
+                    "v": null,
+                    "display": {
+                      "en": "no example",
+                      "he": "אין דוגמה"
+                    }
+                  },
+                  {
+                    "x": 3,
+                    "v": null,
+                    "display": {
+                      "en": "no example",
+                      "he": "אין דוגמה"
+                    }
+                  },
+                  {
+                    "x": 4,
+                    "v": 36.77,
+                    "display": {
+                      "en": "36.77",
+                      "he": "36.77"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "300 kW system",
+              "he": "מערכת של 300 קילו-וואט"
+            },
+            "min": 20,
+            "max": 54,
+            "series": [
+              {
+                "tone": "warm",
+                "hollow": true,
+                "line": true,
+                "points": [
+                  {
+                    "x": 1,
+                    "v": 33.97,
+                    "display": {
+                      "en": "33.97",
+                      "he": "33.97"
+                    }
+                  },
+                  {
+                    "x": 2,
+                    "v": null,
+                    "display": {
+                      "en": "no example",
+                      "he": "אין דוגמה"
+                    }
+                  },
+                  {
+                    "x": 3,
+                    "v": null,
+                    "display": {
+                      "en": "no example",
+                      "he": "אין דוגמה"
+                    }
+                  },
+                  {
+                    "x": 4,
+                    "v": 27.49,
+                    "display": {
+                      "en": "27.49",
+                      "he": "27.49"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "tone": "accent",
+            "label": {
+              "en": "Tariff in force",
+              "he": "התעריף בתוקף"
+            }
+          },
+          {
+            "tone": "warm",
+            "hollow": true,
+            "label": {
+              "en": "Draft example, not adopted",
+              "he": "דוגמה מהטיוטה, לא אושרה"
+            }
+          }
+        ],
+        "note": {
+          "en": "A 300 kW roof is paid today in bands of 48, 37.31 and 34.37 agorot, not one rate.",
+          "he": "גג של 300 קילו-וואט מקבל היום תשלום במדרגות של 48, 37.31 ו-34.37 אגורות, לא תעריף אחד."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Electricity Authority, low-voltage consultation, 19 Oct 2026",
+              "he": "רשות החשמל, שימוע מתח נמוך, 19 באוקטובר 2026"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+          },
+          {
+            "label": {
+              "en": "Decision 70103",
+              "he": "החלטה 70103"
+            },
+            "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf"
+          }
+        ]
       }
     ]
   },
@@ -15604,70 +17869,6 @@
           "status": "cleared",
           "note": "SPFI original chart from public data"
         }
-      },
-      {
-        "src": "/assets/charts/storage-policy-tama1-amendment-storage-routes-en.svg",
-        "afterParagraph": 2,
-        "alt": {
-          "en": "Six routes to building storage in Israel. A state tender: 1,500 MW at 11 sites, four hours at full power, awarded February 2025, operation 2027 to 2028. The bilateral market: 2,000 MW with solar and 600 MW standalone, open. Decision 75104: a second 2,000 MW quota, in force from 18 October 2026 to June 2028. Local feeders: 2,500 MW plus 500 MW for the centre. Decision 70104: up to 8 MVA for businesses and farms. Pumped storage: 644 MW operating."
-        },
-        "caption": {
-          "en": "How storage gets built in Israel"
-        },
-        "credit": "SPFI chart; data: Energy Ministry draft storage policy; Electricity Authority decisions",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/storage-policy-tama1-amendment-storage-routes-he.svg",
-        "afterParagraph": 2,
-        "alt": {
-          "he": "שישה מסלולים להקמת אגירה בישראל. מכרז מדינה: 1,500 מגה-וואט ב-11 אתרים, ארבע שעות בהספק מלא, זכייה בפברואר 2025, הפעלה ב-2027 עד 2028. השוק הבילטרלי: 2,000 מגה-וואט עם סולארי ו-600 עצמאיים, פתוח. החלטה 75104: מכסה שנייה של 2,000 מגה-וואט, בתוקף מ-18 באוקטובר 2026 עד יוני 2028. קווי מתח גבוה מקומיים: 2,500 מגה-וואט ועוד 500 למרכז. החלטה 70104: עד 8 MVA לעסקים ולחקלאים. אגירה שאובה: 644 מגה-וואט פועלים."
-        },
-        "caption": {
-          "he": "איך מקימים מתקני אגירה בישראל"
-        },
-        "credit": "SPFI chart; data: Energy Ministry draft storage policy; Electricity Authority decisions",
-        "sourceUrl": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/storage-policy-tama1-amendment-reported-project-storage-mwh-en.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "en": "Storage that companies report for Israeli projects, at different stages: OPC's Ramat Beka about 4,200 MWh in development; Rapac and Shamir 974 MWh with financing closed; Shikun & Binui with Noy Fund about 460 MWh at Ashalim under construction; Energix's Yasif 400 MWh; Arava Power and Kibbutz Hatzerim more than 60 MWh. Reported apart: Doral's fleet 1,592 MWh connected at the end of 2025, Ormat with Allied 1,200 MWh due 2028, Nofar with Cellcom Energy about 500 MWh."
-        },
-        "caption": {
-          "en": "What companies report for Israeli storage projects"
-        },
-        "credit": "SPFI chart; data: company disclosures listed below",
-        "sourceUrl": "https://www.prnewswire.com/il/news-releases/opc-energy-reports-strong-third-quarter-2026-financial-results-with-a-54-rise-in-consolidated-ebitda-to-237-million-and-adjusted-net-income-surging-121-to-126-million-302934795.html",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
-      },
-      {
-        "src": "/assets/charts/storage-policy-tama1-amendment-reported-project-storage-mwh-he.svg",
-        "afterParagraph": 3,
-        "alt": {
-          "he": "אגירה שחברות מדווחות לפרויקטים בישראל, בשלבים שונים: רמת בקע של OPC כ-4,200 מגה-וואט-שעה בפיתוח; רפק ושמיר 974 מגה-וואט-שעה אחרי סגירה פיננסית; שיכון ובינוי עם קרן נוי כ-460 מגה-וואט-שעה באשלים בהקמה; יאסיף של אנרג'יקס 400; ארבה פאוור וקיבוץ חצרים יותר מ-60. בנפרד: צי דוראל 1,592 מגה-וואט-שעה מחוברים בסוף 2025, אורמת עם אלייד 1,200 עד 2028, נופר עם סלקום אנרג'י כ-500."
-        },
-        "caption": {
-          "he": "מה החברות מדווחות על מיזמי אגירה בישראל"
-        },
-        "credit": "SPFI chart; data: company disclosures listed below",
-        "sourceUrl": "https://www.prnewswire.com/il/news-releases/opc-energy-reports-strong-third-quarter-2026-financial-results-with-a-54-rise-in-consolidated-ebitda-to-237-million-and-adjusted-net-income-surging-121-to-126-million-302934795.html",
-        "rights": {
-          "status": "cleared",
-          "note": "SPFI original chart from public data"
-        }
       }
     ],
     "tables": [
@@ -15932,6 +18133,300 @@
           "en": "Company figures in the units each company uses; FMW is Enlight's unit and is not grid capacity. Sources are listed in SPFI's guide to the companies in Israeli solar.",
           "he": "נתוני החברות ביחידות שכל חברה משתמשת בהן; FMW היא יחידה של אנלייט ואינה הספק לרשת. המקורות מפורטים במדריך של SPFI לחברות בסולארי הישראלי."
         }
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "groups",
+        "title": {
+          "en": "Israel has six separate routes to build storage",
+          "he": "שישה מסלולים נפרדים להקמת אגירה בישראל"
+        },
+        "subtitle": {
+          "en": "Sizes describe different scopes, so they can't be added",
+          "he": "ההיקפים מתארים דברים שונים, ולכן אי אפשר לחבר אותם"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Awarded or allocated",
+              "he": "הוכרז או הוקצה"
+            },
+            "tone": "accent",
+            "items": [
+              {
+                "name": {
+                  "en": "State tender, transmission grid",
+                  "he": "מכרז מדינה, רשת ההולכה"
+                },
+                "detail": {
+                  "en": "11 sites, four hours at full power; operation 2027 to 2028",
+                  "he": "11 אתרים, ארבע שעות בהספק מלא; הפעלה 2027 עד 2028"
+                },
+                "value": {
+                  "en": "1,500 MW",
+                  "he": "1,500 מגה-וואט"
+                }
+              },
+              {
+                "name": {
+                  "en": "Local high-voltage lines",
+                  "he": "קווי מתח גבוה מקומיים"
+                },
+                "detail": {
+                  "en": "Allocated by line, Mar 2024 and by Aug 2025",
+                  "he": "הוקצו לפי קו, מרץ 2024 ועד אוגוסט 2025"
+                },
+                "value": {
+                  "en": "2,500 MW + 500",
+                  "he": "2,500 + 500 מגה-וואט"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Open or in force",
+              "he": "פתוח או בתוקף"
+            },
+            "tone": "second",
+            "items": [
+              {
+                "name": {
+                  "en": "Bilateral market, transmission grid",
+                  "he": "שוק דו-צדדי, רשת ההולכה"
+                },
+                "detail": {
+                  "en": "Paired with solar, plus 600 MW standalone; lottery for the first 900 MW",
+                  "he": "בצמוד לסולארי, ועוד 600 מגה-וואט עצמאי; הגרלה ל-900 המגה-וואט הראשונים"
+                },
+                "value": {
+                  "en": "2,000 MW",
+                  "he": "2,000 מגה-וואט"
+                }
+              },
+              {
+                "name": {
+                  "en": "Decision 75104, second quota",
+                  "he": "החלטה 75104, מכסה שנייה"
+                },
+                "detail": {
+                  "en": "From 18 Oct 2026 until filled or 30 Jun 2028",
+                  "he": "מ-18 באוקטובר 2026 עד שתתמלא או 30 ביוני 2028"
+                },
+                "value": {
+                  "en": "2,000 MW",
+                  "he": "2,000 מגה-וואט"
+                }
+              },
+              {
+                "name": {
+                  "en": "Decision 70104, businesses and farms",
+                  "he": "החלטה 70104, עסקים וחקלאים"
+                },
+                "detail": {
+                  "en": "Self-consumption; no export or up to 15 kVA; since Jan 2025",
+                  "he": "צריכה עצמית; בלי הזרמה או עד 15 קילו-וולט-אמפר; מינואר 2025"
+                },
+                "value": {
+                  "en": "up to 8 MVA",
+                  "he": "עד 8 MVA"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Operating, a separate technology",
+              "he": "פועל, טכנולוגיה נפרדת"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Pumped storage",
+                  "he": "אגירה שאובה"
+                },
+                "detail": {
+                  "en": "Gilboa and Kochav HaYarden; Manara planned",
+                  "he": "גלבוע וכוכב הירדן; מנרה מתוכננת"
+                },
+                "value": {
+                  "en": "644 MW",
+                  "he": "644 מגה-וואט"
+                }
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Checked 19 Dec 2026.",
+          "he": "נבדק ב-19 בדצמבר 2026."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Energy Ministry draft storage policy, Nov 2026",
+              "he": "טיוטת מדיניות האגירה של משרד האנרגיה, נובמבר 2026"
+            },
+            "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf"
+          },
+          {
+            "label": {
+              "en": "Electricity Authority decisions 70104 and 75104",
+              "he": "החלטות רשות החשמל 70104 ו-75104"
+            },
+            "url": ""
+          }
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "kind": "bars",
+        "title": {
+          "en": "OPC's planned Ramat Beka reports four times the storage of any other named project",
+          "he": "רמת בקע של OPC מדווחת על פי ארבעה אגירה מכל פרויקט אחר בשם"
+        },
+        "subtitle": {
+          "en": "Storage energy that companies report for named Israeli projects, MWh, at different stages",
+          "he": "אנרגיית אגירה שחברות מדווחות לפרויקטים בשם בישראל, במגה-וואט-שעה, בשלבים שונים"
+        },
+        "groups": [
+          {
+            "bars": [
+              {
+                "name": {
+                  "en": "OPC Energy, Ramat Beka",
+                  "he": "או.פי.סי אנרג'יה, רמת בקע"
+                },
+                "detail": {
+                  "en": "advanced development, 10 Nov 2026",
+                  "he": "פיתוח מתקדם, 10 בנובמבר 2026"
+                },
+                "value": 4200,
+                "display": {
+                  "en": "≈4,200",
+                  "he": "כ-4,200"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Rapac with Shamir, south of Beersheba",
+                  "he": "רפק עם שמיר, דרומית לבאר שבע"
+                },
+                "detail": {
+                  "en": "financing closed, 3 Feb 2026",
+                  "he": "מימון נסגר, 3 בפברואר 2026"
+                },
+                "value": 974,
+                "display": {
+                  "en": "974",
+                  "he": "974"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "Shikun & Binui with Noy Fund, Ashalim",
+                  "he": "שיכון ובינוי עם קרן נוי, אשלים"
+                },
+                "detail": {
+                  "en": "construction from early 2026, 9 Jan 2026",
+                  "he": "הקמה מתחילת 2026, 9 בינואר 2026"
+                },
+                "value": 460,
+                "display": {
+                  "en": "≈460",
+                  "he": "כ-460"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "Energix, Yasif",
+                  "he": "אנרג'יקס, יאסיף"
+                },
+                "detail": {
+                  "en": "under or nearing construction, 12 Aug 2026",
+                  "he": "בהקמה או לקראתה, 12 באוגוסט 2026"
+                },
+                "value": 400,
+                "display": {
+                  "en": "400",
+                  "he": "400"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "Arava Power with Kibbutz Hatzerim",
+                  "he": "ערבה פאוור עם קיבוץ חצרים"
+                },
+                "detail": {
+                  "en": "agreements signed, 9 Dec 2026",
+                  "he": "הסכמים נחתמו, 9 בדצמבר 2026"
+                },
+                "value": 60,
+                "display": {
+                  "en": ">60",
+                  "he": "יותר מ-60"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "asideLabel": {
+          "en": "Reported as fleets or deals, not on the scale",
+          "he": "דווחו כצי מתקנים או כעסקה, לא על הסקאלה"
+        },
+        "aside": [
+          {
+            "name": {
+              "en": "Doral fleet:",
+              "he": "צי דוראל:"
+            },
+            "detail": {
+              "en": "1,592 MWh connected and 1,130 ready to connect, 31 Dec 2025",
+              "he": "1,592 מגה-וואט-שעה מחוברים ו-1,130 מוכנים לחיבור, 31 בדצמבר 2025"
+            }
+          },
+          {
+            "name": {
+              "en": "Ormat with Allied:",
+              "he": "אורמת עם אלייד:"
+            },
+            "detail": {
+              "en": "1,200 MWh at two sites, operation expected 2028",
+              "he": "1,200 מגה-וואט-שעה בשני אתרים, הפעלה צפויה ב-2028"
+            }
+          },
+          {
+            "name": {
+              "en": "Nofar with Cellcom Energy:",
+              "he": "נופר עם סלקום אנרג'י:"
+            },
+            "detail": {
+              "en": "about 500 MWh, site not named",
+              "he": "כ-500 מגה-וואט-שעה, האתר לא צוין"
+            }
+          }
+        ],
+        "note": {
+          "en": "Enlight's Ohad (193 FMW) is not given in MWh and is left out.",
+          "he": "אוהד של אנלייט (193 FMW) לא מדווח במגה-וואט-שעה ולכן לא מוצג."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "company disclosures listed in the table below",
+              "he": "דיווחי החברות המפורטים בטבלה שלמטה"
+            },
+            "url": ""
+          }
+        ]
       }
     ]
   },
