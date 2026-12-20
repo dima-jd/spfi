@@ -15168,6 +15168,70 @@
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         }
+      },
+      {
+        "src": "/assets/photos/r80-mvrdv-sun-rock-wind-turbines.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Sun Rock's panel-covered dome in daylight, with two wind turbines and the coastal industrial park behind it"
+        },
+        "caption": {
+          "en": "Sun Rock with wind turbines of the Changhua coast behind it."
+        },
+        "credit": "Sun Rock, Changhua / MVRDV / photograph by Shephotoerd",
+        "sourceUrl": "https://www.mvrdv.com/projects/754/sun-rock",
+        "rights": {
+          "status": "cleared",
+          "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
+        }
+      },
+      {
+        "src": "/assets/photos/r80-mvrdv-sun-rock-wind-turbines.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "he": "כיפת סאן רוק המכוסה פאנלים באור יום, ומאחוריה שתי טורבינות רוח ופארק התעשייה החופי"
+        },
+        "caption": {
+          "he": "סאן רוק, ומאחוריו טורבינות רוח בחוף צ'אנגחואה."
+        },
+        "credit": "Sun Rock, Changhua / MVRDV / צילום: Shephotoerd",
+        "sourceUrl": "https://www.mvrdv.com/projects/754/sun-rock",
+        "rights": {
+          "status": "cleared",
+          "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
+        }
+      },
+      {
+        "src": "/assets/photos/r80-mvrdv-sun-rock-roof-walkway.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A worker walks along a roof deck under a steel frame that holds solar panels tilted at different angles"
+        },
+        "caption": {
+          "en": "The steel frame on the roof holds panels at many angles, which is why output and upkeep differ from a flat roof."
+        },
+        "credit": "Sun Rock, Changhua / MVRDV / photograph by Shephotoerd",
+        "sourceUrl": "https://www.mvrdv.com/projects/754/sun-rock",
+        "rights": {
+          "status": "cleared",
+          "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
+        }
+      },
+      {
+        "src": "/assets/photos/r80-mvrdv-sun-rock-roof-walkway.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "he": "עובד הולך על משטח גג מתחת למסגרת פלדה הנושאת פאנלים סולאריים המוטים בזוויות שונות"
+        },
+        "caption": {
+          "he": "מסגרת הפלדה על הגג מחזיקה פאנלים בזוויות רבות, ולכן הייצור והתחזוקה שונים מגג שטוח."
+        },
+        "credit": "Sun Rock, Changhua / MVRDV / צילום: Shephotoerd",
+        "sourceUrl": "https://www.mvrdv.com/projects/754/sun-rock",
+        "rights": {
+          "status": "cleared",
+          "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
+        }
       }
     ]
   },
