@@ -699,6 +699,13 @@
       "secondary"
     ]
   },
+  "solar-panel-evolution-history": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "solar-rooftop-plan-explained-simply": {
     "section": "farmers-communities",
     "scope": "israel",

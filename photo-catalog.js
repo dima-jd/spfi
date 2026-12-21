@@ -1795,6 +1795,25 @@ Object.assign(photos, {
     "checkedAt": "2026-12-20",
     "rights": "Star Catcher press image \"Record Breaking Optical Power Beaming - Infrared\". Media assets terms read 20 Dec 2026: news reporting and education allowed, visible credit to Star Catcher required, no changes beyond cropping, resizing and formatting. Resized for the web by SPFI."
   },
+  "r88-solar-panel-evolution-history": {
+    "src": "./assets/photos/r88-solar-panel-evolution-history.jpg",
+    "note": {
+      "en": "Explorer 6, launched in 1959, with its four solar paddles unfolded. NASA photograph.",
+      "he": "אקספלורר 6, ששוגר ב־1959, עם ארבעת משוטי השמש שלו פתוחים. צילום של נאס״א."
+    },
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Explorer_6_paddles_up.jpg",
+    "credit": "NASA",
+    "alt": {
+      "en": "A black spherical satellite on a test stand with four flat paddles covered in rows of small rectangular solar cells spread out around it, in a black-and-white photograph",
+      "he": "לוויין כדורי שחור על מעמד ניסוי, וסביבו ארבעה משוטים שטוחים מכוסים בשורות של תאים סולאריים מלבניים קטנים, בצילום שחור־לבן"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "checkedAt": "2026-12-20",
+    "rights": "Public domain on Wikimedia Commons (NASA photograph, File:Explorer_6_paddles_up.jpg); licence read from the file page metadata 20 Dec 2026; cropped and resized for the web by SPFI."
+  },
   "r67-tatl-233-agripv-nir-yitzhak-kerem-shalom": {
     "src": "./assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom.jpg",
     "w800": true,
@@ -1932,4 +1951,9 @@ Object.assign(assignments, {
 // Star Catcher feature, 20 Dec 2026: Star Catcher press image, credited as its media terms require
 Object.assign(assignments, {
   "star-catcher-laser-power-beaming-kennedy-protostar": "r85-star-catcher-kennedy-laser-test"
+});
+
+// Solar panel evolution feature, Dec 2026: licensed photos (public domain and CC, Wikimedia Commons)
+Object.assign(assignments, {
+  "solar-panel-evolution-history": "r88-solar-panel-evolution-history"
 });
