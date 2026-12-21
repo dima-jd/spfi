@@ -1957,3 +1957,8 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "solar-panel-evolution-history": "r88-solar-panel-evolution-history"
 });
+
+// Research paper, cold vs heat, 21 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "solar-panels-cold-vs-heat-research": null
+});
