@@ -1962,3 +1962,109 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "solar-panels-cold-vs-heat-research": null
 });
+
+// Five research vectors, Dec 2026: licensed photos (CC BY, CC BY-SA, CC0), licence pages checked 20 Dec 2026
+Object.assign(photos, {
+  "r87-tandem-solar-cells-record-to-factory-2026": {
+    "src": "./assets/photos/r87-tandem-solar-cells-record-to-factory-2026.jpg",
+    "note": {
+      "en": "A perovskite-silicon tandem research cell made at EPFL in Neuchâtel in 2022, certified at 29.2%. A research device, not a LONGi or Oxford PV product.",
+      "he": "תא מחקר טנדם של פרובסקייט על סיליקון שנוצר ב־EPFL בנוישאטל ב־2022, בנצילות מאושרת של 29.2%. התקן מחקרי, לא מוצר של LONGi או Oxford PV."
+    },
+    "w800": true,
+    "sourceUrl": "https://actu.epfl.ch/news/improving-the-efficiency-of-tandem-solar-cells/",
+    "credit": "2022 EPFL / Christian Wolff",
+    "alt": {
+      "en": "A gloved hand holding a small square test cell with a dark grid against a blue sky over rooftops",
+      "he": "יד בכפפה מחזיקה תא ניסוי ריבועי קטן עם רשת כהה על רקע שמיים כחולים מעל גגות"
+    },
+    "platform": "EPFL News",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY-SA 4.0 as stated on the EPFL news page of 29 Apr 2022 (photo 2022 EPFL / Christian Wolff); page checked by SPFI 20 Dec 2026; cropped and resized for the web by SPFI."
+  },
+  "r87-new-battery-chemistries-sodium-iron-solid-state-2026": {
+    "src": "./assets/photos/r87-new-battery-chemistries-sodium-iron-solid-state-2026.jpg",
+    "note": {
+      "en": "Four small sodium-ion cells, 2.5 Ah each, in a lab pack. Not CATL or HiNa products.",
+      "he": "ארבעה תאי נתרן־יון קטנים, 2.5 אמפר־שעה כל אחד, במארז מעבדה. לא מוצרים של CATL או HiNa."
+    },
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sodium_ion_2.5_Ah_cells.jpg",
+    "credit": "Brihaspati / Wikimedia Commons",
+    "alt": {
+      "en": "Four red cylindrical battery cells held together by black plastic end caps on a lab bench, two labelled with handwritten numbers",
+      "he": "ארבעה תאי סוללה גליליים אדומים מוחזקים יחד בכיסויי קצה שחורים על שולחן מעבדה, שניים מסומנים במספרים בכתב יד"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons (own work by Brihaspati, 20 Nov 2025); file page checked by SPFI 20 Dec 2026; resized for the web by SPFI."
+  },
+  "r87-subsea-hvdc-cables-israel-great-sea-interconnector-2026": {
+    "src": "./assets/photos/r87-subsea-hvdc-cables-israel-great-sea-interconnector-2026.jpg",
+    "note": {
+      "en": "The cable-laying vessel NKT Victoria in Aberdeen harbour in July 2017. Not a Great Sea Interconnector vessel.",
+      "he": "ספינת הנחת הכבלים NKT Victoria בנמל אברדין ביולי 2017. לא ספינה של ה־Great Sea Interconnector."
+    },
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NKT_Victoria_(35708558461).jpg",
+    "credit": "Alan Jamieson / Wikimedia Commons",
+    "alt": {
+      "en": "A blue and white cable-laying ship with a large crane and a tall mast in a harbour, with city buildings behind under a grey sky",
+      "he": "ספינת הנחת כבלים כחולה ולבנה עם מנוף גדול ותורן גבוה בנמל, עם בנייני עיר מאחור תחת שמיים אפורים"
+    },
+    "platform": "Wikimedia Commons (from Flickr)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 2.0 on Wikimedia Commons (Alan Jamieson on Flickr, 10 Jul 2017, licence reviewed by FlickreviewR 2); file page checked by SPFI 20 Dec 2026; resized for the web by SPFI."
+  },
+  "r87-small-modular-reactors-reality-check-israel-2026": {
+    "src": "./assets/photos/r87-small-modular-reactors-reality-check-israel-2026.jpg",
+    "note": {
+      "en": "Early works at the TerraPower Natrium site near Kemmerer, Wyoming, in June 2025, before the March 2026 construction permit.",
+      "he": "עבודות מקדימות באתר Natrium של TerraPower ליד קמרר, ויומינג, ביוני 2025, לפני היתר הבנייה ממרץ 2026."
+    },
+    "w800": true,
+    "sourceUrl": "https://www.flickr.com/photos/diversey/54640677702",
+    "credit": "Tony Webster / Flickr",
+    "alt": {
+      "en": "A construction site with a yellow crane, excavators and workers in high-visibility vests behind an orange fence, below sagebrush hills",
+      "he": "אתר בנייה עם מנוף צהוב, מחפרים ועובדים באפודים זוהרים מאחורי גדר כתומה, מתחת לגבעות שיחים"
+    },
+    "platform": "Flickr",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC BY 4.0 on Flickr (Tony Webster, taken 25 Jun 2025); photo page checked by SPFI 20 Dec 2026; cropped from the page view and resized for the web by SPFI."
+  },
+  "r87-virtual-power-plants-home-batteries-israel-2026": {
+    "src": "./assets/photos/r87-virtual-power-plants-home-batteries-israel-2026.jpg",
+    "note": {
+      "en": "A Tesla Powerwall 2 home battery on display in 2018. An example of the equipment, not the September 2026 dispatch.",
+      "he": "סוללה ביתית Tesla Powerwall 2 בתצוגה ב־2018. דוגמה לציוד, לא ההפעלה מספטמבר 2026."
+    },
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TeslaPowerwall2.jpg",
+    "credit": "Raysonho @ Open Grid Scheduler / Grid Engine / Wikimedia Commons",
+    "alt": {
+      "en": "A white wall-mounted home battery with the Tesla name, on a black display panel that reads Powerwall",
+      "he": "סוללה ביתית לבנה תלויה על הקיר עם השם Tesla, על לוח תצוגה שחור שכתוב עליו Powerwall"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-20",
+    "rights": "CC0 1.0 public domain dedication on Wikimedia Commons (own work by Raysonho, 20 Aug 2018); file page checked by SPFI 20 Dec 2026; resized for the web by SPFI."
+  }
+});
+Object.assign(assignments, {
+  "tandem-solar-cells-record-to-factory-2026": "r87-tandem-solar-cells-record-to-factory-2026",
+  "new-battery-chemistries-sodium-iron-solid-state-2026": "r87-new-battery-chemistries-sodium-iron-solid-state-2026",
+  "subsea-hvdc-cables-israel-great-sea-interconnector-2026": "r87-subsea-hvdc-cables-israel-great-sea-interconnector-2026",
+  "small-modular-reactors-reality-check-israel-2026": "r87-small-modular-reactors-reality-check-israel-2026",
+  "virtual-power-plants-home-batteries-israel-2026": "r87-virtual-power-plants-home-batteries-israel-2026"
+});

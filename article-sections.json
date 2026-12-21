@@ -538,6 +538,13 @@
       "secondary"
     ]
   },
+  "new-battery-chemistries-sodium-iron-solid-state-2026": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "one-roof-many-users-wheeling": {
     "section": null,
     "scope": "international",
@@ -639,6 +646,13 @@
   "shared-roofs-beer-sheva-karmiel": {
     "section": "farmers-communities",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "small-modular-reactors-reality-check-israel-2026": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -755,11 +769,25 @@
       "secondary"
     ]
   },
+  "subsea-hvdc-cables-israel-great-sea-interconnector-2026": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "tandem-module-record": {
     "section": null,
     "scope": "international",
     "groups": [
       "trending"
+    ]
+  },
+  "tandem-solar-cells-record-to-factory-2026": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
     ]
   },
   "tatl-233-agripv-nir-yitzhak-kerem-shalom": {
@@ -791,6 +819,13 @@
     ]
   },
   "us-grid-queue-agreement-not-plant": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "virtual-power-plants-home-batteries-israel-2026": {
     "section": null,
     "scope": "international",
     "groups": [

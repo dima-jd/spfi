@@ -15281,6 +15281,639 @@
     "images": []
   },
   {
+    "id": "new-battery-chemistries-sodium-iron-solid-state-2026",
+    "topic": "storage",
+    "title": {
+      "en": "Beyond lithium: sodium, iron and solid-state batteries, and the cheap LFP they have to beat",
+      "he": "מעבר לליתיום: סוללות נתרן, ברזל ומצב מוצק, וה־LFP הזול שהן צריכות לנצח"
+    },
+    "excerpt": {
+      "en": "Sodium-ion storage systems are now in batch production, the first iron-air battery is due online in 2027, and solid-state cells are on the road in test cars. SPFI sets out where each new chemistry stands, what it costs against lithium iron phosphate, and what it could mean for Israel's plan to reach about 9 GW of storage by 2030.",
+      "he": "מערכות אגירה של נתרן־יון כבר בייצור סדרתי, סוללת הברזל־אוויר הראשונה אמורה לעלות ב־2027, ותאי מצב מוצק נוסעים ברכבי ניסוי. SPFI מפרטת איפה עומדת כל כימיה חדשה, כמה היא עולה מול ליתיום ברזל פוספט, ומה זה יכול לשנות בתוכנית של ישראל להגיע לכ־9 ג׳יגה־ואט אגירה עד 2030."
+    },
+    "body": {
+      "en": [
+        "For the first time, BloombergNEF's annual battery price survey, published on 1 December 2026, put a price on sodium-ion cells: an average of $80 per kWh in China. That is cheaper than nickel-based lithium cells, but still well above the $58 average for [[lfp|lithium iron phosphate]] cells, the chemistry that fills almost every grid battery being built today. The cheapest Chinese LFP cells sold for $38. That gap is the story of every new battery material. To matter for solar, a new chemistry does not have to beat lithium in general. It has to beat cheap LFP on cost, on safety, or on how many hours it can store.",
+        "The baseline moved this year, and not in the usual direction. BNEF's average pack price rose 5% in real terms to $117 per kWh, only the second increase since 2010; the first was in 2022. Battery racks for stationary storage rose 23% to $89 per kWh, though they remain the cheapest segment. Energy-Storage.news listed the causes as strong storage demand, higher metal prices, the end of China's export VAT rebate and a new 2% consumption tax from 1 September. Complete turnkey storage systems still fell 9%, to a global average of $109 per kWh, and about $75 in China. Demand keeps growing: BNEF counted 112 GW and 307 GWh of storage added worldwide in 2025 and forecast 158 GW and 459 GWh for 2026.",
+        "[[sodium-ion|Sodium-ion]] is the furthest along. CATL launched its Naxtra sodium cells in April 2025 at up to 175 Wh per kg, close to LFP, and showed them in a production passenger car with Changan in February 2026. On 10 December CnEVPost reported that CATL had begun batch production of sodium-ion storage systems, with cells rated for 15,000 cycles, about 20 years at one cycle a day. The first delivery went to a 100 MW, 400 MWh project in Renqiu that mixes LFP and sodium-ion. CATL had already signed a three-year, 60 GWh supply deal with the integrator HyperStrong in April. HiNa Battery signed a 10 GWh, five-year deal with Korea's Volta in September. In the United States, Peak Energy is piloting a 3.1 MWh system at an RWE lab in Wisconsin.",
+        "Sodium's case is that its raw material is abundant and spread around the world, and that its cells handle cold and deep discharge well. The case against is price. \"Current lithium price levels are not yet high enough for sodium‑ion batteries to undercut LFP costs in most applications,\" the International Energy Agency wrote in February 2026. It added that sodium-ion was below 1% of lithium-ion output in 2025, that China holds more than 95% of announced 2030 capacity, and that \"scaling up this technology outside China remains challenging.\" Wood Mackenzie modelled in November 2026 an upfront cost of $229 per kWh for sodium-ion storage against $200 for LFP, with a 21% lower lifetime cost for sodium because it needs fewer top-ups of capacity. Its analyst Priya Shrivastava said that for projects being deployed today LFP \"remains the bankable choice for 2 to 4 hour duration assets,\" and that \"the 2030-2035 window is where the economics decisively shift.\" The American start-up Natron Energy, which had planned a $1.4 billion, 28 GWh plant in North Carolina, shut down in September 2025 after failing to raise money.",
+        "[[iron-air|Iron-air]] batteries aim at a different job: storing power for days rather than hours. Form Energy's cells rust iron to discharge and reverse the rust to charge, with a stated target cost of $20 per kWh and about 100 hours of storage. Form's own 2024 planning analysis assumed a round-trip efficiency of 40% to 45%, about half that of a lithium battery. MIT Technology Review reported in October 2026 that its first commercial system, 150 MWh for Great River Energy in Minnesota, is set to come online in 2027; an earlier report had expected 2026. Form raised $750 million in August and reports a backlog of about 80 GWh, including a 30 GWh battery for a Google data centre in Minnesota, against a factory that makes about 2 GWh a year. MIT Technology Review also noted the open question for multi-day storage: such batteries often sit idle, so their value depends on rare long lulls in wind and sun.",
+        "Flow batteries are already built at scale in China, but they are expensive. A 200 MW, 1,000 MWh vanadium flow battery at Jimusar in Xinjiang, built by Rongke Power beside 1 GW of solar, was reported connected in January 2026. It cost CNY 3.8 billion, about $520 per kWh, roughly five times a Chinese lithium-ion turnkey system. Zinc batteries are shipping in smaller numbers: Eos Energy reported third-quarter 2026 revenue of $82.7 million and a 3.2 GWh order backlog, but still sold at a gross margin of minus 53%.",
+        "[[solid-state|Solid-state]] batteries are an electric-car story, not a grid one. QuantumScape opened its Eagle Line pilot in February 2026. Factorial's 375 Wh per kg cells are being road-tested in a Stellantis car. Samsung SDI plans mass production in the second half of 2027, and Toyota aims for its first car in 2027 or 2028. CATL's chairman, Robin Zeng, placed solid-state at \"level 4\" of nine on his company's maturity scale in June. None of these companies targets grid storage. Lithium-sulfur is earlier still: Lyten completed its purchase of Northvolt's Swedish plants, with 16 GWh of capacity, in February 2026, but its near-term output there is conventional cells for storage.",
+        "Israel's storage build will be lithium for now. The Energy Ministry's draft storage policy from November 2026, which SPFI covered on 20 December, counts about 600 MW of lithium-ion batteries next to solar fields today and a projection of about 9,250 MW and 40,200 MWh by 2030. The 1,500 MW high-voltage tender awarded in February 2025 asked for four hours at full power. The draft policy names fire-safety rules among the costs that hold storage back. SPFI's reading is that a new chemistry will matter here if it eases one of three constraints: the fire rules, land per MWh, or the need for longer than four hours once solar covers more of the day.",
+        "Israeli companies sit at the edges of this race. StoreDot, which developed fast-charging cells, saw an $800 million SPAC merger collapse in February 2026 after a funding round failed, Calcalist reported; its chief executive said it hoped to raise capital and avoid liquidation. Phinergy, which makes aluminium-air backup generators, which are not rechargeable storage, plans its first 500 kW unit in the second quarter of 2027 and has a non-binding letter of intent with a US cloud provider. At Bar-Ilan University, Malachi Noked's and Doron Aurbach's groups published work in 2026 on zinc-bromine cells that keep bromine in place for a longer life.",
+        "What SPFI will watch: the price of sodium-ion storage systems once CATL publishes it; whether Form Energy's Minnesota battery runs in 2027 and at what cost; how Israel's final storage policy treats fire safety and longer durations; and whether any Israeli tender or bilateral deal names a chemistry other than LFP."
+      ],
+      "he": [
+        "לראשונה, סקר מחירי הסוללות השנתי של BloombergNEF, שפורסם ב־1 בדצמבר 2026, נקב במחיר לתאי נתרן־יון: ממוצע של 80 דולר לקוט״ש בסין. זה זול יותר מתאי ליתיום על בסיס ניקל, אבל עדיין גבוה בהרבה מהממוצע של 58 דולר לתאי [[lfp|ליתיום ברזל פוספט]], הכימיה שממלאת כמעט כל סוללת רשת שנבנית היום. תאי ה־LFP הזולים ביותר בסין נמכרו ב־38 דולר. הפער הזה הוא הסיפור של כל חומר סוללה חדש. כדי להשפיע על הסולארי, כימיה חדשה לא צריכה לנצח את הליתיום באופן כללי. היא צריכה לנצח את ה־LFP הזול במחיר, בבטיחות או במספר השעות שהיא יכולה לאגור.",
+        "נקודת הייחוס זזה השנה, ולא בכיוון הרגיל. מחיר המארז הממוצע של BNEF עלה ב־5% במונחים ריאליים ל־117 דולר לקוט״ש, רק העלייה השנייה מאז 2010; הראשונה הייתה ב־2022. מתלי סוללות לאגירה נייחת התייקרו ב־23% ל־89 דולר לקוט״ש, אף שהם נשארו הפלח הזול ביותר. Energy-Storage.news מנה כסיבות ביקוש חזק לאגירה, מחירי מתכות גבוהים יותר, ביטול החזר המע״מ הסיני ביצוא ומס צריכה חדש של 2% מ־1 בספטמבר. מערכות אגירה שלמות עדיין הוזלו ב־9%, לממוצע עולמי של 109 דולר לקוט״ש, וכ־75 דולר בסין. הביקוש ממשיך לגדול: BNEF ספרה 112 ג׳יגה־ואט ו־307 ג׳יגה־ואט־שעה של אגירה שנוספו בעולם ב־2025, וחזתה 158 ג׳יגה־ואט ו־459 ג׳יגה־ואט־שעה ל־2026.",
+        "[[sodium-ion|נתרן־יון]] היא הכימיה המתקדמת ביותר. CATL השיקה את תאי הנתרן Naxtra שלה באפריל 2025 בצפיפות של עד 175 ואט־שעה לק״ג, קרוב ל־LFP, והציגה אותם ברכב נוסעים סדרתי עם Changan בפברואר 2026. ב־10 בדצמבר דיווח CnEVPost ש־CATL החלה בייצור סדרתי של מערכות אגירה מנתרן־יון, עם תאים המדורגים ל־15,000 מחזורים, כ־20 שנה במחזור אחד ביום. האספקה הראשונה הלכה לפרויקט של 100 מגה־ואט ו־400 מגה־ואט־שעה ברנצ׳יו שמשלב LFP ונתרן־יון. כבר באפריל חתמה CATL על עסקת אספקה לשלוש שנים בהיקף 60 ג׳יגה־ואט־שעה עם האינטגרטורית HyperStrong. HiNa Battery חתמה בספטמבר על עסקה של 10 ג׳יגה־ואט־שעה לחמש שנים עם Volta הקוריאנית. בארה״ב מפעילה Peak Energy פיילוט של מערכת בהיקף 3.1 מגה־ואט־שעה במעבדה של RWE בוויסקונסין.",
+        "הטיעון בעד נתרן הוא שחומר הגלם שלו זמין ומפוזר בכל העולם, ושהתאים שלו מתמודדים היטב עם קור ועם פריקה עמוקה. הטיעון נגד הוא המחיר. ״רמות מחירי הליתיום הנוכחיות עדיין לא גבוהות מספיק כדי שסוללות נתרן־יון יהיו זולות מ־LFP ברוב השימושים,״ כתבה הסוכנות הבינלאומית לאנרגיה בפברואר 2026. היא הוסיפה שנתרן־יון היה פחות מ־1% מתפוקת הליתיום־יון ב־2025, שסין מחזיקה ביותר מ־95% מהכושר המוכרז ל־2030, ושהרחבת הטכנולוגיה מחוץ לסין ״נותרת מאתגרת.״ Wood Mackenzie העריכה בנובמבר 2026 עלות ראשונית של 229 דולר לקוט״ש לאגירה מנתרן־יון לעומת 200 דולר ל־LFP, עם עלות כוללת לאורך חיים נמוכה ב־21% לנתרן משום שהוא צריך פחות השלמות קיבולת. האנליסטית שלה, פרייה שריבסטבה, אמרה שבפרויקטים שנבנים היום LFP ״נשאר הבחירה הבנקאית לנכסים של 2 עד 4 שעות,״ וש״חלון 2030–2035 הוא המקום שבו הכלכלה משתנה באופן מכריע.״ חברת הסטארט־אפ האמריקאית Natron Energy, שתכננה מפעל של 1.4 מיליארד דולר ו־28 ג׳יגה־ואט־שעה בצפון קרוליינה, נסגרה בספטמבר 2025 אחרי שלא הצליחה לגייס כסף.",
+        "סוללות [[iron-air|ברזל־אוויר]] מכוונות לתפקיד אחר: אגירת חשמל לימים ולא לשעות. התאים של Form Energy מחלידים ברזל בזמן הפריקה ומחזירים את החלודה בזמן הטעינה, עם יעד עלות מוצהר של 20 דולר לקוט״ש וכ־100 שעות אגירה. ניתוח התכנון של Form עצמה מ־2024 הניח נצילות הלוך־חזור של 40% עד 45%, כמחצית מזו של סוללת ליתיום. MIT Technology Review דיווח באוקטובר 2026 שהמערכת המסחרית הראשונה שלה, 150 מגה־ואט־שעה עבור Great River Energy במינסוטה, אמורה לעלות ב־2027; דיווח מוקדם יותר צפה את 2026. ‏Form גייסה 750 מיליון דולר באוגוסט ומדווחת על צבר הזמנות של כ־80 ג׳יגה־ואט־שעה, כולל סוללה של 30 ג׳יגה־ואט־שעה למרכז נתונים של Google במינסוטה, מול מפעל שמייצר כ־2 ג׳יגה־ואט־שעה בשנה. MIT Technology Review ציין גם את השאלה הפתוחה של אגירה רב־יומית: סוללות כאלה עומדות הרבה פעמים בלי שימוש, ולכן ערכן תלוי בתקופות נדירות וארוכות בלי רוח ושמש.",
+        "סוללות זרימה כבר נבנות בהיקף גדול בסין, אבל הן יקרות. סוללת זרימה מוונדיום בהיקף 200 מגה־ואט ו־1,000 מגה־ואט־שעה בג׳ימוסאר שבשינג׳יאנג, שבנתה Rongke Power לצד 1 ג׳יגה־ואט סולארי, דווחה כמחוברת בינואר 2026. היא עלתה 3.8 מיליארד יואן, כ־520 דולר לקוט״ש, בערך פי חמישה ממערכת ליתיום־יון סינית שלמה. סוללות אבץ נמכרות בכמויות קטנות יותר: Eos Energy דיווחה על הכנסות של 82.7 מיליון דולר ברבעון השלישי של 2026 ועל צבר הזמנות של 3.2 ג׳יגה־ואט־שעה, אבל עדיין מכרה ברווח גולמי שלילי של 53%.",
+        "סוללות [[solid-state|מצב מוצק]] הן סיפור של רכב חשמלי, לא של רשת. QuantumScape פתחה את קו הפיילוט Eagle Line בפברואר 2026. התאים של Factorial, בצפיפות 375 ואט־שעה לק״ג, נבחנים בכביש ברכב של Stellantis. Samsung SDI מתכננת ייצור המוני במחצית השנייה של 2027, ו־Toyota מכוונת לרכב הראשון שלה ב־2027 או 2028. יו״ר CATL, רובין זנג, מיקם ביוני את המצב המוצק ב״רמה 4״ מתוך תשע בסולם הבשלות של החברה. אף אחת מהחברות האלה לא מכוונת לאגירת רשת. ליתיום־גופרית מוקדמת עוד יותר: Lyten השלימה בפברואר 2026 את רכישת המפעלים של Northvolt בשוודיה, עם כושר של 16 ג׳יגה־ואט־שעה, אבל התפוקה הקרובה שלה שם היא תאים רגילים לאגירה.",
+        "האגירה בישראל תהיה בינתיים מליתיום. טיוטת מדיניות האגירה של משרד האנרגיה מנובמבר 2026, ש־SPFI סיקרה ב־20 בדצמבר, סופרת כ־600 מגה־ואט של סוללות ליתיום־יון לצד שדות סולאריים היום, ותחזית של כ־9,250 מגה־ואט ו־40,200 מגה־ואט־שעה עד 2030. מכרז המתח העליון של 1,500 מגה־ואט שהוכרע בפברואר 2025 דרש ארבע שעות בהספק מלא. טיוטת המדיניות מונה את כללי בטיחות האש בין העלויות שמעכבות אגירה. הקריאה של SPFI היא שכימיה חדשה תשנה כאן משהו אם היא תקל על אחת משלוש מגבלות: כללי האש, הקרקע לכל מגה־ואט־שעה, או הצורך ביותר מארבע שעות כשהסולארי יכסה חלק גדול יותר מהיום.",
+        "חברות ישראליות נמצאות בשולי המרוץ הזה. StoreDot, שפיתחה תאי טעינה מהירה, ראתה את מיזוג ה־SPAC שלה בשווי 800 מיליון דולר קורס בפברואר 2026 אחרי שסבב גיוס נכשל, כך דיווח כלכליסט; המנכ״ל שלה אמר שהוא מקווה לגייס הון ולהימנע מפירוק. Phinergy, שמייצרת גנרטורי גיבוי של אלומיניום־אוויר, שאינם אגירה נטענת, מתכננת את היחידה הראשונה שלה בהספק 500 קילו־ואט ברבעון השני של 2027, ויש לה מכתב כוונות לא מחייב עם ספקית ענן אמריקאית. באוניברסיטת בר־אילן פרסמו הקבוצות של מלאכי נוקד ודורון אורבך ב־2026 עבודה על תאי אבץ־ברום ששומרים את הברום במקומו לאורך חיים ארוך יותר.",
+        "מה SPFI תעקוב אחריו: המחיר של מערכות אגירה מנתרן־יון כש־CATL תפרסם אותו; האם הסוללה של Form Energy במינסוטה תפעל ב־2027 ובאיזו עלות; איך מדיניות האגירה הסופית של ישראל תתייחס לבטיחות אש ולמשכי אגירה ארוכים יותר; והאם מכרז או עסקה דו־צדדית בישראל ינקבו בכימיה אחרת מ־LFP."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+        "name": "BloombergNEF: battery pack prices rise 5% to $117 per kWh (1 Dec 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
+        "name": "Energy-Storage.news: battery pack prices rise for only the second time on record (2 Dec 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/li-ion-battery-pack-prices-fell-8-since-last-year-despite-metals-prices-rising-bloombergnef-says/",
+        "name": "Energy-Storage.news: Li-ion pack prices fell 8% in 2025, BloombergNEF (10 Dec 2025)"
+      },
+      {
+        "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+        "name": "Energy-Storage.news: global storage system costs, BNEF survey (10 Dec 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/bloombergnef-forecasts-158gw-of-global-energy-storage-deployments-in-2026/",
+        "name": "Energy-Storage.news: BloombergNEF forecasts 158 GW of storage deployments in 2026 (8 May 2026)"
+      },
+      {
+        "url": "https://cnevpost.com/2026/02/05/catl-sodium-batteries-begin-deployment-in-production-passenger-vehicles/",
+        "name": "CnEVPost: CATL sodium batteries in production passenger vehicles (5 Feb 2026)"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-ion-energy-storage-systems/",
+        "name": "CnEVPost: CATL begins batch production of sodium-ion energy storage systems (10 Dec 2026)"
+      },
+      {
+        "url": "https://www.ess-news.com/2026/09/08/hina-battery-scales-korean-sodium-ion-partnership-from-15-mwh-to-10-gwh/",
+        "name": "ESS News: HiNa Battery scales Korean sodium-ion partnership to 10 GWh (8 Sep 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/us-sodium-ion-startup-peak-energy-piloting-3-1mwh-system-at-rwe-wisconsin-lab",
+        "name": "Energy-Storage.news: Peak Energy pilots 3.1 MWh sodium-ion system at RWE lab (16 Mar 2026)"
+      },
+      {
+        "url": "https://www.woodmac.com/press-releases/sodium-ion-batteries-establish-a-foothold-as-a-lithium-alternative/",
+        "name": "Wood Mackenzie: sodium-ion batteries establish a foothold as a lithium alternative (5 Nov 2026)"
+      },
+      {
+        "url": "https://formenergy.com/wp-content/uploads/2024/06/Form-Energy-Navigating-the-Pacific-Northwest-Energy-Challenges-06.26.2024-1.pdf#page=31",
+        "name": "Form Energy: Pacific Northwest planning analysis, round-trip efficiency assumptions, p. 31 (26 Jun 2024)"
+      },
+      {
+        "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827",
+        "name": "Eos Energy: third quarter 2026 results release (5 Nov 2026)"
+      },
+      {
+        "url": "https://www.iea.org/commentaries/sodium-ion-battery-momentum-grows-but-challenges-remain",
+        "name": "IEA commentary: sodium-ion battery momentum grows, but challenges remain (17 Feb 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/the-bar-is-going-up-and-up-sodium-ion-firm-natron-energys-closure-highlights-alternative-chemistry-challenges/",
+        "name": "Energy-Storage.news: Natron Energy closure highlights alternative chemistry challenges (11 Sep 2025)"
+      },
+      {
+        "url": "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/",
+        "name": "MIT Technology Review: climate tech companies to watch, Form Energy (6 Oct 2026)"
+      },
+      {
+        "url": "https://techcrunch.com/2026/08/12/form-energy-raises-750m-to-build-more-100-hour-batteries-for-the-grid",
+        "name": "TechCrunch: Form Energy raises $750M (12 Aug 2026)"
+      },
+      {
+        "url": "https://www.ess-news.com/2026/01/07/china-connects-worlds-largest-vanadium-flow-battery-project/",
+        "name": "ESS News: China connects world's largest vanadium flow battery project (7 Jan 2026)"
+      },
+      {
+        "url": "https://finviz.com/news/416632/eos-energy-enterprises-reports-third-quarter-2026-revenue-of-827-million-up-171-year-over-year-with-gross-margin-improving-58-percentage-points",
+        "name": "Eos Energy: third quarter 2026 results (5 Nov 2026)"
+      },
+      {
+        "url": "https://electrek.co/2026/02/05/quantumscape-inaugurates-eagle-line-pilot-solid-state-battery-production/",
+        "name": "Electrek: QuantumScape inaugurates Eagle Line pilot production (5 Feb 2026)"
+      },
+      {
+        "url": "https://electrek.co/2026/06/11/solid-state-batteries-now-powering-evs-in-real-world/",
+        "name": "Electrek: solid-state batteries now powering EVs in real-world tests (11 Jun 2026)"
+      },
+      {
+        "url": "https://battery-news.de/en/2026/08/03/samsung-sdi-plans-mass-production-of-solid-state-batteries-starting-in-2027/",
+        "name": "Battery-News: Samsung SDI plans solid-state mass production from 2027 (3 Aug 2026)"
+      },
+      {
+        "url": "https://www.techspot.com/news/109825-toyota-targets-2027-launch-first-ev-all-solid.html",
+        "name": "TechSpot: Toyota targets 2027 for first all-solid-state EV (11 Oct 2025)"
+      },
+      {
+        "url": "https://cnevpost.com/2026/06/24/catl-chairman-long-road-solid-state-battery-mass-production/",
+        "name": "CnEVPost: CATL chairman on the long road to solid-state mass production (24 Jun 2026)"
+      },
+      {
+        "url": "https://lyten.com/2026/02/26/lyten-completes-acquisition-of-northvolt-sweden/",
+        "name": "Lyten: completes acquisition of Northvolt Sweden (26 Feb 2026)"
+      },
+      {
+        "url": "https://www.calcalistech.com/ctechnews/article/eq035onah",
+        "name": "CTech (Calcalist): StoreDot SPAC deal collapses (19 Feb 2026)"
+      },
+      {
+        "url": "https://www.alcircle.com/news/israels-phinergy-pushes-aluminum-air-tech-to-replace-diesel-generators-for-uss-ai-data-center-boom-122163",
+        "name": "Alcircle: Phinergy aluminium-air generators for data centres (30 Nov 2026)"
+      },
+      {
+        "url": "https://nano.biu.ac.il/node/9250",
+        "name": "Bar-Ilan University Institute of Nanotechnology: zinc-bromine battery research, Noked and Aurbach (2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-storage-policy-tama1-amendment/",
+        "name": "SPFI: Israel's batteries, from about 1 GW today to a planned 9 GW by 2030 (20 Dec 2026)"
+      },
+      {
+        "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+        "name": "Enerdata: Israel awards 1.5 GW of energy storage across 11 projects (24 Feb 2025)"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "lfp",
+        "term": {
+          "en": "LFP (lithium iron phosphate)",
+          "he": "LFP (ליתיום ברזל פוספט)"
+        },
+        "definition": {
+          "en": "a lithium-ion chemistry without nickel or cobalt. It stores less energy per kilogram than car batteries with nickel, but is cheaper, longer-lived and less prone to fire, so it dominates grid storage.",
+          "he": "כימיה של ליתיום־יון בלי ניקל וקובלט. היא אוגרת פחות אנרגיה לק״ג מסוללות רכב עם ניקל, אבל זולה יותר, מחזיקה יותר זמן ופחות נוטה לשריפה, ולכן היא שולטת באגירת הרשת."
+        }
+      },
+      {
+        "id": "sodium-ion",
+        "term": {
+          "en": "Sodium-ion battery",
+          "he": "סוללת נתרן־יון"
+        },
+        "definition": {
+          "en": "a battery that moves sodium ions, from common salt-type materials, instead of lithium ions. It needs no lithium, nickel or cobalt.",
+          "he": "סוללה שמעבירה יוני נתרן, מחומרים נפוצים כמו מלח, במקום יוני ליתיום. היא לא צריכה ליתיום, ניקל או קובלט."
+        }
+      },
+      {
+        "id": "iron-air",
+        "term": {
+          "en": "Iron-air battery",
+          "he": "סוללת ברזל־אוויר"
+        },
+        "definition": {
+          "en": "a battery that discharges by letting iron rust with oxygen from the air and charges by turning the rust back into iron. It is heavy and slow but very cheap per kWh.",
+          "he": "סוללה שנפרקת כשברזל מחליד עם חמצן מהאוויר ונטענת כשהחלודה חוזרת להיות ברזל. היא כבדה ואיטית אבל זולה מאוד לכל קוט״ש."
+        }
+      },
+      {
+        "id": "solid-state",
+        "term": {
+          "en": "Solid-state battery",
+          "he": "סוללת מצב מוצק"
+        },
+        "definition": {
+          "en": "a lithium battery with a solid electrolyte instead of a liquid one, aimed at more energy per kilogram and lower fire risk in cars.",
+          "he": "סוללת ליתיום עם אלקטרוליט מוצק במקום נוזלי, שמכוונת ליותר אנרגיה לק״ג ולסיכון שריפה נמוך יותר ברכב."
+        }
+      }
+    ],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "dots",
+        "title": {
+          "en": "Battery packs got dearer in 2026 for only the second time",
+          "he": "מארזי הסוללות התייקרו ב־2026 רק בפעם השנייה"
+        },
+        "subtitle": {
+          "en": "BloombergNEF average lithium-ion pack price, US$ per kWh, real terms of each survey",
+          "he": "מחיר מארז ליתיום־יון ממוצע של BloombergNEF, דולר לקוט״ש, במונחים ריאליים של כל סקר"
+        },
+        "xmin": 2022.6,
+        "xmax": 2027.4,
+        "ticks": [
+          {
+            "x": 2023,
+            "label": "2023"
+          },
+          {
+            "x": 2024,
+            "label": "2024"
+          },
+          {
+            "x": 2025,
+            "label": "2025"
+          },
+          {
+            "x": 2026,
+            "label": "2026"
+          },
+          {
+            "x": 2027,
+            "label": "2027"
+          }
+        ],
+        "panels": [
+          {
+            "min": 60,
+            "max": 150,
+            "height": 240,
+            "series": [
+              {
+                "tone": "accent",
+                "line": true,
+                "points": [
+                  {
+                    "x": 2023,
+                    "v": 139,
+                    "display": {
+                      "en": "$139",
+                      "he": "139$"
+                    }
+                  },
+                  {
+                    "x": 2024,
+                    "v": 115,
+                    "display": {
+                      "en": "$115",
+                      "he": "115$"
+                    }
+                  },
+                  {
+                    "x": 2025,
+                    "v": 108,
+                    "display": {
+                      "en": "$108",
+                      "he": "108$"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2026,
+                    "v": 117,
+                    "display": {
+                      "en": "$117",
+                      "he": "117$"
+                    },
+                    "label": "end",
+                    "strong": true
+                  }
+                ]
+              },
+              {
+                "tone": "second",
+                "hollow": true,
+                "points": [
+                  {
+                    "x": 2027,
+                    "v": 112,
+                    "display": {
+                      "en": "≈$112 forecast",
+                      "he": "כ־112$ תחזית"
+                    },
+                    "label": "below"
+                  }
+                ]
+              },
+              {
+                "tone": "warm",
+                "points": [
+                  {
+                    "x": 2025,
+                    "v": 70,
+                    "display": {
+                      "en": "$70",
+                      "he": "70$"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2026,
+                    "v": 89,
+                    "display": {
+                      "en": "$89 storage racks",
+                      "he": "89$ מתלי אגירה"
+                    },
+                    "label": "end"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "tone": "accent",
+            "label": {
+              "en": "All packs, average",
+              "he": "כל המארזים, ממוצע"
+            }
+          },
+          {
+            "tone": "warm",
+            "label": {
+              "en": "Stationary storage",
+              "he": "אגירה נייחת"
+            }
+          },
+          {
+            "tone": "second",
+            "hollow": true,
+            "label": {
+              "en": "Forecast, not a price",
+              "he": "תחזית, לא מחיר"
+            }
+          }
+        ],
+        "note": {
+          "en": "Each survey restates prices in its own year’s dollars, so points from different surveys are close but not identical in base.",
+          "he": "כל סקר מציג מחירים בדולרים של שנתו, ולכן נקודות מסקרים שונים קרובות אבל לא זהות בבסיס."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "BloombergNEF, 1 Dec 2026",
+              "he": "BloombergNEF, ‏1 בדצמבר 2026"
+            },
+            "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+          },
+          {
+            "label": {
+              "en": "Energy-Storage.news, 2 Dec 2026",
+              "he": "Energy-Storage.news, ‏2 בדצמבר 2026"
+            },
+            "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
+          },
+          {
+            "label": {
+              "en": "Energy-Storage.news, 10 Dec 2025",
+              "he": "Energy-Storage.news, ‏10 בדצמבר 2025"
+            },
+            "url": "https://www.energy-storage.news/li-ion-battery-pack-prices-fell-8-since-last-year-despite-metals-prices-rising-bloombergnef-says/"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "kind": "bars",
+        "title": {
+          "en": "Sodium-ion cells still cost more than LFP",
+          "he": "תאי נתרן־יון עדיין יקרים מ־LFP"
+        },
+        "subtitle": {
+          "en": "Cell prices in BloombergNEF’s 2026 survey, US$ per kWh",
+          "he": "מחירי תאים בסקר BloombergNEF ל־2026, דולר לקוט״ש"
+        },
+        "max": 100,
+        "groups": [
+          {
+            "bars": [
+              {
+                "name": {
+                  "en": "Cheapest Chinese LFP",
+                  "he": "LFP הסיני הזול ביותר"
+                },
+                "detail": {
+                  "en": "lowest price recorded",
+                  "he": "המחיר הנמוך ביותר שנרשם"
+                },
+                "value": 38,
+                "display": {
+                  "en": "$38",
+                  "he": "38$"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "LFP, average",
+                  "he": "LFP, ממוצע"
+                },
+                "detail": {
+                  "en": "the grid-storage workhorse",
+                  "he": "סוס העבודה של אגירת הרשת"
+                },
+                "value": 58,
+                "display": {
+                  "en": "$58",
+                  "he": "58$"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "Sodium-ion, China",
+                  "he": "נתרן־יון, סין"
+                },
+                "detail": {
+                  "en": "first year in the survey",
+                  "he": "השנה הראשונה בסקר"
+                },
+                "value": 80,
+                "display": {
+                  "en": "$80",
+                  "he": "80$"
+                },
+                "tone": "accent"
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Cell prices only. Wood Mackenzie models storage systems at $229 per kWh for sodium-ion and $200 for LFP upfront, with sodium cheaper over 20 years.",
+          "he": "מחירי תאים בלבד. Wood Mackenzie מעריכה מערכות אגירה ב־229 דולר לקוט״ש לנתרן־יון וב־200 דולר ל־LFP בהשקעה הראשונית, כשהנתרן זול יותר לאורך 20 שנה."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "BloombergNEF, 1 Dec 2026",
+              "he": "BloombergNEF, ‏1 בדצמבר 2026"
+            },
+            "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+          },
+          {
+            "label": {
+              "en": "Energy-Storage.news, 2 Dec 2026",
+              "he": "Energy-Storage.news, ‏2 בדצמבר 2026"
+            },
+            "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
+          },
+          {
+            "label": {
+              "en": "Wood Mackenzie, 5 Nov 2026",
+              "he": "Wood Mackenzie, ‏5 בנובמבר 2026"
+            },
+            "url": "https://www.woodmac.com/press-releases/sodium-ion-batteries-establish-a-foothold-as-a-lithium-alternative/"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "kind": "groups",
+        "title": {
+          "en": "Where each new chemistry stands, December 2026",
+          "he": "איפה עומדת כל כימיה חדשה, דצמבר 2026"
+        },
+        "subtitle": {
+          "en": "By the furthest step SPFI could confirm at a dated source",
+          "he": "לפי הצעד המתקדם ביותר ש־SPFI אישרה במקור מתוארך"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Built at grid scale",
+              "he": "נבנה בקנה מידה של רשת"
+            },
+            "tone": "accent",
+            "items": [
+              {
+                "name": {
+                  "en": "LFP lithium-ion",
+                  "he": "ליתיום־יון LFP"
+                },
+                "detail": {
+                  "en": "the default; 307 GWh of storage added worldwide in 2025",
+                  "he": "ברירת המחדל; 307 ג׳יגה־ואט־שעה אגירה נוספו בעולם ב־2025"
+                }
+              },
+              {
+                "name": {
+                  "en": "Vanadium flow",
+                  "he": "זרימה מוונדיום"
+                },
+                "detail": {
+                  "en": "1,000 MWh at Jimusar, China, Jan 2026; about five times LFP’s cost",
+                  "he": "1,000 מגה־ואט־שעה בג׳ימוסאר, סין, ינואר 2026; בערך פי חמישה מעלות LFP"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "First commercial deliveries",
+              "he": "אספקות מסחריות ראשונות"
+            },
+            "tone": "second",
+            "items": [
+              {
+                "name": {
+                  "en": "Sodium-ion",
+                  "he": "נתרן־יון"
+                },
+                "detail": {
+                  "en": "CATL storage systems in batch production, Dec 2026; HiNa 100 MWh online since 2024",
+                  "he": "מערכות אגירה של CATL בייצור סדרתי, דצמבר 2026; ‏HiNa ‏100 מגה־ואט־שעה פועלים מאז 2024"
+                }
+              },
+              {
+                "name": {
+                  "en": "Zinc",
+                  "he": "אבץ"
+                },
+                "detail": {
+                  "en": "Eos shipping; 3.2 GWh backlog, still loss-making",
+                  "he": "Eos מספקת; צבר של 3.2 ג׳יגה־ואט־שעה, עדיין בהפסד"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "First project under construction",
+              "he": "פרויקט ראשון בהקמה"
+            },
+            "tone": "warm",
+            "items": [
+              {
+                "name": {
+                  "en": "Iron-air",
+                  "he": "ברזל־אוויר"
+                },
+                "detail": {
+                  "en": "Form Energy, 150 MWh in Minnesota, due 2027",
+                  "he": "Form Energy, ‏150 מגה־ואט־שעה במינסוטה, צפוי ב־2027"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Pilot lines and test cars",
+              "he": "קווי פיילוט ורכבי ניסוי"
+            },
+            "tone": "context",
+            "items": [
+              {
+                "name": {
+                  "en": "Solid-state",
+                  "he": "מצב מוצק"
+                },
+                "detail": {
+                  "en": "mass production targeted 2027 to 2028; electric cars, not grids",
+                  "he": "ייצור המוני מתוכנן ל־2027 עד 2028; רכב חשמלי, לא רשת"
+                }
+              },
+              {
+                "name": {
+                  "en": "Lithium-sulfur",
+                  "he": "ליתיום־גופרית"
+                },
+                "detail": {
+                  "en": "Lyten bought Northvolt’s Swedish plants, Feb 2026",
+                  "he": "Lyten רכשה את מפעלי Northvolt בשוודיה, פברואר 2026"
+                }
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Checked 20 Dec 2026. A factory’s nameplate or an order book is not storage on the grid.",
+          "he": "נבדק ב־20 בדצמבר 2026. כושר מפעל או צבר הזמנות אינם אגירה ברשת."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "CnEVPost, 10 Dec 2026",
+              "he": "CnEVPost, ‏10 בדצמבר 2026"
+            },
+            "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-ion-energy-storage-systems/"
+          },
+          {
+            "label": {
+              "en": "ESS News, 7 Jan 2026",
+              "he": "ESS News, ‏7 בינואר 2026"
+            },
+            "url": "https://www.ess-news.com/2026/01/07/china-connects-worlds-largest-vanadium-flow-battery-project/"
+          },
+          {
+            "label": {
+              "en": "MIT Technology Review, 6 Oct 2026",
+              "he": "MIT Technology Review, ‏6 באוקטובר 2026"
+            },
+            "url": "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/"
+          },
+          {
+            "label": {
+              "en": "Eos Energy, 5 Nov 2026",
+              "he": "Eos Energy, ‏5 בנובמבר 2026"
+            },
+            "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "one-roof-many-users-wheeling",
     "topic": "industry",
     "title": {
@@ -17303,6 +17936,555 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": "small-modular-reactors-reality-check-israel-2026",
+    "topic": "industry",
+    "title": {
+      "en": "Small modular reactors in 2026: two running, a wave of permits, and the first budget reset",
+      "he": "כורים מודולריים קטנים ב־2026: שניים פועלים, גל של היתרים, והחריגה התקציבית הראשונה"
+    },
+    "excerpt": {
+      "en": "The West's first small modular reactor under construction will miss its 2030 date and its budget, its owner said in November. In the same year US regulators issued three construction permits and Britain signed its first contract. SPFI sets out what is running, what is being built, what the costs look like, and how far Israel's nuclear talk has gone.",
+      "he": "הכור המודולרי הקטן הראשון שנבנה במערב יחמיץ את יעד 2030 ואת התקציב שלו, כך אמרה הבעלים שלו בנובמבר. באותה שנה הוציא הרגולטור האמריקאי שלושה היתרי בנייה ובריטניה חתמה על החוזה הראשון שלה. SPFI מפרטת מה פועל, מה נבנה, איך נראות העלויות, ועד כמה התקדם הדיבור על גרעין בישראל."
+    },
+    "body": {
+      "en": [
+        "On 10 November 2026 Ontario Power Generation said that the first [[smr|small modular reactor]] at its Darlington site, the first one under construction in a G7 country, \"is no longer expected to achieve the previously disclosed commercial operation date target of October 2030\" and will not be finished within its estimated cost of C$7.7 billion. Chief executive Nicolle Butcher said: \"we have identified risks that will impact Unit 1's schedule and budget.\" OPG blamed ongoing engineering on GE Vernova Hitachi's first-of-a-kind BWRX-300 design and expects to finish a new cost and schedule assessment by mid-2027. Construction continues: the reactor's foundation basemat, the first nuclear foundation laid in Canada in more than 30 years, is in place.",
+        "SMRs are fission reactors of up to about 300 megawatts of electricity, according to the International Atomic Energy Agency, designed so that much of each unit can be made in a factory and repeated. The promise is that repetition brings down cost and build time. The risk is the one Darlington just showed: the first unit of any design carries all the engineering that later units will not need. OPG's original budget split the C$7.7 billion into C$6.1 billion for the unit and C$1.6 billion for shared site works; the province approved C$20.9 billion for four units in May 2025.",
+        "Only two SMR plants produce power for a grid today, both outside the West. Russia's floating Akademik Lomonosov, 70 [[mwe|MWe]] from two reactors, has supplied Pevek in Chukotka since 2020. China's HTR-PM at Shidaowan, a gas-cooled demonstration of about 200 MWe, entered commercial operation in December 2023. China's Linglong One, a 125 MWe pressurised water reactor in Hainan, began hot functional testing in 2026; CNNC had targeted commercial operation in the first half of 2026, and SPFI found no confirmation by 20 December that the reactor had been loaded with fuel.",
+        "The United States issued three construction permits in 2026. On 4 March the Nuclear Regulatory Commission authorised TerraPower's Natrium plant at Kemmerer, Wyoming: a sodium-cooled reactor rated at 345 MWe, with molten-salt storage that can raise output to 500 MWe for a time. On 29 September it approved TVA's BWRX-300 at Clinch River, Tennessee, after a 14-month review; NRC chair Ho Nieh said, \"Four months ahead of schedule is what the new NRC looks like.\" On 10 November it permitted Dow and X-energy's four 80 MWe gas-cooled reactors at Seadrift, Texas, though Dow has not taken a final investment decision. Each plant still needs an operating licence. A May 2025 executive order set 18-month deadlines for licensing decisions and a goal of 400 GW of US nuclear by 2050.",
+        "Europe is a step behind. In Britain, Great British Energy – Nuclear signed a contract with Rolls-Royce SMR on 13 April 2026 for the first units at Wylfa in Anglesey, chosen in November 2025, with each unit rated at 470 MWe. The regulator's design assessment is still under way, a final investment decision is expected in 2029, and the government targets power in the mid-2030s. The £2.6 billion set aside in the 2025 Spending Review covers the programme, not the price of the units. ČEZ has signed early works with Rolls-Royce SMR for Temelín in the Czech Republic, and Poland's OSGE holds a decision in principle for up to 26 BWRX-300s. In Romania, Nuclearelectrica said on 9 December that it would bring in another US partner for its Doicești project in place of NuScale, citing the lack of firm commitments; NuScale said the move \"is not a reflection of NuScale's technology, cost, or its ability to deliver.\"",
+        "Big buyers are signing up, but mostly on paper. Google has an agreement with Kairos Power for up to 500 MW by 2035, Amazon has invested in X-energy, and Meta has deals with TerraPower and Oklo. The Carnegie Endowment estimated in June 2026 that all announced technology-company nuclear deals together come to about 13 GW, less than a fifth of projected US data-centre demand to 2035. NuScale, the first SMR design to win US approval, still had no firm order for the 6 GW programme it announced with ENTRA1 and TVA in September 2025, according to its August 2026 results.",
+        "Costs are the open question. The one fully priced Western SMR project, NuScale's six-module Carbon Free Power Project in Idaho, was cancelled in November 2023 after its target power price rose from $58 to $89 per MWh, even after subsidies; IEEFA calculated its construction cost at $20,139 per kW. Darlington's first unit came to about C$20,300 per kW for the reactor alone before the overrun, by SPFI's arithmetic. A joint OECD Nuclear Energy Agency and EPRI report covered by the American Nuclear Society in September 2026 put near-term SMR power at $94 to $191 per MWh, falling to $64 to $121 once designs are built many times. Lazard's 2026 analysis put unsubsidised utility solar at $40 to $98 per MWh.",
+        "The critics are specific. IEEFA's David Schlissel and Dennis Wamsted titled their 2024 report \"Small modular reactors: Still too expensive, too slow and too risky,\" and argued that renewables are \"the near-term solution.\" M.V. Ramana and Molly Langabeer wrote in July 2026 that technology companies' nuclear press releases \"are all show, with little substance.\" Edwin Lyman of the Union of Concerned Scientists criticised the speed of the NRC's Natrium safety review in December 2025. Supporters point to the same NEA and EPRI report: if the nth-of-a-kind costs are reached, nuclear can supply round-the-clock clean power below $100 per MWh.",
+        "Israel is at the talking stage. Israel is not a party to the Nuclear Non-Proliferation Treaty, and the Energy Ministry's 2050 roadmap from February 2025 treats nuclear power as a scenario option, not a decision. In May 2025 the ministry recommended Shivta in the Negev as the site for a possible first plant, without a supplier, a fuel source or a cooling solution; local councils objected. In December 2025 Energy Minister Eli Cohen said \"it's clear we will not be able to avoid nuclear energy\" and set up an expert team to draft a national nuclear strategy. In September 2026, presenting a five-year energy roadmap, he said Israel needs to develop nuclear energy. Ynet reported the same month that a contingency plan, possibly based on SMRs, was at the strategic planning stage and had not been discussed by the cabinet. SPFI found no approved site, budget, technology choice or international supply agreement. A February 2026 US-Israel memorandum on a Negev technology park mentions energy infrastructure but not reactors.",
+        "For Israel's solar sector the practical point is timing. The first Western SMRs are now aiming for the early 2030s, and Darlington shows those dates can move. Israel's renewables targets for 2030 rely on solar, storage and the grid; any reactor would arrive after them. What SPFI will watch: OPG's revised cost and schedule in mid-2027; whether Linglong One reaches commercial operation; final investment decisions at Wylfa, Seadrift and Clinch River; and whether Israel's nuclear strategy team publishes anything the cabinet can vote on."
+      ],
+      "he": [
+        "ב־10 בנובמבר 2026 אמרה חברת החשמל של אונטריו, OPG, שה[[smr|כור המודולרי הקטן]] הראשון באתר דרלינגטון, הראשון שנבנה במדינת G7, ״כבר לא צפוי לעמוד ביעד ההפעלה המסחרית שפורסם, אוקטובר 2030״ ולא יושלם בתוך העלות המוערכת של 7.7 מיליארד דולר קנדי. המנכ״לית ניקול בוצ׳ר אמרה: ״זיהינו סיכונים שישפיעו על לוח הזמנים ועל התקציב של יחידה 1.״ OPG תלתה את האשמה בהנדסה שעדיין נמשכת על תכנון ה־BWRX-300 הראשון מסוגו של GE Vernova Hitachi, ומצפה לסיים הערכה חדשה של עלות ולוחות זמנים עד אמצע 2027. הבנייה נמשכת: רצפת היסוד של הכור, יסוד הגרעין הראשון שנוצק בקנדה מזה יותר מ־30 שנה, כבר במקומה.",
+        "כורים מודולריים קטנים הם כורי ביקוע של עד כ־300 מגה־ואט חשמלי, לפי הסוכנות הבינלאומית לאנרגיה אטומית, שמתוכננים כך שחלק גדול מכל יחידה ייוצר במפעל ויחזור על עצמו. ההבטחה היא שהחזרה תוזיל את העלות ותקצר את זמן הבנייה. הסיכון הוא זה שדרלינגטון הראתה עכשיו: היחידה הראשונה מכל תכנון נושאת את כל ההנדסה שהיחידות הבאות לא יצטרכו. התקציב המקורי של OPG חילק את 7.7 מיליארד הדולר הקנדיים ל־6.1 מיליארד ליחידה עצמה ול־1.6 מיליארד לעבודות אתר משותפות; המחוז אישר 20.9 מיליארד דולר קנדי לארבע יחידות במאי 2025.",
+        "רק שני מתקני SMR מספקים היום חשמל לרשת, ושניהם מחוץ למערב. Akademik Lomonosov הרוסי הצף, 70 [[mwe|מגה־ואט חשמלי]] משני כורים, מספק חשמל לפבק שבצ׳וקוטקה מאז 2020. ‏HTR-PM הסיני בשידאוואן, מתקן הדגמה מקורר גז של כ־200 מגה־ואט חשמלי, נכנס להפעלה מסחרית בדצמבר 2023. Linglong One הסיני, כור מים בלחץ של 125 מגה־ואט חשמלי בהאינאן, החל ב־2026 בבדיקות תפקוד חמות; CNNC כיוונה להפעלה מסחרית במחצית הראשונה של 2026, ו־SPFI לא מצאה עד 20 בדצמבר אישור שהכור הוטען בדלק.",
+        "ארה״ב הוציאה שלושה היתרי בנייה ב־2026. ב־4 במרץ אישרה הוועדה לרגולציה גרעינית (NRC) את תחנת Natrium של TerraPower בקמרר שבוויומינג: כור מקורר נתרן בהספק 345 מגה־ואט חשמלי, עם אגירת מלח מותך שיכולה להעלות את התפוקה ל־500 מגה־ואט לפרק זמן. ב־29 בספטמבר אישרה את ה־BWRX-300 של TVA בקלינץ׳ ריבר שבטנסי אחרי בדיקה של 14 חודשים; יו״ר ה־NRC, הו ניה, אמר: ״ארבעה חודשים לפני לוח הזמנים, ככה נראית ה־NRC החדשה.״ ב־10 בנובמבר התירה את ארבעת הכורים מקוררי הגז, 80 מגה־ואט חשמלי כל אחד, של Dow ו־X-energy בסידריפט שבטקסס, אף ש־Dow עוד לא קיבלה החלטת השקעה סופית. כל תחנה עדיין צריכה רישיון הפעלה. צו נשיאותי ממאי 2025 קבע מועד של 18 חודשים להחלטות רישוי ויעד של 400 ג׳יגה־ואט גרעין בארה״ב עד 2050.",
+        "אירופה צעד אחד מאחור. בבריטניה חתמה Great British Energy – Nuclear ב־13 באפריל 2026 על חוזה עם Rolls-Royce SMR ליחידות הראשונות בווילפה שבאנגלסי, שנבחרה בנובמבר 2025, כל יחידה בהספק 470 מגה־ואט חשמלי. הבדיקה של הרגולטור לתכנון עדיין נמשכת, החלטת השקעה סופית צפויה ב־2029, והממשלה מכוונת לחשמל באמצע שנות ה־2030. 2.6 מיליארד הליש״ט שהוקצו בסקירת ההוצאות של 2025 מכסים את התוכנית, לא את מחיר היחידות. ČEZ חתמה על עבודות מקדימות עם Rolls-Royce SMR בטמלין שבצ׳כיה, ו־OSGE הפולנית מחזיקה בהחלטה עקרונית לעד 26 כורי BWRX-300. ברומניה אמרה Nuclearelectrica ב־9 בדצמבר שתביא שותף אמריקאי אחר לפרויקט דויצ׳שטי במקום NuScale, בגלל היעדר התחייבויות מוצקות; NuScale אמרה שהמהלך ״אינו משקף את הטכנולוגיה, העלות או היכולת של NuScale לספק.״",
+        "קונים גדולים נרשמים, אבל בעיקר על הנייר. ל־Google יש הסכם עם Kairos Power לעד 500 מגה־ואט עד 2035, Amazon השקיעה ב־X-energy, ול־Meta יש עסקאות עם TerraPower ו־Oklo. קרן קרנגי העריכה ביוני 2026 שכל עסקאות הגרעין המוכרזות של חברות הטכנולוגיה מסתכמות יחד בכ־13 ג׳יגה־ואט, פחות מחמישית מהביקוש הצפוי של מרכזי הנתונים בארה״ב עד 2035. ל־NuScale, תכנון ה־SMR הראשון שקיבל אישור בארה״ב, עדיין לא הייתה הזמנה מוצקה לתוכנית של 6 ג׳יגה־ואט שהכריזה עם ENTRA1 ו־TVA בספטמבר 2025, לפי הדוחות שלה מאוגוסט 2026.",
+        "העלויות הן השאלה הפתוחה. פרויקט ה־SMR המערבי היחיד שתומחר במלואו, Carbon Free Power Project של NuScale באיידהו עם שישה מודולים, בוטל בנובמבר 2023 אחרי שמחיר החשמל שלו עלה מ־58 ל־89 דולר למגה־ואט־שעה, ואפילו אחרי סבסוד; IEEFA חישבה את עלות הבנייה שלו ב־20,139 דולר לקילו־ואט. היחידה הראשונה בדרלינגטון הגיעה לכ־20,300 דולר קנדי לקילו־ואט עבור הכור בלבד לפני החריגה, לפי חישוב של SPFI. דוח משותף של סוכנות האנרגיה הגרעינית של ה־OECD ו־EPRI, שסוקר על ידי האגודה הגרעינית האמריקאית בספטמבר 2026, העמיד חשמל מ־SMR בטווח הקרוב על 94 עד 191 דולר למגה־ואט־שעה, ויורד ל־64 עד 121 דולר כשהתכנונים ייבנו פעמים רבות. הניתוח של Lazard ל־2026 העמיד סולארי בקנה מידה גדול, בלי סבסוד, על 40 עד 98 דולר למגה־ואט־שעה.",
+        "המבקרים ספציפיים. דייוויד שליסל ודניס וומסטד מ־IEEFA קראו לדוח שלהם מ־2024 ״כורים מודולריים קטנים: עדיין יקרים מדי, איטיים מדי ומסוכנים מדי,״ וטענו שהמתחדשות הן ״הפתרון לטווח הקרוב.״ מ.ו. רמנה ומולי לנגבר כתבו ביולי 2026 שהודעות הגרעין של חברות הטכנולוגיה ״הן כולן הצגה, עם מעט תוכן.״ אדווין לימן מאיגוד המדענים המודאגים מתח ביקורת בדצמבר 2025 על מהירות בדיקת הבטיחות של ה־NRC ל־Natrium. התומכים מצביעים על אותו דוח של NEA ו־EPRI: אם יושגו עלויות היחידה ה־n, גרעין יוכל לספק חשמל נקי מסביב לשעון בפחות מ־100 דולר למגה־ואט־שעה.",
+        "ישראל נמצאת בשלב הדיבור. ישראל אינה צד לאמנה למניעת הפצת נשק גרעיני, ומפת הדרכים של משרד האנרגיה ל־2050 מפברואר 2025 מתייחסת לחשמל גרעיני כתרחיש אפשרי, לא כהחלטה. במאי 2025 המליץ המשרד על שבטה שבנגב כאתר לתחנה ראשונה אפשרית, בלי ספק, בלי מקור דלק ובלי פתרון קירור; המועצות האזוריות התנגדו. בדצמבר 2025 אמר שר האנרגיה אלי כהן ש״ברור שלא נוכל להימנע מאנרגיה גרעינית״ והקים צוות מומחים לניסוח אסטרטגיה גרעינית לאומית. בספטמבר 2026, בהצגת מפת דרכים אנרגטית לחמש שנים, אמר שישראל צריכה לפתח אנרגיה גרעינית. Ynet דיווח באותו חודש שתוכנית מגירה, אולי מבוססת SMR, נמצאת בשלב תכנון אסטרטגי ולא נדונה בממשלה. SPFI לא מצאה אתר מאושר, תקציב, בחירת טכנולוגיה או הסכם אספקה בינלאומי. מזכר הבנות בין ארה״ב לישראל מפברואר 2026 על פארק טכנולוגי בנגב מזכיר תשתיות אנרגיה אבל לא כורים.",
+        "למגזר הסולארי בישראל הנקודה המעשית היא התזמון. ה־SMR הראשונים במערב מכוונים עכשיו לתחילת שנות ה־2030, ודרלינגטון מראה שהתאריכים האלה יכולים לזוז. יעדי המתחדשות של ישראל ל־2030 נשענים על סולארי, אגירה והרשת; כל כור יגיע אחריהם. מה SPFI תעקוב אחריו: הערכת העלות ולוח הזמנים המעודכנת של OPG באמצע 2027; האם Linglong One יגיע להפעלה מסחרית; החלטות השקעה סופיות בווילפה, בסידריפט ובקלינץ׳ ריבר; והאם צוות האסטרטגיה הגרעינית של ישראל יפרסם משהו שהממשלה יכולה להצביע עליו."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "name": "OPG: 2026 third-quarter financial results, Darlington SMR update (10 Nov 2026)"
+      },
+      {
+        "url": "https://www.world-nuclear-news.org/articles/opg-to-revise-timeline-and-cost-of-first-smr-unit",
+        "name": "World Nuclear News: OPG to revise timeline and cost of first SMR unit (11 Nov 2026)"
+      },
+      {
+        "url": "https://world-nuclear-news.org/articles/what-is-the-budget-for-canadas-first-smr-project",
+        "name": "World Nuclear News: what is the budget for Canada's first SMR project (23 May 2025)"
+      },
+      {
+        "url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/",
+        "name": "Canadian Nuclear Safety Commission: Darlington New Nuclear Project page (updated Dec 2026)"
+      },
+      {
+        "url": "https://www.powermag.com/a-closer-look-at-two-operational-small-modular-reactor-designs/",
+        "name": "POWER: a closer look at two operational small modular reactor designs"
+      },
+      {
+        "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf#page=15",
+        "name": "IAEA: SMR technology publication, HTR-PM status, p. 15"
+      },
+      {
+        "url": "https://www.nucnet.org/news/hot-testing-begins-at-china-s-linglong-1-small-modular-reactor-10-3-2026",
+        "name": "NucNet: hot testing begins at China's Linglong One (7 Oct 2026)"
+      },
+      {
+        "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028.pdf",
+        "name": "NRC: construction permit for Kemmerer Power Station Unit 1 (4 Mar 2026)"
+      },
+      {
+        "url": "https://www.nrc.gov/about-nrc/news-releases/2026/nrc-approves-construction-nations-first-small-modular-reactor",
+        "name": "NRC: approves construction of the nation's first small modular reactor, Clinch River (29 Sep 2026)"
+      },
+      {
+        "url": "https://world-nuclear-news.org/articles/us-issues-landmark-construction-permit-for-texas-smr-plant",
+        "name": "World Nuclear News: construction permit for Texas SMR plant, Long Mott (10 Nov 2026)"
+      },
+      {
+        "url": "https://www.whitehouse.gov/fact-sheets/2025/05/fact-sheet-president-donald-j-trump-directs-reform-of-the-nuclear-regulatory-commission",
+        "name": "White House: fact sheet on NRC reform executive order (23 May 2025)"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract",
+        "name": "UK government: Great British Energy – Nuclear and Rolls-Royce SMR sign contract (13 Apr 2026)"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/north-wales-to-pioneer-uks-first-small-modular-reactors",
+        "name": "UK government: North Wales to host the UK's first small modular reactors (13 Nov 2025)"
+      },
+      {
+        "url": "https://www.onr.org.uk/generic-design-assessment/assessment-of-reactors/rolls-royce-smr",
+        "name": "Office for Nuclear Regulation: Rolls-Royce SMR generic design assessment"
+      },
+      {
+        "url": "https://www.ans.org/news/2026-04-27/article-7984/rollsroyceez-smr-project-at-temeln-moves-forward/",
+        "name": "ANS: Rolls-Royce/ČEZ SMR project at Temelín moves forward (27 Apr 2026)"
+      },
+      {
+        "url": "https://www.ans.org/news/2026-12-17/article-8674/european-nuclear-power-news-from-poland-belgium-the-netherlands/",
+        "name": "ANS: European nuclear news, Poland (17 Dec 2026)"
+      },
+      {
+        "url": "https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support/",
+        "name": "Nuclearelectrica: the SMR investment continues with US support (9 Dec 2026)"
+      },
+      {
+        "url": "https://www.ans.org/news/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/",
+        "name": "ANS: Nuclearelectrica cuts ties with NuScale (11 Dec 2026)"
+      },
+      {
+        "url": "https://carnegieendowment.org/research/2026/06/beyond-the-hype-assessing-hyperscaler-nuclear-commitments-against-us-energy-realities",
+        "name": "Carnegie Endowment: beyond the hype, hyperscaler nuclear commitments (2 Jun 2026)"
+      },
+      {
+        "url": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-second-quarter-2026-results",
+        "name": "NuScale: second quarter 2026 results (5 Aug 2026)"
+      },
+      {
+        "url": "https://www.utilitydive.com/news/nuscale-uamps-terminate-small-modular-nuclear-reactor-smr-project-idaho/699281",
+        "name": "Utility Dive: NuScale and UAMPS terminate Idaho SMR project (9 Nov 2023)"
+      },
+      {
+        "url": "https://ieefa.org/resources/eye-popping-new-cost-estimates-released-nuscale-small-modular-reactor",
+        "name": "IEEFA, David Schlissel: eye-popping new cost estimates for NuScale SMR (11 Jan 2023)"
+      },
+      {
+        "url": "https://www.ans.org/news/2026-09-21/article-8415/neaepri-report-sheds-light-on-levelized-cost-of-electricity/",
+        "name": "ANS: NEA/EPRI report on levelised cost of electricity (21 Sep 2026)"
+      },
+      {
+        "url": "https://www.utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/",
+        "name": "Utility Dive: Lazard LCOE+ 2026 (16 Jul 2026)"
+      },
+      {
+        "url": "https://ieefa.org/resources/small-modular-reactors-still-too-expensive-too-slow-and-too-risky",
+        "name": "IEEFA: small modular reactors still too expensive, too slow and too risky (29 May 2024)"
+      },
+      {
+        "url": "https://thebulletin.org/2026/07/data-centers-powered-by-next-gen-nuclear-dont-fall-for-big-techs-pr-hype/",
+        "name": "Bulletin of the Atomic Scientists, Ramana and Langabeer (20 Jul 2026)"
+      },
+      {
+        "url": "https://www.ucs.org/about/news/rushed-approval-experimental-nuclear-reactor-imperils-health-environment",
+        "name": "Union of Concerned Scientists, Edwin Lyman, on the Natrium review (2 Dec 2025)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/reports/energy-2050/he/energy-2050-feb25.pdf#page=81",
+        "name": "Ministry of Energy and Infrastructure: 2050 energy roadmap, nuclear scenario, p. 81 (Feb 2025, Hebrew)"
+      },
+      {
+        "url": "https://www.ynetnews.com/environment/article/s10cuk0egg",
+        "name": "Ynetnews: Energy Ministry recommends Shivta for a nuclear plant (11 May 2025)"
+      },
+      {
+        "url": "https://www.ynetnews.com/article/rynsp100mzl",
+        "name": "Ynetnews: Eli Cohen says Israel is seriously examining nuclear power (11 Dec 2025)"
+      },
+      {
+        "url": "https://www.israelhayom.com/2026/09/17/israel-five-year-energy-plan-gas-nuclear-data-centers/",
+        "name": "Israel Hayom: five-year energy plan, gas, nuclear and data centres (17 Sep 2026)"
+      },
+      {
+        "url": "https://www.ynetnews.com/environment/article/sykc2amfml",
+        "name": "Ynetnews: nuclear contingency plan at strategic planning stage (13 Sep 2026)"
+      },
+      {
+        "url": "https://www.neimagazine.com/news/israel-us-plan-ai-hub-with-smr-power/",
+        "name": "NEI Magazine: Israel and US plan AI hub (10 Feb 2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-ai-power-nuclear-solar-system/",
+        "name": "SPFI: Powering Israel's AI ambitions, the system behind the nuclear debate"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "smr",
+        "term": {
+          "en": "Small modular reactor (SMR)",
+          "he": "כור מודולרי קטן (SMR)"
+        },
+        "definition": {
+          "en": "a nuclear fission reactor of up to about 300 MW of electricity, designed to be built largely from factory-made modules and repeated many times.",
+          "he": "כור ביקוע גרעיני של עד כ־300 מגה־ואט חשמלי, שמתוכנן להיבנות בעיקר ממודולים שמיוצרים במפעל ולחזור על עצמו פעמים רבות."
+        }
+      },
+      {
+        "id": "mwe",
+        "term": {
+          "en": "MWe",
+          "he": "מגה־ואט חשמלי"
+        },
+        "definition": {
+          "en": "megawatts of electricity sent out, as opposed to the larger thermal power the reactor produces as heat.",
+          "he": "מגה־ואט של חשמל שיוצא מהתחנה, בניגוד להספק התרמי הגדול יותר שהכור מפיק כחום."
+        }
+      }
+    ],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 3,
+        "kind": "bars",
+        "title": {
+          "en": "Two SMRs run; most of the rest are permits and contracts",
+          "he": "שני SMR פועלים; רוב השאר הם היתרים וחוזים"
+        },
+        "subtitle": {
+          "en": "Named small reactor projects, MW of electricity, by furthest confirmed step",
+          "he": "פרויקטים של כורים קטנים בשם, מגה־ואט חשמלי, לפי הצעד המתקדם ביותר שאושר"
+        },
+        "max": 1410,
+        "groups": [
+          {
+            "label": {
+              "en": "Supplying a grid",
+              "he": "מספקים חשמל לרשת"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Akademik Lomonosov, Russia",
+                  "he": "Akademik Lomonosov, רוסיה"
+                },
+                "detail": {
+                  "en": "floating, since 2020",
+                  "he": "צף, מאז 2020"
+                },
+                "value": 70,
+                "display": {
+                  "en": "70 MW",
+                  "he": "70 מגה־ואט"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "HTR-PM, Shidaowan, China",
+                  "he": "HTR-PM, שידאוואן, סין"
+                },
+                "detail": {
+                  "en": "commercial since Dec 2023",
+                  "he": "מסחרי מדצמבר 2023"
+                },
+                "value": 200,
+                "display": {
+                  "en": "≈200 MW",
+                  "he": "כ־200 מגה־ואט"
+                },
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Testing or under construction",
+              "he": "בבדיקות או בהקמה"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Linglong One, Hainan, China",
+                  "he": "Linglong One, האינאן, סין"
+                },
+                "detail": {
+                  "en": "hot testing 2026, no fuel load confirmed",
+                  "he": "בדיקות חמות 2026, טעינת דלק לא אושרה"
+                },
+                "value": 125,
+                "display": {
+                  "en": "125 MW",
+                  "he": "125 מגה־ואט"
+                },
+                "tone": "second"
+              },
+              {
+                "name": {
+                  "en": "Darlington Unit 1, Canada",
+                  "he": "דרלינגטון יחידה 1, קנדה"
+                },
+                "detail": {
+                  "en": "2030 date and budget no longer expected",
+                  "he": "יעד 2030 והתקציב כבר לא צפויים"
+                },
+                "value": 300,
+                "display": {
+                  "en": "300 MW",
+                  "he": "300 מגה־ואט"
+                },
+                "tone": "second"
+              },
+              {
+                "name": {
+                  "en": "Natrium, Kemmerer, USA",
+                  "he": "Natrium, קמרר, ארה״ב"
+                },
+                "detail": {
+                  "en": "permit 4 Mar 2026; up to 500 MW with storage",
+                  "he": "היתר 4 במרץ 2026; עד 500 מגה־ואט עם אגירה"
+                },
+                "value": 345,
+                "display": {
+                  "en": "345 MW",
+                  "he": "345 מגה־ואט"
+                },
+                "tone": "second"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Permitted or contracted, not yet built",
+              "he": "בעלי היתר או חוזה, עוד לא נבנו"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Clinch River, USA",
+                  "he": "קלינץ׳ ריבר, ארה״ב"
+                },
+                "detail": {
+                  "en": "permit 29 Sep 2026",
+                  "he": "היתר 29 בספטמבר 2026"
+                },
+                "value": 300,
+                "display": {
+                  "en": "300 MW",
+                  "he": "300 מגה־ואט"
+                },
+                "tone": "context",
+                "hollow": true
+              },
+              {
+                "name": {
+                  "en": "Long Mott, Texas, USA",
+                  "he": "לונג מוט, טקסס, ארה״ב"
+                },
+                "detail": {
+                  "en": "permit 10 Nov 2026; no investment decision",
+                  "he": "היתר 10 בנובמבר 2026; אין החלטת השקעה"
+                },
+                "value": 320,
+                "display": {
+                  "en": "320 MW",
+                  "he": "320 מגה־ואט"
+                },
+                "tone": "context",
+                "hollow": true
+              },
+              {
+                "name": {
+                  "en": "Wylfa, Wales, UK",
+                  "he": "וילפה, ויילס, בריטניה"
+                },
+                "detail": {
+                  "en": "contract 13 Apr 2026; three units, decision 2029",
+                  "he": "חוזה 13 באפריל 2026; שלוש יחידות, החלטה ב־2029"
+                },
+                "value": 1410,
+                "display": {
+                  "en": "1,410 MW",
+                  "he": "1,410 מגה־ואט"
+                },
+                "tone": "context",
+                "hollow": true
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Natrium is a 345 MW reactor that some definitions count as above SMR size. Checked 20 Dec 2026.",
+          "he": "Natrium הוא כור של 345 מגה־ואט שחלק מההגדרות מחשיבות כגדול מ־SMR. נבדק ב־20 בדצמבר 2026."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "POWER magazine",
+              "he": "POWER"
+            },
+            "url": "https://www.powermag.com/a-closer-look-at-two-operational-small-modular-reactor-designs/"
+          },
+          {
+            "label": {
+              "en": "NucNet, 7 Oct 2026",
+              "he": "NucNet, ‏7 באוקטובר 2026"
+            },
+            "url": "https://www.nucnet.org/news/hot-testing-begins-at-china-s-linglong-1-small-modular-reactor-10-3-2026"
+          },
+          {
+            "label": {
+              "en": "OPG, 10 Nov 2026",
+              "he": "OPG, ‏10 בנובמבר 2026"
+            },
+            "url": "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/"
+          },
+          {
+            "label": {
+              "en": "NRC, 4 Mar 2026",
+              "he": "NRC, ‏4 במרץ 2026"
+            },
+            "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028.pdf"
+          },
+          {
+            "label": {
+              "en": "NRC, 29 Sep 2026",
+              "he": "NRC, ‏29 בספטמבר 2026"
+            },
+            "url": "https://www.nrc.gov/about-nrc/news-releases/2026/nrc-approves-construction-nations-first-small-modular-reactor"
+          },
+          {
+            "label": {
+              "en": "World Nuclear News, 10 Nov 2026",
+              "he": "World Nuclear News, ‏10 בנובמבר 2026"
+            },
+            "url": "https://world-nuclear-news.org/articles/us-issues-landmark-construction-permit-for-texas-smr-plant"
+          },
+          {
+            "label": {
+              "en": "UK government, 13 Apr 2026",
+              "he": "ממשלת בריטניה, ‏13 באפריל 2026"
+            },
+            "url": "https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "kind": "figures",
+        "title": {
+          "en": "What a megawatt-hour costs, on paper",
+          "he": "כמה עולה מגה־ואט־שעה, על הנייר"
+        },
+        "subtitle": {
+          "en": "Published estimates in US$ per MWh; none of the SMR figures is a delivered price",
+          "he": "הערכות מפורסמות בדולר למגה־ואט־שעה; אף אחד מנתוני ה־SMR אינו מחיר שסופק בפועל"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Small modular reactors",
+              "he": "כורים מודולריים קטנים"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "$89",
+                  "he": "89$"
+                },
+                "label": {
+                  "en": "NuScale Idaho target price after subsidies, 2023",
+                  "he": "מחיר היעד של NuScale באיידהו אחרי סבסוד, 2023"
+                },
+                "tone": "warm",
+                "note": {
+                  "en": "Project cancelled in Nov 2023",
+                  "he": "הפרויקט בוטל בנובמבר 2023"
+                }
+              },
+              {
+                "value": {
+                  "en": "$94–191",
+                  "he": "94–191$"
+                },
+                "label": {
+                  "en": "Near-term SMRs, NEA and EPRI, 2026",
+                  "he": "SMR בטווח הקרוב, NEA ו־EPRI, ‏2026"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "$64–121",
+                  "he": "64–121$"
+                },
+                "label": {
+                  "en": "Once built many times, NEA and EPRI",
+                  "he": "אחרי בנייה חוזרת רבה, NEA ו־EPRI"
+                },
+                "tone": "second",
+                "note": {
+                  "en": "A projection",
+                  "he": "תחזית"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "For comparison, Lazard 2026, unsubsidised",
+              "he": "להשוואה, Lazard ‏2026, בלי סבסוד"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "$40–98",
+                  "he": "40–98$"
+                },
+                "label": {
+                  "en": "Utility-scale solar",
+                  "he": "סולארי בקנה מידה גדול"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "$175–255",
+                  "he": "175–255$"
+                },
+                "label": {
+                  "en": "Nuclear",
+                  "he": "גרעין"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Utility Dive, 9 Nov 2023",
+              "he": "Utility Dive, ‏9 בנובמבר 2023"
+            },
+            "url": "https://www.utilitydive.com/news/nuscale-uamps-terminate-small-modular-nuclear-reactor-smr-project-idaho/699281"
+          },
+          {
+            "label": {
+              "en": "ANS on NEA/EPRI, 21 Sep 2026",
+              "he": "ANS על NEA/EPRI, ‏21 בספטמבר 2026"
+            },
+            "url": "https://www.ans.org/news/2026-09-21/article-8415/neaepri-report-sheds-light-on-levelized-cost-of-electricity/"
+          },
+          {
+            "label": {
+              "en": "Utility Dive on Lazard, 16 Jul 2026",
+              "he": "Utility Dive על Lazard, ‏16 ביולי 2026"
+            },
+            "url": "https://www.utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "solar-2026-in-numbers",
@@ -25451,6 +26633,550 @@
     ]
   },
   {
+    "id": "subsea-hvdc-cables-israel-great-sea-interconnector-2026",
+    "topic": "storage",
+    "title": {
+      "en": "Israel is an energy island. The deep-sea cable meant to change that now aims at 2034",
+      "he": "ישראל היא אי אנרגטי. הכבל התת־ימי העמוק שאמור לשנות את זה מכוון עכשיו ל־2034"
+    },
+    "excerpt": {
+      "en": "Subsea power cables now cross 700 km of sea and have been laid more than two kilometres deep. The Great Sea Interconnector would go deeper still to link Greece, Cyprus and, later, Israel. SPFI sets out the technology, the supply squeeze, where each section stands after the 2026 restart, and what a 1,000 MW link would and would not change for Israel's grid.",
+      "he": "כבלי חשמל תת־ימיים חוצים היום 700 ק״מ של ים והונחו בעומק של יותר משני קילומטרים. ה־Great Sea Interconnector אמור לרדת עמוק עוד יותר כדי לחבר את יוון, קפריסין ובהמשך את ישראל. SPFI מפרטת את הטכנולוגיה, המחסור בשרשרת האספקה, איפה עומד כל קטע אחרי החידוש ב־2026, ומה קו של 1,000 מגה־ואט ישנה ולא ישנה ברשת הישראלית."
+    },
+    "body": {
+      "en": [
+        "Israel's electricity grid is not connected to any neighbour. The Institute for National Security Studies calls it \"an energy island\" whose grid \"is a closed system.\" Every kilowatt-hour Israelis use has to be generated, stored or wasted inside the country, which is one reason midday solar is increasingly curtailed and why storage targets keep rising. The only advanced plan to change that is a subsea cable to Cyprus and on to Greece. On 12 August 2026 the Greek grid operator IPTO filed an investment approval request for the Cyprus-Israel section. Two weeks later Israel's Energy Ministry told Globes that the project is \"in the cost-benefit analysis phase\" and that power could flow by 2034.",
+        "Long subsea links use [[hvdc|high-voltage direct current]], because alternating current loses too much power charging a long cable. Their length has grown fast. Viking Link between Britain and Denmark, which entered commercial operation on 29 December 2023, runs about 765 km of land and sea cable, carries up to 1,400 MW and cost £1.7 billion, according to National Grid. North Sea Link between Britain and Norway is 720 km, and NordLink between Norway and Germany about 620 km. These cross a shallow sea. Depth is the newer frontier. In December 2025 Nexans laid a 500 kV cable at 2,150 metres on Terna's Tyrrhenian Link between Sardinia, Sicily and mainland Italy, which it called a world record. The earlier Italian link to Sardinia, SAPEI, reached 1,600 metres in 2011.",
+        "The [[gsi|Great Sea Interconnector]] would go deeper than any working link. Its section between Crete and Cyprus is planned as a ±525 kV, 1,000 MW link along a route of about 900 km, reaching about 3,000 metres below the surface, according to the project's own page. In March 2026 Nexans laid a test section of that cable with a joint at 3,000 metres, recovered it and tested it, as part of its work on the project. That was a sea trial, not an installation. The Cyprus-Israel section, from Kofinou to a converter station at Hadera, would be about 324 km long and laid at 2,200 to 2,400 metres, according to IPTO. The European Union approved a grant of €657 million for the Crete-Cyprus section in January 2022, the largest it has given an electricity interconnector, according to the Cypriot regulator.",
+        "The project stalled before it restarted. In July 2024 Turkish warships challenged a survey vessel working near the Greek island of Kasos, and survey work there stopped. In 2025 payments to the cable maker Nexans froze over a dispute about who would bear early costs. On 1 August 2025 Cyprus's finance minister, Makis Keravnos, called the project \"essentially frozen.\" On 6 January 2026 Nexans said that \"a rescheduling of activities is ongoing with its customer\" and that the changes \"will affect the project delivery date.\"",
+        "2026 brought new money and a new date. In August the French infrastructure fund Meridiam took a majority stake in the project company, with IPTO staying on as a strategic shareholder, and IPTO, the project company and Nexans signed a seabed-survey agreement. On 20 October the Cyprus Energy Regulatory Authority (CERA) told parliament that completion of the Crete-Cyprus section had moved to 1 January 2031, that about 280 km of cable had been laid and 232 km made but not yet laid, and that about 40% of the marine surveys were still to do. It put the cost at €1.9 billion and said that may not be enough; the project's own page gives an approved budget of €1.94 billion. After the EU grant, Cyprus would carry 63% of the rest, about €749 million, and Greece 37%, about €440 million. On 14 November IPTO's ten-year plan gave the end of 2031 for the same section. IPTO reported that marine surveys resumed on 10 November, when a Nexans survey ship sailed from Crete, and Turkey, Greece and Cyprus issued rival navigation warnings over the area.",
+        "The Israel section is a separate decision. IPTO says its cost-benefit study found the Cyprus-Israel link \"viable under all scenarios.\" The next step is a joint decision by the Israeli and Cypriot regulators on how to split the cost between the two countries, followed by a final investment decision. CERA said in October that it had started checking whether IPTO's application was complete, with a joint review with Israel to follow. SPFI found no published cost for the Israel section, no agreed Israeli share and no statement from Israel's Electricity Authority.",
+        "What would 1,000 MW mean? Israel's installed generating capacity was about 24.6 GW according to the Electricity Authority's 2024-2025 sector report, so one link would equal about 4% of it, by SPFI's arithmetic. It would not replace storage or local generation. It would give the system operator a way to export midday solar surplus, import power in a heat wave or an outage, and share reserves with a neighbour. That is the case Cyprus's energy minister, Michalis Damianos, made in September: security and adequacy, not lower bills. The Mitvim institute has proposed backup links to Jordan and Egypt as well. The one cross-border energy plan with Jordan, Project Prosperity, which would have sent 600 MW of Jordanian solar power to Israel in exchange for desalinated water, has been on hold since November 2023.",
+        "Cables themselves are now scarce. The International Energy Agency reported in February 2025 that real cable prices had almost doubled since 2019, that cable procurement now takes two to three years, and that direct-current cables can take more than five. The three European makers carry large backlogs: Prysmian reported €17 billion in transmission orders at the end of 2025, NKT €10.2 billion in high-voltage orders, and Nexans €7.8 billion at 30 September 2026. Nexans's 2026 guidance \"does not assume execution of the GSI project in 2026.\" Not every mega-cable survives. In June 2025 the British government declined to support Xlinks, a planned 4,000 km cable to bring 3.6 GW of Moroccan solar and wind power to Britain, calling it \"a first of a kind mega project which has a high level of inherent, cumulative risk.\"",
+        "The sceptics are mostly in Nicosia. \"We're not sure that the price of energy would come down,\" Keravnos told the Cyprus Mail in September 2026, adding that the €1.9 billion covers only the cable. Alkis Philippou, CERA's vice-chair, warned that control of the link would be \"100 per cent in non-Cypriot hands.\" CERA's chair, Polys Lemonaris, said Cyprus would not pay extra simply because the seabed proves harder than expected. Israel's energy minister, Eli Cohen, has backed the project (\"We are connecting Israel to Europe!\" in September 2025), and the US State Department told Globes in August 2026 that it supports energy cooperation in the Eastern Mediterranean.",
+        "What SPFI will watch: whether the remaining Crete-Cyprus surveys finish without a new naval incident; the joint Israeli-Cypriot regulator decision on cost sharing, and the share Israel is asked to pay; any Electricity Authority position on what the link would be used for; and whether the 2034 date for the Israel section survives the next round of cost estimates."
+      ],
+      "he": [
+        "רשת החשמל של ישראל לא מחוברת לאף שכנה. המכון למחקרי ביטחון לאומי מכנה אותה ״אי אנרגטי״ שהרשת שלו ״היא מערכת סגורה.״ כל קוט״ש שישראלים צורכים צריך להיות מיוצר, נאגר או מבוזבז בתוך המדינה, וזו אחת הסיבות לכך שיותר ויותר סולארי של שעות הצהריים נקטם ושיעדי האגירה ממשיכים לעלות. התוכנית המתקדמת היחידה לשנות את זה היא כבל תת־ימי לקפריסין ומשם ליוון. ב־12 באוגוסט 2026 הגישה מפעילת הרשת היוונית IPTO בקשה לאישור השקעה עבור קטע קפריסין־ישראל. שבועיים אחר כך אמר משרד האנרגיה ל״גלובס״ שהפרויקט ״בשלב ניתוח עלות־תועלת״ ושהחשמל יוכל לזרום עד 2034.",
+        "קווים תת־ימיים ארוכים משתמשים ב[[hvdc|זרם ישר במתח גבוה]], משום שזרם חילופין מאבד יותר מדי הספק בטעינת כבל ארוך. האורך שלהם גדל מהר. Viking Link בין בריטניה לדנמרק, שנכנס להפעלה מסחרית ב־29 בדצמבר 2023, משתרע על כ־765 ק״מ של כבל ביבשה ובים, מוביל עד 1,400 מגה־ואט ועלה 1.7 מיליארד ליש״ט, לפי National Grid. ‏North Sea Link בין בריטניה לנורווגיה הוא באורך 720 ק״מ, ו־NordLink בין נורווגיה לגרמניה כ־620 ק״מ. הם חוצים ים רדוד. העומק הוא החזית החדשה. בדצמבר 2025 הניחה Nexans כבל של 500 קילו־וולט בעומק 2,150 מטר ב־Tyrrhenian Link של Terna בין סרדיניה, סיציליה ואיטליה היבשתית, וכינתה זאת שיא עולמי. הקו האיטלקי הקודם לסרדיניה, SAPEI, הגיע ל־1,600 מטר ב־2011.",
+        "ה־[[gsi|Great Sea Interconnector]] אמור לרדת עמוק יותר מכל קו פעיל. הקטע שלו בין כרתים לקפריסין מתוכנן כקו של ±525 קילו־וולט ו־1,000 מגה־ואט לאורך תוואי של כ־900 ק״מ, שמגיע לעומק של כ־3,000 מטר מתחת לפני הים, לפי אתר הפרויקט עצמו. במרץ 2026 הניחה Nexans קטע ניסוי של הכבל הזה עם מחבר בעומק 3,000 מטר, משתה אותו ובדקה אותו, כחלק מעבודתה על הפרויקט. זה היה ניסוי ימי, לא התקנה. קטע קפריסין־ישראל, מקופינו לתחנת המרה בחדרה, יהיה באורך של כ־324 ק״מ ויונח בעומק של 2,200 עד 2,400 מטר, לפי IPTO. האיחוד האירופי אישר בינואר 2022 מענק של 657 מיליון אירו לקטע כרתים־קפריסין, הגדול ביותר שנתן אי פעם לקו חשמל בין מדינות, לפי הרגולטור הקפריסאי.",
+        "הפרויקט נתקע לפני שחזר לתנועה. ביולי 2024 ספינות מלחמה טורקיות עימתו ספינת סקר שעבדה ליד האי היווני קאסוס, ועבודות הסקר שם נעצרו. ב־2025 הוקפאו התשלומים ליצרנית הכבלים Nexans בגלל מחלוקת על מי יישא בעלויות המוקדמות. ב־1 באוגוסט 2025 כינה שר האוצר של קפריסין, מאקיס קראבנוס, את הפרויקט ״קפוא למעשה.״ ב־6 בינואר 2026 אמרה Nexans ש״מתבצע תזמון מחדש של הפעילות עם הלקוח״ ושהשינויים ״ישפיעו על מועד המסירה של הפרויקט.״",
+        "2026 הביאה כסף חדש ותאריך חדש. באוגוסט רכשה קרן התשתיות הצרפתית Meridiam אחזקת רוב בחברת הפרויקט, ו־IPTO נשארה בעלת מניות אסטרטגית; IPTO, חברת הפרויקט ו־Nexans חתמו על הסכם לסקר קרקעית הים. ב־20 באוקטובר אמרה רשות הרגולציה לאנרגיה של קפריסין (CERA) לפרלמנט שהשלמת קטע כרתים־קפריסין נדחתה ל־1 בינואר 2031, שהונחו כ־280 ק״מ של כבל ו־232 ק״מ יוצרו אבל עוד לא הונחו, ושכ־40% מסקרי הים עדיין לפניהם. היא העמידה את העלות על 1.9 מיליארד אירו ואמרה שייתכן שזה לא יספיק; אתר הפרויקט נוקב בתקציב מאושר של 1.94 מיליארד אירו. אחרי המענק האירופי, קפריסין תישא ב־63% מהיתרה, כ־749 מיליון אירו, ויוון ב־37%, כ־440 מיליון אירו. ב־14 בנובמבר נקבה תוכנית עשר השנים של IPTO בסוף 2031 לאותו קטע. IPTO דיווחה שסקרי הים התחדשו ב־10 בנובמבר, כשספינת סקר של Nexans יצאה מכרתים, וטורקיה, יוון וקפריסין פרסמו הודעות ניווט סותרות על האזור.",
+        "קטע ישראל הוא החלטה נפרדת. IPTO אומרת שבדיקת העלות־תועלת שלה מצאה שקו קפריסין־ישראל ״כדאי בכל התרחישים.״ השלב הבא הוא החלטה משותפת של הרגולטורים בישראל ובקפריסין על חלוקת העלות בין שתי המדינות, ואחריה החלטת השקעה סופית. CERA אמרה באוקטובר שהחלה לבדוק אם הבקשה של IPTO שלמה, ושאחר כך תבוא בדיקה משותפת עם ישראל. SPFI לא מצאה עלות מפורסמת לקטע הישראלי, חלק ישראלי מוסכם או הודעה של רשות החשמל.",
+        "מה המשמעות של 1,000 מגה־ואט? ההספק המותקן בישראל היה כ־24.6 ג׳יגה־ואט לפי דוח מצב משק החשמל 2024–2025 של רשות החשמל, כך שקו אחד ישווה לכ־4% ממנו, לפי חישוב של SPFI. הוא לא יחליף אגירה או ייצור מקומי. הוא ייתן למנהל המערכת דרך לייצא עודפי סולארי של הצהריים, לייבא חשמל בגל חום או בתקלה, ולחלוק עתודות עם שכנה. זה הטיעון ששר האנרגיה של קפריסין, מיכאליס דמיאנוס, השמיע בספטמבר: ביטחון ואמינות אספקה, לא חשבונות נמוכים יותר. מכון מיתווים הציע גם קווי גיבוי לירדן ולמצרים. התוכנית האנרגטית החוצת־גבולות היחידה עם ירדן, ״פרויקט שגשוג״, שבמסגרתה היו אמורים לעבור 600 מגה־ואט של חשמל סולארי ירדני לישראל בתמורה למים מותפלים, מוקפאת מאז נובמבר 2023.",
+        "הכבלים עצמם הפכו למצרך נדיר. הסוכנות הבינלאומית לאנרגיה דיווחה בפברואר 2025 שמחירי הכבלים הריאליים כמעט הוכפלו מאז 2019, שרכש כבלים לוקח היום שנתיים עד שלוש, ושכבלי זרם ישר יכולים לקחת יותר מחמש. שלוש היצרניות האירופיות מחזיקות בצברי הזמנות גדולים: Prysmian דיווחה על 17 מיליארד אירו בהזמנות הולכה בסוף 2025, NKT על 10.2 מיליארד אירו בהזמנות מתח גבוה, ו־Nexans על 7.8 מיליארד אירו ב־30 בספטמבר 2026. התחזית של Nexans ל־2026 ״אינה מניחה ביצוע של פרויקט GSI ב־2026.״ לא כל כבל־על שורד. ביוני 2025 סירבה ממשלת בריטניה לתמוך ב־Xlinks, כבל מתוכנן של 4,000 ק״מ שהיה אמור להביא 3.6 ג׳יגה־ואט של חשמל סולארי ורוח ממרוקו לבריטניה, וכינתה אותו ״מגה־פרויקט ראשון מסוגו עם רמה גבוהה של סיכון מובנה ומצטבר.״",
+        "הספקנים יושבים בעיקר בניקוסיה. ״אנחנו לא בטוחים שמחיר האנרגיה ירד,״ אמר קראבנוס ל־Cyprus Mail בספטמבר 2026, והוסיף ש־1.9 מיליארד האירו מכסים רק את הכבל. אלקיס פיליפו, סגן יו״ר CERA, הזהיר שהשליטה בקו תהיה ״במאה אחוז בידיים לא קפריסאיות.״ יו״ר CERA, פוליס למונאריס, אמר שקפריסין לא תשלם יותר רק משום שקרקעית הים תתברר כקשה מהצפוי. שר האנרגיה של ישראל, אלי כהן, תמך בפרויקט (״אנחנו מחברים את ישראל לאירופה!״ בספטמבר 2025), ומחלקת המדינה האמריקאית אמרה ל״גלובס״ באוגוסט 2026 שהיא תומכת בשיתוף פעולה אנרגטי במזרח הים התיכון.",
+        "מה SPFI תעקוב אחריו: האם הסקרים שנותרו בקטע כרתים־קפריסין יסתיימו בלי תקרית ימית חדשה; ההחלטה המשותפת של הרגולטורים בישראל ובקפריסין על חלוקת העלות, והחלק שישראל תידרש לשלם; כל עמדה של רשות החשמל על מה ישמש הקו; והאם יעד 2034 לקטע הישראלי ישרוד את סבב הערכות העלות הבא."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://www.inss.org.il/publication/electricity-system/",
+        "name": "INSS: Israel's electricity system, special publication (Dec 2025)"
+      },
+      {
+        "url": "https://www.admie.gr/en/kentro-typoy/nea/great-sea-interconnector-cyprus-israel-interconnection-viable-under-all-scenarios",
+        "name": "IPTO (ADMIE): Cyprus-Israel interconnection viable under all scenarios (13 Aug 2026)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001553609",
+        "name": "Globes: Israel-Cyprus power link at cost-benefit stage, power by 2034 (27 Aug 2026)"
+      },
+      {
+        "url": "https://www.nationalgrid.com/national-grid-announces-commercial-operations-viking-link-worlds-longest-land-and-subsea",
+        "name": "National Grid: Viking Link enters commercial operation (29 Dec 2023)"
+      },
+      {
+        "url": "https://www.nationalgrid.com/national-grid-ventures/interconnectors-connecting-cleaner-future/north-sea-link",
+        "name": "National Grid: North Sea Link project page"
+      },
+      {
+        "url": "https://nkt.com/references/nordlink-the-north-sea-norway-germany",
+        "name": "NKT: NordLink reference page"
+      },
+      {
+        "url": "https://www.nexans.com/?p=29055",
+        "name": "Nexans: world depth record for an HVDC cable on the Tyrrhenian Link (7 Jan 2026)"
+      },
+      {
+        "url": "https://www.hitachienergy.com/news-and-events/customer-stories/sapei",
+        "name": "Hitachi Energy: SAPEI case study"
+      },
+      {
+        "url": "https://www.cbn.com.cy/article/135035/cyprus-greece-israel-electricity-link-completion-pushed-back-to-2031-regulator-says",
+        "name": "Cyprus Business Now: link completion pushed back to 2031, regulator says (21 Oct 2026)"
+      },
+      {
+        "url": "https://greekreporter.com/2026/11/11/great-sea-interconnector-greece-cyprus-turkey-dispute-kasos/",
+        "name": "Greek Reporter: Great Sea Interconnector and the Kasos dispute (11 Nov 2026)"
+      },
+      {
+        "url": "https://www.great-sea-interconnector.com/en/project",
+        "name": "Great Sea Interconnector: project page, technical data (checked 20 Dec 2026)"
+      },
+      {
+        "url": "https://www.nexans.com/press-releases/world-record-for-deepest-525kv-mi-hvdc-subsea-cable-installation-at-3000-meters/",
+        "name": "Nexans: 525 kV HVDC cable sea trial at 3,000 metres (10 Mar 2026)"
+      },
+      {
+        "url": "https://athens.euronext.com/sites/default/files/hermes_3/2026-11/en/23990fb5-5805-48b7-990f-b55805d8b7c8/1396_8406_2026_English_2.pdf#page=7",
+        "name": "IPTO: nine-month 2026 financial report, p. 7: Cyprus-Israel request filed 12 Aug, surveys resumed 10 Nov 2026"
+      },
+      {
+        "url": "https://cyprus-mail.com/2025/08/01/keravnos-studies-show-interconnector-is-not-sustainable",
+        "name": "Cyprus Mail: Keravnos says studies show interconnector is not sustainable (1 Aug 2025)"
+      },
+      {
+        "url": "https://www.nexans.com/regulated-informations/nexans-statement-on-the-great-sea-interconnector-gsi-project/",
+        "name": "Nexans: statement on the Great Sea Interconnector project (6 Jan 2026)"
+      },
+      {
+        "url": "https://www.enerdata.net/publications/daily-energy-news/meridiam-buys-majority-stake-greece-cyprus-power-interconnection-project.html",
+        "name": "Enerdata: Meridiam buys majority stake in Greece-Cyprus interconnection (Aug 2026)"
+      },
+      {
+        "url": "https://cyprus-mail.com/2026/11/14/greece-cyprus-interconnector-to-be-complete-by-end-of-2031-admie-says",
+        "name": "Cyprus Mail: interconnector to be complete by end of 2031, ADMIE says (14 Nov 2026)"
+      },
+      {
+        "url": "https://cyprus-mail.com/2026/09/08/gsi-to-cost-a-lot-more-than-initially-projected",
+        "name": "Cyprus Mail: GSI to cost a lot more than initially projected (8 Sep 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+        "name": "Electricity Authority: state of the electricity sector 2024-2025 (PDF, Hebrew)"
+      },
+      {
+        "url": "https://mitvim.org.il/en/publication/cross-border-power-connectivity/",
+        "name": "Mitvim, Bar Rapaport: cross-border power connectivity (Feb 2026)"
+      },
+      {
+        "url": "https://www.wilsoncenter.org/article/rise-fall-and-possible-rise-again-middle-easts-most-ambitious-environment-scheme",
+        "name": "Wilson Center: Project Prosperity on the back burner (1 Nov 2024)"
+      },
+      {
+        "url": "https://www.iea.org/news/rising-component-prices-and-supply-chain-pressures-are-hindering-the-development-of-transmission-grid-infrastructure",
+        "name": "IEA: rising component prices and supply-chain pressures hinder grid development (25 Feb 2025)"
+      },
+      {
+        "url": "https://www.prysmian.com/en/media/press-releases/prysmian-continues-growth-and-margin-expansion-in-q4-25-2025-is-prysmian-s-best-year-yet",
+        "name": "Prysmian: full-year 2025 results (26 Feb 2026)"
+      },
+      {
+        "url": "https://www.bolsamania.com/nota-de-prensa/mercados/nkt-as-annual-report-2025-6-organic-growth-and-record-high-operational-ebitda--21820838.html",
+        "name": "NKT: annual report 2025 announcement (25 Feb 2026)"
+      },
+      {
+        "url": "https://mfn.se/all/a/nexans/nexans-9m-2026-exceptionally-high-momentum-in-pwr-grid-and-pwr-connect-pwr-transmission-continued-growth-normalization-2026-guidance-confirmed-670f0862",
+        "name": "Nexans: nine-month 2026 results (22 Oct 2026)"
+      },
+      {
+        "url": "https://questions-statements.parliament.uk/written-statements/1816828",
+        "name": "UK Parliament: written statement on Xlinks Morocco-UK (26 Jun 2025)"
+      },
+      {
+        "url": "https://www.tovima.com/politics/great-sea-interconnector-israel-again-backs-troubled-project",
+        "name": "To Vima: Israel again backs troubled project (16 Sep 2025)"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "hvdc",
+        "term": {
+          "en": "HVDC",
+          "he": "HVDC"
+        },
+        "definition": {
+          "en": "high-voltage direct current: a way of moving large amounts of power over long distances, especially under the sea, with converter stations at each end that turn it back into the alternating current grids use.",
+          "he": "זרם ישר במתח גבוה: דרך להעביר כמויות גדולות של חשמל למרחקים ארוכים, במיוחד מתחת לים, עם תחנות המרה בכל קצה שמחזירות אותו לזרם החילופין שבו משתמשות הרשתות."
+        }
+      },
+      {
+        "id": "gsi",
+        "term": {
+          "en": "Great Sea Interconnector",
+          "he": "Great Sea Interconnector"
+        },
+        "definition": {
+          "en": "a planned subsea power link from Crete to Cyprus and on to Israel, formerly called EuroAsia Interconnector.",
+          "he": "קו חשמל תת־ימי מתוכנן מכרתים לקפריסין ומשם לישראל, שנקרא בעבר EuroAsia Interconnector."
+        }
+      }
+    ],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "bars",
+        "title": {
+          "en": "The Israel cable would be laid deeper than any working power link",
+          "he": "הכבל לישראל יונח עמוק יותר מכל קו חשמל פעיל"
+        },
+        "subtitle": {
+          "en": "Maximum water depth of HVDC power cables, metres, on one scale",
+          "he": "עומק מים מרבי של כבלי חשמל HVDC, במטרים, על סקאלה אחת"
+        },
+        "max": 3000,
+        "groups": [
+          {
+            "label": {
+              "en": "Laid",
+              "he": "הונחו"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "SAPEI, Sardinia–Italy",
+                  "he": "SAPEI, סרדיניה–איטליה"
+                },
+                "detail": {
+                  "en": "in service since 2011",
+                  "he": "פועל מאז 2011"
+                },
+                "value": 1600,
+                "display": {
+                  "en": "1,600 m",
+                  "he": "1,600 מ׳"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "Tyrrhenian Link, Italy",
+                  "he": "Tyrrhenian Link, איטליה"
+                },
+                "detail": {
+                  "en": "laid Dec 2025, under construction",
+                  "he": "הונח בדצמבר 2025, בהקמה"
+                },
+                "value": 2150,
+                "display": {
+                  "en": "2,150 m",
+                  "he": "2,150 מ׳"
+                },
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Great Sea Interconnector, planned",
+              "he": "Great Sea Interconnector, מתוכנן"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Cyprus–Israel section",
+                  "he": "קטע קפריסין–ישראל"
+                },
+                "detail": {
+                  "en": "Kofinou–Hadera, about 324 km",
+                  "he": "קופינו–חדרה, כ־324 ק״מ"
+                },
+                "value": 2400,
+                "display": {
+                  "en": "2,200–2,400 m",
+                  "he": "2,200–2,400 מ׳"
+                },
+                "tone": "warm",
+                "hollow": true
+              },
+              {
+                "name": {
+                  "en": "Crete–Cyprus section",
+                  "he": "קטע כרתים–קפריסין"
+                },
+                "detail": {
+                  "en": "about 900 km; a test section was laid and recovered here in Mar 2026",
+                  "he": "כ־900 ק״מ; קטע ניסוי הונח ונמשה כאן במרץ 2026"
+                },
+                "value": 3000,
+                "display": {
+                  "en": "≈3,000 m",
+                  "he": "כ־3,000 מ׳"
+                },
+                "tone": "warm",
+                "hollow": true
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "The North Sea links, Viking Link, North Sea Link and NordLink, are longer, 620 to 765 km, but cross shallow water.",
+          "he": "הקווים בים הצפוני, Viking Link, ‏North Sea Link ו־NordLink, ארוכים יותר, 620 עד 765 ק״מ, אבל חוצים מים רדודים."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Hitachi Energy, SAPEI",
+              "he": "Hitachi Energy, ‏SAPEI"
+            },
+            "url": "https://www.hitachienergy.com/news-and-events/customer-stories/sapei"
+          },
+          {
+            "label": {
+              "en": "Nexans, 7 Jan 2026",
+              "he": "Nexans, ‏7 בינואר 2026"
+            },
+            "url": "https://www.nexans.com/?p=29055"
+          },
+          {
+            "label": {
+              "en": "Nexans, 10 Mar 2026",
+              "he": "Nexans, ‏10 במרץ 2026"
+            },
+            "url": "https://www.nexans.com/press-releases/world-record-for-deepest-525kv-mi-hvdc-subsea-cable-installation-at-3000-meters/"
+          },
+          {
+            "label": {
+              "en": "Great Sea Interconnector project page",
+              "he": "דף הפרויקט Great Sea Interconnector"
+            },
+            "url": "https://www.great-sea-interconnector.com/en/project"
+          },
+          {
+            "label": {
+              "en": "IPTO, 13 Aug 2026",
+              "he": "IPTO, ‏13 באוגוסט 2026"
+            },
+            "url": "https://www.admie.gr/en/kentro-typoy/nea/great-sea-interconnector-cyprus-israel-interconnection-viable-under-all-scenarios"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "kind": "status",
+        "title": {
+          "en": "The Israel section has not started its approvals",
+          "he": "קטע ישראל עוד לא התחיל את האישורים שלו"
+        },
+        "subtitle": {
+          "en": "Great Sea Interconnector milestones, checked 20 December 2026",
+          "he": "אבני דרך של ה־Great Sea Interconnector, נבדק ב־20 בדצמבר 2026"
+        },
+        "items": [
+          {
+            "group": {
+              "en": "Crete–Cyprus section",
+              "he": "קטע כרתים–קפריסין"
+            },
+            "name": {
+              "en": "EU grant of €657 million",
+              "he": "מענק אירופי של 657 מיליון אירו"
+            },
+            "date": {
+              "en": "Jan 2022",
+              "he": "ינואר 2022"
+            },
+            "status": {
+              "en": "Approved",
+              "he": "אושר"
+            },
+            "tone": "in-force"
+          },
+          {
+            "group": {
+              "en": "Crete–Cyprus section",
+              "he": "קטע כרתים–קפריסין"
+            },
+            "name": {
+              "en": "Surveys stopped after Turkish naval challenge",
+              "he": "הסקרים נעצרו אחרי עימות עם הצי הטורקי"
+            },
+            "date": {
+              "en": "Jul 2024",
+              "he": "יולי 2024"
+            },
+            "status": {
+              "en": "Stopped",
+              "he": "נעצר"
+            },
+            "tone": "proposal"
+          },
+          {
+            "group": {
+              "en": "Crete–Cyprus section",
+              "he": "קטע כרתים–קפריסין"
+            },
+            "name": {
+              "en": "Meridiam takes majority stake",
+              "he": "Meridiam רוכשת אחזקת רוב"
+            },
+            "date": {
+              "en": "Aug 2026",
+              "he": "אוגוסט 2026"
+            },
+            "status": {
+              "en": "Done",
+              "he": "הושלם"
+            },
+            "tone": "in-force"
+          },
+          {
+            "group": {
+              "en": "Crete–Cyprus section",
+              "he": "קטע כרתים–קפריסין"
+            },
+            "name": {
+              "en": "Marine surveys, about 40% left in October",
+              "he": "סקרי ים, כ־40% נותרו באוקטובר"
+            },
+            "date": {
+              "en": "Resumed 10 Nov 2026",
+              "he": "חודשו ב־10 בנובמבר 2026"
+            },
+            "status": {
+              "en": "Under way",
+              "he": "בתהליך"
+            },
+            "tone": "proposal"
+          },
+          {
+            "group": {
+              "en": "Crete–Cyprus section",
+              "he": "קטע כרתים–קפריסין"
+            },
+            "name": {
+              "en": "Completion",
+              "he": "השלמה"
+            },
+            "date": {
+              "en": "1 Jan 2031 (regulator), end-2031 (IPTO)",
+              "he": "1 בינואר 2031 (רגולטור), סוף 2031 (IPTO)"
+            },
+            "status": {
+              "en": "Target",
+              "he": "יעד"
+            },
+            "tone": "proposal"
+          },
+          {
+            "group": {
+              "en": "Cyprus–Israel section",
+              "he": "קטע קפריסין–ישראל"
+            },
+            "name": {
+              "en": "Investment approval request",
+              "he": "בקשה לאישור השקעה"
+            },
+            "date": {
+              "en": "12 Aug 2026",
+              "he": "12 באוגוסט 2026"
+            },
+            "status": {
+              "en": "Filed",
+              "he": "הוגשה"
+            },
+            "tone": "in-force"
+          },
+          {
+            "group": {
+              "en": "Cyprus–Israel section",
+              "he": "קטע קפריסין–ישראל"
+            },
+            "name": {
+              "en": "Israeli-Cypriot cost split by regulators",
+              "he": "חלוקת עלות בין ישראל לקפריסין בידי הרגולטורים"
+            },
+            "date": {
+              "en": "No date published",
+              "he": "לא פורסם מועד"
+            },
+            "status": {
+              "en": "Not yet",
+              "he": "עדיין לא"
+            },
+            "tone": "proposal"
+          },
+          {
+            "group": {
+              "en": "Cyprus–Israel section",
+              "he": "קטע קפריסין–ישראל"
+            },
+            "name": {
+              "en": "Final investment decision and financing",
+              "he": "החלטת השקעה סופית ומימון"
+            },
+            "date": {
+              "en": "No date published",
+              "he": "לא פורסם מועד"
+            },
+            "status": {
+              "en": "Not yet",
+              "he": "עדיין לא"
+            },
+            "tone": "proposal"
+          },
+          {
+            "group": {
+              "en": "Cyprus–Israel section",
+              "he": "קטע קפריסין–ישראל"
+            },
+            "name": {
+              "en": "Power flowing",
+              "he": "זרימת חשמל"
+            },
+            "date": {
+              "en": "By 2034 (Energy Ministry)",
+              "he": "עד 2034 (משרד האנרגיה)"
+            },
+            "status": {
+              "en": "Target",
+              "he": "יעד"
+            },
+            "tone": "proposal"
+          }
+        ],
+        "note": {
+          "en": "Dates for steps not yet taken are targets from the regulator, IPTO or Israel’s Energy Ministry.",
+          "he": "תאריכים לשלבים שעוד לא בוצעו הם יעדים של הרגולטור, של IPTO או של משרד האנרגיה בישראל."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Cyprus Business Now, 21 Oct 2026",
+              "he": "Cyprus Business Now, ‏21 באוקטובר 2026"
+            },
+            "url": "https://www.cbn.com.cy/article/135035/cyprus-greece-israel-electricity-link-completion-pushed-back-to-2031-regulator-says"
+          },
+          {
+            "label": {
+              "en": "IPTO nine-month report 2026, p. 7",
+              "he": "דוח תשעה חודשים של IPTO ל־2026, עמ׳ 7"
+            },
+            "url": "https://athens.euronext.com/sites/default/files/hermes_3/2026-11/en/23990fb5-5805-48b7-990f-b55805d8b7c8/1396_8406_2026_English_2.pdf#page=7"
+          },
+          {
+            "label": {
+              "en": "Cyprus Mail, 14 Nov 2026",
+              "he": "Cyprus Mail, ‏14 בנובמבר 2026"
+            },
+            "url": "https://cyprus-mail.com/2026/11/14/greece-cyprus-interconnector-to-be-complete-by-end-of-2031-admie-says"
+          },
+          {
+            "label": {
+              "en": "Globes, 27 Aug 2026",
+              "he": "גלובס, ‏27 באוגוסט 2026"
+            },
+            "url": "https://en.globes.co.il/en/article-1001553609"
+          },
+          {
+            "label": {
+              "en": "Enerdata, Aug 2026",
+              "he": "Enerdata, אוגוסט 2026"
+            },
+            "url": "https://www.enerdata.net/publications/daily-energy-news/meridiam-buys-majority-stake-greece-cyprus-power-interconnection-project.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "tandem-module-record",
     "topic": "research",
     "title": {
@@ -25679,6 +27405,542 @@
           "en": "Areas are the designated illumination areas in the efficiency tables. Compare rows of the same class only; the Trinasolar result was not in the tables SPFI read.",
           "he": "השטחים הם שטחי ההארה המוגדרים בטבלאות הנצילות. יש להשוות רק שורות מאותו סוג; התוצאה של טרינה סולאר לא הופיעה בטבלאות ש-SPFI קראה."
         }
+      }
+    ]
+  },
+  {
+    "id": "tandem-solar-cells-record-to-factory-2026",
+    "topic": "research",
+    "title": {
+      "en": "Tandem solar cells: 35.5% in the lab, a few pilot lines in factories",
+      "he": "תאי שמש טנדם: 35.5% במעבדה, כמה קווי פיילוט במפעלים"
+    },
+    "excerpt": {
+      "en": "Perovskite-silicon tandem cells have gained almost six points of efficiency in five years, and the first lines are making modules. SPFI sets out the records by device size, who is building what, the durability gap that still separates a record from a product, and why the technology matters to a country short of land.",
+      "he": "תאי טנדם של פרובסקייט על סיליקון הוסיפו כמעט שש נקודות נצילות בחמש שנים, והקווים הראשונים כבר מייצרים מודולים. SPFI מפרטת את השיאים לפי גודל ההתקן, מי בונה מה, פער העמידות שעדיין מפריד בין שיא למוצר, ולמה הטכנולוגיה חשובה למדינה שחסרה לה קרקע."
+    },
+    "body": {
+      "en": [
+        "On 14 July 2026 LONGi announced a perovskite-silicon solar cell that converts 35.5% of incoming sunlight into electricity, as measured by ESTI, the European Commission's test centre. For comparison, LONGi gives 33.7% as the theoretical limit for a cell with a single light-absorbing layer, and 43% for this kind of two-layer cell. In 2021 the record for the same device was 29.8%. No other mainstream solar technology has moved this fast. The question for investors, developers and grid planners is no longer whether a [[tandem|tandem]] can beat silicon in a lab. It is when a tandem panel can do it on a roof for 25 years.",
+        "The idea is simple. A thin top layer of [[perovskite|perovskite]], a family of crystals that can be printed or coated from solution, absorbs the blue and green part of sunlight. The red and infrared light passes through to an ordinary silicon cell underneath. Each layer uses the part of the spectrum it handles best, so less energy is lost as heat. Because the silicon bottom cell is the same one factories already make by the hundreds of gigawatts, tandems are the most direct route to more power from the same panel area.",
+        "Records only compare within the same class of device. The 35.5% cell measured about one square centimetre. On wafers close to industrial size, LONGi reported 34.3% on 261 cm² in July, and Trinasolar 32.6% on a 210 mm half-cut cell, certified by Fraunhofer ISE's calibration lab, in January. For whole modules, the December 2026 edition of the solar cell efficiency tables by Green and colleagues lists two LONGi tandem modules at 31.6% on about 0.16 m² and 29.4% on about 1.68 m². In June Trinasolar announced a full-size 907-watt tandem module at 29.2%, verified by TÜV SÜD; on 9 December it said that module is a research milestone and not for sale. On 23 November JinkoSolar reported 35.24% for a perovskite cell on its TOPCon silicon, certified by China's SIMIT, a record for that design but still below LONGi's cell.",
+        "Factories are starting small. Oxford PV shipped its first commercial tandem modules to an undisclosed US utility-scale customer in September 2024, from a 100 MW line in Brandenburg an der Havel, Germany. In January 2026 its chief executive, David Ward, set out a roadmap: 25%-efficient modules with a 10-year life in 2026, 26% and 15 years in 2027, and 27% with a 20-year life in 2028. In China, Trinasolar holds a licence to Oxford PV's patents. LONGi plans a 100 MW tandem pilot line, with an investment of CNY 203.5 million, as preparation for mass production. GCL announced a 1 GW first phase of perovskite tandem module production in Kunshan in June 2025, without saying which kind of tandem, and in March 2026 won a 1.2 MW order from China Huaneng that required more than 26% efficiency and full IEC certification, with delivery by June 2026. SPFI did not find confirmation that the delivery took place.",
+        "Outside China and Europe, the plans are later. Hanwha Qcells runs a 40 MW pilot line in Korea and plans a gigawatt-scale tandem factory: one report in October 2026 gave 2029, another gave mass production by the end of 2028. In the United States, Swift Solar bought Meyer Burger's intellectual property and more than 2 GW of cell equipment, and plans to start with silicon heterojunction cells before converting to tandems. Tandem PV, which stacks two separately wired cells, runs a 40 MW demonstration plant in Fremont, California, and targets a gigawatt factory in 2028. Wood Mackenzie's head of global solar, Michelle Davis, said in June that she does not expect large-scale commercialisation before 2028.",
+        "The gap between a record and a product is [[durability|durability]]. Perovskites degrade under heat, moisture and light. In July 2026 TÜV Rheinland certified Qcells' tandem technology, using full-size cells from its German pilot line, to the IEC and UL 61215 standards, which Qcells called a first. That is real progress, but IEC 61215 is a qualification test of a few thousand hours under stress, not proof of a 25-year life. A study by researchers at the Karlsruhe Institute of Technology and Oxford, published in April 2026, modelled what lab tests mean outdoors. A device that survives about 1,440 hours in a standard 85°C test would last about 26 months in Phoenix and about 42 months in Seattle. To last more than five years in the field, it would need about 4,000 hours in that test. Daily temperature swings did more damage than changes in light.",
+        "That last finding matters for Israel. Hot, sunny sites are where a tandem's extra output is most valuable, and they are also where it is tested hardest. Researchers from Germany's Helmholtz-Zentrum Berlin, Ben-Gurion University and the University of Cyprus, including Eugene Katz and Iris Visoly-Fisher, reported in January 2025 that some encapsulated experimental perovskite cells began to delaminate within a few weeks outdoors in Israel and Cyprus, while none did in Germany over two and a half years. Those were single perovskite cells, not tandem panels, but the lesson is the same: accelerated tests in a lab do not show every failure a desert summer can cause. A field study published in August 2026 by Tongwei, the Shanghai Institute of Microsystem and Information Technology and others looked at a different real-world effect: sunlight's colour changes through the day and the year, and a tandem's two layers have to share current. Across four climates, tandems lost 0.77% to 3.25% of their yearly energy to that mismatch, but still produced 8.7% to 11.2% more energy per square metre than silicon. The authors concluded the extra energy would justify a price premium of up to about 7%.",
+        "Lead is the other question buyers ask. Most high-efficiency perovskites contain a small amount of it. In outdoor tests lasting up to nine months, researchers including Oxford's Henry Snaith found that glass-glass tandem modules cracked by hail released about 0.07% of their lead, while unlaminated laboratory mini-modules released about 4.8%. They concluded that standard encapsulation almost entirely prevents lead from reaching the soil.",
+        "The industry's own voices are measured. \"Efficiency world records do not constitute a product,\" Laura Miranda, Oxford PV's chief strategy officer, told a Solar Manufacturing USA panel in November, as reported by IndexBox. Laureen Sanderson of Cubic PV said of record cells in September: \"that material is going to degrade pretty quickly.\" Tandem PV's chief executive, Scott Wharton, noted that perovskites have had about 12 years of development, against about 70 for silicon. Christophe Ballif of EPFL, whose lab set a tandem record in 2022, said then that \"a big challenge will be developing solar cells that can remain stable on our rooftops for more than 25 years.\" On the optimistic side, Sam Stranks of Cambridge, a co-founder of Swift Solar, told Heatmap that \"the trajectory is very promising\" and that he expects multi-decade warranties in about five years.",
+        "Israel has research but no tandem industry. SPFI found no Israeli tandem record, factory or utility pilot. At the Hebrew University, Prof. Lioz Etgar's group has shown a perovskite cell whose worn absorber layer can be removed and replaced, with layers that can be screen printed, and semi-transparent perovskite cells intended for solar over crops. Solra, a Hebrew University spin-off, makes perovskite cells for indoor devices. SPFI's own reading is that Israel's binding constraint is land, not sunshine: if tandems deliver about 10% more energy from the same roof, reservoir or agrivoltaic plot, that is worth more here than in countries with open land, provided the panels survive Negev summers.",
+        "What SPFI will watch: whether Qcells fixes a site and date for its gigawatt factory; whether Oxford PV ships modules with the 10-year life it promised for 2026; the first multi-year outdoor data from hot climates; and whether any Israeli test field or developer puts tandem modules on the ground. Our explainer \"Two layers of sunlight\" from earlier today covers how to read a module record."
+      ],
+      "he": [
+        "ב־14 ביולי 2026 הודיעה LONGi על תא שמש של פרובסקייט על סיליקון שממיר 35.5% מאור השמש שפוגע בו לחשמל, לפי מדידה של ESTI, מרכז הבדיקות של הנציבות האירופית. לשם השוואה, LONGi נוקבת ב־33.7% כגבול התיאורטי לתא עם שכבה בולעת אחת, וב־43% לתא דו־שכבתי מהסוג הזה. ב־2021 השיא לאותו התקן היה 29.8%. אף טכנולוגיה סולארית מרכזית אחרת לא התקדמה כל כך מהר. השאלה למשקיעים, ליזמים ולמתכנני הרשת כבר אינה אם [[tandem|טנדם]] יכול לעקוף סיליקון במעבדה, אלא מתי פאנל טנדם יעשה את זה על גג במשך 25 שנה.",
+        "הרעיון פשוט. שכבה עליונה דקה של [[perovskite|פרובסקייט]], משפחת גבישים שאפשר להדפיס או לצפות מתמיסה, בולעת את החלק הכחול והירוק של אור השמש. האור האדום והאינפרא־אדום עובר הלאה לתא סיליקון רגיל שמתחתיה. כל שכבה מנצלת את החלק בספקטרום שהיא מטפלת בו הכי טוב, ולכן פחות אנרגיה הולכת לאיבוד כחום. מכיוון שתא הסיליקון התחתון הוא אותו תא שהמפעלים כבר מייצרים במאות ג׳יגה־ואט, טנדם הוא הדרך הישירה ביותר להפיק יותר הספק מאותו שטח פאנל.",
+        "שיאים אפשר להשוות רק בתוך אותה קבוצת התקנים. התא בנצילות 35.5% היה בשטח של כסנטימטר רבוע. על פרוסות קרובות לגודל תעשייתי דיווחה LONGi ביולי על 34.3% בשטח 261 סמ״ר, ו־Trinasolar על 32.6% בתא חצוי בגודל 210 מ״מ, באישור מעבדת הכיול של Fraunhofer ISE, בינואר. במודולים שלמים, מהדורת דצמבר 2026 של טבלאות הנצילות של גרין ועמיתיו מציגה שני מודולי טנדם של LONGi: ‏31.6% בשטח של כ־0.16 מ״ר ו־29.4% בשטח של כ־1.68 מ״ר. ביוני הודיעה Trinasolar על מודול טנדם בגודל מלא בהספק 907 ואט ובנצילות 29.2%, באימות TÜV SÜD; ב־9 בדצמבר אמרה שהמודול הזה הוא אבן דרך מחקרית ואינו מיועד למכירה. ב־23 בנובמבר דיווחה JinkoSolar על 35.24% לתא פרובסקייט על סיליקון TOPCon שלה, באישור SIMIT הסינית, שיא לתכנון הזה אבל עדיין מתחת לתא של LONGi.",
+        "המפעלים מתחילים בקטן. Oxford PV שלחה את מודולי הטנדם המסחריים הראשונים שלה ללקוח אמריקאי לא מזוהה בתחום התחנות הגדולות בספטמבר 2024, מקו בהספק 100 מגה־ואט בברנדנבורג אן דר האפל שבגרמניה. בינואר 2026 הציג המנכ״ל שלה, דייוויד וורד, מפת דרכים: מודולים בנצילות 25% עם אורך חיים של 10 שנים ב־2026, ‏26% ו־15 שנה ב־2027, ו־27% עם 20 שנה ב־2028. בסין מחזיקה Trinasolar ברישיון לפטנטים של Oxford PV. ‏LONGi מתכננת קו פיילוט טנדם של 100 מגה־ואט, בהשקעה של 203.5 מיליון יואן, כהכנה לייצור המוני. GCL הודיעה ביוני 2025 על שלב ראשון של 1 ג׳יגה־ואט לייצור מודולי טנדם בקונשאן, בלי לומר איזה סוג טנדם, ובמרץ 2026 זכתה בהזמנה של 1.2 מגה־ואט מ־China Huaneng שדרשה נצילות מעל 26% ואישור IEC מלא, עם אספקה עד יוני 2026. SPFI לא מצאה אישור שהאספקה בוצעה.",
+        "מחוץ לסין ולאירופה התוכניות מאוחרות יותר. Hanwha Qcells מפעילה קו פיילוט של 40 מגה־ואט בקוריאה ומתכננת מפעל טנדם בהיקף ג׳יגה־ואט: דיווח אחד מאוקטובר 2026 נקב ב־2029, ודיווח אחר בייצור המוני עד סוף 2028. בארה״ב רכשה Swift Solar את הקניין הרוחני של Meyer Burger ויותר מ־2 ג׳יגה־ואט של ציוד לייצור תאים, ומתכננת להתחיל בתאי סיליקון הטרו־צומת לפני מעבר לטנדם. Tandem PV, שמערימה שני תאים המחווטים בנפרד, מפעילה מתקן הדגמה של 40 מגה־ואט בפרמונט שבקליפורניה ומכוונת למפעל בהיקף ג׳יגה־ואט ב־2028. ראש תחום הסולארי העולמי ב־Wood Mackenzie, מישל דייוויס, אמרה ביוני שהיא לא צופה מסחור בהיקף גדול לפני 2028.",
+        "הפער בין שיא למוצר הוא [[durability|עמידות]]. פרובסקייטים מתכלים בחום, בלחות ובאור. ביולי 2026 אישרה TÜV Rheinland את טכנולוגיית הטנדם של Qcells, עם תאים בגודל מלא מקו הפיילוט שלה בגרמניה, לפי תקני IEC ו־UL 61215, ו־Qcells כינתה זאת ראשון מסוגו. זו התקדמות אמיתית, אבל IEC 61215 הוא מבחן הסמכה של כמה אלפי שעות בעומס, לא הוכחה לחיים של 25 שנה. מחקר של חוקרים ממכון הטכנולוגיה של קרלסרוהה ומאוקספורד, שפורסם באפריל 2026, בדק מה משמעות מבחני המעבדה בשטח. התקן ששורד כ־1,440 שעות במבחן הסטנדרטי ב־85 מעלות יחזיק כ־26 חודשים בפיניקס וכ־42 חודשים בסיאטל. כדי להחזיק יותר מחמש שנים בשטח הוא יצטרך כ־4,000 שעות במבחן הזה. תנודות הטמפרטורה היומיות גרמו נזק רב יותר משינויים באור.",
+        "לממצא האחרון יש משמעות לישראל. אתרים חמים ושטופי שמש הם המקום שבו התפוקה הנוספת של טנדם שווה הכי הרבה, והם גם המקום שבו הוא נבחן בצורה הקשה ביותר. חוקרים ממרכז הלמהולץ ברלין, מאוניברסיטת בן־גוריון ומאוניברסיטת קפריסין, ובהם יוג׳ין כץ ואיריס ויסולי־פישר, דיווחו בינואר 2025 שחלק מתאי פרובסקייט ניסיוניים מכומסים החלו להתקלף בתוך כמה שבועות בשטח בישראל ובקפריסין, בעוד שבגרמניה זה לא קרה במשך שנתיים וחצי. אלה היו תאי פרובסקייט בודדים, לא פאנלי טנדם, אבל הלקח דומה: מבחנים מואצים במעבדה לא מראים כל כשל שקיץ מדברי יכול לגרום. מחקר שטח שפורסם באוגוסט 2026 על ידי Tongwei, המכון לטכנולוגיית מיקרו־מערכות ומידע של שנגחאי ואחרים בדק השפעה אחרת מהעולם האמיתי: צבע אור השמש משתנה במהלך היום והשנה, ושתי השכבות של הטנדם צריכות לחלוק זרם. בארבעה אקלימים איבדו תאי הטנדם 0.77% עד 3.25% מהאנרגיה השנתית בגלל חוסר ההתאמה הזה, אבל עדיין הפיקו 8.7% עד 11.2% יותר אנרגיה למטר רבוע מסיליקון. החוקרים הסיקו שהאנרגיה הנוספת מצדיקה פרמיה במחיר של עד כ־7%.",
+        "עופרת היא השאלה הנוספת שקונים שואלים. רוב הפרובסקייטים בנצילות גבוהה מכילים כמות קטנה ממנה. בבדיקות בחוץ של עד תשעה חודשים מצאו חוקרים, ובהם הנרי סנייט מאוקספורד, שמודולי טנדם זכוכית־זכוכית שנסדקו בברד שחררו כ־0.07% מהעופרת שבהם, ומיני־מודולים מעבדתיים ללא למינציה שחררו כ־4.8%. מסקנתם הייתה שכימוס סטנדרטי מונע כמעט לחלוטין הגעה של עופרת לקרקע.",
+        "בתעשייה עצמה מדברים בזהירות. ״שיאי נצילות עולמיים אינם מוצר,״ אמרה לורה מירנדה, סמנכ״לית האסטרטגיה של Oxford PV, בפאנל של Solar Manufacturing USA בנובמבר, כפי שדווח ב־IndexBox. לורין סנדרסון מ־Cubic PV אמרה בספטמבר על תאי השיא: ״החומר הזה הולך להתכלות די מהר.״ המנכ״ל של Tandem PV, סקוט וורטון, ציין שלפרובסקייטים יש כ־12 שנות פיתוח, לעומת כ־70 לסיליקון. כריסטוף באליף מ־EPFL, שהמעבדה שלו קבעה שיא טנדם ב־2022, אמר אז ש״אתגר גדול יהיה לפתח תאים סולאריים שיישארו יציבים על הגגות שלנו יותר מ־25 שנה.״ בצד האופטימי אמר סאם סטרנקס מקיימברידג׳, ממייסדי Swift Solar, ל־Heatmap ש״המסלול מבטיח מאוד״ ושהוא צופה אחריות לעשרות שנים בעוד כחמש שנים.",
+        "לישראל יש מחקר אבל אין תעשיית טנדם. SPFI לא מצאה שיא, מפעל או פיילוט ישראלי של טנדם. באוניברסיטה העברית הראתה הקבוצה של פרופ׳ ליעוז עטר תא פרובסקייט שאפשר להסיר את שכבת הבליעה השחוקה שלו ולהחליף אותה, עם שכבות שאפשר להדפיס בהדפסת רשת, וכן תאי פרובסקייט שקופים למחצה שמיועדים לסולארי מעל גידולים. Solra, חברת ספין־אוף של האוניברסיטה העברית, מייצרת תאי פרובסקייט למכשירים בתוך מבנים. הקריאה של SPFI היא שהמגבלה המכרעת של ישראל היא קרקע, לא שמש: אם טנדם יפיק כ־10% יותר אנרגיה מאותו גג, מאגר או חלקה אגרו־וולטאית, זה שווה כאן יותר מאשר במדינות עם שטחים פתוחים, בתנאי שהפאנלים ישרדו את הקיץ בנגב.",
+        "מה SPFI תעקוב אחריו: האם Qcells תקבע אתר ותאריך למפעל הג׳יגה־ואט שלה; האם Oxford PV תספק מודולים עם אורך החיים של 10 שנים שהבטיחה ל־2026; נתוני השטח הראשונים לאורך כמה שנים מאקלים חם; והאם שדה ניסוי או יזם ישראלי יציבו מודולי טנדם בשטח. ההסבר שלנו ״שתי שכבות של אור״ מהיום מסביר איך קוראים שיא של מודול."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+        "name": "LONGi: crystalline silicon-perovskite tandem cell sets new world efficiency record (14 Jul 2026)"
+      },
+      {
+        "url": "https://www.pv-tech.org/longi-reports-35-5-efficiency-for-silicon-perovskite-tandem-solar-cell/",
+        "name": "PV Tech: LONGi reports 35.5% efficiency for silicon-perovskite tandem solar cell (16 Jul 2026)"
+      },
+      {
+        "url": "https://www.pv-tech.org/hzb-reaches-32-5-perovskite-silicon-tandem-cell-efficiency-reclaiming-world-record/",
+        "name": "PV Tech: HZB reaches 32.5% perovskite-silicon tandem cell efficiency (Dec 2022)"
+      },
+      {
+        "url": "https://actu.epfl.ch/news/new-world-records-perovskite-on-silicon-tandem-sol",
+        "name": "EPFL: new world records for perovskite-on-silicon tandem solar cells (7 Jul 2022)"
+      },
+      {
+        "url": "https://www.kaust.edu.sa/news/kaust-team-sets-world-record-for-tandem-solar-cell-efficiency",
+        "name": "KAUST: team sets world record for tandem solar cell efficiency (Apr 2023)"
+      },
+      {
+        "url": "https://www.longi.com/us/news/longi-world-record-crystalline-silicon-perovskite/",
+        "name": "LONGi: world record for crystalline silicon-perovskite tandem cell, 34.85% (21 Apr 2025)"
+      },
+      {
+        "url": "https://www.trinasolar.com/en-glb/newsroom202601261109/",
+        "name": "Trinasolar: 32.6% tandem cell on 210 mm half-cut wafer and 865 W module (26 Jan 2026)"
+      },
+      {
+        "url": "https://www.pv-tech.org/jinkosolar-35-24-topcon-perovskite-tandem-cell-efficiency/",
+        "name": "PV Tech: JinkoSolar 35.24% TOPCon-perovskite tandem cell (23 Nov 2026)"
+      },
+      {
+        "url": "https://www.pv-tech.org/oxford-pv-ships-first-commercial-perovskite-tandem-modules/",
+        "name": "PV Tech: Oxford PV ships first commercial perovskite tandem modules (5 Sep 2024)"
+      },
+      {
+        "url": "https://www.pvtime.org/?p=24711",
+        "name": "PVTime: Oxford PV roadmap to 20-year module life by 2028 (19 Jan 2026)"
+      },
+      {
+        "url": "https://www.pvtime.org/?p=26060",
+        "name": "PVTime: LONGi plans 100 MW tandem pilot line (13 Aug 2026)"
+      },
+      {
+        "url": "https://www.perovskite-info.com/gcl-launches-gw-scale-perovskite-tandem-module-manufacturing-facility",
+        "name": "Perovskite-Info: GCL launches GW-scale perovskite tandem module facility (26 Jun 2025)"
+      },
+      {
+        "url": "https://news.metal.com/en/newscontent/103822644-SMM-PV-News-GCL-Secures-12-MW-Commercial-Perovskite-Tandem-Module-Order-from-Huaneng",
+        "name": "SMM: GCL secures 1.2 MW commercial perovskite tandem module order from Huaneng (25 Mar 2026)"
+      },
+      {
+        "url": "https://www.perovskite-info.com/qcells-plans-gigawatt-scale-perovskite-tandem-solar-factory-2029",
+        "name": "Perovskite-Info: Qcells plans gigawatt-scale perovskite tandem factory for 2029 (13 Oct 2026)"
+      },
+      {
+        "url": "https://www.mt.co.kr/en/industry/2026/10/16/2026101610132665033",
+        "name": "MoneyToday: Hanwha Qcells tandem mass production target (16 Oct 2026)"
+      },
+      {
+        "url": "https://www.indexbox.io/blog/perovskite-tandem-solar-cells-move-from-lab-to-commercial-deployment/",
+        "name": "IndexBox: perovskite tandem solar cells move from lab to commercial deployment, Solar Manufacturing USA panel (26 Nov 2026)"
+      },
+      {
+        "url": "https://heatmap.news/climate-tech/perovskite-solar-moment",
+        "name": "Heatmap: the perovskite solar moment (8 Sep 2026)"
+      },
+      {
+        "url": "https://www.woodmac.com/ja/news/opinion/solar-2026-outlook-half-time/",
+        "name": "Wood Mackenzie, Michelle Davis: solar 2026 outlook at half time (23 Jun 2026)"
+      },
+      {
+        "url": "https://www.pv-tech.org/qcells-secures-first-ul-iec-certifications-for-perovskite-tandem-tech/",
+        "name": "PV Tech: Qcells secures first UL and IEC certifications for perovskite tandem technology (17 Jul 2026)"
+      },
+      {
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2026/el/d6el00021e",
+        "name": "EES Solar: linking accelerated ageing tests to field lifetime of perovskite devices, KIT and Oxford (27 Apr 2026)"
+      },
+      {
+        "url": "https://www.eurekalert.org/news-releases/1139858",
+        "name": "EurekAlert / eScience Energy: spectral effects on perovskite-silicon tandem energy yield (12 Aug 2026)"
+      },
+      {
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2026/el/d5el00191a",
+        "name": "Sidler et al., RSC: lead release from damaged perovskite-silicon tandem modules outdoors (19 Nov 2025)"
+      },
+      {
+        "url": "https://actu.epfl.ch/news/improving-the-efficiency-of-tandem-solar-cells/",
+        "name": "EPFL: improving the efficiency of tandem solar cells, Christophe Ballif (29 Apr 2022)"
+      },
+      {
+        "url": "https://cris.iucc.ac.il/en/publications/delamination-of-perovskite-solar-cells-in-thermal-cycling-and-out/",
+        "name": "Erdil, Khenkin, Visoly-Fisher, Katz et al., Delamination of perovskite solar cells in thermal cycling and outdoor tests, Energy Technology 13 (1 Jan 2025)"
+      },
+      {
+        "url": "https://www.trinasolar.com/en-apac/newsroom202612091709/",
+        "name": "Trinasolar: 907 W tandem module is an R&D milestone, not for commercial sale (9 Dec 2026)"
+      },
+      {
+        "url": "https://www.nlr.gov/media/docs/libraries/pv/cell-pv-eff.pdf",
+        "name": "NREL (NLR): Best Research-Cell Efficiency Chart, PDF snapshot (17 Jul 2026)"
+      },
+      {
+        "url": "https://themedialine.org/life-lines/israeli-researchers-discover-how-to-lengthen-life-of-solar-panels",
+        "name": "The Media Line: Hebrew University researchers on replaceable perovskite absorbers (24 Nov 2020)"
+      },
+      {
+        "url": "https://en.huji.ac.il/news/new-development-selective-solar-energy-cells-produce-green-electricity-while",
+        "name": "Hebrew University: semi-transparent solar cells for agrivoltaics (21 Dec 2022)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-tandem-module-record/",
+        "name": "SPFI: Two layers of sunlight, reading a solar-module record (20 Dec 2026)"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "tandem",
+        "term": {
+          "en": "Tandem solar cell",
+          "he": "תא שמש טנדם"
+        },
+        "definition": {
+          "en": "a cell made of two light-absorbing layers stacked on top of each other, each tuned to a different part of the sunlight spectrum.",
+          "he": "תא שבנוי משתי שכבות בולעות אור זו על גבי זו, שכל אחת מהן מותאמת לחלק אחר של ספקטרום השמש."
+        }
+      },
+      {
+        "id": "perovskite",
+        "term": {
+          "en": "Perovskite",
+          "he": "פרובסקייט"
+        },
+        "definition": {
+          "en": "a family of crystals with a particular structure; the ones used in solar cells are made from cheap ingredients and can be coated or printed in thin layers.",
+          "he": "משפחת גבישים בעלי מבנה מסוים; אלה שמשמשים בתאי שמש עשויים מחומרים זולים ואפשר לצפות או להדפיס אותם בשכבות דקות."
+        }
+      },
+      {
+        "id": "durability",
+        "term": {
+          "en": "Durability",
+          "he": "עמידות"
+        },
+        "definition": {
+          "en": "how long a module keeps most of its output outdoors. Silicon modules are usually warranted for 25 to 30 years.",
+          "he": "כמה זמן מודול שומר על רוב התפוקה שלו בחוץ. מודולי סיליקון מקבלים בדרך כלל אחריות ל־25 עד 30 שנה."
+        }
+      }
+    ],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 0,
+        "kind": "dots",
+        "title": {
+          "en": "Five years, almost six points: the perovskite-silicon cell record",
+          "he": "חמש שנים, כמעט שש נקודות: שיא תא הפרובסקייט על סיליקון"
+        },
+        "subtitle": {
+          "en": "Certified record efficiency of small research cells, about 1 cm²",
+          "he": "נצילות שיא מאושרת של תאי מחקר קטנים, כסנטימטר רבוע"
+        },
+        "xmin": 2021.5,
+        "xmax": 2026.9,
+        "ticks": [
+          {
+            "x": 2022,
+            "label": "2022"
+          },
+          {
+            "x": 2023,
+            "label": "2023"
+          },
+          {
+            "x": 2024,
+            "label": "2024"
+          },
+          {
+            "x": 2025,
+            "label": "2025"
+          },
+          {
+            "x": 2026,
+            "label": "2026"
+          }
+        ],
+        "panels": [
+          {
+            "min": 28,
+            "max": 36.5,
+            "height": 260,
+            "refs": [
+              {
+                "v": 33.7,
+                "label": {
+                  "en": "33.7%: theoretical limit for one absorbing layer, as LONGi gives it",
+                  "he": "33.7%: הגבול התיאורטי לשכבה בולעת אחת, לפי LONGi"
+                },
+                "tone": "context"
+              }
+            ],
+            "series": [
+              {
+                "tone": "accent",
+                "line": true,
+                "points": [
+                  {
+                    "x": 2021.9,
+                    "v": 29.8,
+                    "display": {
+                      "en": "29.8% HZB",
+                      "he": "29.8% HZB"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2022.5,
+                    "v": 31.25,
+                    "display": {
+                      "en": "31.25% EPFL/CSEM",
+                      "he": "31.25% EPFL/CSEM"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2022.95,
+                    "v": 32.5,
+                    "display": {
+                      "en": "32.5% HZB",
+                      "he": "32.5% HZB"
+                    }
+                  },
+                  {
+                    "x": 2023.3,
+                    "v": 33.2,
+                    "display": {
+                      "en": "33.2% KAUST",
+                      "he": "33.2% KAUST"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2023.9,
+                    "v": 33.9,
+                    "display": {
+                      "en": "33.9%",
+                      "he": "33.9%"
+                    }
+                  },
+                  {
+                    "x": 2024.45,
+                    "v": 34.6,
+                    "display": {
+                      "en": "34.6%",
+                      "he": "34.6%"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2025.3,
+                    "v": 34.85,
+                    "display": {
+                      "en": "34.85%",
+                      "he": "34.85%"
+                    }
+                  },
+                  {
+                    "x": 2026.55,
+                    "v": 35.5,
+                    "display": {
+                      "en": "35.5% LONGi",
+                      "he": "35.5% LONGi"
+                    },
+                    "label": "end",
+                    "strong": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "tone": "accent",
+            "label": {
+              "en": "Record cell, date announced; LONGi from November 2023",
+              "he": "תא שיא, לפי מועד ההודעה; LONGi מנובמבר 2023"
+            }
+          }
+        ],
+        "note": {
+          "en": "Cells, not modules. Full-size modules reach about 29% to 32% (see text). The 2021 value is the earlier HZB record named by EPFL.",
+          "he": "תאים, לא מודולים. מודולים בגודל מלא מגיעים לכ־29% עד 32% (ראו בטקסט). הערך מ־2021 הוא שיא HZB הקודם שציינה EPFL."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "EPFL, 7 Jul 2022",
+              "he": "EPFL, ‏7 ביולי 2022"
+            },
+            "url": "https://actu.epfl.ch/news/new-world-records-perovskite-on-silicon-tandem-sol"
+          },
+          {
+            "label": {
+              "en": "PV Tech, HZB 32.5%, Dec 2022",
+              "he": "PV Tech, ‏HZB ‏32.5%, דצמבר 2022"
+            },
+            "url": "https://www.pv-tech.org/hzb-reaches-32-5-perovskite-silicon-tandem-cell-efficiency-reclaiming-world-record/"
+          },
+          {
+            "label": {
+              "en": "KAUST, Apr 2023",
+              "he": "KAUST, אפריל 2023"
+            },
+            "url": "https://www.kaust.edu.sa/news/kaust-team-sets-world-record-for-tandem-solar-cell-efficiency"
+          },
+          {
+            "label": {
+              "en": "LONGi, 21 Apr 2025",
+              "he": "LONGi, ‏21 באפריל 2025"
+            },
+            "url": "https://www.longi.com/us/news/longi-world-record-crystalline-silicon-perovskite/"
+          },
+          {
+            "label": {
+              "en": "LONGi, 14 Jul 2026",
+              "he": "LONGi, ‏14 ביולי 2026"
+            },
+            "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "kind": "bars",
+        "title": {
+          "en": "Tandem lines are counted in tens of megawatts so far",
+          "he": "קווי הטנדם נמדדים עד עכשיו בעשרות מגה־ואט"
+        },
+        "subtitle": {
+          "en": "Named tandem production lines, MW a year, on one scale",
+          "he": "קווי ייצור טנדם בשם, מגה־ואט בשנה, על סקאלה אחת"
+        },
+        "max": 1000,
+        "groups": [
+          {
+            "label": {
+              "en": "Running",
+              "he": "פועלים"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "Oxford PV, Brandenburg, Germany",
+                  "he": "Oxford PV, ברנדנבורג, גרמניה"
+                },
+                "detail": {
+                  "en": "first commercial shipment Sep 2024",
+                  "he": "משלוח מסחרי ראשון בספטמבר 2024"
+                },
+                "value": 100,
+                "display": {
+                  "en": "100 MW",
+                  "he": "100 מגה־ואט"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Tandem PV, Fremont, California",
+                  "he": "Tandem PV, פרמונט, קליפורניה"
+                },
+                "detail": {
+                  "en": "demonstration plant",
+                  "he": "מתקן הדגמה"
+                },
+                "value": 40,
+                "display": {
+                  "en": "40 MW",
+                  "he": "40 מגה־ואט"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Hanwha Qcells, Korea",
+                  "he": "Hanwha Qcells, קוריאה"
+                },
+                "detail": {
+                  "en": "pilot line",
+                  "he": "קו פיילוט"
+                },
+                "value": 40,
+                "display": {
+                  "en": "40 MW",
+                  "he": "40 מגה־ואט"
+                },
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Announced or planned",
+              "he": "הוכרזו או מתוכננים"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "LONGi, China",
+                  "he": "LONGi, סין"
+                },
+                "detail": {
+                  "en": "pilot line planned, Aug 2026",
+                  "he": "קו פיילוט מתוכנן, אוגוסט 2026"
+                },
+                "value": 100,
+                "display": {
+                  "en": "100 MW",
+                  "he": "100 מגה־ואט"
+                },
+                "tone": "context",
+                "hollow": true
+              },
+              {
+                "name": {
+                  "en": "GCL, Kunshan, China",
+                  "he": "GCL, קונשאן, סין"
+                },
+                "detail": {
+                  "en": "first phase announced Jun 2025; tandem type not stated",
+                  "he": "שלב ראשון הוכרז ביוני 2025; סוג הטנדם לא צוין"
+                },
+                "value": 1000,
+                "display": {
+                  "en": "1,000 MW",
+                  "he": "1,000 מגה־ואט"
+                },
+                "tone": "context",
+                "hollow": true
+              }
+            ]
+          }
+        ],
+        "note": {
+          "en": "Qcells plans a gigawatt-scale factory for 2028 or 2029 without a published capacity; Swift Solar plans to start with silicon cells. Silicon module factories are built in gigawatts.",
+          "he": "Qcells מתכננת מפעל בהיקף ג׳יגה־ואט ל־2028 או 2029 בלי כושר מפורסם; Swift Solar מתכננת להתחיל בתאי סיליקון. מפעלי מודולי סיליקון נבנים בג׳יגה־ואטים."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "PV Tech, 5 Sep 2024",
+              "he": "PV Tech, ‏5 בספטמבר 2024"
+            },
+            "url": "https://www.pv-tech.org/oxford-pv-ships-first-commercial-perovskite-tandem-modules/"
+          },
+          {
+            "label": {
+              "en": "IndexBox, 26 Nov 2026",
+              "he": "IndexBox, ‏26 בנובמבר 2026"
+            },
+            "url": "https://www.indexbox.io/blog/perovskite-tandem-solar-cells-move-from-lab-to-commercial-deployment/"
+          },
+          {
+            "label": {
+              "en": "Perovskite-Info, 13 Oct 2026",
+              "he": "Perovskite-Info, ‏13 באוקטובר 2026"
+            },
+            "url": "https://www.perovskite-info.com/qcells-plans-gigawatt-scale-perovskite-tandem-solar-factory-2029"
+          },
+          {
+            "label": {
+              "en": "PVTime, 13 Aug 2026",
+              "he": "PVTime, ‏13 באוגוסט 2026"
+            },
+            "url": "https://www.pvtime.org/?p=26060"
+          },
+          {
+            "label": {
+              "en": "Perovskite-Info, 26 Jun 2025",
+              "he": "Perovskite-Info, ‏26 ביוני 2025"
+            },
+            "url": "https://www.perovskite-info.com/gcl-launches-gw-scale-perovskite-tandem-module-manufacturing-facility"
+          }
+        ]
       }
     ]
   },
@@ -26285,6 +28547,439 @@
           "status": "cleared",
           "note": "SPFI original chart from public data"
         }
+      }
+    ]
+  },
+  {
+    "id": "virtual-power-plants-home-batteries-israel-2026",
+    "topic": "storage",
+    "title": {
+      "en": "Virtual power plants: 580 MW from home batteries in California, and the rules Israel is only now drafting",
+      "he": "תחנות כוח וירטואליות: 580 מגה־ואט מסוללות ביתיות בקליפורניה, והכללים שישראל רק עכשיו מנסחת"
+    },
+    "excerpt": {
+      "en": "On one September evening, more than 140,000 home batteries in California sent over 580 MW to the grid. North America now counts about 47 GW of flexible capacity in virtual power plants. SPFI sets out how they work, how they get paid, where they fall short, and why Israel's 35,000 solar roofs are not yet one.",
+      "he": "בערב אחד בספטמבר שלחו יותר מ־140,000 סוללות ביתיות בקליפורניה יותר מ־580 מגה־ואט לרשת. בצפון אמריקה נספרים היום כ־47 ג׳יגה־ואט של הספק גמיש בתחנות כוח וירטואליות. SPFI מפרטת איך הן עובדות, איך משלמים להן, איפה הן לא עומדות בציפיות, ולמה 35,000 הגגות הסולאריים של ישראל עדיין אינם אחת כזו."
+    },
+    "body": {
+      "en": [
+        "On the evening of 9 September 2026, during a heat wave, Sunrun and Tesla dispatched more than 580 MW of peak power to California's grid from more than 140,000 home batteries over a three-hour window. About 110,000 were Tesla Powerwalls, which supplied 517 MW; the rest came from other makers. The companies called it the largest distributed power plant dispatch on record. \"Sunrun's distributed home batteries are operating at a scale larger than many peaker power plants combined,\" said Sunrun's chief executive, Mary Powell. The figure is a peak, not 580 MW held for three hours, but it is measured power from batteries in people's garages, not a forecast.",
+        "A [[vpp|virtual power plant]] is software, contracts and meters. An [[aggregator|aggregator]] enrols customers' batteries, and sometimes water heaters, thermostats, electric-car chargers or rooftop solar. When the grid is short, it tells them to discharge or use less, measures the result against each home's normal pattern or its meter, and splits the payment with the owners. What it can sell depends on the market: energy, a promise of capacity at peak, fast balancing, or relief for one congested line. Batteries held back for blackouts and customers who opt out reduce what is really available.",
+        "The sector is growing, though unevenly. Wood Mackenzie counted 47.2 GW of behind-the-meter flexible capacity in North American virtual power plants in November 2026, up 25.9% in a year; the number of deployments and programmes grew by less than 15%. The US Department of Energy's 2025 Liftoff report set a pathway of 80 to 160 GW by 2030, 10% to 20% of peak demand, worth about $10 billion a year in avoided spending. In 2023 the Brattle Group estimated that a 400 MW virtual power plant costs a utility 40% to 60% of a gas peaker or a utility-scale battery.",
+        "Several programmes now publish measured results. In Texas, ERCOT's pilot for aggregated distributed resources had 293 MW qualified under a 500 MW cap at the end of September 2026. Base Power, which installs batteries in Texas homes, raised $1 billion at a $13 billion valuation in August and reports more than 500 MWh in its fleet. In Puerto Rico, about 81,000 customers with about 500 MW of batteries were enrolled in LUMA's battery-sharing programme, which ran 49 events between June and October 2025, delivering 33 MW on average, often to avoid rolling blackouts, according to IEEFA. In Germany, Next Kraftwerke reports 15,541 MW of networked capacity across 14,375 units, and Octopus Energy's Kraken platform reported more than 5.7 GW under control in December 2025, including 2.5 GW of household flexibility. These are different measures of different things and should not be ranked against each other.",
+        "The doubts are about delivery. Stephen Castello of California's Public Advocates Office warned in March 2026 that virtual power plants are \"not a magic bullet\" and that counting batteries already committed to other programmes \"overrepresents the capacity available to the grid.\" He cited August 2020, when third-party demand response delivered 41% and 25% of what was expected on two days of rolling blackouts, against 81% and 85% for utility programmes. \"We know how many batteries are signed up, but it's uncertain what we'll get,\" Hawaiian Electric's Bryant Komo said in June, giving the example of 100 MW enrolled delivering 60 to 80 MW. In Australia, more than 507,000 home batteries were installed under a federal subsidy by August 2026, but only about 10% of battery owners had joined a virtual power plant, according to an Energy Consumers Australia survey.",
+        "Getting paid is still the bottleneck in the United States. FERC's Order 2222, issued in 2020, requires regional grid operators to let aggregations of at least 100 kW sell into wholesale markets, but each operator sets its own timetable, and PJM's capacity market opens to them only from February 2027. A report by the Pacific Northwest National Laboratory in May 2026 found that no state yet has a complete framework for coordinating distribution utilities and aggregators. Much of California's record came through state emergency programmes, not the wholesale market.",
+        "Israel has the rooftops but not the market. The Energy Ministry's rooftop strategy from February 2026 counts about 35,000 homes with solar, about 560 MW, and targets 100,000 more by 2030, about 1.6 GW in all. Few of those homes have batteries. The ministry's draft storage policy from November 2026 says household storage is rare and that there is no framework for aggregating small storage, so it is invisible to Noga, the system operator; it proposes recognising aggregators as market participants. Today a home or business system may send no more than 15 kW to the grid in the fast-track route, and the extra tariff for low-voltage solar with storage expires at the end of 2026. The supply-market reform that licensed \"virtual suppliers\", 48 licences of which 22 were active by December 2025 according to Noga, lets companies sell electricity without owning plants. It does not give them a right to dispatch customers' batteries.",
+        "The first Israeli steps are small and local. nGrid, a licensed supplier that manages behind-the-meter batteries with its own software, told Globes in April 2026 that it manages about 25 GWh a year; its chief executive, Adi Hachmon, described the idea as \"the scale of large power plants but without having to own land.\" In December it signed with Arava Power and Kibbutz Hatzerim to run a battery of more than 60 MWh inside the kibbutz network, which SPFI covered on 9 December. An Energy Ministry request for information in July 2026 described an industrial-park \"virtual microgrid\" with an 800 kW, 3,344 kWh battery linked to a cloud platform. SolarEdge, an Israeli company, offers virtual power plant software abroad through partners.",
+        "How much could Israel's homes add? SPFI's illustration, not a forecast: 10,000 home batteries able to deliver 3 kW each, with 70% available at the moment of need, would provide about 21 MW; holding that for two hours needs 42 MWh, after reserves for blackouts, local line limits and outages. That is small next to the 1,500 MW of grid batteries awarded in 2025, but it sits exactly where the evening peak and local congestion are. The useful test is a measured one: a single town or industrial zone, a fixed evening window, and published results on how much was delivered and at what cost.",
+        "What SPFI will watch: whether the final storage policy creates an aggregator role and how Noga will measure and pay for it; what replaces the low-voltage storage tariff after December 2026; whether the Electricity Authority's coming rooftop decisions reward evening export; and the first Israeli event that dispatches home or business batteries together and publishes the result."
+      ],
+      "he": [
+        "בערב 9 בספטמבר 2026, בגל חום, שלחו Sunrun ו־Tesla יותר מ־580 מגה־ואט בשיא לרשת של קליפורניה מיותר מ־140,000 סוללות ביתיות, בחלון של שלוש שעות. כ־110,000 מהן היו Powerwall של Tesla, שסיפקו 517 מגה־ואט; השאר באו מיצרנים אחרים. החברות כינו את זה ההפעלה הגדולה ביותר של תחנת כוח מבוזרת שתועדה אי פעם. ״הסוללות הביתיות המבוזרות של Sunrun פועלות בהיקף גדול מתחנות שיא רבות יחד,״ אמרה מנכ״לית Sunrun, מרי פאוול. המספר הוא שיא, לא 580 מגה־ואט שהוחזקו שלוש שעות, אבל זה הספק מדוד מסוללות במוסכים של אנשים, לא תחזית.",
+        "[[vpp|תחנת כוח וירטואלית]] היא תוכנה, חוזים ומונים. [[aggregator|מצרף]] רושם סוללות של לקוחות, ולפעמים דודי מים, תרמוסטטים, מטעני רכב חשמלי או סולארי על הגג. כשהרשת במחסור הוא מורה להם לפרוק או לצרוך פחות, מודד את התוצאה מול הדפוס הרגיל של כל בית או מול המונה שלו, ומחלק את התשלום עם הבעלים. מה הוא יכול למכור תלוי בשוק: אנרגיה, התחייבות להספק בשיא, איזון מהיר, או הקלה לקו עמוס אחד. סוללות ששמורות לגיבוי בהפסקות חשמל ולקוחות שבוחרים לצאת מקטינים את מה שבאמת זמין.",
+        "המגזר גדל, אם כי לא באופן אחיד. Wood Mackenzie ספרה בנובמבר 2026 ‏47.2 ג׳יגה־ואט של הספק גמיש מאחורי המונה בתחנות כוח וירטואליות בצפון אמריקה, עלייה של 25.9% בשנה; מספר הפריסות והתוכניות גדל בפחות מ־15%. דוח Liftoff של משרד האנרגיה האמריקאי מ־2025 התווה מסלול של 80 עד 160 ג׳יגה־ואט עד 2030, ‏10% עד 20% מהביקוש בשיא, בשווי של כ־10 מיליארד דולר בשנה בהוצאות שנחסכו. ב־2023 העריכה Brattle Group שתחנת כוח וירטואלית של 400 מגה־ואט עולה לחברת חשמל 40% עד 60% מתחנת שיא בגז או מסוללה בקנה מידה גדול.",
+        "כמה תוכניות כבר מפרסמות תוצאות מדודות. בטקסס, בפיילוט של ERCOT למשאבים מבוזרים מצורפים, הוכשרו 293 מגה־ואט מתחת לתקרה של 500 מגה־ואט בסוף ספטמבר 2026. Base Power, שמתקינה סוללות בבתים בטקסס, גייסה באוגוסט מיליארד דולר לפי שווי של 13 מיליארד ומדווחת על יותר מ־500 מגה־ואט־שעה בצי שלה. בפוארטו ריקו נרשמו כ־81,000 לקוחות עם כ־500 מגה־ואט של סוללות לתוכנית שיתוף הסוללות של LUMA, שהפעילה 49 אירועים בין יוני לאוקטובר 2025 וסיפקה בממוצע 33 מגה־ואט, לעיתים קרובות כדי למנוע הפסקות חשמל מתגלגלות, לפי IEEFA. בגרמניה מדווחת Next Kraftwerke על 15,541 מגה־ואט של הספק מחובר ב־14,375 יחידות, ופלטפורמת Kraken של Octopus Energy דיווחה בדצמבר 2025 על יותר מ־5.7 ג׳יגה־ואט בשליטתה, כולל 2.5 ג׳יגה־ואט של גמישות ביתית. אלה מדדים שונים של דברים שונים, ואין לדרג אותם זה מול זה.",
+        "הספקות נוגעים לאספקה בפועל. סטיבן קסטלו ממשרד הסנגור הציבורי של קליפורניה הזהיר במרץ 2026 שתחנות כוח וירטואליות ״אינן כדור כסף״ ושספירת סוללות שכבר מחויבות לתוכניות אחרות ״מציגה ביתר את ההספק הזמין לרשת.״ הוא הזכיר את אוגוסט 2020, כשתוכניות צמצום ביקוש של צדדים שלישיים סיפקו 41% ו־25% מהצפוי ביומיים של הפסקות מתגלגלות, לעומת 81% ו־85% בתוכניות של חברות החשמל. ״אנחנו יודעים כמה סוללות רשומות, אבל לא בטוח מה נקבל,״ אמר בריאנט קומו מ־Hawaiian Electric ביוני, ונתן דוגמה של 100 מגה־ואט רשומים שמספקים 60 עד 80 מגה־ואט. באוסטרליה הותקנו יותר מ־507,000 סוללות ביתיות בסבסוד פדרלי עד אוגוסט 2026, אבל רק כ־10% מבעלי הסוללות הצטרפו לתחנת כוח וירטואלית, לפי סקר של Energy Consumers Australia.",
+        "התשלום עדיין הוא צוואר הבקבוק בארה״ב. צו 2222 של FERC, שהוצא ב־2020, מחייב את מפעילי הרשת האזוריים לאפשר לצבירים של 100 קילו־ואט לפחות למכור בשווקים הסיטונאיים, אבל כל מפעיל קובע לוח זמנים משלו, ושוק ההספק של PJM ייפתח להם רק מפברואר 2027. דוח של המעבדה הלאומית הצפון־מערבית של האוקיינוס השקט ממאי 2026 מצא שלאף מדינה עדיין אין מסגרת שלמה לתיאום בין חברות החלוקה לבין המצרפים. חלק גדול מהשיא של קליפורניה עבר דרך תוכניות חירום של המדינה, לא דרך השוק הסיטונאי.",
+        "לישראל יש את הגגות אבל לא את השוק. אסטרטגיית הגגות של משרד האנרגיה מפברואר 2026 סופרת כ־35,000 בתים עם סולארי, כ־560 מגה־ואט, ומכוונת ל־100,000 נוספים עד 2030, כ־1.6 ג׳יגה־ואט בסך הכול. למעטים מהבתים האלה יש סוללות. טיוטת מדיניות האגירה של המשרד מנובמבר 2026 קובעת שאגירה ביתית נדירה ושאין מסגרת לצירוף אגירה קטנה, ולכן היא שקופה לנגה, מנהל המערכת; היא מציעה להכיר במצרפים כמשתתפי שוק. היום מערכת ביתית או עסקית במסלול המהיר רשאית לשלוח לרשת לא יותר מ־15 קילו־ואט, והתעריף הנוסף לסולארי עם אגירה במתח נמוך פג בסוף 2026. הרפורמה בשוק אספקת החשמל שנתנה רישיונות ל״ספקים וירטואליים״, 48 רישיונות שמתוכם 22 פעילים בדצמבר 2025 לפי נגה, מאפשרת לחברות למכור חשמל בלי להחזיק תחנות. היא לא נותנת להן זכות להפעיל סוללות של לקוחות.",
+        "הצעדים הישראליים הראשונים קטנים ומקומיים. nGrid, ספק מורשה שמנהל סוללות מאחורי המונה עם תוכנה משלו, אמרה ל״גלובס״ באפריל 2026 שהיא מנהלת כ־25 ג׳יגה־ואט־שעה בשנה; המנכ״לית שלה, עדי חכמון, תיארה את הרעיון כ״היקף של תחנות כוח גדולות בלי צורך להחזיק קרקע.״ בדצמבר חתמה עם ארבה פאוור וקיבוץ חצרים על הפעלת סוללה של יותר מ־60 מגה־ואט־שעה בתוך רשת הקיבוץ, ש־SPFI סיקרה ב־9 בדצמבר. בקשה לקבלת מידע של משרד האנרגיה מיולי 2026 תיארה ״מיקרוגריד וירטואלי״ בפארק תעשייה עם סוללה של 800 קילו־ואט ו־3,344 קוט״ש המחוברת לפלטפורמת ענן. SolarEdge הישראלית מציעה בחו״ל תוכנה לתחנות כוח וירטואליות דרך שותפים.",
+        "כמה יכולים הבתים בישראל להוסיף? המחשה של SPFI, לא תחזית: 10,000 סוללות ביתיות שיכולות לספק 3 קילו־ואט כל אחת, ש־70% מהן זמינות ברגע הנדרש, יספקו כ־21 מגה־ואט; כדי להחזיק את זה שעתיים צריך 42 מגה־ואט־שעה, אחרי שמירה לגיבוי, מגבלות קווים מקומיים ותקלות. זה מעט לצד 1,500 מגה־ואט של סוללות רשת שהוענקו ב־2025, אבל זה יושב בדיוק במקום של שיא הערב והעומסים המקומיים. המבחן המועיל הוא מבחן מדוד: עיר אחת או אזור תעשייה אחד, חלון ערב קבוע, ותוצאות מפורסמות על כמה סופק ובאיזו עלות.",
+        "מה SPFI תעקוב אחריו: האם מדיניות האגירה הסופית תיצור תפקיד של מצרף ואיך נגה תמדוד אותו ותשלם לו; מה יחליף את תעריף האגירה במתח נמוך אחרי דצמבר 2026; האם החלטות הגגות הבאות של רשות החשמל יתגמלו ייצוא בשעות הערב; והאירוע הישראלי הראשון שמפעיל יחד סוללות ביתיות או עסקיות ומפרסם את התוצאה."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://investors.sunrun.com/news-events/press-releases/detail/381/sunrun-and-tesla-dispatch-580-megawatts-to-californias",
+        "name": "Sunrun: Sunrun and Tesla dispatch 580 megawatts to California's grid (21 Sep 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/sunrun-and-tesla-deliver-record-580mw-to-california-grid-amid-heatwave/",
+        "name": "Energy-Storage.news: Sunrun and Tesla deliver record 580 MW (22 Sep 2026)"
+      },
+      {
+        "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-25.9-year-over-year-to-reach-47.2-gw-according-to-wood-mackenzie",
+        "name": "Wood Mackenzie: VPP capacity reaches 47.2 GW (18 Nov 2026)"
+      },
+      {
+        "url": "https://www.energy.gov/technologycommercialization/articles/us-department-energy-releases-new-reports-highlighting",
+        "name": "US Department of Energy: Liftoff reports, VPP update (10 Jan 2025)"
+      },
+      {
+        "url": "https://www.brattle.com/real-reliability/",
+        "name": "Brattle Group: Real Reliability, the value of virtual power (3 May 2023)"
+      },
+      {
+        "url": "https://www.ercot.com/files/docs/2026/09/30/ERCOT-ADER-Update-Senate-Business-and-Commerce-September-30-2026.pdf",
+        "name": "ERCOT: ADER pilot update to the Texas Senate (30 Sep 2026)"
+      },
+      {
+        "url": "https://energy-storage.news/base-power-raises-another-us1-billion-in-series-d-financing-for-us-residential-bess/",
+        "name": "Energy-Storage.news: Base Power raises $1 billion (5 Aug 2026)"
+      },
+      {
+        "url": "https://ieefa.org/resources/puerto-ricos-virtual-power-plant-contributes-grid-reliability-during-summer-peak",
+        "name": "IEEFA: Puerto Rico's virtual power plant during the summer peak (16 Dec 2025)"
+      },
+      {
+        "url": "https://www.next-kraftwerke.com/vpp",
+        "name": "Next Kraftwerke: virtual power plant figures, Q4 2025 (checked 20 Dec 2026)"
+      },
+      {
+        "url": "https://www.kraken.tech/press-releases/kraken-overtakes-europes-largest-coal-plant",
+        "name": "Kraken: overtakes Europe's largest coal plant (16 Dec 2025)"
+      },
+      {
+        "url": "https://publicadvocatesa.cpuc.ca.gov/press-room/commentary/260310-virtual-power-plants-opportunities-constraints-and-ratepayer-considerations",
+        "name": "California Public Advocates Office, Stephen Castello: virtual power plants (10 Mar 2026)"
+      },
+      {
+        "url": "https://irving.dartmouth.edu/news/2026/06/viewpoints-distributed-energy-resources-utility-perspectives",
+        "name": "Dartmouth Irving Institute: utility perspectives on distributed energy (25 Jun 2026)"
+      },
+      {
+        "url": "https://www.energy-storage.news/australias-cheaper-home-batteries-program-officially-passes-500000-installations/",
+        "name": "Energy-Storage.news: Australia passes 500,000 subsidised home batteries (17 Aug 2026)"
+      },
+      {
+        "url": "https://www.energymagazine.com.au/400000-home-batteries-installed-but-barely-a-vpp-in-sight/",
+        "name": "Energy magazine: home batteries installed, but barely a VPP in sight (19 May 2026)"
+      },
+      {
+        "url": "https://ferc.gov/media/ferc-order-no-2222-fact-sheet",
+        "name": "FERC: Order No. 2222 fact sheet (2020)"
+      },
+      {
+        "url": "https://www.pnnl.gov/publications/ferc-order-2222-der-policy-and-implementation-report-january-2026",
+        "name": "PNNL: FERC Order 2222 policy and implementation report (7 May 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/reports/solar-roofs-160226/he/solar-roofs-feb-2026.pdf#page=6",
+        "name": "Ministry of Energy and Infrastructure: rooftop solar strategy, pp. 6-7 (Feb 2026, Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf#page=12",
+        "name": "Ministry of Energy and Infrastructure: draft energy storage policy, aggregation, p. 12 (Nov 2026, Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/72708/he/Files_Hachlatot_72708_nisp_d_divrei_hesber.pdf",
+        "name": "Electricity Authority: Decision 72708, explanatory note on capacity tenders for virtual suppliers (27 Nov 2025, Hebrew)"
+      },
+      {
+        "url": "https://www.noga-iso.co.il/media/0f3l30vy/סטטוס-ניודים-למספקים-פרטיים-102025.pdf",
+        "name": "Noga: status of customers moving to private suppliers (Oct 2025, Hebrew)"
+      },
+      {
+        "url": "https://en.globes.co.il/en/article-1001540745",
+        "name": "Globes: nGrid manages behind-the-meter batteries (23 Apr 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/tender-11-2026/he/RFI%2011-26-annex-b.pdf",
+        "name": "Ministry of Energy and Infrastructure: RFI 11/2026, annex B, industrial-park virtual microgrid (19 Jul 2026, Hebrew)"
+      },
+      {
+        "url": "https://www.axle.energy/nl/blog/solaredge-from-a-uk-trial-to-flexibility-across-markets-and-borders",
+        "name": "Axle Energy: SolarEdge, from a UK trial to flexibility across markets (18 Aug 2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-hatzerim-kibbutz-battery-ngrid/",
+        "name": "SPFI: The kibbutz that wants to become a battery market (9 Dec 2026)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-storage-policy-tama1-amendment/",
+        "name": "SPFI: Israel's batteries, from about 1 GW today to a planned 9 GW by 2030 (20 Dec 2026)"
+      }
+    ],
+    "glossary": [
+      {
+        "id": "vpp",
+        "term": {
+          "en": "Virtual power plant",
+          "he": "תחנת כוח וירטואלית"
+        },
+        "definition": {
+          "en": "many small batteries, appliances or rooftop systems that software controls together, so the grid can call on them like one power plant.",
+          "he": "הרבה סוללות, מכשירים או מערכות גג קטנות שתוכנה מפעילה יחד, כך שהרשת יכולה לקרוא להן כמו לתחנת כוח אחת."
+        }
+      },
+      {
+        "id": "aggregator",
+        "term": {
+          "en": "Aggregator",
+          "he": "מצרף"
+        },
+        "definition": {
+          "en": "a company that signs up many small customers, bundles their flexibility and sells it to the grid or the market on their behalf.",
+          "he": "חברה שרושמת לקוחות קטנים רבים, מאגדת את הגמישות שלהם ומוכרת אותה לרשת או לשוק בשמם."
+        }
+      }
+    ],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "dots",
+        "title": {
+          "en": "North America’s virtual power plants, against the 2030 pathway",
+          "he": "תחנות הכוח הווירטואליות של צפון אמריקה, מול המסלול ל־2030"
+        },
+        "subtitle": {
+          "en": "Flexible capacity in virtual power plants, GW",
+          "he": "הספק גמיש בתחנות כוח וירטואליות, ג׳יגה־ואט"
+        },
+        "xmin": 2023.6,
+        "xmax": 2030.4,
+        "ticks": [
+          {
+            "x": 2024,
+            "label": "2024"
+          },
+          {
+            "x": 2026,
+            "label": "2026"
+          },
+          {
+            "x": 2028,
+            "label": "2028"
+          },
+          {
+            "x": 2030,
+            "label": "2030"
+          }
+        ],
+        "panels": [
+          {
+            "min": 0,
+            "max": 170,
+            "height": 240,
+            "series": [
+              {
+                "tone": "accent",
+                "line": true,
+                "points": [
+                  {
+                    "x": 2024,
+                    "v": 33,
+                    "display": {
+                      "en": "33",
+                      "he": "33"
+                    },
+                    "label": "below"
+                  },
+                  {
+                    "x": 2025,
+                    "v": 37.5,
+                    "display": {
+                      "en": "37.5",
+                      "he": "37.5"
+                    }
+                  },
+                  {
+                    "x": 2026,
+                    "v": 47.2,
+                    "display": {
+                      "en": "47.2 GW",
+                      "he": "47.2 ג׳יגה־ואט"
+                    },
+                    "label": "end",
+                    "strong": true
+                  }
+                ]
+              },
+              {
+                "tone": "second",
+                "hollow": true,
+                "points": [
+                  {
+                    "x": 2030,
+                    "v": 80,
+                    "display": {
+                      "en": "80",
+                      "he": "80"
+                    },
+                    "label": "start"
+                  },
+                  {
+                    "x": 2030,
+                    "v": 160,
+                    "display": {
+                      "en": "160",
+                      "he": "160"
+                    },
+                    "label": "start"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "tone": "accent",
+            "label": {
+              "en": "Wood Mackenzie count, by report year",
+              "he": "ספירת Wood Mackenzie, לפי שנת הדוח"
+            }
+          },
+          {
+            "tone": "second",
+            "hollow": true,
+            "label": {
+              "en": "DOE pathway range for 2030, not a measurement",
+              "he": "טווח המסלול של משרד האנרגיה ל־2030, לא מדידה"
+            }
+          }
+        ],
+        "note": {
+          "en": "Capacity enrolled is not capacity delivered: utilities report receiving 60% to 80% of enrolled batteries in some programmes.",
+          "he": "הספק רשום אינו הספק שסופק: חברות חשמל מדווחות על קבלה של 60% עד 80% מהסוללות הרשומות בחלק מהתוכניות."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Wood Mackenzie, 18 Nov 2026",
+              "he": "Wood Mackenzie, ‏18 בנובמבר 2026"
+            },
+            "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-25.9-year-over-year-to-reach-47.2-gw-according-to-wood-mackenzie"
+          },
+          {
+            "label": {
+              "en": "Utility Dive, 27 Jan 2026",
+              "he": "Utility Dive, ‏27 בינואר 2026"
+            },
+            "url": "https://utilitydive.com/news/in-2026-virtual-power-plants-must-scale-or-risk-being-left-behind/810321"
+          },
+          {
+            "label": {
+              "en": "DOE VPP Liftoff fact sheet",
+              "he": "דף עובדות Liftoff של משרד האנרגיה"
+            },
+            "url": "https://liftoff.energy.gov/wp-content/uploads/2025/01/VPPS.pdf"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "kind": "bars",
+        "title": {
+          "en": "Measured results are counted in tens to hundreds of MW",
+          "he": "תוצאות מדודות נספרות בעשרות עד מאות מגה־ואט"
+        },
+        "subtitle": {
+          "en": "Named programmes and events, MW; different measures, not a ranking",
+          "he": "תוכניות ואירועים בשם, מגה־ואט; מדדים שונים, לא דירוג"
+        },
+        "max": 600,
+        "groups": [
+          {
+            "label": {
+              "en": "Measured",
+              "he": "נמדד"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "California, Sunrun and Tesla",
+                  "he": "קליפורניה, Sunrun ו־Tesla"
+                },
+                "detail": {
+                  "en": "peak during a 3-hour window, 9 Sep 2026",
+                  "he": "שיא בחלון של 3 שעות, 9 בספטמבר 2026"
+                },
+                "value": 580,
+                "display": {
+                  "en": "580 MW",
+                  "he": "580 מגה־ואט"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Texas, ERCOT pilot",
+                  "he": "טקסס, הפיילוט של ERCOT"
+                },
+                "detail": {
+                  "en": "qualified under a 500 MW cap, Sep 2026",
+                  "he": "הוכשרו מתחת לתקרה של 500 מגה־ואט, ספטמבר 2026"
+                },
+                "value": 293,
+                "display": {
+                  "en": "293 MW",
+                  "he": "293 מגה־ואט"
+                },
+                "tone": "second"
+              },
+              {
+                "name": {
+                  "en": "Puerto Rico, LUMA",
+                  "he": "פוארטו ריקו, LUMA"
+                },
+                "detail": {
+                  "en": "average per event, 49 events in 2025; about 500 MW enrolled",
+                  "he": "ממוצע לאירוע, 49 אירועים ב־2025; כ־500 מגה־ואט רשומים"
+                },
+                "value": 33,
+                "display": {
+                  "en": "33 MW",
+                  "he": "33 מגה־ואט"
+                },
+                "tone": "second"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Israel, illustration only",
+              "he": "ישראל, המחשה בלבד"
+            },
+            "bars": [
+              {
+                "name": {
+                  "en": "10,000 home batteries",
+                  "he": "10,000 סוללות ביתיות"
+                },
+                "detail": {
+                  "en": "3 kW each, 70% available; SPFI arithmetic",
+                  "he": "3 קילו־ואט כל אחת, 70% זמינות; חישוב SPFI"
+                },
+                "value": 21,
+                "display": {
+                  "en": "≈21 MW",
+                  "he": "כ־21 מגה־ואט"
+                },
+                "tone": "context",
+                "hollow": true
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Sunrun, 21 Sep 2026",
+              "he": "Sunrun, ‏21 בספטמבר 2026"
+            },
+            "url": "https://investors.sunrun.com/news-events/press-releases/detail/381/sunrun-and-tesla-dispatch-580-megawatts-to-californias"
+          },
+          {
+            "label": {
+              "en": "ERCOT, 30 Sep 2026",
+              "he": "ERCOT, ‏30 בספטמבר 2026"
+            },
+            "url": "https://www.ercot.com/files/docs/2026/09/30/ERCOT-ADER-Update-Senate-Business-and-Commerce-September-30-2026.pdf"
+          },
+          {
+            "label": {
+              "en": "IEEFA, 16 Dec 2025",
+              "he": "IEEFA, ‏16 בדצמבר 2025"
+            },
+            "url": "https://ieefa.org/resources/puerto-ricos-virtual-power-plant-contributes-grid-reliability-during-summer-peak"
+          }
+        ]
       }
     ]
   },
