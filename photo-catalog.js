@@ -2068,3 +2068,40 @@ Object.assign(assignments, {
   "small-modular-reactors-reality-check-israel-2026": "r87-small-modular-reactors-reality-check-israel-2026",
   "virtual-power-plants-home-batteries-israel-2026": "r87-virtual-power-plants-home-batteries-israel-2026"
 });
+
+// Radar batch, 22 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "building-batteries-instead-of-diesel-generators": null,
+  "how-far-can-you-concentrate-sunlight": null
+});
+
+// Round 89 photos (22 Dec 2026): real photos, illustrative, not the buildings or labs in the stories.
+Object.assign(photos, {
+  "r89-building-batteries-instead-of-diesel-generators": {
+    "src": "./assets/photos/r89-building-batteries-instead-of-diesel-generators.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bennett_000168_172465_517712_4578_(35949064824).jpg",
+    "credit": "Christine Bennett / U.S. Department of Energy",
+    "alt": {"en": "Racks of lithium battery units in the electrical room of a house in New York", "he": "מדפים של יחידות סוללה ליתיום בחדר החשמל של בית בניו יורק"},
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "checkedAt": "2026-12-22",
+    "rights": "Public domain (US government work) on Wikimedia Commons; author and licence as listed by SPFI's researcher on 22 Dec 2026 (SPFI could not open the file page itself); resized for the web by SPFI. A home system, not an Israeli apartment building."
+  },
+  "r89-how-far-can-you-concentrate-sunlight": {
+    "src": "./assets/photos/r89-how-far-can-you-concentrate-sunlight.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amonix7700.jpg",
+    "credit": "Mbudzi",
+    "alt": {"en": "A large Amonix 7700 concentrator solar tracker in Las Vegas, with a yellow sports car parked underneath", "he": "עוקב סולארי מרכז גדול מדגם Amonix 7700 בלאס וגאס, ומכונית ספורט צהובה חונה מתחתיו"},
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-22",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 22 Dec 2026 (SPFI could not open the file page itself); resized for the web by SPFI. A 2009 Amonix system, not Ben-Gurion University's laboratory."
+  }
+});
+Object.assign(assignments, {
+  "building-batteries-instead-of-diesel-generators": "r89-building-batteries-instead-of-diesel-generators",
+  "how-far-can-you-concentrate-sunlight": "r89-how-far-can-you-concentrate-sunlight"
+});

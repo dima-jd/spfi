@@ -146,6 +146,13 @@
       "trending"
     ]
   },
+  "building-batteries-instead-of-diesel-generators": {
+    "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "california-solar-curtailment-april-2026": {
     "section": null,
     "scope": "international",
@@ -316,6 +323,13 @@
   },
   "heliatek-helianova-bonded-facade": {
     "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "how-far-can-you-concentrate-sunlight": {
+    "section": "innovation-research",
     "scope": "international",
     "groups": [
       "secondary"
