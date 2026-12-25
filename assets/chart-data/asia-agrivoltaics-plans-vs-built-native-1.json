@@ -147,5 +147,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "historical-partial",
+      "source": "SPFI-R77-verification-and-chart-notes.txt, section 5, header Checked 20 December 2026",
+      "scope": "India TERI 36/37.54 MW and Bangladesh BIGD 98 kW and Korea trade reporting 29/12.4 MW were read; Israeli AGRO count from a separate snapshot and full date not asserted here."
+    }
+  ]
 }

@@ -67,6 +67,16 @@
   "id": "google-minnesota-iron-air-battery-100-hours-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://www.energy-storage.news/google-minnesota-data-centre-energy-deal-includes-30gwh-multi-day-iron-air-batteries-from-form-energy/ ; https://newsroom.xcelenergy.com/news/xcel-energy-to-power-new-google-data-center-in-minnesota",
+      "scope": "Cited article and issuer release confirm 1,400 MW wind, 200 MW PV and 300 MW/30 GWh storage, announced not operational."
+    }
+  ]
 }

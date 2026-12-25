@@ -146,5 +146,15 @@
   "originalAsset": {
     "en": "/assets/charts/tatl-233-planning-stages-en.svg",
     "he": "/assets/charts/tatl-233-planning-stages-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-19",
+      "kind": "historical-partial",
+      "source": "Published article and chart note: register showed online objections not active on 19 Dec (researcher report)",
+      "scope": "Current objection status was checked, not the entire staged sequence or all source documents."
+    }
+  ]
 }

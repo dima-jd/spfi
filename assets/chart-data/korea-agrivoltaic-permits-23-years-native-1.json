@@ -99,6 +99,16 @@
   "id": "korea-agrivoltaic-permits-23-years-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-20",
+  "originalAsset": null,
+  "originalSourceCheckDate": "2026-12-20",
+  "sourceCheckType": "archived-source-check",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "archived-source-check",
+      "source": "SPFI-R77-verification-and-chart-notes.txt, section 1, header Checked 20 December 2026",
+      "scope": "MAFRA release temporary land-use term, plus Israeli ILA sections 7.3.1, 7.3.3 and 7.3.14(d) establish 24 years; planning and tariff notes checked there."
+    }
+  ]
 }

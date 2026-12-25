@@ -152,9 +152,19 @@
   "id": "tomato-yield-loss-by-shade",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
-  "checkedDate": null,
+  "checkedDate": "2026-12-25",
   "originalAsset": {
     "en": "/assets/charts/tomato-yield-loss-by-shade-en.svg",
     "he": "/assets/charts/tomato-yield-loss-by-shade-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://tomatonews.com/research-growing-processing-tomatoes-under-solar-panels/ — Key Results",
+      "scope": "Cited secondary source explicitly supports 40–55%, 10–20%, little/no loss; primary paper not independently rechecked here."
+    }
+  ]
 }

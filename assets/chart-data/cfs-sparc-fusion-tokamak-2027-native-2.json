@@ -76,5 +76,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "historical-partial",
+      "source": "SPFI-R84-SPARC-source-brief.txt, section 1/header checked 20 Dec 2026",
+      "scope": "Exact 6 Jan CFS release and 9 Apr tour described; September source is not an exact match."
+    }
+  ]
 }

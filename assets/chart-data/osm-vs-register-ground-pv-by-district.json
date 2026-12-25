@@ -219,5 +219,15 @@
   "originalAsset": {
     "en": "/assets/charts/osm-vs-register-ground-pv-by-district-en.svg",
     "he": "/assets/charts/osm-vs-register-ground-pv-by-district-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12",
+      "kind": "historical-partial-month",
+      "source": "Original SVG footer: OSM contributors, ODbL, read Dec 2026; Electricity Authority register file Oct 2026",
+      "scope": "OSM check month only; register publication month is not the date it was read."
+    }
+  ]
 }

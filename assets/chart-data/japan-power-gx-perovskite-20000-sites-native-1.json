@@ -202,6 +202,16 @@
   "id": "japan-power-gx-perovskite-20000-sites-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "SPFI-R91-source-and-photo-credits.txt, Part 1 and Osaka/Fukuoka evidence; source checks 25 Dec 2026; https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/powergx_senryaku_honbun.pdf",
+      "scope": "Government policy §III 2(1)(2) p.11, targets 20,000/5 GW/20 GW; TEPCO 39 panels and unknown MW; AEON 10.56 kW and start schedule corroboration."
+    }
+  ]
 }

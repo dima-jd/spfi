@@ -252,9 +252,19 @@
   "id": "battery-storage-additions-2025-2026",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published bilingual data table attached to original SVG in articles.json",
-  "checkedDate": null,
+  "checkedDate": "2026-12-25",
   "originalAsset": {
     "en": "/assets/charts/battery-storage-additions-2025-2026-en.svg",
     "he": "/assets/charts/battery-storage-additions-2025-2026-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/ — opening figures",
+      "scope": "Cited BNEF H2 2026 report summary confirms 112 GW/307 GWh in 2025; forecast 188 GW/535 GWh in 2026. Recheck only plotted values, not accompanying pack price commentary."
+    }
+  ]
 }

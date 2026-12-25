@@ -61,6 +61,16 @@
   "id": "pakistan-solar-boom-behind-the-meter-native-2",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/ — Ch. 1, Renewables First fills the void",
+      "scope": "Publisher confirms 47 GW cumulative exports and 38 GW estimated deployment as June 2025."
+    }
+  ]
 }

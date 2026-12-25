@@ -136,5 +136,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "historical-partial",
+      "source": "SPFI-R85-Star-Catcher-source-brief.txt, section 2/header checked 20 Dec 2026",
+      "scope": "28 Sep orbital prototype announcement and launch on 1 Oct described; cannot prove every source in plotted sequence was checked."
+    }
+  ]
 }

@@ -135,9 +135,19 @@
   "id": "regace-greenhouse-vs-open-field",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
-  "checkedDate": null,
+  "checkedDate": "2026-12-25",
   "originalAsset": {
     "en": "/assets/charts/regace-greenhouse-vs-open-field-en.svg",
     "he": "/assets/charts/regace-greenhouse-vs-open-field-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://israelagri.com/evaluating-the-sustainability-of-agrovoltaic-systems/ — Results, Fig. 2",
+      "scope": "Author Liron Amdur confirms steel 48/103 kg per kW, capital investment €921/€1,200 per kW, comparison scope."
+    }
+  ]
 }

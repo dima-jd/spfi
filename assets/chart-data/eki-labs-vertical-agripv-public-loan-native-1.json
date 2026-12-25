@@ -79,6 +79,16 @@
   "id": "eki-labs-vertical-agripv-public-loan-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://www.cofides.es/noticias/notas-de-prensa/cofides-concede-prestamo-3-millones-euros-eki-labs-para-combinar-energia",
+      "scope": "Issuer confirms €3.04m, three projects, 7 MW with batteries, vertical bifacial and morning/afternoon output."
+    }
+  ]
 }

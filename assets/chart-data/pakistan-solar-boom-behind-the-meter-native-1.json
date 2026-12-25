@@ -55,6 +55,16 @@
   "id": "pakistan-solar-boom-behind-the-meter-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/ — Executive summary and chapter 1",
+      "scope": "Publisher source confirms FY2023 15 TWh/10% and FY2025 51 TWh/28%, modeled distributed generation."
+    }
+  ]
 }

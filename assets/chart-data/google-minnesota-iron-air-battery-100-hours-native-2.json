@@ -124,5 +124,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12",
+      "kind": "historical-partial-month",
+      "source": "Original article source: Minnesota Public Utilities Commission — data centers, docket 26-170, checked Dec 2026",
+      "scope": "Month precision only; Attorney General source has no historical check date."
+    }
+  ]
 }

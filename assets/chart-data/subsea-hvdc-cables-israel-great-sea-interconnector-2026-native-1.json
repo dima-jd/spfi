@@ -139,5 +139,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "historical-partial",
+      "source": "Original article source note: Great Sea Interconnector: project page, technical data (checked 20 Dec 2026)",
+      "scope": "Project page checked, not listed SAPEI/Nexans/IPTO source depth records."
+    }
+  ]
 }

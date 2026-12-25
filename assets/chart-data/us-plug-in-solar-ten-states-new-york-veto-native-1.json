@@ -260,5 +260,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-22",
+      "kind": "historical-partial",
+      "source": "Original article source note: Bright Saver — plug-in solar state tracker, checked 22 Dec 2026",
+      "scope": "Tracker alone, not all referenced state records."
+    }
+  ]
 }

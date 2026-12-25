@@ -1,4 +1,4 @@
-import {legacyVisual,chartTable,chartInteractions,resolveArticleCharts} from './article-chart-data.js';
+import {legacyVisual,chartTable,chartInteractions,resolveArticleCharts,chartCheckDate} from './article-chart-data.js';
 export {resolveArticleCharts};
 // SPFI charts drawn from data in the page's own type and colours (no picture files).
 // Used by article-reader.js in the browser and by the site builder through Node, so both give the same HTML.
@@ -71,7 +71,7 @@ export function articleChart(chart,lang='en'){
  const t=v=>escape(local(v,lang));
  const src=(chart.sources||[]).filter(s=>local(s.label,lang)).map(s=>{const u=safeURL(s.url);return u?`<a href="${escape(u)}" target="_blank" rel="noopener noreferrer">${t(s.label)}</a>`:t(s.label);}).join('; ');
  const note=local(chart.note,lang);
- const date=chart.checkedDate|| (lang==='he'?'מועד בדיקת המקור לא תועד':'Source-check date not recorded');
+ const date=chartCheckDate(chart,lang);
  const foot=src||note?`<figcaption class="spfi-chart-source">${escape(note)}${note&&src?' ':''}${src?`${lang==='he'?'מקור:':'Source:'} ${src}`:''}</figcaption>`:'';
  const sub=t(chart.subtitle)?`<div class="spfi-chart-sub">${t(chart.subtitle)}</div>`:'';
  const call=t(chart.annotation)?`<div class="spfi-chart-callout">${t(chart.annotation)}</div>`:'';

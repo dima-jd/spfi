@@ -182,9 +182,19 @@
   "id": "bar-ilan-wheat-measurement-setup",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published bilingual data table attached to original SVG in articles.json",
-  "checkedDate": null,
+  "checkedDate": "2026-12-25",
   "originalAsset": {
     "en": "/assets/charts/bar-ilan-wheat-measurement-setup-en.svg",
     "he": "/assets/charts/bar-ilan-wheat-measurement-setup-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://www.mdpi.com/2073-4395/16/16/1530 — Methods §§2.1,2.2 and Figure 1",
+      "scope": "Peer-reviewed source confirms 19 rows, 19 sensors, 8 m separation, 1.7 m height, 17 containers/row, 5 m reference sensor, 5.5 t/ha external benchmark."
+    }
+  ]
 }

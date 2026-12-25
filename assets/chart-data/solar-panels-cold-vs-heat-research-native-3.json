@@ -253,5 +253,15 @@
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
   "checkedDate": null,
-  "originalAsset": null
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "calculation-date",
+      "source": "Original chart source label explicitly says SPFI calculation with pvlib, 20 Dec 2026; R86 research brief dated 20 Dec",
+      "scope": "Date of calculation, not blanket date of source verification; remaining exact source-check date not established."
+    }
+  ]
 }

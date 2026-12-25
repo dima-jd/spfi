@@ -99,9 +99,19 @@
   "id": "clean-investment-h1-2026",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
-  "checkedDate": null,
+  "checkedDate": "2026-12-25",
   "originalAsset": {
     "en": "/assets/charts/clean-investment-h1-2026-en.svg",
     "he": "/assets/charts/clean-investment-h1-2026-he.svg"
-  }
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://rhg.com/research/clean-investment-monitor-global-h1-2026/ — executive summary & Figure 5 discussion",
+      "scope": "Publisher confirms H1 2026 vs H1 2025 clean investment –17%, solar –33%, wind –10%."
+    }
+  ]
 }

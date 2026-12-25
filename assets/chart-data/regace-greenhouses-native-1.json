@@ -101,6 +101,16 @@
   "id": "regace-greenhouses-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-20",
+  "originalAsset": null,
+  "originalSourceCheckDate": "2026-12-20",
+  "sourceCheckType": "archived-source-check",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "archived-source-check",
+      "source": "SPFI-R77-verification-and-chart-notes.txt, section 4, header Checked 20 December 2026",
+      "scope": "All three cited original sources appear in the checked section; 32 kWh/day, tracking +15–20%, cucumber +9.8%, Zemer 1,500 m²."
+    }
+  ]
 }

@@ -94,6 +94,22 @@
   "id": "smartflower-solar-tracker-what-you-buy-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
-  "originalAsset": null
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12",
+      "kind": "historical-partial-month",
+      "source": "Original article source: SmartFlower technical specifications, checked Dec 2026",
+      "scope": "Month precision only. No exact day or date for Connecticut College comparison."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://smartflower.com/tech-specs/ ; https://www.conncoll.edu/news/news-archive/2023/smartflower/",
+      "scope": "Maker specifies 2.5 kWp, 4,000–6,500 kWh, 703 kg; college estimates 5,000 kWh/40%, $35,000 financing."
+    }
+  ]
 }
