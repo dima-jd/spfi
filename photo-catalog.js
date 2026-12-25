@@ -2265,4 +2265,10 @@ Object.assign(photos, {
 });
 Object.assign(assignments, {
   "heliatek-helianova-bonded-facade": "r114-heliatek-heliasol-barcelona"
+
+// Batch 3: December auctions, storage revenue models, Sderot and Tel Aviv tenders: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "germany-italy-solar-auctions-december-2026": null,
+  "three-ways-to-pay-for-a-battery-israel-italy-romania": null,
+  "sderot-tel-aviv-two-ways-city-buys-solar": null
 });

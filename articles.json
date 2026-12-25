@@ -3920,6 +3920,270 @@
     "images": []
   },
   {
+    "id": "germany-italy-solar-auctions-december-2026",
+    "topic": "industry",
+    "title": {
+      "en": "Germany and Italy auctioned solar in the same week. Israel is about to auction room on the wire instead",
+      "he": "גרמניה ואיטליה ערכו מכרזי סולאר באותו שבוע. ישראל עומדת לערוך מכרז על מקום ברשת"
+    },
+    "excerpt": {
+      "en": "On 22 December Germany awarded 2,231 MW of solar at an average 4.48 euro cents per kWh, and Italy awarded 3,414 MW at an average 61.4 euros per MWh. Both auctions hand out support money. Israel's new rooftop rules, decided by the Electricity Authority the same week, will instead make mid-size roofs compete for scarce grid capacity from 2028.",
+      "he": "ב־22 בדצמבר גרמניה העניקה 2,231 מגה־ואט סולארי במחיר ממוצע של 4.48 סנט אירו לקוט״ש, ואיטליה העניקה 3,414 מגה־ואט במחיר ממוצע של 61.4 אירו למגה־ואט־שעה. בשני המכרזים מחלקים כסף תמיכה. הכללים החדשים לגגות בישראל, שרשות החשמל הכריעה בהם באותו שבוע, יגרמו במקום זה לגגות בינוניים להתחרות על קיבולת רשת מוגבלת החל מ־2028."
+    },
+    "body": {
+      "en": [
+        "In the week before Christmas, Germany and Italy each published the results of a solar auction. On 22 December the Bundesnetzagentur, Germany's grid regulator, awarded 2,231 MW to 247 bids at a volume-weighted average of 4.48 euro cents per kWh. The same day Italy's energy services agency, GSE, published rankings that award 3,413.8 MW to 320 ordinary solar projects at a weighted average of 61.386 euros per MWh, which is about 6.14 cents per kWh. These are awards. None of these plants has been built yet.",
+        "Germany's round, which closed on 1 December, was for ground-mounted solar and solar on structures that are neither buildings nor noise barriers. Bidders offered 4,240 MW in 462 bids for 2,226 MW on offer, almost twice the volume. The regulator excluded 37 bids. Winning bids ranged from 3.00 to 4.77 cents, down from an average of 4.79 cents in the July round. ZfK, a trade paper for German utilities, notes that the average was last lower in February 2018. Bavaria took the largest share, 704 MW from 77 winning bids.",
+        "The German figure is not the money a plant receives. ZfK points out that the award value is the basis for calculating a market premium and is not the same as the premium paid. In simple terms, a winner sells its power on the market and receives a top-up when the market price falls below its award value.",
+        "Italy's auction was the first under its final FER X scheme. GSE received 421 requests for 4,159.6 MW of ordinary solar against a cap of 3,500 MW, according to Energia Oltre, which reported the rankings. Accepted bids ranged from 51.90 to 68.78 euros per MWh, and the last project to get in, the marginal one, bid 68.78. A separate category under the EU's Net-Zero Industry Act, whose rules add non-price criteria such as supply-chain resilience, awarded 254.4 MW at 71.418 euros, about 10 euros more. Wind took 1,423 MW at 84.799 euros. The tariff runs for 20 years of operation, Energia Oltre reports, and Energía Estratégica says the contracts work in both directions: the plant is topped up when prices are low and pays back when they are high.",
+        "Italy also did something Germany did not: it adjusted bids by location. GSE's coefficients moved awarded capacity 86.3 MW towards the north and away from Sicily (51.8 MW less) and the south (64.2 MW less), compared with a ranking on price alone. The average price barely moved, from 61.358 to 61.386 euros. Energía Estratégica reports that Sicilian winners averaged 56.40 euros against 66.01 in the north, and that 12 projects in the south and Sicily, 116 MW, missed out even though they bid below the marginal price. Italy paid slightly more to place solar where it judged it more useful.",
+        "Israel is moving in a different direction. In decision 75705, adopted at its 16 December meeting and published on 20 December, the Electricity Authority set the rules for small and mid-size plants on the low-voltage grid from 2027 to the end of 2031. Tariffs come from a formula, not an auction: the decision's illustrative table gives a 15 kW roof 46.02 agorot per kWh in the first half of 2027, falling about 3% a year. From 1 January 2028 it adds a competition, but not for money. Where room on a local line is scarce, requests that sell under the market model with no premium come first, then those offering the lowest tariff, with discounts from 0% to 50% in steps of 10%. Plants on the fast connection track, mostly homes, stay outside the contest.",
+        "So the three countries are rationing different things. Germany and Italy ration a support budget: the cheapest offers win the right to a premium, and Italy steers some of that money by region. Israel will ration room on the wire: a roof gets connected sooner if it asks for less. Germany is also capping how much power new rooftop systems may feed into the grid, as SPFI reported earlier this month. The tools differ partly because the bottleneck differs. An auction keeps the cost of support down. In Israel, many of the Israel Electric Corporation's answers to connection requests have been negative or partial, especially in the south and the north, Bizportal reported in November, so room on the line is the scarcer thing.",
+        "The prices are not comparable one for one. At about 3.6 shekels to the euro, Germany's average is roughly 16 agorot per kWh and Italy's about 22. Israel's 100 kW rooftop tariff is 37.31 agorot in the first half of 2027, in the decision's illustrative table. But the European figures are for large ground-mounted plants with a market top-up, and the Israeli one is a full fixed payment for exported power from a roof, set by the regulator.",
+        "What SPFI does not know yet: how many of the German and Italian awards will be built, and when; Germany's next round volume; GSE's own results document, which SPFI could not open and read only through two trade reports; the binding Israeli tariffs, which come from the decision's formula and are updated each October; and how the Israel Electric Corporation will run the 2028 capacity competition."
+      ],
+      "he": [
+        "בשבוע שלפני חג המולד פרסמו גרמניה ואיטליה כל אחת תוצאות של מכרז סולארי. ב־22 בדצמבר העניקה ה־Bundesnetzagentur, הרגולטור של רשת החשמל בגרמניה, 2,231 מגה־ואט ל־247 הצעות, במחיר ממוצע משוקלל של 4.48 סנט אירו לקוט״ש. באותו יום פרסמה GSE, סוכנות שירותי האנרגיה של איטליה, דירוגים שמעניקים 3,413.8 מגה־ואט ל־320 פרויקטים סולאריים רגילים, במחיר ממוצע משוקלל של 61.386 אירו למגה־ואט־שעה, כלומר כ־6.14 סנט לקוט״ש. אלה זכיות. אף אחת מהתחנות האלה עוד לא נבנתה.",
+        "הסבב הגרמני, שנסגר ב־1 בדצמבר, היה לסולארי קרקעי ולסולארי על מבנים שאינם בניינים או קירות אקוסטיים. המציעים הגישו 4,240 מגה־ואט ב־462 הצעות, מול 2,226 מגה־ואט שהוצעו, כמעט פי שניים. הרגולטור פסל 37 הצעות. ההצעות הזוכות נעו בין 3.00 ל־4.77 סנט, ירידה מממוצע של 4.79 סנט בסבב יולי. לפי ZfK, עיתון מקצועי של חברות החשמל בגרמניה, הממוצע היה נמוך יותר לאחרונה בפברואר 2018. בוואריה לקחה את הנתח הגדול ביותר, 704 מגה־ואט מ־77 הצעות זוכות.",
+        "המספר הגרמני הוא לא הכסף שתחנה מקבלת. ‏ZfK מציין שערך הזכייה הוא הבסיס לחישוב פרמיית שוק, ואינו זהה לפרמיה שמשולמת. במילים פשוטות, הזוכה מוכר את החשמל שלו בשוק ומקבל השלמה כשמחיר השוק יורד מתחת לערך הזכייה שלו.",
+        "המכרז האיטלקי היה הראשון במסגרת הסופית של תוכנית FER X. ‏GSE קיבלה 421 בקשות ל־4,159.6 מגה־ואט סולארי רגיל, מול תקרה של 3,500 מגה־ואט, לפי Energia Oltre, שדיווח על הדירוגים. ההצעות שהתקבלו נעו בין 51.90 ל־68.78 אירו למגה־ואט־שעה, והפרויקט האחרון שנכנס, השולי, הציע 68.78. קטגוריה נפרדת לפי חוק תעשיית האפס־נטו של האיחוד האירופי, שהכללים שלו מוסיפים קריטריונים שאינם מחיר, כמו חוסן שרשרת האספקה, העניקה 254.4 מגה־ואט ב־71.418 אירו, בערך 10 אירו יותר. הרוח לקחה 1,423 מגה־ואט ב־84.799 אירו. התעריף משולם ל־20 שנות הפעלה, לפי Energia Oltre, ולפי Energía Estratégica החוזים פועלים בשני הכיוונים: התחנה מקבלת השלמה כשהמחירים נמוכים ומחזירה כסף כשהם גבוהים.",
+        "איטליה עשתה גם משהו שגרמניה לא עשתה: היא תיקנה את ההצעות לפי מיקום. המקדמים של GSE הזיזו 86.3 מגה־ואט מההספק שזכה לכיוון הצפון, והרחיקו אותו מסיציליה (51.8 מגה־ואט פחות) ומהדרום (64.2 מגה־ואט פחות), לעומת דירוג לפי מחיר בלבד. המחיר הממוצע כמעט לא זז, מ־61.358 ל־61.386 אירו. לפי Energía Estratégica, הזוכים בסיציליה הציעו בממוצע 56.40 אירו מול 66.01 בצפון, ו־12 פרויקטים בדרום ובסיציליה, 116 מגה־ואט, לא זכו אף שהציעו מתחת למחיר השולי. איטליה שילמה מעט יותר כדי למקם סולארי במקומות שבהם היא העריכה שהוא מועיל יותר.",
+        "ישראל הולכת לכיוון אחר. בהחלטה 75705, שהתקבלה בישיבה ב־16 בדצמבר ופורסמה ב־20 בדצמבר, קבעה רשות החשמל את הכללים למתקנים קטנים ובינוניים ברשת המתח הנמוך מ־2027 עד סוף 2031. התעריפים נקבעים לפי נוסחה ולא במכרז: הטבלה להמחשה בהחלטה נותנת לגג של 15 קילו־ואט 46.02 אגורות לקוט״ש במחצית הראשונה של 2027, עם ירידה של כ־3% בשנה. מ־1 בינואר 2028 היא מוסיפה תחרות, אבל לא על כסף. כשהמקום בקו המקומי מוגבל, בקשות שמוכרות במודל השוק בלי פרמיה קודמות, ואחריהן מי שמציע את התעריף הנמוך ביותר, עם הנחות מ־0% עד 50% בקפיצות של 10%. מתקנים במסלול החיבור המהיר, ברובם בתים, נשארים מחוץ לתחרות.",
+        "כך ששלוש המדינות מקצות דברים שונים. גרמניה ואיטליה מקצות תקציב תמיכה: ההצעות הזולות זוכות בזכות לפרמיה, ואיטליה מכוונת חלק מהכסף לפי אזור. ישראל תקצה מקום בקו: גג יחובר מוקדם יותר אם יבקש פחות. גרמניה גם מגבילה כמה חשמל מערכות גג חדשות יכולות להזרים לרשת, כפי ש־SPFI דיווחה מוקדם יותר החודש. הכלים שונים בין היתר כי צוואר הבקבוק שונה. מכרז מוריד את עלות התמיכה. בישראל, רבות מהתשובות של חברת החשמל לבקשות חיבור היו שליליות או חלקיות, במיוחד בדרום ובצפון, כפי שדיווח ביזפורטל בנובמבר, ולכן מקום בקו הוא המשאב הנדיר יותר.",
+        "המחירים לא ניתנים להשוואה אחד לאחד. בשער של כ־3.6 שקלים לאירו, הממוצע הגרמני הוא בערך 16 אגורות לקוט״ש והאיטלקי כ־22. התעריף הישראלי לגג של 100 קילו־ואט הוא 37.31 אגורות במחצית הראשונה של 2027, לפי הטבלה להמחשה בהחלטה. אבל המספרים האירופיים הם של תחנות קרקעיות גדולות עם השלמה מהשוק, והמספר הישראלי הוא תשלום קבוע מלא על חשמל שמיוצא מגג, שקובע הרגולטור.",
+        "מה SPFI עוד לא יודעת: כמה מהזכיות בגרמניה ובאיטליה ייבנו, ומתי; מה יהיה היקף הסבב הגרמני הבא; את מסמך התוצאות של GSE עצמו, ש־SPFI לא הצליחה לפתוח וקראה רק דרך שני דיווחים מקצועיים; את התעריפים הישראליים המחייבים, שנגזרים מהנוסחה בהחלטה ומתעדכנים בכל אוקטובר; ואיך חברת החשמל תנהל את התחרות על הקיבולת ב־2028."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261222_Solar.html",
+        "name": "Bundesnetzagentur — high level of competition at the solar auction that ended on 1 December 2026, press release, 22 Dec 2026"
+      },
+      {
+        "url": "https://www.zfk.de/energie/solarpark-auktion-zuschlagswert-tief-seit-2018",
+        "name": "ZfK — solar park auction: award value at its lowest since 2018, 22 Dec 2026 (German)"
+      },
+      {
+        "url": "https://energiaoltre.it/fer-x-assegnati-oltre-5-gw-alle-rinnovabili-fotovoltaico-a-614-euro-mwh-eolico-a-848/",
+        "name": "Energia Oltre — FER X: over 5 GW awarded; solar at 61.4 euros/MWh, wind at 84.8, Dec 2026 (Italian)"
+      },
+      {
+        "url": "https://www.energiaestrategica.com/es/notes/italia-adjudica-3-4-gw-solares-a-68-78-mwh-en-la-subasta-fer-x-definitivo-y-prepara-una-nueva-ronda-para-marzo-de-2027",
+        "name": "Energía Estratégica — Italy awards 3.4 GW of solar in the final FER X auction, 23 Dec 2026 (Spanish)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
+        "name": "Electricity Authority — decision 75705, low-voltage regulation 2027 to 2031 and the competitive allocation mechanism, meeting of 16 Dec 2026 (Hebrew, PDF)"
+      },
+      {
+        "url": "https://www.bizportal.co.il/energy/news/article/20048143",
+        "name": "Merav Ard, Bizportal — solar connections fall to the lowest level since 2020, 11 Nov 2026 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-feeder-last-kilowatt-allocation/",
+        "name": "SPFI — Who gets the last kilowatt on a crowded feeder? 19 Dec 2026"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-germany-bundestag-solar-feed-in-caps/",
+        "name": "SPFI — Germany votes to cap how much new solar can feed into the grid, 10 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 4,
+        "kind": "bars",
+        "title": {
+          "en": "What the December auctions cleared at",
+          "he": "באיזה מחיר נסגרו המכרזים של דצמבר"
+        },
+        "subtitle": {
+          "en": "Volume-weighted average award, euros per MWh. Germany pays a market top-up; Italy a two-way contract. Not the same product.",
+          "he": "ממוצע זכייה משוקלל, אירו למגה־ואט־שעה. גרמניה משלמת השלמה לשוק; איטליה חוזה דו־כיווני. לא אותו מוצר."
+        },
+        "groups": [
+          {
+            "bars": [
+              {
+                "name": {
+                  "en": "Germany, ground-mounted solar",
+                  "he": "גרמניה, סולארי קרקעי"
+                },
+                "detail": {
+                  "en": "2,231 MW",
+                  "he": "‏2,231 מגה־ואט"
+                },
+                "value": 44.8,
+                "display": {
+                  "en": "44.8",
+                  "he": "44.8"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Italy, ordinary solar",
+                  "he": "איטליה, סולארי רגיל"
+                },
+                "detail": {
+                  "en": "3,414 MW",
+                  "he": "‏3,414 מגה־ואט"
+                },
+                "value": 61.386,
+                "display": {
+                  "en": "61.4",
+                  "he": "61.4"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Italy, solar under the Net-Zero Industry Act",
+                  "he": "איטליה, סולארי לפי חוק תעשיית האפס־נטו"
+                },
+                "detail": {
+                  "en": "254 MW",
+                  "he": "‏254 מגה־ואט"
+                },
+                "value": 71.418,
+                "display": {
+                  "en": "71.4",
+                  "he": "71.4"
+                },
+                "tone": "second"
+              },
+              {
+                "name": {
+                  "en": "Italy, wind",
+                  "he": "איטליה, רוח"
+                },
+                "detail": {
+                  "en": "1,423 MW",
+                  "he": "‏1,423 מגה־ואט"
+                },
+                "value": 84.799,
+                "display": {
+                  "en": "84.8",
+                  "he": "84.8"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Bundesnetzagentur, 22 Dec 2026; GSE results as reported by Energia Oltre",
+              "he": "‏Bundesnetzagentur, ‏22 בדצמבר 2026; תוצאות GSE כפי שדווחו ב־Energia Oltre"
+            },
+            "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261222_Solar.html"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "kind": "figures",
+        "title": {
+          "en": "How Italy's location coefficients moved solar awards",
+          "he": "איך מקדמי המיקום של איטליה הזיזו את זכיות הסולארי"
+        },
+        "subtitle": {
+          "en": "Awarded capacity compared with a ranking on price alone, ordinary solar",
+          "he": "ההספק שזכה לעומת דירוג לפי מחיר בלבד, סולארי רגיל"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Change in awarded capacity",
+              "he": "שינוי בהספק שזכה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "+86.3 MW",
+                  "he": "‏+86.3 מגה־ואט"
+                },
+                "label": {
+                  "en": "North",
+                  "he": "צפון"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "−51.8 MW",
+                  "he": "‏−51.8 מגה־ואט"
+                },
+                "label": {
+                  "en": "Sicily",
+                  "he": "סיציליה"
+                },
+                "tone": "warm"
+              },
+              {
+                "value": {
+                  "en": "−64.2 MW",
+                  "he": "‏−64.2 מגה־ואט"
+                },
+                "label": {
+                  "en": "South",
+                  "he": "דרום"
+                },
+                "tone": "warm"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Effect on price",
+              "he": "ההשפעה על המחיר"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "61.386",
+                  "he": "61.386"
+                },
+                "label": {
+                  "en": "Average with coefficients, euros per MWh",
+                  "he": "ממוצע עם המקדמים, אירו למגה־ואט־שעה"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "61.358",
+                  "he": "61.358"
+                },
+                "label": {
+                  "en": "Average on price alone",
+                  "he": "ממוצע לפי מחיר בלבד"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "GSE results as reported by Energia Oltre and Energía Estratégica, Dec 2026",
+              "he": "תוצאות GSE כפי שדווחו ב־Energia Oltre וב־Energía Estratégica, דצמבר 2026"
+            },
+            "url": "https://energiaoltre.it/fer-x-assegnati-oltre-5-gw-alle-rinnovabili-fotovoltaico-a-614-euro-mwh-eolico-a-848/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "germany-plug-in-solar-israel-route",
     "topic": "industry",
     "title": {
@@ -11714,6 +11978,184 @@
     ]
   },
   {
+    "id": "sderot-tel-aviv-two-ways-city-buys-solar",
+    "topic": "industry",
+    "title": {
+      "en": "Sderot buys the solar systems. Tel Aviv buys a discount on its power bill",
+      "he": "שדרות קונה את המערכות הסולאריות. תל אביב קונה הנחה בחשבון החשמל"
+    },
+    "excerpt": {
+      "en": "Two municipal tenders published in late December show opposite ways for an Israeli city to get value from solar. Sderot's economic company wants up to three contractors per chapter to build solar, batteries and canopies it would pay for and own. Tel Aviv–Yafo's economic development authority wants a private supplier to sell the city power at a discount, with an option, which the city does not promise to use, to build on city property.",
+      "he": "שני מכרזים עירוניים שפורסמו בסוף דצמבר מראים שתי דרכים הפוכות שבהן עיר בישראל יכולה להפיק ערך מסולאר. החברה הכלכלית של שדרות מבקשת עד שלושה קבלנים בכל פרק שיקימו מערכות סולאריות, סוללות וקירויים שהיא תשלם עליהם ותחזיק בהם. הרשות לפיתוח כלכלי של תל אביב–יפו מבקשת ספק פרטי שימכור לעירייה חשמל בהנחה, עם אופציה, שהעירייה לא מתחייבת לממש, להקים מתקנים בנכסי העירייה."
+    },
+    "body": {
+      "en": [
+        "Earlier this month SPFI compared four municipal energy tenders and asked what each city was actually buying. Two more appeared in the last week of December, and they sit at opposite ends. Sderot wants to buy solar systems and own them. Tel Aviv–Yafo wants to buy electricity more cheaply and leave the building, if any, to someone else. Neither has a winner, and nothing has been built under either.",
+        "Tender 34/2026 from the Economic Development Company of Sderot went on sale on 24 December. It is a framework for four kinds of work: solar systems, battery storage, maintenance, and steel canopies over car parks and sports fields that would carry panels. The company wants up to three contractors for each chapter. Bidders price one installed kilowatt of solar, one kilowatt-hour of storage, maintenance and one square metre of canopy. Price is worth 70 points and quality 30. When a site is ready, the company asks its framework contractors for a quote that may not exceed their tender price, and the cheapest gets the design order.",
+        "The scale is stated, and so is the money gap. The company says it is examining about 15.6 MW of solar and 62,000 square metres of canopies, 49,000 of them low and 13,000 high, worth an estimated 130 million shekels. It also says plainly that it does not have the resources to fund all of that, and that by the end of 2027 it may be able to buy about 90 million shekels' worth, an estimate it calls non-binding. It promises no minimum volume.",
+        "The batteries are meant for emergencies as well as for solar. The tender describes storage for integration with solar and with urban resilience facilities, and its storage annex lists seven sites, among them the stadium, the children's museum, a sports hall and a day centre for older people, with 5,981 kWh between them, from 657 to 900 kWh each. The contractor must plan how the batteries discharge in an emergency. The notice's headline storage figure is written in a way SPFI cannot read with confidence, so this article uses the annex.",
+        "The dates need care. The cover notice says clarification questions close on 31 December at 15:00, but the tender's timetable, which the tender itself calls binding, gives 4 January at 15:00. Booking the required personal digital tour closes on 3 January at 15:00, and bids are due by hand at the company's offices in Sderot on 14 January at noon. The framework runs three years with extension options, five years in total by the tender's own count. Netanya's tender 77/26 carries the same title and the same contact for booking the tour.",
+        "Tel Aviv–Yafo's tender 2/2026 comes from the city's Economic Development Authority, a municipal company. Its main purchase is not equipment but electricity. The city has about 1,900 active electricity contracts, and its meters used about 151 million kWh a year on average in 2023 to 2025, according to the tender. The winner moves those meters to itself and supplies them at a single percentage discount on the weighted generation tariff, the regulated price of the generation part of the bill. The lowest discount allowed is 5%, and the highest discount wins.",
+        "The supply contract runs five years from the first meter's transfer and can be extended to ten. On top of it the city keeps an option to let the winner build batteries or solar on city property, either selling into the market or supplying the building directly. If it does, the city takes a share of the revenue: 10% from a battery that sells into the market, 15% from one that serves the building and 25% from solar. The tender says the option may never be used, is not exclusive, and that bidders must price their discount without counting on it. Questions close on 10 January at noon and bids on 8 February at noon.",
+        "Put side by side, the two tenders divide risk in opposite ways. Sderot spends its own capital, owns what is built and carries the risk that a roof, a battery or a canopy underperforms. In return it keeps whatever the systems earn or save. Tel Aviv spends nothing up front and carries almost no technical risk. In return it gets a discount on power and, perhaps, a share of income from assets someone else owns.",
+        "Neither model answers the question SPFI raised about the earlier four: how anyone will see what the city actually gets. Sderot's tender includes test protocols and a minimum output warranty, which SPFI has not yet read in full. Tel Aviv's discount can be checked against the bill, but the value of the option depends on whether it is ever used.",
+        "What SPFI does not know yet: whether Sderot will find funding beyond its non-binding 90 million shekels; how much of its 15.6 MW will be built, and where; how Sderot's output warranty is measured; what discount Tel Aviv–Yafo already gets from its current private supplier; whether the city will ever exercise its option to build; and who will bid in either tender."
+      ],
+      "he": [
+        "מוקדם יותר החודש SPFI השוותה ארבעה מכרזי אנרגיה עירוניים ושאלה מה כל עירייה קונה בעצם. בשבוע האחרון של דצמבר הופיעו עוד שניים, והם נמצאים בקצוות הפוכים. שדרות רוצה לקנות מערכות סולאריות ולהחזיק בהן. תל אביב–יפו רוצה לקנות חשמל בזול יותר ולהשאיר את ההקמה, אם תהיה, למישהו אחר. לאף אחד מהם אין זוכה, ושום דבר עוד לא נבנה במסגרתם.",
+        "מכרז 34/2026 של החברה הכלכלית לפיתוח שדרות עלה למכירה ב־24 בדצמבר. זה הסכם מסגרת לארבעה סוגי עבודה: מערכות סולאריות, אגירה בסוללות, תחזוקה, וקירויי פלדה מעל חניונים ומגרשי ספורט שיישאו פאנלים. החברה מבקשת עד שלושה קבלנים לכל פרק. המציעים מתמחרים קילו־ואט סולארי מותקן אחד, קוט״ש אגירה אחד, תחזוקה ומטר רבוע אחד של קירוי. המחיר שווה 70 נקודות והאיכות 30. כשאתר מוכן, החברה מבקשת מקבלני המסגרת הצעה שלא תעלה על המחיר שהציעו במכרז, והזול ביותר מקבל את צו התכנון.",
+        "ההיקף מוצהר, וכך גם הפער בכסף. החברה אומרת שהיא בוחנת כ־15.6 מגה־ואט סולארי ו־62,000 מטר רבוע של קירויים, 49,000 מהם נמוכים ו־13,000 גבוהים, בשווי מוערך של 130 מיליון שקל. היא גם כותבת במפורש שאין לה המשאבים לממן את כל זה, ושעד סוף 2027 היא עשויה לרכוש בכ־90 מיליון שקל, הערכה שהיא מגדירה כלא מחייבת. היא לא מתחייבת להיקף מינימלי.",
+        "הסוללות מיועדות גם לחירום, לא רק לסולאר. המכרז מתאר אגירה לשילוב עם מערכות סולאריות ועם מתקני חוסן עירוניים, ונספח האגירה שלו מונה שבעה אתרים, ביניהם האצטדיון, מוזיאון הילדים, אולם ספורט ומרכז יום לקשיש, עם 5,981 קוט״ש ביחד, בין 657 ל־900 קוט״ש כל אחד. הקבלן צריך לתכנן איך הסוללות נפרקות בחירום. נתון האגירה שבראש ההודעה כתוב באופן ש־SPFI לא יכולה לקרוא בביטחון, ולכן הכתבה משתמשת בנספח.",
+        "במועדים צריך זהירות. ההודעה שבפתח המכרז אומרת ששאלות הבהרה נסגרות ב־31 בדצמבר ב־15:00, אבל לוח הזמנים של המכרז, שהמכרז עצמו מגדיר כמחייב, קובע 4 בינואר ב־15:00. תיאום סיור הקבלנים האישי הדיגיטלי, שהוא חובה, נסגר ב־3 בינואר ב־15:00, וההצעות מוגשות ביד במשרדי החברה בשדרות ב־14 בינואר ב־12:00. המסגרת נמשכת שלוש שנים עם אפשרויות הארכה, חמש שנים בסך הכול לפי החישוב של המכרז עצמו. מכרז 77/26 של נתניה נושא את אותה כותרת ואת אותו איש קשר לתיאום הסיור.",
+        "מכרז 2/2026 של תל אביב–יפו יוצא מהרשות לפיתוח כלכלי של העיר, חברה עירונית. הרכישה העיקרית בו היא לא ציוד אלא חשמל. לעירייה יש כ־1,900 חוזים פעילים לרכישת חשמל, והמונים שלה צרכו בממוצע כ־151 מיליון קוט״ש בשנה ב־2023 עד 2025, לפי המכרז. הזוכה מנייד אליו את המונים ומספק להם חשמל בהנחה אחידה באחוזים על תעריף הייצור המשוקלל, המחיר המוסדר של רכיב הייצור בחשבון. ההנחה המינימלית המותרת היא 5%, וההנחה הגבוהה ביותר זוכה.",
+        "חוזה האספקה נמשך חמש שנים מהעברת המונה הראשון, ואפשר להאריך אותו עד עשר. מעליו שומרת העירייה אופציה לאפשר לזוכה להקים סוללות או מערכות סולאריות בנכסי העירייה, במודל השוק או בצריכה עצמית. אם תעשה זאת, העירייה תקבל חלק מההכנסות: 10% ממתקן אגירה שמוכר לשוק, 15% ממתקן שמשרת את הבניין ו־25% ממתקן סולארי. המכרז אומר שהאופציה אולי לא תמומש בכלל, שהיא לא בלעדית, ושעל המציעים לתמחר את ההנחה בלי להסתמך עליה. שאלות נסגרות ב־10 בינואר ב־12:00 וההצעות ב־8 בפברואר ב־12:00.",
+        "כשמניחים אותם זה לצד זה, שני המכרזים מחלקים את הסיכון בדרכים הפוכות. שדרות מוציאה הון משלה, מחזיקה במה שנבנה ונושאת בסיכון שגג, סוללה או קירוי יפיקו פחות. בתמורה היא שומרת את מה שהמערכות מרוויחות או חוסכות. תל אביב לא מוציאה דבר מראש וכמעט לא נושאת בסיכון טכני. בתמורה היא מקבלת הנחה על החשמל, ואולי חלק מהכנסות של נכסים שמישהו אחר מחזיק.",
+        "אף מודל לא עונה על השאלה ש־SPFI העלתה לגבי ארבעת הקודמים: איך מישהו יראה מה העירייה מקבלת בפועל. המכרז של שדרות כולל פרוטוקולי בדיקה ואחריות לתפוקה מינימלית, ש־SPFI עוד לא קראה במלואם. את ההנחה של תל אביב אפשר לבדוק מול החשבון, אבל הערך של האופציה תלוי בשאלה אם תמומש אי פעם.",
+        "מה SPFI עוד לא יודעת: אם שדרות תמצא מימון מעבר ל־90 מיליון השקלים הלא מחייבים; כמה מ־15.6 המגה־ואט ייבנו, ואיפה; איך נמדדת האחריות לתפוקה בשדרות; איזו הנחה תל אביב–יפו מקבלת כבר היום מהספק הפרטי הנוכחי שלה; אם העירייה תממש אי פעם את האופציה להקים; ומי יגיש הצעות בכל אחד מהמכרזים."
+      ]
+    },
+    "type": {
+      "en": "Procurement brief",
+      "he": "תדריך רכש"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.hakal.org.il/bids/",
+        "name": "Economic Development Company of Sderot — public tender 34/2026, EPC framework for solar, storage and car-park and sports-field canopies, Dec 2026 (Hebrew; SPFI read a copy of the 220-page tender, pp. 2–9, 129)"
+      },
+      {
+        "url": "https://www.ta-eda.co.il/",
+        "name": "Tel Aviv–Yafo Economic Development Authority — tender 2/2026, private electricity supply with an option for storage and solar on city property, Dec 2026 (Hebrew; SPFI read a copy of the tender, sections 1–3, 14–17)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-municipal-solar-what-cities-buy/",
+        "name": "SPFI — When a city buys solar, what is it actually buying? 19 Dec 2026"
+      },
+      {
+        "url": "https://www.netanya.muni.il/tenders/Pages/7726.aspx",
+        "name": "Netanya Municipality — tender 77/26 notice page, checked 25 Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "figures",
+        "title": {
+          "en": "Two tenders, opposite ways to buy",
+          "he": "שני מכרזים, שתי דרכים הפוכות לקנות"
+        },
+        "subtitle": {
+          "en": "As stated in each tender; calls for bids, nothing built",
+          "he": "כפי שמופיע בכל מכרז; קריאה להצעות, שום דבר לא נבנה"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Sderot 34/2026: the city buys and owns",
+              "he": "שדרות 34/2026: העירייה קונה ומחזיקה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "about 15.6 MW",
+                  "he": "כ־15.6 מגה־ואט"
+                },
+                "label": {
+                  "en": "Solar under examination",
+                  "he": "סולארי שנבחן"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "₪130m",
+                  "he": "‏130 מיליון ₪"
+                },
+                "label": {
+                  "en": "Estimated potential; about ₪90m may be funded by end-2027",
+                  "he": "פוטנציאל מוערך; כ־90 מיליון ₪ עשויים להיות ממומנים עד סוף 2027"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "5,981 kWh",
+                  "he": "‏5,981 קוט״ש"
+                },
+                "label": {
+                  "en": "Batteries at seven sites, for resilience",
+                  "he": "סוללות בשבעה אתרים, לחוסן"
+                },
+                "tone": "accent",
+                "note": {
+                  "en": "Bids 14 Jan, noon",
+                  "he": "הצעות 14 בינואר, 12:00"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Tel Aviv–Yafo 2/2026: the city buys a discount",
+              "he": "תל אביב–יפו 2/2026: העירייה קונה הנחה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "about 151m kWh",
+                  "he": "כ־151 מיליון קוט״ש"
+                },
+                "label": {
+                  "en": "Yearly use of city meters, 2023 to 2025",
+                  "he": "צריכה שנתית של מוני העירייה, 2023 עד 2025"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "at least 5%",
+                  "he": "לפחות 5%"
+                },
+                "label": {
+                  "en": "Discount on the generation tariff; highest wins",
+                  "he": "הנחה על תעריף הייצור; הגבוהה זוכה"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "10% to 25%",
+                  "he": "‏10% עד 25%"
+                },
+                "label": {
+                  "en": "City's share of revenue if it lets the supplier build",
+                  "he": "חלק העירייה בהכנסות אם תאפשר לספק להקים"
+                },
+                "tone": "second",
+                "note": {
+                  "en": "Bids 8 Feb, noon",
+                  "he": "הצעות 8 בפברואר, 12:00"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Sderot Economic Development Company tender 34/2026; Tel Aviv–Yafo Economic Development Authority tender 2/2026",
+              "he": "מכרז 34/2026 של החברה הכלכלית לפיתוח שדרות; מכרז 2/2026 של הרשות לפיתוח כלכלי תל אביב–יפו"
+            },
+            "url": "https://www.hakal.org.il/bids/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "shade-crops-weather",
     "topic": "agripv",
     "title": {
@@ -17433,6 +17875,210 @@
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         }
+      }
+    ]
+  },
+  {
+    "id": "three-ways-to-pay-for-a-battery-israel-italy-romania",
+    "topic": "storage",
+    "title": {
+      "en": "Three ways to pay for a battery: one week of storage deals in Israel, Italy and Romania",
+      "he": "שלוש דרכים לשלם על סוללה: שבוע של עסקאות אגירה בישראל, באיטליה וברומניה"
+    },
+    "excerpt": {
+      "en": "Between 21 and 23 December, an Israeli supply deal, an Italian capacity auction and a Romanian battery loan each paid for storage in a different way: a ten-year private contract at a discount with a floor, a fixed payment for being available, and no contract at all. The difference decides who carries the risk when prices move.",
+      "he": "בין 21 ל־23 בדצמבר, עסקת אספקה ישראלית, מכרז קיבולת איטלקי והלוואה לסוללה ברומניה מימנו כל אחד אגירה בדרך אחרת: חוזה פרטי לעשר שנים בהנחה עם רצפה, תשלום קבוע על זמינות, ובכלל בלי חוזה. ההבדל קובע מי נושא בסיכון כשהמחירים זזים."
+    },
+    "body": {
+      "en": [
+        "A battery earns money in only a few ways. It can sell stored power to someone under a contract, it can be paid for being ready when the grid needs it, or it can buy cheap and sell dear in the market and take its chances. In the week before Christmas, three deals showed all three. None of the batteries in them is operating yet.",
+        "In Israel, a subsidiary of Meshek Energy signed on 20 December to sell power to Alumenergy Trading, the supply arm of Alumenergy, which the Aluma infrastructure fund controls, Meshek told the Tel Aviv Stock Exchange the next day. The power will come from 12 solar plants with storage and standalone batteries that are not yet built, with about 110 MW of capacity (AC) and about 560 MWh of storage. Meshek expects them to start commercial operation between mid-2027 and the end of 2028. It will operate and maintain them and sell their power for ten years from first supply at each one. It estimates its revenue over the contract at about 1.1 billion shekels, if every plant is built.",
+        "The price is where the risk sits. Under Israel's market model rules, the filing says, the buyer pays a price that reflects a discount on the generation component of the regulated tariff, subject to a minimum price set in the contract, so the shekel total can change. The buyer gets power cheaper than the regulated benchmark. The seller gives up some upside but gets a floor, which is what lenders want to see before they finance a battery. The contract also sets a minimum availability for the batteries, with agreed compensation if they fall short, and capped compensation for late start-up.",
+        "In Italy, the grid operator Terna held its capacity market auction for 2028 on 21 and 22 December and awarded about 44 GW, Qualenergia reported. Batteries were the largest new item: 12 GW of nominal power, which Terna counts as 4.5 GW of capacity it can rely on, because a battery that empties is not available all day. ESS News reports that new capacity in the north cleared at 86,000 euros per MW per year, against 48,000 for existing plants, and that contracts for new capacity run up to 15 years.",
+        "That payment is for being available, measured in euros per megawatt per year. It is not a price per kilowatt-hour, and it does not tell you how much energy the batteries will deliver. Italy buys storage energy through a separate scheme, MACSE, which has already procured 10 GWh for 2028 and 16 GWh for 2029, according to ESS News.",
+        "In Romania, Scatec, a Norwegian company listed in Oslo, began building an 88 MW, 176 MWh battery at Buciumi in Bacău County after closing its financing. The European Bank for Reconstruction and Development lent 23.4 million euros, backed by a first-loss guarantee under the EU's InvestEU programme, the bank said on 22 December. The battery has no contract for its output. It will earn from ancillary services and from trading on the day-ahead and intraday markets, Romania Insider reported. All the price risk stays with the owner, and public lenders cushion the debt.",
+        "Israel already uses a fourth tool for large batteries. In February 2025 the Electricity Authority awarded 1.5 GW of high-voltage storage across 11 projects at capacity tariffs from 49.41 to 74.20 dollars per kWh, with operation scheduled from 2027, Enerdata reported. That is closer to Italy's availability payment than to Meshek's deal. Meshek's contract shows a second route opening: private supply, where a battery's value is sold to a business customer as cheaper power.",
+        "These numbers should not be put on one chart as if they were tariffs. One is a contract total in shekels over ten years, one is euros per megawatt per year, and one has no fixed price at all. What can be compared is what happens to the battery's income when power prices fall. In Israel's private deal the price falls too, but only down to the floor. In Italy the availability payment is fixed, so it does not fall. In Romania there is no contract, so the owner and its lenders feel all of it.",
+        "What SPFI does not know yet: the size of Meshek's discount and floor, and where its 12 plants are; how the Italian premiums differ by zone outside the north; the Buciumi battery's total cost and start date; and whether any of these batteries will be built on time."
+      ],
+      "he": [
+        "סוללה מרוויחה כסף רק בכמה דרכים. היא יכולה למכור חשמל אגור למישהו בחוזה, לקבל תשלום על כך שהיא מוכנה כשהרשת צריכה אותה, או לקנות בזול ולמכור ביוקר בשוק ולקחת את הסיכון. בשבוע שלפני חג המולד, שלוש עסקאות הראו את שלושתן. אף אחת מהסוללות בהן עוד לא פועלת.",
+        "בישראל, חברה בת של משק אנרגיה חתמה ב־20 בדצמבר על הסכם למכירת חשמל לאלומנרג׳י טריידינג, זרוע האספקה של אלומנרג׳י שבשליטת קרן התשתיות אלומה, כך דיווחה משק אנרגיה לבורסה בתל אביב למחרת. החשמל יגיע מ־12 תחנות סולאריות עם אגירה וסוללות עצמאיות שעוד לא הוקמו, בהספק של כ־110 מגה־ואט (AC) ובקיבולת אגירה של כ־560 מגה־ואט־שעה. משק אנרגיה צופה שיגיעו להפעלה מסחרית בין אמצע 2027 לסוף 2028. היא תפעיל ותתחזק אותם ותמכור את החשמל שלהם לעשר שנים מתחילת האספקה מכל אחד. היא מעריכה את ההכנסות לאורך ההסכם בכ־1.1 מיליארד שקל, אם כל התחנות ייבנו.",
+        "הסיכון נמצא במחיר. לפי הדיווח, הרכישה נעשית במסגרת אסדרת מודל השוק, במחיר שמשקף הנחה על רכיב הייצור בתעריף המוסדר, בכפוף למחיר מינימום שנקבע בהסכם, כך שהסכום בשקלים יכול להשתנות. הקונה מקבל חשמל זול מהמדד המוסדר. המוכר מוותר על חלק מהרווח האפשרי אבל מקבל רצפה, וזה מה שמממנים רוצים לראות לפני שהם מממנים סוללה. ההסכם קובע גם זמינות מינימלית לסוללות, עם פיצוי מוסכם אם לא יעמדו בה, ופיצוי מוגבל על עיכוב בהפעלה.",
+        "באיטליה, מפעילת הרשת Terna ערכה ב־21 וב־22 בדצמבר את מכרז שוק הקיבולת ל־2028 והעניקה כ־44 ג׳יגה־ואט, לפי Qualenergia. סוללות היו הפריט החדש הגדול ביותר: 12 ג׳יגה־ואט של הספק נקוב, ש־Terna סופרת כ־4.5 ג׳יגה־ואט של קיבולת שאפשר לסמוך עליה, כי סוללה שמתרוקנת לא זמינה כל היום. לפי ESS News, קיבולת חדשה בצפון נסגרה ב־86,000 אירו למגה־ואט לשנה, מול 48,000 למתקנים קיימים, והחוזים לקיבולת חדשה נמשכים עד 15 שנה.",
+        "התשלום הזה הוא על זמינות, ונמדד באירו למגה־ואט לשנה. זה לא מחיר לקוט״ש, והוא לא אומר כמה אנרגיה הסוללות יספקו. איטליה קונה אנרגיית אגירה בתוכנית נפרדת, MACSE, שכבר רכשה 10 ג׳יגה־ואט־שעה ל־2028 ו־16 ג׳יגה־ואט־שעה ל־2029, לפי ESS News.",
+        "ברומניה, Scatec, חברה נורווגית שנסחרת באוסלו, התחילה לבנות סוללה של 88 מגה־ואט ו־176 מגה־ואט־שעה בבוצ׳ומי שבמחוז באקאו, אחרי שסגרה את המימון. הבנק האירופי לשיקום ולפיתוח הלווה 23.4 מיליון אירו, עם ערבות הפסד ראשון מתוכנית InvestEU של האיחוד האירופי, כך מסר הבנק ב־22 בדצמבר. לסוללה אין חוזה על התפוקה שלה. היא תרוויח משירותי עזר ומסחר בשוק של יום מראש ובשוק התוך־יומי, לפי Romania Insider. כל סיכון המחיר נשאר אצל הבעלים, ומממנים ציבוריים מרפדים את החוב.",
+        "ישראל כבר משתמשת בכלי רביעי לסוללות גדולות. בפברואר 2025 העניקה רשות החשמל 1.5 ג׳יגה־ואט של אגירה במתח עליון ב־11 פרויקטים, בתעריפי קיבולת של 49.41 עד 74.20 דולר לקוט״ש, עם הפעלה מתוכננת מ־2027, לפי Enerdata. זה קרוב יותר לתשלום הזמינות האיטלקי מאשר לעסקה של משק אנרגיה. החוזה של משק אנרגיה מראה שנפתח מסלול שני: אספקה פרטית, שבה הערך של סוללה נמכר ללקוח עסקי כחשמל זול יותר.",
+        "אסור לשים את המספרים האלה על תרשים אחד כאילו היו תעריפים. אחד הוא סכום חוזה בשקלים לעשר שנים, אחד הוא אירו למגה־ואט לשנה, ולאחד אין מחיר קבוע בכלל. מה שאפשר להשוות הוא מה קורה להכנסה של הסוללה כשמחירי החשמל יורדים. בעסקה הפרטית בישראל המחיר יורד גם הוא, אבל רק עד הרצפה. באיטליה תשלום הזמינות קבוע, ולכן הוא לא יורד. ברומניה אין חוזה, ולכן הבעלים והמממנים שלו מרגישים את כל הירידה.",
+        "מה SPFI עוד לא יודעת: מה גובה ההנחה והרצפה בעסקה של משק אנרגיה, ואיפה יוקמו 12 התחנות שלה; איך הפרמיות האיטלקיות משתנות לפי אזור מחוץ לצפון; מה העלות הכוללת של הסוללה בבוצ׳ומי ומתי היא תתחיל לפעול; והאם הסוללות האלה ייבנו בזמן."
+      ]
+    },
+    "type": {
+      "en": "Explainer",
+      "he": "כתבת הסבר"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://maya.tase.co.il/",
+        "name": "Meshek Energy — immediate report 2026-01-112774 to the Tel Aviv Stock Exchange on the power sale agreement with Alumenergy, 21 Dec 2026 (Hebrew; SPFI read a copy of the filing)"
+      },
+      {
+        "url": "https://funder.co.il/article/218493",
+        "name": "Funder — Meshek Energy and Alumenergy sign a power sale agreement of about 1.1 billion shekels, 21 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001568342",
+        "name": "Globes — two electricity deals worth over 2 billion shekels in one day, 21 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.qualenergia.it/articoli/capacity-market-2028-assegnati-44-gw-record-nuova-capacita/",
+        "name": "Qualenergia — capacity market 2028: 44 GW awarded, record for batteries, 23 Dec 2026 (Italian)"
+      },
+      {
+        "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/",
+        "name": "ESS News — Italy awards 12 GW of battery storage in record 2028 capacity market auction, 23 Dec 2026"
+      },
+      {
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-boost-romania-s-energy-storage-capacity.html",
+        "name": "EBRD — EBRD and EU boost Romania's energy storage capacity, 22 Dec 2026"
+      },
+      {
+        "url": "https://romania-insider.com/scatec-starts-construction-battery-storage-project-romania",
+        "name": "Romania Insider — Scatec starts construction of battery storage project in Romania, 23 Dec 2026"
+      },
+      {
+        "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+        "name": "Enerdata — Israel awards 1.5 GW of energy storage across 11 projects, 24 Feb 2025"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "figures",
+        "title": {
+          "en": "Three storage deals, three ways to earn",
+          "he": "שלוש עסקאות אגירה, שלוש דרכים להרוויח"
+        },
+        "subtitle": {
+          "en": "Different units; not comparable as tariffs. None of these batteries operates yet.",
+          "he": "יחידות שונות; לא ניתנות להשוואה כתעריפים. אף אחת מהסוללות עוד לא פועלת."
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Israel: Meshek Energy to Alumenergy, private supply",
+              "he": "ישראל: משק אנרגיה לאלומנרג׳י, אספקה פרטית"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "about ₪1.1bn",
+                  "he": "כ־1.1 מיליארד ₪"
+                },
+                "label": {
+                  "en": "Estimated value over ten years",
+                  "he": "שווי מוערך לעשר שנים"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "about 560 MWh",
+                  "he": "כ־560 מגה־ואט־שעה"
+                },
+                "label": {
+                  "en": "Storage across about 12 facilities",
+                  "he": "אגירה בכ־12 מתקנים"
+                },
+                "tone": "accent",
+                "note": {
+                  "en": "Discount to the generation price, with a floor",
+                  "he": "הנחה ממחיר הייצור, עם רצפה"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Italy: capacity market for 2028",
+              "he": "איטליה: שוק קיבולת ל־2028"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "12 GW",
+                  "he": "‏12 ג׳יגה־ואט"
+                },
+                "label": {
+                  "en": "Batteries, nominal; 4.5 GW counted as reliable",
+                  "he": "סוללות, הספק נקוב; 4.5 ג׳יגה־ואט נספרים כאמינים"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "€86,000",
+                  "he": "‏86,000 אירו"
+                },
+                "label": {
+                  "en": "Per MW per year, new capacity in the north",
+                  "he": "למגה־ואט לשנה, קיבולת חדשה בצפון"
+                },
+                "tone": "second",
+                "note": {
+                  "en": "Paid for being available",
+                  "he": "משולם על זמינות"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Romania: Buciumi, fully merchant",
+              "he": "רומניה: בוצ׳ומי, בלי חוזה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "88 MW / 176 MWh",
+                  "he": "‏88 מגה־ואט / 176 מגה־ואט־שעה"
+                },
+                "label": {
+                  "en": "Battery under construction",
+                  "he": "סוללה בבנייה"
+                },
+                "tone": "warm"
+              },
+              {
+                "value": {
+                  "en": "€23.4m",
+                  "he": "‏23.4 מיליון אירו"
+                },
+                "label": {
+                  "en": "EBRD loan with an EU first-loss guarantee",
+                  "he": "הלוואת EBRD עם ערבות הפסד ראשון של האיחוד"
+                },
+                "tone": "warm",
+                "note": {
+                  "en": "Earns from trading and grid services",
+                  "he": "מרוויחה ממסחר ושירותי רשת"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Funder and Globes, 21 Dec 2026; ESS News, 23 Dec 2026; EBRD, 22 Dec 2026",
+              "he": "פאנדר וגלובס, 21 בדצמבר 2026; ‏ESS News, ‏23 בדצמבר 2026; ‏EBRD, ‏22 בדצמבר 2026"
+            },
+            "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/"
+          }
+        ]
       }
     ]
   },
