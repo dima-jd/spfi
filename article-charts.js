@@ -67,6 +67,7 @@ const KINDS={
 };
 export function articleChart(chart,lang='en'){
  lang=lang==='he'?'he':'en';
+ if(chart?.unavailable){const ti=local(chart.title,lang);return ti?`<figure class="spfi-chart chart-unavailable" data-chart-src="${escape(chart.dataPath)}" data-chart-id="${escape(chart.id)}"><div class="spfi-chart-title">${escape(ti)}</div><p class="chart-date">${lang==='he'?'נתוני התרשים לא נטענו. נסו לרענן את העמוד.':'The chart data did not load. Try reloading the page.'}</p></figure>`:'';}
  const title=local(chart?.title,lang);const draw=chart?.kind==='legacy'?(c,t,l)=>legacyVisual(c,l):KINDS[chart?.kind];if(!title||!draw)return '';
  const t=v=>escape(local(v,lang));
  const src=(chart.sources||[]).filter(s=>local(s.label,lang)).map(s=>{const u=safeURL(s.url);return u?`<a href="${escape(u)}" target="_blank" rel="noopener noreferrer">${t(s.label)}</a>`:t(s.label);}).join('; ');
@@ -75,7 +76,7 @@ export function articleChart(chart,lang='en'){
  const foot=src||note?`<figcaption class="spfi-chart-source">${escape(note)}${note&&src?' ':''}${src?`${lang==='he'?'מקור:':'Source:'} ${src}`:''}</figcaption>`:'';
  const sub=t(chart.subtitle)?`<div class="spfi-chart-sub">${t(chart.subtitle)}</div>`:'';
  const call=t(chart.annotation)?`<div class="spfi-chart-callout">${t(chart.annotation)}</div>`:'';
- return `<figure class="spfi-chart spfi-chart-${escape(chart.kind)}" data-chart-src="${escape(chart.dataPath)}" data-chart-id="${escape(chart.id)}"><div class="spfi-chart-title">${escape(title)}</div>${sub}${draw(chart,t,lang)}${call}${foot}<div class="chart-date">${escape(date)}</div>${chart.alt?`<span class="chart-visually-hidden">${t(chart.alt)}</span>`:''}${chart.kind==='legacy'&&chart.spec?.mode==='table'?'':`<details class="chart-data" open><summary>${lang==='he'?'טבלת נתונים':'Data table'}</summary>${chartTable(chart,lang)}</details>`}</figure>`;
+ return `<figure class="spfi-chart spfi-chart-${escape(chart.kind)}" ${chart.dataPath?`data-chart-src="${escape(chart.dataPath)}" `:''}${chart.id?`data-chart-id="${escape(chart.id)}"`:''}><div class="spfi-chart-title">${escape(title)}</div>${sub}${draw(chart,t,lang)}${call}${foot}${date?`<div class="chart-date">${escape(date)}</div>`:''}${chart.alt?`<span class="chart-visually-hidden">${t(chart.alt)}</span>`:''}${chart.kind==='legacy'&&chart.spec?.mode==='table'?'':`<details class="chart-data" open><summary>${lang==='he'?'טבלת נתונים':'Data table'}</summary>${chartTable(chart,lang)}</details>`}</figure>`;
 }
 
 export const bindArticleCharts=(root,lang)=>chartInteractions(root,lang,articleChart);

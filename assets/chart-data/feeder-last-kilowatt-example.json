@@ -5,6 +5,10 @@
     "en": "Who gets the last kilowatt?",
     "he": "מי מקבל את הקילוואט האחרון?"
   },
+  "annotation": {
+    "en": "Proposed order of review, once each half-year (90-day window, from 1 Jan 2028): 1. Requests that take no tariff or premium at all (market model). 2. Then by discount on the tariff: 50%, 40%, 30%, 20%, 10%, 0%. 3. Same tier, same area: the distributor draws lots. Up to 15 kW: outside the contest, keeps the fast track.",
+    "he": "סדר הבדיקה המוצע, פעם בחצי שנה (חלון של 90 יום, מ־1 בינואר 2028): 1. בקשות שלא מבקשות תעריף או פרמיה כלל (מודל שוק). 2. אחר כך לפי ההנחה מהתעריף: 50%, 40%, 30%, 20%, 10%, 0%. 3. אותה מדרגה, אותו אזור: המחלק עורך הגרלה. עד 15 קוו״ט: מחוץ לתחרות, נשאר במסלול המהיר."
+  },
   "subtitle": {
     "en": "How the October 2026 proposal would rank two requests on one full line. Proposal, not current policy; invented numbers",
     "he": "איך הצעת אוקטובר 2026 תדרג שתי בקשות על קו מלא אחד. הצעה, לא מדיניות בתוקף; מספרים מומצאים"
