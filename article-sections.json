@@ -146,6 +146,13 @@
       "trending"
     ]
   },
+  "building-batteries-instead-of-diesel-generators": {
+    "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "california-solar-curtailment-april-2026": {
     "section": null,
     "scope": "international",
@@ -244,6 +251,13 @@
       "secondary"
     ]
   },
+  "energy-dome-co2-battery-sardinia-ireland": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "energy-security-clean-investment-emissions-2026": {
     "section": null,
     "scope": "international",
@@ -316,6 +330,13 @@
   },
   "heliatek-helianova-bonded-facade": {
     "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "how-far-can-you-concentrate-sunlight": {
+    "section": "innovation-research",
     "scope": "international",
     "groups": [
       "secondary"
@@ -552,6 +573,13 @@
       "secondary"
     ]
   },
+  "pakistan-solar-boom-behind-the-meter": {
+    "section": "solar-in-numbers",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "pears-under-solar-canopies": {
     "section": null,
     "scope": "international",
@@ -576,6 +604,13 @@
   "publish-the-megawatts": {
     "section": null,
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "quaise-google-geothermal-oregon-obsidian": {
+    "section": "innovation-research",
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -776,6 +811,13 @@
       "secondary"
     ]
   },
+  "swiss-solar-between-rails-first-year": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "tandem-module-record": {
     "section": null,
     "scope": "international",
@@ -819,6 +861,13 @@
     ]
   },
   "us-grid-queue-agreement-not-plant": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "us-plug-in-solar-ten-states-new-york-veto": {
     "section": null,
     "scope": "international",
     "groups": [
