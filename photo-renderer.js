@@ -2,8 +2,9 @@ import {photos,assignments} from './photo-catalog.js';
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Topic photos used when a story must have a picture (the home page's newest story) but has none assigned.
 const topicFallback={agripv:'field',research:'cells',industry:'panel',people:'people-panels',environment:'grass',storage:'grid'};
-export function storyArt(id,lang='en',mode='article',fallbackTopic=null){
- const key=photos[assignments[id]]?assignments[id]:fallbackTopic?(topicFallback[fallbackTopic]||'panel'):null;
+export function storyArt(id,lang='en',mode='article',fallbackTopic=null,cardPhoto=undefined){
+ const assigned=cardPhoto===undefined?assignments[id]:cardPhoto;
+ const key=photos[assigned]?assigned:fallbackTopic?(topicFallback[fallbackTopic]||'panel'):null;
  const photo=photos[key];if(!photo)return '';
  const alt=escape(photo.alt[lang]||photo.alt.en);
  const src=photo.src.replace('w=1400',mode==='thumb'?'w=320':mode==='section'?'w=600':'w=1400');

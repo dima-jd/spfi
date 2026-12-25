@@ -19,7 +19,7 @@ export function magazinePage(stories,metadata,lang,{topic='all',section='all',pa
  const title=section!=='all'?sections[section]:topic!=='all'?sectionPages[topic]:editorialPages[page];
  const desc=section!=='all'?deskDetails[section]:topic!=='all'?sectionPages[topic].intro:pageIntros[page]||null;
  const titleHTML=`${back}<div class="mag-section-head"><h1>${esc(t(title))}</h1></div>${desc?`<p class="mag-note">${esc(t(desc))}</p>`:''}`;
- const card=(s,i,a,h='h2')=>`<article class="mag-card">${storyArt(s.id,lang,'section')}<div class="mag-card-copy"><span class="tag">${esc(t(sectionPages[s.topic]))}</span><${h}><a href="${articleHref(s.id,lang)}">${esc(t(s.title))}</a></${h}><p>${esc(t(s.excerpt))}</p><div class="story-meta">${esc(t(s.type))}${s.date?` · ${bi('Source dated','תאריך המקור')} ${esc(readableDate(s.date,lang))}`:''}</div></div></article>`;
+ const card=(s,i,a,h='h2')=>`<article class="mag-card">${storyArt(s.id,lang,'section',null,s.cardPhoto)}<div class="mag-card-copy"><span class="tag">${esc(t(sectionPages[s.topic]))}</span><${h}><a href="${articleHref(s,lang)}">${esc(t(s.title))}</a></${h}><p>${esc(t(s.excerpt))}</p><div class="story-meta">${esc(t(s.type))}${s.date?` · ${bi('Source dated','תאריך המקור')} ${esc(readableDate(s.date,lang))}`:''}</div></div></article>`;
  if(Object.hasOwn(readerPages,page))return titleHTML+readerPage(page,lang);
  if(['learn','organisations','about'].includes(page))return titleHTML;
  if(page==='israel'){

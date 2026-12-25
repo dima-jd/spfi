@@ -13,4 +13,4 @@ export const editorialPages={
  about:{en:'About SPFI',he:'אודות SPFI'}
 };
 export const editorialHref=(page,lang='en')=>`./${page}.html?lang=${lang}`;
-export const articleHref=(id,lang='en')=>`./article-${id}.html?lang=${lang}`;
+export const articleHref=(story,lang='en')=>typeof story==='object'&&story?.href?.[lang]?story.href[lang]:`./article-${typeof story==='object'?story.id:story}.html?lang=${lang}`;
