@@ -2249,3 +2249,20 @@ Object.assign(photos, {
 Object.assign(assignments, {
   "japan-power-gx-perovskite-20000-sites": "r102-japan-power-gx-kobe-isogami"
 });
+
+Object.assign(photos, {
+  "r114-heliatek-heliasol-barcelona": {
+    "src": "./assets/photos/r114-heliatek-heliasol-barcelona-moll-de-pescadors.jpg",
+    "sourceUrl": "https://www.icgc.cat/en/Geoinformation-and-Maps/Data-and-products/Image/Local-orthophoto",
+    "credit": "Cartographic and Geological Institute of Catalonia (ICGC)",
+    "alt": {"en": "Aerial photo of the fishermen's wharf in the Port of Barcelona, 2024: purple Heliatek HeliaSol solar film on the curved roofs along three sides of a yard; the dark rows of panels in the middle are conventional modules. This is Heliatek's earlier organic film, not HeliaNova", "he": "צילום אוויר של מזח הדייגים בנמל ברצלונה, 2024: יריעות סולאריות סגולות של HeliaSol של Heliatek על הגגות המעוגלים שבשלושה צדדים של חצר; שורות הפאנלים הכהות שבמרכז הן מודולים רגילים. זוהי היריעה האורגנית הקודמת של Heliatek, לא HeliaNova"},
+    "platform": "ICGC local orthophoto, 2024 RGB layer",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "ICGC states its local orthophoto is under CC BY 4.0. Cropped to the wharf by SPFI's researcher through ICGC's map service; no other changes. The site is the LIFE BIPV demonstrator (29.5 kWp, 584 HeliaSol films, inaugurated 28 Feb 2023) on the curved dock roofs of the Moll de Pescadors, per COMSA and Heliatek."
+  }
+});
+Object.assign(assignments, {
+  "heliatek-helianova-bonded-facade": "r114-heliatek-heliasol-barcelona"
+});
