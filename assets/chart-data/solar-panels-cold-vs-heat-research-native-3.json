@@ -1,0 +1,267 @@
+{
+  "afterParagraph": 5,
+  "kind": "bars",
+  "max": 8,
+  "title": {
+    "en": "Winter brings less light, even on the clearest day",
+    "he": "החורף מביא פחות אור, גם ביום הבהיר ביותר"
+  },
+  "subtitle": {
+    "en": "Sunlight on a panel tilted at the site's latitude, kWh/m² over a cloudless shortest and longest day",
+    "he": "קרינה על פאנל מוטה בזווית קו הרוחב, קוט״ש למ״ר ביום הקצר והארוך בשנה, בלי עננים"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Eilat",
+        "he": "אילת"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 5.2,
+          "display": {
+            "en": "5.2",
+            "he": "5.2"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 6.8,
+          "display": {
+            "en": "6.8",
+            "he": "6.8"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Tel Aviv",
+        "he": "תל אביב"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 4.7,
+          "display": {
+            "en": "4.7",
+            "he": "4.7"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 6.8,
+          "display": {
+            "en": "6.8",
+            "he": "6.8"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Madrid",
+        "he": "מדריד"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 4.7,
+          "display": {
+            "en": "4.7",
+            "he": "4.7"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 7.2,
+          "display": {
+            "en": "7.2",
+            "he": "7.2"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Davos",
+        "he": "דאבוס"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 5.4,
+          "display": {
+            "en": "5.4",
+            "he": "5.4"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 7.7,
+          "display": {
+            "en": "7.7",
+            "he": "7.7"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Berlin",
+        "he": "ברלין"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 3.0,
+          "display": {
+            "en": "3.0",
+            "he": "3.0"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 6.9,
+          "display": {
+            "en": "6.9",
+            "he": "6.9"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Oslo",
+        "he": "אוסלו"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 1.8,
+          "display": {
+            "en": "1.8",
+            "he": "1.8"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 6.9,
+          "display": {
+            "en": "6.9",
+            "he": "6.9"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Sydney",
+        "he": "סידני"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Winter",
+            "he": "חורף"
+          },
+          "value": 5.4,
+          "display": {
+            "en": "5.4",
+            "he": "5.4"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Summer",
+            "he": "קיץ"
+          },
+          "value": 7.8,
+          "display": {
+            "en": "7.8",
+            "he": "7.8"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Sydney's winter is 21 June.",
+    "he": "החורף בסידני הוא 21 ביוני."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "SPFI calculation with pvlib, 20 Dec 2026",
+        "he": "חישוב SPFI ב־pvlib, ‏20 בדצמבר 2026"
+      },
+      "url": "https://pvlib-python.readthedocs.io/en/v0.9.4/reference/generated/pvlib.temperature.faiman.html"
+    }
+  ],
+  "id": "solar-panels-cold-vs-heat-research-native-3",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "calculation-date",
+      "source": "Original chart source label explicitly says SPFI calculation with pvlib, 20 Dec 2026; R86 research brief dated 20 Dec",
+      "scope": "Date of calculation, not blanket date of source verification; remaining exact source-check date not established."
+    }
+  ]
+}

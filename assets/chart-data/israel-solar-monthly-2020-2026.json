@@ -1,0 +1,339 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 3,
+  "title": {
+    "en": "New solar capacity in Israel, month by month since 2020",
+    "he": "הספק סולארי חדש בישראל, חודש אחר חודש מאז 2020"
+  },
+  "annotation": {
+    "en": "Jan 2025: one 149 MW entry",
+    "he": "ינואר 2025: רשומה אחת של 149 מגה־ואט"
+  },
+  "subtitle": {
+    "en": "Solar capacity by month it began commercial operation, MW, as listed by the Electricity Authority in October 2026",
+    "he": "הספק סולארי לפי חודש תחילת ההפעלה המסחרית, במגה־ואט, לפי רשימת רשות החשמל מאוקטובר 2026"
+  },
+  "note": {
+    "en": "Numbers under each year are that year’s total in MW. *2026 is January to October only. The most recent months look low partly because facilities are often added to the list later, under the month they began operating. One large facility can make a month spike. Monthly values are rounded; yearly totals are summed before rounding. November and December 2026 are not in this edition, and recent months may grow as facilities are added to the register later.",
+    "he": "הערכים החודשיים מעוגלים; הסיכומים השנתיים חושבו לפני העיגול. נובמבר ודצמבר 2026 אינם במהדורה הזאת, והחודשים האחרונים עשויים לגדול כשמתקנים נוספים למרשם מאוחר יותר."
+  },
+  "caption": {
+    "en": "New solar capacity in Israel by month it began commercial operation, January 2020 to October 2026.",
+    "he": "הספק סולארי חדש בישראל לפי חודש תחילת ההפעלה המסחרית, ינואר 2020 עד אוקטובר 2026."
+  },
+  "alt": {
+    "en": "Column chart of 82 months of new solar capacity in megawatts from the Electricity Authority register, October 2026 edition. Yearly totals: 2020 513, 2021 932, 2022 1,037, 2023 871, 2024 967, 2025 1,287, and January to October 2026 681. The largest month is January 2025 at 225 MW, which includes one 149 MW entry. Recent months look low partly because facilities are added to the register later.",
+    "he": "תרשים עמודות של 82 חודשים של הספק סולארי חדש במגה־ואט מתוך רשימת רשות החשמל, מהדורת אוקטובר 2026. סיכומים שנתיים: 2020 513, 2021 932, 2022 1,037, 2023 871, 2024 967, 2025 1,287, וינואר עד אוקטובר 2026 681. החודש הגדול ביותר הוא ינואר 2025 עם 225 מגה־ואט, כולל רשומה אחת של 149 מגה־ואט. החודשים האחרונים נראים נמוכים בין היתר כי מתקנים נוספים לרשימה מאוחר יותר."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Electricity Authority, connected renewable facilities, October 2026 file. Chart: SPFI",
+        "he": "SPFI chart; data: Electricity Authority"
+      },
+      "url": "https://www.gov.il/he/pages/bipua2024"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Year",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Year total"
+      ],
+      "he": [
+        "שנה",
+        "ינואר",
+        "פברואר",
+        "מרץ",
+        "אפריל",
+        "מאי",
+        "יוני",
+        "יולי",
+        "אוגוסט",
+        "ספטמבר",
+        "אוקטובר",
+        "נובמבר",
+        "דצמבר",
+        "סך השנה"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "2020",
+          40,
+          33,
+          57,
+          46,
+          40,
+          52,
+          37,
+          33,
+          29,
+          30,
+          37,
+          78,
+          513
+        ],
+        [
+          "2021",
+          25,
+          35,
+          117,
+          52,
+          45,
+          53,
+          77,
+          62,
+          90,
+          95,
+          144,
+          137,
+          932
+        ],
+        [
+          "2022",
+          59,
+          72,
+          93,
+          61,
+          120,
+          63,
+          78,
+          100,
+          98,
+          77,
+          120,
+          95,
+          1037
+        ],
+        [
+          "2023",
+          55,
+          81,
+          41,
+          30,
+          46,
+          65,
+          100,
+          80,
+          156,
+          34,
+          84,
+          99,
+          871
+        ],
+        [
+          "2024",
+          74,
+          50,
+          64,
+          49,
+          56,
+          186,
+          89,
+          111,
+          75,
+          86,
+          37,
+          89,
+          967
+        ],
+        [
+          "2025",
+          225,
+          49,
+          63,
+          60,
+          177,
+          87,
+          63,
+          61,
+          209,
+          40,
+          98,
+          155,
+          1287
+        ],
+        [
+          "2026",
+          58,
+          59,
+          56,
+          49,
+          70,
+          64,
+          143,
+          80,
+          35,
+          68,
+          null,
+          null,
+          681
+        ]
+      ],
+      "he": [
+        [
+          "2020",
+          40,
+          33,
+          57,
+          46,
+          40,
+          52,
+          37,
+          33,
+          29,
+          30,
+          37,
+          78,
+          513
+        ],
+        [
+          "2021",
+          25,
+          35,
+          117,
+          52,
+          45,
+          53,
+          77,
+          62,
+          90,
+          95,
+          144,
+          137,
+          932
+        ],
+        [
+          "2022",
+          59,
+          72,
+          93,
+          61,
+          120,
+          63,
+          78,
+          100,
+          98,
+          77,
+          120,
+          95,
+          1037
+        ],
+        [
+          "2023",
+          55,
+          81,
+          41,
+          30,
+          46,
+          65,
+          100,
+          80,
+          156,
+          34,
+          84,
+          99,
+          871
+        ],
+        [
+          "2024",
+          74,
+          50,
+          64,
+          49,
+          56,
+          186,
+          89,
+          111,
+          75,
+          86,
+          37,
+          89,
+          967
+        ],
+        [
+          "2025",
+          225,
+          49,
+          63,
+          60,
+          177,
+          87,
+          63,
+          61,
+          209,
+          40,
+          98,
+          155,
+          1287
+        ],
+        [
+          "2026",
+          58,
+          59,
+          56,
+          49,
+          70,
+          64,
+          143,
+          80,
+          35,
+          68,
+          null,
+          null,
+          681
+        ]
+      ]
+    },
+    "caption": {
+      "en": "New solar capacity in megawatts (MW), by month it began commercial operation. Electricity Authority register, October 2026 edition.",
+      "he": "הספק סולארי חדש במגה־ואט, לפי חודש תחילת ההפעלה המסחרית. מרשם רשות החשמל, מהדורת אוקטובר 2026."
+    },
+    "csv": "/assets/data/israel-solar-monthly-2020-2026.csv"
+  },
+  "spec": {
+    "mode": "monthly",
+    "series": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition (SPFI calculation: photovoltaic rows summed by actual commercial operation month, Jan 2020 to Oct 2026)"
+    }
+  ],
+  "id": "israel-solar-monthly-2020-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-solar-monthly-2020-2026-en.svg",
+    "he": "/assets/charts/israel-solar-monthly-2020-2026-he.svg"
+  }
+}

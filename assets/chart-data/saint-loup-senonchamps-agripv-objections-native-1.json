@@ -1,0 +1,165 @@
+{
+  "afterParagraph": 1,
+  "kind": "status",
+  "title": {
+    "en": "Two local opinions against; two final decisions still to come",
+    "he": "שתי חוות דעת מקומיות נגד; שתי החלטות סופיות עוד לפנינו"
+  },
+  "subtitle": {
+    "en": "Where each project stands, December 2026",
+    "he": "איפה עומד כל פרויקט, דצמבר 2026"
+  },
+  "items": [
+    {
+      "group": {
+        "en": "Saint-Loup, France: Reden, 13.47 MWp, sheep",
+        "he": "סן־לו, צרפת: Reden, ‏13.47 מגה־ואט שיא, כבשים"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "5 Oct to 6 Nov 2026",
+        "he": "5 באוקטובר עד 6 בנובמבר 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "הסתיים"
+      },
+      "name": {
+        "en": "Public inquiry",
+        "he": "חקירה ציבורית"
+      }
+    },
+    {
+      "group": {
+        "en": "Saint-Loup, France: Reden, 13.47 MWp, sheep",
+        "he": "סן־לו, צרפת: Reden, ‏13.47 מגה־ואט שיא, כבשים"
+      },
+      "tone": "warm",
+      "date": {
+        "en": "26 Nov 2026",
+        "he": "26 בנובמבר 2026"
+      },
+      "status": {
+        "en": "Adverse",
+        "he": "שלילית"
+      },
+      "name": {
+        "en": "Commissioner's opinion",
+        "he": "חוות דעת הנציב"
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Main doubt",
+            "he": "הספק העיקרי"
+          },
+          "value": {
+            "en": "Whether the plant supports 170 more sheep",
+            "he": "האם המתקן יתמוך ב־170 כבשים נוספות"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Saint-Loup, France: Reden, 13.47 MWp, sheep",
+        "he": "סן־לו, צרפת: Reden, ‏13.47 מגה־ואט שיא, כבשים"
+      },
+      "tone": "proposal",
+      "status": {
+        "en": "Not yet",
+        "he": "עדיין לא"
+      },
+      "name": {
+        "en": "Prefect's decision on the permit",
+        "he": "החלטת הפרפקט על ההיתר"
+      }
+    },
+    {
+      "group": {
+        "en": "Senonchamps, Belgium: Storm, 22.5 ha, cattle and hay",
+        "he": "סנונשאן, בלגיה: Storm, ‏22.5 הקטאר, בקר וחציר"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "27 Oct to 10 Nov 2026",
+        "he": "27 באוקטובר עד 10 בנובמבר 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "הסתיים"
+      },
+      "name": {
+        "en": "Public inquiry",
+        "he": "חקירה ציבורית"
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Response",
+            "he": "תגובה"
+          },
+          "value": {
+            "en": "4 objections and a 359-signature petition",
+            "he": "4 התנגדויות ועצומה עם 359 חתימות"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Senonchamps, Belgium: Storm, 22.5 ha, cattle and hay",
+        "he": "סנונשאן, בלגיה: Storm, ‏22.5 הקטאר, בקר וחציר"
+      },
+      "tone": "warm",
+      "date": {
+        "en": "Reported 10 Dec 2026",
+        "he": "דווח ב־10 בדצמבר 2026"
+      },
+      "status": {
+        "en": "Unfavourable",
+        "he": "שלילית"
+      },
+      "name": {
+        "en": "Bastogne council's opinion",
+        "he": "חוות דעת עיריית בסטון"
+      }
+    },
+    {
+      "group": {
+        "en": "Senonchamps, Belgium: Storm, 22.5 ha, cattle and hay",
+        "he": "סנונשאן, בלגיה: Storm, ‏22.5 הקטאר, בקר וחציר"
+      },
+      "tone": "proposal",
+      "status": {
+        "en": "Not yet",
+        "he": "עדיין לא"
+      },
+      "name": {
+        "en": "Walloon Region decision",
+        "he": "החלטת חבל ולוניה"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Saint-Loup inquiry register",
+        "he": "מרשם החקירה בסן־לו"
+      },
+      "url": "https://www.registre-dematerialise.fr/7608/"
+    },
+    {
+      "label": {
+        "en": "TV Lux, 10 Dec 2026",
+        "he": "TV Lux, 10 בדצמבר 2026"
+      },
+      "url": "https://www.tvlux.be/actu/info/economie/bastogne-rend-un-avis-defavorable-sur-le-projet-de-parc-agrivoltaique-de-storm-a-senonchamps_53351"
+    }
+  ],
+  "id": "saint-loup-senonchamps-agripv-objections-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

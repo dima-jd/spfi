@@ -1,0 +1,82 @@
+{
+  "afterParagraph": 1,
+  "kind": "bars",
+  "title": {
+    "en": "What Xcel proposes for Google's Pine Island data centre",
+    "he": "מה Xcel מציעה למרכז הנתונים של גוגל בפיין איילנד"
+  },
+  "subtitle": {
+    "en": "Rated power, MW, on one scale. The battery stores 30 GWh, about 100 hours at full output.",
+    "he": "הספק מדורג, מגה־ואט, על סקאלה אחת. הסוללה אוגרת 30 ג׳יגה־ואט־שעה, כ־100 שעות בהספק מלא."
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Wind",
+            "he": "רוח"
+          },
+          "value": 1400,
+          "display": {
+            "en": "1,400 MW",
+            "he": "1,400 מגה־ואט"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Iron-air battery",
+            "he": "סוללת ברזל־אוויר"
+          },
+          "detail": {
+            "en": "30 GWh",
+            "he": "‏30 ג׳יגה־ואט־שעה"
+          },
+          "value": 300,
+          "display": {
+            "en": "300 MW",
+            "he": "300 מגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Solar",
+            "he": "סולארי"
+          },
+          "value": 200,
+          "display": {
+            "en": "200 MW",
+            "he": "200 מגה־ואט"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Energy-Storage.News, 26 Feb 2026",
+        "he": "‏Energy-Storage.News, ‏26 בפברואר 2026"
+      },
+      "url": "https://www.energy-storage.news/google-minnesota-data-centre-energy-deal-includes-30gwh-multi-day-iron-air-batteries-from-form-energy/"
+    }
+  ],
+  "id": "google-minnesota-iron-air-battery-100-hours-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://www.energy-storage.news/google-minnesota-data-centre-energy-deal-includes-30gwh-multi-day-iron-air-batteries-from-form-energy/ ; https://newsroom.xcelenergy.com/news/xcel-energy-to-power-new-google-data-center-in-minnesota",
+      "scope": "Cited article and issuer release confirm 1,400 MW wind, 200 MW PV and 300 MW/30 GWh storage, announced not operational."
+    }
+  ]
+}

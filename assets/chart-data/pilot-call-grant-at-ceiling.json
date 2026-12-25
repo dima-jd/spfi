@@ -1,0 +1,188 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "At the NIS 4 million ceiling, the grant covers NIS 0.8–2 million",
+    "he": "בתקרת 4 מיליון ש״ח, המענק מכסה 0.8 עד 2 מיליון ש״ח"
+  },
+  "subtitle": {
+    "en": "Split of a NIS 4 million approved budget at each grant rate the call lists, NIS million",
+    "he": "חלוקת תקציב מאושר של 4 מיליון ש״ח לפי כל שיעור מענק בקול הקורא, במיליוני ש״ח"
+  },
+  "note": {
+    "en": "Rates before the supplement of 10 percentage points when most of the approved programme is in Development Area A. NIS 4 million is a ceiling on the approved budget, not a typical project. The committee may also, at its discretion, approve participation with no grant. NIS 4 million is a ceiling on the approved budget, not a promised amount. The rate rises by 10 percentage points when most of the approved programme is in Development Area A. The committee may also, at its discretion, approve participation with no grant.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Grant and required co-funding if the full NIS 4 million budget is approved, by grant rate. The Development Area A supplement is not shown.",
+    "he": "המענק והמימון המשלים הנדרש אם יאושר מלוא התקציב של 4 מיליון ש״ח, לפי שיעור המענק. תוספת אזור פיתוח א׳ אינה מוצגת."
+  },
+  "alt": {
+    "en": "Stacked bar chart at a NIS 4 million budget. At 20% the grant is NIS 0.8 million and the company pays 3.2 million. At 30%, 1.2 and 2.8. At 40%, 1.6 and 2.4. At 50%, 2.0 and 2.0.",
+    "he": "תרשים עמודות מוערמות בתקציב של 4 מיליון ש״ח. ב־20% המענק הוא 0.8 מיליון ש״ח והחברה משלמת 3.2 מיליון. ב־30%, 1.2 ו־2.8. ב־40%, 1.6 ו־2.4. ב־50%, 2.0 ו־2.0."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Innovation Authority, AgriPV regulatory pilot call, read 17 Dec 2026. Chart: SPFI",
+        "he": "תרשים SPFI; נתונים: הקול הקורא של רשות החדשנות"
+      },
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Grant rate",
+        "Grant",
+        "Required co-funding"
+      ],
+      "he": [
+        "שיעור המענק",
+        "מענק",
+        "מימון משלים נדרש"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "20%",
+          0.8,
+          3.2
+        ],
+        [
+          "30%",
+          1.2,
+          2.8
+        ],
+        [
+          "40%",
+          1.6,
+          2.4
+        ],
+        [
+          "50%",
+          2.0,
+          2.0
+        ]
+      ],
+      "he": [
+        [
+          "20%",
+          0.8,
+          3.2
+        ],
+        [
+          "30%",
+          1.2,
+          2.8
+        ],
+        [
+          "40%",
+          1.6,
+          2.4
+        ],
+        [
+          "50%",
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Grant at the NIS 4 million ceiling, NIS million",
+      "he": "מענק בתקרת 4 מיליון ש״ח, במיליוני ש״ח"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "stack",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+      "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots: grant rates, applicant and plot conditions, barriers, ministry support, criteria, documents, deadline 17 Feb 2027 12:00 (read 17–18 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/programprocess/requeststages",
+      "name": "Israel Innovation Authority — stages of a request: review, Research Committee decision, reconsideration within 45 days (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/rules/?pid=5031",
+      "name": "Israel Innovation Authority — coordination and visit of the review team (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO spatial register of agrivoltaic plans, all 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/maale-gilboa-agro",
+      "name": "Doral — Ma'ale Gilboa agrivoltaic project page (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/revadim-agro",
+      "name": "Doral — Revadim agrivoltaic avocado project page (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Bizportal, Anat Gilad — Brodner-Mor quote and Eiffer projection (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.ynet.co.il/environment-science/article/hkvzucq2f",
+      "name": "ynet, Noa Fisher — the 2022 agrivoltaic pilot (11 Jan 2022)"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-025-27602-9",
+      "name": "Ben Naim, Ladell and Cohen — agri-photovoltaic technology for tomato production and electricity generation, Scientific Reports 15, 43717 (2025)"
+    },
+    {
+      "url": "https://israelagri.com/?p=11143",
+      "name": "IsraelAgri, Liron Amdur — REGACE agrivoltaic greenhouses at Zemer: steel and investment per kW (31 Aug 2025)"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2017/harvesting-the-sun-for-power-and-produce-agrophotovoltaics-increases-the-land-use-efficiency-by-over-60-percent.html",
+      "name": "Fraunhofer ISE — Heggelbach agrivoltaic first-year results (23 Nov 2017)"
+    },
+    {
+      "url": "https://next2sun.com/en/agripv/agripv-for-farmers-and-open-land-owners",
+      "name": "Next2Sun — vertical bifacial agrivoltaics, Donaueschingen-Aasen"
+    },
+    {
+      "url": "https://www.banquedesterritoires.fr/developpement-de-lagrivoltaisme-le-decret-cadre-publie",
+      "name": "Banque des Territoires (Localtis), Philie Marcangelo-Leos — France's agrivoltaics decree 2024-318 (9 Apr 2024)"
+    },
+    {
+      "url": "https://laves.niedersachsen.de/download/210771/Din_Spec_Agri_PV.pdf",
+      "name": "DIN SPEC 91434:2021-05 — agri-photovoltaic systems, §5.2.3 and §5.2.10"
+    },
+    {
+      "url": "https://www.nippon.com/en/news/yjj2026082100707/",
+      "name": "Jiji Press via Nippon.com — Japan to tighten rules on solar over farmland"
+    },
+    {
+      "url": "https://www.energy.gov/eere/solar/foundational-agrivoltaic-research-megawatt-scale-farms-funding-program",
+      "name": "US Department of Energy — FARMS funding programme and selections"
+    },
+    {
+      "url": "https://gse.it/media_site/media-gallery_site/Documents/Presentazione%20DM%20Agrivoltaico.pdf",
+      "name": "GSE — DM Agrivoltaico presentation: about €1.099 billion, capital contribution up to 40% plus tariff, 300 MW registry and 740 MW auctions"
+    },
+    {
+      "url": "https://www.pv-tech.org/italy-awards-1-5gw-in-oversubscribed-agripv-tender",
+      "name": "PV Tech, Jonathan Touriño Jacobo — Italy awards 1.5 GW in agrivoltaic tender (2 Dec 2024)"
+    }
+  ],
+  "originalTableNote": "NIS 4 million is a ceiling on the approved budget, not a promised amount. The rate rises by 10 percentage points when most of the approved programme is in Development Area A. The committee may also, at its discretion, approve participation with no grant.",
+  "id": "pilot-call-grant-at-ceiling",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "17 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/pilot-call-grant-at-ceiling-en.svg",
+    "he": "/assets/charts/pilot-call-grant-at-ceiling-he.svg"
+  }
+}

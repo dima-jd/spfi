@@ -1,0 +1,239 @@
+{
+  "afterParagraph": 3,
+  "kind": "monthly",
+  "title": {
+    "en": "2025 added the most solar; 2026 is running well behind it",
+    "he": "2025 הוסיפה הכי הרבה סולארי; 2026 מפגרת הרבה מאחוריה"
+  },
+  "subtitle": {
+    "en": "PV capacity entering commercial operation each month, MW. Green marks months of 150 MW or more.",
+    "he": "הספק פוטו-וולטאי שנכנס להפעלה מסחרית בכל חודש, במגה-וואט. ירוק מסמן חודשים של 150 מגה-וואט ומעלה."
+  },
+  "months": [
+    {
+      "en": "J",
+      "he": "1"
+    },
+    {
+      "en": "F",
+      "he": "2"
+    },
+    {
+      "en": "M",
+      "he": "3"
+    },
+    {
+      "en": "A",
+      "he": "4"
+    },
+    {
+      "en": "M",
+      "he": "5"
+    },
+    {
+      "en": "J",
+      "he": "6"
+    },
+    {
+      "en": "J",
+      "he": "7"
+    },
+    {
+      "en": "A",
+      "he": "8"
+    },
+    {
+      "en": "S",
+      "he": "9"
+    },
+    {
+      "en": "O",
+      "he": "10"
+    },
+    {
+      "en": "N",
+      "he": "11"
+    },
+    {
+      "en": "D",
+      "he": "12"
+    }
+  ],
+  "totalLabel": {
+    "en": "Year",
+    "he": "שנה"
+  },
+  "highlightFrom": 150,
+  "max": 225,
+  "rows": [
+    {
+      "label": "2020",
+      "values": [
+        40,
+        33,
+        57,
+        46,
+        40,
+        52,
+        37,
+        33,
+        29,
+        30,
+        37,
+        78
+      ],
+      "total": {
+        "en": "513",
+        "he": "513"
+      }
+    },
+    {
+      "label": "2021",
+      "values": [
+        25,
+        35,
+        117,
+        52,
+        45,
+        53,
+        77,
+        62,
+        90,
+        95,
+        144,
+        137
+      ],
+      "total": {
+        "en": "932",
+        "he": "932"
+      }
+    },
+    {
+      "label": "2022",
+      "values": [
+        59,
+        72,
+        93,
+        61,
+        120,
+        63,
+        78,
+        100,
+        98,
+        77,
+        120,
+        95
+      ],
+      "total": {
+        "en": "1,037",
+        "he": "1,037"
+      }
+    },
+    {
+      "label": "2023",
+      "values": [
+        55,
+        81,
+        41,
+        30,
+        46,
+        65,
+        100,
+        80,
+        156,
+        34,
+        84,
+        99
+      ],
+      "total": {
+        "en": "871",
+        "he": "871"
+      }
+    },
+    {
+      "label": "2024",
+      "values": [
+        74,
+        50,
+        64,
+        49,
+        56,
+        186,
+        89,
+        111,
+        75,
+        86,
+        37,
+        89
+      ],
+      "total": {
+        "en": "967",
+        "he": "967"
+      }
+    },
+    {
+      "label": "2025",
+      "values": [
+        225,
+        49,
+        63,
+        60,
+        177,
+        87,
+        63,
+        61,
+        209,
+        40,
+        98,
+        155
+      ],
+      "total": {
+        "en": "1,287",
+        "he": "1,287"
+      }
+    },
+    {
+      "label": "2026",
+      "values": [
+        58,
+        59,
+        56,
+        49,
+        70,
+        64,
+        143,
+        80,
+        35,
+        68,
+        null,
+        null
+      ],
+      "total": {
+        "en": "681",
+        "he": "681"
+      }
+    }
+  ],
+  "annotation": {
+    "en": "The 2026 row runs to October: 681 MW, against 1,034 MW in the same months of 2025.",
+    "he": "שורת 2026 מגיעה עד אוקטובר: 681 מגה-וואט, לעומת 1,034 מגה-וואט באותם חודשים ב-2025."
+  },
+  "note": {
+    "en": "October 2026 edition; recent months may be revised.",
+    "he": "מהדורת אוקטובר 2026; ייתכנו עדכונים בחודשים האחרונים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority register of connected facilities",
+        "he": "מרשם המתקנים המחוברים של רשות החשמל"
+      },
+      "url": "https://www.gov.il/he/pages/bipua2024"
+    }
+  ],
+  "id": "israel-solar-capacity-2025-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

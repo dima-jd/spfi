@@ -1,0 +1,146 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 1,
+  "title": {
+    "en": "Border settlements get larger solar land quotas",
+    "he": "ליישובי קו העימות מכסות קרקע גדולות יותר לסולארי"
+  },
+  "subtitle": {
+    "en": "Maximum dunam per settlement under Israel Land Authority policy",
+    "he": "מקסימום דונם ליישוב לפי מדיניות רשות מקרקעי ישראל"
+  },
+  "note": {
+    "en": "Confrontation-line quotas run until 31 Dec 2028. Their 1,500-dunam AgriPV route is a joint venture with land exchange.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Solar land quotas per settlement under Israel Land Authority policy.",
+    "he": "מכסות קרקע לסולארי ליישוב לפי מדיניות רשות מקרקעי ישראל."
+  },
+  "alt": {
+    "en": "Grouped bar chart of maximum dunam per settlement. Ground-mounted solar: 250 for an agricultural settlement, 400 on the confrontation line. Agrivoltaics: 500 and 1,500.",
+    "he": "תרשים עמודות מקובצות של מקסימום דונם ליישוב. סולארי קרקעי: 250 ליישוב חקלאי, 400 בקו העימות. אגרו־וולטאי: 500 ו־1,500."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Israel Land Authority, management decision 5875, 12 Nov 2025. Chart: SPFI",
+        "he": "SPFI chart; data: Israel Land Authority decision 5875"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/hanhala-5875/he/council_hanhala_hanhala-5875.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Type",
+        "Agricultural settlement (dunam)",
+        "Confrontation-line settlement (dunam)"
+      ],
+      "he": [
+        "סוג",
+        "יישוב חקלאי (דונם)",
+        "יישוב קו עימות (דונם)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Ground-mounted solar",
+          250,
+          400
+        ],
+        [
+          "Agrivoltaics",
+          500,
+          1500
+        ]
+      ],
+      "he": [
+        [
+          "סולאר קרקעי",
+          250,
+          400
+        ],
+        [
+          "אגרו־וולטאי",
+          500,
+          1500
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/hanhala-5875/he/council_hanhala_hanhala-5875.pdf",
+      "name": "Israel Land Authority — Management decision 5875 on AgriPV quotas for confrontation-line settlements (12 Nov 2025, PDF)"
+    },
+    {
+      "url": "https://www.gov.il/blobFolder/policy/3721b-procedure/he/Procedures_37.21b.pdf",
+      "name": "Israel Land Authority — Procedure 37.21B, §6.2.6.7, joint ventures on the confrontation line (Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/council-discuss-26032026/he/council_suggestions_26032026_S9.24.pdf",
+      "name": "Israel Land Authority — proposal to the Council, March 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/renewalenergy-pr-04012023",
+      "name": "Israel Land Authority — renewable-energy tender winners, 4 Jan 2023 (Hebrew)"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000621074",
+      "name": "ILA notice 4000621074 — Eilot, 19 Aug 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000622910",
+      "name": "ILA notice 4000622910 — Nir Israel, 18 Oct 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623243",
+      "name": "ILA notice 4000623243 — Tze'elim, 25 Oct 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623509",
+      "name": "ILA notice 4000623509 — Nir Israel, 1 Nov 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623712",
+      "name": "ILA notice 4000623712 — Rosh Hanikra, 3 Nov 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623793",
+      "name": "ILA notice 4000623793 — Nahalal, 4 Nov 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624084",
+      "name": "ILA notice 4000624084 — Hazore'im, 10 Nov 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624088",
+      "name": "ILA notice 4000624088 — Olesh, 11 Nov 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624331",
+      "name": "ILA notice 4000624331 — Magen 1, 15 Nov 2026"
+    },
+    {
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000624617",
+      "name": "ILA notice 4000624617 — Kfar Yehoshua, 19 Nov 2026"
+    }
+  ],
+  "id": "ila-solar-land-quotas",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/ila-solar-land-quotas-en.svg",
+    "he": "/assets/charts/ila-solar-land-quotas-he.svg"
+  }
+}

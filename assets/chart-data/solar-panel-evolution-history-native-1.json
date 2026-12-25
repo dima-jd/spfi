@@ -1,0 +1,380 @@
+{
+  "afterParagraph": 2,
+  "kind": "status",
+  "title": {
+    "en": "The viral timeline, step by step",
+    "he": "ציר הזמן הוויראלי, שלב אחר שלב"
+  },
+  "subtitle": {
+    "en": "Each of the 15 captions with the real date SPFI found, checked 21 December 2026",
+    "he": "כל אחד מ־15 הכיתובים עם התאריך האמיתי ש־SPFI מצאה, נבדק ב־21 בדצמבר 2026"
+  },
+  "items": [
+    {
+      "date": {
+        "en": "1883",
+        "he": "1883"
+      },
+      "status": {
+        "en": "Real: December 1883",
+        "he": "בפועל: דצמבר 1883"
+      },
+      "name": {
+        "en": "\"Selenium solar cell\"",
+        "he": "\"תא סולארי מסלניום\""
+      },
+      "statusNote": {
+        "en": "Charles Fritts described a selenium cell under a thin gold contact. No modern efficiency was measured.",
+        "he": "צ׳רלס פריטס תיאר תא סלניום מתחת למגע זהב דק. נצילות במובן המודרני לא נמדדה."
+      },
+      "tone": "in-force"
+    },
+    {
+      "date": {
+        "en": "1954",
+        "he": "1954"
+      },
+      "status": {
+        "en": "Real: 25 April 1954",
+        "he": "בפועל: 25 באפריל 1954"
+      },
+      "name": {
+        "en": "\"The Bell Labs\"",
+        "he": "\"מעבדות בל\""
+      },
+      "statusNote": {
+        "en": "Chapin, Fuller and Pearson showed a silicon cell at about 6%. The real device was small, not a framed panel.",
+        "he": "צ׳פין, פולר ופירסון הציגו תא סיליקון של כ־6%. המכשיר האמיתי היה קטן, לא פאנל במסגרת."
+      },
+      "tone": "in-force"
+    },
+    {
+      "date": {
+        "en": "1959",
+        "he": "1959"
+      },
+      "status": {
+        "en": "Real: 1958 and 1959",
+        "he": "בפועל: 1958 ו־1959"
+      },
+      "name": {
+        "en": "\"Round-wafer space-age panel\"",
+        "he": "\"פאנל עידן החלל בפרוסות עגולות\""
+      },
+      "statusNote": {
+        "en": "Vanguard I ran a radio on six square cells from 17 March 1958. Explorer 6 first flew solar paddles on 7 August 1959.",
+        "he": "ואנגארד I הפעיל משדר על שישה תאים ריבועיים מ־17 במרץ 1958. אקספלורר 6 היה הראשון עם משוטי שמש, ב־7 באוגוסט 1959."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "1965",
+        "he": "1965"
+      },
+      "status": {
+        "en": "Real: 10 July 1962",
+        "he": "בפועל: 10 ביולי 1962"
+      },
+      "name": {
+        "en": "\"Modular strip instrumentation array\"",
+        "he": "\"מערך מכשור מודולרי ברצועות\""
+      },
+      "statusNote": {
+        "en": "Telstar 1 flew strips of 12 silicon cells under sapphire. SPFI found no 1965 first by this name.",
+        "he": "טלסטאר 1 טס עם רצועות של 12 תאי סיליקון מתחת לספיר. SPFI לא מצאה \"ראשון\" כזה ב־1965."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "1972",
+        "he": "1972"
+      },
+      "status": {
+        "en": "Real: 1958, and 1964",
+        "he": "בפועל: 1958, ו־1964"
+      },
+      "name": {
+        "en": "\"Industrial square-wafer\"",
+        "he": "\"פרוסות מרובעות תעשייתיות\""
+      },
+      "statusNote": {
+        "en": "Vanguard I already flew square cells in 1958. Nimbus I flew 2 × 2 cm cells in 1964.",
+        "he": "ואנגארד I כבר טס עם תאים ריבועיים ב־1958. נימבוס I טס עם תאים של 2 × 2 ס״מ ב־1964."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "1976",
+        "he": "1976"
+      },
+      "status": {
+        "en": "Real: June 1976",
+        "he": "בפועל: יוני 1976"
+      },
+      "name": {
+        "en": "\"Thin-film amorphous silicon panel\"",
+        "he": "\"פאנל שכבה דקה מסיליקון אמורפי\""
+      },
+      "statusNote": {
+        "en": "Carlson and Wronski's 2.4% lab cell at RCA. The first commercial thin-film module came in 1986.",
+        "he": "תא המעבדה של קרלסון וורונסקי ב־RCA, ‏2.4%. מודול השכבה הדקה המסחרי הראשון הגיע ב־1986."
+      },
+      "tone": "in-force"
+    },
+    {
+      "date": {
+        "en": "1981",
+        "he": "1981"
+      },
+      "status": {
+        "en": "Real: 1976 to 1977",
+        "he": "בפועל: 1976 עד 1977"
+      },
+      "name": {
+        "en": "\"Polycrystalline silicon grid panel\"",
+        "he": "\"פאנל סיליקון רב־גבישי\""
+      },
+      "statusNote": {
+        "en": "Fischer and Pschunder reported cells of cast silicon up to 11 × 11 cm, at about 8% in space sunlight.",
+        "he": "פישר ופשונדר דיווחו על תאים מסיליקון יצוק בגודל עד 11 × 11 ס״מ, בנצילות של כ־8% באור השמש בחלל."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "1985",
+        "he": "1985"
+      },
+      "status": {
+        "en": "Real: 1973",
+        "he": "בפועל: 1973"
+      },
+      "name": {
+        "en": "\"First-generation commercial residential panel\"",
+        "he": "\"פאנל ביתי מסחרי מהדור הראשון\""
+      },
+      "statusNote": {
+        "en": "Solar One at the University of Delaware made its own electricity and heat. It was a research house, not a product.",
+        "he": "Solar One באוניברסיטת דלאוור ייצר חשמל וחום בעצמו. זה היה בית מחקר, לא מוצר."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "1989",
+        "he": "1989"
+      },
+      "status": {
+        "en": "Real: 25 September 1989",
+        "he": "בפועל: 25 בספטמבר 1989"
+      },
+      "name": {
+        "en": "\"PERC panel\"",
+        "he": "\"פאנל PERC\""
+      },
+      "statusNote": {
+        "en": "UNSW conceived PERC in 1983 and published a 22.8% lab cell in 1989. Factories switched from about 2013.",
+        "he": "UNSW הגתה את PERC ב־1983 ופרסמה תא מעבדה של 22.8% ב־1989. המפעלים עברו אליו מסביבות 2013."
+      },
+      "tone": "in-force"
+    },
+    {
+      "date": {
+        "en": "2001",
+        "he": "2001"
+      },
+      "status": {
+        "en": "Real: 1978, and 1990",
+        "he": "בפועל: 1978, ו־1990"
+      },
+      "name": {
+        "en": "\"Concentrated photovoltaic multi-junction module\"",
+        "he": "\"מודול פוטו־וולטאי מרוכז רב־צמתי\""
+      },
+      "statusNote": {
+        "en": "Moon and colleagues reached 28.5% at 165 suns by splitting light between two cells. A stacked GaAs and GaSb cell passed 35% in 1990.",
+        "he": "מון ועמיתיו הגיעו ל־28.5% ב־165 שמשות כשפיצלו את האור בין שני תאים. תא מוערם מ־GaAs ו־GaSb עבר את 35% ב־1990."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "2005",
+        "he": "2005"
+      },
+      "status": {
+        "en": "Real: 1973, and 1991",
+        "he": "בפועל: 1973, ו־1991"
+      },
+      "name": {
+        "en": "\"Building-integrated photovoltaics\"",
+        "he": "\"פוטו־וולטאיקה משולבת במבנה\""
+      },
+      "statusNote": {
+        "en": "Solar One's collectors were part of its roof in 1973. A facade in Aachen built cells into its glass in 1991.",
+        "he": "הקולטים של Solar One היו חלק מהגג שלו ב־1973. בחזית בניין באאכן שולבו תאים בזכוכית ב־1991."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "2010",
+        "he": "2010"
+      },
+      "status": {
+        "en": "Real: by 1982",
+        "he": "בפועל: עד 1982"
+      },
+      "name": {
+        "en": "\"Standard monocrystalline rooftop panel\"",
+        "he": "\"פאנל חד־גבישי סטנדרטי לגג\""
+      },
+      "statusNote": {
+        "en": "ARCO's round single-crystal cells formed the roof of a John Long Homes prototype house in the US.",
+        "he": "התאים העגולים והחד־גבישיים של ARCO יצרו את הגג של בית אב־טיפוס של John Long Homes בארה״ב."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "2016",
+        "he": "2016"
+      },
+      "status": {
+        "en": "Real: 25 September 2014",
+        "he": "בפועל: 25 בספטמבר 2014"
+      },
+      "name": {
+        "en": "\"Half-cut cell modern panel\"",
+        "he": "\"פאנל מודרני בחצאי תאים\""
+      },
+      "statusNote": {
+        "en": "REC announced TwinPeak, with 120 half-cut cells and up to 275 W, and began production in early 2015.",
+        "he": "REC הכריזה על TwinPeak, עם 120 חצאי תאים ועד 275 וואט, והתחילה לייצר אותו בתחילת 2015."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "2020",
+        "he": "2020"
+      },
+      "status": {
+        "en": "Real: 1960, 1983 and 1998",
+        "he": "בפועל: 1960, ‏1983 ו־1998"
+      },
+      "name": {
+        "en": "\"Bifacial dual-glass transparent panel\"",
+        "he": "\"פאנל דו־צדדי שקוף בזכוכית כפולה\""
+      },
+      "statusNote": {
+        "en": "Mori's two-sided cell patent dates from 1960. ISOFOTON sold bifacial modules in 1983, and Sanyo's glass-glass one came in 1998.",
+        "he": "הפטנט של מורי על תא דו־צדדי הוא מ־1960. ISOFOTON מכרה מודולים דו־צדדיים ב־1983, והמודול של סאניו עם זכוכית משני הצדדים הגיע ב־1998."
+      },
+      "tone": "warm"
+    },
+    {
+      "date": {
+        "en": "2024",
+        "he": "2024"
+      },
+      "status": {
+        "en": "Real: 5 September 2024",
+        "he": "בפועל: 5 בספטמבר 2024"
+      },
+      "name": {
+        "en": "\"Perovskite-silicon tandem solar module\"",
+        "he": "\"מודול טנדם פרובסקיט־סיליקון\""
+      },
+      "statusNote": {
+        "en": "Oxford PV's first commercial shipment, at 24.5%. A perovskite-on-silicon lab cell had reached 17% in December 2014.",
+        "he": "המשלוח המסחרי הראשון של Oxford PV, ‏24.5%. תא מעבדה של פרובסקיט על סיליקון הגיע ל־17% כבר בדצמבר 2014."
+      },
+      "tone": "in-force"
+    }
+  ],
+  "note": {
+    "en": "Green marks a date that matches a real first. Orange marks a picture or label that is wrong for its year. Captions are quoted from the viral series.",
+    "he": "ירוק מסמן תאריך שתואם \"ראשון\" אמיתי. כתום מסמן תמונה או תווית שגויה לשנתה. הכיתובים מצוטטים מהסדרה הוויראלית."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Fritts, American Journal of Science, 1883",
+        "he": "פריטס, American Journal of Science, ‏1883"
+      },
+      "url": "https://ajsonline.org/article/65415.pdf"
+    },
+    {
+      "label": {
+        "en": "US Department of Energy solar timeline",
+        "he": "ציר הזמן הסולארי של משרד האנרגיה האמריקאי"
+      },
+      "url": "https://www1.eere.energy.gov/solar//pdfs/solar_timeline.pdf"
+    },
+    {
+      "label": {
+        "en": "Carlson and Wronski, 1976",
+        "he": "קרלסון וורונסקי, 1976"
+      },
+      "url": "https://doi.org/10.1063/1.88617"
+    },
+    {
+      "label": {
+        "en": "Blakers et al., 1989",
+        "he": "בלייקרס ואחרים, 1989"
+      },
+      "url": "https://researchportalplus.anu.edu.au/en/publications/228-efficient-silicon-solar-cell/"
+    },
+    {
+      "label": {
+        "en": "PV Tech, 9 May 2017",
+        "he": "PV Tech, ‏9 במאי 2017"
+      },
+      "url": "https://www.pv-tech.org/?p=34267"
+    },
+    {
+      "label": {
+        "en": "Oxford PV, 5 Sep 2024",
+        "he": "Oxford PV, ‏5 בספטמבר 2024"
+      },
+      "url": "https://oxfordpv.com/news/20-more-powerful-tandem-solar-panels-enter-commercial-use-first-time-us"
+    },
+    {
+      "label": {
+        "en": "NASA, Mariner 4",
+        "he": "נאס״א, מרינר 4"
+      },
+      "url": "https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/"
+    },
+    {
+      "label": {
+        "en": "Benemann et al., 2001",
+        "he": "בנמן ואחרים, 2001"
+      },
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927024800003020"
+    },
+    {
+      "label": {
+        "en": "REC, 25 Sep 2014",
+        "he": "REC, ‏25 בספטמבר 2014"
+      },
+      "url": "https://www.recgroup.com/en-us/node/3352"
+    },
+    {
+      "label": {
+        "en": "Mori patent, 1960",
+        "he": "הפטנט של מורי, 1960"
+      },
+      "url": "https://patents.google.com/patent/US3278811A/en"
+    }
+  ],
+  "id": "solar-panel-evolution-history-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "21 December 2026",
+  "originalAsset": null
+}

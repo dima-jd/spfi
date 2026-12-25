@@ -1,0 +1,150 @@
+{
+  "afterParagraph": 2,
+  "kind": "groups",
+  "title": {
+    "en": "Israel has six separate routes to build storage",
+    "he": "שישה מסלולים נפרדים להקמת אגירה בישראל"
+  },
+  "subtitle": {
+    "en": "Sizes describe different scopes, so they can't be added",
+    "he": "ההיקפים מתארים דברים שונים, ולכן אי אפשר לחבר אותם"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Awarded or allocated",
+        "he": "הוכרז או הוקצה"
+      },
+      "tone": "accent",
+      "items": [
+        {
+          "name": {
+            "en": "State tender, transmission grid",
+            "he": "מכרז מדינה, רשת ההולכה"
+          },
+          "detail": {
+            "en": "11 sites, four hours at full power; operation 2027 to 2028",
+            "he": "11 אתרים, ארבע שעות בהספק מלא; הפעלה 2027 עד 2028"
+          },
+          "value": {
+            "en": "1,500 MW",
+            "he": "1,500 מגה-וואט"
+          }
+        },
+        {
+          "name": {
+            "en": "Local high-voltage lines",
+            "he": "קווי מתח גבוה מקומיים"
+          },
+          "detail": {
+            "en": "Allocated by line, Mar 2024 and by Aug 2025",
+            "he": "הוקצו לפי קו, מרץ 2024 ועד אוגוסט 2025"
+          },
+          "value": {
+            "en": "2,500 MW + 500",
+            "he": "2,500 + 500 מגה-וואט"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Open or in force",
+        "he": "פתוח או בתוקף"
+      },
+      "tone": "second",
+      "items": [
+        {
+          "name": {
+            "en": "Bilateral market, transmission grid",
+            "he": "שוק דו-צדדי, רשת ההולכה"
+          },
+          "detail": {
+            "en": "Paired with solar, plus 600 MW standalone; lottery for the first 900 MW",
+            "he": "בצמוד לסולארי, ועוד 600 מגה-וואט עצמאי; הגרלה ל-900 המגה-וואט הראשונים"
+          },
+          "value": {
+            "en": "2,000 MW",
+            "he": "2,000 מגה-וואט"
+          }
+        },
+        {
+          "name": {
+            "en": "Decision 75104, second quota",
+            "he": "החלטה 75104, מכסה שנייה"
+          },
+          "detail": {
+            "en": "From 18 Oct 2026 until filled or 30 Jun 2028",
+            "he": "מ-18 באוקטובר 2026 עד שתתמלא או 30 ביוני 2028"
+          },
+          "value": {
+            "en": "2,000 MW",
+            "he": "2,000 מגה-וואט"
+          }
+        },
+        {
+          "name": {
+            "en": "Decision 70104, businesses and farms",
+            "he": "החלטה 70104, עסקים וחקלאים"
+          },
+          "detail": {
+            "en": "Self-consumption; no export or up to 15 kVA; since Jan 2025",
+            "he": "צריכה עצמית; בלי הזרמה או עד 15 קילו-וולט-אמפר; מינואר 2025"
+          },
+          "value": {
+            "en": "up to 8 MVA",
+            "he": "עד 8 MVA"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Operating, a separate technology",
+        "he": "פועל, טכנולוגיה נפרדת"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Pumped storage",
+            "he": "אגירה שאובה"
+          },
+          "detail": {
+            "en": "Gilboa and Kochav HaYarden; Manara planned",
+            "he": "גלבוע וכוכב הירדן; מנרה מתוכננת"
+          },
+          "value": {
+            "en": "644 MW",
+            "he": "644 מגה-וואט"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Checked 19 Dec 2026.",
+    "he": "נבדק ב-19 בדצמבר 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Energy Ministry draft storage policy, Nov 2026",
+        "he": "טיוטת מדיניות האגירה של משרד האנרגיה, נובמבר 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf"
+    },
+    {
+      "label": {
+        "en": "Electricity Authority decisions 70104 and 75104",
+        "he": "החלטות רשות החשמל 70104 ו-75104"
+      },
+      "url": ""
+    }
+  ],
+  "id": "storage-policy-tama1-amendment-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "19 Dec 2026",
+  "originalAsset": null
+}

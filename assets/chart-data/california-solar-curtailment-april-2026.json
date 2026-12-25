@@ -1,0 +1,311 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "California turns down solar through the middle of the day",
+    "he": "קליפורניה מורידה ייצור סולארי לאורך שעות הצהריים"
+  },
+  "subtitle": {
+    "en": "Solar output curtailed in each hour on a typical April 2026 day, MWh (median of 30 days)",
+    "he": "ייצור סולארי שקוצץ בכל שעה ביום אופייני באפריל 2026, מגה־ואט־שעה (חציון של 30 ימים)"
+  },
+  "note": {
+    "en": "Hour-start Pacific daylight time. Sum the six solar curtailment categories in each daily report before taking the median across 30 dates. Daily totals: 1,348,695.25453834 MWh solar; 111,302.77766 MWh wind for April. Values derived from issuer series; not read from an image.",
+    "he": "תחילת שעה לפי שעון קיץ פסיפי. בכל דוח יומי סוכמו שש קטגוריות הקיטום הסולארי, ואז חושב חציון על פני 30 תאריכים. סך אפריל: 1,348,695.25453834 מגה־ואט־שעה סולארי ו־111,302.77766 מגה־ואט־שעה רוח. ערכים מסדרות המפרסם, לא מתמונה."
+  },
+  "caption": {
+    "en": "Solar output curtailed in California by hour on a typical April 2026 day.",
+    "he": "ייצור סולארי שקוצץ בקליפורניה לפי שעה ביום אופייני באפריל 2026."
+  },
+  "alt": {
+    "en": "24 hourly medians of solar curtailment, April 2026, peaks at 14:00 Pacific daylight time (5,045.3218275 MWh). Exact values in the data table.",
+    "he": "24 חציוני קיטום סולארי לפי שעה באפריל 2026; שיא בשעה 14:00 לפי שעון קיץ פסיפי (5,045.3218275 מגה־ואט־שעה). הערכים המדויקים בטבלת הנתונים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "California ISO daily renewable reports, April 1–30, 2026 (Curtailment of VER Resources—System Level)",
+        "he": "דוחות יומיים של California ISO, 1–30 באפריל 2026 (קיטום משאבי אנרגיה מתחדשת ברמת המערכת)"
+      },
+      "url": "https://www.caiso.com/library/daily-renewable-reports"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Hour start, Pacific daylight time",
+        "Median curtailed solar (MWh)"
+      ],
+      "he": [
+        "תחילת שעה, שעון קיץ פסיפי",
+        "חציון קיטום סולארי (מגה־ואט־שעה)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "00:00",
+          0.0
+        ],
+        [
+          "01:00",
+          0.0
+        ],
+        [
+          "02:00",
+          0.0
+        ],
+        [
+          "03:00",
+          0.0
+        ],
+        [
+          "04:00",
+          0.0
+        ],
+        [
+          "05:00",
+          0.0
+        ],
+        [
+          "06:00",
+          0.008405
+        ],
+        [
+          "07:00",
+          838.8066385
+        ],
+        [
+          "08:00",
+          3252.890994
+        ],
+        [
+          "09:00",
+          4365.6040365
+        ],
+        [
+          "10:00",
+          4332.268459
+        ],
+        [
+          "11:00",
+          4558.3050745
+        ],
+        [
+          "12:00",
+          4995.6306555
+        ],
+        [
+          "13:00",
+          4789.591
+        ],
+        [
+          "14:00",
+          5045.3218275
+        ],
+        [
+          "15:00",
+          5003.21125
+        ],
+        [
+          "16:00",
+          3915.4905
+        ],
+        [
+          "17:00",
+          2099.05
+        ],
+        [
+          "18:00",
+          42.0875
+        ],
+        [
+          "19:00",
+          0.29790475
+        ],
+        [
+          "20:00",
+          0.0
+        ],
+        [
+          "21:00",
+          0.0
+        ],
+        [
+          "22:00",
+          0.0
+        ],
+        [
+          "23:00",
+          0.0
+        ]
+      ],
+      "he": [
+        [
+          "00:00",
+          0.0
+        ],
+        [
+          "01:00",
+          0.0
+        ],
+        [
+          "02:00",
+          0.0
+        ],
+        [
+          "03:00",
+          0.0
+        ],
+        [
+          "04:00",
+          0.0
+        ],
+        [
+          "05:00",
+          0.0
+        ],
+        [
+          "06:00",
+          0.008405
+        ],
+        [
+          "07:00",
+          838.8066385
+        ],
+        [
+          "08:00",
+          3252.890994
+        ],
+        [
+          "09:00",
+          4365.6040365
+        ],
+        [
+          "10:00",
+          4332.268459
+        ],
+        [
+          "11:00",
+          4558.3050745
+        ],
+        [
+          "12:00",
+          4995.6306555
+        ],
+        [
+          "13:00",
+          4789.591
+        ],
+        [
+          "14:00",
+          5045.3218275
+        ],
+        [
+          "15:00",
+          5003.21125
+        ],
+        [
+          "16:00",
+          3915.4905
+        ],
+        [
+          "17:00",
+          2099.05
+        ],
+        [
+          "18:00",
+          42.0875
+        ],
+        [
+          "19:00",
+          0.29790475
+        ],
+        [
+          "20:00",
+          0.0
+        ],
+        [
+          "21:00",
+          0.0
+        ],
+        [
+          "22:00",
+          0.0
+        ],
+        [
+          "23:00",
+          0.0
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "columns",
+    "series": [
+      1
+    ],
+    "displayDecimals": 2
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2026.html",
+      "name": "California ISO — monthly renewables performance report, April 2026 (summary tiles)"
+    },
+    {
+      "url": "https://www.caiso.com/",
+      "name": "California ISO — daily renewables reports, 1–30 April 2026, hourly curtailment by category (SPFI calculation)"
+    }
+  ],
+  "id": "california-solar-curtailment-april-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "Round 106: original CAISO daily HTML 24-value MWh arrays (sum six categories for each date/hour, then median across 30 dates); source manifest separately supplied. Original SVG retained as static copy.",
+  "checkedDate": "2026-12-25",
+  "originalAsset": {
+    "en": "/assets/charts/california-solar-curtailment-april-2026-en.svg",
+    "he": "/assets/charts/california-solar-curtailment-april-2026-he.svg"
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://www.caiso.com/library/daily-renewable-reports ; CAISO 30 daily HTML reports 1–30 April 2026",
+      "scope": "All 24 hourly medians calculated directly from original daily solar curtailment MWh arrays, six categories per day/hour; no SVG inference."
+    }
+  ],
+  "dailySourceUrls": [
+    "https://www.caiso.com/documents/daily-renewable-report-apr-01-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-02-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-03-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-04-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-05-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-06-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-07-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-08-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-09-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-10-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-11-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-12-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-13-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-14-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-15-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-16-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-17-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-18-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-19-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-20-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-21-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-22-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-23-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-24-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-25-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-26-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-27-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-28-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-29-2026.html",
+    "https://www.caiso.com/documents/daily-renewable-report-apr-30-2026.html"
+  ],
+  "exactSourceCsv": "assets/chart-data/california-solar-curtailment-april-2026-source.csv"
+}

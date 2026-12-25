@@ -1,0 +1,191 @@
+{
+  "afterParagraph": 3,
+  "kind": "dots",
+  "title": {
+    "en": "The draft starts below today's 48 agorot and keeps falling to 2030",
+    "he": "הטיוטה מתחילה מתחת ל-48 האגורות של היום וממשיכה לרדת עד 2030"
+  },
+  "subtitle": {
+    "en": "Rate examples in agorot per kWh. The 2027 points are for the first half.",
+    "he": "דוגמאות תעריף באגורות לקוט\"ש. נקודות 2027 הן למחצית הראשונה."
+  },
+  "xmin": 0,
+  "xmax": 4,
+  "ticks": [
+    {
+      "x": 0,
+      "label": "2026"
+    },
+    {
+      "x": 1,
+      "label": "2027"
+    },
+    {
+      "x": 2,
+      "label": "2028"
+    },
+    {
+      "x": 3,
+      "label": "2029"
+    },
+    {
+      "x": 4,
+      "label": "2030"
+    }
+  ],
+  "panels": [
+    {
+      "label": {
+        "en": "15 kW system",
+        "he": "מערכת של 15 קילו-וואט"
+      },
+      "min": 20,
+      "max": 54,
+      "series": [
+        {
+          "tone": "accent",
+          "points": [
+            {
+              "x": 0,
+              "v": 48,
+              "display": {
+                "en": "48",
+                "he": "48"
+              }
+            }
+          ]
+        },
+        {
+          "tone": "warm",
+          "hollow": true,
+          "line": true,
+          "points": [
+            {
+              "x": 1,
+              "v": 45.44,
+              "display": {
+                "en": "45.44",
+                "he": "45.44"
+              }
+            },
+            {
+              "x": 2,
+              "v": null,
+              "display": {
+                "en": "no example",
+                "he": "אין דוגמה"
+              }
+            },
+            {
+              "x": 3,
+              "v": null,
+              "display": {
+                "en": "no example",
+                "he": "אין דוגמה"
+              }
+            },
+            {
+              "x": 4,
+              "v": 36.77,
+              "display": {
+                "en": "36.77",
+                "he": "36.77"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "300 kW system",
+        "he": "מערכת של 300 קילו-וואט"
+      },
+      "min": 20,
+      "max": 54,
+      "series": [
+        {
+          "tone": "warm",
+          "hollow": true,
+          "line": true,
+          "points": [
+            {
+              "x": 1,
+              "v": 33.97,
+              "display": {
+                "en": "33.97",
+                "he": "33.97"
+              }
+            },
+            {
+              "x": 2,
+              "v": null,
+              "display": {
+                "en": "no example",
+                "he": "אין דוגמה"
+              }
+            },
+            {
+              "x": 3,
+              "v": null,
+              "display": {
+                "en": "no example",
+                "he": "אין דוגמה"
+              }
+            },
+            {
+              "x": 4,
+              "v": 27.49,
+              "display": {
+                "en": "27.49",
+                "he": "27.49"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "accent",
+      "label": {
+        "en": "Tariff in force",
+        "he": "התעריף בתוקף"
+      }
+    },
+    {
+      "tone": "warm",
+      "hollow": true,
+      "label": {
+        "en": "Draft example, not adopted",
+        "he": "דוגמה מהטיוטה, לא אושרה"
+      }
+    }
+  ],
+  "note": {
+    "en": "A 300 kW roof is paid today in bands of 48, 37.31 and 34.37 agorot, not one rate.",
+    "he": "גג של 300 קילו-וואט מקבל היום תשלום במדרגות של 48, 37.31 ו-34.37 אגורות, לא תעריף אחד."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, low-voltage consultation, 19 Oct 2026",
+        "he": "רשות החשמל, שימוע מתח נמוך, 19 באוקטובר 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+    },
+    {
+      "label": {
+        "en": "Decision 70103",
+        "he": "החלטה 70103"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf"
+    }
+  ],
+  "id": "rooftop-tariffs-2027-proposal-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

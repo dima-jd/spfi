@@ -300,6 +300,13 @@
       "secondary"
     ]
   },
+  "germany-italy-solar-auctions-december-2026": {
+    "section": "solar-in-numbers",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "germany-plug-in-solar-israel-route": {
     "section": null,
     "scope": "international",
@@ -671,6 +678,13 @@
       "secondary"
     ]
   },
+  "rooftop-tariff-decision-2027": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "rooftop-tariffs-2027-proposal": {
     "section": "solar-in-numbers",
     "scope": "israel",
@@ -688,6 +702,13 @@
   "saint-loup-senonchamps-agripv-objections": {
     "section": null,
     "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "sderot-tel-aviv-two-ways-city-buys-solar": {
+    "section": "companies-services",
+    "scope": "israel",
     "groups": [
       "secondary"
     ]
@@ -870,6 +891,13 @@
   "tatl-233-agripv-nir-yitzhak-kerem-shalom": {
     "section": "projects-places",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "three-ways-to-pay-for-a-battery-israel-italy-romania": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]

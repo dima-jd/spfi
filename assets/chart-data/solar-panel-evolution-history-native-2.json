@@ -1,0 +1,603 @@
+{
+  "afterParagraph": 12,
+  "kind": "dots",
+  "title": {
+    "en": "A solar module cost $132 a watt in 1975 and $0.12 in 2025",
+    "he": "מודול סולארי עלה 132 דולר לוואט ב־1975 ו־0.12 דולר ב־2025"
+  },
+  "subtitle": {
+    "en": "Average module price, US dollars per watt at 2025 prices. Each step down the scale is ten times cheaper.",
+    "he": "מחיר מודול ממוצע, דולרים לוואט במחירי 2025. כל מדרגה בסולם זולה פי עשרה."
+  },
+  "xmin": 1975,
+  "xmax": 2025,
+  "ticks": [
+    {
+      "x": 1975,
+      "label": "1975"
+    },
+    {
+      "x": 1985,
+      "label": "1985"
+    },
+    {
+      "x": 1995,
+      "label": "1995"
+    },
+    {
+      "x": 2005,
+      "label": "2005"
+    },
+    {
+      "x": 2015,
+      "label": "2015"
+    },
+    {
+      "x": 2025,
+      "label": "2025"
+    }
+  ],
+  "panels": [
+    {
+      "min": -1.15,
+      "max": 2.3,
+      "height": 260,
+      "refs": [
+        {
+          "v": 2,
+          "label": {
+            "en": "$100",
+            "he": "100 דולר"
+          },
+          "tone": "muted"
+        },
+        {
+          "v": 1,
+          "label": {
+            "en": "$10",
+            "he": "10 דולר"
+          },
+          "tone": "muted"
+        },
+        {
+          "v": 0,
+          "label": {
+            "en": "$1",
+            "he": "דולר אחד"
+          },
+          "tone": "muted"
+        },
+        {
+          "v": -1,
+          "label": {
+            "en": "$0.10",
+            "he": "0.10 דולר"
+          },
+          "tone": "muted"
+        }
+      ],
+      "series": [
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": 1975,
+              "v": 2.1218,
+              "display": {
+                "en": "$132",
+                "he": "132 דולר"
+              },
+              "label": "start",
+              "rawValue": 132.3757,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1976,
+              "v": 1.9982,
+              "rawValue": 99.59758,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1977,
+              "v": 1.8613,
+              "rawValue": 72.66112,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1978,
+              "v": 1.711,
+              "rawValue": 51.408165,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1979,
+              "v": 1.6354,
+              "rawValue": 43.19512,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1980,
+              "v": 1.5635,
+              "rawValue": 36.604977,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1981,
+              "v": 1.4664,
+              "rawValue": 29.266363,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1982,
+              "v": 1.4199,
+              "rawValue": 26.295176,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1983,
+              "v": 1.3269,
+              "rawValue": 21.2281,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1984,
+              "v": 1.295,
+              "rawValue": 19.725023,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1985,
+              "v": 1.236,
+              "display": {
+                "en": "$17",
+                "he": "17 דולר"
+              },
+              "rawValue": 17.220385,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1986,
+              "v": 1.1537,
+              "rawValue": 14.24468,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1987,
+              "v": 1.0832,
+              "rawValue": 12.110387,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1988,
+              "v": 1.0535,
+              "rawValue": 11.311608,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1989,
+              "v": 1.0678,
+              "rawValue": 11.690053,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1990,
+              "v": 1.0825,
+              "rawValue": 12.091146,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1991,
+              "v": 1.0492,
+              "rawValue": 11.200797,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1992,
+              "v": 1.0185,
+              "rawValue": 10.435116,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1993,
+              "v": 0.9894,
+              "rawValue": 9.758667,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1994,
+              "v": 0.9653,
+              "rawValue": 9.231527,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1995,
+              "v": 0.9312,
+              "rawValue": 8.535535,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1996,
+              "v": 0.902,
+              "rawValue": 7.9798346,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1997,
+              "v": 0.9005,
+              "rawValue": 7.952008,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1998,
+              "v": 0.8553,
+              "rawValue": 7.165558,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 1999,
+              "v": 0.8208,
+              "rawValue": 6.6192613,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2000,
+              "v": 0.8126,
+              "display": {
+                "en": "$6.50",
+                "he": "6.50 דולר"
+              },
+              "rawValue": 6.495887,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2001,
+              "v": 0.7983,
+              "rawValue": 6.284449,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2002,
+              "v": 0.7595,
+              "rawValue": 5.747254,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2003,
+              "v": 0.7375,
+              "rawValue": 5.463806,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2004,
+              "v": 0.6717,
+              "rawValue": 4.695495,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2005,
+              "v": 0.6763,
+              "rawValue": 4.7456656,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2006,
+              "v": 0.7137,
+              "rawValue": 5.172746,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2007,
+              "v": 0.7169,
+              "rawValue": 5.211057,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2008,
+              "v": 0.6766,
+              "rawValue": 4.7491965,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2009,
+              "v": 0.5016,
+              "rawValue": 3.1742926,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2010,
+              "v": 0.4,
+              "display": {
+                "en": "$2.51",
+                "he": "2.51 דולר"
+              },
+              "rawValue": 2.5118067,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2011,
+              "v": 0.3141,
+              "rawValue": 2.060892,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2012,
+              "v": 0.0456,
+              "rawValue": 1.1107162,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2013,
+              "v": -0.0672,
+              "rawValue": 0.85660523,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2014,
+              "v": -0.1021,
+              "rawValue": 0.79053074,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2015,
+              "v": -0.1333,
+              "rawValue": 0.7357285,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2016,
+              "v": -0.1673,
+              "rawValue": 0.6802508,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2017,
+              "v": -0.2431,
+              "rawValue": 0.57135326,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2018,
+              "v": -0.2932,
+              "rawValue": 0.5090506,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2019,
+              "v": -0.3307,
+              "rawValue": 0.46694848,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2020,
+              "v": -0.4883,
+              "display": {
+                "en": "$0.32",
+                "he": "0.32 דולר"
+              },
+              "rawValue": 0.32486692,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2021,
+              "v": -0.4627,
+              "rawValue": 0.34456873,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2022,
+              "v": -0.4354,
+              "rawValue": 0.36692584,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2023,
+              "v": -0.5631,
+              "rawValue": 0.2734925,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2024,
+              "v": -0.8759,
+              "rawValue": 0.1330806,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            },
+            {
+              "x": 2025,
+              "v": -0.92,
+              "display": {
+                "en": "$0.12",
+                "he": "0.12 דולר"
+              },
+              "label": "end",
+              "strong": true,
+              "rawValue": 0.12021687,
+              "rawUnit": {
+                "en": "USD/W (2025 prices)",
+                "he": "דולר לוואט (מחירי 2025)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Logarithmic scale. Prices are averages for crystalline silicon modules, adjusted for inflation by Our World in Data.",
+    "he": "סולם לוגריתמי. המחירים הם ממוצעים למודולי סיליקון גבישי, מתואמים לאינפלציה על ידי Our World in Data."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Our World in Data, from Nemet, Farmer and Lafond, and IRENA",
+        "he": "Our World in Data, על בסיס נמט, פרמר ולפונד ו־IRENA"
+      },
+      "url": "https://ourworldindata.org/grapher/solar-pv-prices"
+    }
+  ],
+  "id": "solar-panel-evolution-history-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-20",
+  "originalAsset": null,
+  "originalSourceCheckDate": "2026-12-20",
+  "sourceCheckType": "archived-source-check",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "archived-source-check",
+      "source": "SPFI-R88-Evolution-of-the-solar-panel.txt, section 3B and CSV B, header Sources checked 20 December 2026",
+      "scope": "Direct OWID export was checked on 20 Dec; 1975–2025 source series and exact prices in CSV B."
+    }
+  ]
+}

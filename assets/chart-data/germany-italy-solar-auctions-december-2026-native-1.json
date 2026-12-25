@@ -1,0 +1,96 @@
+{
+  "afterParagraph": 4,
+  "kind": "bars",
+  "title": {
+    "en": "What the December auctions cleared at",
+    "he": "באיזה מחיר נסגרו המכרזים של דצמבר"
+  },
+  "subtitle": {
+    "en": "Volume-weighted average award, euros per MWh. Germany pays a market top-up; Italy a two-way contract. Not the same product.",
+    "he": "ממוצע זכייה משוקלל, אירו למגה־ואט־שעה. גרמניה משלמת השלמה לשוק; איטליה חוזה דו־כיווני. לא אותו מוצר."
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Germany, ground-mounted solar",
+            "he": "גרמניה, סולארי קרקעי"
+          },
+          "detail": {
+            "en": "2,231 MW",
+            "he": "‏2,231 מגה־ואט"
+          },
+          "value": 44.8,
+          "display": {
+            "en": "44.8",
+            "he": "44.8"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Italy, ordinary solar",
+            "he": "איטליה, סולארי רגיל"
+          },
+          "detail": {
+            "en": "3,414 MW",
+            "he": "‏3,414 מגה־ואט"
+          },
+          "value": 61.386,
+          "display": {
+            "en": "61.4",
+            "he": "61.4"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Italy, solar under the Net-Zero Industry Act",
+            "he": "איטליה, סולארי לפי חוק תעשיית האפס־נטו"
+          },
+          "detail": {
+            "en": "254 MW",
+            "he": "‏254 מגה־ואט"
+          },
+          "value": 71.418,
+          "display": {
+            "en": "71.4",
+            "he": "71.4"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Italy, wind",
+            "he": "איטליה, רוח"
+          },
+          "detail": {
+            "en": "1,423 MW",
+            "he": "‏1,423 מגה־ואט"
+          },
+          "value": 84.799,
+          "display": {
+            "en": "84.8",
+            "he": "84.8"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Bundesnetzagentur, 22 Dec 2026; GSE results as reported by Energia Oltre",
+        "he": "‏Bundesnetzagentur, ‏22 בדצמבר 2026; תוצאות GSE כפי שדווחו ב־Energia Oltre"
+      },
+      "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261222_Solar.html"
+    }
+  ],
+  "id": "germany-italy-solar-auctions-december-2026-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null
+}

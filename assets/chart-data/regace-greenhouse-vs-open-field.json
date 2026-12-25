@@ -1,0 +1,153 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 6,
+  "title": {
+    "en": "PV inside greenhouses used half the steel",
+    "he": "פאנלים בתוך חממות דרשו חצי מכמות הפלדה"
+  },
+  "subtitle": {
+    "en": "REGACE research greenhouses against open-field agrivoltaics, per kW of panels",
+    "he": "חממות המחקר של REGACE לעומת אגרו־וולטאיקה בשדה פתוח, לכל קילוואט"
+  },
+  "note": {
+    "en": "The steel figure for open fields refers to Israeli agrivoltaics; the open-field investment figure is a worldwide literature average.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Steel and investment per kW: REGACE research greenhouses against open-field agrivoltaics.",
+    "he": "ברזל והשקעה לקילוואט: חממות המחקר של REGACE מול אגרו־וולטאיקה בשדה פתוח."
+  },
+  "alt": {
+    "en": "Two bar charts. Steel in the mounting structure: 48 kg per kW in the research greenhouses against 103 in Israeli open-field agrivoltaics. Investment: 921 euros per kW against 1,200, a worldwide literature average.",
+    "he": "שני תרשימי עמודות. ברזל במבנה הנשיאה: 48 ק״ג לקילוואט בחממות המחקר מול 103 באגרו־וולטאיקה בשדה פתוח בישראל. השקעה: 921 אירו לקילוואט מול 1,200, ממוצע מהספרות העולמית."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Liron Amdur, IsraelAgri, 31 Aug 2025 (REGACE project). Chart: SPFI",
+        "he": "SPFI chart; data: Liron Amdur, IsraelAgri"
+      },
+      "url": "https://israelagri.com/?p=11143"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Measure",
+        "Research greenhouses",
+        "Open-field comparator"
+      ],
+      "he": [
+        "מדד",
+        "חממות מחקר",
+        "השוואה לשדה פתוח"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Steel (kg/kW)",
+          48,
+          103
+        ],
+        [
+          "Investment (EUR/kW)",
+          921,
+          1200
+        ]
+      ],
+      "he": [
+        [
+          "פלדה (ק״ג לקילו־ואט)",
+          48,
+          103
+        ],
+        [
+          "השקעה (אירו לקילו־ואט)",
+          921,
+          1200
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2
+    ],
+    "separateRows": true
+  },
+  "articleReferences": [
+    {
+      "url": "https://now.solar/2025/12/20/agri-photovoltaic-technology-allows-dual-use-of-land-for-tomato-production-and-electricity-generation-scientific-reports-nature/",
+      "name": "Naim, Ladell & Cohen — Scientific Reports 15, 43717 (Dec 2025), via Now.Solar mirror"
+    },
+    {
+      "url": "https://tomatonews.com/?p=153526",
+      "name": "Sophie Colvine, Tomato News — summary of the Bar-Ilan tomato trials (19 Dec 2025)"
+    },
+    {
+      "url": "https://doi.org/10.3390/agronomy16161530",
+      "name": "Ben Naim and Cohen — Cumulative PAR predicts wheat productivity beneath a tracking agrivoltaic system, Agronomy 16(16) 1530 (Aug 2026)"
+    },
+    {
+      "url": "https://kenes-media.com/%d7%91%d7%97%d7%99%d7%a0%d7%aa-%d7%91%d7%99%d7%a6%d7%95%d7%a2%d7%99-%d7%a2%d7%92%d7%91%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%9e%d7%9e%d7%94-%d7%aa%d7%97%d7%aa-%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%90%d7%92/",
+      "name": "Amir, Miklin and Bustan — Greenhouse tomato performance under an agrivoltaic cover, Kenes Media vegetable bulletin (11 Jun 2026)"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.biosystemseng.2020.06.007",
+      "name": "Friman-Peretz et al. — Microclimate and crop performance in a tunnel greenhouse shaded by organic photovoltaic modules, Biosystems Engineering 197 (2020)"
+    },
+    {
+      "url": "https://israelagri.com/?p=5502",
+      "name": "Teitel, Friman-Peretz and Ozer — Agrivoltaics in protected cultivation, Israel Agriculture (2022)"
+    },
+    {
+      "url": "https://www.moprn.org/sites/default/files/research/file/ImprovingElectricalEfficiencyinPVFarmwithAg_Geoteva_AGRIVOLTAICS2021.pdf",
+      "name": "Leaf, Kaye, Ben-Altabet, Penny, Meninger and Erell — Improvement of electrical efficiency in a PV solar farm utilizing agriculture (AgriVoltaics 2021)"
+    },
+    {
+      "url": "https://magazine.isees.org.il/?p=60300",
+      "name": "Ecology & Environment — Bar-Yosef and colleagues, Ma'ale Gilboa first-year findings (Jul 2025)"
+    },
+    {
+      "url": "https://israelagri.com/?p=11143",
+      "name": "Liron Amdur, IsraelAgri — Evaluating the sustainability of agrivoltaic systems (31 Aug 2025)"
+    },
+    {
+      "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+      "name": "Israeli Agrivoltaic Forum and Heschel Center — Agrivoltaics in Israel: Current Status 2026 (Hebrew)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration AGRO layer, read 13 Dec 2026"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+      "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft optimal-cultivation procedure (17 Sep 2026)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+      "name": "SPFI — Innovation Authority AgriPV pilot call, 18 Dec 2026"
+    }
+  ],
+  "id": "regace-greenhouse-vs-open-field",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": "2026-12-25",
+  "originalAsset": {
+    "en": "/assets/charts/regace-greenhouse-vs-open-field-en.svg",
+    "he": "/assets/charts/regace-greenhouse-vs-open-field-he.svg"
+  },
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://israelagri.com/evaluating-the-sustainability-of-agrovoltaic-systems/ — Results, Fig. 2",
+      "scope": "Author Liron Amdur confirms steel 48/103 kg per kW, capital investment €921/€1,200 per kW, comparison scope."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Landfill solar often uses a small part of the site",
+    "he": "סולארי על מטמנות משתמש לרוב בחלק קטן מהאתר"
+  },
+  "annotation": {
+    "en": "Median 25%",
+    "he": "חציון 25%"
+  },
+  "subtitle": {
+    "en": "US landfill solar projects by project area as a share of the property, number of projects",
+    "he": "פרויקטים סולאריים על מטמנות בארה״ב לפי שטח הפרויקט כשיעור משטח הנכס, מספר פרויקטים"
+  },
+  "note": {
+    "en": "160 of the 332 landfill solar projects in EPA’s list report both areas and capacity. 13 projects use the whole property. Project area is the project boundary, not the area under panels.",
+    "he": ""
+  },
+  "caption": {
+    "en": "US landfill solar projects by project area as a share of the property.",
+    "he": "פרויקטים סולאריים על מטמנות בארה״ב לפי שטח הפרויקט כשיעור משטח הנכס."
+  },
+  "alt": {
+    "en": "Column chart of 160 US landfill solar projects by project area as a share of the property, in 10-point bands from 0% to 100%. Counts: 40, 24, 28, 14, 14, 8, 6, 5, 6 and 15. The median is about 25%.",
+    "he": "תרשים עמודות של 160 פרויקטים סולאריים על מטמנות בארה״ב לפי שטח הפרויקט כשיעור משטח הנכס, ברצועות של 10 נקודות מ־0% עד 100%. מספרים: 40, 24, 28, 14, 14, 8, 6, 5, 6 ו־15. החציון כ־25%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: US EPA RE-Powering Tracking Matrix, December 2024. Chart: SPFI",
+        "he": "SPFI chart; data: US EPA RE-Powering Tracking Matrix"
+      },
+      "url": "https://www.epa.gov/re-powering/tracking-matrix"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Share of property (%)",
+        "Projects"
+      ],
+      "he": [
+        "חלק מהשטח (%)",
+        "פרויקטים"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "0–10%",
+          40
+        ],
+        [
+          "10–20%",
+          24
+        ],
+        [
+          "20–30%",
+          28
+        ],
+        [
+          "30–40%",
+          14
+        ],
+        [
+          "40–50%",
+          14
+        ],
+        [
+          "50–60%",
+          8
+        ],
+        [
+          "60–70%",
+          6
+        ],
+        [
+          "70–80%",
+          5
+        ],
+        [
+          "80–90%",
+          6
+        ],
+        [
+          "90–100%",
+          15
+        ]
+      ],
+      "he": [
+        [
+          "0–10%",
+          40
+        ],
+        [
+          "10–20%",
+          24
+        ],
+        [
+          "20–30%",
+          28
+        ],
+        [
+          "30–40%",
+          14
+        ],
+        [
+          "40–50%",
+          14
+        ],
+        [
+          "50–60%",
+          8
+        ],
+        [
+          "60–70%",
+          6
+        ],
+        [
+          "70–80%",
+          5
+        ],
+        [
+          "80–90%",
+          6
+        ],
+        [
+          "90–100%",
+          15
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "columns",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.epa.gov/re-powering/tracking-matrix",
+      "name": "US Environmental Protection Agency — RE-Powering America’s Land tracking matrix, December 2024 workbook (landfill solar entries; SPFI calculation)"
+    }
+  ],
+  "id": "landfill-solar-share-of-property",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/landfill-solar-share-of-property-en.svg",
+    "he": "/assets/charts/landfill-solar-share-of-property-he.svg"
+  }
+}

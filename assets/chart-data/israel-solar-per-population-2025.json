@@ -1,0 +1,255 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 1,
+  "title": {
+    "en": "Israel’s solar sits far from the cities",
+    "he": "הסולארי בישראל רחוק מהערים"
+  },
+  "subtitle": {
+    "en": "Solar capacity relative to population, by group of localities, Electricity Authority index",
+    "he": "הספק סולארי ביחס לאוכלוסייה, לפי קבוצת יישובים, מדד רשות החשמל"
+  },
+  "note": {
+    "en": "All three panels use the same scale. The Authority does not give its formula; its report says the values are normalized, count capacity where it is installed and leave out localities classed as other.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Solar capacity relative to population by group of localities, Electricity Authority index.",
+    "he": "הספק סולארי ביחס לאוכלוסייה לפי קבוצת יישובים, מדד רשות החשמל."
+  },
+  "alt": {
+    "en": "Three column charts on one scale. By peripherality, from farthest to closest to a business centre: 672%, 364%, 312%, 144%, 118%, 77%, 88%, 21%, 12% and 5%. By socioeconomic cluster 1 to 10: 29%, 21%, 70%, 86%, 99%, 132%, 141%, 128%, 231% and 49%. By type of authority: regional councils 702%, local councils 48%, cities 28%.",
+    "he": "שלושה תרשימי עמודות באותו קנה מידה. לפי פריפריאליות, מהרחוק ביותר ממרכז עסקים ועד הקרוב ביותר: 672%, 364%, 312%, 144%, 118%, 77%, 88%, 21%, 12% ו־5%. לפי אשכול חברתי־כלכלי 1 עד 10: 29%, 21%, 70%, 86%, 99%, 132%, 141%, 128%, 231% ו־49%. לפי סוג רשות: מועצות אזוריות 702%, מועצות מקומיות 48%, עיריות 28%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Electricity Authority, general report 2024–25, section 3.14, from IEC and CBS data. Indexes: peripherality 2020, socioeconomic 2021, localities 2023. Chart: SPFI",
+        "he": "SPFI chart; data: Electricity Authority"
+      },
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Group",
+        "Index (%)"
+      ],
+      "he": [
+        "קבוצה",
+        "מדד (%)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Peripherality cluster 1",
+          672
+        ],
+        [
+          "Peripherality cluster 2",
+          364
+        ],
+        [
+          "Peripherality cluster 3",
+          312
+        ],
+        [
+          "Peripherality cluster 4",
+          144
+        ],
+        [
+          "Peripherality cluster 5",
+          118
+        ],
+        [
+          "Peripherality cluster 6",
+          77
+        ],
+        [
+          "Peripherality cluster 7",
+          88
+        ],
+        [
+          "Peripherality cluster 8",
+          21
+        ],
+        [
+          "Peripherality cluster 9",
+          12
+        ],
+        [
+          "Peripherality cluster 10",
+          5
+        ],
+        [
+          "Socioeconomic cluster 1",
+          29
+        ],
+        [
+          "Socioeconomic cluster 2",
+          21
+        ],
+        [
+          "Socioeconomic cluster 3",
+          70
+        ],
+        [
+          "Socioeconomic cluster 4",
+          86
+        ],
+        [
+          "Socioeconomic cluster 5",
+          99
+        ],
+        [
+          "Socioeconomic cluster 6",
+          132
+        ],
+        [
+          "Socioeconomic cluster 7",
+          141
+        ],
+        [
+          "Socioeconomic cluster 8",
+          128
+        ],
+        [
+          "Socioeconomic cluster 9",
+          231
+        ],
+        [
+          "Socioeconomic cluster 10",
+          49
+        ],
+        [
+          "Regional councils",
+          702
+        ],
+        [
+          "Local councils",
+          48
+        ],
+        [
+          "Cities",
+          28
+        ]
+      ],
+      "he": [
+        [
+          "אשכול פריפריאליות 1",
+          672
+        ],
+        [
+          "אשכול פריפריאליות 2",
+          364
+        ],
+        [
+          "אשכול פריפריאליות 3",
+          312
+        ],
+        [
+          "אשכול פריפריאליות 4",
+          144
+        ],
+        [
+          "אשכול פריפריאליות 5",
+          118
+        ],
+        [
+          "אשכול פריפריאליות 6",
+          77
+        ],
+        [
+          "אשכול פריפריאליות 7",
+          88
+        ],
+        [
+          "אשכול פריפריאליות 8",
+          21
+        ],
+        [
+          "אשכול פריפריאליות 9",
+          12
+        ],
+        [
+          "אשכול פריפריאליות 10",
+          5
+        ],
+        [
+          "אשכול חברתי־כלכלי 1",
+          29
+        ],
+        [
+          "אשכול חברתי־כלכלי 2",
+          21
+        ],
+        [
+          "אשכול חברתי־כלכלי 3",
+          70
+        ],
+        [
+          "אשכול חברתי־כלכלי 4",
+          86
+        ],
+        [
+          "אשכול חברתי־כלכלי 5",
+          99
+        ],
+        [
+          "אשכול חברתי־כלכלי 6",
+          132
+        ],
+        [
+          "אשכול חברתי־כלכלי 7",
+          141
+        ],
+        [
+          "אשכול חברתי־כלכלי 8",
+          128
+        ],
+        [
+          "אשכול חברתי־כלכלי 9",
+          231
+        ],
+        [
+          "אשכול חברתי־כלכלי 10",
+          49
+        ],
+        [
+          "מועצות אזוריות",
+          702
+        ],
+        [
+          "מועצות מקומיות",
+          48
+        ],
+        [
+          "ערים",
+          28
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+      "name": "Israel Electricity Authority — State of the Electricity Sector 2024–2025, section 3.14 (PV capacity relative to population)"
+    }
+  ],
+  "id": "israel-solar-per-population-2025",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-solar-per-population-2025-en.svg",
+    "he": "/assets/charts/israel-solar-per-population-2025-he.svg"
+  }
+}

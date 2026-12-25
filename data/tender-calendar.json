@@ -1,0 +1,1148 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Jerusalem",
+  "windowStart": "2026-12-28",
+  "windowEnd": "2027-02-28",
+  "snapshotDate": "2026-12-25",
+  "events": [
+    {
+      "id": "r97-01",
+      "date": "2026-12-29",
+      "time": "09:00",
+      "event": {
+        "en": "purchase opens",
+        "he": "תחילת רכישת מסמכי המכרז"
+      },
+      "issuer": {
+        "en": "Tel Aviv Economic Development Authority",
+        "he": "הרשות לפיתוח כלכלי תל אביב-יפו"
+      },
+      "reference": "2/2026",
+      "scope": {
+        "en": "Private electricity supply; optional PV and storage on municipal assets",
+        "he": "אספקת חשמל מספק פרטי; אפשרות להקמת מתקנים פוטו־וולטאיים ואגירה בנכסי העירייה"
+      },
+      "sourceUrl": "https://www.ta-eda.co.il/wp-content/uploads/2026/12/מכרז-2-2026-לאספקת-חשמל-ממספק-פרטי-ואופציה-להקמת-מתקני-אגירה-ומתקנים-פוטו-וולטאיים-נגיש.pdf#page=14",
+      "sourceSection": "p14 §§12.1,12.4",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Purchase starts; office hours Sun–Thu 09:00–15:00, not an application deadline.",
+        "he": "תחילת הרכישה; שעות קבלת קהל א׳–ה׳ 09:00–15:00, ולא מועד אחרון להגשה."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-02",
+      "date": "2026-12-29",
+      "time": "14:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Tel Aviv-Yafo Municipality",
+        "he": "עיריית תל אביב-יפו"
+      },
+      "reference": "134/2026",
+      "scope": {
+        "en": "Monitoring and controls for solar systems",
+        "he": "ניטור ובקרה של מערכות סולאריות"
+      },
+      "sourceUrl": "https://www.tel-aviv.gov.il/AuctionAndCareers/Documents/דחיית%20מועד%203%20מכרז%20134.pdf#page=1",
+      "sourceSection": "extension no.3 p1",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Amended",
+        "he": "מועד מעודכן"
+      },
+      "notes": {
+        "en": "Latest issuer extension supersedes 15 Dec date; distinct from EDA 2/2026. SPFI’s linked article describes energy monitoring and remote control of air conditioning, rather than PV procurement; check the issuer specifications for the precise scope.",
+        "he": "ההארכה האחרונה של המפרסם מחליפה את 15 בדצמבר; זהו מכרז נפרד ממכרז 2/2026 של הרשות לפיתוח כלכלי. הכתבה המקושרת ב־SPFI עוסקת בניטור אנרגיה ובשליטה מרחוק במיזוג אוויר, ולא ברכש פאנלים; יש לבדוק את מפרט המפרסם להגדרת התכולה המדויקת."
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-03",
+      "date": "2026-12-30",
+      "time": null,
+      "event": {
+        "en": "clarification cutoff",
+        "he": "מועד אחרון לשאלות הבהרה"
+      },
+      "issuer": {
+        "en": "Netanya Municipality",
+        "he": "עיריית נתניה"
+      },
+      "reference": "77/26",
+      "scope": {
+        "en": "Design, construction and maintenance of PV and storage",
+        "he": "תכנון, הקמה ותחזוקה של מתקנים סולאריים ואגירה"
+      },
+      "sourceUrl": "https://www.netanya.muni.il/tenders/Pages/7726.aspx",
+      "sourceSection": "current tender listing schedule",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Time not stated.",
+        "he": "השעה לא צוינה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-04",
+      "date": "2026-12-30",
+      "time": null,
+      "event": {
+        "en": "mandatory digital tour coordination cutoff",
+        "he": "מועד אחרון לתיאום סיור דיגיטלי חובה"
+      },
+      "issuer": {
+        "en": "Netanya Municipality",
+        "he": "עיריית נתניה"
+      },
+      "reference": "77/26",
+      "scope": {
+        "en": "Design, construction and maintenance of PV and storage",
+        "he": "תכנון, הקמה ותחזוקה של מתקנים סולאריים ואגירה"
+      },
+      "sourceUrl": "https://www.netanya.muni.il/tenders/Pages/7726.aspx",
+      "sourceSection": "current tender listing schedule",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Time not stated; 09:00–15:00 phone contact hours are not the cutoff.",
+        "he": "השעה לא צוינה; שעות המענה הטלפוני 09:00–15:00 אינן מועד אחרון."
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-05",
+      "date": "2026-12-31",
+      "time": "11:00",
+      "event": {
+        "en": "optional contractor tour",
+        "he": "סיור קבלנים רשות"
+      },
+      "issuer": {
+        "en": "Rahat Economic Company",
+        "he": "החברה הכלכלית רהט"
+      },
+      "reference": "14/2026",
+      "scope": {
+        "en": "Framework design/build/maintenance PV-T electricity/hot water",
+        "he": "מכרז מסגרת לתכנון, הקמה ותחזוקה של מערכות משולבות לייצור חשמל ומים חמים (PVT)"
+      },
+      "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/מכרז-14.2026-מעודכן.pdf#page=5",
+      "sourceSection": "pp5–6; p13 §9.2",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Tour optional; registration advised even if attending.",
+        "he": "הסיור אינו חובה; מומלץ להירשם גם אם מתכוונים להשתתף."
+      },
+      "operative": true,
+      "story": {
+        "slug": "rahat-pvt-solar-heat-power-tender",
+        "title": {
+          "en": "Rahat tenders a solar roof that makes both power and hot water",
+          "he": "רהט יוצאת למכרז על גג סולארי שמייצר גם חשמל וגם מים חמים"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-06",
+      "date": "2026-12-31",
+      "time": "15:00",
+      "event": {
+        "en": "clarification cutoff — superseded",
+        "he": "מועד שאלות הבהרה — אינו בתוקף"
+      },
+      "issuer": {
+        "en": "Economic Company for Development of Sderot",
+        "he": "החברה הכלכלית לפיתוח שדרות"
+      },
+      "reference": "34/2026",
+      "scope": {
+        "en": "PV and storage EPC/maintenance, parking and sports canopies",
+        "he": "תכנון, רכש, הקמה ותחזוקה של סולארי ואגירה, כולל קירוי חניונים ומגרשי ספורט"
+      },
+      "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=2",
+      "sourceSection": "p2 cover notice vs Table A p3 and §2.1 p8",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Conflict—do not rely",
+        "he": "סתירה — אין להסתמך"
+      },
+      "notes": {
+        "en": "Binding schedule gives 4 Jan 2027 15:00; this is conflicting cover-text date, not operative cutoff.",
+        "he": "לפי לוח הזמנים המחייב, המועד הוא 4 בינואר 2027 בשעה 15:00; המועד הסותר בעמוד השער אינו המועד הקובע."
+      },
+      "operative": false,
+      "story": null
+    },
+    {
+      "id": "r97-07",
+      "date": "2026-12-31",
+      "time": null,
+      "event": {
+        "en": "public comments close",
+        "he": "סיום הגשת הערות הציבור"
+      },
+      "issuer": {
+        "en": "Ministry of Energy and Infrastructure",
+        "he": "משרד האנרגיה והתשתיות"
+      },
+      "reference": "heat-pump-policy-091226",
+      "scope": {
+        "en": "Draft policy to replace electric water heating with heat pumps",
+        "he": "טיוטת מדיניות להחלפת חימום מים חשמלי במשאבות חום"
+      },
+      "sourceUrl": "https://www.gov.il/he/pages/heat-pump-policy-091226",
+      "sourceSection": "issuer consultation notice",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Hour unstated; consultation, not an open grant.",
+        "he": "השעה לא צוינה; מדובר בהתייעצות ולא במענק שנפתח להגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "heat-pump-grant-proposal-consultation",
+        "title": {
+          "en": "A NIS 1,200 heat-pump grant is proposed, not yet open",
+          "he": "מוצע מענק של 1,200 ש\"ח למשאבת חום, אבל עוד אי אפשר להגיש"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-08",
+      "date": "2026-12-31",
+      "time": null,
+      "event": {
+        "en": "last application date for existing urban-premium track",
+        "he": "מועד אחרון להגשת בקשה במסלול הפרמיה האורבנית הקיים"
+      },
+      "issuer": {
+        "en": "Electricity Authority",
+        "he": "רשות החשמל"
+      },
+      "reference": "75704",
+      "scope": {
+        "en": "Urban-premium eligibility for new PV/storage connections",
+        "he": "כללי זכאות לפרמיה אורבנית בחיבורים חדשים של סולארי ואגירה"
+      },
+      "sourceUrl": "https://www.gov.il/BlobFolder/policy/75704/he/Files_Hachlatot_75704.pdf#page=3",
+      "sourceSection": "pp3 §§2–3",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Regulatory milestone",
+        "he": "אבן דרך רגולטורית"
+      },
+      "notes": {
+        "en": "Hour not specified. Subject to publication in official gazette; confirm rule and eligibility with distributor.",
+        "he": "השעה לא צוינה. בכפוף לפרסום ברשומות; יש לאמת את הכלל והזכאות עם המחלק."
+      },
+      "operative": true,
+      "story": {
+        "slug": "rooftop-tariffs-2027-proposal",
+        "title": {
+          "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
+          "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-09",
+      "date": "2027-01-01",
+      "time": null,
+      "event": {
+        "en": "new rules begin",
+        "he": "תחולת הכללים החדשים"
+      },
+      "issuer": {
+        "en": "Electricity Authority",
+        "he": "רשות החשמל"
+      },
+      "reference": "75704",
+      "scope": {
+        "en": "New urban-premium connection application rules",
+        "he": "כללי זכאות לפרמיה אורבנית בחיבורים חדשים של סולארי ואגירה"
+      },
+      "sourceUrl": "https://www.gov.il/BlobFolder/policy/75704/he/Files_Hachlatot_75704.pdf#page=3",
+      "sourceSection": "p3 §§2–3",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Regulatory milestone",
+        "he": "אבן דרך רגולטורית"
+      },
+      "notes": {
+        "en": "Applies to applications submitted from 1 Jan; subject to official gazette.",
+        "he": "חל על בקשות שהוגשו החל מ־1 בינואר, בכפוף לפרסום ברשומות."
+      },
+      "operative": true,
+      "story": {
+        "slug": "rooftop-tariffs-2027-proposal",
+        "title": {
+          "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
+          "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-10",
+      "date": "2027-01-01",
+      "time": null,
+      "event": {
+        "en": "new rules begin",
+        "he": "תחולת הכללים החדשים"
+      },
+      "issuer": {
+        "en": "Electricity Authority",
+        "he": "רשות החשמל"
+      },
+      "reference": "75705",
+      "scope": {
+        "en": "Updated low-voltage renewable-generation regulation/tariff",
+        "he": "אסדרה ותעריף מעודכנים לייצור חשמל ממקורות מתחדשים במתח נמוך"
+      },
+      "sourceUrl": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf#page=3",
+      "sourceSection": "p3 §4",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Regulatory milestone",
+        "he": "אבן דרך רגולטורית"
+      },
+      "notes": {
+        "en": "Subject to official gazette; not an auction deadline.",
+        "he": "בכפוף לפרסום ברשומות; לא מועד מכרז."
+      },
+      "operative": true,
+      "story": {
+        "slug": "rooftop-tariffs-2027-proposal",
+        "title": {
+          "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
+          "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-11",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "event": {
+        "en": "document purchase cutoff",
+        "he": "מועד אחרון לרכישת מסמכי המכרז"
+      },
+      "issuer": {
+        "en": "Rahat Economic Company",
+        "he": "החברה הכלכלית רהט"
+      },
+      "reference": "14/2026",
+      "scope": {
+        "en": "PV-T framework",
+        "he": "מכרז מסגרת לתכנון, הקמה ותחזוקה של מערכות משולבות לייצור חשמל ומים חמים (PVT)"
+      },
+      "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/מכרז-14.2026-מעודכן.pdf#page=5",
+      "sourceSection": "pp5–6 timetable",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": {
+        "slug": "rahat-pvt-solar-heat-power-tender",
+        "title": {
+          "en": "Rahat tenders a solar roof that makes both power and hot water",
+          "he": "רהט יוצאת למכרז על גג סולארי שמייצר גם חשמל וגם מים חמים"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-12",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "event": {
+        "en": "mandatory digital tour coordination cutoff",
+        "he": "מועד אחרון לתיאום סיור דיגיטלי חובה"
+      },
+      "issuer": {
+        "en": "Economic Company for Development of Sderot",
+        "he": "החברה הכלכלית לפיתוח שדרות"
+      },
+      "reference": "34/2026",
+      "scope": {
+        "en": "PV/storage EPC and maintenance",
+        "he": "תכנון, רכש, הקמה ותחזוקה של סולארי ואגירה, כולל קירוי חניונים ומגרשי ספורט"
+      },
+      "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=3",
+      "sourceSection": "Table A p3; §2.1 p8",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-13",
+      "date": "2027-01-04",
+      "time": "13:00",
+      "event": {
+        "en": "clarification cutoff",
+        "he": "מועד אחרון לשאלות הבהרה"
+      },
+      "issuer": {
+        "en": "Givat Shmuel Municipality",
+        "he": "עיריית גבעת שמואל"
+      },
+      "reference": "90/2026",
+      "scope": {
+        "en": "Framework PV and storage design, installation and maintenance",
+        "he": "מכרז מסגרת לתכנון, התקנה ותחזוקה של מערכות סולאריות ואגירה"
+      },
+      "sourceUrl": "https://www.givat-shmuel.muni.il/bids/?id=800",
+      "sourceSection": "clauses 5–6",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Self-consumption and export of excess.",
+        "he": "צריכה עצמית והזרמת עודפים לרשת."
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-14",
+      "date": "2027-01-04",
+      "time": "14:00",
+      "event": {
+        "en": "advance registration cutoff",
+        "he": "מועד אחרון לרישום מראש"
+      },
+      "issuer": {
+        "en": "Rahat Economic Company",
+        "he": "החברה הכלכלית רהט"
+      },
+      "reference": "14/2026",
+      "scope": {
+        "en": "PV-T framework",
+        "he": "מכרז מסגרת לתכנון, הקמה ותחזוקה של מערכות משולבות לייצור חשמל ומים חמים (PVT)"
+      },
+      "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/מכרז-14.2026-מעודכן.pdf#page=5",
+      "sourceSection": "pp5–6; p13 §9.2; p2; §6.1.5",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Interpretive ambiguity",
+        "he": "אי־בהירות בפרשנות"
+      },
+      "notes": {
+        "en": "p2/§9.2.3 permit registration or attendance; §6.1.5/§9.2.2 call registration mandatory. Register regardless of tour attendance.",
+        "he": "עמ׳ 2 וסעיף 9.2.3 מתירים רישום או נוכחות; סעיפים 6.1.5 ו־9.2.2 קובעים חובת רישום. יש להירשם גם אם משתתפים בסיור."
+      },
+      "operative": true,
+      "story": {
+        "slug": "rahat-pvt-solar-heat-power-tender",
+        "title": {
+          "en": "Rahat tenders a solar roof that makes both power and hot water",
+          "he": "רהט יוצאת למכרז על גג סולארי שמייצר גם חשמל וגם מים חמים"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-15",
+      "date": "2027-01-04",
+      "time": "14:00",
+      "event": {
+        "en": "clarification cutoff",
+        "he": "מועד אחרון לשאלות הבהרה"
+      },
+      "issuer": {
+        "en": "Rahat Economic Company",
+        "he": "החברה הכלכלית רהט"
+      },
+      "reference": "14/2026",
+      "scope": {
+        "en": "PV-T framework",
+        "he": "מכרז מסגרת לתכנון, הקמה ותחזוקה של מערכות משולבות לייצור חשמל ומים חמים (PVT)"
+      },
+      "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/מכרז-14.2026-מעודכן.pdf#page=5",
+      "sourceSection": "pp5–6 timetable",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": {
+        "slug": "rahat-pvt-solar-heat-power-tender",
+        "title": {
+          "en": "Rahat tenders a solar roof that makes both power and hot water",
+          "he": "רהט יוצאת למכרז על גג סולארי שמייצר גם חשמל וגם מים חמים"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-16",
+      "date": "2027-01-04",
+      "time": "15:00",
+      "event": {
+        "en": "clarification cutoff",
+        "he": "מועד אחרון לשאלות הבהרה"
+      },
+      "issuer": {
+        "en": "Economic Company for Development of Sderot",
+        "he": "החברה הכלכלית לפיתוח שדרות"
+      },
+      "reference": "34/2026",
+      "scope": {
+        "en": "PV/storage EPC and maintenance",
+        "he": "תכנון, רכש, הקמה ותחזוקה של סולארי ואגירה, כולל קירוי חניונים ומגרשי ספורט"
+      },
+      "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=3",
+      "sourceSection": "Table A p3; §2.1 p8; p2 §8 priority",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Conflict—controlling",
+        "he": "סתירה — המועד הקובע"
+      },
+      "notes": {
+        "en": "31 Dec 15:00 on p2 conflicts. Table A and §2.1 prevail; use 4 Jan 15:00.",
+        "he": "31 בדצמבר בשעה 15:00 בעמ׳ 2 סותר את הטבלה. טבלה א׳ וסעיף 2.1 גוברים; יש להסתמך על 4 בינואר בשעה 15:00."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-17",
+      "date": "2027-01-07",
+      "time": null,
+      "event": {
+        "en": "document purchase last day",
+        "he": "יום אחרון לרכישת מסמכי המכרז"
+      },
+      "issuer": {
+        "en": "Yeruham Economic Development Company",
+        "he": "החברה הכלכלית לפיתוח ירוחם"
+      },
+      "reference": "17/2026",
+      "scope": {
+        "en": "Renewables rooftop/canopies, storage, electricity supplier and efficiency framework",
+        "he": "מכרז מסגרת למתחדשות בגגות ובקירויים, אגירה, אספקת חשמל והתייעלות"
+      },
+      "sourceUrl": "https://www.calcalit-yeruham.co.il/product/2875",
+      "sourceSection": "tender timetable in page body",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Time unstated; mandatory digital meeting coordination 24 Dec 15:00 and clarification 27 Dec 15:00 fall before window.",
+        "he": "השעה לא צוינה; תיאום פגישה דיגיטלית חובה ב־24 בדצמבר בשעה 15:00 ושאלות הבהרה ב־27 בדצמבר בשעה 15:00 מחוץ לתקופה."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-18",
+      "date": "2027-01-10",
+      "time": null,
+      "event": {
+        "en": "document purchase cutoff",
+        "he": "מועד אחרון לרכישת מסמכי המכרז"
+      },
+      "issuer": {
+        "en": "Economic Company for Development of Sderot",
+        "he": "החברה הכלכלית לפיתוח שדרות"
+      },
+      "reference": "34/2026",
+      "scope": {
+        "en": "PV/storage EPC and maintenance",
+        "he": "תכנון, רכש, הקמה ותחזוקה של סולארי ואגירה, כולל קירוי חניונים ומגרשי ספורט"
+      },
+      "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=3",
+      "sourceSection": "Table A p3; §2.1 p8",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Time unstated.",
+        "he": "השעה לא צוינה."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-19",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "event": {
+        "en": "clarification cutoff",
+        "he": "מועד אחרון לשאלות הבהרה"
+      },
+      "issuer": {
+        "en": "Tel Aviv Economic Development Authority",
+        "he": "הרשות לפיתוח כלכלי תל אביב-יפו"
+      },
+      "reference": "2/2026",
+      "scope": {
+        "en": "Private electricity supply; optional PV and storage",
+        "he": "אספקת חשמל מספק פרטי; אפשרות להקמת מתקנים פוטו־וולטאיים ואגירה בנכסי העירייה"
+      },
+      "sourceUrl": "https://www.ta-eda.co.il/wp-content/uploads/2026/12/מכרז-2-2026-לאספקת-חשמל-ממספק-פרטי-ואופציה-להקמת-מתקני-אגירה-ומתקנים-פוטו-וולטאיים-נגיש.pdf#page=15",
+      "sourceSection": "p15 §14.1",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-20",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Yeruham Economic Development Company",
+        "he": "החברה הכלכלית לפיתוח ירוחם"
+      },
+      "reference": "17/2026",
+      "scope": {
+        "en": "Renewables rooftops/canopies, storage and supplier framework",
+        "he": "מכרז מסגרת למתחדשות בגגות ובקירויים, אגירה, אספקת חשמל והתייעלות"
+      },
+      "sourceUrl": "https://www.calcalit-yeruham.co.il/product/2875",
+      "sourceSection": "tender timetable in body",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Page header closing date blank; body explicitly states 10 Jan.",
+        "he": "בכותרת הדף אין מועד סגירה; בגוף הדף מצוין במפורש 10 בינואר."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-21",
+      "date": "2027-01-10",
+      "time": "12:30",
+      "event": {
+        "en": "bid opening",
+        "he": "פתיחת הצעות"
+      },
+      "issuer": {
+        "en": "Yeruham Economic Development Company",
+        "he": "החברה הכלכלית לפיתוח ירוחם"
+      },
+      "reference": "17/2026",
+      "scope": {
+        "en": "Renewables rooftop/canopies, storage and supplier framework",
+        "he": "מכרז מסגרת למתחדשות בגגות ובקירויים, אגירה, אספקת חשמל והתייעלות"
+      },
+      "sourceUrl": "https://www.calcalit-yeruham.co.il/product/2875",
+      "sourceSection": "tender timetable in body",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Not submission time.",
+        "he": "זו שעת הפתיחה, לא שעת הגשה."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-22",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Rahat Economic Company",
+        "he": "החברה הכלכלית רהט"
+      },
+      "reference": "14/2026",
+      "scope": {
+        "en": "PV-T framework",
+        "he": "מכרז מסגרת לתכנון, הקמה ותחזוקה של מערכות משולבות לייצור חשמל ומים חמים (PVT)"
+      },
+      "sourceUrl": "https://ecrahat.com/wp-content/uploads/2026/12/מכרז-14.2026-מעודכן.pdf#page=5",
+      "sourceSection": "pp5–6 timetable",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": {
+        "slug": "rahat-pvt-solar-heat-power-tender",
+        "title": {
+          "en": "Rahat tenders a solar roof that makes both power and hot water",
+          "he": "רהט יוצאת למכרז על גג סולארי שמייצר גם חשמל וגם מים חמים"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-23",
+      "date": "2027-01-13",
+      "time": null,
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Netanya Municipality",
+        "he": "עיריית נתניה"
+      },
+      "reference": "77/26",
+      "scope": {
+        "en": "PV/storage EPC and maintenance",
+        "he": "תכנון, הקמה ותחזוקה של מתקנים סולאריים ואגירה"
+      },
+      "sourceUrl": "https://www.netanya.muni.il/tenders/Pages/7726.aspx",
+      "sourceSection": "current tender listing schedule",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Submission hour not stated; 15:35 is opening, not bid deadline.",
+        "he": "שעת ההגשה לא צוינה; 15:35 היא שעת פתיחת ההצעות, לא מועד ההגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-24",
+      "date": "2027-01-13",
+      "time": "15:35",
+      "event": {
+        "en": "bid opening",
+        "he": "פתיחת הצעות"
+      },
+      "issuer": {
+        "en": "Netanya Municipality",
+        "he": "עיריית נתניה"
+      },
+      "reference": "77/26",
+      "scope": {
+        "en": "PV/storage EPC and maintenance",
+        "he": "תכנון, הקמה ותחזוקה של מתקנים סולאריים ואגירה"
+      },
+      "sourceUrl": "https://www.netanya.muni.il/tenders/Pages/7726.aspx",
+      "sourceSection": "current tender listing schedule",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Not submission time.",
+        "he": "זו שעת הפתיחה, לא שעת הגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-25",
+      "date": "2027-01-14",
+      "time": "12:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Economic Company for Development of Sderot",
+        "he": "החברה הכלכלית לפיתוח שדרות"
+      },
+      "reference": "34/2026",
+      "scope": {
+        "en": "PV/storage EPC and maintenance",
+        "he": "תכנון, רכש, הקמה ותחזוקה של סולארי ואגירה, כולל קירוי חניונים ומגרשי ספורט"
+      },
+      "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=3",
+      "sourceSection": "Table A p3; §2.1 p8",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-26",
+      "date": "2027-01-14",
+      "time": "14:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Bnei Shimon Regional Council Economic Company (Dudaim)",
+        "he": "החברה הכלכלית של המועצה האזורית בני שמעון (דודאים)"
+      },
+      "reference": "2026.D.10",
+      "scope": {
+        "en": "EPC PV on rehabilitated landfill plus battery storage, permits and O&M",
+        "he": "תכנון, רכש והקמת סולארי במטמנה משוקמת עם אגירת סוללות, היתרים, תפעול ותחזוקה"
+      },
+      "sourceUrl": "https://www.dudaim.org.il/wp-content/uploads/2026/12/מכרז-סולארי-10.ד.2026.pdf#page=4",
+      "sourceSection": "p4 §§2.1–2.2",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Conflict—controlling",
+        "he": "סתירה — המועד הקובע"
+      },
+      "notes": {
+        "en": "Schedule gives 2027; contradictory 2026 elsewhere is typo. Site tour 9 Dec 09:30 and questions 24 Dec 14:00 outside window.",
+        "he": "לוח הזמנים קובע 2027; שנת 2026 המופיעה במקום אחר היא טעות. סיור 9 בדצמבר בשעה 09:30 ושאלות הבהרה 24 בדצמבר בשעה 14:00 מחוץ לתקופה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "dudaim-landfill-solar-storage-tender",
+        "title": {
+          "en": "At Dudaim, a solar and storage tender starts with the landfill cap",
+          "he": "בדודאים, מכרז סולארי ואגירה מתחיל מכיסוי המטמנה"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-27",
+      "date": "2027-01-14",
+      "time": "14:00",
+      "event": {
+        "en": "bid opening",
+        "he": "פתיחת הצעות"
+      },
+      "issuer": {
+        "en": "Bnei Shimon Regional Council Economic Company (Dudaim)",
+        "he": "החברה הכלכלית של המועצה האזורית בני שמעון (דודאים)"
+      },
+      "reference": "2026.D.10",
+      "scope": {
+        "en": "EPC PV on rehabilitated landfill plus battery storage, permits and O&M",
+        "he": "תכנון, רכש והקמת סולארי במטמנה משוקמת עם אגירת סוללות, היתרים, תפעול ותחזוקה"
+      },
+      "sourceUrl": "https://www.dudaim.org.il/wp-content/uploads/2026/12/מכרז-סולארי-10.ד.2026.pdf#page=4",
+      "sourceSection": "p4 §§2.1–2.2",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Conflict—controlling",
+        "he": "סתירה — המועד הקובע"
+      },
+      "notes": {
+        "en": "Same time as bid deadline in controlling timetable.",
+        "he": "אותה השעה של מועד ההגשה בלוח הזמנים המחייב."
+      },
+      "operative": true,
+      "story": {
+        "slug": "dudaim-landfill-solar-storage-tender",
+        "title": {
+          "en": "At Dudaim, a solar and storage tender starts with the landfill cap",
+          "he": "בדודאים, מכרז סולארי ואגירה מתחיל מכיסוי המטמנה"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-28",
+      "date": "2027-01-20",
+      "time": "15:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Givat Shmuel Municipality",
+        "he": "עיריית גבעת שמואל"
+      },
+      "reference": "90/2026",
+      "scope": {
+        "en": "PV and storage framework",
+        "he": "מכרז מסגרת לתכנון, התקנה ותחזוקה של מערכות סולאריות ואגירה"
+      },
+      "sourceUrl": "https://www.givat-shmuel.muni.il/bids/?id=800",
+      "sourceSection": "clauses 5–6",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": {
+        "slug": "municipal-solar-what-cities-buy",
+        "title": {
+          "en": "When a city buys solar, what is it actually buying?",
+          "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-29",
+      "date": "2027-02-08",
+      "time": "12:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Tel Aviv Economic Development Authority",
+        "he": "הרשות לפיתוח כלכלי תל אביב-יפו"
+      },
+      "reference": "2/2026",
+      "scope": {
+        "en": "Private electricity supply; optional PV and storage",
+        "he": "אספקת חשמל מספק פרטי; אפשרות להקמת מתקנים פוטו־וולטאיים ואגירה בנכסי העירייה"
+      },
+      "sourceUrl": "https://www.ta-eda.co.il/wp-content/uploads/2026/12/מכרז-2-2026-לאספקת-חשמל-ממספק-פרטי-ואופציה-להקמת-מתקני-אגירה-ומתקנים-פוטו-וולטאיים-נגיש.pdf#page=16",
+      "sourceSection": "p16 §15.1",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "",
+        "he": ""
+      },
+      "operative": true,
+      "story": null
+    },
+    {
+      "id": "r97-30",
+      "date": "2027-02-15",
+      "time": "12:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Israel Land Authority (South District)",
+        "he": "רשות מקרקעי ישראל (מרחב דרום)"
+      },
+      "reference": "BS/123/2026",
+      "scope": {
+        "en": "Lease of two Dudaim-area sites for PV with or without storage, or standalone storage",
+        "he": "החכרת שני אתרים באזור דודאים לסולארי עם או בלי אגירה, או לאגירה עצמאית"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/api/MichrazDetailsApi/GetFileContent?fileName=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D+%D7%94%D7%9E%D7%9C%D7%90.pdf&fileType=application%2Fpdf&michrazId=20260123&rowId=-1&size=324200&teur=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D+%D7%94%D7%9E%D7%9C%D7%90&typePirsum=2#page=1",
+      "sourceSection": "Nov22 issuer notice p1",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Amended",
+        "he": "מועד מעודכן"
+      },
+      "notes": {
+        "en": "Supersedes 30 Nov. Latest indexed issuer notice found; recheck before bids.",
+        "he": "מחליף את 30 בנובמבר. הודעת המפרסם האחרונה שנמצאה באינדקס; יש לבדוק שוב לפני הגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "ila-land-records-solar",
+        "title": {
+          "en": "The land paper trail",
+          "he": "שביל הניירת של הקרקע"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-31",
+      "date": "2027-02-15",
+      "time": "12:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Israel Land Authority (South District)",
+        "he": "רשות מקרקעי ישראל (מרחב דרום)"
+      },
+      "reference": "BS/126/2026",
+      "scope": {
+        "en": "Lease site south of Segev Shalom for PV with or without storage, or standalone storage",
+        "he": "החכרת אתר מדרום לשגב שלום לסולארי עם או בלי אגירה, או לאגירה עצמאית"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/api/MichrazDetailsApi/GetFileContent?fileName=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D+%D7%94%D7%9E%D7%9C%D7%90.pdf&fileType=application%2Fpdf&michrazId=20260126&rowId=-1&size=321308&typePirsum=2#page=1",
+      "sourceSection": "Nov22 issuer notice p1",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Amended",
+        "he": "מועד מעודכן"
+      },
+      "notes": {
+        "en": "Supersedes 30 Nov. Latest indexed issuer notice found; recheck before bids.",
+        "he": "מחליף את 30 בנובמבר. הודעת המפרסם האחרונה שנמצאה באינדקס; יש לבדוק שוב לפני הגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "ila-land-records-solar",
+        "title": {
+          "en": "The land paper trail",
+          "he": "שביל הניירת של הקרקע"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r97-32",
+      "date": "2027-02-17",
+      "time": "12:00",
+      "event": {
+        "en": "pilot applications close",
+        "he": "מועד אחרון להגשת בקשות לפיילוט"
+      },
+      "issuer": {
+        "en": "Israel Innovation Authority with Agriculture and Energy ministries",
+        "he": "רשות החדשנות בשיתוף משרדי החקלאות והאנרגיה"
+      },
+      "reference": "AgriPV regulatory pilot",
+      "scope": {
+        "en": "AgriPV demonstration and regulatory pilot call",
+        "he": "קול קורא להדגמת אגרו־וולטאיקה ולפיילוט רגולטורי"
+      },
+      "sourceUrl": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+      "sourceSection": "issuer page indexed deadline; 15 Dec call",
+      "checkedDate": "2026-12-25",
+      "status": {
+        "en": "Issuer index only",
+        "he": "אינדוקס אתר המפרסם בלבד"
+      },
+      "notes": {
+        "en": "Indexed issuer page states 17 Feb 12:00; live page did not open in this check. Not a tender purchase.",
+        "he": "לפי אינדוקס אתר המפרסם המועד הוא 17 בפברואר בשעה 12:00; הדף החי לא נפתח בבדיקה זו. אין מדובר ברכישת מכרז."
+      },
+      "operative": true,
+      "story": {
+        "slug": "innovation-authority-agripv-pilot-call",
+        "title": {
+          "en": "An AgriPV call to test the rules in the field: the money, the plots and the judges",
+          "he": "קול קורא לבחון את כללי האגרו־וולטאי בשטח: הכסף, החלקות והשופטים"
+        },
+        "relation": "coverage"
+      }
+    }
+  ]
+}

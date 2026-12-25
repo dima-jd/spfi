@@ -1,0 +1,159 @@
+{
+  "afterParagraph": 6,
+  "kind": "groups",
+  "title": {
+    "en": "Where each new chemistry stands, December 2026",
+    "he": "איפה עומדת כל כימיה חדשה, דצמבר 2026"
+  },
+  "subtitle": {
+    "en": "By the furthest step SPFI could confirm at a dated source",
+    "he": "לפי הצעד המתקדם ביותר ש־SPFI אישרה במקור מתוארך"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Built at grid scale",
+        "he": "נבנה בקנה מידה של רשת"
+      },
+      "tone": "accent",
+      "items": [
+        {
+          "name": {
+            "en": "LFP lithium-ion",
+            "he": "ליתיום־יון LFP"
+          },
+          "detail": {
+            "en": "the default; 307 GWh of storage added worldwide in 2025",
+            "he": "ברירת המחדל; 307 ג׳יגה־ואט־שעה אגירה נוספו בעולם ב־2025"
+          }
+        },
+        {
+          "name": {
+            "en": "Vanadium flow",
+            "he": "זרימה מוונדיום"
+          },
+          "detail": {
+            "en": "1,000 MWh at Jimusar, China, Jan 2026; about five times LFP’s cost",
+            "he": "1,000 מגה־ואט־שעה בג׳ימוסאר, סין, ינואר 2026; בערך פי חמישה מעלות LFP"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "First commercial deliveries",
+        "he": "אספקות מסחריות ראשונות"
+      },
+      "tone": "second",
+      "items": [
+        {
+          "name": {
+            "en": "Sodium-ion",
+            "he": "נתרן־יון"
+          },
+          "detail": {
+            "en": "CATL storage systems in batch production, Dec 2026; HiNa 100 MWh online since 2024",
+            "he": "מערכות אגירה של CATL בייצור סדרתי, דצמבר 2026; ‏HiNa ‏100 מגה־ואט־שעה פועלים מאז 2024"
+          }
+        },
+        {
+          "name": {
+            "en": "Zinc",
+            "he": "אבץ"
+          },
+          "detail": {
+            "en": "Eos shipping; 3.2 GWh backlog, still loss-making",
+            "he": "Eos מספקת; צבר של 3.2 ג׳יגה־ואט־שעה, עדיין בהפסד"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "First project under construction",
+        "he": "פרויקט ראשון בהקמה"
+      },
+      "tone": "warm",
+      "items": [
+        {
+          "name": {
+            "en": "Iron-air",
+            "he": "ברזל־אוויר"
+          },
+          "detail": {
+            "en": "Form Energy, 150 MWh in Minnesota, due 2027",
+            "he": "Form Energy, ‏150 מגה־ואט־שעה במינסוטה, צפוי ב־2027"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Pilot lines and test cars",
+        "he": "קווי פיילוט ורכבי ניסוי"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Solid-state",
+            "he": "מצב מוצק"
+          },
+          "detail": {
+            "en": "mass production targeted 2027 to 2028; electric cars, not grids",
+            "he": "ייצור המוני מתוכנן ל־2027 עד 2028; רכב חשמלי, לא רשת"
+          }
+        },
+        {
+          "name": {
+            "en": "Lithium-sulfur",
+            "he": "ליתיום־גופרית"
+          },
+          "detail": {
+            "en": "Lyten bought Northvolt’s Swedish plants, Feb 2026",
+            "he": "Lyten רכשה את מפעלי Northvolt בשוודיה, פברואר 2026"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Checked 20 Dec 2026. A factory’s nameplate or an order book is not storage on the grid.",
+    "he": "נבדק ב־20 בדצמבר 2026. כושר מפעל או צבר הזמנות אינם אגירה ברשת."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "CnEVPost, 10 Dec 2026",
+        "he": "CnEVPost, ‏10 בדצמבר 2026"
+      },
+      "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-ion-energy-storage-systems/"
+    },
+    {
+      "label": {
+        "en": "ESS News, 7 Jan 2026",
+        "he": "ESS News, ‏7 בינואר 2026"
+      },
+      "url": "https://www.ess-news.com/2026/01/07/china-connects-worlds-largest-vanadium-flow-battery-project/"
+    },
+    {
+      "label": {
+        "en": "MIT Technology Review, 6 Oct 2026",
+        "he": "MIT Technology Review, ‏6 באוקטובר 2026"
+      },
+      "url": "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/"
+    },
+    {
+      "label": {
+        "en": "Eos Energy, 5 Nov 2026",
+        "he": "Eos Energy, ‏5 בנובמבר 2026"
+      },
+      "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827"
+    }
+  ],
+  "id": "new-battery-chemistries-sodium-iron-solid-state-2026-native-3",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

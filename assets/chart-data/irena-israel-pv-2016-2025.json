@@ -1,0 +1,209 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Israel’s solar PV capacity in IRENA’s table",
+    "he": "ההספק הפוטו־וולטאי בישראל בטבלת IRENA"
+  },
+  "annotation": {
+    "en": "+1,758 MW (+32.8%) in a year",
+    "he": "‎+1,758 מגה־ואט (‎+32.8%) בשנה"
+  },
+  "subtitle": {
+    "en": "Megawatts at year end, 2016–2025. Shading shows how IRENA sourced each figure.",
+    "he": "מגה־ואט בסוף כל שנה, 2016–2025. הגוון מראה מאיזה סוג מקור לקחה IRENA כל נתון."
+  },
+  "note": {
+    "en": "Photovoltaics only. IRENA lists a further 242 MW of concentrated solar power for 2025. A change of source flag can mix new building with reporting changes.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Israel’s photovoltaic capacity in IRENA’s table, 2016–2025, by type of source.",
+    "he": "ההספק הפוטו־וולטאי בישראל בטבלת IRENA, 2016–2025, לפי סוג המקור."
+  },
+  "alt": {
+    "en": "Column chart of Israel’s solar PV capacity in megawatts: 900 in 2016, 1,000 in 2017, 1,340 in 2018, 1,890 in 2019, 2,410 in 2020, 3,349 in 2021, 4,390 in 2022, 5,274 in 2023 (all IRENA estimates), 5,363 in 2024 (unofficial source) and 7,121 in 2025 (official source).",
+    "he": "תרשים עמודות של ההספק הפוטו־וולטאי בישראל במגה־ואט: 900 ב־2016, 1,000 ב־2017, 1,340 ב־2018, 1,890 ב־2019, 2,410 ב־2020, 3,349 ב־2021, 4,390 ב־2022, 5,274 ב־2023 (כולם הערכות IRENA), 5,363 ב־2024 (מקור לא רשמי) ו־7,121 ב־2025 (מקור רשמי)."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: IRENA, Renewable capacity statistics 2026, © IRENA 2026. Chart: SPFI",
+        "he": "SPFI chart; data: IRENA, © IRENA 2026"
+      },
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Year",
+        "Solar PV (MW)",
+        "Source type"
+      ],
+      "he": [
+        "שנה",
+        "פוטו־וולטאי (מגה־ואט)",
+        "סוג מקור"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "2016",
+          900,
+          "IRENA estimate"
+        ],
+        [
+          "2017",
+          1000,
+          "IRENA estimate"
+        ],
+        [
+          "2018",
+          1340,
+          "IRENA estimate"
+        ],
+        [
+          "2019",
+          1890,
+          "IRENA estimate"
+        ],
+        [
+          "2020",
+          2410,
+          "IRENA estimate"
+        ],
+        [
+          "2021",
+          3349,
+          "IRENA estimate"
+        ],
+        [
+          "2022",
+          4390,
+          "IRENA estimate"
+        ],
+        [
+          "2023",
+          5274,
+          "IRENA estimate"
+        ],
+        [
+          "2024",
+          5363,
+          "Unofficial source"
+        ],
+        [
+          "2025",
+          7121,
+          "Official source"
+        ]
+      ],
+      "he": [
+        [
+          "2016",
+          900,
+          "אומדן IRENA"
+        ],
+        [
+          "2017",
+          1000,
+          "אומדן IRENA"
+        ],
+        [
+          "2018",
+          1340,
+          "אומדן IRENA"
+        ],
+        [
+          "2019",
+          1890,
+          "אומדן IRENA"
+        ],
+        [
+          "2020",
+          2410,
+          "אומדן IRENA"
+        ],
+        [
+          "2021",
+          3349,
+          "אומדן IRENA"
+        ],
+        [
+          "2022",
+          4390,
+          "אומדן IRENA"
+        ],
+        [
+          "2023",
+          5274,
+          "אומדן IRENA"
+        ],
+        [
+          "2024",
+          5363,
+          "מקור לא רשמי"
+        ],
+        [
+          "2025",
+          7121,
+          "מקור רשמי"
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "columns",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf",
+      "name": "IRENA — Renewable capacity statistics 2026, © IRENA 2026"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
+      "name": "Electricity Authority — selected tables from the state of the electricity sector report: 2025 and Q1 2026, 15 Jun 2026 (PDF, Hebrew), pp. 4, 13, 14"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Energy Ministry — national strategic plan for renewables to 2035, draft, May 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition (SPFI calculation by month of commercial operation)"
+    },
+    {
+      "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+      "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low, 11 Nov 2026 (Hebrew)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-israel-solar-month-by-month-2020-2026/",
+      "name": "SPFI — Israeli solar month by month, 14 Dec 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-winter-sunlight-haifa-bet-dagan/",
+      "name": "SPFI — A winter day in Haifa brings about a third of July's sunlight, 14 Dec 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-solar-targets-vs-connections-2026/",
+      "name": "SPFI — Targets against delivery, 11 Nov 2026"
+    },
+    {
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=101&t=3",
+      "name": "EIA — Capacity and electricity generation"
+    }
+  ],
+  "id": "irena-israel-pv-2016-2025",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/irena-israel-pv-2016-2025-en.svg",
+    "he": "/assets/charts/irena-israel-pv-2016-2025-he.svg"
+  }
+}

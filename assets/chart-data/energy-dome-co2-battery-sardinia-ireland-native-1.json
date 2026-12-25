@@ -1,0 +1,179 @@
+{
+  "afterParagraph": 3,
+  "kind": "status",
+  "title": {
+    "en": "Energy Dome's CO₂ batteries, by stage",
+    "he": "סוללות ה־CO₂ של Energy Dome, לפי שלב"
+  },
+  "subtitle": {
+    "en": "What is running, what has a buyer, and what is only in development",
+    "he": "מה פועל, למה יש קונה, ומה רק בפיתוח"
+  },
+  "items": [
+    {
+      "group": {
+        "en": "Running",
+        "he": "פועל"
+      },
+      "name": {
+        "en": "Ottana, Sardinia",
+        "he": "אוטאנה, סרדיניה"
+      },
+      "date": {
+        "en": "Since 2025",
+        "he": "מאז 2025"
+      },
+      "status": {
+        "en": "Operating",
+        "he": "פועל"
+      },
+      "tone": "in-force",
+      "facts": [
+        {
+          "label": {
+            "en": "Size",
+            "he": "גודל"
+          },
+          "value": {
+            "en": "20 MW / 200 MWh",
+            "he": "‏20 מגה־ואט / 200 מגה־ואט־שעה"
+          }
+        },
+        {
+          "label": {
+            "en": "Buyer",
+            "he": "קונה"
+          },
+          "value": {
+            "en": "ENGIE",
+            "he": "ENGIE"
+          }
+        }
+      ],
+      "statusNote": {
+        "en": "75% round-trip efficiency is the company's figure",
+        "he": "נצילות כוללת של 75% היא נתון של החברה"
+      }
+    },
+    {
+      "group": {
+        "en": "Contracted",
+        "he": "בחוזה"
+      },
+      "name": {
+        "en": "County Offaly, Ireland",
+        "he": "מחוז אופלי, אירלנד"
+      },
+      "date": {
+        "en": "Expected 2028",
+        "he": "צפוי ב־2028"
+      },
+      "status": {
+        "en": "Planned",
+        "he": "מתוכנן"
+      },
+      "tone": "accent",
+      "facts": [
+        {
+          "label": {
+            "en": "Size",
+            "he": "גודל"
+          },
+          "value": {
+            "en": "23 MW / 200 MWh",
+            "he": "‏23 מגה־ואט / 200 מגה־ואט־שעה"
+          }
+        },
+        {
+          "label": {
+            "en": "Buyer",
+            "he": "קונה"
+          },
+          "value": {
+            "en": "Google",
+            "he": "גוגל"
+          }
+        }
+      ],
+      "statusNote": {
+        "en": "Land, planning, grid connection and a 10-year capacity contract in place",
+        "he": "קרקע, תכנון, חיבור לרשת וחוזה הספק ל־10 שנים כבר קיימים"
+      }
+    },
+    {
+      "group": {
+        "en": "Contracted",
+        "he": "בחוזה"
+      },
+      "name": {
+        "en": "Arizona, US",
+        "he": "אריזונה, ארה״ב"
+      },
+      "date": {
+        "en": "Date not published",
+        "he": "לא פורסם מועד"
+      },
+      "status": {
+        "en": "Planned",
+        "he": "מתוכנן"
+      },
+      "tone": "context",
+      "facts": [
+        {
+          "label": {
+            "en": "Size",
+            "he": "גודל"
+          },
+          "value": {
+            "en": "Not published",
+            "he": "לא פורסם"
+          }
+        },
+        {
+          "label": {
+            "en": "Buyer",
+            "he": "קונה"
+          },
+          "value": {
+            "en": "Google, via Salt River Project",
+            "he": "גוגל, דרך Salt River Project"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Development only",
+        "he": "פיתוח בלבד"
+      },
+      "name": {
+        "en": "Texas, Wisconsin, India",
+        "he": "טקסס, ויסקונסין, הודו"
+      },
+      "date": {
+        "en": "Not published",
+        "he": "לא פורסם"
+      },
+      "status": {
+        "en": "In development",
+        "he": "בפיתוח"
+      },
+      "tone": "context",
+      "facts": []
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Power Magazine, 4 Dec 2026; Engineers Ireland and Energy-Storage.News, Jun 2026",
+        "he": "‏Power Magazine, ‏4 בדצמבר 2026; ‏Engineers Ireland ו־Energy-Storage.News, יוני 2026"
+      },
+      "url": "https://www.energy-storage.news/energy-domes-second-co2-battery-project-with-google-will-secure-carbon-free-energy-for-tech-giant-while-easing-grid-congestion-in-ireland/"
+    }
+  ],
+  "id": "energy-dome-co2-battery-sardinia-ireland-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

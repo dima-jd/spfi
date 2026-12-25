@@ -1,0 +1,190 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 5,
+  "title": {
+    "en": "From host plot to regulatory pilot",
+    "he": "מחלקה מארחת לפיילוט רגולטורי"
+  },
+  "subtitle": {
+    "en": "The Innovation Authority call, step by step, as SPFI reads it",
+    "he": "הקול הקורא של רשות החדשנות, שלב אחר שלב, בקריאה של SPFI"
+  },
+  "note": {
+    "en": "A simplified reading of the call, not an official diagram. The call states that taking part \"does not constitute a commitment or a promise to receive regulatory approval or relief\". A simplified reading of the call, not an official diagram.",
+    "he": "קריאה מפושטת של הקול הקורא, לא תרשים רשמי. הקול הקורא קובע שההשתתפות \"אינה מהווה התחייבות או הבטחה לקבלת אישור או הקלה רגולטוריים\"."
+  },
+  "caption": {
+    "en": "The call step by step, as SPFI reads it. Selection brings a grant and guidance, not a permit, an exemption or a promise of regulatory relief.",
+    "he": "הקול הקורא שלב אחר שלב, בקריאה של SPFI. בחירה מביאה מענק וליווי, לא היתר, לא פטור ולא הבטחה להקלה רגולטורית."
+  },
+  "alt": {
+    "en": "Six numbered steps: an industrial company doing agrivoltaic R&D applies; it needs an approved, active plot in the Planning Administration register and a letter of intent; it names a regulatory barrier to test; it files the form, budget workbook, certificate of incorporation and letter of intent by 17 February 2027 at noon; a reviewer gives an opinion and the Research Committee sets budget, grant rate of 20% to 50% and conditions; if approved, the pilot runs up to 36 months to at least TRL 6 with quarterly ministry meetings. A note says selection is not a permit, exemption or promise of relief.",
+    "he": "שישה שלבים ממוספרים: תאגיד תעשייתי שמבצע מו״פ אגרו־וולטאי מגיש; הוא צריך חלקה פעילה מאושרת באוגדן של מינהל התכנון ומכתב כוונות; הוא מגדיר חסם רגולטורי לבדיקה; הוא מגיש טופס, גיליון תקציב, תעודת התאגדות ומכתב כוונות עד 17 בפברואר 2027 בצהריים; בודק נותן חוות דעת וועדת המחקר קובעת תקציב, שיעור מענק של 20% עד 50% ותנאים; אם אושר, הפיילוט נמשך עד 36 חודשים לפחות עד TRL 6 עם פגישות רבעוניות עם המשרדים. הערה אומרת שבחירה אינה היתר, פטור או הבטחה להקלה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Israel Innovation Authority, agrivoltaic regulatory pilot call and stages of a request (read 17 to 18 Dec 2026). Chart: SPFI",
+        "he": "מקורות: רשות החדשנות, קול קורא לפיילוטים רגולטוריים באגרו־וולטאיקה ושלבי טיפול בבקשה (נקרא 17 עד 18.12.2026). תרשים: SPFI"
+      },
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Step",
+        "What it takes"
+      ],
+      "he": [
+        "שלב",
+        "מה נדרש"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "The applicant",
+          "An industrial company doing R&D for commercial use in agrivoltaics"
+        ],
+        [
+          "The host plot",
+          "An approved, active plot in the Planning Administration register, with a letter of intent from the site"
+        ],
+        [
+          "The barrier",
+          "A named regulatory barrier to test"
+        ],
+        [
+          "The application",
+          "Form, budget workbook, certificate of incorporation, letter of intent; by 17 Feb 2027, 12:00"
+        ],
+        [
+          "The decision",
+          "Reviewer opinion, then the Research Committee sets budget, rate (20% to 50%) and conditions"
+        ],
+        [
+          "If approved",
+          "Up to 36 months to at least TRL 6; ministry contact point and quarterly meetings"
+        ]
+      ],
+      "he": [
+        [
+          "המגיש",
+          "תאגיד תעשייתי שמבצע מחקר ופיתוח לצרכים מסחריים בתחום האגרו־וולטאי"
+        ],
+        [
+          "החלקה המארחת",
+          "חלקה פעילה מאושרת באוגדן של מינהל התכנון, עם מכתב כוונות מהאתר"
+        ],
+        [
+          "החסם",
+          "חסם רגולטורי מוגדר לבדיקה"
+        ],
+        [
+          "הבקשה",
+          "טופס, גיליון תקציב, תעודת התאגדות, מכתב כוונות; עד 17.2.2027, 12:00"
+        ],
+        [
+          "ההחלטה",
+          "חוות דעת של בודק, ואז ועדת המחקר קובעת תקציב, שיעור (20% עד 50%) ותנאים"
+        ],
+        [
+          "אם אושר",
+          "עד 36 חודשים לפחות ל־TRL 6; איש קשר במשרדים ופגישות רבעוניות"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "The call, step by step",
+      "he": "הקול הקורא, שלב אחר שלב"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+      "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots: grant rates, applicant and plot conditions, barriers, ministry support, criteria, documents, deadline 17 Feb 2027 12:00 (read 17–18 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/programprocess/requeststages",
+      "name": "Israel Innovation Authority — stages of a request: review, Research Committee decision, reconsideration within 45 days (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/rules/?pid=5031",
+      "name": "Israel Innovation Authority — coordination and visit of the review team (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO spatial register of agrivoltaic plans, all 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/maale-gilboa-agro",
+      "name": "Doral — Ma'ale Gilboa agrivoltaic project page (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/revadim-agro",
+      "name": "Doral — Revadim agrivoltaic avocado project page (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Bizportal, Anat Gilad — Brodner-Mor quote and Eiffer projection (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.ynet.co.il/environment-science/article/hkvzucq2f",
+      "name": "ynet, Noa Fisher — the 2022 agrivoltaic pilot (11 Jan 2022)"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-025-27602-9",
+      "name": "Ben Naim, Ladell and Cohen — agri-photovoltaic technology for tomato production and electricity generation, Scientific Reports 15, 43717 (2025)"
+    },
+    {
+      "url": "https://israelagri.com/?p=11143",
+      "name": "IsraelAgri, Liron Amdur — REGACE agrivoltaic greenhouses at Zemer: steel and investment per kW (31 Aug 2025)"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2017/harvesting-the-sun-for-power-and-produce-agrophotovoltaics-increases-the-land-use-efficiency-by-over-60-percent.html",
+      "name": "Fraunhofer ISE — Heggelbach agrivoltaic first-year results (23 Nov 2017)"
+    },
+    {
+      "url": "https://next2sun.com/en/agripv/agripv-for-farmers-and-open-land-owners",
+      "name": "Next2Sun — vertical bifacial agrivoltaics, Donaueschingen-Aasen"
+    },
+    {
+      "url": "https://www.banquedesterritoires.fr/developpement-de-lagrivoltaisme-le-decret-cadre-publie",
+      "name": "Banque des Territoires (Localtis), Philie Marcangelo-Leos — France's agrivoltaics decree 2024-318 (9 Apr 2024)"
+    },
+    {
+      "url": "https://laves.niedersachsen.de/download/210771/Din_Spec_Agri_PV.pdf",
+      "name": "DIN SPEC 91434:2021-05 — agri-photovoltaic systems, §5.2.3 and §5.2.10"
+    },
+    {
+      "url": "https://www.nippon.com/en/news/yjj2026082100707/",
+      "name": "Jiji Press via Nippon.com — Japan to tighten rules on solar over farmland"
+    },
+    {
+      "url": "https://www.energy.gov/eere/solar/foundational-agrivoltaic-research-megawatt-scale-farms-funding-program",
+      "name": "US Department of Energy — FARMS funding programme and selections"
+    },
+    {
+      "url": "https://gse.it/media_site/media-gallery_site/Documents/Presentazione%20DM%20Agrivoltaico.pdf",
+      "name": "GSE — DM Agrivoltaico presentation: about €1.099 billion, capital contribution up to 40% plus tariff, 300 MW registry and 740 MW auctions"
+    },
+    {
+      "url": "https://www.pv-tech.org/italy-awards-1-5gw-in-oversubscribed-agripv-tender",
+      "name": "PV Tech, Jonathan Touriño Jacobo — Italy awards 1.5 GW in agrivoltaic tender (2 Dec 2024)"
+    }
+  ],
+  "originalTableNote": "A simplified reading of the call, not an official diagram.",
+  "id": "pilot-call-steps",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "17 to 18 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/pilot-call-steps-en.svg",
+    "he": "/assets/charts/pilot-call-steps-he.svg"
+  }
+}

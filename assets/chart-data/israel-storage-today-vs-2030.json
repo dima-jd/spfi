@@ -1,0 +1,156 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 1,
+  "title": {
+    "en": "Storage today against the 2030 projection",
+    "he": "האגירה היום מול התחזית ל־2030"
+  },
+  "subtitle": {
+    "en": "Megawatts of storage power",
+    "he": "הספק אגירה במגה־ואט"
+  },
+  "note": {
+    "en": "projection, 2030 The 2030 projection is about 40,200 MWh of energy. The Energy Ministry’s director-general has cited a target of about 10,000 MW. The draft takes the 600 MW battery figure from a Sept 2025 system report.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Installed storage against the 2030 projection in the Energy Ministry’s draft policy.",
+    "he": "האגירה המותקנת מול התחזית ל־2030 בטיוטת המדיניות של משרד האנרגיה."
+  },
+  "alt": {
+    "en": "Bar chart: about 1,240 MW of storage installed, made of about 600 MW of batteries and 644 MW of pumped storage (Gilboa 300, Kochav HaYarden 344), against an Electricity Authority projection of 9,250 MW for 2030.",
+    "he": "תרשים עמודות: כ־1,240 מגה־ואט אגירה מותקנת, מהם כ־600 בסוללות ו־644 באגירה שאובה (גלבוע 300, כוכב הירדן 344), מול תחזית רשות החשמל של 9,250 מגה־ואט ל־2030."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Energy Ministry, energy storage policy, draft for public comment, Nov 2026, pp. 24–26. Chart: SPFI",
+        "he": "SPFI chart; data: Energy Ministry draft storage policy"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Stage",
+        "Power (MW)",
+        "Measure"
+      ],
+      "he": [
+        "שלב",
+        "הספק (מגה־ואט)",
+        "מדד"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Installed, approx.",
+          "≈1,240",
+          "≈600 MW battery + 644 MW pumped storage"
+        ],
+        [
+          "2030 Authority projection",
+          9250,
+          "Projection"
+        ]
+      ],
+      "he": [
+        [
+          "מותקן, בקירוב",
+          "≈1,240",
+          "כ־600 מגה־ואט סוללות + 644 אגירה שאובה"
+        ],
+        [
+          "תחזית הרשות ל־2030",
+          9250,
+          "תחזית"
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ],
+    "hollowRows": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+      "name": "Ministry of Energy and Infrastructure — energy storage policy in Israel, draft for public comment, Nov 2026 (PDF, Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+      "name": "Electricity Authority — State of the electricity sector 2024–2025, Sep 2025 (PDF, Hebrew)"
+    },
+    {
+      "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+      "name": "Enerdata — Israel awards 1.5 GW of energy storage across 11 projects, 24 Feb 2025"
+    },
+    {
+      "url": "https://www.mercomindia.com/israel-winners-energy-storage-auction",
+      "name": "Mercom — Israel names winners of 1,500 MW energy storage auction, 25 Feb 2025"
+    },
+    {
+      "url": "https://www.pv-magazine.com/2025/02/20/israel-awards-1-5-gw-energy-storage-in-tender-pricing-from-49-41-to-74-20-per-kwh/",
+      "name": "pv magazine — Israel awards 1.5 GW energy storage in tender, 20 Feb 2025"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
+      "name": "Electricity Authority — Decision 75104, second transmission quota, 18 Oct 2026 (PDF, Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/70104/he/Files_Hachlatot_70104.pdf",
+      "name": "Electricity Authority — Decision 70104, expanded fast track for PV and storage, 13 Jan 2025 (PDF, Hebrew)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20044130",
+      "name": "Anat Gilad, Bizportal — the state eases storage siting: what will change, 6 Oct 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.energy-storage.news/ormat-technologies-awarded-tolling-agreements-for-two-israeli-bess-totalling-300mw-1200mwh",
+      "name": "Energy-Storage.News — Ormat awarded tolling agreements for 300 MW / 1,200 MWh in Israel, 20 Feb 2025"
+    },
+    {
+      "url": "https://doral-energy.com/wp-content/uploads/2026/05/DORAL-Earnings-Presentation-2025_eng_20.4.26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+      "name": "Doral — full year 2025 earnings presentation, 20 Apr 2026"
+    },
+    {
+      "url": "https://mayafiles.tase.co.il/rpdf/1784001-1785000/P1784224-00.pdf",
+      "name": "Doral — third quarter 2026 report, table of projects in commercial operation, data at 30 Sep 2026, PDF p. 22 (Hebrew)"
+    },
+    {
+      "url": "https://www.prnewswire.com/il/news-releases/opc-energy-reports-strong-third-quarter-2026-financial-results-with-a-54-rise-in-consolidated-ebitda-to-237-million-and-adjusted-net-income-surging-121-to-126-million-302934795.html",
+      "name": "OPC Energy — third quarter 2026 results, 10 Nov 2026"
+    },
+    {
+      "url": "https://solarquarter.com/2026/07/06/nofar-energy-signs-15-year-electricity-storage-deal-with-cellcom-energy-in-israel/",
+      "name": "SolarQuarter — Nofar Energy signs 15-year storage deal with Cellcom Energy, 6 Jul 2026"
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+      "name": "Globes — Hatzerim, Arava Power and nGrid battery deal, 9 Dec 2026 (Hebrew)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-israel-solar-company-roles/",
+      "name": "SPFI — Who does what in Israeli solar: the companies behind each job (sources for every company row)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-solar-targets-vs-connections-2026/",
+      "name": "SPFI — Targets against delivery, 11 Nov 2026"
+    }
+  ],
+  "id": "israel-storage-today-vs-2030",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-storage-today-vs-2030-en.svg",
+    "he": "/assets/charts/israel-storage-today-vs-2030-he.svg"
+  }
+}

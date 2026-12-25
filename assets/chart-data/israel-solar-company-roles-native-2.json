@@ -1,0 +1,98 @@
+{
+  "afterParagraph": 2,
+  "kind": "bars",
+  "title": {
+    "en": "Three developers, three different counts of panel capacity",
+    "he": "שלושה יזמים, שלוש ספירות שונות של הספק פאנלים"
+  },
+  "subtitle": {
+    "en": "DC panel capacity as each company reports it, at different dates and stages",
+    "he": "הספק פאנלים (DC) כפי שכל חברה מדווחת, בתאריכים ובשלבים שונים"
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Doral",
+            "he": "דוראל"
+          },
+          "detail": {
+            "en": "connected portfolio, 31 Dec 2025",
+            "he": "תיק מחובר, 31 בדצמבר 2025"
+          },
+          "value": 820,
+          "display": {
+            "en": "820 MWp",
+            "he": "820 מגה-וואט שיא"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Energix",
+            "he": "אנרג'יקס"
+          },
+          "detail": {
+            "en": "operating portfolio, report of 12 Aug 2026",
+            "he": "תיק בהפעלה, דוח 12 באוגוסט 2026"
+          },
+          "value": 528,
+          "display": {
+            "en": "528 MWp",
+            "he": "528 מגה-וואט שיא"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Teralight's Ta'anach 1",
+            "he": "תענך 1 של טרהלייט"
+          },
+          "detail": {
+            "en": "one plant, reported 10 Feb 2025",
+            "he": "מתקן אחד, דווח ב-10 בפברואר 2025"
+          },
+          "value": 150,
+          "display": {
+            "en": "≈150 MW",
+            "he": "כ-150 מגה-וואט"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "annotation": {
+    "en": "Two portfolios and one plant, at different dates. Don't add them, and don't read them as grid connection limits.",
+    "he": "שני תיקים ומתקן אחד, בתאריכים שונים. אין לחבר אותם, ואין לקרוא אותם כמגבלת חיבור לרשת."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Doral FY2025 presentation",
+        "he": "מצגת דוראל לשנת 2025"
+      },
+      "url": ""
+    },
+    {
+      "label": {
+        "en": "Energix H1 2026 report",
+        "he": "דוח אנרג'יקס למחצית הראשונה של 2026"
+      },
+      "url": "https://energix-group.com/wp-content/uploads/2026/08/P1765402-00.pdf"
+    },
+    {
+      "label": {
+        "en": "SolarQuarter",
+        "he": "SolarQuarter"
+      },
+      "url": ""
+    }
+  ],
+  "id": "israel-solar-company-roles-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

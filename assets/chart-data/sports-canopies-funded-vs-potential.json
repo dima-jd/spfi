@@ -1,0 +1,111 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Funded sports canopies: about 2% of the stated potential",
+    "he": "קירויי ספורט שמומנו: כ־2% מהפוטנציאל שהוצהר"
+  },
+  "subtitle": {
+    "en": "Grants from the 2025 and 2026 rounds against the ministry’s estimate for about 3,500 fields",
+    "he": "מענקי סבבי 2025 ו־2026 מול הערכת המשרד לכ־3,500 מגרשים"
+  },
+  "note": {
+    "en": "Funded means grants awarded, not canopies built. The 2025 round covered about 50,000 m² and 6.5 MW; the 2026 round about 25,000 m² and 3 MW. 3,000 dunam = 3 million m².",
+    "he": "מומן פירושו מענק שהוענק, לא קירוי שנבנה. סבב 2025: כ־50,000 מ״ר ו־6.5 מגה־ואט; סבב 2026: כ־25,000 מ״ר ו־3 מגה־ואט. 3,000 דונם = 3 מיליון מ״ר."
+  },
+  "caption": {
+    "en": "Sports canopies funded so far against the stated national potential.",
+    "he": "קירויי ספורט שמומנו עד כה מול הפוטנציאל הארצי שהוצהר."
+  },
+  "alt": {
+    "en": "Two progress bars. Capacity: 9.5 MW funded of about 500 MW potential (1.9%). Shade area: 75,000 square metres funded of about 3,000 dunam potential (2.5%).",
+    "he": "שני פסי התקדמות. הספק: 9.5 מגה־ואט מומנו מתוך פוטנציאל של כ־500 (1.9%). שטח צל: 75,000 מ״ר מומנו מתוך פוטנציאל של כ־3,000 דונם (2.5%)."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Maariv, 20 Jul 2025 (potential); Channel 14, 22 Jul 2026 (grants). Chart: SPFI",
+        "he": "מקורות: מעריב, 20 ביולי 2025 (פוטנציאל); ערוץ 14, 22 ביולי 2026 (מענקים). תרשים: SPFI"
+      },
+      "url": "https://www.c14.co.il/article/1629391"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Measure",
+        "Funded",
+        "Potential",
+        "Share (%)"
+      ],
+      "he": [
+        "מדד",
+        "מומן",
+        "פוטנציאל",
+        "שיעור (%)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Capacity (MW)",
+          9.5,
+          "≈500",
+          1.9
+        ],
+        [
+          "Shade area (m²)",
+          75000,
+          "≈3,000,000",
+          2.5
+        ]
+      ],
+      "he": [
+        [
+          "הספק (מגה־ואט)",
+          9.5,
+          "≈500",
+          1.9
+        ],
+        [
+          "שטח הצללה (מ״ר)",
+          75000,
+          "≈3,000,000",
+          2.5
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "progress",
+    "series": [
+      3
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://sport1.maariv.co.il/other-industries/article/1595877/",
+      "name": "Maariv Sport1 — national sports-canopy programme approved, 20 Jul 2025 (Hebrew)"
+    },
+    {
+      "url": "https://www.c14.co.il/article/1629391",
+      "name": "Channel 14 — 42 authorities win grants for solar canopies, 22 Jul 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.jdn.co.il/consumer/2701642/",
+      "name": "JDN — Mifal HaPais energy loan track, 30 Jul 2026 (Hebrew)"
+    },
+    {
+      "url": "https://tlvonline.co.il/%D7%A7%D7%99%D7%A8%D7%95%D7%99-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99-%D7%9E%D7%92%D7%A8%D7%A9%D7%99-%D7%A1%D7%A4%D7%95%D7%A8%D7%98/",
+      "name": "Tel Aviv Online — NIS 3.8m order for solar canopies on Tel Aviv courts, 25 Oct 2026 (Hebrew)"
+    }
+  ],
+  "id": "sports-canopies-funded-vs-potential",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/sports-canopies-funded-vs-potential-en.svg",
+    "he": "/assets/charts/sports-canopies-funded-vs-potential-he.svg"
+  }
+}

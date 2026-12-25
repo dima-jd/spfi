@@ -1,0 +1,116 @@
+{
+  "afterParagraph": 7,
+  "kind": "figures",
+  "title": {
+    "en": "What REGACE-linked studies have measured so far",
+    "he": "מה נמדד עד כה במחקרים הקשורים ל־REGACE"
+  },
+  "subtitle": {
+    "en": "Separate sites, separate measures; not one result",
+    "he": "אתרים שונים, מדדים שונים; לא תוצאה אחת"
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "value": {
+            "en": "32 kWh/day",
+            "he": "32 קוט\"ש ביום"
+          },
+          "label": {
+            "en": "June peak of a 6 kWp tracker inside a greenhouse at Kafr Qara",
+            "he": "שיא ביוני של עוקב של 6 קילו־ואט שיא בתוך חממה בכפר קרע"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "About 5.5 kWh per kWp a day; no crop results in that paper",
+            "he": "כ־5.5 קוט\"ש לקילו־ואט שיא ביום; אין במאמר תוצאות גידול"
+          }
+        },
+        {
+          "value": {
+            "en": "+15-20%",
+            "he": "+15-20%"
+          },
+          "label": {
+            "en": "Tracking against fixed panels in the same greenhouse",
+            "he": "עוקבים לעומת פאנלים קבועים באותה חממה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Measured in May and October 2024",
+            "he": "נמדד במאי ובאוקטובר 2024"
+          }
+        },
+        {
+          "value": {
+            "en": "+9.8%",
+            "he": "+9.8%"
+          },
+          "label": {
+            "en": "Hydroponic cucumber yield in Greece with panels and added CO2, against no treatment",
+            "he": "יבול מלפפון הידרופוני ביוון עם פאנלים ותוספת CO2, לעומת ללא טיפול"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Effect of both together, not shade alone",
+            "he": "השפעה של שניהם יחד, לא של הצל לבדו"
+          }
+        },
+        {
+          "value": {
+            "en": "1,500 m²",
+            "he": "1,500 מ״ר"
+          },
+          "label": {
+            "en": "Commercial cucumber greenhouse at Zemer, opened Nov 2025",
+            "he": "חממת מלפפונים מסחרית בזמר, נפתחה בנובמבר 2025"
+          },
+          "tone": "context",
+          "note": {
+            "en": "No measured results published",
+            "he": "לא פורסמו תוצאות מדודות"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Magadley et al. 2025",
+        "he": "מגדלי ואחרים 2025"
+      },
+      "url": "https://doi.org/10.1016/j.ecmx.2025.100940"
+    },
+    {
+      "label": {
+        "en": "Naounoulis et al. 2025",
+        "he": "נאונוליס ואחרים 2025"
+      },
+      "url": "https://zenodo.org/records/19060446"
+    },
+    {
+      "label": {
+        "en": "REGACE, 13 Nov 2025",
+        "he": "REGACE, ‏13 בנובמבר 2025"
+      },
+      "url": "https://regaceproject.com/regace-launches-israels-largest-commercial-agrivoltaic-greenhouse/"
+    }
+  ],
+  "id": "regace-greenhouses-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-20",
+  "originalAsset": null,
+  "originalSourceCheckDate": "2026-12-20",
+  "sourceCheckType": "archived-source-check",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "archived-source-check",
+      "source": "SPFI-R77-verification-and-chart-notes.txt, section 4, header Checked 20 December 2026",
+      "scope": "All three cited original sources appear in the checked section; 32 kWh/day, tracking +15–20%, cucumber +9.8%, Zemer 1,500 m²."
+    }
+  ]
+}

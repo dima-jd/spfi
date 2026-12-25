@@ -1,0 +1,121 @@
+{
+  "afterParagraph": 6,
+  "kind": "figures",
+  "title": {
+    "en": "What a megawatt-hour costs, on paper",
+    "he": "כמה עולה מגה־ואט־שעה, על הנייר"
+  },
+  "subtitle": {
+    "en": "Published estimates in US$ per MWh; none of the SMR figures is a delivered price",
+    "he": "הערכות מפורסמות בדולר למגה־ואט־שעה; אף אחד מנתוני ה־SMR אינו מחיר שסופק בפועל"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Small modular reactors",
+        "he": "כורים מודולריים קטנים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "$89",
+            "he": "89$"
+          },
+          "label": {
+            "en": "NuScale Idaho target price after subsidies, 2023",
+            "he": "מחיר היעד של NuScale באיידהו אחרי סבסוד, 2023"
+          },
+          "tone": "warm",
+          "note": {
+            "en": "Project cancelled in Nov 2023",
+            "he": "הפרויקט בוטל בנובמבר 2023"
+          }
+        },
+        {
+          "value": {
+            "en": "$94–191",
+            "he": "94–191$"
+          },
+          "label": {
+            "en": "Near-term SMRs, NEA and EPRI, 2026",
+            "he": "SMR בטווח הקרוב, NEA ו־EPRI, ‏2026"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "$64–121",
+            "he": "64–121$"
+          },
+          "label": {
+            "en": "Once built many times, NEA and EPRI",
+            "he": "אחרי בנייה חוזרת רבה, NEA ו־EPRI"
+          },
+          "tone": "second",
+          "note": {
+            "en": "A projection",
+            "he": "תחזית"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "For comparison, Lazard 2026, unsubsidised",
+        "he": "להשוואה, Lazard ‏2026, בלי סבסוד"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "$40–98",
+            "he": "40–98$"
+          },
+          "label": {
+            "en": "Utility-scale solar",
+            "he": "סולארי בקנה מידה גדול"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "$175–255",
+            "he": "175–255$"
+          },
+          "label": {
+            "en": "Nuclear",
+            "he": "גרעין"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Utility Dive, 9 Nov 2023",
+        "he": "Utility Dive, ‏9 בנובמבר 2023"
+      },
+      "url": "https://www.utilitydive.com/news/nuscale-uamps-terminate-small-modular-nuclear-reactor-smr-project-idaho/699281"
+    },
+    {
+      "label": {
+        "en": "ANS on NEA/EPRI, 21 Sep 2026",
+        "he": "ANS על NEA/EPRI, ‏21 בספטמבר 2026"
+      },
+      "url": "https://www.ans.org/news/2026-09-21/article-8415/neaepri-report-sheds-light-on-levelized-cost-of-electricity/"
+    },
+    {
+      "label": {
+        "en": "Utility Dive on Lazard, 16 Jul 2026",
+        "he": "Utility Dive על Lazard, ‏16 ביולי 2026"
+      },
+      "url": "https://www.utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/"
+    }
+  ],
+  "id": "small-modular-reactors-reality-check-israel-2026-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

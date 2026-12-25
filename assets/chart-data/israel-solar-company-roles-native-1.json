@@ -1,0 +1,415 @@
+{
+  "afterParagraph": 1,
+  "kind": "matrix",
+  "title": {
+    "en": "Several developers also own storage, work with farms or sell electricity",
+    "he": "כמה יזמים גם מחזיקים אגירה, עובדים עם חקלאים או מוכרים חשמל"
+  },
+  "subtitle": {
+    "en": "Roles each company or public body is named in, in the table below",
+    "he": "התפקידים שבהם כל חברה או גוף ציבורי מוזכרים בטבלה שלמטה"
+  },
+  "sections": [
+    {
+      "label": {
+        "en": "Projects and suppliers",
+        "he": "פרויקטים וספקים"
+      },
+      "columns": [
+        {
+          "key": "dev",
+          "label": {
+            "en": "Own",
+            "he": "ייזום"
+          }
+        },
+        {
+          "key": "epc",
+          "label": {
+            "en": "Build",
+            "he": "הקמה"
+          }
+        },
+        {
+          "key": "om",
+          "label": {
+            "en": "Run",
+            "he": "תפעול"
+          }
+        },
+        {
+          "key": "kit",
+          "label": {
+            "en": "Kit",
+            "he": "ציוד"
+          }
+        },
+        {
+          "key": "store",
+          "label": {
+            "en": "Store",
+            "he": "אגירה"
+          }
+        },
+        {
+          "key": "agri",
+          "label": {
+            "en": "Agri",
+            "he": "אגרו"
+          }
+        },
+        {
+          "key": "supply",
+          "label": {
+            "en": "Sell",
+            "he": "אספקה"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "name": {
+            "en": "Doral",
+            "he": "דוראל"
+          },
+          "marks": [
+            "dev",
+            "store",
+            "agri",
+            "supply"
+          ]
+        },
+        {
+          "name": {
+            "en": "Enlight",
+            "he": "אנלייט"
+          },
+          "marks": [
+            "dev",
+            "epc",
+            "store"
+          ]
+        },
+        {
+          "name": {
+            "en": "Energix",
+            "he": "אנרג'יקס"
+          },
+          "marks": [
+            "dev",
+            "store"
+          ]
+        },
+        {
+          "name": {
+            "en": "Nofar",
+            "he": "נופר"
+          },
+          "marks": [
+            "dev",
+            "epc",
+            "om",
+            "store",
+            "agri"
+          ]
+        },
+        {
+          "name": {
+            "en": "OPC Energy",
+            "he": "או.פי.סי אנרג'יה"
+          },
+          "marks": [
+            "dev"
+          ]
+        },
+        {
+          "name": {
+            "en": "Shikun & Binui",
+            "he": "שיכון ובינוי"
+          },
+          "marks": [
+            "dev"
+          ]
+        },
+        {
+          "name": {
+            "en": "Mashek Energy",
+            "he": "משק אנרגיה"
+          },
+          "marks": [
+            "dev",
+            "agri"
+          ]
+        },
+        {
+          "name": {
+            "en": "EDF Israel",
+            "he": "EDF ישראל"
+          },
+          "marks": [
+            "dev"
+          ]
+        },
+        {
+          "name": {
+            "en": "Teralight",
+            "he": "טרהלייט"
+          },
+          "marks": [
+            "dev"
+          ]
+        },
+        {
+          "name": {
+            "en": "PowerGen",
+            "he": "פאוורג'ן"
+          },
+          "marks": [
+            "dev",
+            "agri"
+          ]
+        },
+        {
+          "name": {
+            "en": "Ecoppia",
+            "he": "אקופיה"
+          },
+          "marks": [
+            "om"
+          ]
+        },
+        {
+          "name": {
+            "en": "Trina Solar",
+            "he": "טרינה סולאר"
+          },
+          "marks": [
+            "kit"
+          ]
+        },
+        {
+          "name": {
+            "en": "SolarEdge",
+            "he": "סולאראדג'"
+          },
+          "marks": [
+            "kit"
+          ]
+        },
+        {
+          "name": {
+            "en": "Apollo Power",
+            "he": "אפולו פאוור"
+          },
+          "marks": [
+            "kit"
+          ]
+        },
+        {
+          "name": {
+            "en": "Ormat, Allied",
+            "he": "אורמת, אלייד"
+          },
+          "marks": [
+            "store"
+          ]
+        },
+        {
+          "name": {
+            "en": "Arava Power, Hatzerim",
+            "he": "ערבה פאוור, חצרים"
+          },
+          "marks": [
+            "store"
+          ]
+        },
+        {
+          "name": {
+            "en": "Cellcom Energy",
+            "he": "סלקום אנרג'י"
+          },
+          "marks": [
+            "supply"
+          ]
+        },
+        {
+          "name": {
+            "en": "nGrid",
+            "he": "nGrid"
+          },
+          "marks": [
+            "supply"
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Money, networks and the state",
+        "he": "כסף, רשתות והמדינה"
+      },
+      "columns": [
+        {
+          "key": "fin",
+          "label": {
+            "en": "Finance",
+            "he": "מימון"
+          }
+        },
+        {
+          "key": "grid",
+          "label": {
+            "en": "Grid",
+            "he": "רשת"
+          }
+        },
+        {
+          "key": "sys",
+          "label": {
+            "en": "System",
+            "he": "מערכת"
+          }
+        },
+        {
+          "key": "state",
+          "label": {
+            "en": "Rules",
+            "he": "הסדרה"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "name": {
+            "en": "Israel Discount Bank",
+            "he": "בנק דיסקונט"
+          },
+          "marks": [
+            "fin"
+          ]
+        },
+        {
+          "name": {
+            "en": "Migdal",
+            "he": "מגדל"
+          },
+          "marks": [
+            "fin"
+          ]
+        },
+        {
+          "name": {
+            "en": "Noy Fund",
+            "he": "קרן נוי"
+          },
+          "marks": [
+            "fin"
+          ]
+        },
+        {
+          "name": {
+            "en": "Meitav",
+            "he": "מיטב"
+          },
+          "marks": [
+            "fin"
+          ]
+        },
+        {
+          "name": {
+            "en": "Generation Capital",
+            "he": "ג'נריישן קפיטל"
+          },
+          "marks": [
+            "fin"
+          ]
+        },
+        {
+          "name": {
+            "en": "Israel Electric Corporation",
+            "he": "חברת החשמל"
+          },
+          "marks": [
+            "grid"
+          ]
+        },
+        {
+          "name": {
+            "en": "Hatzerim network",
+            "he": "הרשת של חצרים"
+          },
+          "marks": [
+            "grid"
+          ]
+        },
+        {
+          "name": {
+            "en": "Noga",
+            "he": "נגה"
+          },
+          "marks": [
+            "sys"
+          ]
+        },
+        {
+          "name": {
+            "en": "Electricity Authority",
+            "he": "רשות החשמל"
+          },
+          "marks": [
+            "state"
+          ]
+        },
+        {
+          "name": {
+            "en": "Energy Ministry",
+            "he": "משרד האנרגיה"
+          },
+          "marks": [
+            "state"
+          ]
+        },
+        {
+          "name": {
+            "en": "Israel Land Authority",
+            "he": "רשות מקרקעי ישראל"
+          },
+          "marks": [
+            "state"
+          ]
+        },
+        {
+          "name": {
+            "en": "Planning Administration",
+            "he": "מינהל התכנון"
+          },
+          "marks": [
+            "state"
+          ]
+        }
+      ]
+    }
+  ],
+  "key": {
+    "en": "Own: develop and own plants. Build: design and construction. Run: operations, maintenance and cleaning. Kit: equipment maker. Store: storage owner. Agri: AgriPV partner. Sell: electricity supplier. Rules: regulators and the state. An empty dot is not proof that a company doesn't do that job.",
+    "he": "ייזום: יזם ובעלים. הקמה: תכנון והקמה. תפעול: תפעול, תחזוקה וניקוי. ציוד: יצרן ציוד. אגירה: בעלי אגירה. אגרו: שותף אגרו-וולטאי. אספקה: ספק חשמל. הסדרה: רגולטורים והמדינה. עיגול ריק אינו הוכחה שהחברה לא עושה את העבודה הזו."
+  },
+  "note": {
+    "en": "Checked 20 Dec 2026.",
+    "he": "נבדק ב-20 בדצמבר 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "company websites and filings listed in this story",
+        "he": "אתרי החברות והדיווחים המפורטים בכתבה"
+      },
+      "url": ""
+    }
+  ],
+  "id": "israel-solar-company-roles-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

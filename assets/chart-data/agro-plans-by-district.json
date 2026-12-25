@@ -1,0 +1,134 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Most AgriPV plans sit in the North and the South",
+    "he": "רוב תוכניות האגרו־וולטאיקה בצפון ובדרום"
+  },
+  "subtitle": {
+    "en": "Plans by district and stage, AGRO register, 13 Dec 2026",
+    "he": "תוכניות לפי מחוז ושלב, מאגר AGRO נכון ל־13 בדצמבר 2026"
+  },
+  "note": {
+    "en": "Golan Heights: the seven plans of the Golan local planning committee (numbers starting 219), which the register files under North. Total 122: 42 approved, 80 in process.",
+    "he": ""
+  },
+  "caption": {
+    "en": "AgriPV plans by district and stage, AGRO register, read 13 Dec 2026.",
+    "he": "תוכניות אגרו־וולטאיות לפי מחוז ושלב, מאגר AGRO, נכון ל־13 בדצמבר 2026."
+  },
+  "alt": {
+    "en": "Stacked bar chart of AgriPV plans by district. North: 16 approved, 40 in process. South: 17 approved, 30 in process. Haifa: 3 and 6. Golan Heights: 4 and 3. Jerusalem: 1 and 1. National research framework: 1 approved.",
+    "he": "תרשים עמודות מוערמות של תוכניות לפי מחוז. צפון: 16 מאושרות, 40 בתהליך. דרום: 17 ו־30. חיפה: 3 ו־6. רמת הגולן: 4 ו־3. ירושלים: 1 ו־1. תוכנית מסגרת ארצית למחקר: 1 מאושרת."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: AGRO plan register, public ArcGIS layer, read 13 Dec 2026. Chart: SPFI",
+        "he": "SPFI chart; data: AGRO plan register"
+      },
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "District",
+        "Approved",
+        "In process"
+      ],
+      "he": [
+        "מחוז",
+        "מאושרות",
+        "בתהליך"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "North",
+          16,
+          40
+        ],
+        [
+          "South",
+          17,
+          30
+        ],
+        [
+          "Haifa",
+          3,
+          6
+        ],
+        [
+          "Golan Heights",
+          4,
+          3
+        ],
+        [
+          "Jerusalem",
+          1,
+          1
+        ],
+        [
+          "National research framework",
+          1,
+          0
+        ]
+      ],
+      "he": [
+        [
+          "צפון",
+          16,
+          40
+        ],
+        [
+          "דרום",
+          17,
+          30
+        ],
+        [
+          "חיפה",
+          3,
+          6
+        ],
+        [
+          "רמת הגולן",
+          4,
+          3
+        ],
+        [
+          "ירושלים",
+          1,
+          1
+        ],
+        [
+          "מסגרת מחקר לאומית",
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "stack",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Public AGRO plan layer on ArcGIS, queried 13 Dec 2026"
+    }
+  ],
+  "id": "agro-plans-by-district",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": "13 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/agro-plans-by-district-en.svg",
+    "he": "/assets/charts/agro-plans-by-district-he.svg"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "Shipped is not the same as installed",
+    "he": "מה שנשלח הוא לא מה שהותקן"
+  },
+  "subtitle": {
+    "en": "Solar panel capacity, gigawatts, to June 2025. Two different measures, not on one scale.",
+    "he": "הספק פאנלים סולאריים, ג׳יגה־ואט, עד יוני 2025. שני מדדים שונים, לא על אותה סקאלה."
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Pakistan",
+        "he": "פקיסטן"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "about 47 GW",
+            "he": "כ־47 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Chinese panel exports to Pakistan, cumulative",
+            "he": "יצוא פאנלים מסין לפקיסטן, מצטבר"
+          },
+          "tone": "context",
+          "note": {
+            "en": "An upper bound",
+            "he": "גבול עליון"
+          }
+        },
+        {
+          "value": {
+            "en": "about 38 GW",
+            "he": "כ־38 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Estimated distributed solar actually installed",
+            "he": "הערכה של הסולארי המבוזר שהותקן בפועל"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Renewables First estimate",
+            "he": "הערכה של Renewables First"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Ember and Renewables First, 25 Jun 2026",
+        "he": "‏Ember ו־Renewables First, ‏25 ביוני 2026"
+      },
+      "url": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/"
+    }
+  ],
+  "id": "pakistan-solar-boom-behind-the-meter-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/ — Ch. 1, Renewables First fills the void",
+      "scope": "Publisher confirms 47 GW cumulative exports and 38 GW estimated deployment as June 2025."
+    }
+  ]
+}

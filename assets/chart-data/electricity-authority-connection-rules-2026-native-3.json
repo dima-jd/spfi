@@ -1,0 +1,52 @@
+{
+  "afterParagraph": 6,
+  "kind": "columns",
+  "title": {
+    "en": "The tariff size cap would fall by more than half by 2030",
+    "he": "תקרת הגודל לתעריף תרד ביותר מחצי עד 2030"
+  },
+  "subtitle": {
+    "en": "Largest system that could take the tariff or premium route, kW (proposal)",
+    "he": "המערכת הגדולה ביותר שתוכל לבחור במסלול התעריפי או הפרמיאלי, בקילו-וואט (הצעה)"
+  },
+  "points": [
+    {
+      "label": "2027",
+      "value": 630,
+      "tone": "context"
+    },
+    {
+      "label": "2028",
+      "value": 520,
+      "tone": "context"
+    },
+    {
+      "label": "2029",
+      "value": 410,
+      "tone": "context"
+    },
+    {
+      "label": "2030",
+      "value": 300,
+      "tone": "accent"
+    }
+  ],
+  "annotation": {
+    "en": "Larger systems would sell in the market. This is a proposal for comment, not a decision.",
+    "he": "מערכות גדולות יותר ימכרו בשוק. זו הצעה להערות הציבור, לא החלטה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, low-voltage consultation, 19 Oct 2026, section 19",
+        "he": "רשות החשמל, שימוע מתח נמוך, 19 באוקטובר 2026, סעיף 19"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+    }
+  ],
+  "id": "electricity-authority-connection-rules-2026-native-3",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,103 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 4,
+  "title": {
+    "en": "Grapes under panels: similar yield, more acid",
+    "he": "ענבים מתחת לפאנלים: יבול דומה, יותר חומציות"
+  },
+  "subtitle": {
+    "en": "Dookie, Victoria, Sauvignon Blanc, 2025 harvest, eight vines in each group",
+    "he": "דוקי, ויקטוריה, סוביניון בלאן, בציר 2025, שמונה גפנים בכל קבוצה"
+  },
+  "note": {
+    "en": "Higher under panels (p = 0.001) Values read by SPFI from the paper’s box plots, so approximate. With eight vines per group, no significant difference in yield does not prove equal yield. The array covers 31% of the ground.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Yield and juice acidity under panels and in open vines at Dookie, 2025 harvest.",
+    "he": "יבול וחומציות מיץ מתחת לפאנלים ובגפנים פתוחות בדוקי, בציר 2025."
+  },
+  "alt": {
+    "en": "Two column charts for Dookie, Victoria, 2025 harvest, eight vines per group, values read from box plots. Yield: about 4.8 kg per vine under panels and 5.1 in open vines, no significant difference. Juice acidity: about 6.9 g/L under panels and 5.8 in open vines, higher under panels (p = 0.001).",
+    "he": "שני תרשימי עמודות לדוקי, ויקטוריה, בציר 2025, שמונה גפנים בכל קבוצה, ערכים שנקראו מתרשימי קופסה. יבול: כ־4.8 ק״ג לגפן מתחת לפאנלים ו־5.1 בגפנים פתוחות, ללא הבדל מובהק. חומציות המיץ: כ־6.9 גרם לליטר מתחת לפאנלים ו־5.8 בגפנים פתוחות, גבוהה יותר מתחת לפאנלים (p = 0.001)."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Tausz-Posch et al. (2026), Plants, People, Planet, Figure 1, CC BY. Chart: SPFI",
+        "he": "SPFI chart; data: Tausz-Posch et al. (2026), CC BY"
+      },
+      "url": "https://doi.org/10.1002/ppp3.70249"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Measure",
+        "Under panels",
+        "Open vines"
+      ],
+      "he": [
+        "מדד",
+        "מתחת לפאנלים",
+        "גפנים פתוחות"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Yield (kg per vine), approximate",
+          4.8,
+          5.1
+        ],
+        [
+          "Juice acidity (g/L), approximate",
+          6.9,
+          5.8
+        ]
+      ],
+      "he": [
+        [
+          "יבול (ק״ג לגפן), בקירוב",
+          4.8,
+          5.1
+        ],
+        [
+          "חומציות מיץ (ג׳ לליטר), בקירוב",
+          6.9,
+          5.8
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2
+    ],
+    "separateRows": true
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.agrifutures.com.au/",
+      "name": "AgriFutures Australia — report 26-098, agrivoltaic vineyards, 14 Sep 2026"
+    },
+    {
+      "url": "https://doi.org/10.1002/ppp3.70249",
+      "name": "Tausz-Posch et al., Plants, People, Planet, 15 Jul 2026"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration AGRO layer, plan G/23188, read 13 Dec 2026"
+    }
+  ],
+  "id": "dookie-grapes-2025",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/dookie-grapes-2025-en.svg",
+    "he": "/assets/charts/dookie-grapes-2025-he.svg"
+  }
+}

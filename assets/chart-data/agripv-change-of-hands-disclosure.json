@@ -1,0 +1,206 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 5,
+  "title": {
+    "en": "The energy is in the headline; the farm is in one line",
+    "he": "האנרגיה בכותרת; החווה בשורה אחת"
+  },
+  "subtitle": {
+    "en": "What three agrivoltaic announcements from 15–17 December 2026 disclose, and what they leave out",
+    "he": "מה שלוש הודעות אגרו־וולטאיות מ־15–17 בדצמבר 2026 חושפות, ומה הן משאירות בחוץ"
+  },
+  "note": {
+    "en": "Three different events, not a ranking. Grey means the announcement does not say it, not that it is missing from permits or contracts. Power figures are company forecasts, not metered output. Read 18 Dec 2026. Power figures are company forecasts, not metered output.",
+    "he": "שלושה אירועים שונים, לא דירוג. אפור פירושו שההודעה לא אומרת זאת, לא שזה חסר בהיתרים או בחוזים. נתוני החשמל הם תחזיות של החברות, לא תפוקה מדודה."
+  },
+  "caption": {
+    "en": "What the three December announcements state about the energy and about the farm. Grey means the announcement does not say it, not that it is missing from permits or contracts.",
+    "he": "מה שלוש הודעות דצמבר אומרות על האנרגיה ועל החווה. אפור פירושו שההודעה לא אומרת זאת, לא שזה חסר בהיתרים או בחוזים."
+  },
+  "alt": {
+    "en": "Grid comparing three announcements from 15 to 17 December 2026: the Passo Cavaliere sale in Sicily, the Hergo bank financing in mainland Italy, and the Israel Innovation Authority pilot call. Rows cover what changed, size, expected power, crops named, who farms the land, farm results, farm duties and who checks, and price or loan terms. Both Italian announcements state the size and power forecast; neither states who farms the land, farm results, farm duties or price terms.",
+    "he": "טבלה שמשווה שלוש הודעות מ־15 עד 17 בדצמבר 2026: מכירת פאסו קוואליירה בסיציליה, המימון הבנקאי של הרגו ביבשת איטליה, וקול הקורא של רשות החדשנות. השורות: מה השתנה, היקף, חשמל צפוי, גידולים, מי מעבד את הקרקע, תוצאות חקלאיות, חובות חקלאיות ומי בודק, ומחיר או תנאי הלוואה. שתי ההודעות האיטלקיות מציינות היקף ותחזית חשמל; אף אחת מהן לא מציינת מי מעבד, תוצאות, חובות חקלאיות או מחיר."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Eni press release on Hergo (15 Dec 2026); reNEWS on Passo Cavaliere (17 Dec 2026); Israel Innovation Authority call. Read 18 Dec 2026. Chart: SPFI",
+        "he": "מקורות: הודעת אני על הרגו (15.12.2026); reNEWS על פאסו קוואליירה (17.12.2026); קול קורא של רשות החדשנות. נקרא ב־18.12.2026. תרשים: SPFI"
+      },
+      "url": "https://www.renews.biz/solar/plenitude-acquires-sicilian-agrivoltaic-plant/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Question",
+        "Passo Cavaliere sale (17 Dec)",
+        "Hergo financing (15 Dec)",
+        "Israel pilot call (15 Dec)"
+      ],
+      "he": [
+        "שאלה",
+        "מכירת פאסו קוואליירה (17.12)",
+        "מימון הרגו (15.12)",
+        "קול קורא בישראל (15.12)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "What changed",
+          "Plenitude bought all of Passo Cavaliere from Tozzi Green",
+          "About €70m of loans to build and refinance",
+          "Grants for company pilots on approved active plots"
+        ],
+        [
+          "Size",
+          "56.4 MW, about 84 ha",
+          "9 plants, 93 MW; over 86% agrivoltaic",
+          "Budget up to NIS 4m per project"
+        ],
+        [
+          "Expected power",
+          "About 110 GWh a year, a forecast",
+          "About 165 GWh a year, a forecast",
+          "Not applicable"
+        ],
+        [
+          "Crops named",
+          "Hay and plants for bees",
+          "None named",
+          "Left to applicants"
+        ],
+        [
+          "Who farms the land",
+          "Not stated",
+          "Not stated",
+          "Host plot gives a letter of intent"
+        ],
+        [
+          "Farm results so far",
+          "Not stated",
+          "Not stated",
+          "None yet; no public dataset promised"
+        ],
+        [
+          "Farm duties and who checks",
+          "Not stated",
+          "Not stated",
+          "Monitoring is a theme; ministries meet quarterly"
+        ],
+        [
+          "Price or loan terms",
+          "Not stated",
+          "Not stated",
+          "Grant 20–50%, plus 10 points in Area A"
+        ]
+      ],
+      "he": [
+        [
+          "מה השתנה",
+          "פלניטודה קנתה את כל פאסו קוואליירה מטוצי גרין",
+          "כ־70 מיליון אירו הלוואות להקמה ולמימון מחדש",
+          "מענקים לפיילוטים של חברות על חלקות מאושרות ופעילות"
+        ],
+        [
+          "היקף",
+          "56.4 מגה־ואט, כ־84 הקטר",
+          "9 מתקנים, 93 מגה־ואט; מעל 86% אגרו־וולטאי",
+          "תקציב עד 4 מיליון ש״ח לפרויקט"
+        ],
+        [
+          "חשמל צפוי",
+          "כ־110 ג׳יגה־ואט־שעה בשנה, תחזית",
+          "כ־165 ג׳יגה־ואט־שעה בשנה, תחזית",
+          "לא רלוונטי"
+        ],
+        [
+          "גידולים",
+          "חציר וצמחים לדבורים",
+          "לא צוינו",
+          "נתון למגישים"
+        ],
+        [
+          "מי מעבד את הקרקע",
+          "לא צוין",
+          "לא צוין",
+          "החלקה המארחת נותנת מכתב כוונות"
+        ],
+        [
+          "תוצאות חקלאיות עד כה",
+          "לא צוין",
+          "לא צוין",
+          "אין עדיין; לא הובטח מאגר ציבורי"
+        ],
+        [
+          "חובות חקלאיות ומי בודק",
+          "לא צוין",
+          "לא צוין",
+          "ניטור הוא נושא; משרדים נפגשים כל רבעון"
+        ],
+        [
+          "מחיר או תנאי הלוואה",
+          "לא צוין",
+          "לא צוין",
+          "מענק 20%–50%, ועוד 10 נקודות באזור א׳"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "What three agrivoltaic announcements disclose",
+      "he": "מה שלוש הודעות אגרו־וולטאיות חושפות"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.renews.biz/solar/plenitude-acquires-sicilian-agrivoltaic-plant/",
+      "name": "reNEWS — Plenitude completes purchase of the Passo Cavaliere agrivoltaic plant in Sicily from Tozzi Green (17 Dec 2026)"
+    },
+    {
+      "url": "https://www.eni.com/en-IT/media/press-release/2026/12/pr-hergo-renewables-accelerates-in-italy.html",
+      "name": "Eni — Hergo Renewables arranges about 70 million euros of financing for nine plants in Italy (15 Dec 2026)"
+    },
+    {
+      "url": "https://prod-energia.regione.fvg.it/export/sites/energia/documents/linee_guida_impianti_agrivoltaici.pdf",
+      "name": "Italian Ministry of Ecological Transition — guidelines for agrivoltaic plants (June 2022, PDF hosted by Friuli Venezia Giulia)"
+    },
+    {
+      "url": "https://gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/Attuazione%20misure%20PNRR/Sviluppo%20agrivoltaico/Guide/Linee%20guida%20monitoraggio.pdf",
+      "name": "GSE and CREA — guidelines for monitoring the continuity of farming on agrivoltaic plants (PDF)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+      "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+      "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft cultivation procedure and tariff hearing (17 Sep 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Anat Gilad, Bizportal — up to 20% tariff cut for AgriPV facilities (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/procurement-procedure-agudot/he/pirsomim_Agudot-web_Procurement-Procedure-agudot230926.pdf",
+      "name": "Registrar of Cooperative Societies — cooperative engagement procedure 2026 (PDF)"
+    },
+    {
+      "url": "https://www.pulseem.co.il/Pulseem/ClientDocs/13557/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%A4%D7%A8%D7%A7_%D7%94%D7%9E%D7%AA%D7%A7%D7%A0%D7%99%D7%9D_%D7%94%D7%90%D7%92%D7%A8%D7%95_%D7%95%D7%95%D7%9C%D7%98%D7%90%D7%99%D7%99%D7%9D_-_%D7%AA%D7%9E%D7%90_1_24_-_%D7%A0%D7%95%D7%A1%D7%97_%D7%A9%D7%90%D7%95%D7%A9%D7%A8_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_15.pdf",
+      "name": "TAMA 1/24, agrivoltaic chapter, text approved by the government on 15 Feb 2026 (Annex B'13; sections 3.2.4, 4.3.2)"
+    }
+  ],
+  "originalTableNote": "Read 18 Dec 2026. Power figures are company forecasts, not metered output.",
+  "id": "agripv-change-of-hands-disclosure",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "18 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/agripv-change-of-hands-disclosure-en.svg",
+    "he": "/assets/charts/agripv-change-of-hands-disclosure-he.svg"
+  }
+}

@@ -2231,3 +2231,50 @@ Object.assign(assignments, {
   "google-minnesota-iron-air-battery-100-hours": "r92-google-minnesota-iron-air-battery-100-hours",
   "us-plug-in-solar-ten-states-new-york-veto": "r92-us-plug-in-solar-ten-states-new-york-veto"
 });
+
+// Round 102 (25 Dec 2026): City of Kobe photo, a different Japanese building from the two in the story
+Object.assign(photos, {
+  "r102-japan-power-gx-kobe-isogami": {
+    "src": "./assets/photos/r102-japan-power-gx-kobe-isogami.jpg",
+    "sourceUrl": "https://www.city.kobe.lg.jp/a73498/013086109305.html",
+    "credit": "City of Kobe",
+    "alt": {"en": "Rows of Sekisui Solar Film perovskite panels on the metal roof of Isogami Gymnasium in central Kobe, Japan, December 2026; a city installation, not the Osaka or Fukuoka buildings in this story", "he": "שורות של פאנלי פרובסקיט של Sekisui Solar Film על גג המתכת של אולם הספורט איסוגאמי במרכז קובה, יפן, דצמבר 2026; התקנה עירונית, לא הבניינים באוסקה ובפוקואוקה שבכתבה"},
+    "platform": "City of Kobe press release, 21 Dec 2026",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "City of Kobe photo in its press release of 21 Dec 2026, shown there without a third-party credit. Kobe's website terms (clause 7) let city content be reused under CC BY 4.0 with the source named and edits stated. Converted to JPEG by SPFI's researcher; SPFI checked the page and the photo on 25 Dec 2026. Context only: Kobe installed 5.28 kW of Sekisui film here, with generation planned from January 2027."
+  }
+});
+Object.assign(assignments, {
+  "japan-power-gx-perovskite-20000-sites": "r102-japan-power-gx-kobe-isogami"
+});
+
+Object.assign(photos, {
+  "r114-heliatek-heliasol-barcelona": {
+    "src": "./assets/photos/r114-heliatek-heliasol-barcelona-moll-de-pescadors.jpg",
+    "sourceUrl": "https://www.icgc.cat/en/Geoinformation-and-Maps/Data-and-products/Image/Local-orthophoto",
+    "credit": "Cartographic and Geological Institute of Catalonia (ICGC)",
+    "alt": {"en": "Aerial photo of the fishermen's wharf in the Port of Barcelona, 2024: purple Heliatek HeliaSol solar film on the curved roofs along three sides of a yard; the dark rows of panels in the middle are conventional modules. This is Heliatek's earlier organic film, not HeliaNova", "he": "צילום אוויר של מזח הדייגים בנמל ברצלונה, 2024: יריעות סולאריות סגולות של HeliaSol של Heliatek על הגגות המעוגלים שבשלושה צדדים של חצר; שורות הפאנלים הכהות שבמרכז הן מודולים רגילים. זוהי היריעה האורגנית הקודמת של Heliatek, לא HeliaNova"},
+    "platform": "ICGC local orthophoto, 2024 RGB layer",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "ICGC states its local orthophoto is under CC BY 4.0. Cropped to the wharf by SPFI's researcher through ICGC's map service; no other changes. The site is the LIFE BIPV demonstrator (29.5 kWp, 584 HeliaSol films, inaugurated 28 Feb 2023) on the curved dock roofs of the Moll de Pescadors, per COMSA and Heliatek."
+  }
+});
+Object.assign(assignments, {
+  "heliatek-helianova-bonded-facade": "r114-heliatek-heliasol-barcelona"
+});
+
+// Batch 3: December auctions, storage revenue models, Sderot and Tel Aviv tenders: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "germany-italy-solar-auctions-december-2026": null,
+  "three-ways-to-pay-for-a-battery-israel-italy-romania": null,
+  "sderot-tel-aviv-two-ways-city-buys-solar": null
+});
+
+// Rooftop tariff decision: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "rooftop-tariff-decision-2027": null
+});

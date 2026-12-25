@@ -1,0 +1,126 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 9,
+  "title": {
+    "en": "Who gets the last kilowatt?",
+    "he": "מי מקבל את הקילוואט האחרון?"
+  },
+  "annotation": {
+    "en": "Order of review in the October proposal, kept by final decision 75705, once each half-year (90-day window, from 1 Jan 2028): 1. Requests that take no tariff or premium at all (market model). 2. Then by discount on the tariff: 50%, 40%, 30%, 20%, 10%, 0%. 3. Same tier, same area: the distributor draws lots. Fast track (up to 15 kW in the proposal): outside the contest; the final size limit is not yet set.",
+    "he": "סדר הבדיקה בהצעת אוקטובר, שנשמר בהחלטה הסופית 75705, פעם בחצי שנה (חלון של 90 יום, מ־1 בינואר 2028): 1. בקשות שלא מבקשות תעריף או פרמיה כלל (מודל שוק). 2. אחר כך לפי ההנחה מהתעריף: 50%, 40%, 30%, 20%, 10%, 0%. 3. אותה מדרגה, אותו אזור: המחלק עורך הגרלה. המסלול המהיר (עד 15 קוו״ט בהצעה): מחוץ לתחרות; גבול הגודל הסופי עוד לא נקבע."
+  },
+  "subtitle": {
+    "en": "How the October 2026 proposal would rank two requests on one full line. Proposal, not current policy; invented numbers",
+    "he": "איך הצעת אוקטובר 2026 תדרג שתי בקשות על קו מלא אחד. הצעה, לא מדיניות בתוקף; מספרים מומצאים"
+  },
+  "note": {
+    "en": "Teaching example only: not a real line, not measured headroom, not a forecast of who wins. Every request still needs the distributor's engineering check. Nothing here is final until the Authority publishes a decision. Invented example: not a real line, not measured headroom, not a forecast. Every request still needs the distributor's engineering check.",
+    "he": ""
+  },
+  "caption": {
+    "en": "How the October 2026 proposal would rank two requests on one full line. Proposal, not current policy; the line and numbers are invented.",
+    "he": "איך הצעת אוקטובר 2026 תדרג שתי בקשות על קו מלא אחד. הצעה, לא מדיניות בתוקף; הקו והמספרים מומצאים."
+  },
+  "alt": {
+    "en": "Diagram of an invented shared low-voltage line with 100 kW of room left to export. Request A asks to export 80 kW and accepts 40% less than the tariff; request B asks for 80 kW and accepts 10% less. Under the proposed order A is reviewed first, leaving 20 kW for B's 80 kW request. A panel lists the proposed order: requests taking no tariff or premium first, then discount tiers of 50%, 40%, 30%, 20%, 10% and 0%, then a draw within a tier; systems up to 15 kW stay outside the contest. Windows of 90 days each half-year from 1 January 2028.",
+    "he": "תרשים של קו מתח נמוך משותף מומצא עם 100 קוו״ט פנויים ליצוא. בקשה א׳ מבקשת לייצא 80 קוו״ט ומוותרת על 40% מהתעריף; בקשה ב׳ מבקשת 80 קוו״ט ומוותרת על 10%. לפי הסדר המוצע בקשה א׳ נבדקת ראשונה, ונשארים 20 קוו״ט לבקשה של 80 קוו״ט של ב׳. לוח מציג את הסדר המוצע: קודם בקשות ללא תעריף או פרמיה, אחר כך מדרגות הנחה של 50%, 40%, 30%, 20%, 10% ו־0%, ואז הגרלה בתוך מדרגה; מערכות עד 15 קוו״ט נשארות מחוץ לתחרות. חלונות של 90 יום בכל חצי שנה מ־1 בינואר 2028."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Electricity Authority hearing on low-voltage regulation, October 2026, sections 30–38. Diagram: SPFI",
+        "he": "תרשים SPFI; מקור: שימוע רשות החשמל, אוקטובר 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Request",
+        "Export asked",
+        "Discount offered",
+        "Order under the proposal"
+      ],
+      "he": [
+        "בקשה",
+        "יצוא מבוקש",
+        "הנחה מוצעת",
+        "סדר לפי ההצעה"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "A",
+          "80 kW",
+          "40%",
+          "Reviewed first"
+        ],
+        [
+          "B",
+          "80 kW",
+          "10%",
+          "Reviewed second; 20 kW left"
+        ]
+      ],
+      "he": [
+        [
+          "א׳",
+          "80 קוו״ט",
+          "40%",
+          "נבדקת ראשונה"
+        ],
+        [
+          "ב׳",
+          "80 קוו״ט",
+          "10%",
+          "נבדקת שנייה; נשארו 20 קוו״ט"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Two invented requests on one line under the proposed ranking",
+      "he": "שתי בקשות מומצאות בקו אחד לפי הדירוג המוצע"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+      "name": "Electricity Authority — consultation on extending and updating low-voltage regulation and a competitive allocation mechanism, full text (PDF, October 2026)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_dehia_shim_mangenon_17112026.pdf",
+      "name": "Electricity Authority — notice moving the comment deadline to 17 Nov 2026 (PDF)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+      "name": "Electricity Authority — decision 70103, tariffs for small renewable plants (13 Jan 2025, PDF)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20049538",
+      "name": "Bizportal — the Authority extends the solar urban premium but shortens payment (22 Nov 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20048143",
+      "name": "Merav Ard, Bizportal — solar connections fall to the lowest level since 2020 (11 Nov 2026)"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/bju933q2fe",
+      "name": "Daniel Shmil, Calcalist — the Authority proposes cutting support for rooftop solar (19 Oct 2026)"
+    }
+  ],
+  "originalTableNote": "Invented example: not a real line, not measured headroom, not a forecast. Every request still needs the distributor's engineering check.",
+  "id": "feeder-last-kilowatt-example",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/feeder-last-kilowatt-example-en.svg",
+    "he": "/assets/charts/feeder-last-kilowatt-example-he.svg"
+  }
+}

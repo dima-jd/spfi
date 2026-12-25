@@ -1,0 +1,147 @@
+{
+  "afterParagraph": 2,
+  "kind": "dots",
+  "title": {
+    "en": "North America’s virtual power plants, against the 2030 pathway",
+    "he": "תחנות הכוח הווירטואליות של צפון אמריקה, מול המסלול ל־2030"
+  },
+  "subtitle": {
+    "en": "Flexible capacity in virtual power plants, GW",
+    "he": "הספק גמיש בתחנות כוח וירטואליות, ג׳יגה־ואט"
+  },
+  "xmin": 2023.6,
+  "xmax": 2030.4,
+  "ticks": [
+    {
+      "x": 2024,
+      "label": "2024"
+    },
+    {
+      "x": 2026,
+      "label": "2026"
+    },
+    {
+      "x": 2028,
+      "label": "2028"
+    },
+    {
+      "x": 2030,
+      "label": "2030"
+    }
+  ],
+  "panels": [
+    {
+      "min": 0,
+      "max": 170,
+      "height": 240,
+      "series": [
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": 2024,
+              "v": 33,
+              "display": {
+                "en": "33",
+                "he": "33"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2025,
+              "v": 37.5,
+              "display": {
+                "en": "37.5",
+                "he": "37.5"
+              }
+            },
+            {
+              "x": 2026,
+              "v": 47.2,
+              "display": {
+                "en": "47.2 GW",
+                "he": "47.2 ג׳יגה־ואט"
+              },
+              "label": "end",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "tone": "second",
+          "hollow": true,
+          "points": [
+            {
+              "x": 2030,
+              "v": 80,
+              "display": {
+                "en": "80",
+                "he": "80"
+              },
+              "label": "start"
+            },
+            {
+              "x": 2030,
+              "v": 160,
+              "display": {
+                "en": "160",
+                "he": "160"
+              },
+              "label": "start"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "accent",
+      "label": {
+        "en": "Wood Mackenzie count, by report year",
+        "he": "ספירת Wood Mackenzie, לפי שנת הדוח"
+      }
+    },
+    {
+      "tone": "second",
+      "hollow": true,
+      "label": {
+        "en": "DOE pathway range for 2030, not a measurement",
+        "he": "טווח המסלול של משרד האנרגיה ל־2030, לא מדידה"
+      }
+    }
+  ],
+  "note": {
+    "en": "Capacity enrolled is not capacity delivered: utilities report receiving 60% to 80% of enrolled batteries in some programmes.",
+    "he": "הספק רשום אינו הספק שסופק: חברות חשמל מדווחות על קבלה של 60% עד 80% מהסוללות הרשומות בחלק מהתוכניות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Wood Mackenzie, 18 Nov 2026",
+        "he": "Wood Mackenzie, ‏18 בנובמבר 2026"
+      },
+      "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-25.9-year-over-year-to-reach-47.2-gw-according-to-wood-mackenzie"
+    },
+    {
+      "label": {
+        "en": "Utility Dive, 27 Jan 2026",
+        "he": "Utility Dive, ‏27 בינואר 2026"
+      },
+      "url": "https://utilitydive.com/news/in-2026-virtual-power-plants-must-scale-or-risk-being-left-behind/810321"
+    },
+    {
+      "label": {
+        "en": "DOE VPP Liftoff fact sheet",
+        "he": "דף עובדות Liftoff של משרד האנרגיה"
+      },
+      "url": "https://liftoff.energy.gov/wp-content/uploads/2025/01/VPPS.pdf"
+    }
+  ],
+  "id": "virtual-power-plants-home-batteries-israel-2026-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

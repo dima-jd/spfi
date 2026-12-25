@@ -1,0 +1,118 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "SPARC on paper: a small machine with a very strong field",
+    "he": "SPARC על הנייר: מכונה קטנה עם שדה חזק מאוד"
+  },
+  "subtitle": {
+    "en": "Design values from the 2020 peer-reviewed overview; projections, not results",
+    "he": "ערכי תכנון מהסקירה שעברה ביקורת עמיתים ב־2020; תחזיות, לא תוצאות"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "The machine",
+        "he": "המכונה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "12.2 T",
+            "he": "12.2 טסלה"
+          },
+          "label": {
+            "en": "Magnetic field at the plasma centre",
+            "he": "שדה מגנטי במרכז הפלזמה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "About four times a strong hospital MRI",
+            "he": "כפי ארבעה ממכשיר MRI חזק בבית חולים"
+          }
+        },
+        {
+          "value": {
+            "en": "1.85 m",
+            "he": "1.85 מ׳"
+          },
+          "label": {
+            "en": "From the centre of the ring to the middle of the plasma",
+            "he": "ממרכז הטבעת עד אמצע הפלזמה"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "25 MW",
+            "he": "25 מגה־ואט"
+          },
+          "label": {
+            "en": "Most radio-wave heating it can put into the plasma",
+            "he": "חימום מרבי בגלי רדיו שאפשר להזרים לפלזמה"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "What it is designed to do",
+        "he": "מה היא מתוכננת לעשות"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "About 140 MW",
+            "he": "כ־140 מגה־ואט"
+          },
+          "label": {
+            "en": "Fusion power, in pulses of about 10 seconds",
+            "he": "הספק היתוך, בפולסים של כ־10 שניות"
+          },
+          "tone": "second",
+          "note": {
+            "en": "No electricity goes to the grid",
+            "he": "לא יוצא חשמל לרשת"
+          }
+        },
+        {
+          "value": {
+            "en": "Q ≈ 11",
+            "he": "Q ≈ 11"
+          },
+          "label": {
+            "en": "Projected fusion gain; the formal mission is Q above 2",
+            "he": "רווח היתוך צפוי; היעד הרשמי הוא Q מעל 2"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Best magnetic result so far: JET, 0.67 in 1997",
+            "he": "התוצאה המגנטית הטובה ביותר עד היום: JET, ‏0.67 ב־1997"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Creely et al., Journal of Plasma Physics, 2020",
+        "he": "קרילי ואחרים, Journal of Plasma Physics, ‏2020"
+      },
+      "url": "https://eprints.whiterose.ac.uk/166980/1/overview_of_the_sparc_tokamak.pdf"
+    },
+    {
+      "label": {
+        "en": "CFS blog, 28 Aug 2026",
+        "he": "הבלוג של CFS, ‏28 באוגוסט 2026"
+      },
+      "url": "https://blog.cfs.energy/why-cfs-is-confident-well-demonstrate-net-fusion-energy-q1/"
+    }
+  ],
+  "id": "cfs-sparc-fusion-tokamak-2027-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

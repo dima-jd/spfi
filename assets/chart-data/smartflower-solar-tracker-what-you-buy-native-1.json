@@ -1,0 +1,109 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "SmartFlower: the claims and what backs them",
+    "he": "SmartFlower: הטענות ועל מה הן נשענות"
+  },
+  "subtitle": {
+    "en": "All figures are estimates or maker specifications, not meter readings",
+    "he": "כל הנתונים הם הערכות או מפרט של היצרן, לא קריאות מונה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Maker's specification",
+        "he": "מפרט היצרן"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "2.5 kWp",
+            "he": "2.5 קילו־ואט־שיא"
+          },
+          "label": {
+            "en": "Panel capacity",
+            "he": "הספק הפאנלים"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "4,000 to 6,500 kWh",
+            "he": "4,000 עד 6,500 קוט״ש"
+          },
+          "label": {
+            "en": "Expected each year, by region (FAQ now: to over 6,200)",
+            "he": "צפוי בכל שנה, לפי אזור (בשאלות הנפוצות היום: עד יותר מ־6,200)"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "$44,950",
+            "he": "44,950 דולר"
+          },
+          "label": {
+            "en": "Starting price, before shipping and installation",
+            "he": "מחיר התחלה, לפני משלוח והתקנה"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Connecticut College unit, 2023",
+        "he": "היחידה בקולג׳ קונטיקט, 2023"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "about 5,000 kWh",
+            "he": "כ־5,000 קוט״ש"
+          },
+          "label": {
+            "en": "College's yearly estimate, about 40% of the building",
+            "he": "הערכה שנתית של הקולג׳, כ־40% מהבניין"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "$35,000",
+            "he": "35,000 דולר"
+          },
+          "label": {
+            "en": "Funding from the student fund",
+            "he": "מימון מקרן הסטודנטים"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "TaiyangNews, 28 May 2025; SmartFlower FAQ, checked 25 Dec 2026; Connecticut College, 20 Nov 2023",
+        "he": "‏TaiyangNews, ‏28 במאי 2025; שאלות נפוצות של SmartFlower, נבדק ב־25 בדצמבר 2026; ‏Connecticut College, ‏20 בנובמבר 2023"
+      },
+      "url": "https://smartflower.com/frequently-asked-questions/"
+    }
+  ],
+  "id": "smartflower-solar-tracker-what-you-buy-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "new-source-recheck",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-25",
+      "kind": "new-source-recheck",
+      "source": "https://taiyangnews.info/technology/smartflower-solar-dual-axis-aesthetic-intersolar ; https://smartflower.com/frequently-asked-questions/ ; https://www.conncoll.edu/news/news-archive/2023/smartflower/",
+      "scope": "The maker spec page smartflower.com/tech-specs returned 404 in a live browser on 25 Dec 2026 (search tools still show an old stored copy). TaiyangNews 28 May 2025: 2.5 kWp, 4,000-6,500 kWh, safety positions above 48 and 64 km/h, no weight. FAQ: 4,000 to over 6,200 kWh, starting price $44,950 before shipping and installation. College: 5,000 kWh estimate, 40%, $35,000."
+    }
+  ]
+}

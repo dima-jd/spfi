@@ -1,0 +1,124 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "Measured results are counted in tens to hundreds of MW",
+    "he": "תוצאות מדודות נספרות בעשרות עד מאות מגה־ואט"
+  },
+  "subtitle": {
+    "en": "Named programmes and events, MW; different measures, not a ranking",
+    "he": "תוכניות ואירועים בשם, מגה־ואט; מדדים שונים, לא דירוג"
+  },
+  "max": 600,
+  "groups": [
+    {
+      "label": {
+        "en": "Measured",
+        "he": "נמדד"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "California, Sunrun and Tesla",
+            "he": "קליפורניה, Sunrun ו־Tesla"
+          },
+          "detail": {
+            "en": "peak during a 3-hour window, 9 Sep 2026",
+            "he": "שיא בחלון של 3 שעות, 9 בספטמבר 2026"
+          },
+          "value": 580,
+          "display": {
+            "en": "580 MW",
+            "he": "580 מגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Texas, ERCOT pilot",
+            "he": "טקסס, הפיילוט של ERCOT"
+          },
+          "detail": {
+            "en": "qualified under a 500 MW cap, Sep 2026",
+            "he": "הוכשרו מתחת לתקרה של 500 מגה־ואט, ספטמבר 2026"
+          },
+          "value": 293,
+          "display": {
+            "en": "293 MW",
+            "he": "293 מגה־ואט"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Puerto Rico, LUMA",
+            "he": "פוארטו ריקו, LUMA"
+          },
+          "detail": {
+            "en": "average per event, 49 events in 2025; about 500 MW enrolled",
+            "he": "ממוצע לאירוע, 49 אירועים ב־2025; כ־500 מגה־ואט רשומים"
+          },
+          "value": 33,
+          "display": {
+            "en": "33 MW",
+            "he": "33 מגה־ואט"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Israel, illustration only",
+        "he": "ישראל, המחשה בלבד"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "10,000 home batteries",
+            "he": "10,000 סוללות ביתיות"
+          },
+          "detail": {
+            "en": "3 kW each, 70% available; SPFI arithmetic",
+            "he": "3 קילו־ואט כל אחת, 70% זמינות; חישוב SPFI"
+          },
+          "value": 21,
+          "display": {
+            "en": "≈21 MW",
+            "he": "כ־21 מגה־ואט"
+          },
+          "tone": "context",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Sunrun, 21 Sep 2026",
+        "he": "Sunrun, ‏21 בספטמבר 2026"
+      },
+      "url": "https://investors.sunrun.com/news-events/press-releases/detail/381/sunrun-and-tesla-dispatch-580-megawatts-to-californias"
+    },
+    {
+      "label": {
+        "en": "ERCOT, 30 Sep 2026",
+        "he": "ERCOT, ‏30 בספטמבר 2026"
+      },
+      "url": "https://www.ercot.com/files/docs/2026/09/30/ERCOT-ADER-Update-Senate-Business-and-Commerce-September-30-2026.pdf"
+    },
+    {
+      "label": {
+        "en": "IEEFA, 16 Dec 2025",
+        "he": "IEEFA, ‏16 בדצמבר 2025"
+      },
+      "url": "https://ieefa.org/resources/puerto-ricos-virtual-power-plant-contributes-grid-reliability-during-summer-peak"
+    }
+  ],
+  "id": "virtual-power-plants-home-batteries-israel-2026-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

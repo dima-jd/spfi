@@ -1,0 +1,163 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 4,
+  "title": {
+    "en": "Eleven plans in process cover 500 dunam or more",
+    "he": "אחת־עשרה תוכניות בתהליך משתרעות על 500 דונם ויותר"
+  },
+  "annotation": {
+    "en": "Median plan ≈300",
+    "he": "תוכנית חציונית ≈300"
+  },
+  "subtitle": {
+    "en": "Plan area in dunam, AGRO register, 13 Dec 2026",
+    "he": "שטח התוכנית בדונם, מאגר AGRO נכון ל־13 בדצמבר 2026"
+  },
+  "note": {
+    "en": "None of the eleven is approved yet. All were received between late Nov 2025 and Sept 2026.",
+    "he": ""
+  },
+  "caption": {
+    "en": "The eleven largest AgriPV plans still in process, AGRO register, read 13 Dec 2026.",
+    "he": "אחת־עשרה תוכניות האגרו־וולטאיקה הגדולות שעדיין בתהליך, מאגר AGRO, נכון ל־13 בדצמבר 2026."
+  },
+  "alt": {
+    "en": "Bar chart of the eleven largest AgriPV plans in process, in dunam: Ein Harod 796, Juria 729, Be’eri 536, Afek 531, Revivim 521, Kfar Blum 517, Mishmar HaNegev 513, Merom Golan 509, Yizre’el 503, Lavi 503 and Nirim 500. The median plan is about 300 dunam.",
+    "he": "תרשים עמודות של 11 התוכניות הגדולות בתהליך, בדונם: עין חרוד 796, ג׳וריה 729, בארי 536, אפק 531, רביבים 521, כפר בלום 517, משמר הנגב 513, מרום גולן 509, יזרעאל 503, לביא 503 ונירים 500. התוכנית החציונית כ־300 דונם."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: AGRO plan register, public ArcGIS layer, read 13 Dec 2026. Chart: SPFI",
+        "he": "SPFI chart; data: AGRO plan register"
+      },
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Plan",
+        "Area (dunam)"
+      ],
+      "he": [
+        "תוכנית",
+        "שטח (דונם)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Ein Harod",
+          796
+        ],
+        [
+          "Juria",
+          729
+        ],
+        [
+          "Be’eri",
+          536
+        ],
+        [
+          "Afek",
+          531
+        ],
+        [
+          "Revivim",
+          521
+        ],
+        [
+          "Kfar Blum",
+          517
+        ],
+        [
+          "Mishmar HaNegev",
+          513
+        ],
+        [
+          "Merom Golan",
+          509
+        ],
+        [
+          "Yizre’el",
+          503
+        ],
+        [
+          "Lavi",
+          503
+        ],
+        [
+          "Nirim",
+          500
+        ]
+      ],
+      "he": [
+        [
+          "עין חרוד",
+          796
+        ],
+        [
+          "ג׳וריה",
+          729
+        ],
+        [
+          "בארי",
+          536
+        ],
+        [
+          "אפק",
+          531
+        ],
+        [
+          "רביבים",
+          521
+        ],
+        [
+          "כפר בלום",
+          517
+        ],
+        [
+          "משמר הנגב",
+          513
+        ],
+        [
+          "מרום גולן",
+          509
+        ],
+        [
+          "יזרעאל",
+          503
+        ],
+        [
+          "לביא",
+          503
+        ],
+        [
+          "נירים",
+          500
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Public AGRO plan layer on ArcGIS, queried 13 Dec 2026"
+    }
+  ],
+  "id": "agro-largest-plans",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": "13 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/agro-largest-plans-en.svg",
+    "he": "/assets/charts/agro-largest-plans-he.svg"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Each land filter shrinks the EU’s farmland solar ceiling",
+    "he": "כל מסנן קרקע מקטין את תקרת הסולארי החקלאי באיחוד האירופי"
+  },
+  "subtitle": {
+    "en": "Agrivoltaic potential in terawatts (DC) after each filter",
+    "he": "פוטנציאל אגרו־וולטאי בטרה־ואט (DC) אחרי כל מסנן"
+  },
+  "note": {
+    "en": "The axis is cut: the first bar runs to 52 TW. Protected areas = Natura 2000 sites and high-nature-value farmland. Filters are cumulative.",
+    "he": ""
+  },
+  "caption": {
+    "en": "EU agrivoltaic potential after each land filter in the JRC study.",
+    "he": "הפוטנציאל האגרו־וולטאי באיחוד האירופי אחרי כל מסנן קרקע במחקר של JRC."
+  },
+  "alt": {
+    "en": "Bar chart of EU agrivoltaic potential in terawatts: 52 on 117.4 million hectares of farmland outside protected areas, 9.1 on 20.4 million hectares with poor soil health, 1.8 on 3.9 million hectares also at drought risk, and 0.54 on 1.1 million hectares also at risk of abandonment. The EU 2030 solar target is about 0.72 TW.",
+    "he": "תרשים עמודות של הפוטנציאל האגרו־וולטאי בטרה־ואט: 52 על 117.4 מיליון הקטאר מחוץ לשטחים מוגנים, 9.1 על 20.4 מיליון הקטאר עם בריאות קרקע ירודה, 1.8 על 3.9 מיליון הקטאר עם סיכון בצורת, ו־0.54 על 1.1 מיליון הקטאר עם סיכון לנטישה. יעד הסולארי של האיחוד ל־2030 כ־0.72 טרה־ואט."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Chatzipanagi, Kakoulaki, Taylor et al. (2026), Sustainable Energy Research 13, 55; target as given by the JRC. Chart: SPFI",
+        "he": "SPFI chart; data: Chatzipanagi et al. (2026)"
+      },
+      "url": "https://link.springer.com/article/10.1186/s40807-026-00261-8"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Cumulative land filter",
+        "Potential (TW DC)",
+        "Area (million ha)"
+      ],
+      "he": [
+        "סינון קרקע מצטבר",
+        "פוטנציאל (TW DC)",
+        "שטח (מיליון הקטר)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Farmland outside protected areas",
+          52,
+          117.4
+        ],
+        [
+          "+ poor soil health",
+          9.1,
+          20.4
+        ],
+        [
+          "+ drought risk",
+          1.8,
+          3.9
+        ],
+        [
+          "+ land-abandonment risk",
+          0.54,
+          1.1
+        ],
+        [
+          "EU 2030 solar target (approx.)",
+          0.72,
+          null
+        ]
+      ],
+      "he": [
+        [
+          "חקלאות מחוץ לשטחים מוגנים",
+          52,
+          117.4
+        ],
+        [
+          "+ בריאות קרקע ירודה",
+          9.1,
+          20.4
+        ],
+        [
+          "+ סיכון בצורת",
+          1.8,
+          3.9
+        ],
+        [
+          "+ סיכון לנטישת קרקע",
+          0.54,
+          1.1
+        ],
+        [
+          "יעד סולארי של האיחוד ל־2030 (כ־)",
+          0.72,
+          null
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ],
+    "hollowRows": [
+      4
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://doi.org/10.1186/s40807-026-00261-8",
+      "name": "Chatzipanagi, Kakoulaki, Taylor et al. (2026), Sustainable Energy Research 13, 55"
+    },
+    {
+      "url": "https://taiyangnews.info/markets/jrc-agrivoltaics-could-unlock-91-tw-solar-potential-eu",
+      "name": "TaiyangNews — JRC: agrivoltaics could unlock 9.1 TW solar potential in EU, Dec 2026"
+    },
+    {
+      "url": "https://www.renewableenergymagazine.com/pv_solar/combining-pv-and-farming-can-be-a-20261203",
+      "name": "Renewable Energy Magazine — Combining PV and farming can be a win-win, 3 Dec 2026"
+    }
+  ],
+  "id": "eu-agrivoltaics-filters",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/eu-agrivoltaics-filters-en.svg",
+    "he": "/assets/charts/eu-agrivoltaics-filters-he.svg"
+  }
+}

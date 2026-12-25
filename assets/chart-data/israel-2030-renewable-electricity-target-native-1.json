@@ -1,0 +1,173 @@
+{
+  "afterParagraph": 1,
+  "kind": "dots",
+  "title": {
+    "en": "Renewables reached 16.7% in 2025, short of the 20% target",
+    "he": "המתחדשות הגיעו ל-16.7% ב-2025, מתחת ליעד של 20%"
+  },
+  "subtitle": {
+    "en": "Renewables as a share of electricity consumption",
+    "he": "נתח המתחדשות בצריכת החשמל"
+  },
+  "xmin": 2018,
+  "xmax": 2030,
+  "ticks": [
+    {
+      "x": 2018,
+      "label": "2018"
+    },
+    {
+      "x": 2020,
+      "label": "2020"
+    },
+    {
+      "x": 2022,
+      "label": "2022"
+    },
+    {
+      "x": 2024,
+      "label": "2024"
+    },
+    {
+      "x": 2026,
+      "label": "2026"
+    },
+    {
+      "x": 2028,
+      "label": "2028"
+    },
+    {
+      "x": 2030,
+      "label": "2030"
+    }
+  ],
+  "panels": [
+    {
+      "min": 0,
+      "max": 33,
+      "height": 260,
+      "series": [
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": 2018,
+              "v": 3,
+              "display": {
+                "en": "≈3%",
+                "he": "כ-3%"
+              }
+            },
+            {
+              "x": 2020,
+              "v": 6,
+              "display": {
+                "en": "≈6%",
+                "he": "כ-6%"
+              }
+            },
+            {
+              "x": 2022,
+              "v": 10,
+              "display": {
+                "en": "≈10%",
+                "he": "כ-10%"
+              }
+            },
+            {
+              "x": 2024,
+              "v": 14.6,
+              "display": {
+                "en": "≈14.6%",
+                "he": "כ-14.6%"
+              }
+            },
+            {
+              "x": 2025,
+              "v": 16.7,
+              "display": {
+                "en": "16.7%",
+                "he": "16.7%"
+              },
+              "label": "end",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "tone": "warm",
+          "hollow": true,
+          "points": [
+            {
+              "x": 2025,
+              "v": 20,
+              "display": {
+                "en": "20% target",
+                "he": "יעד 20%"
+              },
+              "label": "start"
+            }
+          ]
+        },
+        {
+          "tone": "second",
+          "hollow": true,
+          "points": [
+            {
+              "x": 2030,
+              "v": 30,
+              "display": {
+                "en": "30% target",
+                "he": "יעד 30%"
+              },
+              "label": "start"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "accent",
+      "label": {
+        "en": "Measured",
+        "he": "נמדד"
+      }
+    },
+    {
+      "tone": "second",
+      "hollow": true,
+      "label": {
+        "en": "Government target, not a measurement",
+        "he": "יעד ממשלתי, לא מדידה"
+      }
+    }
+  ],
+  "note": {
+    "en": "2018 to 2024 are rounded readings from an earlier Authority report. A separate ministry goal of 18% for 2026 is not shown.",
+    "he": "2018 עד 2024 הם ערכים מעוגלים מדוח קודם של הרשות. יעד נפרד של המשרד, 18% ל-2026, אינו מוצג."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority selected tables, 15 Jun 2026, p. 13",
+        "he": "רשות החשמל, לוחות נבחרים, 15 ביוני 2026, עמ' 13"
+      },
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf"
+    },
+    {
+      "label": {
+        "en": "Government Resolution 465",
+        "he": "החלטת ממשלה 465"
+      },
+      "url": ""
+    }
+  ],
+  "id": "israel-2030-renewable-electricity-target-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

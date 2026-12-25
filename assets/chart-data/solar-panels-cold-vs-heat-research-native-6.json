@@ -1,0 +1,288 @@
+{
+  "afterParagraph": 9,
+  "kind": "monthly",
+  "max": 190,
+  "highlightFrom": 160,
+  "title": {
+    "en": "Month by month: where winter holds up and where it collapses",
+    "he": "חודש אחר חודש: איפה החורף מחזיק ואיפה הוא קורס"
+  },
+  "subtitle": {
+    "en": "Energy from 1 kW of fixed panels each month, kWh, real weather 2005-2023 (PVGIS); yearly total at right",
+    "he": "אנרגיה מקילוואט אחד של פאנלים קבועים בכל חודש, קוט״ש, מזג אוויר אמיתי 2005 עד 2023 (PVGIS); הסך השנתי מימין"
+  },
+  "months": [
+    {
+      "en": "J",
+      "he": "ינו"
+    },
+    {
+      "en": "F",
+      "he": "פבר"
+    },
+    {
+      "en": "M",
+      "he": "מרץ"
+    },
+    {
+      "en": "A",
+      "he": "אפר"
+    },
+    {
+      "en": "M",
+      "he": "מאי"
+    },
+    {
+      "en": "J",
+      "he": "יוני"
+    },
+    {
+      "en": "J",
+      "he": "יולי"
+    },
+    {
+      "en": "A",
+      "he": "אוג"
+    },
+    {
+      "en": "S",
+      "he": "ספט"
+    },
+    {
+      "en": "O",
+      "he": "אוק"
+    },
+    {
+      "en": "N",
+      "he": "נוב"
+    },
+    {
+      "en": "D",
+      "he": "דצמ"
+    }
+  ],
+  "totalLabel": {
+    "en": "Year",
+    "he": "שנה"
+  },
+  "rows": [
+    {
+      "label": {
+        "en": "Eilat",
+        "he": "אילת"
+      },
+      "values": [
+        136,
+        135,
+        163,
+        161,
+        162,
+        157,
+        163,
+        168,
+        163,
+        157,
+        142,
+        138
+      ],
+      "total": {
+        "en": "1,845",
+        "he": "1,845"
+      },
+      "tone": "accent"
+    },
+    {
+      "label": {
+        "en": "Tel Aviv",
+        "he": "תל אביב"
+      },
+      "values": [
+        108,
+        114,
+        148,
+        157,
+        165,
+        163,
+        168,
+        168,
+        158,
+        144,
+        120,
+        108
+      ],
+      "total": {
+        "en": "1,721",
+        "he": "1,721"
+      },
+      "tone": "accent"
+    },
+    {
+      "label": {
+        "en": "Merom Golan",
+        "he": "מרום גולן"
+      },
+      "values": [
+        92,
+        98,
+        131,
+        145,
+        162,
+        166,
+        173,
+        173,
+        159,
+        138,
+        114,
+        96
+      ],
+      "total": {
+        "en": "1,646",
+        "he": "1,646"
+      },
+      "tone": "accent"
+    },
+    {
+      "label": {
+        "en": "New Delhi",
+        "he": "ניו דלהי"
+      },
+      "values": [
+        146,
+        141,
+        159,
+        151,
+        143,
+        120,
+        99,
+        103,
+        119,
+        150,
+        144,
+        148
+      ],
+      "total": {
+        "en": "1,623",
+        "he": "1,623"
+      },
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "Lhasa",
+        "he": "להסה"
+      },
+      "values": [
+        183,
+        162,
+        180,
+        173,
+        162,
+        141,
+        133,
+        141,
+        150,
+        173,
+        159,
+        177
+      ],
+      "total": {
+        "en": "1,935",
+        "he": "1,935"
+      },
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "Berlin",
+        "he": "ברלין"
+      },
+      "values": [
+        34,
+        58,
+        92,
+        122,
+        130,
+        130,
+        127,
+        121,
+        104,
+        73,
+        40,
+        30
+      ],
+      "total": {
+        "en": "1,061",
+        "he": "1,061"
+      },
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "Oslo",
+        "he": "אוסלו"
+      },
+      "values": [
+        18,
+        45,
+        97,
+        118,
+        130,
+        132,
+        127,
+        111,
+        87,
+        57,
+        24,
+        12
+      ],
+      "total": {
+        "en": "958",
+        "he": "958"
+      },
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "Tromsø",
+        "he": "טרומסו"
+      },
+      "values": [
+        0,
+        17,
+        76,
+        120,
+        130,
+        106,
+        103,
+        89,
+        62,
+        26,
+        1,
+        0
+      ],
+      "total": {
+        "en": "731",
+        "he": "731"
+      },
+      "tone": "context"
+    }
+  ],
+  "note": {
+    "en": "Darker bars mark months above 160 kWh.",
+    "he": "עמודות כהות מסמנות חודשים מעל 160 קוט״ש."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "PVGIS 5.3, runs by SPFI's researcher, 20 Dec 2026",
+        "he": "PVGIS 5.3, הרצות של החוקר של SPFI, ‏20 בדצמבר 2026"
+      },
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/api-non-interactive-service_en"
+    }
+  ],
+  "id": "solar-panels-cold-vs-heat-research-native-6",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

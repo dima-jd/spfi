@@ -1,0 +1,230 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "Two SMRs run; most of the rest are permits and contracts",
+    "he": "שני SMR פועלים; רוב השאר הם היתרים וחוזים"
+  },
+  "subtitle": {
+    "en": "Named small reactor projects, MW of electricity, by furthest confirmed step",
+    "he": "פרויקטים של כורים קטנים בשם, מגה־ואט חשמלי, לפי הצעד המתקדם ביותר שאושר"
+  },
+  "max": 1410,
+  "groups": [
+    {
+      "label": {
+        "en": "Supplying a grid",
+        "he": "מספקים חשמל לרשת"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Akademik Lomonosov, Russia",
+            "he": "Akademik Lomonosov, רוסיה"
+          },
+          "detail": {
+            "en": "floating, since 2020",
+            "he": "צף, מאז 2020"
+          },
+          "value": 70,
+          "display": {
+            "en": "70 MW",
+            "he": "70 מגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "HTR-PM, Shidaowan, China",
+            "he": "HTR-PM, שידאוואן, סין"
+          },
+          "detail": {
+            "en": "commercial since Dec 2023",
+            "he": "מסחרי מדצמבר 2023"
+          },
+          "value": 200,
+          "display": {
+            "en": "≈200 MW",
+            "he": "כ־200 מגה־ואט"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Testing or under construction",
+        "he": "בבדיקות או בהקמה"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Linglong One, Hainan, China",
+            "he": "Linglong One, האינאן, סין"
+          },
+          "detail": {
+            "en": "hot testing 2026, no fuel load confirmed",
+            "he": "בדיקות חמות 2026, טעינת דלק לא אושרה"
+          },
+          "value": 125,
+          "display": {
+            "en": "125 MW",
+            "he": "125 מגה־ואט"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Darlington Unit 1, Canada",
+            "he": "דרלינגטון יחידה 1, קנדה"
+          },
+          "detail": {
+            "en": "2030 date and budget no longer expected",
+            "he": "יעד 2030 והתקציב כבר לא צפויים"
+          },
+          "value": 300,
+          "display": {
+            "en": "300 MW",
+            "he": "300 מגה־ואט"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Natrium, Kemmerer, USA",
+            "he": "Natrium, קמרר, ארה״ב"
+          },
+          "detail": {
+            "en": "permit 4 Mar 2026; up to 500 MW with storage",
+            "he": "היתר 4 במרץ 2026; עד 500 מגה־ואט עם אגירה"
+          },
+          "value": 345,
+          "display": {
+            "en": "345 MW",
+            "he": "345 מגה־ואט"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Permitted or contracted, not yet built",
+        "he": "בעלי היתר או חוזה, עוד לא נבנו"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Clinch River, USA",
+            "he": "קלינץ׳ ריבר, ארה״ב"
+          },
+          "detail": {
+            "en": "permit 29 Sep 2026",
+            "he": "היתר 29 בספטמבר 2026"
+          },
+          "value": 300,
+          "display": {
+            "en": "300 MW",
+            "he": "300 מגה־ואט"
+          },
+          "tone": "context",
+          "hollow": true
+        },
+        {
+          "name": {
+            "en": "Long Mott, Texas, USA",
+            "he": "לונג מוט, טקסס, ארה״ב"
+          },
+          "detail": {
+            "en": "permit 10 Nov 2026; no investment decision",
+            "he": "היתר 10 בנובמבר 2026; אין החלטת השקעה"
+          },
+          "value": 320,
+          "display": {
+            "en": "320 MW",
+            "he": "320 מגה־ואט"
+          },
+          "tone": "context",
+          "hollow": true
+        },
+        {
+          "name": {
+            "en": "Wylfa, Wales, UK",
+            "he": "וילפה, ויילס, בריטניה"
+          },
+          "detail": {
+            "en": "contract 13 Apr 2026; three units, decision 2029",
+            "he": "חוזה 13 באפריל 2026; שלוש יחידות, החלטה ב־2029"
+          },
+          "value": 1410,
+          "display": {
+            "en": "1,410 MW",
+            "he": "1,410 מגה־ואט"
+          },
+          "tone": "context",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Natrium is a 345 MW reactor that some definitions count as above SMR size. Checked 20 Dec 2026.",
+    "he": "Natrium הוא כור של 345 מגה־ואט שחלק מההגדרות מחשיבות כגדול מ־SMR. נבדק ב־20 בדצמבר 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "POWER magazine",
+        "he": "POWER"
+      },
+      "url": "https://www.powermag.com/a-closer-look-at-two-operational-small-modular-reactor-designs/"
+    },
+    {
+      "label": {
+        "en": "NucNet, 7 Oct 2026",
+        "he": "NucNet, ‏7 באוקטובר 2026"
+      },
+      "url": "https://www.nucnet.org/news/hot-testing-begins-at-china-s-linglong-1-small-modular-reactor-10-3-2026"
+    },
+    {
+      "label": {
+        "en": "OPG, 10 Nov 2026",
+        "he": "OPG, ‏10 בנובמבר 2026"
+      },
+      "url": "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/"
+    },
+    {
+      "label": {
+        "en": "NRC, 4 Mar 2026",
+        "he": "NRC, ‏4 במרץ 2026"
+      },
+      "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028.pdf"
+    },
+    {
+      "label": {
+        "en": "NRC, 29 Sep 2026",
+        "he": "NRC, ‏29 בספטמבר 2026"
+      },
+      "url": "https://www.nrc.gov/about-nrc/news-releases/2026/nrc-approves-construction-nations-first-small-modular-reactor"
+    },
+    {
+      "label": {
+        "en": "World Nuclear News, 10 Nov 2026",
+        "he": "World Nuclear News, ‏10 בנובמבר 2026"
+      },
+      "url": "https://world-nuclear-news.org/articles/us-issues-landmark-construction-permit-for-texas-smr-plant"
+    },
+    {
+      "label": {
+        "en": "UK government, 13 Apr 2026",
+        "he": "ממשלת בריטניה, ‏13 באפריל 2026"
+      },
+      "url": "https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract"
+    }
+  ],
+  "id": "small-modular-reactors-reality-check-israel-2026-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

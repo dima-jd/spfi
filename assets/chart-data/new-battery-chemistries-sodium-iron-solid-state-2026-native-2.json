@@ -1,0 +1,99 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "Sodium-ion cells still cost more than LFP",
+    "he": "תאי נתרן־יון עדיין יקרים מ־LFP"
+  },
+  "subtitle": {
+    "en": "Cell prices in BloombergNEF’s 2026 survey, US$ per kWh",
+    "he": "מחירי תאים בסקר BloombergNEF ל־2026, דולר לקוט״ש"
+  },
+  "max": 100,
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Cheapest Chinese LFP",
+            "he": "LFP הסיני הזול ביותר"
+          },
+          "detail": {
+            "en": "lowest price recorded",
+            "he": "המחיר הנמוך ביותר שנרשם"
+          },
+          "value": 38,
+          "display": {
+            "en": "$38",
+            "he": "38$"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "LFP, average",
+            "he": "LFP, ממוצע"
+          },
+          "detail": {
+            "en": "the grid-storage workhorse",
+            "he": "סוס העבודה של אגירת הרשת"
+          },
+          "value": 58,
+          "display": {
+            "en": "$58",
+            "he": "58$"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Sodium-ion, China",
+            "he": "נתרן־יון, סין"
+          },
+          "detail": {
+            "en": "first year in the survey",
+            "he": "השנה הראשונה בסקר"
+          },
+          "value": 80,
+          "display": {
+            "en": "$80",
+            "he": "80$"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Cell prices only. Wood Mackenzie models storage systems at $229 per kWh for sodium-ion and $200 for LFP upfront, with sodium cheaper over 20 years.",
+    "he": "מחירי תאים בלבד. Wood Mackenzie מעריכה מערכות אגירה ב־229 דולר לקוט״ש לנתרן־יון וב־200 דולר ל־LFP בהשקעה הראשונית, כשהנתרן זול יותר לאורך 20 שנה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "BloombergNEF, 1 Dec 2026",
+        "he": "BloombergNEF, ‏1 בדצמבר 2026"
+      },
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+    },
+    {
+      "label": {
+        "en": "Energy-Storage.news, 2 Dec 2026",
+        "he": "Energy-Storage.news, ‏2 בדצמבר 2026"
+      },
+      "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
+    },
+    {
+      "label": {
+        "en": "Wood Mackenzie, 5 Nov 2026",
+        "he": "Wood Mackenzie, ‏5 בנובמבר 2026"
+      },
+      "url": "https://www.woodmac.com/press-releases/sodium-ion-batteries-establish-a-foothold-as-a-lithium-alternative/"
+    }
+  ],
+  "id": "new-battery-chemistries-sodium-iron-solid-state-2026-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

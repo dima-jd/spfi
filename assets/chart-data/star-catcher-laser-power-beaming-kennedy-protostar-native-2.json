@@ -1,0 +1,150 @@
+{
+  "afterParagraph": 8,
+  "kind": "status",
+  "title": {
+    "en": "From a stadium to orbit in 19 months",
+    "he": "מאצטדיון למסלול ב-19 חודשים"
+  },
+  "subtitle": {
+    "en": "Star Catcher tests as the company and reporters described them",
+    "he": "ניסויי Star Catcher כפי שתיארו אותם החברה והכתבים"
+  },
+  "items": [
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Mar 2025",
+        "he": "מרץ 2025"
+      },
+      "name": {
+        "en": "Power beamed across a football stadium",
+        "he": "חשמל שודר לאורך אצטדיון כדורגל"
+      },
+      "statusNote": {
+        "en": "About 100 m, EverBank Stadium, Jacksonville",
+        "he": "כ-100 מטרים, אצטדיון EverBank, ג'קסונוויל"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Oct 2025",
+        "he": "אוקטובר 2025"
+      },
+      "name": {
+        "en": "1.1 kW to off-the-shelf panels at Kennedy",
+        "he": "1.1 קילו-ואט לפאנלים מסחריים בקנדי"
+      },
+      "statusNote": {
+        "en": "More than 1 km, as reported by Bloomberg; announced 4 Nov 2025",
+        "he": "יותר מקילומטר לפי בלומברג; פורסם ב-4 בנובמבר 2025"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Late 2025",
+        "he": "סוף 2025"
+      },
+      "name": {
+        "en": "Sextant Alpha tracking test in orbit",
+        "he": "ניסוי המעקב Sextant Alpha במסלול"
+      },
+      "statusNote": {
+        "en": "Software only, no power beamed",
+        "he": "תוכנה בלבד, ללא שידור חשמל"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "1 Oct 2026",
+        "he": "1 באוקטובר 2026"
+      },
+      "name": {
+        "en": "Protostar launched on Transporter-18",
+        "he": "Protostar שוגר ב-Transporter-18"
+      },
+      "statusNote": {
+        "en": "To beam power to a CubeSat it releases",
+        "he": "אמור לשדר חשמל לקובייה-לוויין שהוא משחרר"
+      }
+    },
+    {
+      "tone": "proposal",
+      "date": {
+        "en": "Not yet",
+        "he": "עדיין לא"
+      },
+      "status": {
+        "en": "Waiting",
+        "he": "בהמתנה"
+      },
+      "name": {
+        "en": "Measured power received in orbit",
+        "he": "מדידה של חשמל שנקלט במסלול"
+      },
+      "statusNote": {
+        "en": "None published by 20 Dec 2026",
+        "he": "לא פורסמה עד 20 בדצמבר 2026"
+      }
+    },
+    {
+      "tone": "proposal",
+      "date": {
+        "en": "No date",
+        "he": "ללא מועד"
+      },
+      "status": {
+        "en": "In development",
+        "he": "בפיתוח"
+      },
+      "name": {
+        "en": "Follow-on satellite at operational power",
+        "he": "לוויין המשך בהספק מבצעי"
+      },
+      "statusNote": {
+        "en": "Company says development has started",
+        "he": "החברה מציינת שהפיתוח החל"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Space.com, 24 Mar 2025",
+        "he": "Space.com, ‏24 במרץ 2025"
+      },
+      "url": "https://www.space.com/space-exploration/tech/star-catcher-sends-electricity-across-nfl-football-field-in-key-space-power-beaming-test-photos"
+    },
+    {
+      "label": {
+        "en": "Star Catcher, 28 Sep 2026",
+        "he": "Star Catcher, ‏28 בספטמבר 2026"
+      },
+      "url": "https://www.prnewswire.com/news-releases/star-catcher-prepares-orbital-power-beaming-demonstration-for-launch-302889921.html"
+    },
+    {
+      "label": {
+        "en": "Via Satellite, 1 Oct 2026",
+        "he": "Via Satellite, ‏1 באוקטובר 2026"
+      },
+      "url": "https://www.satellitetoday.com/launch/2026/10/01/the-first-mission-milestones-onboard-spacexs-transporter-18-rideshare-launch/"
+    }
+  ],
+  "id": "star-catcher-laser-power-beaming-kennedy-protostar-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12-20",
+      "kind": "historical-partial",
+      "source": "SPFI-R85-Star-Catcher-source-brief.txt, section 2/header checked 20 Dec 2026",
+      "scope": "28 Sep orbital prototype announcement and launch on 1 Oct described; cannot prove every source in plotted sequence was checked."
+    }
+  ]
+}

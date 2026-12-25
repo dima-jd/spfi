@@ -1,0 +1,159 @@
+{
+  "afterParagraph": 4,
+  "kind": "bars",
+  "title": {
+    "en": "Tandem lines are counted in tens of megawatts so far",
+    "he": "קווי הטנדם נמדדים עד עכשיו בעשרות מגה־ואט"
+  },
+  "subtitle": {
+    "en": "Named tandem production lines, MW a year, on one scale",
+    "he": "קווי ייצור טנדם בשם, מגה־ואט בשנה, על סקאלה אחת"
+  },
+  "max": 1000,
+  "groups": [
+    {
+      "label": {
+        "en": "Running",
+        "he": "פועלים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Oxford PV, Brandenburg, Germany",
+            "he": "Oxford PV, ברנדנבורג, גרמניה"
+          },
+          "detail": {
+            "en": "first commercial shipment Sep 2024",
+            "he": "משלוח מסחרי ראשון בספטמבר 2024"
+          },
+          "value": 100,
+          "display": {
+            "en": "100 MW",
+            "he": "100 מגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Tandem PV, Fremont, California",
+            "he": "Tandem PV, פרמונט, קליפורניה"
+          },
+          "detail": {
+            "en": "demonstration plant",
+            "he": "מתקן הדגמה"
+          },
+          "value": 40,
+          "display": {
+            "en": "40 MW",
+            "he": "40 מגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Hanwha Qcells, Korea",
+            "he": "Hanwha Qcells, קוריאה"
+          },
+          "detail": {
+            "en": "pilot line",
+            "he": "קו פיילוט"
+          },
+          "value": 40,
+          "display": {
+            "en": "40 MW",
+            "he": "40 מגה־ואט"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Announced or planned",
+        "he": "הוכרזו או מתוכננים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "LONGi, China",
+            "he": "LONGi, סין"
+          },
+          "detail": {
+            "en": "pilot line planned, Aug 2026",
+            "he": "קו פיילוט מתוכנן, אוגוסט 2026"
+          },
+          "value": 100,
+          "display": {
+            "en": "100 MW",
+            "he": "100 מגה־ואט"
+          },
+          "tone": "context",
+          "hollow": true
+        },
+        {
+          "name": {
+            "en": "GCL, Kunshan, China",
+            "he": "GCL, קונשאן, סין"
+          },
+          "detail": {
+            "en": "first phase announced Jun 2025; tandem type not stated",
+            "he": "שלב ראשון הוכרז ביוני 2025; סוג הטנדם לא צוין"
+          },
+          "value": 1000,
+          "display": {
+            "en": "1,000 MW",
+            "he": "1,000 מגה־ואט"
+          },
+          "tone": "context",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Qcells plans a gigawatt-scale factory for 2028 or 2029 without a published capacity; Swift Solar plans to start with silicon cells. Silicon module factories are built in gigawatts.",
+    "he": "Qcells מתכננת מפעל בהיקף ג׳יגה־ואט ל־2028 או 2029 בלי כושר מפורסם; Swift Solar מתכננת להתחיל בתאי סיליקון. מפעלי מודולי סיליקון נבנים בג׳יגה־ואטים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "PV Tech, 5 Sep 2024",
+        "he": "PV Tech, ‏5 בספטמבר 2024"
+      },
+      "url": "https://www.pv-tech.org/oxford-pv-ships-first-commercial-perovskite-tandem-modules/"
+    },
+    {
+      "label": {
+        "en": "IndexBox, 26 Nov 2026",
+        "he": "IndexBox, ‏26 בנובמבר 2026"
+      },
+      "url": "https://www.indexbox.io/blog/perovskite-tandem-solar-cells-move-from-lab-to-commercial-deployment/"
+    },
+    {
+      "label": {
+        "en": "Perovskite-Info, 13 Oct 2026",
+        "he": "Perovskite-Info, ‏13 באוקטובר 2026"
+      },
+      "url": "https://www.perovskite-info.com/qcells-plans-gigawatt-scale-perovskite-tandem-solar-factory-2029"
+    },
+    {
+      "label": {
+        "en": "PVTime, 13 Aug 2026",
+        "he": "PVTime, ‏13 באוגוסט 2026"
+      },
+      "url": "https://www.pvtime.org/?p=26060"
+    },
+    {
+      "label": {
+        "en": "Perovskite-Info, 26 Jun 2025",
+        "he": "Perovskite-Info, ‏26 ביוני 2025"
+      },
+      "url": "https://www.perovskite-info.com/gcl-launches-gw-scale-perovskite-tandem-module-manufacturing-facility"
+    }
+  ],
+  "id": "tandem-solar-cells-record-to-factory-2026-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

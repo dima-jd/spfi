@@ -1,0 +1,138 @@
+{
+  "afterParagraph": 4,
+  "kind": "status",
+  "title": {
+    "en": "Where the agreement stands",
+    "he": "איפה ההסכם עומד"
+  },
+  "subtitle": {
+    "en": "Minnesota Public Utilities Commission docket 26-170",
+    "he": "תיק 26-170 בוועדת השירותים הציבוריים של מינסוטה"
+  },
+  "items": [
+    {
+      "group": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "name": {
+        "en": "Plan announced by Google and Xcel",
+        "he": "התוכנית הוכרזה על ידי גוגל ו־Xcel"
+      },
+      "date": {
+        "en": "Feb 2026",
+        "he": "פברואר 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "tone": "in-force",
+      "facts": []
+    },
+    {
+      "group": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "name": {
+        "en": "Electric service agreement filed",
+        "he": "הסכם אספקת החשמל הוגש"
+      },
+      "date": {
+        "en": "14 Apr 2026",
+        "he": "14 באפריל 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "tone": "in-force",
+      "facts": []
+    },
+    {
+      "group": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "name": {
+        "en": "Public comments close",
+        "he": "תקופת ההערות לציבור נסגרת"
+      },
+      "date": {
+        "en": "8 Sep 2026",
+        "he": "8 בספטמבר 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "tone": "in-force",
+      "facts": []
+    },
+    {
+      "group": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "name": {
+        "en": "Attorney general asks for cost protections",
+        "he": "התובע הכללי מבקש הגנות מפני עלויות"
+      },
+      "date": {
+        "en": "1 Oct 2026",
+        "he": "1 באוקטובר 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "tone": "warm",
+      "facts": []
+    },
+    {
+      "group": {
+        "en": "Pending",
+        "he": "ממתין"
+      },
+      "name": {
+        "en": "Commission decision",
+        "he": "החלטת הוועדה"
+      },
+      "date": {
+        "en": "No date published",
+        "he": "לא פורסם מועד"
+      },
+      "status": {
+        "en": "Pending",
+        "he": "ממתין"
+      },
+      "tone": "context",
+      "facts": []
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Minnesota PUC; Minnesota Attorney General",
+        "he": "ועדת השירותים הציבוריים של מינסוטה; התובע הכללי של מינסוטה"
+      },
+      "url": "https://mn.gov/puc/activities/v-l-e-c/data-centers/"
+    }
+  ],
+  "id": "google-minnesota-iron-air-battery-100-hours-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null,
+  "originalSourceCheckDate": null,
+  "sourceCheckType": "partial-only",
+  "sourceCheckEvidence": [
+    {
+      "date": "2026-12",
+      "kind": "historical-partial-month",
+      "source": "Original article source: Minnesota Public Utilities Commission — data centers, docket 26-170, checked Dec 2026",
+      "scope": "Month precision only; Attorney General source has no historical check date."
+    }
+  ]
+}

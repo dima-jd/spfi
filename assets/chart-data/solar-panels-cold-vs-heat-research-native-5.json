@@ -1,0 +1,229 @@
+{
+  "afterParagraph": 8,
+  "kind": "bars",
+  "max": 12,
+  "title": {
+    "en": "Heat costs the most where summers are hottest",
+    "he": "החום עולה הכי הרבה במקומות שבהם הקיץ הכי חם"
+  },
+  "subtitle": {
+    "en": "Yearly loss from heat and weak light for a standard fixed silicon system, PVGIS, % of output",
+    "he": "הפסד שנתי מחום ומאור חלש למערכת סיליקון קבועה תקנית, PVGIS, באחוזים מהתפוקה"
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Riyadh",
+            "he": "ריאד"
+          },
+          "detail": {
+            "en": "warmest month averages 36°C",
+            "he": "החודש החם בממוצע 36°C"
+          },
+          "value": 11.49,
+          "display": {
+            "en": "11.5%",
+            "he": "11.5%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Phoenix",
+            "he": "פיניקס"
+          },
+          "detail": {
+            "en": "warmest month averages 35°C",
+            "he": "החודש החם בממוצע 35°C"
+          },
+          "value": 11.45,
+          "display": {
+            "en": "11.4%",
+            "he": "11.4%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Jodhpur",
+            "he": "ג׳ודפור"
+          },
+          "detail": {
+            "en": "warmest month averages 34°C",
+            "he": "החודש החם בממוצע 34°C"
+          },
+          "value": 11.47,
+          "display": {
+            "en": "11.5%",
+            "he": "11.5%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Abu Dhabi",
+            "he": "אבו דאבי"
+          },
+          "detail": {
+            "en": "warmest month averages 34°C",
+            "he": "החודש החם בממוצע 34°C"
+          },
+          "value": 10.48,
+          "display": {
+            "en": "10.5%",
+            "he": "10.5%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Eilat",
+            "he": "אילת"
+          },
+          "detail": {
+            "en": "warmest month averages 30°C",
+            "he": "החודש החם בממוצע 30°C"
+          },
+          "value": 10.01,
+          "display": {
+            "en": "10.0%",
+            "he": "10.0%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Tel Aviv",
+            "he": "תל אביב"
+          },
+          "detail": {
+            "en": "warmest month averages 27°C",
+            "he": "החודש החם בממוצע 27°C"
+          },
+          "value": 9.09,
+          "display": {
+            "en": "9.1%",
+            "he": "9.1%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Madrid",
+            "he": "מדריד"
+          },
+          "detail": {
+            "en": "warmest month averages 27°C",
+            "he": "החודש החם בממוצע 27°C"
+          },
+          "value": 8.07,
+          "display": {
+            "en": "8.1%",
+            "he": "8.1%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Berlin",
+            "he": "ברלין"
+          },
+          "detail": {
+            "en": "warmest month averages 20°C",
+            "he": "החודש החם בממוצע 20°C"
+          },
+          "value": 5.7,
+          "display": {
+            "en": "5.7%",
+            "he": "5.7%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Oslo",
+            "he": "אוסלו"
+          },
+          "detail": {
+            "en": "warmest month averages 17°C",
+            "he": "החודש החם בממוצע 17°C"
+          },
+          "value": 5.27,
+          "display": {
+            "en": "5.3%",
+            "he": "5.3%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Davos",
+            "he": "דאבוס"
+          },
+          "detail": {
+            "en": "warmest month averages 9°C",
+            "he": "החודש החם בממוצע 9°C"
+          },
+          "value": 3.02,
+          "display": {
+            "en": "3.0%",
+            "he": "3.0%"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Toronto",
+            "he": "טורונטו"
+          },
+          "detail": {
+            "en": "warmest month averages 22°C",
+            "he": "החודש החם בממוצע 22°C"
+          },
+          "value": 2.41,
+          "display": {
+            "en": "2.4%",
+            "he": "2.4%"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Lhasa",
+            "he": "להסה"
+          },
+          "detail": {
+            "en": "warmest month averages 11°C",
+            "he": "החודש החם בממוצע 11°C"
+          },
+          "value": 2.17,
+          "display": {
+            "en": "2.2%",
+            "he": "2.2%"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "PVGIS combines temperature and low-light losses in one figure (l_tg); the warmest month is the mean air temperature of the warmest calendar month, 2005-2023.",
+    "he": "PVGIS משלב הפסדי טמפרטורה ואור חלש בנתון אחד (l_tg); החודש החם הוא טמפרטורת האוויר הממוצעת בחודש החם ביותר, 2005 עד 2023."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "PVGIS 5.3, runs by SPFI's researcher, 20 Dec 2026",
+        "he": "PVGIS 5.3, הרצות של החוקר של SPFI, ‏20 בדצמבר 2026"
+      },
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/api-non-interactive-service_en"
+    }
+  ],
+  "id": "solar-panels-cold-vs-heat-research-native-5",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

@@ -1,0 +1,157 @@
+{
+  "afterParagraph": 1,
+  "kind": "groups",
+  "title": {
+    "en": "Eight Israeli crop records give five different kinds of answer",
+    "he": "שמונה רשומות גידול בישראל נותנות חמישה סוגי תשובה"
+  },
+  "subtitle": {
+    "en": "What each record found. Crops, designs and comparisons differ, so this is not a pooled result.",
+    "he": "מה מצאה כל רשומה. הגידולים, המערכים וההשוואות שונים, ולכן זו לא תוצאה מאוחדת."
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Lower yield in some shade or cover treatments",
+        "he": "יבול נמוך יותר בחלק מטיפולי ההצללה או הכיסוי"
+      },
+      "tone": "warm",
+      "items": [
+        {
+          "name": {
+            "en": "Processing tomatoes",
+            "he": "עגבניות תעשייה"
+          },
+          "detail": {
+            "en": "Bar-Ilan University, 2022–23",
+            "he": "אוניברסיטת בר-אילן, 2022–23"
+          }
+        },
+        {
+          "name": {
+            "en": "Greenhouse tomatoes",
+            "he": "עגבניות חממה"
+          },
+          "detail": {
+            "en": "Kmehin, 2024–25",
+            "he": "כמהין, 2024–25"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Depends on the comparison",
+        "he": "תלוי בהשוואה"
+      },
+      "tone": "second",
+      "items": [
+        {
+          "name": {
+            "en": "Tunnel tomatoes",
+            "he": "עגבניות במנהרה"
+          },
+          "detail": {
+            "en": "Volcani with Ben-Gurion University, 2018–19",
+            "he": "וולקני עם אוניברסיטת בן-גוריון, 2018–19"
+          }
+        },
+        {
+          "name": {
+            "en": "Lemon geranium",
+            "he": "גרניום לימוני"
+          },
+          "detail": {
+            "en": "Negev solar farm, 2020–21",
+            "he": "חווה סולארית בנגב, 2020–21"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Varied by row, no open-field control",
+        "he": "משתנה לפי שורה, בלי ביקורת בשדה פתוח"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Wheat",
+            "he": "חיטה"
+          },
+          "detail": {
+            "en": "Bar-Ilan farm, 2025–26",
+            "he": "חוות בר-אילן, 2025–26"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Lower, but not statistically significant",
+        "he": "נמוך יותר, אך לא מובהק סטטיסטית"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Grapes",
+            "he": "ענבים"
+          },
+          "detail": {
+            "en": "Ma'ale Gilboa, 2024",
+            "he": "מעלה גלבוע, 2024"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "No crop result published",
+        "he": "לא פורסמה תוצאת יבול"
+      },
+      "tone": "muted",
+      "items": [
+        {
+          "name": {
+            "en": "Tomatoes and cucumbers",
+            "he": "עגבניות ומלפפונים"
+          },
+          "detail": {
+            "en": "Zemer, since 2025",
+            "he": "זמר, מאז 2025"
+          }
+        },
+        {
+          "name": {
+            "en": "Many crops",
+            "he": "גידולים רבים"
+          },
+          "detail": {
+            "en": "National demonstration plots",
+            "he": "חלקות תוכנית ההדגמה הארצית"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Details for each record are in the table below. Checked 20 Dec 2026.",
+    "he": "הפרטים לכל רשומה בטבלה שלמטה. נבדק ב-20 בדצמבר 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Israeli AgriPV Forum status report, 2026, and the studies listed below",
+        "he": "דוח המצב של פורום האגרו-וולטאי, 2026, והמחקרים המפורטים למטה"
+      },
+      "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf"
+    }
+  ],
+  "id": "israel-agripv-evidence-gap-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

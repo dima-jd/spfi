@@ -1,0 +1,321 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 18,
+  "title": {
+    "en": "Records versus factory modules, 2026",
+    "he": "שיאים מול פאנלים מהמפעל, 2026"
+  },
+  "subtitle": {
+    "en": "Conversion efficiency, %. Certified record cells and modules against typical mass-production modules. A record is not a product.",
+    "he": "נצילות המרה, %. תאים ופאנלים שוברי שיא מאושרים מול פאנלים טיפוסיים בייצור המוני. שיא הוא לא מוצר."
+  },
+  "note": {
+    "en": "All records are independently certified. Tandem module 1,648 cm²; silicon module about 1.9 m². Steady-state figure for the CAS cell. Factory figures are ITRPV 2026 averages. Factory figures are ITRPV 2026 averages for modules, not cells.",
+    "he": "כל השיאים אושרו בבדיקה עצמאית. פאנל הטנדם בשטח 1,648 סמ״ר; פאנל הסיליקון כ־1.9 מ״ר. בתא של CAS הנתון הוא במצב יציב. נתוני המפעל הם ממוצעי ITRPV ‏2026."
+  },
+  "caption": {
+    "en": "Certified records of 2026 against the average efficiency of modules leaving factories. A record is not a product.",
+    "he": "שיאים מאושרים של 2026 מול הנצילות הממוצעת של מודולים שיוצאים מהמפעלים. שיא הוא לא מוצר."
+  },
+  "alt": {
+    "en": "Bar chart of efficiency in percent: LONGi tandem cell 35.5, LONGi tandem module 31.6, EPFL and CSEM triple junction 30.02, LONGi silicon cell 28.3, CAS perovskite-organic 28.04, LONGi silicon module 26.6; factory modules TBC 24.1, TOPCon 23.5, PERC 21.7.",
+    "he": "תרשים עמודות של נצילות באחוזים: תא טנדם LONGi 35.5, פאנל טנדם LONGi 31.6, משולש צמתים EPFL ו־CSEM 30.02, תא סיליקון LONGi 28.3, פרובסקיט־אורגני CAS 28.04, פאנל סיליקון LONGi 26.6; מודולים במפעל TBC 24.1, TOPCon 23.5, PERC 21.7."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Solar cell efficiency tables, version 69 (Joule, Dec 2026); EPFL (Nature, Mar 2026); Chinese Academy of Sciences (Nature, Jul 2026); ITRPV 17th edition (via PV Tech). Chart: SPFI",
+        "he": "מקורות: טבלאות נצילות תאים סולאריים, גרסה 69 (Joule, דצמבר 2026); ‏EPFL ‏(Nature, מרץ 2026); האקדמיה הסינית למדעים (Nature, יולי 2026); ‏ITRPV מהדורה 17 (דרך PV Tech). תרשים: SPFI"
+      },
+      "url": "https://now.solar/2026/12/15/solar-efficiency-tables-confirm-35-5-tandem-cell-efficiency-solarbytes/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Device",
+        "Efficiency (%)",
+        "Type"
+      ],
+      "he": [
+        "התקן",
+        "נצילות (%)",
+        "סוג"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "LONGi perovskite-silicon tandem cell",
+          "35.5",
+          "record cell, certified"
+        ],
+        [
+          "LONGi perovskite-silicon tandem module, 1,648 cm²",
+          "31.6",
+          "record module, certified"
+        ],
+        [
+          "EPFL/CSEM triple junction",
+          "30.02",
+          "record cell, certified"
+        ],
+        [
+          "LONGi silicon cell",
+          "28.3",
+          "record cell, certified"
+        ],
+        [
+          "CAS perovskite-organic tandem",
+          "28.04",
+          "record cell, certified"
+        ],
+        [
+          "LONGi silicon module, about 1.9 m²",
+          "26.6",
+          "record module, certified"
+        ],
+        [
+          "TBC module",
+          "24.1",
+          "factory average"
+        ],
+        [
+          "TOPCon module",
+          "23.5",
+          "factory average"
+        ],
+        [
+          "PERC module",
+          "21.7",
+          "factory average"
+        ]
+      ],
+      "he": [
+        [
+          "תא טנדם פרובסקיט־סיליקון של LONGi",
+          "35.5",
+          "תא שיא, מאושר"
+        ],
+        [
+          "פאנל טנדם פרובסקיט־סיליקון של LONGi, 1,648 סמ״ר",
+          "31.6",
+          "פאנל שיא, מאושר"
+        ],
+        [
+          "משולש צמתים EPFL/CSEM",
+          "30.02",
+          "תא שיא, מאושר"
+        ],
+        [
+          "תא סיליקון של LONGi",
+          "28.3",
+          "תא שיא, מאושר"
+        ],
+        [
+          "טנדם פרובסקיט־אורגני CAS",
+          "28.04",
+          "תא שיא, מאושר"
+        ],
+        [
+          "פאנל סיליקון של LONGi, כ־1.9 מ״ר",
+          "26.6",
+          "פאנל שיא, מאושר"
+        ],
+        [
+          "מודול TBC",
+          "24.1",
+          "ממוצע במפעל"
+        ],
+        [
+          "מודול TOPCon",
+          "23.5",
+          "ממוצע במפעל"
+        ],
+        [
+          "מודול PERC",
+          "21.7",
+          "ממוצע במפעל"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Records and factory modules, 2026 (%)",
+      "he": "שיאים ומודולים במפעל, 2026 (%)"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.solarpowereurope.org/press-releases/new-report-global-solar-market-hits-new-record-of-664-gw-installation-in-2025-as-global-solar-fleet-passes-3-tw",
+      "name": "SolarPower Europe: Global Solar Market Outlook 2026-2030 (22 June 2026)"
+    },
+    {
+      "url": "https://iea-pvps.org/snapshot-reports/snapshot-2026/",
+      "name": "IEA-PVPS: Snapshot of Global PV Markets 2026 (15 April 2026)"
+    },
+    {
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/09/Trends-In-PV-Applications-2026.pdf",
+      "name": "IEA-PVPS: Trends in Photovoltaic Applications 2026 (September 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/irena-world-adds-510gw-of-new-solar-pv-capacity-in-2025/",
+      "name": "PV Tech: IRENA Renewable Capacity Statistics 2026 (1 April 2026)"
+    },
+    {
+      "url": "https://www.iea.org/reports/global-energy-review-2026/technology-solar-pv-and-wind",
+      "name": "IEA: Global Energy Review 2026, solar PV and wind"
+    },
+    {
+      "url": "https://www.pv-tech.org/global-solar-pv-installations-reached-647gw-in-2025/",
+      "name": "PV Tech: Ember count of 2025 installations (20 March 2026)"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+      "name": "Ember: Global Electricity Review 2026 (21 April 2026)"
+    },
+    {
+      "url": "https://mercomindia.com/china-adds-124-gw-of-solar-capacity-in-january-october-2026-down-51-yoy",
+      "name": "Mercom: China adds 124 GW in January-October 2026 (NEA data)"
+    },
+    {
+      "url": "https://solarquarter.com/2026/12/15/indias-solar-capacity-crosses-180-gw-in-november-2026-adding-around-44-gw-during-january-november/",
+      "name": "SolarQuarter: India passes 180 GW (MNRE data, 15 December 2026)"
+    },
+    {
+      "url": "https://woodmac.com/press-releases/u.s.-solar-capacity-surpasses-300-gw-as-solar-and-storage-drive-76-of-2026-grid-capacity-additions",
+      "name": "Wood Mackenzie: US solar passes 300 GW (8 December 2026)"
+    },
+    {
+      "url": "https://solarquarter.com/2026/12/16/eu-solar-capacity-set-to-reach-480-gw-in-2026-as-market-growth-slows-despite-record-generation/",
+      "name": "SolarQuarter: SolarPower Europe EU Solar Market Outlook 2026-2030"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/chapter-1-africas-solar-boom-accelerates-into-2026",
+      "name": "Ember: The take-off in African solar that official statistics can't yet see"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2026/06/Report-The-solarisation-of-Pakistans-energy-economy.pdf",
+      "name": "Ember: The solarisation of Pakistan's energy economy (25 June 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/module-test-failures-continue-to-increase-in-kiwa-pvels-2026-module-reliability-scorecard/",
+      "name": "PV Tech: Kiwa PVEL's 2026 Module Reliability Scorecard (27 May 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+      "name": "PV Tech: ITRPV 2026, 17th edition (25 June 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
+      "name": "PV Tech: China's PV prices, first week of December 2026"
+    },
+    {
+      "url": "https://www.pv-tech.org/china-pv-industry-review-2026-market-rebalancing-slump-not-over/",
+      "name": "PV Tech: 2026 China PV review (11 December 2026)"
+    },
+    {
+      "url": "https://taiyangnews.info/business/2025-global-solar-tracker-shipments-top-134-gw-dc",
+      "name": "TaiyangNews: Wood Mackenzie global tracker market share 2026"
+    },
+    {
+      "url": "https://www.iea.org/news/energy-security-concerns-spur-faster-renewables-growth-across-a-widening-constellation-of-countries",
+      "name": "IEA: Renewables 2026 press release (6 November 2026)"
+    },
+    {
+      "url": "https://www.energy-storage.news/bloombergnef-forecasts-158gw-of-global-energy-storage-deployments-in-2026/",
+      "name": "Energy-Storage.News: BloombergNEF Energy Storage Outlook H1 2026"
+    },
+    {
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+      "name": "BloombergNEF: battery pack price survey 2026 (1 December 2026)"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/batteries-have-unlocked-the-era-of-anytime-solar",
+      "name": "Ember: Batteries have unlocked the era of anytime solar (12 August 2026)"
+    },
+    {
+      "url": "https://www.aap.com.au/aapreleases/cision20260623ae89821/",
+      "name": "CATL press release: TENER sodium-ion storage system (23 June 2026)"
+    },
+    {
+      "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+      "name": "LONGi: 35.5% perovskite-silicon tandem cell (15 July 2026)"
+    },
+    {
+      "url": "https://actu.epfl.ch/news/record-efficiency-for-perovskite-silicon-triple--5",
+      "name": "EPFL: record perovskite-silicon triple-junction cell (18 March 2026)"
+    },
+    {
+      "url": "https://lssf.cas.cn/en/news/rh/202607/t20260731_5117751.html",
+      "name": "Chinese Academy of Sciences: perovskite-organic tandem record (31 July 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
+      "name": "PV Tech: BloombergNEF Global PV Market Outlook Q4 2026 (30 November 2026)"
+    },
+    {
+      "url": "https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/",
+      "name": "Energy-Storage.News: BloombergNEF Energy Storage Market Outlook H2 2026 (22 October 2026)"
+    },
+    {
+      "url": "https://www.woodmac.com/press-releases/u.s.-energy-storage-market-posts-another-record-quarter-with-62.7-gw-of-installations",
+      "name": "Wood Mackenzie and ACP: US Energy Storage Monitor Q4 2026 (15 December 2026)"
+    },
+    {
+      "url": "https://www.aemo.com.au/newsroom/media-release/qed-q3-2026",
+      "name": "AEMO: Quarterly Energy Dynamics Q3 2026 (23 October 2026)"
+    },
+    {
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260105_Smard.html",
+      "name": "Bundesnetzagentur: SMARD electricity market 2025 (5 January 2026)"
+    },
+    {
+      "url": "https://www.caiso.com/documents/key-statistics-jul-2026.pdf",
+      "name": "CAISO: Key statistics, July 2026"
+    },
+    {
+      "url": "https://now.solar/2026/12/15/solar-efficiency-tables-confirm-35-5-tandem-cell-efficiency-solarbytes/",
+      "name": "now.solar: Solar cell efficiency tables, version 69 (Joule, 15 December 2026)"
+    },
+    {
+      "url": "https://ember-energy.org/data/monthly-wind-and-solar-capacity-data/",
+      "name": "Ember: Monthly wind and solar capacity data (CC BY 4.0, updated 7 December 2026)"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1073/19/2/539",
+      "name": "Renno and Di Marino, Energies 19(2):539, review of 82 agrivoltaic studies (21 January 2026)"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-4395/16/11/1111",
+      "name": "You et al., Agronomy 16(11):1111, wheat under agrivoltaics in Jiangsu (4 June 2026)"
+    },
+    {
+      "url": "https://www.osti.gov/biblio/3020423",
+      "name": "National Laboratory of the Rockies: PV Lifetime Project, 2025 annual report (OSTI 3020423)"
+    },
+    {
+      "url": "https://www.epj-pv.org/articles/epjpv/abs/2026/01/pv20250053/pv20250053.html",
+      "name": "Gebhardt et al. (Fraunhofer ISE), EPJ Photovoltaics 17:15, UV-induced degradation test vs outdoor (17 March 2026)"
+    },
+    {
+      "url": "https://doaj.org/article/64cb2aceed07479aad78923723d6bb77",
+      "name": "Ayitey et al., Environmental Research Communications 8(2):025029, agrivoltaic design in Sub-Saharan Africa (January 2026)"
+    }
+  ],
+  "originalTableNote": "Factory figures are ITRPV 2026 averages for modules, not cells.",
+  "id": "solar-efficiency-lab-vs-factory-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/solar-efficiency-lab-vs-factory-2026-en.svg",
+    "he": "/assets/charts/solar-efficiency-lab-vs-factory-2026-he.svg"
+  }
+}

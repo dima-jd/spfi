@@ -1,0 +1,182 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 20,
+  "title": {
+    "en": "Three columns, one still empty",
+    "he": "שלוש עמודות, אחת עדיין ריקה"
+  },
+  "subtitle": {
+    "en": "Rooftop and small-field solar on the low-voltage grid: the rule in 2026, the October proposal, and the final decision",
+    "he": "סולאר על גגות ושדות קטנים ברשת המתח הנמוך: הכלל ב־2026, הצעת אוקטובר, וההחלטה הסופית"
+  },
+  "note": {
+    "en": "The proposal can still change. SPFI will fill the right-hand column only from a published decision, and will mark anything that differs from the proposal. Not published as of 18 Dec 2026. SPFI will fill the final column only from a published decision.",
+    "he": "ההצעה עוד יכולה להשתנות. SPFI תמלא את עמודת ההחלטה הסופית רק מתוך החלטה מפורסמת, ותסמן כל שינוי לעומת ההצעה."
+  },
+  "caption": {
+    "en": "Low-voltage solar rules: in force for 2026, the October 2026 proposal, and a final-decision column left empty until a decision is published.",
+    "he": "כללי סולאר במתח נמוך: מה בתוקף ב־2026, הצעת אוקטובר 2026, ועמודת החלטה סופית שנשארת ריקה עד שתפורסם החלטה."
+  },
+  "alt": {
+    "en": "Table comparing seven rules for low-voltage solar across three columns: in force for 2026, the October 2026 proposal, and the final decision, which reads not published in every row as of 18 December 2026. Rows cover who connects first on a full line, when the contest starts, small roofs, the tariff path, the largest system on the tariff, how long payments run, and the urban premium.",
+    "he": "טבלה שמשווה שבעה כללים לסולאר במתח נמוך בשלוש עמודות: בתוקף ב־2026, הצעת אוקטובר 2026, וההחלטה הסופית, שבכל השורות כתוב בה לא פורסם נכון ל־18 בדצמבר 2026. השורות: מי מתחבר ראשון בקו מלא, מתי התחרות מתחילה, גגות קטנים, מסלול התעריף, המערכת הגדולה ביותר בתעריף, כמה זמן משלמים, והפרמיה האורבנית."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Electricity Authority decision 70103 (13 Jan 2025); October 2026 hearing on low-voltage regulation; Bizportal on the urban premium hearing (22 Nov 2026). Chart: SPFI",
+        "he": "מקורות: החלטת רשות החשמל 70103 (13 בינואר 2025); שימוע אוקטובר 2026 על אסדרת מתח נמוך; ביזפורטל על שימוע הפרמיה האורבנית (22 בנובמבר 2026). תרשים: SPFI"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Rule",
+        "In force for 2026",
+        "October 2026 proposal",
+        "Final decision"
+      ],
+      "he": [
+        "כלל",
+        "בתוקף ב־2026",
+        "הצעת אוקטובר 2026",
+        "החלטה סופית"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Who connects first on a full line",
+          "Queue order; no price contest",
+          "No-subsidy requests, then biggest tariff discount; draw on ties",
+          "Not published"
+        ],
+        [
+          "When the contest starts",
+          "No contest",
+          "1 Jan 2028; a 90-day window each half-year",
+          "Not published"
+        ],
+        [
+          "Small roofs",
+          "Up to 15 kW: 48 agorot/kWh",
+          "Up to 15 kW stay outside the contest",
+          "Not published"
+        ],
+        [
+          "Tariff path",
+          "Fixed rate by size band, not linked to an index",
+          "About 5% lower each year from 2027; 40% tied to dollar and euro",
+          "Not published"
+        ],
+        [
+          "Largest system on the tariff",
+          "630 kW",
+          "630 kW in 2027, falling to 300 kW in 2030",
+          "Not published"
+        ],
+        [
+          "How long payments run",
+          "26 years from the distributor's answer",
+          "All new plants stop at the end of 2047",
+          "Not published"
+        ],
+        [
+          "Urban premium (6 agorot)",
+          "Paid to end of 2042 for plants that join by end of 2026",
+          "New plants to end of 2037; no new standalone storage",
+          "Not published"
+        ]
+      ],
+      "he": [
+        [
+          "מי מתחבר ראשון בקו מלא",
+          "לפי סדר התור; אין תחרות מחיר",
+          "בקשות ללא תמיכה, ואז ההנחה הגדולה; הגרלה בתיקו",
+          "לא פורסם"
+        ],
+        [
+          "מתי התחרות מתחילה",
+          "אין תחרות",
+          "1 בינואר 2028; חלון 90 יום בכל חצי שנה",
+          "לא פורסם"
+        ],
+        [
+          "גגות קטנים",
+          "עד 15 קוו״ט: 48 אגורות לקוט״ש",
+          "עד 15 קוו״ט נשארים מחוץ לתחרות",
+          "לא פורסם"
+        ],
+        [
+          "מסלול התעריף",
+          "תעריף קבוע לפי מדרגת גודל, לא צמוד",
+          "ירידה של כ־5% בשנה מ־2027; 40% צמוד לדולר ולאירו",
+          "לא פורסם"
+        ],
+        [
+          "המערכת הגדולה ביותר בתעריף",
+          "630 קוו״ט",
+          "630 קוו״ט ב־2027, יורד ל־300 ב־2030",
+          "לא פורסם"
+        ],
+        [
+          "כמה זמן משלמים",
+          "26 שנה מתשובת המחלק",
+          "כל המתקנים החדשים מסיימים בסוף 2047",
+          "לא פורסם"
+        ],
+        [
+          "פרמיה אורבנית (6 אגורות)",
+          "משולמת עד סוף 2042 למתקנים שמצטרפים עד סוף 2026",
+          "מתקנים חדשים עד סוף 2037; לא לאגירה עצמאית חדשה",
+          "לא פורסם"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Low-voltage solar rules: now, proposed, final",
+      "he": "כללי סולאר במתח נמוך: עכשיו, מוצע, סופי"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf",
+      "name": "Electricity Authority — consultation on extending and updating low-voltage regulation and a competitive allocation mechanism, full text (PDF, October 2026)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_dehia_shim_mangenon_17112026.pdf",
+      "name": "Electricity Authority — notice moving the comment deadline to 17 Nov 2026 (PDF)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+      "name": "Electricity Authority — decision 70103, tariffs for small renewable plants (13 Jan 2025, PDF)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20049538",
+      "name": "Bizportal — the Authority extends the solar urban premium but shortens payment (22 Nov 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20048143",
+      "name": "Merav Ard, Bizportal — solar connections fall to the lowest level since 2020 (11 Nov 2026)"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/bju933q2fe",
+      "name": "Daniel Shmil, Calcalist — the Authority proposes cutting support for rooftop solar (19 Oct 2026)"
+    }
+  ],
+  "originalTableNote": "Not published as of 18 Dec 2026. SPFI will fill the final column only from a published decision.",
+  "id": "feeder-rules-now-proposed-final",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "18 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/feeder-rules-now-proposed-final-en.svg",
+    "he": "/assets/charts/feeder-rules-now-proposed-final-he.svg"
+  }
+}

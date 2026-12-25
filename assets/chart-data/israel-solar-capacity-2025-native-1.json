@@ -1,0 +1,137 @@
+{
+  "afterParagraph": 1,
+  "kind": "figures",
+  "title": {
+    "en": "Four counts of Israeli solar measure four different things",
+    "he": "ארבע ספירות של הסולארי בישראל מודדות ארבעה דברים שונים"
+  },
+  "subtitle": {
+    "en": "Different scopes and periods, so they can't be added or subtracted",
+    "he": "היקפים ותקופות שונים, ולכן אי אפשר לחבר או לחסר ביניהן"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Installed at the end of 2025",
+        "he": "מותקן בסוף 2025"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "7,121",
+            "he": "7,121"
+          },
+          "unit": {
+            "en": "MW",
+            "he": "מגה-וואט"
+          },
+          "label": {
+            "en": "Solar PV, IRENA",
+            "he": "פוטו-וולטאי, IRENA"
+          },
+          "note": {
+            "en": "Leaves out 242 MW of mirror plants",
+            "he": "בלי 242 מגה-וואט של תחנות מראות"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "≈8",
+            "he": "כ-8"
+          },
+          "unit": {
+            "en": "GW",
+            "he": "ג'יגה-וואט"
+          },
+          "label": {
+            "en": "All renewables, Energy Ministry draft",
+            "he": "כל המתחדשות, טיוטת משרד האנרגיה"
+          },
+          "note": {
+            "en": "Almost all solar, but not a PV-only count",
+            "he": "כמעט הכול סולארי, אבל לא ספירה של פוטו-וולטאי בלבד"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Added during a period",
+        "he": "נוסף במהלך תקופה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "1,287",
+            "he": "1,287"
+          },
+          "unit": {
+            "en": "MW",
+            "he": "מגה-וואט"
+          },
+          "label": {
+            "en": "PV entering operation in 2025, Authority register",
+            "he": "פוטו-וולטאי שנכנס להפעלה ב-2025, מרשם הרשות"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "612",
+            "he": "612"
+          },
+          "unit": {
+            "en": "MW",
+            "he": "מגה-וואט"
+          },
+          "label": {
+            "en": "Solar connected, Jan to Sep 2026",
+            "he": "סולארי שחובר, ינואר עד ספטמבר 2026"
+          },
+          "note": {
+            "en": "Authority data reported by Calcalist",
+            "he": "נתוני הרשות כפי שפורסמו בכלכליסט"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "IRENA statistics 2026",
+        "he": "סטטיסטיקת IRENA לשנת 2026"
+      },
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf"
+    },
+    {
+      "label": {
+        "en": "Energy Ministry draft, May 2026",
+        "he": "טיוטת משרד האנרגיה, מאי 2026"
+      },
+      "url": ""
+    },
+    {
+      "label": {
+        "en": "Authority register, Oct 2026",
+        "he": "מרשם הרשות, אוקטובר 2026"
+      },
+      "url": "https://www.gov.il/he/pages/bipua2024"
+    },
+    {
+      "label": {
+        "en": "Calcalist, 11 Nov 2026",
+        "he": "כלכליסט, 11 בנובמבר 2026"
+      },
+      "url": ""
+    }
+  ],
+  "id": "israel-solar-capacity-2025-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

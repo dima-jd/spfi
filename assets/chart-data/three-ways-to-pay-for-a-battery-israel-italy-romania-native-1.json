@@ -1,0 +1,130 @@
+{
+  "afterParagraph": 1,
+  "kind": "figures",
+  "title": {
+    "en": "Three storage deals, three ways to earn",
+    "he": "שלוש עסקאות אגירה, שלוש דרכים להרוויח"
+  },
+  "subtitle": {
+    "en": "Different units; not comparable as tariffs. None of these batteries operates yet.",
+    "he": "יחידות שונות; לא ניתנות להשוואה כתעריפים. אף אחת מהסוללות עוד לא פועלת."
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Israel: Meshek Energy to Alumenergy, private supply",
+        "he": "ישראל: משק אנרגיה לאלומנרג׳י, אספקה פרטית"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "about ₪1.1bn",
+            "he": "כ־1.1 מיליארד ₪"
+          },
+          "label": {
+            "en": "Estimated value over ten years",
+            "he": "שווי מוערך לעשר שנים"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "about 560 MWh",
+            "he": "כ־560 מגה־ואט־שעה"
+          },
+          "label": {
+            "en": "Storage across about 12 facilities",
+            "he": "אגירה בכ־12 מתקנים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Discount to the generation price, with a floor",
+            "he": "הנחה ממחיר הייצור, עם רצפה"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Italy: capacity market for 2028",
+        "he": "איטליה: שוק קיבולת ל־2028"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "12 GW",
+            "he": "‏12 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Batteries, nominal; 4.5 GW counted as reliable",
+            "he": "סוללות, הספק נקוב; 4.5 ג׳יגה־ואט נספרים כאמינים"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "€86,000",
+            "he": "‏86,000 אירו"
+          },
+          "label": {
+            "en": "Per MW per year, new capacity in the north",
+            "he": "למגה־ואט לשנה, קיבולת חדשה בצפון"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Paid for being available",
+            "he": "משולם על זמינות"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Romania: Buciumi, fully merchant",
+        "he": "רומניה: בוצ׳ומי, בלי חוזה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "88 MW / 176 MWh",
+            "he": "‏88 מגה־ואט / 176 מגה־ואט־שעה"
+          },
+          "label": {
+            "en": "Battery under construction",
+            "he": "סוללה בבנייה"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": "€23.4m",
+            "he": "‏23.4 מיליון אירו"
+          },
+          "label": {
+            "en": "EBRD loan with an EU first-loss guarantee",
+            "he": "הלוואת EBRD עם ערבות הפסד ראשון של האיחוד"
+          },
+          "tone": "warm",
+          "note": {
+            "en": "Earns from trading and grid services",
+            "he": "מרוויחה ממסחר ושירותי רשת"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Funder and Globes, 21 Dec 2026; ESS News, 23 Dec 2026; EBRD, 22 Dec 2026",
+        "he": "פאנדר וגלובס, 21 בדצמבר 2026; ‏ESS News, ‏23 בדצמבר 2026; ‏EBRD, ‏22 בדצמבר 2026"
+      },
+      "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/"
+    }
+  ],
+  "id": "three-ways-to-pay-for-a-battery-israel-italy-romania-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null
+}
