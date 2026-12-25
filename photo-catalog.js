@@ -2199,3 +2199,35 @@ Object.assign(assignments, {
   "smartflower-solar-tracker-what-you-buy": "r91-smartflower-solar-tracker-what-you-buy",
   "tarim-desert-highway-solar-pumps-shelterbelt": "r91-tarim-desert-highway-solar-pumps-shelterbelt"
 });
+
+// Context photos from SPFI's researcher's round 92 (25 Dec 2026): not the story's own site
+Object.assign(photos, {
+  "r92-google-minnesota-iron-air-battery-100-hours": {
+    "src": "./assets/photos/r92-google-minnesota-iron-air-battery-100-hours.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Form_Energy_battery_plant,_Weirton,_West_Virginia,_05-25-2025.jpg",
+    "credit": "Cutlass",
+    "alt": {"en": "Form Energy's iron-air battery factory in Weirton, West Virginia, photographed in May 2025; not the planned Minnesota battery site", "he": "מפעל סוללות הברזל־אוויר של Form Energy בווירטון, מערב וירג׳יניה, צולם במאי 2025; לא אתר הסוללה המתוכנן במינסוטה"},
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 25 Dec 2026 (SPFI could not open the file page itself); cropped by the researcher and resized by SPFI. Context only: the factory that makes the batteries, not the Minnesota project and not a grid battery."
+  },
+  "r92-us-plug-in-solar-ten-states-new-york-veto": {
+    "src": "./assets/photos/r92-us-plug-in-solar-ten-states-new-york-veto.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-05-05_Sogenanntes_Balkonkraftwerk,_eine_Mini-PV-Anlage,_in_Tauberbischofsheim_01.jpg",
+    "credit": "Triplec85",
+    "alt": {"en": "Two plug-in solar panels mounted on a balcony railing of a house in Tauberbischofsheim, Germany, photographed in 2023; not a US home", "he": "שני פאנלים סולאריים בתקע מותקנים על מעקה מרפסת של בית בטאוברבישופסהיים, גרמניה, צולם ב־2023; לא בית בארה״ב"},
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 25 Dec 2026 (SPFI could not open the file page itself); cropped and graded on Commons by Andek, further cropped and resized for SPFI. Context only: a German balcony system, not a US installation."
+  }
+});
+Object.assign(assignments, {
+  "google-minnesota-iron-air-battery-100-hours": "r92-google-minnesota-iron-air-battery-100-hours",
+  "us-plug-in-solar-ten-states-new-york-veto": "r92-us-plug-in-solar-ten-states-new-york-veto"
+});
