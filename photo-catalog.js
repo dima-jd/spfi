@@ -2271,4 +2271,8 @@ Object.assign(assignments, {
   "germany-italy-solar-auctions-december-2026": null,
   "three-ways-to-pay-for-a-battery-israel-italy-romania": null,
   "sderot-tel-aviv-two-ways-city-buys-solar": null
+
+// Rooftop tariff decision: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "rooftop-tariff-decision-2027": null
 });
