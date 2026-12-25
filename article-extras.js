@@ -24,7 +24,8 @@ const photoFile=id=>photos[assignments[id]]?fileName(photos[assignments[id]].src
 
 export function articleExtras(current,stories,metadata,lang='en'){
  const bi=(en,he)=>lang==='he'?he:en;
- const related=relatedArticles(current,stories,metadata);
+ // The build works out related stories from the full archive; the browser only has the small index.
+ const related=Array.isArray(current.related)?current.related.map(id=>stories.find(s=>s.id===id)).filter(Boolean):relatedArticles(current,stories,metadata);
  const urgent=stories.filter(s=>s.id!==current.id&&matchesGroup(metadata[s.id],'breaking'));
  const link=s=>`<a href="${articleHref(s.id,lang)}">${esc(s.title[lang]||s.title.en)}</a>`;
  // A photo already shown on this page (the story's own photo or one in its text) is not repeated in the related cards.
