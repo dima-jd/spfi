@@ -1,0 +1,99 @@
+{
+  "afterParagraph": 5,
+  "kind": "figures",
+  "title": {
+    "en": "How Italy's location coefficients moved solar awards",
+    "he": "איך מקדמי המיקום של איטליה הזיזו את זכיות הסולארי"
+  },
+  "subtitle": {
+    "en": "Awarded capacity compared with a ranking on price alone, ordinary solar",
+    "he": "ההספק שזכה לעומת דירוג לפי מחיר בלבד, סולארי רגיל"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Change in awarded capacity",
+        "he": "שינוי בהספק שזכה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "+86.3 MW",
+            "he": "‏+86.3 מגה־ואט"
+          },
+          "label": {
+            "en": "North",
+            "he": "צפון"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "−51.8 MW",
+            "he": "‏−51.8 מגה־ואט"
+          },
+          "label": {
+            "en": "Sicily",
+            "he": "סיציליה"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": "−64.2 MW",
+            "he": "‏−64.2 מגה־ואט"
+          },
+          "label": {
+            "en": "South",
+            "he": "דרום"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Effect on price",
+        "he": "ההשפעה על המחיר"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "61.386",
+            "he": "61.386"
+          },
+          "label": {
+            "en": "Average with coefficients, euros per MWh",
+            "he": "ממוצע עם המקדמים, אירו למגה־ואט־שעה"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "61.358",
+            "he": "61.358"
+          },
+          "label": {
+            "en": "Average on price alone",
+            "he": "ממוצע לפי מחיר בלבד"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "GSE results as reported by Energia Oltre and Energía Estratégica, Dec 2026",
+        "he": "תוצאות GSE כפי שדווחו ב־Energia Oltre וב־Energía Estratégica, דצמבר 2026"
+      },
+      "url": "https://energiaoltre.it/fer-x-assegnati-oltre-5-gw-alle-rinnovabili-fotovoltaico-a-614-euro-mwh-eolico-a-848/"
+    }
+  ],
+  "id": "germany-italy-solar-auctions-december-2026-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null
+}

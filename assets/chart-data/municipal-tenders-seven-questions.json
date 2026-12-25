@@ -24,8 +24,8 @@
   "sources": [
     {
       "label": {
-        "en": "Sources: Givat Shmuel, Netanya and Tel Aviv–Yafo municipalities; Rahat Economic Company; read 18 Dec 2026. Chart: SPFI",
-        "he": "מקורות: עיריות גבעת שמואל, נתניה ותל אביב–יפו; החברה הכלכלית רהט; נקרא ב־18 בדצמבר 2026. תרשים: SPFI"
+        "en": "Sources: Givat Shmuel, Netanya and Tel Aviv–Yafo municipalities; Rahat Economic Company; read 18 Dec 2026, Netanya 25 Dec. Chart: SPFI",
+        "he": "מקורות: עיריות גבעת שמואל, נתניה ותל אביב–יפו; החברה הכלכלית רהט; נקרא ב־18 בדצמבר 2026, נתניה ב־25 בדצמבר. תרשים: SPFI"
       },
       "url": "https://www.givat-shmuel.muni.il/bids/?id=800"
     }
@@ -94,7 +94,7 @@
         [
           "Bids due",
           "20 Jan, 15:00",
-          "30 Dec",
+          "13 Jan",
           "10 Jan, 15:00",
           "29 Dec, 14:00"
         ]
@@ -145,7 +145,7 @@
         [
           "מועד הגשה",
           "20 בינואר, 15:00",
-          "30 בדצמבר",
+          "13 בינואר",
           "10 בינואר, 15:00",
           "29 בדצמבר, 14:00"
         ]

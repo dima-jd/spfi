@@ -1,0 +1,118 @@
+{
+  "afterParagraph": 1,
+  "kind": "figures",
+  "title": {
+    "en": "Two tenders, opposite ways to buy",
+    "he": "שני מכרזים, שתי דרכים הפוכות לקנות"
+  },
+  "subtitle": {
+    "en": "As stated in each tender; calls for bids, nothing built",
+    "he": "כפי שמופיע בכל מכרז; קריאה להצעות, שום דבר לא נבנה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Sderot 34/2026: the city buys and owns",
+        "he": "שדרות 34/2026: העירייה קונה ומחזיקה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "about 15.6 MW",
+            "he": "כ־15.6 מגה־ואט"
+          },
+          "label": {
+            "en": "Solar under examination",
+            "he": "סולארי שנבחן"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "₪130m",
+            "he": "‏130 מיליון ₪"
+          },
+          "label": {
+            "en": "Estimated potential; about ₪90m may be funded by end-2027",
+            "he": "פוטנציאל מוערך; כ־90 מיליון ₪ עשויים להיות ממומנים עד סוף 2027"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "5,981 kWh",
+            "he": "‏5,981 קוט״ש"
+          },
+          "label": {
+            "en": "Batteries at seven sites, for resilience",
+            "he": "סוללות בשבעה אתרים, לחוסן"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Bids 14 Jan, noon",
+            "he": "הצעות 14 בינואר, 12:00"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Tel Aviv–Yafo 2/2026: the city buys a discount",
+        "he": "תל אביב–יפו 2/2026: העירייה קונה הנחה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "about 151m kWh",
+            "he": "כ־151 מיליון קוט״ש"
+          },
+          "label": {
+            "en": "Yearly use of city meters, 2023 to 2025",
+            "he": "צריכה שנתית של מוני העירייה, 2023 עד 2025"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "at least 5%",
+            "he": "לפחות 5%"
+          },
+          "label": {
+            "en": "Discount on the generation tariff; highest wins",
+            "he": "הנחה על תעריף הייצור; הגבוהה זוכה"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "10% to 25%",
+            "he": "‏10% עד 25%"
+          },
+          "label": {
+            "en": "City's share of revenue if it lets the supplier build",
+            "he": "חלק העירייה בהכנסות אם תאפשר לספק להקים"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Bids 8 Feb, noon",
+            "he": "הצעות 8 בפברואר, 12:00"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Sderot Economic Development Company tender 34/2026; Tel Aviv–Yafo Economic Development Authority tender 2/2026",
+        "he": "מכרז 34/2026 של החברה הכלכלית לפיתוח שדרות; מכרז 2/2026 של הרשות לפיתוח כלכלי תל אביב–יפו"
+      },
+      "url": "https://www.hakal.org.il/bids/"
+    }
+  ],
+  "id": "sderot-tel-aviv-two-ways-city-buys-solar-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "2026-12-25",
+  "originalAsset": null
+}

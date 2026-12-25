@@ -4001,189 +4001,24 @@
     "images": [],
     "charts": [
       {
+        "dataPath": "/assets/chart-data/germany-italy-solar-auctions-december-2026-native-1.json",
+        "id": "germany-italy-solar-auctions-december-2026-native-1",
         "afterParagraph": 4,
-        "kind": "bars",
         "title": {
           "en": "What the December auctions cleared at",
           "he": "באיזה מחיר נסגרו המכרזים של דצמבר"
         },
-        "subtitle": {
-          "en": "Volume-weighted average award, euros per MWh. Germany pays a market top-up; Italy a two-way contract. Not the same product.",
-          "he": "ממוצע זכייה משוקלל, אירו למגה־ואט־שעה. גרמניה משלמת השלמה לשוק; איטליה חוזה דו־כיווני. לא אותו מוצר."
-        },
-        "groups": [
-          {
-            "bars": [
-              {
-                "name": {
-                  "en": "Germany, ground-mounted solar",
-                  "he": "גרמניה, סולארי קרקעי"
-                },
-                "detail": {
-                  "en": "2,231 MW",
-                  "he": "‏2,231 מגה־ואט"
-                },
-                "value": 44.8,
-                "display": {
-                  "en": "44.8",
-                  "he": "44.8"
-                },
-                "tone": "accent"
-              },
-              {
-                "name": {
-                  "en": "Italy, ordinary solar",
-                  "he": "איטליה, סולארי רגיל"
-                },
-                "detail": {
-                  "en": "3,414 MW",
-                  "he": "‏3,414 מגה־ואט"
-                },
-                "value": 61.386,
-                "display": {
-                  "en": "61.4",
-                  "he": "61.4"
-                },
-                "tone": "accent"
-              },
-              {
-                "name": {
-                  "en": "Italy, solar under the Net-Zero Industry Act",
-                  "he": "איטליה, סולארי לפי חוק תעשיית האפס־נטו"
-                },
-                "detail": {
-                  "en": "254 MW",
-                  "he": "‏254 מגה־ואט"
-                },
-                "value": 71.418,
-                "display": {
-                  "en": "71.4",
-                  "he": "71.4"
-                },
-                "tone": "second"
-              },
-              {
-                "name": {
-                  "en": "Italy, wind",
-                  "he": "איטליה, רוח"
-                },
-                "detail": {
-                  "en": "1,423 MW",
-                  "he": "‏1,423 מגה־ואט"
-                },
-                "value": 84.799,
-                "display": {
-                  "en": "84.8",
-                  "he": "84.8"
-                },
-                "tone": "context"
-              }
-            ]
-          }
-        ],
-        "sources": [
-          {
-            "label": {
-              "en": "Bundesnetzagentur, 22 Dec 2026; GSE results as reported by Energia Oltre",
-              "he": "‏Bundesnetzagentur, ‏22 בדצמבר 2026; תוצאות GSE כפי שדווחו ב־Energia Oltre"
-            },
-            "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261222_Solar.html"
-          }
-        ]
+        "kind": "bars"
       },
       {
+        "dataPath": "/assets/chart-data/germany-italy-solar-auctions-december-2026-native-2.json",
+        "id": "germany-italy-solar-auctions-december-2026-native-2",
         "afterParagraph": 5,
-        "kind": "figures",
         "title": {
           "en": "How Italy's location coefficients moved solar awards",
           "he": "איך מקדמי המיקום של איטליה הזיזו את זכיות הסולארי"
         },
-        "subtitle": {
-          "en": "Awarded capacity compared with a ranking on price alone, ordinary solar",
-          "he": "ההספק שזכה לעומת דירוג לפי מחיר בלבד, סולארי רגיל"
-        },
-        "groups": [
-          {
-            "label": {
-              "en": "Change in awarded capacity",
-              "he": "שינוי בהספק שזכה"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "+86.3 MW",
-                  "he": "‏+86.3 מגה־ואט"
-                },
-                "label": {
-                  "en": "North",
-                  "he": "צפון"
-                },
-                "tone": "accent"
-              },
-              {
-                "value": {
-                  "en": "−51.8 MW",
-                  "he": "‏−51.8 מגה־ואט"
-                },
-                "label": {
-                  "en": "Sicily",
-                  "he": "סיציליה"
-                },
-                "tone": "warm"
-              },
-              {
-                "value": {
-                  "en": "−64.2 MW",
-                  "he": "‏−64.2 מגה־ואט"
-                },
-                "label": {
-                  "en": "South",
-                  "he": "דרום"
-                },
-                "tone": "warm"
-              }
-            ]
-          },
-          {
-            "label": {
-              "en": "Effect on price",
-              "he": "ההשפעה על המחיר"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "61.386",
-                  "he": "61.386"
-                },
-                "label": {
-                  "en": "Average with coefficients, euros per MWh",
-                  "he": "ממוצע עם המקדמים, אירו למגה־ואט־שעה"
-                },
-                "tone": "context"
-              },
-              {
-                "value": {
-                  "en": "61.358",
-                  "he": "61.358"
-                },
-                "label": {
-                  "en": "Average on price alone",
-                  "he": "ממוצע לפי מחיר בלבד"
-                },
-                "tone": "context"
-              }
-            ]
-          }
-        ],
-        "sources": [
-          {
-            "label": {
-              "en": "GSE results as reported by Energia Oltre and Energía Estratégica, Dec 2026",
-              "he": "תוצאות GSE כפי שדווחו ב־Energia Oltre וב־Energía Estratégica, דצמבר 2026"
-            },
-            "url": "https://energiaoltre.it/fer-x-assegnati-oltre-5-gw-alle-rinnovabili-fotovoltaico-a-614-euro-mwh-eolico-a-848/"
-          }
-        ]
+        "kind": "figures"
       }
     ]
   },
@@ -12122,117 +11957,14 @@
     "images": [],
     "charts": [
       {
+        "dataPath": "/assets/chart-data/sderot-tel-aviv-two-ways-city-buys-solar-native-1.json",
+        "id": "sderot-tel-aviv-two-ways-city-buys-solar-native-1",
         "afterParagraph": 1,
-        "kind": "figures",
         "title": {
           "en": "Two tenders, opposite ways to buy",
           "he": "שני מכרזים, שתי דרכים הפוכות לקנות"
         },
-        "subtitle": {
-          "en": "As stated in each tender; calls for bids, nothing built",
-          "he": "כפי שמופיע בכל מכרז; קריאה להצעות, שום דבר לא נבנה"
-        },
-        "groups": [
-          {
-            "label": {
-              "en": "Sderot 34/2026: the city buys and owns",
-              "he": "שדרות 34/2026: העירייה קונה ומחזיקה"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "about 15.6 MW",
-                  "he": "כ־15.6 מגה־ואט"
-                },
-                "label": {
-                  "en": "Solar under examination",
-                  "he": "סולארי שנבחן"
-                },
-                "tone": "accent"
-              },
-              {
-                "value": {
-                  "en": "₪130m",
-                  "he": "‏130 מיליון ₪"
-                },
-                "label": {
-                  "en": "Estimated potential; about ₪90m may be funded by end-2027",
-                  "he": "פוטנציאל מוערך; כ־90 מיליון ₪ עשויים להיות ממומנים עד סוף 2027"
-                },
-                "tone": "accent"
-              },
-              {
-                "value": {
-                  "en": "5,981 kWh",
-                  "he": "‏5,981 קוט״ש"
-                },
-                "label": {
-                  "en": "Batteries at seven sites, for resilience",
-                  "he": "סוללות בשבעה אתרים, לחוסן"
-                },
-                "tone": "accent",
-                "note": {
-                  "en": "Bids 14 Jan, noon",
-                  "he": "הצעות 14 בינואר, 12:00"
-                }
-              }
-            ]
-          },
-          {
-            "label": {
-              "en": "Tel Aviv–Yafo 2/2026: the city buys a discount",
-              "he": "תל אביב–יפו 2/2026: העירייה קונה הנחה"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "about 151m kWh",
-                  "he": "כ־151 מיליון קוט״ש"
-                },
-                "label": {
-                  "en": "Yearly use of city meters, 2023 to 2025",
-                  "he": "צריכה שנתית של מוני העירייה, 2023 עד 2025"
-                },
-                "tone": "second"
-              },
-              {
-                "value": {
-                  "en": "at least 5%",
-                  "he": "לפחות 5%"
-                },
-                "label": {
-                  "en": "Discount on the generation tariff; highest wins",
-                  "he": "הנחה על תעריף הייצור; הגבוהה זוכה"
-                },
-                "tone": "second"
-              },
-              {
-                "value": {
-                  "en": "10% to 25%",
-                  "he": "‏10% עד 25%"
-                },
-                "label": {
-                  "en": "City's share of revenue if it lets the supplier build",
-                  "he": "חלק העירייה בהכנסות אם תאפשר לספק להקים"
-                },
-                "tone": "second",
-                "note": {
-                  "en": "Bids 8 Feb, noon",
-                  "he": "הצעות 8 בפברואר, 12:00"
-                }
-              }
-            ]
-          }
-        ],
-        "sources": [
-          {
-            "label": {
-              "en": "Sderot Economic Development Company tender 34/2026; Tel Aviv–Yafo Economic Development Authority tender 2/2026",
-              "he": "מכרז 34/2026 של החברה הכלכלית לפיתוח שדרות; מכרז 2/2026 של הרשות לפיתוח כלכלי תל אביב–יפו"
-            },
-            "url": "https://www.hakal.org.il/bids/"
-          }
-        ]
+        "kind": "figures"
       }
     ]
   },
@@ -18037,129 +17769,14 @@
     "images": [],
     "charts": [
       {
+        "dataPath": "/assets/chart-data/three-ways-to-pay-for-a-battery-israel-italy-romania-native-1.json",
+        "id": "three-ways-to-pay-for-a-battery-israel-italy-romania-native-1",
         "afterParagraph": 1,
-        "kind": "figures",
         "title": {
           "en": "Three storage deals, three ways to earn",
           "he": "שלוש עסקאות אגירה, שלוש דרכים להרוויח"
         },
-        "subtitle": {
-          "en": "Different units; not comparable as tariffs. None of these batteries operates yet.",
-          "he": "יחידות שונות; לא ניתנות להשוואה כתעריפים. אף אחת מהסוללות עוד לא פועלת."
-        },
-        "groups": [
-          {
-            "label": {
-              "en": "Israel: Meshek Energy to Alumenergy, private supply",
-              "he": "ישראל: משק אנרגיה לאלומנרג׳י, אספקה פרטית"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "about ₪1.1bn",
-                  "he": "כ־1.1 מיליארד ₪"
-                },
-                "label": {
-                  "en": "Estimated value over ten years",
-                  "he": "שווי מוערך לעשר שנים"
-                },
-                "tone": "accent"
-              },
-              {
-                "value": {
-                  "en": "about 560 MWh",
-                  "he": "כ־560 מגה־ואט־שעה"
-                },
-                "label": {
-                  "en": "Storage across about 12 facilities",
-                  "he": "אגירה בכ־12 מתקנים"
-                },
-                "tone": "accent",
-                "note": {
-                  "en": "Discount to the generation price, with a floor",
-                  "he": "הנחה ממחיר הייצור, עם רצפה"
-                }
-              }
-            ]
-          },
-          {
-            "label": {
-              "en": "Italy: capacity market for 2028",
-              "he": "איטליה: שוק קיבולת ל־2028"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "12 GW",
-                  "he": "‏12 ג׳יגה־ואט"
-                },
-                "label": {
-                  "en": "Batteries, nominal; 4.5 GW counted as reliable",
-                  "he": "סוללות, הספק נקוב; 4.5 ג׳יגה־ואט נספרים כאמינים"
-                },
-                "tone": "second"
-              },
-              {
-                "value": {
-                  "en": "€86,000",
-                  "he": "‏86,000 אירו"
-                },
-                "label": {
-                  "en": "Per MW per year, new capacity in the north",
-                  "he": "למגה־ואט לשנה, קיבולת חדשה בצפון"
-                },
-                "tone": "second",
-                "note": {
-                  "en": "Paid for being available",
-                  "he": "משולם על זמינות"
-                }
-              }
-            ]
-          },
-          {
-            "label": {
-              "en": "Romania: Buciumi, fully merchant",
-              "he": "רומניה: בוצ׳ומי, בלי חוזה"
-            },
-            "items": [
-              {
-                "value": {
-                  "en": "88 MW / 176 MWh",
-                  "he": "‏88 מגה־ואט / 176 מגה־ואט־שעה"
-                },
-                "label": {
-                  "en": "Battery under construction",
-                  "he": "סוללה בבנייה"
-                },
-                "tone": "warm"
-              },
-              {
-                "value": {
-                  "en": "€23.4m",
-                  "he": "‏23.4 מיליון אירו"
-                },
-                "label": {
-                  "en": "EBRD loan with an EU first-loss guarantee",
-                  "he": "הלוואת EBRD עם ערבות הפסד ראשון של האיחוד"
-                },
-                "tone": "warm",
-                "note": {
-                  "en": "Earns from trading and grid services",
-                  "he": "מרוויחה ממסחר ושירותי רשת"
-                }
-              }
-            ]
-          }
-        ],
-        "sources": [
-          {
-            "label": {
-              "en": "Funder and Globes, 21 Dec 2026; ESS News, 23 Dec 2026; EBRD, 22 Dec 2026",
-              "he": "פאנדר וגלובס, 21 בדצמבר 2026; ‏ESS News, ‏23 בדצמבר 2026; ‏EBRD, ‏22 בדצמבר 2026"
-            },
-            "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/"
-          }
-        ]
+        "kind": "figures"
       }
     ]
   },
