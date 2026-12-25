@@ -2105,3 +2105,43 @@ Object.assign(assignments, {
   "building-batteries-instead-of-diesel-generators": "r89-building-batteries-instead-of-diesel-generators",
   "how-far-can-you-concentrate-sunlight": "r89-how-far-can-you-concentrate-sunlight"
 });
+
+// Sam's drafts batch 1, 22 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "us-plug-in-solar-ten-states-new-york-veto": null,
+  "swiss-solar-between-rails-first-year": null,
+  "pakistan-solar-boom-behind-the-meter": null,
+  "energy-dome-co2-battery-sardinia-ireland": null,
+  "quaise-google-geothermal-oregon-obsidian": null
+});
+
+// Sam's drafts batch 1, photos from SPFI's researcher's round 90 (22 Dec 2026)
+Object.assign(photos, {
+  "r90-pakistan-solar-boom-behind-the-meter": {
+    "src": "./assets/photos/r90-pakistan-solar-boom-behind-the-meter.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amra_Solar_Panels.JPG",
+    "credit": "Smilingsaifi",
+    "alt": {"en": "Solar panels on the flat roof of a two-storey house in Amra Kalan village, Pakistan, among fields and trees, photographed in 2011", "he": "פאנלים סולאריים על הגג השטוח של בית בן שתי קומות בכפר עמרה כלאן שבפקיסטן, בין שדות ועצים, צולם ב־2011"},
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-23",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 22 Dec 2026 (SPFI could not open the file page itself); cropped by the researcher and resized for the web by SPFI. A 2011 photo of one village system, not a picture of Pakistan's 2025 solar boom."
+  },
+  "r90-quaise-google-geothermal-oregon-obsidian": {
+    "src": "./assets/photos/r90-quaise-google-geothermal-oregon-obsidian.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.eurekalert.org/multimedia/1155972",
+    "credit": "Quaise Energy",
+    "alt": {"en": "Aerial view of a drilling rig on a cleared site in a pine forest in central Oregon, Quaise Energy's Project Obsidian", "he": "מבט מהאוויר על אסדת קידוח באתר מפונה ביער אורנים במרכז אורגון, פרויקט Obsidian של Quaise Energy"},
+    "platform": "EurekAlert!",
+    "license": "Public domain",
+    "checkedAt": "2026-12-23",
+    "rights": "Released by Quaise Energy on EurekAlert! as public domain with no restrictions, checked by SPFI on 23 Dec 2026; cropped by SPFI's researcher. Shows the drilling site, not an operating power plant or millimetre-wave drilling."
+  }
+});
+Object.assign(assignments, {
+  "pakistan-solar-boom-behind-the-meter": "r90-pakistan-solar-boom-behind-the-meter",
+  "quaise-google-geothermal-oregon-obsidian": "r90-quaise-google-geothermal-oregon-obsidian"
+});

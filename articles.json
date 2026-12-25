@@ -4675,6 +4675,241 @@
     "images": []
   },
   {
+    "id": "energy-dome-co2-battery-sardinia-ireland",
+    "topic": "storage",
+    "title": {
+      "en": "A CO₂ battery for the hours after the sun sets: one plant running in Sardinia, the next one planned in Ireland",
+      "he": "סוללת CO₂ לשעות שאחרי השקיעה: מתקן אחד פועל בסרדיניה, הבא מתוכנן באירלנד"
+    },
+    "excerpt": {
+      "en": "Energy Dome stores electricity by squeezing carbon dioxide into a liquid and letting it expand again through a turbine. Its 20 MW plant in Sardinia has run since 2025, and Google has signed for a second one in Ireland, due in 2028. The efficiency figures come from the company.",
+      "he": "Energy Dome אוגרת חשמל בכך שהיא דוחסת פחמן דו־חמצני לנוזל ונותנת לו להתפשט שוב דרך טורבינה. המתקן שלה בסרדיניה, בהספק 20 מגה־ואט, פועל מאז 2025, וגוגל חתמה על מתקן שני באירלנד שאמור לפעול ב־2028. נתוני הנצילות באים מהחברה."
+    },
+    "body": {
+      "en": [
+        "A solar farm can make more power at midday than the grid needs and still have nothing to sell after dark. Most of the batteries built for that gap are lithium-ion and last two to four hours. Energy Dome, an Italian company, uses a different medium: carbon dioxide in a closed loop.",
+        "When there is spare power, the plant compresses CO₂ from a large flexible dome until it turns liquid, and keeps the heat that compression gives off. When power is needed, that heat warms the CO₂, which expands through a turbine and flows back into the dome. The gas is the working fluid. It is not burned, and the plant does not capture carbon from the air.",
+        "The first full-size plant, in Ottana, Sardinia, is rated at 20 MW and 200 MWh, enough to run at full output for about ten hours. It began operating in 2025, and the French utility ENGIE has a contract to use its storage. Energy Dome puts the round-trip efficiency at about 75%, meaning roughly three quarters of the power put in comes back out, Power Magazine reported on 4 December 2026. That is the company's figure for this plant.",
+        "The next plant has a buyer. On 23 June 2026, Google and Energy Dome announced a 23 MW, 200 MWh unit in County Offaly, Ireland, on a former peat power station site near Rhode. Google will take all of its output under a tolling agreement, and the project already has land, planning approval, a grid connection and a 10-year capacity contract from EirGrid, the Irish grid operator, according to Engineers Ireland and Energy-Storage.News. Commercial operation is expected in 2028, and the site has room for a second unit of the same size.",
+        "Energy-Storage.News also reported an earlier Google deal in Arizona through the utility Salt River Project, and projects in development in Texas, Wisconsin and India. None of those has published a size, date or price that SPFI could check.",
+        "A suggestion that has circulated pairs the CO₂ battery with fast-built modular solar and batteries from AstraQ. SPFI found no announced partnership between the two companies and treats it as an idea, not a project.",
+        "For a site in Israel, the starting point is an hourly demand curve, not a technology. A fair comparison with lithium-ion would weigh the cost of each unit of power actually returned, land area, how often the system cycles and how often spare solar power would be there to charge it.",
+        "What SPFI does not know yet: Ottana's measured round-trip efficiency from independent data, including the power the plant uses to run itself; how much land a plant of this size needs; the cost per MWh stored; and whether the Irish plant will start on time."
+      ],
+      "he": [
+        "חווה סולארית יכולה לייצר בצהריים יותר חשמל ממה שהרשת צריכה, ועדיין לא לקבל מה למכור אחרי החשכה. רוב הסוללות שנבנות בשביל הפער הזה הן ליתיום־יון ומחזיקות שעתיים עד ארבע שעות. Energy Dome, חברה איטלקית, משתמשת בחומר אחר: פחמן דו־חמצני במעגל סגור.",
+        "כשיש עודף חשמל, המתקן דוחס CO₂ מכיפה גמישה גדולה עד שהוא הופך לנוזל, ושומר את החום שהדחיסה משחררת. כשצריך חשמל, החום הזה מחמם את ה־CO₂, שמתפשט דרך טורבינה וחוזר לכיפה. הגז הוא נוזל העבודה. הוא לא נשרף, והמתקן לא לוכד פחמן מהאוויר.",
+        "המתקן הראשון בגודל מלא, באוטאנה שבסרדיניה, מדורג ב־20 מגה־ואט ו־200 מגה־ואט־שעה, מספיק כדי לפעול בהספק מלא כעשר שעות. הוא התחיל לפעול ב־2025, ולחברת החשמל הצרפתית ENGIE יש חוזה לשימוש באגירה שלו. Energy Dome מעריכה את הנצילות הכוללת בכ־75%, כלומר בערך שלושה רבעים מהחשמל שנכנס חוזר החוצה, כך דיווח Power Magazine ב־4 בדצמבר 2026. זה נתון של החברה למתקן הזה.",
+        "למתקן הבא יש קונה. ב־23 ביוני 2026 הודיעו גוגל ו־Energy Dome על יחידה של 23 מגה־ואט ו־200 מגה־ואט־שעה במחוז אופלי שבאירלנד, באתר של תחנת כוח לשעבר על כבול ליד רוד. גוגל תיקח את כל התפוקה שלה בהסכם הפעלה, ולפרויקט כבר יש קרקע, אישור תכנון, חיבור לרשת וחוזה הספק ל־10 שנים מ־EirGrid, מפעילת הרשת האירית, לפי Engineers Ireland ו־Energy-Storage.News. ההפעלה המסחרית צפויה ב־2028, ובאתר יש מקום ליחידה שנייה באותו גודל.",
+        "Energy-Storage.News דיווח גם על עסקה מוקדמת יותר של גוגל באריזונה דרך חברת החשמל Salt River Project, ועל פרויקטים בפיתוח בטקסס, בוויסקונסין ובהודו. לאף אחד מהם לא פורסמו גודל, תאריך או מחיר ש־SPFI יכלה לבדוק.",
+        "הצעה שהסתובבה מצמידה את סוללת ה־CO₂ לפאנלים וסוללות מודולריים שנבנים מהר של AstraQ. SPFI לא מצאה הודעה על שותפות בין שתי החברות ומתייחסת לכך כרעיון, לא כפרויקט.",
+        "באתר בישראל, נקודת המוצא היא עקומת ביקוש לפי שעה, לא טכנולוגיה. השוואה הוגנת לליתיום־יון תשקול את העלות של כל יחידת חשמל שחוזרת בפועל, שטח קרקע, כמה פעמים המערכת נטענת ונפרקת, וכמה פעמים יהיה עודף סולארי כדי לטעון אותה.",
+        "מה SPFI עוד לא יודעת: מה הנצילות הכוללת הנמדדת של אוטאנה לפי נתונים עצמאיים, כולל החשמל שהמתקן צורך כדי לפעול; כמה קרקע צריך מתקן בגודל כזה; מה העלות לכל מגה־ואט־שעה שנאגרת; והאם המתקן האירי יתחיל לפעול בזמן."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.powermag.com/energy-domes-co2-battery-provides-10-hour-storage-in-sardinia-with-other-projects-planned/",
+        "name": "Power Magazine — Energy Dome's CO₂ battery provides 10-hour storage in Sardinia, 4 Dec 2026"
+      },
+      {
+        "url": "https://www.businesswire.com/news/home/20260623501211/en/Google-and-Energy-Dome-Advance-Multi-Continent-Energy-Storage-Buildout-with-First-Bilateral-Project-in-Ireland",
+        "name": "Business Wire — Google and Energy Dome announce a project in Ireland, 23 Jun 2026"
+      },
+      {
+        "url": "https://www.engineersireland.ie/Engineers-Journal/News/google-announces-23mw-co2-battery-project-in-co-offaly",
+        "name": "Engineers Ireland — Google announces 23 MW CO₂ battery project in Co Offaly, Jun 2026"
+      },
+      {
+        "url": "https://www.energy-storage.news/energy-domes-second-co2-battery-project-with-google-will-secure-carbon-free-energy-for-tech-giant-while-easing-grid-congestion-in-ireland/",
+        "name": "Energy-Storage.News — Energy Dome's second CO₂ battery project with Google, 26 Jun 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 3,
+        "kind": "status",
+        "title": {
+          "en": "Energy Dome's CO₂ batteries, by stage",
+          "he": "סוללות ה־CO₂ של Energy Dome, לפי שלב"
+        },
+        "subtitle": {
+          "en": "What is running, what has a buyer, and what is only in development",
+          "he": "מה פועל, למה יש קונה, ומה רק בפיתוח"
+        },
+        "items": [
+          {
+            "group": {
+              "en": "Running",
+              "he": "פועל"
+            },
+            "name": {
+              "en": "Ottana, Sardinia",
+              "he": "אוטאנה, סרדיניה"
+            },
+            "date": {
+              "en": "Since 2025",
+              "he": "מאז 2025"
+            },
+            "status": {
+              "en": "Operating",
+              "he": "פועל"
+            },
+            "tone": "in-force",
+            "facts": [
+              {
+                "label": {
+                  "en": "Size",
+                  "he": "גודל"
+                },
+                "value": {
+                  "en": "20 MW / 200 MWh",
+                  "he": "‏20 מגה־ואט / 200 מגה־ואט־שעה"
+                }
+              },
+              {
+                "label": {
+                  "en": "Buyer",
+                  "he": "קונה"
+                },
+                "value": {
+                  "en": "ENGIE",
+                  "he": "ENGIE"
+                }
+              }
+            ],
+            "statusNote": {
+              "en": "75% round-trip efficiency is the company's figure",
+              "he": "נצילות כוללת של 75% היא נתון של החברה"
+            }
+          },
+          {
+            "group": {
+              "en": "Contracted",
+              "he": "בחוזה"
+            },
+            "name": {
+              "en": "County Offaly, Ireland",
+              "he": "מחוז אופלי, אירלנד"
+            },
+            "date": {
+              "en": "Expected 2028",
+              "he": "צפוי ב־2028"
+            },
+            "status": {
+              "en": "Planned",
+              "he": "מתוכנן"
+            },
+            "tone": "accent",
+            "facts": [
+              {
+                "label": {
+                  "en": "Size",
+                  "he": "גודל"
+                },
+                "value": {
+                  "en": "23 MW / 200 MWh",
+                  "he": "‏23 מגה־ואט / 200 מגה־ואט־שעה"
+                }
+              },
+              {
+                "label": {
+                  "en": "Buyer",
+                  "he": "קונה"
+                },
+                "value": {
+                  "en": "Google",
+                  "he": "גוגל"
+                }
+              }
+            ],
+            "statusNote": {
+              "en": "Land, planning, grid connection and a 10-year capacity contract in place",
+              "he": "קרקע, תכנון, חיבור לרשת וחוזה הספק ל־10 שנים כבר קיימים"
+            }
+          },
+          {
+            "group": {
+              "en": "Contracted",
+              "he": "בחוזה"
+            },
+            "name": {
+              "en": "Arizona, US",
+              "he": "אריזונה, ארה״ב"
+            },
+            "date": {
+              "en": "Date not published",
+              "he": "לא פורסם מועד"
+            },
+            "status": {
+              "en": "Planned",
+              "he": "מתוכנן"
+            },
+            "tone": "context",
+            "facts": [
+              {
+                "label": {
+                  "en": "Size",
+                  "he": "גודל"
+                },
+                "value": {
+                  "en": "Not published",
+                  "he": "לא פורסם"
+                }
+              },
+              {
+                "label": {
+                  "en": "Buyer",
+                  "he": "קונה"
+                },
+                "value": {
+                  "en": "Google, via Salt River Project",
+                  "he": "גוגל, דרך Salt River Project"
+                }
+              }
+            ]
+          },
+          {
+            "group": {
+              "en": "Development only",
+              "he": "פיתוח בלבד"
+            },
+            "name": {
+              "en": "Texas, Wisconsin, India",
+              "he": "טקסס, ויסקונסין, הודו"
+            },
+            "date": {
+              "en": "Not published",
+              "he": "לא פורסם"
+            },
+            "status": {
+              "en": "In development",
+              "he": "בפיתוח"
+            },
+            "tone": "context",
+            "facts": []
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Power Magazine, 4 Dec 2026; Engineers Ireland and Energy-Storage.News, Jun 2026",
+              "he": "‏Power Magazine, ‏4 בדצמבר 2026; ‏Engineers Ireland ו־Energy-Storage.News, יוני 2026"
+            },
+            "url": "https://www.energy-storage.news/energy-domes-second-co2-battery-project-with-google-will-secure-carbon-free-energy-for-tech-giant-while-easing-grid-congestion-in-ireland/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "energy-security-clean-investment-emissions-2026",
     "topic": "environment",
     "title": {
@@ -16090,6 +16325,177 @@
     "images": []
   },
   {
+    "id": "pakistan-solar-boom-behind-the-meter",
+    "topic": "industry",
+    "title": {
+      "en": "Pakistan's solar boom happened on the customer's side of the meter",
+      "he": "תנופת הסולארי של פקיסטן קרתה בצד של הצרכן במונה"
+    },
+    "excerpt": {
+      "en": "Households, shops and farms in Pakistan put up their own panels so fast that an estimated 28% of the country's electricity came from them in the year to June 2025. The figures are modelled, not metered, and the regulator has since cut what new rooftop owners earn for power they export.",
+      "he": "משקי בית, חנויות וחוות בפקיסטן התקינו פאנלים משלהם כל כך מהר שלפי הערכה 28% מהחשמל במדינה הגיע מהם בשנה שהסתיימה ביוני 2025. הנתונים מבוססים על מודל, לא על מונים, והרגולטור קיצץ מאז את מה שבעלי גגות חדשים מקבלים על חשמל שהם מוכרים לרשת."
+    },
+    "body": {
+      "en": [
+        "Pakistan's switch to solar is hard to see if you count only power plants. A shop that runs its fans on its own panels and a farm that moves an irrigation pump to solar can both use more electricity while buying less of it from the grid. Neither change shows up cleanly in a utility's sales.",
+        "The think tanks Ember and Renewables First tried to count it anyway. In a report published on 25 June 2026, they estimate that solar on homes, businesses and farms produced about 51 TWh in Pakistan's financial year to June 2025, about 28% of the country's electricity. Two years earlier, in the year to June 2023, the figure was about 15 TWh, or 10%. Over the same two years, generation on the grid fell by about 3% and grid sales to agriculture by about 38%.",
+        "These are estimates built from import data and models, not readings from meters. The report traces about 47 GW of Chinese solar panel exports to Pakistan by June 2025 and treats that as an upper bound, since panels can sit in warehouses or be shipped on. It puts the capacity actually installed at about 38 GW, a figure from Renewables First. Shipments show how big the market is. They are not a count of working systems.",
+        "People had good reasons to move. Panels became very cheap while grid power was expensive and often unreliable. Policy has since shifted. Pakistan's power regulator, NEPRA, notified new prosumer regulations on 9 February 2026 that replace net metering with net billing for new customers, so power taken from the grid and power sent back are no longer swapped one for one. Existing agreements keep their terms until they expire, and new contracts run five years instead of seven, Pakistani press reported.",
+        "The harder question now is who pays for the wires when some customers buy fewer daytime units but still lean on the grid at night. Customers who cannot afford a system may end up carrying more of the fixed cost.",
+        "Israel's path is different: its rooftop solar is mostly connected to the grid and counted by the Electricity Authority. What Pakistan shows is what happens when a large part of the system grows where no one is measuring it. Counting generation behind the meter, and checking who bears the cost when tariffs change, matters in any country where rooftops grow fast.",
+        "What SPFI does not know yet: how much distributed solar Pakistan has added since June 2025; how many systems are linked to the grid and how many run alone; what net billing has done to new installations; and whether official metered data will confirm the modelled estimates."
+      ],
+      "he": [
+        "קשה לראות את המעבר של פקיסטן לסולארי אם סופרים רק תחנות כוח. חנות שמפעילה מאווררים מהפאנלים שלה וחווה שמעבירה משאבת השקיה לסולארי יכולות שתיהן להשתמש ביותר חשמל ובכל זאת לקנות פחות ממנו מהרשת. אף אחד מהשינויים האלה לא מופיע בצורה נקייה בנתוני המכירות של חברת החשמל.",
+        "צוותי החשיבה Ember ו־Renewables First ניסו בכל זאת לספור. בדוח שפורסם ב־25 ביוני 2026 הם מעריכים שסולארי על בתים, עסקים וחוות ייצר כ־51 טרה־ואט־שעה בשנת הכספים של פקיסטן שהסתיימה ביוני 2025, כ־28% מהחשמל במדינה. שנתיים קודם, בשנה שהסתיימה ביוני 2023, הנתון היה כ־15 טרה־ואט־שעה, או 10%. באותן שנתיים הייצור ברשת ירד בכ־3% ומכירות הרשת לחקלאות ירדו בכ־38%.",
+        "אלה הערכות שנבנו מנתוני יבוא וממודלים, לא קריאות של מונים. הדוח עוקב אחרי כ־47 ג׳יגה־ואט של פאנלים סולאריים שסין ייצאה לפקיסטן עד יוני 2025 ומתייחס לכך כגבול עליון, כי פאנלים יכולים לשכב במחסנים או להישלח הלאה. את ההספק שהותקן בפועל הוא מעריך בכ־38 ג׳יגה־ואט, נתון של Renewables First. משלוחים מראים כמה השוק גדול. הם לא ספירה של מערכות פועלות.",
+        "לאנשים היו סיבות טובות לעבור. הפאנלים נעשו זולים מאוד בזמן שחשמל מהרשת היה יקר ולעיתים קרובות לא אמין. מאז המדיניות השתנתה. הרגולטור של משק החשמל בפקיסטן, NEPRA, פרסם ב־9 בפברואר 2026 תקנות חדשות לצרכנים־יצרנים שמחליפות מונה נטו בחשבון נטו ללקוחות חדשים, כך שחשמל שנלקח מהרשת וחשמל שמוחזר אליה כבר לא מתקזזים אחד מול אחד. הסכמים קיימים שומרים על התנאים שלהם עד שהם פוקעים, וחוזים חדשים נמשכים חמש שנים במקום שבע, כך דיווחה העיתונות בפקיסטן.",
+        "השאלה הקשה עכשיו היא מי משלם על הקווים כשחלק מהלקוחות קונים פחות יחידות ביום אבל עדיין נשענים על הרשת בלילה. לקוחות שלא יכולים להרשות לעצמם מערכת עלולים לשאת בחלק גדול יותר מהעלות הקבועה.",
+        "הדרך של ישראל שונה: הסולארי על הגגות כאן מחובר ברובו לרשת ונספר על ידי רשות החשמל. מה שפקיסטן מראה הוא מה קורה כשחלק גדול מהמערכת גדל במקום שבו אף אחד לא מודד. ספירה של ייצור מאחורי המונה, ובדיקה של מי נושא בעלות כשהתעריפים משתנים, חשובות בכל מדינה שבה הגגות מתמלאים מהר.",
+        "מה SPFI עוד לא יודעת: כמה סולארי מבוזר פקיסטן הוסיפה מאז יוני 2025; כמה מערכות מחוברות לרשת וכמה פועלות לבד; מה החשבון נטו עשה להתקנות חדשות; והאם נתונים רשמיים ממונים יאשרו את הערכות המודל."
+      ]
+    },
+    "type": {
+      "en": "Data story",
+      "he": "סיפור נתונים"
+    },
+    "date": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/",
+        "name": "Ember and Renewables First — the solarisation of Pakistan's energy economy, 25 Jun 2026 (CC BY-SA)"
+      },
+      {
+        "url": "https://nepra.org.pk/Legislation/3-Reg/3.35%20NEPRA%20%20Prosumer%20Regulations%202026/NEPRA%20Prosumer%20Regulations%20(SRO%20251(I)2026)%2009-02-26.PDF",
+        "name": "NEPRA — Prosumer Regulations 2026, SRO 251(I)/2026, 9 Feb 2026"
+      },
+      {
+        "url": "https://tribune.com.pk/story/2591628/nepra-rolls-out-new-regulations-abolishing-net-metering",
+        "name": "Express Tribune — NEPRA rolls out new regulations abolishing net metering, Feb 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "columns",
+        "title": {
+          "en": "Electricity from rooftop and farm solar in Pakistan, estimated",
+          "he": "חשמל מסולארי על גגות וחוות בפקיסטן, הערכה"
+        },
+        "subtitle": {
+          "en": "Terawatt-hours a year and share of the country's generation, financial years to June",
+          "he": "טרה־ואט־שעה בשנה וחלק מהייצור במדינה, שנות כספים שמסתיימות ביוני"
+        },
+        "unit": {
+          "en": "TWh",
+          "he": "TWh"
+        },
+        "points": [
+          {
+            "label": {
+              "en": "FY2023",
+              "he": "שנת 2023"
+            },
+            "value": 15,
+            "display": {
+              "en": "about 15 (10%)",
+              "he": "כ־15 (10%)"
+            },
+            "tone": "context"
+          },
+          {
+            "label": {
+              "en": "FY2025",
+              "he": "שנת 2025"
+            },
+            "value": 51,
+            "display": {
+              "en": "about 51 (28%)",
+              "he": "כ־51 (28%)"
+            },
+            "tone": "accent"
+          }
+        ],
+        "note": {
+          "en": "Modelled estimates, not meter readings.",
+          "he": "הערכות מודל, לא קריאות מונים."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Ember and Renewables First, 25 Jun 2026",
+              "he": "‏Ember ו־Renewables First, ‏25 ביוני 2026"
+            },
+            "url": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 2,
+        "kind": "figures",
+        "title": {
+          "en": "Shipped is not the same as installed",
+          "he": "מה שנשלח הוא לא מה שהותקן"
+        },
+        "subtitle": {
+          "en": "Solar panel capacity, gigawatts, to June 2025. Two different measures, not on one scale.",
+          "he": "הספק פאנלים סולאריים, ג׳יגה־ואט, עד יוני 2025. שני מדדים שונים, לא על אותה סקאלה."
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Pakistan",
+              "he": "פקיסטן"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "about 47 GW",
+                  "he": "כ־47 ג׳יגה־ואט"
+                },
+                "label": {
+                  "en": "Chinese panel exports to Pakistan, cumulative",
+                  "he": "יצוא פאנלים מסין לפקיסטן, מצטבר"
+                },
+                "tone": "context",
+                "note": {
+                  "en": "An upper bound",
+                  "he": "גבול עליון"
+                }
+              },
+              {
+                "value": {
+                  "en": "about 38 GW",
+                  "he": "כ־38 ג׳יגה־ואט"
+                },
+                "label": {
+                  "en": "Estimated distributed solar actually installed",
+                  "he": "הערכה של הסולארי המבוזר שהותקן בפועל"
+                },
+                "tone": "accent",
+                "note": {
+                  "en": "Renewables First estimate",
+                  "he": "הערכה של Renewables First"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Ember and Renewables First, 25 Jun 2026",
+              "he": "‏Ember ו־Renewables First, ‏25 ביוני 2026"
+            },
+            "url": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "pears-under-solar-canopies",
     "topic": "agripv",
     "title": {
@@ -16341,6 +16747,236 @@
     ],
     "glossary": [],
     "images": []
+  },
+  {
+    "id": "quaise-google-geothermal-oregon-obsidian",
+    "topic": "research",
+    "title": {
+      "en": "Quaise has a buyer for its Oregon geothermal plant. Now it has to prove the wells",
+      "he": "ל־Quaise יש קונה לתחנה הגאותרמית שלה באורגון. עכשיו היא צריכה להוכיח את הבארות"
+    },
+    "excerpt": {
+      "en": "Google agreed in November to buy 50 MW from Quaise's planned Project Obsidian in Oregon, from as early as 2030. The first phase uses ordinary drilling. The millimetre-wave drilling that made Quaise known is planned only for a later phase.",
+      "he": "גוגל הסכימה בנובמבר לקנות 50 מגה־ואט מפרויקט Obsidian המתוכנן של Quaise באורגון, כבר מ־2030 לכל המוקדם. השלב הראשון משתמש בקידוח רגיל. קידוח הגלים המילימטריים שבזכותו Quaise מוכרת מתוכנן רק לשלב מאוחר יותר."
+    },
+    "body": {
+      "en": [
+        "On 17 November 2026, Quaise Energy signed a 50 MW power purchase agreement with Google for Project Obsidian, a geothermal plant it plans in Oregon, ThinkGeoEnergy reported. The power would supply Google's data centre operations in The Dalles from as early as 2030. None of it is being delivered today. A purchase agreement is a customer's promise to buy, not a working plant.",
+        "The project has two stories, and they need different evidence. Quaise is known for millimetre-wave drilling, which uses high-frequency electromagnetic energy to remove rock by heating it instead of grinding it. But the first 50 MW phase of Obsidian uses conventional drilling. The company says the second phase, of about 250 MW, would be the first to use the new method.",
+        "Drilling of the first confirmation well began in July 2026, Quaise said at a conference in September, as reported by EurekAlert in October. The well is planned to reach about 15,000 feet, almost 4.6 kilometres, where the rock is up to about 400°C. It is being drilled conventionally, and its job is to confirm the temperature and the rock's properties. No results had been published when SPFI checked.",
+        "Phase one is planned as seven wells, including the confirmation well: two systems of three wells each, with two production wells around one injection well. The hotter system targets rock averaging about 365°C. The aim is more than 50 MW to the grid by 2030. Quaise is also one of five companies selected for a US Department of Energy award of up to $25 million.",
+        "What a buyer like Google wants is power on cold, dark and windless hours. A geothermal plant could supply those hours next to solar and storage without first charging. But hot rock alone does not prove a plant. The evidence that would count is a well test that shows steady flow, proof that water can circulate through the rock for years, the cost of each finished well, and how the project handles the risk of small earthquakes caused by injection.",
+        "For Israel, the question is about grid planning, not geology, since the rock under Oregon tells us nothing about the rock here. If steady clean power were available, how much storage would it actually replace? Oregon's first task is to show that the promised supply exists at the plant's boundary.",
+        "What SPFI does not know yet: the measured temperature and flow at the confirmation well; the cost per well and per MWh; whether the 2030 date holds; and when millimetre-wave drilling will be used in a deep production well."
+      ],
+      "he": [
+        "ב־17 בנובמבר 2026 חתמה Quaise Energy על הסכם לרכישת חשמל של 50 מגה־ואט עם גוגל עבור Project Obsidian, תחנה גאותרמית שהיא מתכננת באורגון, כך דיווח ThinkGeoEnergy. החשמל אמור להזין את פעילות מרכזי הנתונים של גוגל בדאלס, כבר מ־2030 לכל המוקדם. כרגע לא מסופק ממנו דבר. הסכם רכישה הוא הבטחה של לקוח לקנות, לא תחנה פועלת.",
+        "בפרויקט יש שני סיפורים, והם צריכים ראיות שונות. Quaise מוכרת בזכות קידוח בגלים מילימטריים, שמשתמש באנרגיה אלקטרומגנטית בתדר גבוה כדי להסיר סלע בחימום במקום לטחון אותו. אבל השלב הראשון של Obsidian, בהספק 50 מגה־ואט, משתמש בקידוח רגיל. לפי החברה, השלב השני, בהספק של כ־250 מגה־ואט, יהיה הראשון שישתמש בשיטה החדשה.",
+        "קידוח באר האימות הראשונה התחיל ביולי 2026, כך אמרה Quaise בכנס בספטמבר, כפי שדווח ב־EurekAlert באוקטובר. הבאר מתוכננת להגיע לעומק של כ־15,000 רגל, כמעט 4.6 קילומטר, שם הסלע מגיע לכ־400 מעלות צלזיוס. היא נקדחת בשיטה רגילה, ותפקידה לאשר את הטמפרטורה ואת תכונות הסלע. כש־SPFI בדקה, עוד לא פורסמו תוצאות.",
+        "השלב הראשון מתוכנן כשבע בארות, כולל באר האימות: שתי מערכות של שלוש בארות כל אחת, עם שתי בארות הפקה סביב באר הזרקה אחת. המערכת החמה יותר מכוונת לסלע בטמפרטורה ממוצעת של כ־365 מעלות. המטרה היא יותר מ־50 מגה־ואט לרשת עד 2030. Quaise היא גם אחת מחמש חברות שנבחרו למענק של משרד האנרגיה האמריקאי בהיקף של עד 25 מיליון דולר.",
+        "מה שקונה כמו גוגל רוצה הוא חשמל בשעות קרות, חשוכות וללא רוח. תחנה גאותרמית יכולה לספק את השעות האלה לצד סולארי ואגירה בלי שצריך לטעון אותה קודם. אבל סלע חם לבדו לא מוכיח תחנה. הראיות שייחשבו הן מבחן באר שמראה זרימה יציבה, הוכחה שמים יכולים לזרום דרך הסלע במשך שנים, העלות של כל באר גמורה, והאופן שבו הפרויקט מתמודד עם הסיכון לרעידות אדמה קטנות שנגרמות מההזרקה.",
+        "בישראל השאלה היא על תכנון הרשת, לא על גאולוגיה, כי הסלע מתחת לאורגון לא מלמד דבר על הסלע כאן. אם היה זמין חשמל נקי ויציב, כמה אגירה הוא היה מחליף בפועל? המשימה הראשונה של אורגון היא להראות שהאספקה שהובטחה קיימת בגבול התחנה.",
+        "מה SPFI עוד לא יודעת: מה הטמפרטורה והזרימה שנמדדו בבאר האימות; מה העלות לכל באר ולכל מגה־ואט־שעה; האם מועד 2030 יעמוד; ומתי ישתמשו בקידוח בגלים מילימטריים בבאר הפקה עמוקה."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.thinkgeoenergy.com/quaise-energy-signs-50-mw-ppa-with-google-for-superhot-geothermal-power/",
+        "name": "ThinkGeoEnergy — Quaise Energy signs 50 MW PPA with Google for superhot geothermal power, 17 Nov 2026"
+      },
+      {
+        "url": "https://www.eurekalert.org/news-releases/1146997",
+        "name": "EurekAlert — Quaise presents Project Obsidian development plans, 8 Oct 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 3,
+        "kind": "status",
+        "title": {
+          "en": "Project Obsidian: what is done and what is still a plan",
+          "he": "Project Obsidian: מה נעשה ומה עדיין תוכנית"
+        },
+        "subtitle": {
+          "en": "As reported by Quaise, December 2026",
+          "he": "כפי שדיווחה Quaise, דצמבר 2026"
+        },
+        "items": [
+          {
+            "group": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "name": {
+              "en": "Google purchase agreement",
+              "he": "הסכם רכישה עם גוגל"
+            },
+            "date": {
+              "en": "17 Nov 2026",
+              "he": "17 בנובמבר 2026"
+            },
+            "status": {
+              "en": "Signed",
+              "he": "נחתם"
+            },
+            "tone": "in-force",
+            "facts": [
+              {
+                "label": {
+                  "en": "Size",
+                  "he": "גודל"
+                },
+                "value": {
+                  "en": "50 MW",
+                  "he": "‏50 מגה־ואט"
+                }
+              }
+            ]
+          },
+          {
+            "group": {
+              "en": "Under way",
+              "he": "בביצוע"
+            },
+            "name": {
+              "en": "First confirmation well",
+              "he": "באר אימות ראשונה"
+            },
+            "date": {
+              "en": "Drilling since Jul 2026",
+              "he": "בקידוח מיולי 2026"
+            },
+            "status": {
+              "en": "No results yet",
+              "he": "עוד אין תוצאות"
+            },
+            "tone": "accent",
+            "facts": [
+              {
+                "label": {
+                  "en": "Target depth",
+                  "he": "עומק מתוכנן"
+                },
+                "value": {
+                  "en": "about 15,000 ft",
+                  "he": "כ־15,000 רגל"
+                }
+              },
+              {
+                "label": {
+                  "en": "Rock",
+                  "he": "סלע"
+                },
+                "value": {
+                  "en": "up to about 400°C",
+                  "he": "עד כ־400 מעלות"
+                }
+              }
+            ],
+            "statusNote": {
+              "en": "Conventional drilling",
+              "he": "קידוח רגיל"
+            }
+          },
+          {
+            "group": {
+              "en": "Planned",
+              "he": "מתוכנן"
+            },
+            "name": {
+              "en": "Phase 1 plant",
+              "he": "תחנה, שלב 1"
+            },
+            "date": {
+              "en": "As early as 2030",
+              "he": "לכל המוקדם 2030"
+            },
+            "status": {
+              "en": "Planned",
+              "he": "מתוכנן"
+            },
+            "tone": "context",
+            "facts": [
+              {
+                "label": {
+                  "en": "Size",
+                  "he": "גודל"
+                },
+                "value": {
+                  "en": "over 50 MW",
+                  "he": "יותר מ־50 מגה־ואט"
+                }
+              },
+              {
+                "label": {
+                  "en": "Wells",
+                  "he": "בארות"
+                },
+                "value": {
+                  "en": "7",
+                  "he": "7"
+                }
+              }
+            ],
+            "statusNote": {
+              "en": "Conventional drilling",
+              "he": "קידוח רגיל"
+            }
+          },
+          {
+            "group": {
+              "en": "Planned",
+              "he": "מתוכנן"
+            },
+            "name": {
+              "en": "Phase 2",
+              "he": "שלב 2"
+            },
+            "date": {
+              "en": "Date not published",
+              "he": "לא פורסם מועד"
+            },
+            "status": {
+              "en": "Planned",
+              "he": "מתוכנן"
+            },
+            "tone": "context",
+            "facts": [
+              {
+                "label": {
+                  "en": "Size",
+                  "he": "גודל"
+                },
+                "value": {
+                  "en": "about 250 MW",
+                  "he": "כ־250 מגה־ואט"
+                }
+              }
+            ],
+            "statusNote": {
+              "en": "First planned use of millimetre-wave drilling",
+              "he": "השימוש המתוכנן הראשון בקידוח גלים מילימטריים"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "ThinkGeoEnergy, 17 Nov 2026; EurekAlert, 8 Oct 2026",
+              "he": "‏ThinkGeoEnergy, ‏17 בנובמבר 2026; ‏EurekAlert, ‏8 באוקטובר 2026"
+            },
+            "url": "https://www.eurekalert.org/news-releases/1146997"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "rahat-pvt-solar-heat-power-tender",
@@ -27604,6 +28240,207 @@
     ]
   },
   {
+    "id": "swiss-solar-between-rails-first-year",
+    "topic": "research",
+    "title": {
+      "en": "Solar panels between the rails: a Swiss pilot's first year, and why maintenance is the real test",
+      "he": "פאנלים סולאריים בין המסילות: השנה הראשונה של פיילוט שווייצרי, ולמה התחזוקה היא המבחן האמיתי"
+    },
+    "excerpt": {
+      "en": "On a 100-metre stretch of track in western Switzerland, trains run over 48 removable solar panels. The company reports more than 16,000 kWh in its first year and no glare complaints. The pilot runs to 2028, and a researcher says the technology does not yet suit long sections.",
+      "he": "על קטע מסילה של 100 מטר במערב שווייץ עוברות רכבות מעל 48 פאנלים סולאריים נשלפים. החברה מדווחת על יותר מ־16,000 קוט״ש בשנה הראשונה ועל אפס תלונות על סנוור. הפיילוט נמשך עד 2028, וחוקר אומר שהטכנולוגיה עוד לא מתאימה לקטעים ארוכים."
+    },
+    "body": {
+      "en": [
+        "Near Buttes station in the canton of Neuchâtel, trains on a local line run over a strip of solar panels laid between the rails. The Swiss start-up Sun-Ways and the regional rail operator transN switched the pilot on in April 2025. It has 48 panels of 380 watts each along about 100 metres of track, about 18 kWp in all, according to SNCF, which joined the project. The power goes into the local grid, not into the trains.",
+        "The panels are made to come out. Rail lines need regular inspection and repair, and an array that blocks the track would be a poor railway asset however much power it makes. Swissinfo reported in June that a module can be removed in about ten minutes and that the air pushed by passing trains helps clear dust. The array was out of service for about a month in its first year.",
+        "After a year, Sun-Ways says the section has fed more than 16,000 kWh into the grid, the yearly use of three to four households according to SRF, while more than 11,000 trains passed over it. SRF also reported that transN has had no complaints of glare from train crews, often cited as the main risk. These are the company's and operator's figures, not an independent audit.",
+        "Switzerland's Federal Office of Transport set the pilot at three years. SNCF signed an agreement with Sun-Ways in February 2026 and describes its own evaluation running until April 2028, including the effect on track maintenance. Swissinfo reported talks with Italy's rail network manager and a pilot in South Korea.",
+        "Not everyone sees a quick route to scale. Julien Pouget of the University of Applied Sciences of Western Switzerland told 24 Heures, as quoted by SRF, that the current technology is not suited to sections longer than 500 metres, and that the main challenge is converting the power to high voltage so it can travel. Sun-Ways estimates that the Swiss network could produce up to 1 TWh a year, about 2% of Swiss use. That is the company's estimate, not a plan.",
+        "For Israel, the comparison is not track against open field. Israel Railways also has roofs, depots and parking areas where panels never have to be lifted for a train crew. A fair test sets those options side by side: yearly energy, maintenance windows lost, time to remove and replace panels, cleaning, and behaviour on a busier line.",
+        "What SPFI does not know yet: the section's measured yield per kWp over a full year; what the pilot cost and what a kilometre would cost; how the panels behave on lines with heavier and faster traffic; and whether the Federal Office of Transport will approve the system for wider use before 2028."
+      ],
+      "he": [
+        "ליד תחנת בוט בקנטון נשאטל עוברות רכבות של קו מקומי מעל רצועת פאנלים סולאריים שמונחת בין המסילות. חברת ההזנק השווייצרית Sun-Ways ומפעילת הרכבות האזורית transN הפעילו את הפיילוט באפריל 2025. יש בו 48 פאנלים של 380 ואט כל אחד לאורך כ־100 מטר של מסילה, כ־18 קילו־ואט־שיא בסך הכול, לפי SNCF, שהצטרפה לפרויקט. החשמל נכנס לרשת המקומית, לא לרכבות.",
+        "הפאנלים בנויים כך שאפשר להוציא אותם. מסילות צריכות בדיקה ותיקון קבועים, ומערך שחוסם את המסילה יהיה נכס רכבתי גרוע, לא משנה כמה חשמל הוא מייצר. Swissinfo דיווח ביוני שאפשר להוציא פאנל תוך כעשר דקות, ושזרם האוויר שהרכבות דוחפות עוזר לנקות אבק. בשנה הראשונה המערך היה מושבת כחודש.",
+        "אחרי שנה, Sun-Ways אומרת שהקטע הזין לרשת יותר מ־16,000 קוט״ש, הצריכה השנתית של שלושה עד ארבעה משקי בית לפי SRF, ובזמן הזה עברו מעליו יותר מ־11,000 רכבות. SRF דיווח גם ש־transN לא קיבלה תלונות על סנוור מצוותי הרכבות, סיכון שמוזכר לעיתים קרובות כעיקרי. אלה נתונים של החברה ושל המפעילה, לא ביקורת עצמאית.",
+        "המשרד הפדרלי לתחבורה בשווייץ קבע לפיילוט שלוש שנים. SNCF חתמה על הסכם עם Sun-Ways בפברואר 2026 ומתארת הערכה משלה עד אפריל 2028, כולל ההשפעה על תחזוקת המסילה. Swissinfo דיווח על שיחות עם מנהלת רשת הרכבות של איטליה ועל פיילוט בדרום קוריאה.",
+        "לא כולם רואים דרך מהירה להגדלה. ז׳וליאן פוז׳ה מהמכללה האוניברסיטאית למדעים יישומיים של מערב שווייץ אמר ל־24 Heures, כפי שציטט SRF, שהטכנולוגיה הנוכחית לא מתאימה לקטעים ארוכים מ־500 מטר, ושהאתגר העיקרי הוא להמיר את החשמל למתח גבוה כדי שיוכל לעבור מרחק. Sun-Ways מעריכה שרשת הרכבות השווייצרית יכולה לייצר עד 1 טרה־ואט־שעה בשנה, כ־2% מהצריכה בשווייץ. זו הערכה של החברה, לא תוכנית.",
+        "בישראל, ההשוואה היא לא מסילה מול שדה פתוח. לרכבת ישראל יש גם גגות, מוסכים וחניונים שבהם אף פעם לא צריך להרים פאנל בשביל צוות רכבת. מבחן הוגן מעמיד את האפשרויות האלה זו לצד זו: אנרגיה שנתית, חלונות תחזוקה שאבדו, זמן הוצאה והחזרה של פאנלים, ניקוי, והתנהגות בקו עמוס יותר.",
+        "מה SPFI עוד לא יודעת: מה הייצור הנמדד של הקטע לכל קילו־ואט־שיא לאורך שנה מלאה; כמה עלה הפיילוט וכמה יעלה קילומטר; איך הפאנלים מתנהגים בקווים עם תנועה כבדה ומהירה יותר; והאם המשרד הפדרלי לתחבורה יאשר את המערכת לשימוש רחב יותר לפני 2028."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.groupe-sncf.com/en/innovation/solar-power-between-rails",
+        "name": "SNCF — the world's first solar power plant on a working rail line, 4 Feb 2026"
+      },
+      {
+        "url": "https://www.swissinfo.ch/eng/emissions-reduction/solar-energy-from-railways-shows-first-positive-results-in-switzerland/91628036",
+        "name": "Swissinfo — solar energy from railways shows first positive results in Switzerland, 23 Jun 2026"
+      },
+      {
+        "url": "https://www.srf.ch/news/dialog/schweizer-pionierprojekt-solarenergie-zwischen-bahngleisen-erste-positive-bilanz",
+        "name": "SRF — Swiss pioneer project, solar energy between the rails: first positive results, 29 Jun 2026 (German)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "figures",
+        "title": {
+          "en": "The Buttes pilot in numbers",
+          "he": "הפיילוט בבוט במספרים"
+        },
+        "subtitle": {
+          "en": "Reported by the company, the operator and SNCF; not independently audited",
+          "he": "כפי שדיווחו החברה, המפעילה ו־SNCF; לא נבדק באופן עצמאי"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "The installation",
+              "he": "המתקן"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "100 m",
+                  "he": "100 מ׳"
+                },
+                "label": {
+                  "en": "Length of track covered",
+                  "he": "אורך המסילה המכוסה"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "48 × 380 W",
+                  "he": "‏48 × 380 ואט"
+                },
+                "label": {
+                  "en": "Removable panels between the rails",
+                  "he": "פאנלים נשלפים בין המסילות"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "about 18 kWp",
+                  "he": "כ־18 קילו־ואט־שיא"
+                },
+                "label": {
+                  "en": "Total capacity",
+                  "he": "הספק כולל"
+                },
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "The first year, to June 2026",
+              "he": "השנה הראשונה, עד יוני 2026"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "over 16,000 kWh",
+                  "he": "יותר מ־16,000 קוט״ש"
+                },
+                "label": {
+                  "en": "Fed into the local grid since 20 May 2025",
+                  "he": "הוזנו לרשת המקומית מאז 20 במאי 2025"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "over 11,000",
+                  "he": "יותר מ־11,000"
+                },
+                "label": {
+                  "en": "Trains that passed over the panels",
+                  "he": "רכבות שעברו מעל הפאנלים"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "about 1 month",
+                  "he": "כחודש"
+                },
+                "label": {
+                  "en": "Time out of service",
+                  "he": "זמן השבתה"
+                },
+                "tone": "warm"
+              },
+              {
+                "value": {
+                  "en": "about 10 min",
+                  "he": "כ־10 דקות"
+                },
+                "label": {
+                  "en": "To remove one panel",
+                  "he": "להוצאת פאנל אחד"
+                },
+                "tone": "context"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "What comes next",
+              "he": "מה הלאה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "3 years",
+                  "he": "3 שנים"
+                },
+                "label": {
+                  "en": "Pilot length set by the Federal Office of Transport",
+                  "he": "משך הפיילוט שקבע המשרד הפדרלי לתחבורה"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "April 2028",
+                  "he": "אפריל 2028"
+                },
+                "label": {
+                  "en": "End of SNCF's evaluation",
+                  "he": "סוף ההערכה של SNCF"
+                },
+                "tone": "context"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "SNCF, 4 Feb 2026; Swissinfo, 23 Jun 2026; SRF, 29 Jun 2026",
+              "he": "‏SNCF, ‏4 בפברואר 2026; ‏Swissinfo, ‏23 ביוני 2026; ‏SRF, ‏29 ביוני 2026"
+            },
+            "url": "https://www.swissinfo.ch/eng/emissions-reduction/solar-energy-from-railways-shows-first-positive-results-in-switzerland/91628036"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "tandem-module-record",
     "topic": "research",
     "title": {
@@ -28974,6 +29811,332 @@
           "status": "cleared",
           "note": "SPFI original chart from public data"
         }
+      }
+    ]
+  },
+  {
+    "id": "us-plug-in-solar-ten-states-new-york-veto",
+    "topic": "industry",
+    "title": {
+      "en": "US plug-in solar: ten states have laws, six are in force, and New York said no",
+      "he": "סולארי בתקע בארה״ב: לעשר מדינות יש חוק, בשש הוא כבר בתוקף, וניו יורק אמרה לא"
+    },
+    "excerpt": {
+      "en": "Small solar kits that feed a home through a wall socket are becoming a legal category in the US. Ten states have passed laws, but only six are in force, and New York's governor vetoed the state's bill on 19 December.",
+      "he": "ערכות סולאריות קטנות שמזינות את הבית דרך שקע בקיר הופכות בארה״ב לקטגוריה חוקית. עשר מדינות חוקקו חוק, אבל רק בשש הוא בתוקף, ומושלת ניו יורק הטילה וטו על הצעת החוק של המדינה ב־19 בדצמבר."
+    },
+    "body": {
+      "en": [
+        "Plug-in solar, a kit of one or two panels that feeds a home through an ordinary wall socket, is turning into a legal category in the United States. Electrek counted ten states with laws on the books on 21 December, two days after New York's governor, Kathy Hochul, vetoed the state's SUNNY Act. Both chambers passed the bill in May. It would have allowed systems of up to 1,200 watts that are certified as a complete system. Hochul cited older building wiring and safety, Electrek and solar.com reported.",
+        "A bill that passed, a law that was signed and a law that is in force are three different things. Going by the state tracker of Bright Saver, a group that campaigns for these laws, and the state records SPFI could open, six states already have rules in force: Utah since 7 May 2025, Maryland and Vermont since 1 July 2026, Maine since 15 July 2026, Colorado since 12 August 2026 and Connecticut since 1 October 2026. Four more start in 2027: California, New Hampshire and Virginia on 1 January and New Jersey on 1 March. Washington, D.C. also has a law but is not a state, which is why some counts say ten and others eleven.",
+        "Sources do not always agree on dates. Bright Saver gives 12 August 2026 for Colorado, and another tracker, SolarRoost, gives the same date for the main rules and 1 January 2027 for the parts on home-owner covenants and sales. A third, solcountry, lists Colorado as starting on 1 January 2027. SPFI uses the earlier date with that caveat.",
+        "Starting does not always mean a household can plug in on that day. In New Hampshire, the City of Dover warned in September that use is not legal until the state's Department of Energy certifies a nationally recognised safety standard, after which the building code is amended. In Virginia, the law that starts on 1 January caps output at 1,200 watts per customer, requires a device certified by a recognised testing laboratory, and asks the customer to send the utility a notice before installing it. The utility has 15 days to answer.",
+        "Most states set the cap at 1,200 watts. Colorado allows up to 1,920 watts, according to Bright Saver. In each case the law covers a complete, compliant kit, not any panel with a plug. Local wiring, building and tenancy rules can still apply.",
+        "SPFI's comparison of Germany and Israel showed why the category matters even though each kit is small: in Germany, plug-in kits are a large share of new solar systems and a small share of new megawatts. Israel has no plug-in route today. The Energy Ministry's draft 2035 plan says only that it will examine one.",
+        "What SPFI does not know yet: whether New York's legislature will try to override the veto or send a revised bill; when New Hampshire will certify a standard; how many kits have been sold or connected in the six states where the rules are in force; and whether certified kits are on sale in each state on the day its law starts."
+      ],
+      "he": [
+        "סולארי בתקע, ערכה של פאנל אחד או שניים שמזינה את הבית דרך שקע רגיל בקיר, הופך בארה״ב לקטגוריה חוקית. Electrek מנה ב־21 בדצמבר עשר מדינות שיש בהן חוק, יומיים אחרי שמושלת ניו יורק, קתי הוקול, הטילה וטו על חוק SUNNY של המדינה. שני בתי המחוקקים העבירו את הצעת החוק במאי. היא הייתה מתירה מערכות של עד 1,200 ואט שקיבלו אישור כמערכת שלמה. הוקול נימקה את הוטו בחיווט ישן בבניינים ובבטיחות, כך דיווחו Electrek ו־solar.com.",
+        "הצעת חוק שעברה, חוק שנחתם וחוק שנכנס לתוקף הם שלושה דברים שונים. לפי מעקב המדינות של Bright Saver, ארגון שפועל לקידום החוקים האלה, והרשומות של המדינות ש־SPFI הצליחה לפתוח, בשש מדינות הכללים כבר בתוקף: יוטה מאז 7 במאי 2025, מרילנד וורמונט מאז 1 ביולי 2026, מיין מאז 15 ביולי 2026, קולורדו מאז 12 באוגוסט 2026 וקונטיקט מאז 1 באוקטובר 2026. ארבע נוספות מתחילות ב־2027: קליפורניה, ניו המפשייר ווירג׳יניה ב־1 בינואר וניו ג׳רזי ב־1 במרץ. גם לוושינגטון הבירה יש חוק, אבל היא לא מדינה, ולכן יש ספירות שמגיעות לעשר ויש שמגיעות לאחת עשרה.",
+        "המקורות לא תמיד מסכימים על התאריכים. Bright Saver נותן לקולורדו את 12 באוגוסט 2026, ומעקב אחר, SolarRoost, נותן את אותו תאריך לכללים העיקריים ואת 1 בינואר 2027 לחלקים שעוסקים בתקנוני דיירים ובמכירה. מעקב שלישי, solcountry, מציין שקולורדו מתחילה ב־1 בינואר 2027. SPFI משתמשת בתאריך המוקדם, עם ההסתייגות הזו.",
+        "כניסה לתוקף לא תמיד אומרת שמשק בית יכול לחבר ערכה באותו יום. בניו המפשייר הזהירה העיר דובר בספטמבר שהשימוש לא חוקי עד שמשרד האנרגיה של המדינה יאשר תקן בטיחות מוכר ברמה הלאומית, ורק אחר כך יתוקן חוק הבנייה. בווירג׳יניה, החוק שנכנס לתוקף ב־1 בינואר מגביל את ההספק ל־1,200 ואט לצרכן, דורש מכשיר שאושר במעבדת בדיקה מוכרת, ומחייב את הצרכן לשלוח לחברת החשמל הודעה לפני ההתקנה. לחברת החשמל יש 15 ימים להשיב.",
+        "ברוב המדינות התקרה היא 1,200 ואט. קולורדו מתירה עד 1,920 ואט, לפי Bright Saver. בכל המקרים החוק חל על ערכה שלמה שעומדת בדרישות, לא על כל פאנל עם תקע. כללי חיווט, בנייה ושכירות מקומיים עדיין יכולים לחול.",
+        "ההשוואה של SPFI בין גרמניה לישראל הראתה למה הקטגוריה חשובה גם כשכל ערכה קטנה: בגרמניה ערכות בתקע הן חלק גדול מהמערכות הסולאריות החדשות וחלק קטן מהמגה־ואטים החדשים. בישראל אין היום מסלול לסולארי בתקע. טיוטת התוכנית של משרד האנרגיה ל־2035 אומרת רק שהמשרד יבחן מסלול כזה.",
+        "מה SPFI עוד לא יודעת: האם בית המחוקקים של ניו יורק ינסה לעקוף את הוטו או יגיש הצעת חוק מתוקנת; מתי ניו המפשייר תאשר תקן; כמה ערכות נמכרו או חוברו בשש המדינות שבהן הכללים בתוקף; והאם ערכות מאושרות נמכרות בכל מדינה כבר ביום שבו החוק שלה נכנס לתוקף."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/",
+        "name": "Electrek — 10 states have adopted plug-in solar; New York just said no, 21 Dec 2026"
+      },
+      {
+        "url": "https://www.solar.com/learn/plug-in-solar-new-york/",
+        "name": "solar.com — plug-in solar in New York: what the SUNNY Act would have allowed, Dec 2026"
+      },
+      {
+        "url": "https://www.brightsaver.org/state-tracker",
+        "name": "Bright Saver — plug-in solar state tracker, checked 22 Dec 2026"
+      },
+      {
+        "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/dover-energy-commission-electrical-inspector-urge-caution-for-plug-in-solar-generation-systems.html",
+        "name": "City of Dover, New Hampshire — energy commission and electrical inspector urge caution on plug-in solar, 2 Sep 2026"
+      },
+      {
+        "url": "https://law.lis.virginia.gov/vacodeupdates/title56/section56-596.8/",
+        "name": "Code of Virginia § 56-596.8 — plug-in solar devices, effective 1 Jan 2027"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-germany-plug-in-solar-israel-route/",
+        "name": "SPFI — Germany's plug-in solar and the route Israel does not have yet"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "status",
+        "title": {
+          "en": "Ten states have plug-in solar laws; six are in force",
+          "he": "לעשר מדינות יש חוק לסולארי בתקע; בשש הוא בתוקף"
+        },
+        "subtitle": {
+          "en": "Date each state's main rules start, as listed on 22 December 2026",
+          "he": "התאריך שבו הכללים העיקריים של כל מדינה נכנסים לתוקף, כפי שפורסם ב־22 בדצמבר 2026"
+        },
+        "items": [
+          {
+            "group": {
+              "en": "Rules in force",
+              "he": "כללים בתוקף"
+            },
+            "name": {
+              "en": "Utah",
+              "he": "יוטה"
+            },
+            "date": {
+              "en": "7 May 2025",
+              "he": "7 במאי 2025"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Rules in force",
+              "he": "כללים בתוקף"
+            },
+            "name": {
+              "en": "Maryland",
+              "he": "מרילנד"
+            },
+            "date": {
+              "en": "1 Jul 2026",
+              "he": "1 ביולי 2026"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Rules in force",
+              "he": "כללים בתוקף"
+            },
+            "name": {
+              "en": "Vermont",
+              "he": "ורמונט"
+            },
+            "date": {
+              "en": "1 Jul 2026",
+              "he": "1 ביולי 2026"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Rules in force",
+              "he": "כללים בתוקף"
+            },
+            "name": {
+              "en": "Maine",
+              "he": "מיין"
+            },
+            "date": {
+              "en": "15 Jul 2026",
+              "he": "15 ביולי 2026"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Rules in force",
+              "he": "כללים בתוקף"
+            },
+            "name": {
+              "en": "Colorado",
+              "he": "קולורדו"
+            },
+            "date": {
+              "en": "12 Aug 2026",
+              "he": "12 באוגוסט 2026"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "tone": "in-force",
+            "facts": [],
+            "statusNote": {
+              "en": "One tracker lists 1 Jan 2027",
+              "he": "מעקב אחד מציין 1 בינואר 2027"
+            }
+          },
+          {
+            "group": {
+              "en": "Rules in force",
+              "he": "כללים בתוקף"
+            },
+            "name": {
+              "en": "Connecticut",
+              "he": "קונטיקט"
+            },
+            "date": {
+              "en": "1 Oct 2026",
+              "he": "1 באוקטובר 2026"
+            },
+            "status": {
+              "en": "In force",
+              "he": "בתוקף"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Law signed, not in force yet",
+              "he": "חוק נחתם, עוד לא בתוקף"
+            },
+            "name": {
+              "en": "California",
+              "he": "קליפורניה"
+            },
+            "date": {
+              "en": "1 Jan 2027",
+              "he": "1 בינואר 2027"
+            },
+            "status": {
+              "en": "Starts in 2027",
+              "he": "מתחיל ב־2027"
+            },
+            "tone": "context",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Law signed, not in force yet",
+              "he": "חוק נחתם, עוד לא בתוקף"
+            },
+            "name": {
+              "en": "New Hampshire",
+              "he": "ניו המפשייר"
+            },
+            "date": {
+              "en": "1 Jan 2027",
+              "he": "1 בינואר 2027"
+            },
+            "status": {
+              "en": "Starts in 2027",
+              "he": "מתחיל ב־2027"
+            },
+            "tone": "context",
+            "facts": [],
+            "statusNote": {
+              "en": "Use waits for a certified standard, per the City of Dover",
+              "he": "השימוש ממתין לתקן מאושר, לפי העיר דובר"
+            }
+          },
+          {
+            "group": {
+              "en": "Law signed, not in force yet",
+              "he": "חוק נחתם, עוד לא בתוקף"
+            },
+            "name": {
+              "en": "Virginia",
+              "he": "וירג׳יניה"
+            },
+            "date": {
+              "en": "1 Jan 2027",
+              "he": "1 בינואר 2027"
+            },
+            "status": {
+              "en": "Starts in 2027",
+              "he": "מתחיל ב־2027"
+            },
+            "tone": "context",
+            "facts": [],
+            "statusNote": {
+              "en": "Notice to the utility before installing",
+              "he": "הודעה לחברת החשמל לפני ההתקנה"
+            }
+          },
+          {
+            "group": {
+              "en": "Law signed, not in force yet",
+              "he": "חוק נחתם, עוד לא בתוקף"
+            },
+            "name": {
+              "en": "New Jersey",
+              "he": "ניו ג׳רזי"
+            },
+            "date": {
+              "en": "1 Mar 2027",
+              "he": "1 במרץ 2027"
+            },
+            "status": {
+              "en": "Starts in 2027",
+              "he": "מתחיל ב־2027"
+            },
+            "tone": "context",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Passed, then vetoed",
+              "he": "עבר, ואז הוטל וטו"
+            },
+            "name": {
+              "en": "New York",
+              "he": "ניו יורק"
+            },
+            "date": {
+              "en": "19 Dec 2026",
+              "he": "19 בדצמבר 2026"
+            },
+            "status": {
+              "en": "Vetoed",
+              "he": "וטו"
+            },
+            "tone": "warm",
+            "facts": []
+          }
+        ],
+        "note": {
+          "en": "Washington, D.C. also has a law and is left out because it is not a state.",
+          "he": "גם לוושינגטון הבירה יש חוק, והיא לא נכללת כי היא לא מדינה."
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Bright Saver state tracker; Electrek, 21 Dec 2026; City of Dover; Code of Virginia",
+              "he": "מעקב המדינות של Bright Saver; ‏Electrek, 21 בדצמבר 2026; העיר דובר; חוק וירג׳יניה"
+            },
+            "url": "https://www.brightsaver.org/state-tracker"
+          }
+        ]
       }
     ]
   },
