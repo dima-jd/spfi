@@ -9,7 +9,7 @@
 .calendar-hero p{max-width:740px;margin-block:8px 14px;color:var(--muted);font-size:18px}
 .calendar-hero a,.calendar-content a,.calendar-disclaimer a,.calendar-guides a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .calendar-snapshot{font-size:13px;color:var(--muted);margin-block:22px 6px}
-.calendar-disclaimer{padding:12px 16px;border-inline-start:3px solid var(--blue);background:#e9eeff;font-size:14px;max-width:100%}
+.calendar-disclaimer{padding:12px 16px;border-inline-start:3px solid var(--blue);background:#E5F0E4;font-size:14px;max-width:100%}
 .calendar-jumps{display:flex;flex-wrap:wrap;gap:8px;margin-block:20px 34px}
 .calendar-jumps a{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:3px;padding:8px 12px;font-size:13px;font-weight:600}
 .calendar-section{margin-block:32px 44px}
