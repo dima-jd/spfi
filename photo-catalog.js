@@ -2231,3 +2231,21 @@ Object.assign(assignments, {
   "google-minnesota-iron-air-battery-100-hours": "r92-google-minnesota-iron-air-battery-100-hours",
   "us-plug-in-solar-ten-states-new-york-veto": "r92-us-plug-in-solar-ten-states-new-york-veto"
 });
+
+// Round 102 (25 Dec 2026): City of Kobe photo, a different Japanese building from the two in the story
+Object.assign(photos, {
+  "r102-japan-power-gx-kobe-isogami": {
+    "src": "./assets/photos/r102-japan-power-gx-kobe-isogami.jpg",
+    "sourceUrl": "https://www.city.kobe.lg.jp/a73498/013086109305.html",
+    "credit": "City of Kobe",
+    "alt": {"en": "Rows of Sekisui Solar Film perovskite panels on the metal roof of Isogami Gymnasium in central Kobe, Japan, December 2026; a city installation, not the Osaka or Fukuoka buildings in this story", "he": "שורות של פאנלי פרובסקיט של Sekisui Solar Film על גג המתכת של אולם הספורט איסוגאמי במרכז קובה, יפן, דצמבר 2026; התקנה עירונית, לא הבניינים באוסקה ובפוקואוקה שבכתבה"},
+    "platform": "City of Kobe press release, 21 Dec 2026",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "City of Kobe photo in its press release of 21 Dec 2026, shown there without a third-party credit. Kobe's website terms (clause 7) let city content be reused under CC BY 4.0 with the source named and edits stated. Converted to JPEG by SPFI's researcher; SPFI checked the page and the photo on 25 Dec 2026. Context only: Kobe installed 5.28 kW of Sekisui film here, with generation planned from January 2027."
+  }
+});
+Object.assign(assignments, {
+  "japan-power-gx-perovskite-20000-sites": "r102-japan-power-gx-kobe-isogami"
+});
