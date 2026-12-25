@@ -163,3 +163,8 @@
 .legacy-unit-grid{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;max-width:500px}
 .legacy-unit-grid i{aspect-ratio:1;background:#dbe3de;border-radius:2px}.legacy-unit-grid i.on{background:#17664d}
 @media(max-width:480px){.chart-fallback-table :is(th,td){padding:6px}.chart-tooltip{font-size:.72rem}.legacy-bar{max-width:75%}}
+/* Keep mixed Latin units and numbers readable within RTL pages. */
+[dir=rtl] .spfi-chart :is(.figure-value,.columns-value,.bar-value,.m-total,.list-value,.legacy-bar-line b,.legacy-column-marks b,.legacy-stack span,.chart-fallback-table td){unicode-bidi:plaintext}
+[dir=rtl] .spfi-chart .dot-value{unicode-bidi:plaintext}
+.legacy-bar-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(3em,auto)}
+.legacy-bar{max-width:100%}
