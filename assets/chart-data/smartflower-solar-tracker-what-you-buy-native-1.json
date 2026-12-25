@@ -33,19 +33,19 @@
             "he": "4,000 עד 6,500 קוט״ש"
           },
           "label": {
-            "en": "Expected each year, by region",
-            "he": "צפוי בכל שנה, לפי אזור"
+            "en": "Expected each year, by region (FAQ now: to over 6,200)",
+            "he": "צפוי בכל שנה, לפי אזור (בשאלות הנפוצות היום: עד יותר מ־6,200)"
           },
           "tone": "context"
         },
         {
           "value": {
-            "en": "about 700 kg",
-            "he": "כ־700 ק״ג"
+            "en": "$44,950",
+            "he": "44,950 דולר"
           },
           "label": {
-            "en": "Weight",
-            "he": "משקל"
+            "en": "Starting price, before shipping and installation",
+            "he": "מחיר התחלה, לפני משלוח והתקנה"
           },
           "tone": "context"
         }
@@ -85,10 +85,10 @@
   "sources": [
     {
       "label": {
-        "en": "SmartFlower specifications; Connecticut College, 20 Nov 2023",
-        "he": "מפרט SmartFlower; ‏Connecticut College, ‏20 בנובמבר 2023"
+        "en": "TaiyangNews, 28 May 2025; SmartFlower FAQ, checked 25 Dec 2026; Connecticut College, 20 Nov 2023",
+        "he": "‏TaiyangNews, ‏28 במאי 2025; שאלות נפוצות של SmartFlower, נבדק ב־25 בדצמבר 2026; ‏Connecticut College, ‏20 בנובמבר 2023"
       },
-      "url": "https://smartflower.com/tech-specs"
+      "url": "https://smartflower.com/frequently-asked-questions/"
     }
   ],
   "id": "smartflower-solar-tracker-what-you-buy-native-1",
@@ -100,16 +100,10 @@
   "sourceCheckType": "new-source-recheck",
   "sourceCheckEvidence": [
     {
-      "date": "2026-12",
-      "kind": "historical-partial-month",
-      "source": "Original article source: SmartFlower technical specifications, checked Dec 2026",
-      "scope": "Month precision only. No exact day or date for Connecticut College comparison."
-    },
-    {
       "date": "2026-12-25",
       "kind": "new-source-recheck",
-      "source": "https://smartflower.com/tech-specs/ ; https://www.conncoll.edu/news/news-archive/2023/smartflower/",
-      "scope": "Maker specifies 2.5 kWp, 4,000–6,500 kWh, 703 kg; college estimates 5,000 kWh/40%, $35,000 financing."
+      "source": "https://taiyangnews.info/technology/smartflower-solar-dual-axis-aesthetic-intersolar ; https://smartflower.com/frequently-asked-questions/ ; https://www.conncoll.edu/news/news-archive/2023/smartflower/",
+      "scope": "The maker spec page smartflower.com/tech-specs returned 404 in a live browser on 25 Dec 2026 (search tools still show an old stored copy). TaiyangNews 28 May 2025: 2.5 kWp, 4,000-6,500 kWh, safety positions above 48 and 64 km/h, no weight. FAQ: 4,000 to over 6,200 kWh, starting price $44,950 before shipping and installation. College: 5,000 kWh estimate, 40%, $35,000."
     }
   ]
 }

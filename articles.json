@@ -12058,18 +12058,20 @@
     "body": {
       "en": [
         "At Connecticut College, a solar unit beside Woodworth House opens each morning, turns to follow the sun through the day and folds up at night. The college expected it to make about 5,000 kWh a year, about 40% of the building's electricity, when it announced the unit in November 2023. Students paid for it with $35,000 from a fund run by the student government. The 5,000 kWh is an estimate, not a meter reading.",
-        "The maker, SmartFlower, rates the standard unit at 2.5 kWp of panel capacity and expects 4,000 to 6,500 kWh a year, depending on region and weather. The unit weighs about 700 kg. It folds into a first safety position in winds above about 50 km/h and a second above about 65 km/h. The company does not list a price on its specification page and sells through a site visit.",
+        "The maker, SmartFlower, rates the standard unit at 2.5 kWp of panel capacity, with 4,000 to 6,500 kWh a year depending on region, TaiyangNews reported from the Intersolar fair in May 2025. The maker's own FAQ now says 4,000 to over 6,200 kWh. The unit folds into a first safety position in winds above 48 km/h and a second above 64 km/h. The FAQ gives a starting price of $44,950 before shipping and installation.",
         "Tracking the sun on two axes lets a panel catch more light than a fixed one at the same site. It does not make the cells more efficient. A yield figure only means something next to a fixed system of the same size, facing the same way, on the same site, and the motors, the wind stops and any repair time count against it.",
         "So the useful question is what the buyer wants. A university or a visitor centre may want a teaching object that people notice, which a fixed rack on a roof never is. A homeowner after the cheapest kilowatt-hour is buying something else. A fixed canopy over a seating area could give both electricity and shade with fewer moving parts.",
         "For a public building in Israel, SPFI would put a SmartFlower and a shaded seating canopy in the same brief and ask both to bid on the whole job: yearly net electricity, service cost over the system's life, and what the site gets besides power.",
+        "Update, 25 Dec 2026: SmartFlower's specification page no longer loads, so the maker's figures above now come from TaiyangNews and the maker's FAQ. The wind thresholds changed from about 50 and 65 km/h to 48 and 64 km/h, the weight of about 700 kg was removed because neither source gives it, and the published starting price was added.",
         "What SPFI does not know yet: the measured yearly output of the Connecticut College unit; the installed price in Israel; how often units stop for wind or repair; and how the tracker's output compares with a fixed array of the same size at the same site."
       ],
       "he": [
         "בקולג׳ קונטיקט, יחידה סולארית ליד Woodworth House נפתחת בכל בוקר, מסתובבת אחרי השמש במשך היום ומתקפלת בלילה. הקולג׳ ציפה שהיא תייצר כ־5,000 קוט״ש בשנה, כ־40% מהחשמל של הבניין, כשהודיע עליה בנובמבר 2023. הסטודנטים מימנו אותה ב־35,000 דולר מקרן שמנהלת אגודת הסטודנטים. ה־5,000 קוט״ש הם הערכה, לא קריאת מונה.",
-        "היצרנית, SmartFlower, מדרגת את היחידה הרגילה ב־2.5 קילו־ואט־שיא של פאנלים, ומצפה ל־4,000 עד 6,500 קוט״ש בשנה, לפי האזור ומזג האוויר. היחידה שוקלת כ־700 ק״ג. היא נכנסת למצב בטיחות ראשון ברוח של יותר מכ־50 קמ״ש ולמצב שני ביותר מכ־65 קמ״ש. החברה לא מפרסמת מחיר בדף המפרט ומוכרת אחרי ביקור באתר.",
+        "היצרנית, SmartFlower, מדרגת את היחידה הרגילה ב־2.5 קילו־ואט־שיא של פאנלים, עם 4,000 עד 6,500 קוט״ש בשנה לפי האזור, כך דיווח TaiyangNews מתערוכת Intersolar במאי 2025. בדף השאלות הנפוצות של היצרנית כתוב היום 4,000 עד יותר מ־6,200 קוט״ש. היחידה נכנסת למצב בטיחות ראשון ברוח של יותר מ־48 קמ״ש ולמצב שני ביותר מ־64 קמ״ש. לפי דף השאלות הנפוצות, המחיר מתחיל ב־44,950 דולר, לפני משלוח והתקנה.",
         "מעקב אחרי השמש בשני צירים מאפשר לפאנל לקלוט יותר אור מפאנל קבוע באותו מקום. הוא לא הופך את התאים ליעילים יותר. נתון ייצור משמעותי רק לצד מערכת קבועה באותו גודל, באותו כיוון ובאותו אתר, והמנועים, עצירות הרוח וזמן התיקונים נספרים נגדו.",
         "לכן השאלה המועילה היא מה הקונה רוצה. אוניברסיטה או מרכז מבקרים עשויים לרצות אובייקט לימודי שאנשים שמים לב אליו, מה שמתקן קבוע על גג אף פעם לא יהיה. בעל בית שמחפש את הקילו־ואט־שעה הזול ביותר קונה משהו אחר. סככה קבועה מעל אזור ישיבה יכולה לתת גם חשמל וגם צל, עם פחות חלקים נעים.",
         "במבנה ציבור בישראל, SPFI הייתה מכניסה SmartFlower וסככת צל עם מקומות ישיבה לאותו מכרז, ומבקשת מהשתיים להציע מחיר על כל העבודה: חשמל נטו בשנה, עלות שירות לאורך חיי המערכת, ומה האתר מקבל מלבד חשמל.",
+        "עדכון, 25 בדצמבר 2026: דף המפרט של SmartFlower כבר לא נטען, ולכן נתוני היצרנית למעלה באים עכשיו מ־TaiyangNews ומדף השאלות הנפוצות של היצרנית. ספי הרוח שונו מכ־50 וכ־65 קמ״ש ל־48 ו־64 קמ״ש, המשקל של כ־700 ק״ג הוסר כי אף אחד מהמקורות לא מציין אותו, ונוסף מחיר ההתחלה שפורסם.",
         "מה SPFI עוד לא יודעת: מה הייצור השנתי הנמדד של היחידה בקולג׳ קונטיקט; מה המחיר המותקן בישראל; כמה פעמים יחידות נעצרות בגלל רוח או תיקון; ואיך הייצור של העוקב משתווה למערך קבוע באותו גודל באותו אתר."
       ]
     },
@@ -12084,8 +12086,12 @@
         "name": "Connecticut College — solar SmartFlower blooms at Conn, 20 Nov 2023"
       },
       {
-        "url": "https://smartflower.com/tech-specs",
-        "name": "SmartFlower — technical specifications, checked Dec 2026"
+        "url": "https://taiyangnews.info/technology/smartflower-solar-dual-axis-aesthetic-intersolar",
+        "name": "TaiyangNews — SmartFlower at Intersolar, 28 May 2025"
+      },
+      {
+        "url": "https://smartflower.com/frequently-asked-questions/",
+        "name": "SmartFlower — frequently asked questions, checked 25 Dec 2026"
       }
     ],
     "glossary": [],
