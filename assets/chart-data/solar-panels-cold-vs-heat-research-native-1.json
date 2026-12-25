@@ -1,0 +1,173 @@
+{
+  "afterParagraph": 1,
+  "kind": "figures",
+  "title": {
+    "en": "The verdict: true for a moment, not for a season",
+    "he": "הפסק: נכון לרגע, לא לעונה"
+  },
+  "subtitle": {
+    "en": "Same sunlight, freezing day against heatwave; and the same place, winter against summer",
+    "he": "אותה קרינה, יום קפוא מול גל חום; ואותו מקום, חורף מול קיץ"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Extra power at -5°C against 40°C, same sunlight",
+        "he": "הספק נוסף ב־‎-5°C לעומת 40°C, אותה קרינה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "+18%",
+            "he": "‎+18%"
+          },
+          "label": {
+            "en": "PERC panel",
+            "he": "פאנל PERC"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "+15%",
+            "he": "‎+15%"
+          },
+          "label": {
+            "en": "n-type Tiger Neo panel",
+            "he": "פאנל Tiger Neo מסוג N"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "+12%",
+            "he": "‎+12%"
+          },
+          "label": {
+            "en": "Heterojunction panel",
+            "he": "פאנל הטרו־צומת"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Lower heat loss, smaller gap",
+            "he": "הפסד חום נמוך יותר, פער קטן יותר"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Winter months as share of summer months, real weather",
+        "he": "חודשי החורף כחלק מחודשי הקיץ, מזג אוויר אמיתי"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "66%",
+            "he": "66%"
+          },
+          "label": {
+            "en": "Tel Aviv",
+            "he": "תל אביב"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "32%",
+            "he": "32%"
+          },
+          "label": {
+            "en": "Berlin",
+            "he": "ברלין"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "21%",
+            "he": "21%"
+          },
+          "label": {
+            "en": "Oslo",
+            "he": "אוסלו"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Tromsø: 6%",
+            "he": "טרומסו: 6%"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Yearly loss from heat and weak light",
+        "he": "הפסד שנתי מחום ומאור חלש"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "11.5%",
+            "he": "11.5%"
+          },
+          "label": {
+            "en": "Riyadh",
+            "he": "ריאד"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": "9.1%",
+            "he": "9.1%"
+          },
+          "label": {
+            "en": "Tel Aviv",
+            "he": "תל אביב"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": "2.2%",
+            "he": "2.2%"
+          },
+          "label": {
+            "en": "Lhasa, 3,650 m",
+            "he": "להסה, 3,650 מ׳"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "SPFI calculation with pvlib, 20 Dec 2026",
+        "he": "חישוב SPFI ב־pvlib, ‏20 בדצמבר 2026"
+      },
+      "url": "https://pvlib-python.readthedocs.io/en/v0.9.4/reference/generated/pvlib.temperature.faiman.html"
+    },
+    {
+      "label": {
+        "en": "Sandia PVPMC, Faiman model",
+        "he": "Sandia PVPMC, מודל פיימן"
+      },
+      "url": "https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/module-temperature/faiman-module-temperature-model/"
+    },
+    {
+      "label": {
+        "en": "PVGIS 5.3, runs by SPFI's researcher, 20 Dec 2026",
+        "he": "PVGIS 5.3, הרצות של החוקר של SPFI, ‏20 בדצמבר 2026"
+      },
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/api-non-interactive-service_en"
+    }
+  ],
+  "id": "solar-panels-cold-vs-heat-research-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 Dec 2026",
+  "originalAsset": null
+}

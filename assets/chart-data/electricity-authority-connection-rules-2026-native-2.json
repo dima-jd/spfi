@@ -1,0 +1,58 @@
+{
+  "afterParagraph": 5,
+  "kind": "units",
+  "title": {
+    "en": "Only about 40 of 100 MW would count at peak",
+    "he": "רק כ-40 מתוך 100 מגה-וואט ייספרו בשעת השיא"
+  },
+  "subtitle": {
+    "en": "The Authority's example: a four-hour plant with a 100 MW connection and 60 MW of panels",
+    "he": "הדוגמה של הרשות: מתקן ארבע שעות עם חיבור של 100 מגה-וואט ו-60 מגה-וואט של פאנלים"
+  },
+  "groups": [
+    {
+      "tone": "accent",
+      "size": 60,
+      "filled": 36,
+      "label": {
+        "en": "First 60 MW, up to the panel size:",
+        "he": "60 המגה-וואט הראשונים, עד גודל הפאנלים:"
+      },
+      "detail": {
+        "en": "60% counts, about 36 MW",
+        "he": "60% נספרים, כ-36 מגה-וואט"
+      }
+    },
+    {
+      "tone": "warm",
+      "size": 40,
+      "filled": 4,
+      "label": {
+        "en": "Other 40 MW of storage:",
+        "he": "40 מגה-וואט האגירה הנוספים:"
+      },
+      "detail": {
+        "en": "about 11% counts, about 4 MW",
+        "he": "כ-11% נספרים, כ-4 מגה-וואט"
+      }
+    }
+  ],
+  "key": {
+    "en": "One square is 1 MW of connection. Filled squares are the capacity credit, rounded.",
+    "he": "כל ריבוע הוא מגה-וואט אחד של חיבור. ריבוע מלא הוא מקדם הזמינות, בעיגול."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, Decision 75104",
+        "he": "רשות החשמל, החלטה 75104"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf"
+    }
+  ],
+  "id": "electricity-authority-connection-rules-2026-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

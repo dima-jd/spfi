@@ -1,0 +1,236 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 6,
+  "title": {
+    "en": "Summer sun is nearly the same everywhere; winter sun favours the south",
+    "he": "שמש הקיץ כמעט זהה בכל מקום; שמש החורף מעדיפה את הדרום"
+  },
+  "subtitle": {
+    "en": "Average daily global radiation, January and July, measuring stations from north to south (kWh per m²)",
+    "he": "קרינה גלובלית יומית ממוצעת, ינואר ויולי, תחנות מדידה מצפון לדרום (קוט״ש למ״ר)"
+  },
+  "note": {
+    "en": "Station measurements for 2014 to 2017 as published in the atlas. More sunshine does not mean more solar is possible: roofs, land and grid room decide that. Station measurements for 2014 to 2017, atlas table 1.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Average daily global radiation in January and July at ten stations, north to south. July is almost flat; January favours the south.",
+    "he": "קרינה גלובלית יומית ממוצעת בינואר וביולי בעשר תחנות, מצפון לדרום. יולי כמעט אחיד; ינואר מעדיף את הדרום."
+  },
+  "alt": {
+    "en": "Grouped bar chart of average daily global radiation in kWh per square metre at ten stations from Merom Golan to Yotvata. January runs from 2.55 at the Technion in Haifa to 3.27 at Yotvata; July runs from 7.77 at Gilgal to 8.32 at Merom Golan.",
+    "he": "תרשים עמודות מקובצות של קרינה גלובלית יומית ממוצעת בקוט״ש למ״ר בעשר תחנות, ממרום גולן עד יטבתה. בינואר מ־2.55 בטכניון בחיפה עד 3.27 ביטבתה; ביולי מ־7.77 בגלגל עד 8.32 במרום גולן."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Israel Meteorological Service, solar radiation atlas for Israel (July 2020), table 1. Chart: SPFI",
+        "he": "תרשים SPFI; נתונים: השירות המטאורולוגי, אטלס הקרינה (2020)"
+      },
+      "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Station",
+        "January",
+        "July"
+      ],
+      "he": [
+        "תחנה",
+        "ינואר",
+        "יולי"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Merom Golan (Golan Heights)",
+          "2.67",
+          "8.32"
+        ],
+        [
+          "Technion, Haifa",
+          "2.55",
+          "7.90"
+        ],
+        [
+          "Tzemah (Kinneret)",
+          "2.79",
+          "7.87"
+        ],
+        [
+          "Ein HaShofet",
+          "2.83",
+          "8.04"
+        ],
+        [
+          "Beit Dagan (centre)",
+          "2.86",
+          "7.81"
+        ],
+        [
+          "Gilgal (Jordan Valley)",
+          "2.88",
+          "7.77"
+        ],
+        [
+          "Jerusalem",
+          "2.87",
+          "8.24"
+        ],
+        [
+          "Negba",
+          "3.16",
+          "8.03"
+        ],
+        [
+          "Be'er Sheva",
+          "3.00",
+          "7.78"
+        ],
+        [
+          "Yotvata (Arava)",
+          "3.27",
+          "8.02"
+        ]
+      ],
+      "he": [
+        [
+          "מרום גולן (רמת הגולן)",
+          "2.67",
+          "8.32"
+        ],
+        [
+          "הטכניון, חיפה",
+          "2.55",
+          "7.90"
+        ],
+        [
+          "צמח (כנרת)",
+          "2.79",
+          "7.87"
+        ],
+        [
+          "עין השופט",
+          "2.83",
+          "8.04"
+        ],
+        [
+          "בית דגן (מרכז)",
+          "2.86",
+          "7.81"
+        ],
+        [
+          "גלגל (בקעת הירדן)",
+          "2.88",
+          "7.77"
+        ],
+        [
+          "ירושלים",
+          "2.87",
+          "8.24"
+        ],
+        [
+          "נגבה",
+          "3.16",
+          "8.03"
+        ],
+        [
+          "באר שבע",
+          "3.00",
+          "7.78"
+        ],
+        [
+          "יטבתה (ערבה)",
+          "3.27",
+          "8.02"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Average daily global radiation (kWh per m²)",
+      "he": "קרינה גלובלית יומית ממוצעת (קוט״ש למ״ר)"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+      "name": "State Comptroller — Solar energy systems in the urban space, local government report (June 2026), report page"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+      "name": "State Comptroller — full chapter, tables 7 and 8 and pages 42 to 47; read from a saved copy and checked against the summary"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+      "name": "State Comptroller — summary: realisation of 1% to 21% in the audited authorities"
+    },
+    {
+      "url": "https://www.ice.co.il/local-news/news/article/1042815",
+      "name": "ice — the Energy Ministry's first dual-use index for local authorities (17 Dec 2024)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Ministry of Energy and Infrastructure — draft renewable energy strategy to 2035 (May 2026), pages 41 and 42 and figure 13; read from a saved copy"
+    },
+    {
+      "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+      "name": "Israel Meteorological Service — solar radiation atlas for Israel (July 2020), table 1"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — connected generation facilities file; SPFI analysis of a saved copy dated October 2026"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://www.berlin.de/umweltatlas/en/energy/solar-systems/continually-updated/methodology/",
+      "name": "Berlin Environmental Atlas — solar systems, methodology"
+    },
+    {
+      "url": "https://www.nrel.gov/reopt/projects/case-study-grid-ready-nyc",
+      "name": "US National Renewable Energy Laboratory — Grid Ready NYC case study"
+    },
+    {
+      "url": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
+      "name": "Copernicus — Sentinel data licence (rev. 1): reuse terms and the credit line for modified data"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright/en.html",
+      "name": "OpenStreetMap — copyright and licence (ODbL); district counts are SPFI analysis of OpenStreetMap data"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-shikun-binui-inaugurates-israels-biggest-floating-pv-field-1001386475",
+      "name": "Globes — Shikun & Binui inaugurates Israel's biggest floating PV field (6 Oct 2021)"
+    },
+    {
+      "url": "https://solarquarter.com/2025/02/10/teralight-begins-commercial-operation-of-150-mw-taanach-1-solar-project-expands-renewable-energy-in-israel/",
+      "name": "SolarQuarter — Teralight announces commercial operation of Ta'anach 1 (10 Feb 2025)"
+    },
+    {
+      "url": "https://www.gem.wiki/Ta%E2%80%99anach_solar_farm",
+      "name": "Global Energy Monitor — Ta'anach solar farm: location, phases and owners"
+    }
+  ],
+  "originalTableNote": "Station measurements for 2014 to 2017, atlas table 1.",
+  "id": "israel-sunlight-january-july-stations",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-sunlight-january-july-stations-en.svg",
+    "he": "/assets/charts/israel-sunlight-january-july-stations-he.svg"
+  }
+}

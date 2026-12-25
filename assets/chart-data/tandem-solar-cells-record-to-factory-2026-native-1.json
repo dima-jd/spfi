@@ -1,0 +1,186 @@
+{
+  "afterParagraph": 0,
+  "kind": "dots",
+  "title": {
+    "en": "Five years, almost six points: the perovskite-silicon cell record",
+    "he": "חמש שנים, כמעט שש נקודות: שיא תא הפרובסקייט על סיליקון"
+  },
+  "subtitle": {
+    "en": "Certified record efficiency of small research cells, about 1 cm²",
+    "he": "נצילות שיא מאושרת של תאי מחקר קטנים, כסנטימטר רבוע"
+  },
+  "xmin": 2021.5,
+  "xmax": 2026.9,
+  "ticks": [
+    {
+      "x": 2022,
+      "label": "2022"
+    },
+    {
+      "x": 2023,
+      "label": "2023"
+    },
+    {
+      "x": 2024,
+      "label": "2024"
+    },
+    {
+      "x": 2025,
+      "label": "2025"
+    },
+    {
+      "x": 2026,
+      "label": "2026"
+    }
+  ],
+  "panels": [
+    {
+      "min": 28,
+      "max": 36.5,
+      "height": 260,
+      "refs": [
+        {
+          "v": 33.7,
+          "label": {
+            "en": "33.7%: theoretical limit for one absorbing layer, as LONGi gives it",
+            "he": "33.7%: הגבול התיאורטי לשכבה בולעת אחת, לפי LONGi"
+          },
+          "tone": "context"
+        }
+      ],
+      "series": [
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": 2021.9,
+              "v": 29.8,
+              "display": {
+                "en": "29.8% HZB",
+                "he": "29.8% HZB"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2022.5,
+              "v": 31.25,
+              "display": {
+                "en": "31.25% EPFL/CSEM",
+                "he": "31.25% EPFL/CSEM"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2022.95,
+              "v": 32.5,
+              "display": {
+                "en": "32.5% HZB",
+                "he": "32.5% HZB"
+              }
+            },
+            {
+              "x": 2023.3,
+              "v": 33.2,
+              "display": {
+                "en": "33.2% KAUST",
+                "he": "33.2% KAUST"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2023.9,
+              "v": 33.9,
+              "display": {
+                "en": "33.9%",
+                "he": "33.9%"
+              }
+            },
+            {
+              "x": 2024.45,
+              "v": 34.6,
+              "display": {
+                "en": "34.6%",
+                "he": "34.6%"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2025.3,
+              "v": 34.85,
+              "display": {
+                "en": "34.85%",
+                "he": "34.85%"
+              }
+            },
+            {
+              "x": 2026.55,
+              "v": 35.5,
+              "display": {
+                "en": "35.5% LONGi",
+                "he": "35.5% LONGi"
+              },
+              "label": "end",
+              "strong": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "accent",
+      "label": {
+        "en": "Record cell, date announced; LONGi from November 2023",
+        "he": "תא שיא, לפי מועד ההודעה; LONGi מנובמבר 2023"
+      }
+    }
+  ],
+  "note": {
+    "en": "Cells, not modules. Full-size modules reach about 29% to 32% (see text). The 2021 value is the earlier HZB record named by EPFL.",
+    "he": "תאים, לא מודולים. מודולים בגודל מלא מגיעים לכ־29% עד 32% (ראו בטקסט). הערך מ־2021 הוא שיא HZB הקודם שציינה EPFL."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "EPFL, 7 Jul 2022",
+        "he": "EPFL, ‏7 ביולי 2022"
+      },
+      "url": "https://actu.epfl.ch/news/new-world-records-perovskite-on-silicon-tandem-sol"
+    },
+    {
+      "label": {
+        "en": "PV Tech, HZB 32.5%, Dec 2022",
+        "he": "PV Tech, ‏HZB ‏32.5%, דצמבר 2022"
+      },
+      "url": "https://www.pv-tech.org/hzb-reaches-32-5-perovskite-silicon-tandem-cell-efficiency-reclaiming-world-record/"
+    },
+    {
+      "label": {
+        "en": "KAUST, Apr 2023",
+        "he": "KAUST, אפריל 2023"
+      },
+      "url": "https://www.kaust.edu.sa/news/kaust-team-sets-world-record-for-tandem-solar-cell-efficiency"
+    },
+    {
+      "label": {
+        "en": "LONGi, 21 Apr 2025",
+        "he": "LONGi, ‏21 באפריל 2025"
+      },
+      "url": "https://www.longi.com/us/news/longi-world-record-crystalline-silicon-perovskite/"
+    },
+    {
+      "label": {
+        "en": "LONGi, 14 Jul 2026",
+        "he": "LONGi, ‏14 ביולי 2026"
+      },
+      "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/"
+    }
+  ],
+  "id": "tandem-solar-cells-record-to-factory-2026-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,143 @@
+{
+  "afterParagraph": 5,
+  "kind": "groups",
+  "title": {
+    "en": "Of six upkeep records, only the two tenders state terms",
+    "he": "משש רשומות התחזוקה, רק שני המכרזים מפרטים תנאים"
+  },
+  "subtitle": {
+    "en": "Deployment reports, tender terms and closed terms are different kinds of evidence",
+    "he": "דיווחי הפעלה, תנאי מכרז ותנאים סגורים הם סוגים שונים של ראיות"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Cleaning in use, as reported",
+        "he": "ניקוי בשימוש, לפי הדיווח"
+      },
+      "tone": "accent",
+      "items": [
+        {
+          "name": {
+            "en": "Ketura Sun, Ecoppia",
+            "he": "קטורה סאן, אקופיה"
+          },
+          "detail": {
+            "en": "Nightly waterless robot cleaning, 2014",
+            "he": "ניקוי לילי ברובוטים בלי מים, 2014"
+          },
+          "value": {
+            "en": "≈100 robots",
+            "he": "כ-100 רובוטים"
+          }
+        },
+        {
+          "name": {
+            "en": "Ketura Solar, Ecoppia",
+            "he": "קטורה סולאר, אקופיה"
+          },
+          "detail": {
+            "en": "Robot cleaning after sandstorms, Jan 2017",
+            "he": "ניקוי ברובוטים אחרי סופות חול, ינואר 2017"
+          },
+          "value": {
+            "en": "40 MW plant",
+            "he": "מתקן של 40 מגה-וואט"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Terms written into public tenders",
+        "he": "תנאים במכרזים פומביים"
+      },
+      "tone": "second",
+      "items": [
+        {
+          "name": {
+            "en": "Rahat Economic Company",
+            "he": "החברה הכלכלית רהט"
+          },
+          "detail": {
+            "en": "15-minute logs; yearly output at 95% of design",
+            "he": "רישום כל 15 דקות; תפוקה שנתית של 95% מהתכנון"
+          },
+          "value": {
+            "en": "24 months + defects year",
+            "he": "24 חודשים + שנת בדק"
+          }
+        },
+        {
+          "name": {
+            "en": "Sdot Negev Regional Council",
+            "he": "מועצה אזורית שדות נגב"
+          },
+          "detail": {
+            "en": "Running existing systems for a revenue share",
+            "he": "הפעלת מערכות קיימות תמורת חלק מההכנסות"
+          },
+          "value": {
+            "en": "5 years",
+            "he": "5 שנים"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Terms not public",
+        "he": "התנאים לא פומביים"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Givat Shmuel",
+            "he": "גבעת שמואל"
+          },
+          "detail": {
+            "en": "Design, build and maintain solar and storage",
+            "he": "תכנון, הקמה ותחזוקה של סולארי ואגירה"
+          },
+          "value": {
+            "en": "paid documents",
+            "he": "מסמכים בתשלום"
+          }
+        },
+        {
+          "name": {
+            "en": "Nofar Energy",
+            "he": "נופר אנרג'י"
+          },
+          "detail": {
+            "en": "Operations and maintenance in-house",
+            "he": "תפעול ותחזוקה בתוך החברה"
+          },
+          "value": {
+            "en": "not published",
+            "he": "לא פורסם"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "The Authority's register does not name maintenance contractors, so this is not a market count.",
+    "he": "מרשם הרשות לא מציין קבלני תחזוקה, ולכן זו לא ספירה של השוק."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Ecoppia; PV Tech; Rahat, Sdot Negev and Givat Shmuel tenders; Nofar",
+        "he": "אקופיה; PV Tech; מכרזי רהט, שדות נגב וגבעת שמואל; נופר"
+      },
+      "url": "https://www.pv-tech.org/ecoppia-installs-cleaning-robots-for-40mw-solar-plant-on-israel-jordan-bord"
+    }
+  ],
+  "id": "ketura-solar-cleaning-service-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,206 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 12,
+  "title": {
+    "en": "Four tenders, four different purchases",
+    "he": "ארבעה מכרזים, ארבע רכישות שונות"
+  },
+  "subtitle": {
+    "en": "Seven questions about each municipal energy tender open in December 2026, answered from what is public",
+    "he": "שבע שאלות על כל מכרז אנרגיה עירוני שפתוח בדצמבר 2026, לפי מה שפומבי"
+  },
+  "note": {
+    "en": "Public tenders, not awards: nothing has been built. Grey means the point is not in what the issuer published, not that the full documents lack it. Netanya's full documents need registration; Givat Shmuel's are sold to bidders. Public tenders, not awards. \"Not stated\" means not in what the issuer published, not that the full documents lack it. Read 18 Dec 2026.",
+    "he": "מכרזים פומביים, לא זכיות: שום דבר לא נבנה. אפור פירושו שהנקודה לא מופיעה במה שהגוף המזמין פרסם, לא שהיא חסרה במסמכים המלאים. המסמכים המלאים של נתניה דורשים הרשמה; של גבעת שמואל נמכרים למציעים."
+  },
+  "caption": {
+    "en": "Seven questions about the four municipal energy tenders open in December 2026, answered from what is public. Grey means not in what the issuer published.",
+    "he": "שבע שאלות על ארבעת מכרזי האנרגיה העירוניים שפתוחים בדצמבר 2026, לפי מה שפומבי. אפור פירושו שלא מופיע במה שהגוף המזמין פרסם."
+  },
+  "alt": {
+    "en": "Comparison table of four tenders: Givat Shmuel 90/2026, Netanya 77/26, Rahat 14/2026 and Tel Aviv–Yafo 134/2026, across seven questions: what it buys, who owns it after, who uses the power, grid connection risk, performance check, how bids are scored and when bids are due. Rahat answers the most; Netanya's public notice the fewest.",
+    "he": "טבלת השוואה של ארבעה מכרזים: גבעת שמואל 90/2026, נתניה 77/26, רהט 14/2026 ותל אביב–יפו 134/2026, בשבע שאלות: מה נקנה, של מי אחרי, מי משתמש בחשמל, סיכון החיבור לרשת, בדיקת ביצועים, איך מנקדים ומועד ההגשה. רהט עונה על הכי הרבה; ההודעה הפומבית של נתניה על הכי מעט."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Givat Shmuel, Netanya and Tel Aviv–Yafo municipalities; Rahat Economic Company; read 18 Dec 2026. Chart: SPFI",
+        "he": "מקורות: עיריות גבעת שמואל, נתניה ותל אביב–יפו; החברה הכלכלית רהט; נקרא ב־18 בדצמבר 2026. תרשים: SPFI"
+      },
+      "url": "https://www.givat-shmuel.muni.il/bids/?id=800"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Question",
+        "Givat Shmuel 90/2026",
+        "Netanya 77/26",
+        "Rahat 14/2026",
+        "Tel Aviv–Yafo 134/2026"
+      ],
+      "he": [
+        "שאלה",
+        "גבעת שמואל 90/2026",
+        "נתניה 77/26",
+        "רהט 14/2026",
+        "תל אביב–יפו 134/2026"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "What it buys",
+          "Framework for PV and storage",
+          "Build contract for PV and storage",
+          "PVT power and hot water, up to 200 kW",
+          "Energy monitoring and AC control"
+        ],
+        [
+          "Who owns it after",
+          "Not in public summary",
+          "Not stated; sites in city's possession",
+          "Company, as it pays milestones",
+          "Equipment passes to the city"
+        ],
+        [
+          "Who uses the power",
+          "Own use, surplus exported; sites not named",
+          "Not stated",
+          "Tariff route to grid; heat for the site",
+          "No generation bought"
+        ],
+        [
+          "Grid connection risk",
+          "Not in public summary",
+          "Not stated",
+          "Contractor registers and connects; later risk not stated",
+          "Not applicable"
+        ],
+        [
+          "Performance check",
+          "Not in public summary",
+          "Not stated",
+          "2-week test; yearly 95% of modelled ratio",
+          "Not checked by SPFI"
+        ],
+        [
+          "How bids are scored",
+          "100% price",
+          "Not stated",
+          "70% price, 30% quality",
+          "100% price"
+        ],
+        [
+          "Bids due",
+          "20 Jan, 15:00",
+          "30 Dec",
+          "10 Jan, 15:00",
+          "29 Dec, 14:00"
+        ]
+      ],
+      "he": [
+        [
+          "מה נקנה",
+          "מסגרת לסולאר ואגירה",
+          "חוזה הקמה לסולאר ואגירה",
+          "PVT, חשמל ומים חמים, עד 200 קוו״ט",
+          "ניטור אנרגיה ובקרת מיזוג"
+        ],
+        [
+          "של מי אחרי",
+          "לא בתקציר הפומבי",
+          "לא צוין; אתרים בחזקת העירייה",
+          "החברה, לפי אבני התשלום",
+          "הציוד עובר לעירייה"
+        ],
+        [
+          "מי משתמש בחשמל",
+          "צריכה עצמית ויצוא עודפים; אתרים לא צוינו",
+          "לא צוין",
+          "מסלול תעריפי לרשת; חום לאתר",
+          "לא נקנה ייצור"
+        ],
+        [
+          "סיכון החיבור לרשת",
+          "לא בתקציר הפומבי",
+          "לא צוין",
+          "הקבלן רושם ומחבר; סיכון בהמשך לא צוין",
+          "לא רלוונטי"
+        ],
+        [
+          "בדיקת ביצועים",
+          "לא בתקציר הפומבי",
+          "לא צוין",
+          "בדיקה שבועיים; 95% שנתי מהיחס המחושב",
+          "לא נבדק על ידי SPFI"
+        ],
+        [
+          "איך מנקדים",
+          "100% מחיר",
+          "לא צוין",
+          "70% מחיר, 30% איכות",
+          "100% מחיר"
+        ],
+        [
+          "מועד הגשה",
+          "20 בינואר, 15:00",
+          "30 בדצמבר",
+          "10 בינואר, 15:00",
+          "29 בדצמבר, 14:00"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Four municipal energy tenders, seven questions",
+      "he": "ארבעה מכרזי אנרגיה עירוניים, שבע שאלות"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.givat-shmuel.muni.il/bids/?id=800",
+      "name": "Givat Shmuel Municipality — public tender 90/2026, PV and storage facilities, notice (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.givat-shmuel.muni.il/uploads/n/1797490026.8817.pdf",
+      "name": "Givat Shmuel Municipality — tender 90/2026 summary of terms, PDF (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.netanya.muni.il/tenders",
+      "name": "Netanya Municipality — tenders page; tender 77/26 notice read from a saved copy of the city's page, 18 Dec 2026"
+    },
+    {
+      "url": "https://ecrahat.com/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "name": "Rahat Economic Company — tenders page, tender 14/2026"
+    },
+    {
+      "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+      "name": "Rahat Economic Company — tender 14/2026, updated documents (pp. 7–8, 45, 74, 80, 92, 94, 101)"
+    },
+    {
+      "url": "https://www.tel-aviv.gov.il/AuctionAndCareers/DocLib4/%D7%9E%D7%9B%D7%A8%D7%96%20%D7%A4%D7%95%D7%9E%D7%91%D7%99%20%D7%9E%D7%A1%D7%A4%D7%A8%20134.2026%20%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%94,%20%D7%94%D7%AA%D7%A7%D7%A0%D7%94%20%D7%95%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94%20%D7%A9%D7%9C%20%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA%20%D7%91%D7%A7%D7%A8%D7%94,%20%D7%A0%D7%99%D7%94%D7%95%D7%9C%20%D7%95%D7%A0%D7%99%D7%98%D7%95%D7%A8%20%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94%20%D7%91%D7%90%D7%AA%D7%A8%D7%99%D7%9D%20%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%A4%D7%95.pdf",
+      "name": "Tel Aviv–Yafo Municipality — public tender 134/2026 documents, energy control, management and monitoring at municipal sites; clarification file 1 of 17 Dec 2026 read from a copy"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+      "name": "State Comptroller — Solar energy systems in the urban space, local government report 2026 (summary)"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+      "name": "State Comptroller — Solar energy systems in the urban space, full chapter"
+    }
+  ],
+  "originalTableNote": "Public tenders, not awards. \"Not stated\" means not in what the issuer published, not that the full documents lack it. Read 18 Dec 2026.",
+  "id": "municipal-tenders-seven-questions",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "18 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/municipal-tenders-seven-questions-en.svg",
+    "he": "/assets/charts/municipal-tenders-seven-questions-he.svg"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "afterParagraph": 2,
+  "kind": "bars",
+  "title": {
+    "en": "The Israel cable would be laid deeper than any working power link",
+    "he": "הכבל לישראל יונח עמוק יותר מכל קו חשמל פעיל"
+  },
+  "subtitle": {
+    "en": "Maximum water depth of HVDC power cables, metres, on one scale",
+    "he": "עומק מים מרבי של כבלי חשמל HVDC, במטרים, על סקאלה אחת"
+  },
+  "max": 3000,
+  "groups": [
+    {
+      "label": {
+        "en": "Laid",
+        "he": "הונחו"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "SAPEI, Sardinia–Italy",
+            "he": "SAPEI, סרדיניה–איטליה"
+          },
+          "detail": {
+            "en": "in service since 2011",
+            "he": "פועל מאז 2011"
+          },
+          "value": 1600,
+          "display": {
+            "en": "1,600 m",
+            "he": "1,600 מ׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Tyrrhenian Link, Italy",
+            "he": "Tyrrhenian Link, איטליה"
+          },
+          "detail": {
+            "en": "laid Dec 2025, under construction",
+            "he": "הונח בדצמבר 2025, בהקמה"
+          },
+          "value": 2150,
+          "display": {
+            "en": "2,150 m",
+            "he": "2,150 מ׳"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Great Sea Interconnector, planned",
+        "he": "Great Sea Interconnector, מתוכנן"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Cyprus–Israel section",
+            "he": "קטע קפריסין–ישראל"
+          },
+          "detail": {
+            "en": "Kofinou–Hadera, about 324 km",
+            "he": "קופינו–חדרה, כ־324 ק״מ"
+          },
+          "value": 2400,
+          "display": {
+            "en": "2,200–2,400 m",
+            "he": "2,200–2,400 מ׳"
+          },
+          "tone": "warm",
+          "hollow": true
+        },
+        {
+          "name": {
+            "en": "Crete–Cyprus section",
+            "he": "קטע כרתים–קפריסין"
+          },
+          "detail": {
+            "en": "about 900 km; a test section was laid and recovered here in Mar 2026",
+            "he": "כ־900 ק״מ; קטע ניסוי הונח ונמשה כאן במרץ 2026"
+          },
+          "value": 3000,
+          "display": {
+            "en": "≈3,000 m",
+            "he": "כ־3,000 מ׳"
+          },
+          "tone": "warm",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "The North Sea links, Viking Link, North Sea Link and NordLink, are longer, 620 to 765 km, but cross shallow water.",
+    "he": "הקווים בים הצפוני, Viking Link, ‏North Sea Link ו־NordLink, ארוכים יותר, 620 עד 765 ק״מ, אבל חוצים מים רדודים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Hitachi Energy, SAPEI",
+        "he": "Hitachi Energy, ‏SAPEI"
+      },
+      "url": "https://www.hitachienergy.com/news-and-events/customer-stories/sapei"
+    },
+    {
+      "label": {
+        "en": "Nexans, 7 Jan 2026",
+        "he": "Nexans, ‏7 בינואר 2026"
+      },
+      "url": "https://www.nexans.com/?p=29055"
+    },
+    {
+      "label": {
+        "en": "Nexans, 10 Mar 2026",
+        "he": "Nexans, ‏10 במרץ 2026"
+      },
+      "url": "https://www.nexans.com/press-releases/world-record-for-deepest-525kv-mi-hvdc-subsea-cable-installation-at-3000-meters/"
+    },
+    {
+      "label": {
+        "en": "Great Sea Interconnector project page",
+        "he": "דף הפרויקט Great Sea Interconnector"
+      },
+      "url": "https://www.great-sea-interconnector.com/en/project"
+    },
+    {
+      "label": {
+        "en": "IPTO, 13 Aug 2026",
+        "he": "IPTO, ‏13 באוגוסט 2026"
+      },
+      "url": "https://www.admie.gr/en/kentro-typoy/nea/great-sea-interconnector-cyprus-israel-interconnection-viable-under-all-scenarios"
+    }
+  ],
+  "id": "subsea-hvdc-cables-israel-great-sea-interconnector-2026-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,105 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "California turns down solar through the middle of the day",
+    "he": "קליפורניה מורידה ייצור סולארי לאורך שעות הצהריים"
+  },
+  "subtitle": {
+    "en": "Solar output curtailed in each hour on a typical April 2026 day, MWh (median of 30 days)",
+    "he": "ייצור סולארי שקוצץ בכל שעה ביום אופייני באפריל 2026, מגה־ואט־שעה (חציון של 30 ימים)"
+  },
+  "note": {
+    "en": "Each column is the hour that starts at that Pacific time. All reasons combined: market bids, cuts to self-scheduled output and operator orders. Across the month’s daily reports, solar curtailment totals 1.35 million MWh and wind 0.11 million.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Solar output curtailed in California by hour on a typical April 2026 day.",
+    "he": "ייצור סולארי שקוצץ בקליפורניה לפי שעה ביום אופייני באפריל 2026."
+  },
+  "alt": {
+    "en": "Column chart of the median solar curtailment per hour across the 30 days of April 2026, Pacific time. It starts at about 840 MWh in the hour from 07:00, stays between about 4,300 and 5,045 MWh from 09:00 to 16:00, and falls to about 2,100 MWh from 17:00 and near zero after 18:00.",
+    "he": "תרשים עמודות של חציון הקיצוץ הסולארי בכל שעה ב־30 ימי אפריל 2026, לפי שעון האוקיינוס השקט. הוא מתחיל בכ־840 מגה־ואט־שעה בשעה שמתחילה ב־07:00, נשאר בין כ־4,300 ל־5,045 מגה־ואט־שעה מ־09:00 עד 16:00, ויורד לכ־2,100 מגה־ואט־שעה מ־17:00 ולקרוב לאפס אחרי 18:00."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: California ISO, daily renewables reports, 1–30 April 2026. Chart: SPFI",
+        "he": "SPFI chart; data: California ISO daily renewables reports"
+      },
+      "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2026.html"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Pacific time",
+        "Published median solar curtailment description"
+      ],
+      "he": [
+        "שעון האוקיינוס השקט",
+        "תיאור חציון קיטום סולארי שפורסם"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "07:00",
+          "≈840 MWh"
+        ],
+        [
+          "09:00–16:00",
+          "≈4,300–5,045 MWh range"
+        ],
+        [
+          "17:00",
+          "≈2,100 MWh"
+        ],
+        [
+          "After 18:00",
+          "Near zero"
+        ]
+      ],
+      "he": [
+        [
+          "07:00",
+          "כ־840 מגה־ואט־שעה"
+        ],
+        [
+          "09:00–16:00",
+          "טווח כ־4,300–5,045 מגה־ואט־שעה"
+        ],
+        [
+          "17:00",
+          "כ־2,100 מגה־ואט־שעה"
+        ],
+        [
+          "אחרי 18:00",
+          "קרוב לאפס"
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "table",
+    "incomplete": true
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-april-2026.html",
+      "name": "California ISO — monthly renewables performance report, April 2026 (summary tiles)"
+    },
+    {
+      "url": "https://www.caiso.com/",
+      "name": "California ISO — daily renewables reports, 1–30 April 2026, hourly curtailment by category (SPFI calculation)"
+    }
+  ],
+  "id": "california-solar-curtailment-april-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/california-solar-curtailment-april-2026-en.svg",
+    "he": "/assets/charts/california-solar-curtailment-april-2026-he.svg"
+  }
+}

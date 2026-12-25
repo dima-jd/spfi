@@ -1,0 +1,184 @@
+{
+  "afterParagraph": 3,
+  "kind": "status",
+  "title": {
+    "en": "Project Obsidian: what is done and what is still a plan",
+    "he": "Project Obsidian: מה נעשה ומה עדיין תוכנית"
+  },
+  "subtitle": {
+    "en": "As reported by Quaise, December 2026",
+    "he": "כפי שדיווחה Quaise, דצמבר 2026"
+  },
+  "items": [
+    {
+      "group": {
+        "en": "Done",
+        "he": "נעשה"
+      },
+      "name": {
+        "en": "Google purchase agreement",
+        "he": "הסכם רכישה עם גוגל"
+      },
+      "date": {
+        "en": "17 Nov 2026",
+        "he": "17 בנובמבר 2026"
+      },
+      "status": {
+        "en": "Signed",
+        "he": "נחתם"
+      },
+      "tone": "in-force",
+      "facts": [
+        {
+          "label": {
+            "en": "Size",
+            "he": "גודל"
+          },
+          "value": {
+            "en": "50 MW",
+            "he": "‏50 מגה־ואט"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Under way",
+        "he": "בביצוע"
+      },
+      "name": {
+        "en": "First confirmation well",
+        "he": "באר אימות ראשונה"
+      },
+      "date": {
+        "en": "Drilling since Jul 2026",
+        "he": "בקידוח מיולי 2026"
+      },
+      "status": {
+        "en": "No results yet",
+        "he": "עוד אין תוצאות"
+      },
+      "tone": "accent",
+      "facts": [
+        {
+          "label": {
+            "en": "Target depth",
+            "he": "עומק מתוכנן"
+          },
+          "value": {
+            "en": "about 15,000 ft",
+            "he": "כ־15,000 רגל"
+          }
+        },
+        {
+          "label": {
+            "en": "Rock",
+            "he": "סלע"
+          },
+          "value": {
+            "en": "up to about 400°C",
+            "he": "עד כ־400 מעלות"
+          }
+        }
+      ],
+      "statusNote": {
+        "en": "Conventional drilling",
+        "he": "קידוח רגיל"
+      }
+    },
+    {
+      "group": {
+        "en": "Planned",
+        "he": "מתוכנן"
+      },
+      "name": {
+        "en": "Phase 1 plant",
+        "he": "תחנה, שלב 1"
+      },
+      "date": {
+        "en": "As early as 2030",
+        "he": "לכל המוקדם 2030"
+      },
+      "status": {
+        "en": "Planned",
+        "he": "מתוכנן"
+      },
+      "tone": "context",
+      "facts": [
+        {
+          "label": {
+            "en": "Size",
+            "he": "גודל"
+          },
+          "value": {
+            "en": "over 50 MW",
+            "he": "יותר מ־50 מגה־ואט"
+          }
+        },
+        {
+          "label": {
+            "en": "Wells",
+            "he": "בארות"
+          },
+          "value": {
+            "en": "7",
+            "he": "7"
+          }
+        }
+      ],
+      "statusNote": {
+        "en": "Conventional drilling",
+        "he": "קידוח רגיל"
+      }
+    },
+    {
+      "group": {
+        "en": "Planned",
+        "he": "מתוכנן"
+      },
+      "name": {
+        "en": "Phase 2",
+        "he": "שלב 2"
+      },
+      "date": {
+        "en": "Date not published",
+        "he": "לא פורסם מועד"
+      },
+      "status": {
+        "en": "Planned",
+        "he": "מתוכנן"
+      },
+      "tone": "context",
+      "facts": [
+        {
+          "label": {
+            "en": "Size",
+            "he": "גודל"
+          },
+          "value": {
+            "en": "about 250 MW",
+            "he": "כ־250 מגה־ואט"
+          }
+        }
+      ],
+      "statusNote": {
+        "en": "First planned use of millimetre-wave drilling",
+        "he": "השימוש המתוכנן הראשון בקידוח גלים מילימטריים"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "ThinkGeoEnergy, 17 Nov 2026; EurekAlert, 8 Oct 2026",
+        "he": "‏ThinkGeoEnergy, ‏17 בנובמבר 2026; ‏EurekAlert, ‏8 באוקטובר 2026"
+      },
+      "url": "https://www.eurekalert.org/news-releases/1146997"
+    }
+  ],
+  "id": "quaise-google-geothermal-oregon-obsidian-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

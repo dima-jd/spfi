@@ -1,0 +1,118 @@
+{
+  "afterParagraph": 0,
+  "kind": "status",
+  "title": {
+    "en": "Ma'ale Gilboa: four and a half years from plan approval to grid power",
+    "he": "מעלה גלבוע: ארבע שנים וחצי מאישור התוכנית ועד חשמל לרשת"
+  },
+  "subtitle": {
+    "en": "Milestones as reported; the spacing is not to scale",
+    "he": "ציוני דרך כפי שדווחו; המרווחים אינם בקנה מידה"
+  },
+  "items": [
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Aug 2021",
+        "he": "אוגוסט 2021"
+      },
+      "name": {
+        "en": "Plan approved for 148.8 dunams",
+        "he": "התוכנית ל-148.8 דונם אושרה"
+      },
+      "statusNote": {
+        "en": "Planning Administration, plan G/23188",
+        "he": "מינהל התכנון, תוכנית ג/23188"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "2024 season",
+        "he": "עונת 2024"
+      },
+      "name": {
+        "en": "First measured grape harvest",
+        "he": "הבציר הראשון שנמדד"
+      },
+      "statusNote": {
+        "en": "Two plots, five vines per treatment",
+        "he": "שתי חלקות, חמש גפנים לטיפול"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Feb 2026",
+        "he": "פברואר 2026"
+      },
+      "name": {
+        "en": "Four pilots on about 150 dunams",
+        "he": "ארבעה פיילוטים בכ-150 דונם"
+      },
+      "statusNote": {
+        "en": "Israeli AgriPV Forum report",
+        "he": "דוח פורום האגרו-וולטאי"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "17 Feb 2026",
+        "he": "17 בפברואר 2026"
+      },
+      "name": {
+        "en": "10 MW in commercial operation",
+        "he": "10 מגה-וואט בהפעלה מסחרית"
+      },
+      "statusNote": {
+        "en": "Electricity Authority register, pilot track",
+        "he": "מרשם רשות החשמל, מסלול פיילוט"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Jul 2026",
+        "he": "יולי 2026"
+      },
+      "name": {
+        "en": "30 tonnes of grapes harvested under the panels",
+        "he": "30 טון ענבים נקטפו מתחת לפאנלים"
+      },
+      "statusNote": {
+        "en": "Doral via Ynet; a harvest total, not a yield per dunam",
+        "he": "דוראל לפי ynet; סך הבציר, לא יבול לדונם"
+      }
+    },
+    {
+      "tone": "proposal",
+      "date": {
+        "en": "Dec 2026",
+        "he": "דצמבר 2026"
+      },
+      "name": {
+        "en": "New pilot call opens",
+        "he": "קול קורא חדש לפיילוטים נפתח"
+      },
+      "statusNote": {
+        "en": "SPFI sees the site as a possible host; it has not been selected",
+        "he": "SPFI רואה באתר מארח אפשרי; הוא לא נבחר"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Planning Administration AGRO layer; Ecology & Environment; Israeli AgriPV Forum; Electricity Authority; Ynet",
+        "he": "שכבת AGRO של מינהל התכנון; אקולוגיה וסביבה; פורום האגרו-וולטאי; רשות החשמל; ynet"
+      },
+      "url": "https://magazine.isees.org.il/?p=60300"
+    }
+  ],
+  "id": "maale-gilboa-grapes-first-season-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

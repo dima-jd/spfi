@@ -1,0 +1,99 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "SmartFlower: the claims and what backs them",
+    "he": "SmartFlower: הטענות ועל מה הן נשענות"
+  },
+  "subtitle": {
+    "en": "All figures are estimates or maker specifications, not meter readings",
+    "he": "כל הנתונים הם הערכות או מפרט של היצרן, לא קריאות מונה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Maker's specification",
+        "he": "מפרט היצרן"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "2.5 kWp",
+            "he": "2.5 קילו־ואט־שיא"
+          },
+          "label": {
+            "en": "Panel capacity",
+            "he": "הספק הפאנלים"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "4,000 to 6,500 kWh",
+            "he": "4,000 עד 6,500 קוט״ש"
+          },
+          "label": {
+            "en": "Expected each year, by region",
+            "he": "צפוי בכל שנה, לפי אזור"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "about 700 kg",
+            "he": "כ־700 ק״ג"
+          },
+          "label": {
+            "en": "Weight",
+            "he": "משקל"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Connecticut College unit, 2023",
+        "he": "היחידה בקולג׳ קונטיקט, 2023"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "about 5,000 kWh",
+            "he": "כ־5,000 קוט״ש"
+          },
+          "label": {
+            "en": "College's yearly estimate, about 40% of the building",
+            "he": "הערכה שנתית של הקולג׳, כ־40% מהבניין"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "$35,000",
+            "he": "35,000 דולר"
+          },
+          "label": {
+            "en": "Funding from the student fund",
+            "he": "מימון מקרן הסטודנטים"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "SmartFlower specifications; Connecticut College, 20 Nov 2023",
+        "he": "מפרט SmartFlower; ‏Connecticut College, ‏20 בנובמבר 2023"
+      },
+      "url": "https://smartflower.com/tech-specs"
+    }
+  ],
+  "id": "smartflower-solar-tracker-what-you-buy-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,211 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 6,
+  "title": {
+    "en": "42 approved plan records, 86 more plans in process",
+    "he": "42 רשומות תוכנית מאושרות, ועוד 86 תוכניות בתהליך"
+  },
+  "subtitle": {
+    "en": "AgriPV plans in the Planning Administration register by area and stage, 17 Dec 2026",
+    "he": "תוכניות אגרו־וולטאיות במאגר מינהל התכנון לפי אזור ושלב, 17 בדצמבר 2026"
+  },
+  "note": {
+    "en": "Total 129 plans: 43 approved, 22 published for objections, 64 at the threshold-conditions stage. The chart leaves out one approved record, the national research framework, which is not a single site. Golan Heights: plans of the Golan planning committee (numbers starting 219), which the register files under North. These are plans, not qualifying plots: the call accepts only approved, active plots, and how many qualify is not public. 129 plans in all: 43 approved, 22 published for objections, 64 at threshold. The national research framework (approved) is not shown. Golan Heights covers plan numbers starting 219. These are plans, not qualifying plots: only approved, active plots may host a pilot, and how many qualify is not public.",
+    "he": ""
+  },
+  "caption": {
+    "en": "AgriPV plans by area and stage, AGRO register, read 17 Dec 2026. The national research framework is left out.",
+    "he": "תוכניות אגרו־וולטאיות לפי אזור ושלב, מאגר AGRO, נכון ל־17 בדצמבר 2026. תוכנית המסגרת הארצית למחקר לא נכללת."
+  },
+  "alt": {
+    "en": "Stacked bar chart of 128 AgriPV plans by area. South: 17 approved, 14 published for objections, 23 at threshold. North: 17, 7 and 32. Golan Heights: 4, 0 and 3. Haifa: 3, 1 and 5. Jerusalem: 1, 0 and 1. In all, 42 approved plan records.",
+    "he": "תרשים עמודות מוערמות של 128 תוכניות לפי אזור. דרום: 17 מאושרות, 14 בהפקדה, 23 בתנאי סף. צפון: 17, 7 ו־32. רמת הגולן: 4, 0 ו־3. חיפה: 3, 1 ו־5. ירושלים: 1, 0 ו־1. בסך הכול 42 רשומות של תוכניות מאושרות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: AGRO plan register, Planning Administration public ArcGIS layer, read 17 Dec 2026. Chart: SPFI",
+        "he": "תרשים SPFI; נתונים: מאגר תוכניות AGRO"
+      },
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Area",
+        "Approved",
+        "Published for objections",
+        "Threshold"
+      ],
+      "he": [
+        "אזור",
+        "מאושרות",
+        "הפקדה",
+        "תנאי סף"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "South",
+          17,
+          14,
+          23
+        ],
+        [
+          "North",
+          17,
+          7,
+          32
+        ],
+        [
+          "Golan Heights",
+          4,
+          0,
+          3
+        ],
+        [
+          "Haifa",
+          3,
+          1,
+          5
+        ],
+        [
+          "Jerusalem",
+          1,
+          0,
+          1
+        ]
+      ],
+      "he": [
+        [
+          "דרום",
+          17,
+          14,
+          23
+        ],
+        [
+          "צפון",
+          17,
+          7,
+          32
+        ],
+        [
+          "רמת הגולן",
+          4,
+          0,
+          3
+        ],
+        [
+          "חיפה",
+          3,
+          1,
+          5
+        ],
+        [
+          "ירושלים",
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "caption": {
+      "en": "AgriPV plans by area and stage, 17 Dec 2026",
+      "he": "תוכניות אגרו־וולטאיות לפי אזור ושלב, 17 בדצמבר 2026"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "stack",
+    "series": [
+      1,
+      2,
+      3
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+      "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots: grant rates, applicant and plot conditions, barriers, ministry support, criteria, documents, deadline 17 Feb 2027 12:00 (read 17–18 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/programprocess/requeststages",
+      "name": "Israel Innovation Authority — stages of a request: review, Research Committee decision, reconsideration within 45 days (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/rules/?pid=5031",
+      "name": "Israel Innovation Authority — coordination and visit of the review team (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO spatial register of agrivoltaic plans, all 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/maale-gilboa-agro",
+      "name": "Doral — Ma'ale Gilboa agrivoltaic project page (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/revadim-agro",
+      "name": "Doral — Revadim agrivoltaic avocado project page (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Bizportal, Anat Gilad — Brodner-Mor quote and Eiffer projection (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.ynet.co.il/environment-science/article/hkvzucq2f",
+      "name": "ynet, Noa Fisher — the 2022 agrivoltaic pilot (11 Jan 2022)"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-025-27602-9",
+      "name": "Ben Naim, Ladell and Cohen — agri-photovoltaic technology for tomato production and electricity generation, Scientific Reports 15, 43717 (2025)"
+    },
+    {
+      "url": "https://israelagri.com/?p=11143",
+      "name": "IsraelAgri, Liron Amdur — REGACE agrivoltaic greenhouses at Zemer: steel and investment per kW (31 Aug 2025)"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2017/harvesting-the-sun-for-power-and-produce-agrophotovoltaics-increases-the-land-use-efficiency-by-over-60-percent.html",
+      "name": "Fraunhofer ISE — Heggelbach agrivoltaic first-year results (23 Nov 2017)"
+    },
+    {
+      "url": "https://next2sun.com/en/agripv/agripv-for-farmers-and-open-land-owners",
+      "name": "Next2Sun — vertical bifacial agrivoltaics, Donaueschingen-Aasen"
+    },
+    {
+      "url": "https://www.banquedesterritoires.fr/developpement-de-lagrivoltaisme-le-decret-cadre-publie",
+      "name": "Banque des Territoires (Localtis), Philie Marcangelo-Leos — France's agrivoltaics decree 2024-318 (9 Apr 2024)"
+    },
+    {
+      "url": "https://laves.niedersachsen.de/download/210771/Din_Spec_Agri_PV.pdf",
+      "name": "DIN SPEC 91434:2021-05 — agri-photovoltaic systems, §5.2.3 and §5.2.10"
+    },
+    {
+      "url": "https://www.nippon.com/en/news/yjj2026082100707/",
+      "name": "Jiji Press via Nippon.com — Japan to tighten rules on solar over farmland"
+    },
+    {
+      "url": "https://www.energy.gov/eere/solar/foundational-agrivoltaic-research-megawatt-scale-farms-funding-program",
+      "name": "US Department of Energy — FARMS funding programme and selections"
+    },
+    {
+      "url": "https://gse.it/media_site/media-gallery_site/Documents/Presentazione%20DM%20Agrivoltaico.pdf",
+      "name": "GSE — DM Agrivoltaico presentation: about €1.099 billion, capital contribution up to 40% plus tariff, 300 MW registry and 740 MW auctions"
+    },
+    {
+      "url": "https://www.pv-tech.org/italy-awards-1-5gw-in-oversubscribed-agripv-tender",
+      "name": "PV Tech, Jonathan Touriño Jacobo — Italy awards 1.5 GW in agrivoltaic tender (2 Dec 2024)"
+    }
+  ],
+  "originalTableNote": "129 plans in all: 43 approved, 22 published for objections, 64 at threshold. The national research framework (approved) is not shown. Golan Heights covers plan numbers starting 219. These are plans, not qualifying plots: only approved, active plots may host a pilot, and how many qualify is not public.",
+  "id": "agro-register-stage-by-area-2026-12-17",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "17 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/agro-register-stage-by-area-2026-12-17-en.svg",
+    "he": "/assets/charts/agro-register-stage-by-area-2026-12-17-he.svg"
+  }
+}

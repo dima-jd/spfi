@@ -1,0 +1,84 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "What the €3.04 million pays for",
+    "he": "על מה משלמים 3.04 מיליון האירו"
+  },
+  "subtitle": {
+    "en": "COFIDES loan to Eki Labs, 9 December 2026",
+    "he": "הלוואת COFIDES ל־Eki Labs, ‏9 בדצמבר 2026"
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "value": {
+            "en": "€3.04m",
+            "he": "3.04 מיליון אירו"
+          },
+          "label": {
+            "en": "Loan from Spain’s public Social Impact Fund",
+            "he": "הלוואה מקרן ההשפעה החברתית הציבורית של ספרד"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Rate and term not disclosed",
+            "he": "ריבית ותקופה לא פורסמו"
+          }
+        },
+        {
+          "value": {
+            "en": "3 projects",
+            "he": "3 פרויקטים"
+          },
+          "label": {
+            "en": "Agrivoltaic plants in development",
+            "he": "מתקנים אגרו־וולטאיים בפיתוח"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Sites and crops not named",
+            "he": "אתרים וגידולים לא פורסמו"
+          }
+        },
+        {
+          "value": {
+            "en": "7 MW",
+            "he": "7 מגה־ואט"
+          },
+          "label": {
+            "en": "Combined capacity, each with batteries",
+            "he": "הספק משותף, כל אחד עם סוללות"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "Vertical",
+            "he": "זקופים"
+          },
+          "label": {
+            "en": "Bifacial rows facing east and west, peaking morning and late afternoon",
+            "he": "שורות דו־פניות לכיוון מזרח ומערב, עם שיא בבוקר ואחר הצהריים"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "COFIDES, 9 Dec 2026",
+        "he": "COFIDES, ‏9 בדצמבר 2026"
+      },
+      "url": "https://www.cofides.es/noticias/notas-de-prensa/cofides-concede-prestamo-3-millones-euros-eki-labs-para-combinar-energia"
+    }
+  ],
+  "id": "eki-labs-vertical-agripv-public-loan-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,84 @@
+{
+  "afterParagraph": 5,
+  "kind": "figures",
+  "title": {
+    "en": "Why row crops and panels are hard to combine",
+    "he": "למה קשה לשלב גידולי שורה ופאנלים"
+  },
+  "subtitle": {
+    "en": "US Midwest evidence summarised in the npj Clean Energy perspective",
+    "he": "ראיות מהמערב התיכון בארה\"ב כפי שסוכמו במאמר העמדה ב־npj Clean Energy"
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "value": {
+            "en": "5.5 m",
+            "he": "5.5 מ׳"
+          },
+          "label": {
+            "en": "Typical row spacing in a Midwest tracker plant",
+            "he": "מרווח שורות טיפוסי במתקן עוקבים במערב התיכון"
+          },
+          "tone": "context",
+          "note": {
+            "en": "Farm machines need two to three times more",
+            "he": "כלים חקלאיים צריכים פי שניים עד שלושה"
+          }
+        },
+        {
+          "value": {
+            "en": "+30-40%",
+            "he": "+30-40%"
+          },
+          "label": {
+            "en": "Installation cost of raised panels and buried cables",
+            "he": "עלות התקנה של פאנלים מוגבהים וכבלים טמונים"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": "About 20%",
+            "he": "כ־20%"
+          },
+          "label": {
+            "en": "More land for the same soybean harvest",
+            "he": "יותר אדמה לאותו יבול סויה"
+          },
+          "tone": "warm",
+          "note": {
+            "en": "Even with a land equivalent ratio above 1",
+            "he": "גם כשיחס השוויון הקרקעי מעל 1"
+          }
+        },
+        {
+          "value": {
+            "en": "$500-2,000",
+            "he": "500-2,000 דולר"
+          },
+          "label": {
+            "en": "Solar lease per acre a year, against $150-300 for cropland",
+            "he": "חכירה לסולארי לאקר בשנה, לעומת 150-300 דולר לאדמה חקלאית"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Khanna et al., npj Clean Energy, 12 Oct 2026",
+        "he": "קאנה ואחרים, npj Clean Energy, 12 באוקטובר 2026"
+      },
+      "url": "https://www.nature.com/articles/s44406-026-00049-1"
+    }
+  ],
+  "id": "row-crops-under-panels-land-arithmetic-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

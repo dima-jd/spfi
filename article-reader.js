@@ -1,5 +1,5 @@
 import {trackArticle} from './analytics.js';
-import {articleChart} from './article-charts.js';
+import {articleChart,bindArticleCharts} from './article-charts.js';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const local=(value,lang)=>value?.[lang]??'';
 const safeURL=value=>{
@@ -44,7 +44,8 @@ export function renderArticleBody(article,lang='en'){
   return out+escape(value.slice(offset));
  };
  const paragraphs=article.body?.[lang]||[];
- const figures=after=>(article.images||[]).filter(x=>x.afterParagraph===after&&x.rights?.status==='cleared'&&local(x.alt,lang)&&safeURL(x.src)).map(x=>{
+ const figures=after=>(article.images||[]).filter(x=>x.afterParagraph===after&&x.rights?.status==='cleared'&&(x.chartImage||(local(x.alt,lang)&&safeURL(x.src)))).map(x=>{
+  if(x.chartImage)return articleChart(x,lang);
   // Relative images remain relative to this site's origin, not the production domain.
   const src=/^(?:https:)?\/\//i.test(x.src)?safeURL(x.src):x.src;
   if(/^[a-z][a-z0-9+.-]*:/i.test(src)&&!src.startsWith('https:'))return '';
@@ -56,6 +57,7 @@ export function renderArticleBody(article,lang='en'){
  return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${tables(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${figures(i+1)}${tables(i+1)}`).join('')}${mapLinks(article,lang)}${glossary}`;
 }
 export function bindArticleInteractions(root, article, language){
+ bindArticleCharts(root,language);
  if(article)trackArticle(root, article, language);
  const close=button=>{button.setAttribute('aria-expanded','false');root.querySelector(`[id="${CSS.escape(button.getAttribute('aria-controls'))}"]`).hidden=true;};
  root.querySelectorAll('.glossary-term').forEach(button=>button.addEventListener('click',()=>{

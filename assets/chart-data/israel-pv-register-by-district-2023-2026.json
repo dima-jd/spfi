@@ -1,0 +1,216 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 9,
+  "title": {
+    "en": "Connected solar is concentrated in the South and the North",
+    "he": "הסולאר המחובר מרוכז בדרום ובצפון"
+  },
+  "subtitle": {
+    "en": "Solar capacity in the Electricity Authority register by district label, cumulative (MW)",
+    "he": "הספק סולארי במאגר רשות החשמל לפי תווית מחוז, מצטבר (מגה־ואט)"
+  },
+  "note": {
+    "en": "SPFI analysis of a saved copy of the October 2026 register file, by commercial operation date. Rows are register entries, not unique plants, and the file does not say which are on roofs. \"Other\" is the register's own label for entries outside its seven districts. Solar thermal is excluded. \"Other\" is the register's own label. Solar thermal excluded.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Solar capacity in the Electricity Authority register by district label, to the end of 2023 and to 30 October 2026. Register entries, not unique plants; rooftop and ground systems together.",
+    "he": "הספק סולארי במאגר רשות החשמל לפי תווית מחוז, עד סוף 2023 ועד 30.10.2026. רשומות במאגר, לא מתקנים ייחודיים; גגות וקרקע יחד."
+  },
+  "alt": {
+    "en": "Grouped bar chart of cumulative solar capacity by district: South 2,513.8 MW to 3,495.8 MW, North 1,244.5 to 2,515.5, Centre 641.5 to 898.6, Haifa 313.1 to 439.6, Judea and Samaria 191.1 to 384.5, Jerusalem 125.3 to 193.7, Tel Aviv 50.2 to 86.0, and Other 185.1 to 185.9.",
+    "he": "תרשים עמודות מקובצות של הספק סולארי מצטבר לפי מחוז: דרום מ־2,513.8 ל־3,495.8 מגה־ואט, צפון מ־1,244.5 ל־2,515.5, מרכז מ־641.5 ל־898.6, חיפה מ־313.1 ל־439.6, יהודה ושומרון מ־191.1 ל־384.5, ירושלים מ־125.3 ל־193.7, תל אביב מ־50.2 ל־86.0, ואחר מ־185.1 ל־185.9."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Electricity Authority, connected generation facilities file (October 2026). Chart: SPFI",
+        "he": "תרשים SPFI; נתונים: מאגר רשות החשמל, אוקטובר 2026"
+      },
+      "url": "https://www.gov.il/he/pages/bipua2024"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "District",
+        "To 31 Dec 2023",
+        "To 30 Oct 2026"
+      ],
+      "he": [
+        "מחוז",
+        "עד 31.12.2023",
+        "עד 30.10.2026"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "South",
+          "2,513.8",
+          "3,495.8"
+        ],
+        [
+          "North",
+          "1,244.5",
+          "2,515.5"
+        ],
+        [
+          "Centre",
+          "641.5",
+          "898.6"
+        ],
+        [
+          "Haifa",
+          "313.1",
+          "439.6"
+        ],
+        [
+          "Judea and Samaria",
+          "191.1",
+          "384.5"
+        ],
+        [
+          "Jerusalem",
+          "125.3",
+          "193.7"
+        ],
+        [
+          "Tel Aviv",
+          "50.2",
+          "86.0"
+        ],
+        [
+          "Other",
+          "185.1",
+          "185.9"
+        ]
+      ],
+      "he": [
+        [
+          "דרום",
+          "2,513.8",
+          "3,495.8"
+        ],
+        [
+          "צפון",
+          "1,244.5",
+          "2,515.5"
+        ],
+        [
+          "מרכז",
+          "641.5",
+          "898.6"
+        ],
+        [
+          "חיפה",
+          "313.1",
+          "439.6"
+        ],
+        [
+          "יהודה ושומרון",
+          "191.1",
+          "384.5"
+        ],
+        [
+          "ירושלים",
+          "125.3",
+          "193.7"
+        ],
+        [
+          "תל אביב",
+          "50.2",
+          "86.0"
+        ],
+        [
+          "אחר",
+          "185.1",
+          "185.9"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Solar in the register by district (MW, cumulative)",
+      "he": "סולאר במאגר לפי מחוז (מגה־ואט, מצטבר)"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+      "name": "State Comptroller — Solar energy systems in the urban space, local government report (June 2026), report page"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+      "name": "State Comptroller — full chapter, tables 7 and 8 and pages 42 to 47; read from a saved copy and checked against the summary"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+      "name": "State Comptroller — summary: realisation of 1% to 21% in the audited authorities"
+    },
+    {
+      "url": "https://www.ice.co.il/local-news/news/article/1042815",
+      "name": "ice — the Energy Ministry's first dual-use index for local authorities (17 Dec 2024)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Ministry of Energy and Infrastructure — draft renewable energy strategy to 2035 (May 2026), pages 41 and 42 and figure 13; read from a saved copy"
+    },
+    {
+      "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+      "name": "Israel Meteorological Service — solar radiation atlas for Israel (July 2020), table 1"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — connected generation facilities file; SPFI analysis of a saved copy dated October 2026"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://www.berlin.de/umweltatlas/en/energy/solar-systems/continually-updated/methodology/",
+      "name": "Berlin Environmental Atlas — solar systems, methodology"
+    },
+    {
+      "url": "https://www.nrel.gov/reopt/projects/case-study-grid-ready-nyc",
+      "name": "US National Renewable Energy Laboratory — Grid Ready NYC case study"
+    },
+    {
+      "url": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
+      "name": "Copernicus — Sentinel data licence (rev. 1): reuse terms and the credit line for modified data"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright/en.html",
+      "name": "OpenStreetMap — copyright and licence (ODbL); district counts are SPFI analysis of OpenStreetMap data"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-shikun-binui-inaugurates-israels-biggest-floating-pv-field-1001386475",
+      "name": "Globes — Shikun & Binui inaugurates Israel's biggest floating PV field (6 Oct 2021)"
+    },
+    {
+      "url": "https://solarquarter.com/2025/02/10/teralight-begins-commercial-operation-of-150-mw-taanach-1-solar-project-expands-renewable-energy-in-israel/",
+      "name": "SolarQuarter — Teralight announces commercial operation of Ta'anach 1 (10 Feb 2025)"
+    },
+    {
+      "url": "https://www.gem.wiki/Ta%E2%80%99anach_solar_farm",
+      "name": "Global Energy Monitor — Ta'anach solar farm: location, phases and owners"
+    }
+  ],
+  "originalTableNote": "\"Other\" is the register's own label. Solar thermal excluded.",
+  "id": "israel-pv-register-by-district-2023-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-pv-register-by-district-2023-2026-en.svg",
+    "he": "/assets/charts/israel-pv-register-by-district-2023-2026-he.svg"
+  }
+}

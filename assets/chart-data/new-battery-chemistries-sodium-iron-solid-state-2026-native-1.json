@@ -1,0 +1,180 @@
+{
+  "afterParagraph": 1,
+  "kind": "dots",
+  "title": {
+    "en": "Battery packs got dearer in 2026 for only the second time",
+    "he": "מארזי הסוללות התייקרו ב־2026 רק בפעם השנייה"
+  },
+  "subtitle": {
+    "en": "BloombergNEF average lithium-ion pack price, US$ per kWh, real terms of each survey",
+    "he": "מחיר מארז ליתיום־יון ממוצע של BloombergNEF, דולר לקוט״ש, במונחים ריאליים של כל סקר"
+  },
+  "xmin": 2022.6,
+  "xmax": 2027.4,
+  "ticks": [
+    {
+      "x": 2023,
+      "label": "2023"
+    },
+    {
+      "x": 2024,
+      "label": "2024"
+    },
+    {
+      "x": 2025,
+      "label": "2025"
+    },
+    {
+      "x": 2026,
+      "label": "2026"
+    },
+    {
+      "x": 2027,
+      "label": "2027"
+    }
+  ],
+  "panels": [
+    {
+      "min": 60,
+      "max": 150,
+      "height": 240,
+      "series": [
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": 2023,
+              "v": 139,
+              "display": {
+                "en": "$139",
+                "he": "139$"
+              }
+            },
+            {
+              "x": 2024,
+              "v": 115,
+              "display": {
+                "en": "$115",
+                "he": "115$"
+              }
+            },
+            {
+              "x": 2025,
+              "v": 108,
+              "display": {
+                "en": "$108",
+                "he": "108$"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2026,
+              "v": 117,
+              "display": {
+                "en": "$117",
+                "he": "117$"
+              },
+              "label": "end",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "tone": "second",
+          "hollow": true,
+          "points": [
+            {
+              "x": 2027,
+              "v": 112,
+              "display": {
+                "en": "≈$112 forecast",
+                "he": "כ־112$ תחזית"
+              },
+              "label": "below"
+            }
+          ]
+        },
+        {
+          "tone": "warm",
+          "points": [
+            {
+              "x": 2025,
+              "v": 70,
+              "display": {
+                "en": "$70",
+                "he": "70$"
+              },
+              "label": "below"
+            },
+            {
+              "x": 2026,
+              "v": 89,
+              "display": {
+                "en": "$89 storage racks",
+                "he": "89$ מתלי אגירה"
+              },
+              "label": "end"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "accent",
+      "label": {
+        "en": "All packs, average",
+        "he": "כל המארזים, ממוצע"
+      }
+    },
+    {
+      "tone": "warm",
+      "label": {
+        "en": "Stationary storage",
+        "he": "אגירה נייחת"
+      }
+    },
+    {
+      "tone": "second",
+      "hollow": true,
+      "label": {
+        "en": "Forecast, not a price",
+        "he": "תחזית, לא מחיר"
+      }
+    }
+  ],
+  "note": {
+    "en": "Each survey restates prices in its own year’s dollars, so points from different surveys are close but not identical in base.",
+    "he": "כל סקר מציג מחירים בדולרים של שנתו, ולכן נקודות מסקרים שונים קרובות אבל לא זהות בבסיס."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "BloombergNEF, 1 Dec 2026",
+        "he": "BloombergNEF, ‏1 בדצמבר 2026"
+      },
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+    },
+    {
+      "label": {
+        "en": "Energy-Storage.news, 2 Dec 2026",
+        "he": "Energy-Storage.news, ‏2 בדצמבר 2026"
+      },
+      "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
+    },
+    {
+      "label": {
+        "en": "Energy-Storage.news, 10 Dec 2025",
+        "he": "Energy-Storage.news, ‏10 בדצמבר 2025"
+      },
+      "url": "https://www.energy-storage.news/li-ion-battery-pack-prices-fell-8-since-last-year-despite-metals-prices-rising-bloombergnef-says/"
+    }
+  ],
+  "id": "new-battery-chemistries-sodium-iron-solid-state-2026-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,301 @@
+{
+  "afterParagraph": 23,
+  "kind": "dots",
+  "title": {
+    "en": "Record cells: silicon at 28.13%, tandems at 35.5%",
+    "he": "שיאי תאים: סיליקון ב־28.13%, טנדם ב־35.5%"
+  },
+  "subtitle": {
+    "en": "Share of sunlight turned into electricity by the best reported cells, 1954 to 2026",
+    "he": "שיעור אור השמש שהופך לחשמל בתאים הטובים ביותר שדווחו, 1954 עד 2026"
+  },
+  "xmin": 1950,
+  "xmax": 2026,
+  "ticks": [
+    {
+      "x": 1950,
+      "label": "1950"
+    },
+    {
+      "x": 1965,
+      "label": "1965"
+    },
+    {
+      "x": 1980,
+      "label": "1980"
+    },
+    {
+      "x": 1995,
+      "label": "1995"
+    },
+    {
+      "x": 2010,
+      "label": "2010"
+    },
+    {
+      "x": 2026,
+      "label": "2026"
+    }
+  ],
+  "panels": [
+    {
+      "min": 0,
+      "max": 40,
+      "height": 280,
+      "series": [
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": 1954,
+              "v": 6,
+              "display": {
+                "en": "6%",
+                "he": "6%"
+              },
+              "label": "start"
+            },
+            {
+              "x": 1960,
+              "v": 14,
+              "display": {
+                "en": "14%",
+                "he": "14%"
+              }
+            },
+            {
+              "x": 1985,
+              "v": 20,
+              "display": {
+                "en": "20%",
+                "he": "20%"
+              }
+            },
+            {
+              "x": 1989,
+              "v": 22.8
+            },
+            {
+              "x": 1999,
+              "v": 25
+            },
+            {
+              "x": 2014,
+              "v": 25.6
+            },
+            {
+              "x": 2017,
+              "v": 26.3
+            },
+            {
+              "x": 2026,
+              "v": 28.13,
+              "display": {
+                "en": "28.13%",
+                "he": "28.13%"
+              },
+              "label": "end",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "tone": "second",
+          "line": true,
+          "points": [
+            {
+              "x": 2018,
+              "v": 28,
+              "display": {
+                "en": "28%",
+                "he": "28%"
+              },
+              "label": "start"
+            },
+            {
+              "x": 2023,
+              "v": 33.9
+            },
+            {
+              "x": 2024,
+              "v": 34.6
+            },
+            {
+              "x": 2026,
+              "v": 35.5,
+              "display": {
+                "en": "35.5%",
+                "he": "35.5%"
+              },
+              "label": "end",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "tone": "warm",
+          "line": true,
+          "points": [
+            {
+              "x": 2009,
+              "v": 3.8,
+              "display": {
+                "en": "3.8%",
+                "he": "3.8%"
+              },
+              "label": "start"
+            },
+            {
+              "x": 2012,
+              "v": 10.9
+            },
+            {
+              "x": 2026,
+              "v": 26.9,
+              "display": {
+                "en": "26.9%",
+                "he": "26.9%"
+              },
+              "label": "end"
+            }
+          ]
+        },
+        {
+          "tone": "context",
+          "hollow": true,
+          "points": [
+            {
+              "x": 2026,
+              "v": 23.3,
+              "display": {
+                "en": "Sampled silicon modules: 23.3% avg.",
+                "he": "מודולי סיליקון במדגם: 23.3% בממוצע"
+              },
+              "label": "start"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "accent",
+      "label": {
+        "en": "Silicon cell",
+        "he": "תא סיליקון"
+      }
+    },
+    {
+      "tone": "second",
+      "label": {
+        "en": "Perovskite on silicon (tandem)",
+        "he": "פרובסקיט על סיליקון (טנדם)"
+      }
+    },
+    {
+      "tone": "warm",
+      "label": {
+        "en": "Perovskite cell on its own",
+        "he": "תא פרובסקיט לבדו"
+      }
+    },
+    {
+      "tone": "context",
+      "hollow": true,
+      "label": {
+        "en": "Commercial modules, not a record",
+        "he": "מודולים מסחריים, לא שיא"
+      }
+    }
+  ],
+  "note": {
+    "en": "Points are the results named in the story, as reported at the time, not a complete record list. NREL's chart, which also counts very small cells, lists 28% for a perovskite cell. Early silicon points are the best cells reported by Bell Labs, Hoffman Electronics and UNSW. Laboratory records use small cells and are not what a buyer gets.",
+    "he": "הנקודות הן התוצאות שמוזכרות בכתבה, כפי שדווחו בזמנן, לא רשימת שיאים מלאה. בתרשים של NREL, שסופר גם תאים קטנים מאוד, מופיע תא פרובסקיט של 28%. נקודות הסיליקון המוקדמות הן התאים הטובים ביותר שדיווחו מעבדות בל, Hoffman Electronics ו־UNSW. שיאי מעבדה נמדדים בתאים קטנים, ואינם מה שהקונה מקבל."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "APS News",
+        "he": "APS News"
+      },
+      "url": "https://aps.org/apsnews/2009/04/bell-labs-silicon-solar-cell"
+    },
+    {
+      "label": {
+        "en": "US DOE timeline",
+        "he": "ציר הזמן של משרד האנרגיה האמריקאי"
+      },
+      "url": "https://www1.eere.energy.gov/solar//pdfs/solar_timeline.pdf"
+    },
+    {
+      "label": {
+        "en": "Blakers et al., 1989",
+        "he": "בלייקרס ואחרים, 1989"
+      },
+      "url": "https://researchportalplus.anu.edu.au/en/publications/228-efficient-silicon-solar-cell/"
+    },
+    {
+      "label": {
+        "en": "PV-Manufacturing.org",
+        "he": "PV-Manufacturing.org"
+      },
+      "url": "https://pv-manufacturing.org/perc-solar-cells"
+    },
+    {
+      "label": {
+        "en": "IEEE Spectrum, 2017",
+        "he": "IEEE Spectrum, ‏2017"
+      },
+      "url": "https://spectrum.ieee.org/a-new-silicon-pv-record"
+    },
+    {
+      "label": {
+        "en": "China Daily, 28 Apr 2026",
+        "he": "China Daily, ‏28 באפריל 2026"
+      },
+      "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260428_10816987.shtml"
+    },
+    {
+      "label": {
+        "en": "Compound Semiconductor, 2018",
+        "he": "Compound Semiconductor, ‏2018"
+      },
+      "url": "https://compoundsemiconductor.net/article/106044/Oxford_PV_Sets_Record_For_Perovskite_Efficiency"
+    },
+    {
+      "label": {
+        "en": "LONGi, 15 Jul 2026",
+        "he": "LONGi, ‏15 ביולי 2026"
+      },
+      "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/"
+    },
+    {
+      "label": {
+        "en": "Kojima et al., 2009",
+        "he": "קוג׳ימה ואחרים, 2009"
+      },
+      "url": "https://doi.org/10.1021/ja809598r"
+    },
+    {
+      "label": {
+        "en": "Lee et al., 2012",
+        "he": "לי ואחרים, 2012"
+      },
+      "url": "https://ora.ox.ac.uk/objects/uuid:f7c863f6-3952-47a4-91d9-bec421cb6de6"
+    },
+    {
+      "label": {
+        "en": "Fraunhofer ISE, Dec 2026",
+        "he": "פראונהופר ISE, דצמבר 2026"
+      },
+      "url": "https://www.ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html"
+    }
+  ],
+  "id": "solar-panel-evolution-history-native-3",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

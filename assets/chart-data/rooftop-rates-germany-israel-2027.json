@@ -1,0 +1,263 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 4,
+  "title": {
+    "en": "What a rooftop kilowatt-hour earns: Germany and Israel",
+    "he": "כמה מקבל קילוואט־שעה מהגג: גרמניה וישראל"
+  },
+  "subtitle": {
+    "en": "Euro cents per kWh. Israeli rates converted at €1 = ₪3.6033 (ECB, 17 Dec 2026). Israel's draft figures are worked examples, not decided rates.",
+    "he": "סנט אירו לקילוואט־שעה. התעריפים הישראליים הומרו לפי אירו = 3.6033 ש\"ח (הבנק המרכזי האירופי, 17 בדצמבר 2026). נתוני הטיוטה הישראלית הם דוגמאות מחושבות, לא תעריפים שהוכרעו."
+  },
+  "note": {
+    "en": "Germany pays 20 years from start-up; Israel pays 26 years today and would pay only until end-2047 under the draft. Germany's 2030 rate is before its 1% half-yearly cuts. Israeli 100 kW figures are averages across tariff steps. Germany pays only for power fed into the grid. Converted at €1 = ₪3.6033 (ECB reference rate, 17 Dec 2026). Germany's new rates still need EU state-aid approval, and from August 2027 fall 1% every six months for new systems.",
+    "he": "גרמניה משלמת 20 שנה מההפעלה; ישראל משלמת היום 26 שנה, ולפי הטיוטה רק עד סוף 2047. התעריף הגרמני ל־2030 הוא לפני ההפחתות של 1% כל חצי שנה. הנתונים הישראליים לגג 100 קילוואט הם ממוצע של מדרגות התעריף. גרמניה משלמת רק על חשמל שמוזן לרשת."
+  },
+  "caption": {
+    "en": "What a rooftop kilowatt-hour earns in Germany and in Israel, in euro cents. Israel's draft figures are worked examples from the October hearing, not decided rates.",
+    "he": "כמה מקבל קילוואט־שעה מגג בגרמניה ובישראל, בסנט אירו. נתוני הטיוטה הישראלית הם דוגמאות מחושבות מהשימוע של אוקטובר, לא תעריפים שהוכרעו."
+  },
+  "alt": {
+    "en": "Bar chart in euro cents per kWh: Germany up to 10 kW until 31 Dec 2026 7.7; Germany under 20 kW 7.0 in 2027 and 6.0 in 2030; Israel up to 15 kW today 13.3; Israel draft 15 kW roof 12.6 in early 2027 and 10.2 in 2030; Israel 100 kW roof today 10.8; Israel draft 100 kW roof 8.3 in 2030.",
+    "he": "תרשים עמודות בסנט אירו לקילוואט־שעה: גרמניה עד 10 קילוואט עד 31 בדצמבר 2026 7.7; גרמניה עד 20 קילוואט 7.0 ב־2027 ו־6.0 ב־2030; ישראל עד 15 קילוואט היום 13.3; ישראל טיוטה גג 15 קילוואט 12.6 בתחילת 2027 ו־10.2 ב־2030; ישראל גג 100 קילוואט היום 10.8; ישראל טיוטה גג 100 קילוואט 8.3 ב־2030."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Bundesrat Drucksache 735/26; DGS rate table (Aug 2026); Electricity Authority decision 70103 and hearing of 19 Oct 2026; ECB. Chart: SPFI",
+        "he": "מקורות: מסמך הבונדסרט 735/26; טבלת התעריפים של DGS (אוגוסט 2026); החלטת רשות החשמל 70103 ושימוע הרשות מ־19 באוקטובר 2026; הבנק המרכזי האירופי. תרשים: SPFI"
+      },
+      "url": "https://dserver.bundestag.de/brd/2026/0735-26.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Case",
+        "Euro cents/kWh",
+        "Agorot/kWh",
+        "Paid for",
+        "Status"
+      ],
+      "he": [
+        "מקרה",
+        "סנט אירו לקוט\"ש",
+        "אגורות לקוט\"ש",
+        "משך התשלום",
+        "מעמד"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Germany, up to 10 kW, until 31 Dec 2026, surplus",
+          "7.70",
+          "27.7",
+          "20 years",
+          "current"
+        ],
+        [
+          "Germany, under 20 kW, 2027-28",
+          "7.0",
+          "25.2",
+          "20 years",
+          "adopted"
+        ],
+        [
+          "Germany, under 20 kW, 2029",
+          "6.5",
+          "23.4",
+          "20 years",
+          "adopted"
+        ],
+        [
+          "Germany, under 20 kW, 2030",
+          "6.0",
+          "21.6",
+          "20 years",
+          "adopted"
+        ],
+        [
+          "Israel, up to 15 kW, 2026 requests",
+          "13.3",
+          "48",
+          "26 years",
+          "current"
+        ],
+        [
+          "Israel, 100 kW roof, 2026 requests (average)",
+          "10.8",
+          "38.91",
+          "26 years",
+          "current"
+        ],
+        [
+          "Israel draft, 15 kW roof, H1 2027",
+          "12.6",
+          "45.44",
+          "to end-2047",
+          "example"
+        ],
+        [
+          "Israel draft, 15 kW roof, 2030",
+          "10.2",
+          "36.77",
+          "to end-2047",
+          "example"
+        ],
+        [
+          "Israel draft, 100 kW roof, H1 2027",
+          "10.2",
+          "36.84",
+          "to end-2047",
+          "example"
+        ],
+        [
+          "Israel draft, 100 kW roof, 2030",
+          "8.3",
+          "29.81",
+          "to end-2047",
+          "example"
+        ]
+      ],
+      "he": [
+        [
+          "גרמניה, עד 10 קילוואט, עד 31 בדצמבר 2026, עודפים",
+          "7.70",
+          "27.7",
+          "20 שנה",
+          "נוכחי"
+        ],
+        [
+          "גרמניה, עד 20 קילוואט, 2027-28",
+          "7.0",
+          "25.2",
+          "20 שנה",
+          "אושר"
+        ],
+        [
+          "גרמניה, עד 20 קילוואט, 2029",
+          "6.5",
+          "23.4",
+          "20 שנה",
+          "אושר"
+        ],
+        [
+          "גרמניה, עד 20 קילוואט, 2030",
+          "6.0",
+          "21.6",
+          "20 שנה",
+          "אושר"
+        ],
+        [
+          "ישראל, עד 15 קילוואט, בקשות 2026",
+          "13.3",
+          "48",
+          "26 שנה",
+          "נוכחי"
+        ],
+        [
+          "ישראל, גג 100 קילוואט, בקשות 2026 (ממוצע)",
+          "10.8",
+          "38.91",
+          "26 שנה",
+          "נוכחי"
+        ],
+        [
+          "ישראל טיוטה, גג 15 קילוואט, מחצית א' 2027",
+          "12.6",
+          "45.44",
+          "עד סוף 2047",
+          "דוגמה"
+        ],
+        [
+          "ישראל טיוטה, גג 15 קילוואט, 2030",
+          "10.2",
+          "36.77",
+          "עד סוף 2047",
+          "דוגמה"
+        ],
+        [
+          "ישראל טיוטה, גג 100 קילוואט, מחצית א' 2027",
+          "10.2",
+          "36.84",
+          "עד סוף 2047",
+          "דוגמה"
+        ],
+        [
+          "ישראל טיוטה, גג 100 קילוואט, 2030",
+          "8.3",
+          "29.81",
+          "עד סוף 2047",
+          "דוגמה"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Rooftop rates, Germany and Israel",
+      "he": "תעריפי גגות, גרמניה וישראל"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636",
+      "name": "German federal government — EEG reform and grid package, 18 Dec 2026 (German)"
+    },
+    {
+      "url": "https://dserver.bundestag.de/brd/2026/0735-26.pdf",
+      "name": "Bundesrat — Drucksache 735/26, the EEG law as passed by the Bundestag, 11 Dec 2026 (German)"
+    },
+    {
+      "url": "https://www.zfk.de/politik/deutschland/bundesrat-eeg-netzanschlusspaket-energiegesetze-eu-genehmigung",
+      "name": "ZfK — EEG 2027 passes the Bundesrat; payments depend on EU approval, Dec 2026 (German)"
+    },
+    {
+      "url": "https://www.dgs.de/wp-content/uploads/2026/08/260801_dgs_arbeitshilfe_eeg_verguetungssaetze.pdf",
+      "name": "DGS — EEG feed-in rates from 1 Aug 2026 (German)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+      "name": "Electricity Authority — decision 70103, 13 Jan 2025 (Hebrew)"
+    },
+    {
+      "url": "https://ecot.co.il/blog/solar-tariff-hearing-2027-electricity-authority",
+      "name": "Ecot — the Authority's 19 Oct 2026 rooftop hearing and its tables, 25 Oct 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
+      "name": "Globes — preview of the 16 Dec plenum, 15 Dec 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.greenpeace.org/israel/news/87483/",
+      "name": "Greenpeace Israel — groups ask the Energy Minister to suspend two proposals, 17 Dec 2026 (Hebrew)"
+    },
+    {
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-ils.en.html",
+      "name": "European Central Bank — euro reference rate for the shekel, 17 Dec 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-germany-bundestag-solar-feed-in-caps/",
+      "name": "SPFI — Germany votes to cap how much new solar can feed into the grid, 10 Dec 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-rooftop-tariffs-2027-proposal/",
+      "name": "SPFI — the 2027 rooftop tariff proposal, 30 Jul 2026"
+    }
+  ],
+  "originalTableNote": "Converted at €1 = ₪3.6033 (ECB reference rate, 17 Dec 2026). Germany's new rates still need EU state-aid approval, and from August 2027 fall 1% every six months for new systems.",
+  "id": "rooftop-rates-germany-israel-2027",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/rooftop-rates-germany-israel-2027-en.svg",
+    "he": "/assets/charts/rooftop-rates-germany-israel-2027-he.svg"
+  }
+}

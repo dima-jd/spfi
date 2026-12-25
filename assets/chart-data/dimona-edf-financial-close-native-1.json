@@ -1,0 +1,130 @@
+{
+  "afterParagraph": 5,
+  "kind": "bars",
+  "title": {
+    "en": "Ashalim's mirror plants were contracted at about ten times the price of later solar fields",
+    "he": "תחנות המראות באשלים נחתמו במחיר גבוה פי עשרה בערך משדות הסולארי שבאו אחריהן"
+  },
+  "subtitle": {
+    "en": "Reported nominal prices, agorot per kWh, on one scale. Mirror plants store heat, so they sell a different product.",
+    "he": "מחירים נומינליים שדווחו, באגורות לקוט\"ש, על סקאלה אחת. תחנות המראות אוגרות חום, ולכן מוכרות מוצר אחר."
+  },
+  "max": 80,
+  "groups": [
+    {
+      "label": {
+        "en": "Mirror plants with heat storage",
+        "he": "תחנות מראות עם אגירת חום"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Ashalim A",
+            "he": "אשלים A"
+          },
+          "detail": {
+            "en": "operating since 2019",
+            "he": "פועלת מאז 2019"
+          },
+          "value": 76,
+          "display": {
+            "en": "76",
+            "he": "76"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Ashalim B, Megalim",
+            "he": "אשלים B, מגלים"
+          },
+          "detail": {
+            "en": "operating since 2019",
+            "he": "פועלת מאז 2019"
+          },
+          "value": 79,
+          "display": {
+            "en": "79",
+            "he": "79"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Solar panel fields",
+        "he": "שדות פאנלים סולאריים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Ashalim PV2",
+            "he": "אשלים PV2"
+          },
+          "detail": {
+            "en": "operating since 2023",
+            "he": "פועלת מאז 2023"
+          },
+          "value": 8,
+          "display": {
+            "en": "≈8",
+            "he": "כ-8"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Dimona, first tender",
+            "he": "דימונה, מכרז ראשון"
+          },
+          "detail": {
+            "en": "2023 award, withdrawn",
+            "he": "זכייה ב-2023, בוטלה"
+          },
+          "value": 8.6,
+          "display": {
+            "en": "≈8.6",
+            "he": "כ-8.6"
+          },
+          "tone": "context",
+          "hollow": true
+        },
+        {
+          "name": {
+            "en": "Dimona, second tender",
+            "he": "דימונה, מכרז שני"
+          },
+          "detail": {
+            "en": "2024 award; exact price not reported",
+            "he": "זכייה ב-2024; המחיר המדויק לא פורסם"
+          },
+          "value": 6.5,
+          "display": {
+            "en": "below 6.5",
+            "he": "פחות מ-6.5"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Prices are not adjusted for inflation. Dimona's 6.5 is an upper limit, not the winning price.",
+    "he": "המחירים אינם מתואמים לאינפלציה. 6.5 בדימונה הוא גבול עליון, לא המחיר הזוכה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "SolarPACES; Electricity Authority via SolarQuarter; Globes",
+        "he": "SolarPACES; רשות החשמל לפי SolarQuarter; גלובס"
+      },
+      "url": "https://en.globes.co.il/en/article-1001541830"
+    }
+  ],
+  "id": "dimona-edf-financial-close-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,194 @@
+{
+  "afterParagraph": 24,
+  "kind": "figures",
+  "title": {
+    "en": "187 years in four numbers",
+    "he": "187 שנים בארבעה מספרים"
+  },
+  "subtitle": {
+    "en": "Then and now, from the sources in this story",
+    "he": "אז ועכשיו, לפי המקורות בכתבה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Best cell",
+        "he": "התא הטוב ביותר"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "6%",
+            "he": "6%"
+          },
+          "label": {
+            "en": "Bell Labs silicon cell, 1954",
+            "he": "תא הסיליקון של מעבדות בל, 1954"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "35.5%",
+            "he": "35.5%"
+          },
+          "label": {
+            "en": "Perovskite-silicon tandem cell, 2026",
+            "he": "תא טנדם פרובסקיט־סיליקון, 2026"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Silicon on its own: 28.13%",
+            "he": "סיליקון לבדו: 28.13%"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Module price",
+        "he": "מחיר מודול"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "$132/W",
+            "he": "132 דולר לוואט"
+          },
+          "label": {
+            "en": "Average module, 1975, in 2025 dollars",
+            "he": "מודול ממוצע, 1975, בדולרים של 2025"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "$0.12/W",
+            "he": "0.12 דולר לוואט"
+          },
+          "label": {
+            "en": "Average module, 2025",
+            "he": "מודול ממוצע, 2025"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Installed in the world",
+        "he": "מותקן בעולם"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "About 1 GW",
+            "he": "כ־1 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Cumulative, 1999",
+            "he": "מצטבר, 1999"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "About 2,970 GW",
+            "he": "כ־2,970 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Cumulative, end of 2025",
+            "he": "מצטבר, סוף 2025"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Israel",
+        "he": "ישראל"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "18,500 panels",
+            "he": "18,500 פאנלים"
+          },
+          "label": {
+            "en": "Ketura, Israel's first solar field, 2011",
+            "he": "קטורה, השדה הסולארי הראשון בישראל, 2011"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "7,121 MW",
+            "he": "7,121 מגה־ואט"
+          },
+          "label": {
+            "en": "Solar in Israel, end of 2025, IRENA count",
+            "he": "סולארי בישראל, סוף 2025, לפי IRENA"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "APS News",
+        "he": "APS News"
+      },
+      "url": "https://aps.org/apsnews/2009/04/bell-labs-silicon-solar-cell"
+    },
+    {
+      "label": {
+        "en": "LONGi, 15 Jul 2026",
+        "he": "LONGi, ‏15 ביולי 2026"
+      },
+      "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/"
+    },
+    {
+      "label": {
+        "en": "Our World in Data, from Nemet, Farmer and Lafond, and IRENA",
+        "he": "Our World in Data, על בסיס נמט, פרמר ולפונד ו־IRENA"
+      },
+      "url": "https://ourworldindata.org/grapher/solar-pv-prices"
+    },
+    {
+      "label": {
+        "en": "US DOE timeline",
+        "he": "ציר הזמן של משרד האנרגיה האמריקאי"
+      },
+      "url": "https://www1.eere.energy.gov/solar//pdfs/solar_timeline.pdf"
+    },
+    {
+      "label": {
+        "en": "Fraunhofer ISE, Dec 2026",
+        "he": "פראונהופר ISE, דצמבר 2026"
+      },
+      "url": "https://www.ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html"
+    },
+    {
+      "label": {
+        "en": "Globes, 5 Jun 2011",
+        "he": "גלובס, 5 ביוני 2011"
+      },
+      "url": "https://en.globes.co.il/en/article-1000651705"
+    },
+    {
+      "label": {
+        "en": "SPFI capacity explainer",
+        "he": "ההסבר של SPFI על ההספק המותקן"
+      },
+      "url": "https://spfi.co.il/en/article-israel-solar-capacity-2025/"
+    }
+  ],
+  "id": "solar-panel-evolution-history-native-4",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

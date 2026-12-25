@@ -1,0 +1,60 @@
+{
+  "afterParagraph": 1,
+  "kind": "columns",
+  "title": {
+    "en": "Electricity from rooftop and farm solar in Pakistan, estimated",
+    "he": "חשמל מסולארי על גגות וחוות בפקיסטן, הערכה"
+  },
+  "subtitle": {
+    "en": "Terawatt-hours a year and share of the country's generation, financial years to June",
+    "he": "טרה־ואט־שעה בשנה וחלק מהייצור במדינה, שנות כספים שמסתיימות ביוני"
+  },
+  "unit": {
+    "en": "TWh",
+    "he": "TWh"
+  },
+  "points": [
+    {
+      "label": {
+        "en": "FY2023",
+        "he": "שנת 2023"
+      },
+      "value": 15,
+      "display": {
+        "en": "about 15 (10%)",
+        "he": "כ־15 (10%)"
+      },
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "FY2025",
+        "he": "שנת 2025"
+      },
+      "value": 51,
+      "display": {
+        "en": "about 51 (28%)",
+        "he": "כ־51 (28%)"
+      },
+      "tone": "accent"
+    }
+  ],
+  "note": {
+    "en": "Modelled estimates, not meter readings.",
+    "he": "הערכות מודל, לא קריאות מונים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Ember and Renewables First, 25 Jun 2026",
+        "he": "‏Ember ו־Renewables First, ‏25 ביוני 2026"
+      },
+      "url": "https://ember-energy.org/latest-insights/the-solarisation-of-pakistans-energy-economy/"
+    }
+  ],
+  "id": "pakistan-solar-boom-behind-the-meter-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,3 +1,5 @@
+import {legacyVisual,chartTable,chartInteractions,resolveArticleCharts} from './article-chart-data.js';
+export {resolveArticleCharts};
 // SPFI charts drawn from data in the page's own type and colours (no picture files).
 // Used by article-reader.js in the browser and by the site builder through Node, so both give the same HTML.
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -65,12 +67,15 @@ const KINDS={
 };
 export function articleChart(chart,lang='en'){
  lang=lang==='he'?'he':'en';
- const title=local(chart?.title,lang);const draw=KINDS[chart?.kind];if(!title||!draw)return '';
+ const title=local(chart?.title,lang);const draw=chart?.kind==='legacy'?(c,t,l)=>legacyVisual(c,l):KINDS[chart?.kind];if(!title||!draw)return '';
  const t=v=>escape(local(v,lang));
  const src=(chart.sources||[]).filter(s=>local(s.label,lang)).map(s=>{const u=safeURL(s.url);return u?`<a href="${escape(u)}" target="_blank" rel="noopener noreferrer">${t(s.label)}</a>`:t(s.label);}).join('; ');
  const note=local(chart.note,lang);
+ const date=chart.checkedDate|| (lang==='he'?'מועד בדיקת המקור לא תועד':'Source-check date not recorded');
  const foot=src||note?`<figcaption class="spfi-chart-source">${escape(note)}${note&&src?' ':''}${src?`${lang==='he'?'מקור:':'Source:'} ${src}`:''}</figcaption>`:'';
  const sub=t(chart.subtitle)?`<div class="spfi-chart-sub">${t(chart.subtitle)}</div>`:'';
  const call=t(chart.annotation)?`<div class="spfi-chart-callout">${t(chart.annotation)}</div>`:'';
- return `<figure class="spfi-chart spfi-chart-${escape(chart.kind)}"><div class="spfi-chart-title">${escape(title)}</div>${sub}${draw(chart,t,lang)}${call}${foot}</figure>`;
+ return `<figure class="spfi-chart spfi-chart-${escape(chart.kind)}" data-chart-src="${escape(chart.dataPath)}" data-chart-id="${escape(chart.id)}"><div class="spfi-chart-title">${escape(title)}</div>${sub}${draw(chart,t,lang)}${call}${foot}<div class="chart-date">${escape(date)}</div>${chart.alt?`<span class="chart-visually-hidden">${t(chart.alt)}</span>`:''}${chart.kind==='legacy'&&chart.spec?.mode==='table'?'':`<details class="chart-data" open><summary>${lang==='he'?'טבלת נתונים':'Data table'}</summary>${chartTable(chart,lang)}</details>`}</figure>`;
 }
+
+export const bindArticleCharts=(root,lang)=>chartInteractions(root,lang,articleChart);

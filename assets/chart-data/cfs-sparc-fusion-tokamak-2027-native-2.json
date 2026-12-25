@@ -1,0 +1,80 @@
+{
+  "afterParagraph": 5,
+  "kind": "columns",
+  "title": {
+    "en": "Eight of 18 main magnets at the last public count",
+    "he": "שמונה מתוך 18 המגנטים הראשיים בספירה הפומבית האחרונה"
+  },
+  "subtitle": {
+    "en": "Toroidal field magnets at SPARC, by CFS's own public counts, 2026",
+    "he": "מגנטי שדה טורואידלי ב־SPARC, לפי הספירות הפומביות של CFS עצמה, 2026"
+  },
+  "max": 18,
+  "points": [
+    {
+      "label": {
+        "en": "6 Jan",
+        "he": "6 בינו׳"
+      },
+      "value": 1,
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "9 Apr",
+        "he": "9 באפר׳"
+      },
+      "value": 2,
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "22 Sep",
+        "he": "22 בספט׳"
+      },
+      "value": 8,
+      "tone": "accent"
+    },
+    {
+      "label": {
+        "en": "Needed",
+        "he": "נדרשים"
+      },
+      "value": 18,
+      "tone": "context",
+      "hollow": true
+    }
+  ],
+  "annotation": {
+    "en": "In January CFS said it expected all 18 to be installed by the end of summer 2026. SPFI found no newer public count by 20 December. January and April count magnets in the hall; September counts magnets installed.",
+    "he": "בינואר אמרה CFS שהיא מצפה שכל 18 יותקנו עד סוף קיץ 2026. SPFI לא מצאה ספירה פומבית חדשה יותר עד 20 בדצמבר. הנתונים מינואר ומאפריל סופרים מגנטים באולם; הנתון מספטמבר סופר מגנטים מותקנים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "CFS blog, 6 Jan 2026",
+        "he": "הבלוג של CFS, ‏6 בינואר 2026"
+      },
+      "url": "https://blog.cfs.energy/cfs-delivers-its-first-fusion-magnet-a-stronger-smaller-design/"
+    },
+    {
+      "label": {
+        "en": "CFS blog, 9 Apr 2026",
+        "he": "הבלוג של CFS, ‏9 באפריל 2026"
+      },
+      "url": "https://blog.cfs.energy/?p=567"
+    },
+    {
+      "label": {
+        "en": "CFS on X, 22 Sep 2026",
+        "he": "CFS ב־X, ‏22 בספטמבר 2026"
+      },
+      "url": "https://x.com/CFS_energy/status/2102395361390149897"
+    }
+  ],
+  "id": "cfs-sparc-fusion-tokamak-2027-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

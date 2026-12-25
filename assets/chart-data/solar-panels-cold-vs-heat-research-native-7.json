@@ -1,0 +1,166 @@
+{
+  "afterParagraph": 13,
+  "kind": "groups",
+  "title": {
+    "en": "Temperature is one of many dials",
+    "he": "הטמפרטורה היא רק אחד מהגורמים"
+  },
+  "subtitle": {
+    "en": "What else moves a panel's output, with the size where a source gives one",
+    "he": "מה עוד משנה את תפוקת הפאנל, עם הגודל היכן שמקור מציין אותו"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Raise output",
+        "he": "מעלים תפוקה"
+      },
+      "tone": "accent",
+      "items": [
+        {
+          "name": {
+            "en": "Cool cells",
+            "he": "תאים קרירים"
+          },
+          "detail": {
+            "en": "0.24% to 0.35% more power per degree cooler",
+            "he": "0.24% עד 0.35% יותר הספק לכל מעלה קרירה יותר"
+          }
+        },
+        {
+          "name": {
+            "en": "Snow and bright ground, with bifacial panels",
+            "he": "שלג וקרקע בהירה, עם פאנלים דו־פניים"
+          },
+          "detail": {
+            "en": "Bifacial gain of 34% in a Vermont December",
+            "he": "רווח דו־פני של 34% בדצמבר בוורמונט"
+          },
+          "value": {
+            "en": "+34%",
+            "he": "‎+34%"
+          }
+        },
+        {
+          "name": {
+            "en": "Dry air at altitude",
+            "he": "אוויר יבש בגובה"
+          },
+          "detail": {
+            "en": "Clear-sky noon near 1,170 W/m² at Calama, Chile",
+            "he": "צהריים בהירים קרוב ל־1,170 ואט למ״ר בקלאמה, צ׳ילה"
+          }
+        },
+        {
+          "name": {
+            "en": "Cloud edges",
+            "he": "שולי עננים"
+          },
+          "detail": {
+            "en": "Brief bursts above clear-sky light",
+            "he": "פרצים קצרים מעל קרינת שמיים בהירים"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Lower output",
+        "he": "מורידים תפוקה"
+      },
+      "tone": "warm",
+      "items": [
+        {
+          "name": {
+            "en": "Low, short winter sun",
+            "he": "שמש חורף נמוכה וקצרה"
+          },
+          "detail": {
+            "en": "Berlin's clear December day: 43% of June's",
+            "he": "יום דצמבר בהיר בברלין: 43% מיום ביוני"
+          },
+          "value": {
+            "en": "-57%",
+            "he": "‎-57%"
+          }
+        },
+        {
+          "name": {
+            "en": "Heat",
+            "he": "חום"
+          },
+          "detail": {
+            "en": "PERC at 40°C air, full sun",
+            "he": "PERC באוויר של 40°C, שמש מלאה"
+          },
+          "value": {
+            "en": "-14%",
+            "he": "‎-14%"
+          }
+        },
+        {
+          "name": {
+            "en": "Dust and dirt",
+            "he": "אבק ולכלוך"
+          },
+          "detail": {
+            "en": "Global solar production, 2018",
+            "he": "הייצור הסולארי העולמי, 2018"
+          },
+          "value": {
+            "en": "-3% to -4%",
+            "he": "‎-3% עד ‎-4%"
+          }
+        },
+        {
+          "name": {
+            "en": "Snow on the panel face",
+            "he": "שלג על חזית הפאנל"
+          },
+          "detail": {
+            "en": "Blocks output until it slides or melts",
+            "he": "חוסם תפוקה עד שהוא מחליק או נמס"
+          }
+        },
+        {
+          "name": {
+            "en": "Inverter clipping",
+            "he": "קטימה בממיר"
+          },
+          "detail": {
+            "en": "Excess cut on cool, bright days",
+            "he": "העודף נחתך בימים קרירים ובהירים"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "SPFI calculation with pvlib, 20 Dec 2026",
+        "he": "חישוב SPFI ב־pvlib, ‏20 בדצמבר 2026"
+      },
+      "url": "https://pvlib-python.readthedocs.io/en/v0.9.4/reference/generated/pvlib.temperature.faiman.html"
+    },
+    {
+      "label": {
+        "en": "Sandia, Vermont bifacial study, 2019",
+        "he": "סנדיה, מחקר דו־פני בוורמונט, 2019"
+      },
+      "url": "https://www.osti.gov/servlets/purl/1639220"
+    },
+    {
+      "label": {
+        "en": "Ilse and others, Joule, 2019",
+        "he": "אילזה ועמיתיו, Joule, ‏2019"
+      },
+      "url": "https://elib.dlr.de/129424/1/Joule-ils.pdf"
+    }
+  ],
+  "id": "solar-panels-cold-vs-heat-research-native-7",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

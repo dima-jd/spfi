@@ -1,0 +1,218 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 3,
+  "title": {
+    "en": "Israel’s solar build-out slowed in 2026",
+    "he": "קצב הקמת הסולארי בישראל הואט ב־2026"
+  },
+  "subtitle": {
+    "en": "Solar capacity entering commercial operation, running total from January, MW",
+    "he": "הספק סולארי שנכנס להפעלה מסחרית, מצטבר מינואר, במגה־ואט"
+  },
+  "note": {
+    "en": "Facilities by their recorded date of commercial operation, in the Electricity Authority’s October 2026 list. January to September 2026 adds up to 613 MW. Later lists may add facilities to past months.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Solar capacity entering commercial operation in Israel, running total, 2025 and 2026 to October.",
+    "he": "הספק סולארי שנכנס להפעלה מסחרית בישראל, מצטבר, 2025 ו־2026 עד אוקטובר."
+  },
+  "alt": {
+    "en": "Line chart of solar capacity entering commercial operation, running total from January. 2025 reached 1,034 MW by October and 1,287 MW for the year. 2026 reached 613 MW by September and 681 MW by October.",
+    "he": "תרשים קווי של הספק סולארי שנכנס להפעלה מסחרית, מצטבר מינואר. ב־2025 הגיע ל־1,034 מגה־ואט עד אוקטובר ול־1,287 מגה־ואט בכל השנה. ב־2026 הגיע ל־613 מגה־ואט עד ספטמבר ול־681 מגה־ואט עד אוקטובר."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Electricity Authority, connected renewable facilities, October 2026 file. Chart: SPFI",
+        "he": "SPFI chart; data: Electricity Authority"
+      },
+      "url": "https://www.gov.il/he/pages/bipua2024"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Month",
+        "2025 cumulative MW",
+        "2026 cumulative MW"
+      ],
+      "he": [
+        "חודש",
+        "2025 מגה־ואט מצטבר",
+        "2026 מגה־ואט מצטבר"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Jan",
+          225,
+          58
+        ],
+        [
+          "Feb",
+          274,
+          117
+        ],
+        [
+          "Mar",
+          337,
+          173
+        ],
+        [
+          "Apr",
+          397,
+          222
+        ],
+        [
+          "May",
+          574,
+          291
+        ],
+        [
+          "Jun",
+          660,
+          355
+        ],
+        [
+          "Jul",
+          724,
+          498
+        ],
+        [
+          "Aug",
+          785,
+          578
+        ],
+        [
+          "Sep",
+          994,
+          613
+        ],
+        [
+          "Oct",
+          1034,
+          681
+        ],
+        [
+          "Nov",
+          1132,
+          null
+        ],
+        [
+          "Dec",
+          1287,
+          null
+        ]
+      ],
+      "he": [
+        [
+          "ינו׳",
+          225,
+          58
+        ],
+        [
+          "פבר׳",
+          274,
+          117
+        ],
+        [
+          "מרץ",
+          337,
+          173
+        ],
+        [
+          "אפר׳",
+          397,
+          222
+        ],
+        [
+          "מאי",
+          574,
+          291
+        ],
+        [
+          "יוני",
+          660,
+          355
+        ],
+        [
+          "יולי",
+          724,
+          498
+        ],
+        [
+          "אוג׳",
+          785,
+          578
+        ],
+        [
+          "ספט׳",
+          994,
+          613
+        ],
+        [
+          "אוק׳",
+          1034,
+          681
+        ],
+        [
+          "נוב׳",
+          1132,
+          null
+        ],
+        [
+          "דצמ׳",
+          1287,
+          null
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "line",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+      "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low (11 Nov 2026)"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+      "name": "State Comptroller — Solar energy systems in the urban space, local-government audit (Jun 2026)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Energy Ministry — National strategic plan for renewables to 2035, draft (May 2026, PDF)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20042366",
+      "name": "Bizportal — 37% jump in household solar connections"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition (Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
+      "name": "Electricity Authority — selected tables from the state of the electricity sector report, 15 Jun 2026, p. 13 (Hebrew)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-israel-solar-month-by-month-2020-2026/",
+      "name": "SPFI — Israeli solar month by month, 14 Dec 2026"
+    }
+  ],
+  "id": "israel-pv-operation-2025-vs-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published assets/data/israel-solar-monthly-2020-2026.csv, cumulative annual sums rounded to whole MW",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-pv-operation-2025-vs-2026-en.svg",
+    "he": "/assets/charts/israel-pv-operation-2025-vs-2026-he.svg"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 3,
+  "title": {
+    "en": "Requests to connect far outrun connections",
+    "he": "הבקשות לחיבור עולות בהרבה על החיבורים בפועל"
+  },
+  "subtitle": {
+    "en": "Solar in Israel, January–September 2026, megawatts",
+    "he": "סולארי בישראל, ינואר–ספטמבר 2026, מגה־ואט"
+  },
+  "note": {
+    "en": "Refused bar = 54% of requested capacity (SPFI arithmetic). Requests and connections are separate queues: the connected megawatts are not a share of these requests.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Solar connection requests, refusals and connections in Israel, January–September 2026.",
+    "he": "בקשות לחיבור סולארי, דחיות וחיבורים בישראל, ינואר–ספטמבר 2026."
+  },
+  "alt": {
+    "en": "Bar chart in megawatts for January to September 2026: 7,246 requested for connection, about 3,900 refused (54%), 612 solar connected, of which 134 small rooftop systems.",
+    "he": "תרשים עמודות במגה־ואט לינואר–ספטמבר 2026: 7,246 בבקשות לחיבור, כ־3,900 נדחו (54%), 612 חוברו, מתוכם 134 בגגות קטנים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Calcalist, 11 Nov 2026, citing Electricity Authority data. Chart: SPFI",
+        "he": "SPFI chart; data: Calcalist"
+      },
+      "url": "https://www.calcalist.co.il/article/by11lekz0zl"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Measure",
+        "Capacity (MW)"
+      ],
+      "he": [
+        "מדד",
+        "הספק (מגה־ואט)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Connection requests",
+          7246
+        ],
+        [
+          "Refused (54%)",
+          "≈3,900"
+        ],
+        [
+          "Solar connected",
+          612
+        ],
+        [
+          "Of which small rooftop",
+          134
+        ]
+      ],
+      "he": [
+        [
+          "בקשות חיבור",
+          7246
+        ],
+        [
+          "סורבו (54%)",
+          "≈3,900"
+        ],
+        [
+          "סולאר חובר",
+          612
+        ],
+        [
+          "מתוכם גגות קטנים",
+          134
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.calcalist.co.il/article/by11lekz0zl",
+      "name": "Daniel Shmil, Calcalist — solar connections in 2026 at a historic low (11 Nov 2026)"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+      "name": "State Comptroller — Solar energy systems in the urban space, local-government audit (Jun 2026)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Energy Ministry — National strategic plan for renewables to 2035, draft (May 2026, PDF)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20042366",
+      "name": "Bizportal — 37% jump in household solar connections"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — register of connected electricity facilities, October 2026 edition (Hebrew)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
+      "name": "Electricity Authority — selected tables from the state of the electricity sector report, 15 Jun 2026, p. 13 (Hebrew)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-israel-solar-month-by-month-2020-2026/",
+      "name": "SPFI — Israeli solar month by month, 14 Dec 2026"
+    }
+  ],
+  "id": "israel-solar-requests-vs-connections-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-solar-requests-vs-connections-2026-en.svg",
+    "he": "/assets/charts/israel-solar-requests-vs-connections-2026-he.svg"
+  }
+}

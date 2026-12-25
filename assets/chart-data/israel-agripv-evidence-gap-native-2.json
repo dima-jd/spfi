@@ -1,0 +1,56 @@
+{
+  "afterParagraph": 3,
+  "kind": "columns",
+  "title": {
+    "en": "More panel cover, less tomato yield at Kmehin",
+    "he": "יותר כיסוי פאנלים, פחות עגבניות בכמהין"
+  },
+  "subtitle": {
+    "en": "Shiran greenhouse tomatoes, one season to the end of May, tonnes per dunam",
+    "he": "עגבניות חממה מזן שירן, עונה אחת עד סוף מאי, טון לדונם"
+  },
+  "points": [
+    {
+      "label": {
+        "en": "No panels",
+        "he": "בלי פאנלים"
+      },
+      "value": 16.2,
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "About 14% cover",
+        "he": "כיסוי כ-14%"
+      },
+      "value": 13.4,
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "About 28% cover",
+        "he": "כיסוי כ-28%"
+      },
+      "value": 11.8,
+      "tone": "accent"
+    }
+  ],
+  "annotation": {
+    "en": "17% and 27% less than the plot without panels. Panel ground cover is not the same as light lost.",
+    "he": "17% ו-27% פחות מהחלקה בלי פאנלים. כיסוי הקרקע בפאנלים אינו זהה לאובדן האור."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Amir, Miklin and Bustan, Ramat Negev R&D, 11 Jun 2026",
+        "he": "עמיר, מיקלין ובוסתן, מו\"פ רמת הנגב, 11 ביוני 2026"
+      },
+      "url": "https://www.moprn.org/"
+    }
+  ],
+  "id": "israel-agripv-evidence-gap-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

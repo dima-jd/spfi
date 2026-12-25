@@ -1,0 +1,151 @@
+{
+  "afterParagraph": 1,
+  "kind": "figures",
+  "title": {
+    "en": "Four countries, four different counts",
+    "he": "ארבע מדינות, ארבע ספירות שונות"
+  },
+  "subtitle": {
+    "en": "Each figure measures something else, so they are not on one scale",
+    "he": "כל נתון מודד משהו אחר, ולכן הם לא על סקאלה אחת"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "India: operating, August 2025",
+        "he": "הודו: פועלים, אוגוסט 2025"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "36 projects",
+            "he": "36 פרויקטים"
+          },
+          "label": {
+            "en": "Operating agrivoltaic sites, rooftop demos included",
+            "he": "אתרים אגרו־וולטאיים פועלים, כולל הדגמות על גגות"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "37.54 MW",
+            "he": "37.54 מגה־ואט"
+          },
+          "label": {
+            "en": "Their combined capacity",
+            "he": "ההספק המשותף שלהם"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Bangladesh: one pilot, 2026",
+        "he": "בנגלדש: פיילוט אחד, 2026"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "98 kW",
+            "he": "98 קילו־ואט"
+          },
+          "label": {
+            "en": "Grid-connected test plant at Ghior, Manikganj",
+            "he": "מתקן ניסוי מחובר לרשת בגיור, מניקגנג׳"
+          },
+          "tone": "second",
+          "note": {
+            "en": "No results published yet",
+            "he": "עדיין לא פורסמו תוצאות"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "South Korea: rules and a trade tally",
+        "he": "דרום קוריאה: כללים וספירה של התעשייה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "23 years",
+            "he": "23 שנה"
+          },
+          "label": {
+            "en": "Maximum farmland permit since 17 Dec 2026",
+            "he": "היתר מרבי לאדמה חקלאית מאז 17 בדצמבר 2026"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "29 / 12.4 MW",
+            "he": "29 / 12.4 מגה־ואט"
+          },
+          "label": {
+            "en": "Projects planned or confirmed, Aug 2026, not operating",
+            "he": "פרויקטים מתוכננים או מאושרים, אוגוסט 2026, לא פועלים"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Israel: plans, 13 Dec 2026",
+        "he": "ישראל: תוכניות, 13 בדצמבר 2026"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "122 / 42",
+            "he": "122 / 42"
+          },
+          "label": {
+            "en": "Agrivoltaic plans listed / approved, no MW figure",
+            "he": "תוכניות אגרו־וולטאיות רשומות / מאושרות, בלי נתון במגה־ואט"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "TERI 2026",
+        "he": "TERI ‏2026"
+      },
+      "url": "https://www.teriin.org/sites/default/files/files/AgriPV-Potenital-in-India.pdf"
+    },
+    {
+      "label": {
+        "en": "BIGD",
+        "he": "BIGD"
+      },
+      "url": "https://bigd.bracu.ac.bd/wp-content/uploads/2026/11/environment-climate-change23112026final.pdf"
+    },
+    {
+      "label": {
+        "en": "MAFRA; pv magazine",
+        "he": "משרד החקלאות של קוריאה; pv magazine"
+      },
+      "url": "https://www.pv-magazine-australia.com/2026/12/18/south-korea-extends-agrivoltaic-farmland-permits-from-8-to-23-years/"
+    },
+    {
+      "label": {
+        "en": "SPFI, AGRO layer count",
+        "he": "SPFI, ספירת שכבת AGRO"
+      },
+      "url": "https://spfi.co.il/en/article-counting-agripv-register-122-plans/"
+    }
+  ],
+  "id": "asia-agrivoltaics-plans-vs-built-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

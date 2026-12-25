@@ -1,0 +1,160 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "The deeper the shade, the bigger the tomato loss",
+    "he": "ככל שהצל כבד יותר, אובדן היבול גדול יותר"
+  },
+  "subtitle": {
+    "en": "Processing-tomato yield loss against open field, by row position (Bar-Ilan University trials)",
+    "he": "ירידה ביבול עגבניות תעשייה לעומת שדה פתוח, לפי מיקום השורה (ניסויי אוניברסיטת בר־אילן)"
+  },
+  "note": {
+    "en": "Ranges as reported in the summary; the heavy-shade loss is given as “up to 40–55%”. With electricity income counted, revenue per area was 9 to 10 times that of tomatoes alone.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Processing-tomato yield loss by shade level in the Bar-Ilan trials.",
+    "he": "ירידת היבול בעגבניות תעשייה לפי רמת הצל בניסויי בר־אילן."
+  },
+  "alt": {
+    "en": "Range chart of tomato yield loss against open field: up to 40–55% under heavy shade, 10–20% under moderate shade, and little or none in near-full sun.",
+    "he": "תרשים טווחים של ירידת יבול העגבניות לעומת שדה פתוח: עד 40%–55% בצל כבד, 10%–20% בצל בינוני, ומעט או כלום בשמש כמעט מלאה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Tomato News, 19 Dec 2025, summarising Naim, Ladell & Cohen, Scientific Reports 15, 43717. Chart: SPFI",
+        "he": "SPFI chart; data: Tomato News summary of Naim, Ladell & Cohen"
+      },
+      "url": "https://tomatonews.com/?p=153526"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Shade",
+        "Yield loss lower (%)",
+        "Yield loss upper (%)",
+        "Qualifier"
+      ],
+      "he": [
+        "הצללה",
+        "הפסד יבול תחתון (%)",
+        "הפסד יבול עליון (%)",
+        "הסתייגות"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Heavy shade",
+          40,
+          55,
+          "Up to 40–55%"
+        ],
+        [
+          "Moderate shade",
+          10,
+          20,
+          "10–20%"
+        ],
+        [
+          "Near-full sun",
+          null,
+          null,
+          "Little or none"
+        ]
+      ],
+      "he": [
+        [
+          "הצללה כבדה",
+          40,
+          55,
+          "עד 40–55%"
+        ],
+        [
+          "הצללה בינונית",
+          10,
+          20,
+          "10–20%"
+        ],
+        [
+          "קרינה כמעט מלאה",
+          null,
+          null,
+          "מועט או ללא הפסד"
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "range",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://now.solar/2025/12/20/agri-photovoltaic-technology-allows-dual-use-of-land-for-tomato-production-and-electricity-generation-scientific-reports-nature/",
+      "name": "Naim, Ladell & Cohen — Scientific Reports 15, 43717 (Dec 2025), via Now.Solar mirror"
+    },
+    {
+      "url": "https://tomatonews.com/?p=153526",
+      "name": "Sophie Colvine, Tomato News — summary of the Bar-Ilan tomato trials (19 Dec 2025)"
+    },
+    {
+      "url": "https://doi.org/10.3390/agronomy16161530",
+      "name": "Ben Naim and Cohen — Cumulative PAR predicts wheat productivity beneath a tracking agrivoltaic system, Agronomy 16(16) 1530 (Aug 2026)"
+    },
+    {
+      "url": "https://kenes-media.com/%d7%91%d7%97%d7%99%d7%a0%d7%aa-%d7%91%d7%99%d7%a6%d7%95%d7%a2%d7%99-%d7%a2%d7%92%d7%91%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%9e%d7%9e%d7%94-%d7%aa%d7%97%d7%aa-%d7%9b%d7%99%d7%a1%d7%95%d7%99-%d7%90%d7%92/",
+      "name": "Amir, Miklin and Bustan — Greenhouse tomato performance under an agrivoltaic cover, Kenes Media vegetable bulletin (11 Jun 2026)"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.biosystemseng.2020.06.007",
+      "name": "Friman-Peretz et al. — Microclimate and crop performance in a tunnel greenhouse shaded by organic photovoltaic modules, Biosystems Engineering 197 (2020)"
+    },
+    {
+      "url": "https://israelagri.com/?p=5502",
+      "name": "Teitel, Friman-Peretz and Ozer — Agrivoltaics in protected cultivation, Israel Agriculture (2022)"
+    },
+    {
+      "url": "https://www.moprn.org/sites/default/files/research/file/ImprovingElectricalEfficiencyinPVFarmwithAg_Geoteva_AGRIVOLTAICS2021.pdf",
+      "name": "Leaf, Kaye, Ben-Altabet, Penny, Meninger and Erell — Improvement of electrical efficiency in a PV solar farm utilizing agriculture (AgriVoltaics 2021)"
+    },
+    {
+      "url": "https://magazine.isees.org.il/?p=60300",
+      "name": "Ecology & Environment — Bar-Yosef and colleagues, Ma'ale Gilboa first-year findings (Jul 2025)"
+    },
+    {
+      "url": "https://israelagri.com/?p=11143",
+      "name": "Liron Amdur, IsraelAgri — Evaluating the sustainability of agrivoltaic systems (31 Aug 2025)"
+    },
+    {
+      "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+      "name": "Israeli Agrivoltaic Forum and Heschel Center — Agrivoltaics in Israel: Current Status 2026 (Hebrew)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration AGRO layer, read 13 Dec 2026"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+      "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft optimal-cultivation procedure (17 Sep 2026)"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+      "name": "SPFI — Innovation Authority AgriPV pilot call, 18 Dec 2026"
+    }
+  ],
+  "id": "tomato-yield-loss-by-shade",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/tomato-yield-loss-by-shade-en.svg",
+    "he": "/assets/charts/tomato-yield-loss-by-shade-he.svg"
+  }
+}

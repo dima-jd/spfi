@@ -1,0 +1,150 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 8,
+  "title": {
+    "en": "Where TATL 233 stands",
+    "he": "איפה עומדת תת\"ל 233"
+  },
+  "subtitle": {
+    "en": "Steps for a national infrastructure plan, simplified. Steps after the referral have no dates yet.",
+    "he": "שלבים של תוכנית תשתית לאומית, בפישוט. לשלבים שאחרי ההעברה אין עדיין תאריכים."
+  },
+  "note": {
+    "en": "On 19 Dec the planning register still showed online objections as not active, according to SPFI's researcher. Steps 3 to 7 have no dates yet.",
+    "he": "ב־19 בדצמבר מערכת התכנון עדיין הציגה את ההשגות המקוונות כלא פעילות, לפי החוקר של SPFI."
+  },
+  "caption": {
+    "en": "The steps a national infrastructure plan goes through, simplified. TATL 233 is at step 3: the developer files documents and seven corrections.",
+    "he": "השלבים שעוברת תוכנית תשתית לאומית, בפישוט. תת\"ל 233 נמצאת בשלב 3: היזמית מגישה מסמכים ושבעה תיקונים."
+  },
+  "alt": {
+    "en": "Step diagram with seven steps: 1 plan prepared and filed, done; 2 on 14 Dec 2026 the committee refers it for comments and objections with conditions, done; 3 developer files documents and corrections, now; 4 plan published for district comments and public objections; 5 committee hears objections and decides whether to recommend; 6 government approves; 7 permits, grid connection, construction.",
+    "he": "תרשים שלבים עם שבעה שלבים: 1 התוכנית הוכנה והוגשה, בוצע; 2 ב־14 בדצמבר 2026 הוועדה מעבירה להערות ולהשגות בתנאים, בוצע; 3 היזמית מגישה מסמכים ותיקונים, עכשיו; 4 התוכנית מתפרסמת להערות מחוזיות ולהשגות הציבור; 5 הוועדה שומעת השגות ומחליטה אם להמליץ; 6 הממשלה מאשרת; 7 היתרים, חיבור לרשת, הקמה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: National Infrastructure Committee decision, 14 Dec 2026; Funder, 17 Dec 2026. Chart: SPFI",
+        "he": "מקורות: החלטת הוועדה לתשתיות לאומיות, 14 בדצמבר 2026; Funder, 17 בדצמבר 2026. תרשים: SPFI"
+      },
+      "url": "https://www.funder.co.il/article/218186"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Step",
+        "Status"
+      ],
+      "he": [
+        "שלב",
+        "מצב"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "1. Plan prepared and filed",
+          "done"
+        ],
+        [
+          "2. Committee refers for comments and objections, with conditions (14 Dec 2026)",
+          "done"
+        ],
+        [
+          "3. Developer files documents and corrections",
+          "now"
+        ],
+        [
+          "4. Plan published; district comments and public objections",
+          "ahead"
+        ],
+        [
+          "5. Committee hears objections, decides whether to recommend",
+          "ahead"
+        ],
+        [
+          "6. Government approves",
+          "ahead"
+        ],
+        [
+          "7. Permits, grid connection, construction",
+          "ahead"
+        ]
+      ],
+      "he": [
+        [
+          "1. התוכנית הוכנה והוגשה",
+          "בוצע"
+        ],
+        [
+          "2. הוועדה מעבירה להערות ולהשגות, בתנאים (14 בדצמבר 2026)",
+          "בוצע"
+        ],
+        [
+          "3. היזמית מגישה מסמכים ותיקונים",
+          "עכשיו"
+        ],
+        [
+          "4. התוכנית מתפרסמת; הערות מחוזיות והשגות הציבור",
+          "בהמשך"
+        ],
+        [
+          "5. הוועדה שומעת השגות ומחליטה אם להמליץ",
+          "בהמשך"
+        ],
+        [
+          "6. הממשלה מאשרת",
+          "בהמשך"
+        ],
+        [
+          "7. היתרים, חיבור לרשת, הקמה",
+          "בהמשך"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Where TATL 233 stands",
+      "he": "איפה עומדת תת\"ל 233"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.funder.co.il/article/218186",
+      "name": "Funder — National Infrastructure Committee recommends moving Mashek Energy's 100 MW agrivoltaic project to public objections, 17 Dec 2026 (Hebrew)"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001516210",
+      "name": "Globes — Committee nixes solar fields in Gaza border settlements, 16 Jul 2025"
+    },
+    {
+      "url": "https://barlaw.co.il/practice_areas/infrastructure/energy/client_updates/four-gaza-envelope-kibbutzim-prevail-in-appeal-to-establish-solar-field-projects/",
+      "name": "Barnea Jaffa Lande — Four Gaza envelope kibbutzim prevail in appeal, 23 Mar 2026"
+    },
+    {
+      "url": "https://taiyangnews.info/markets/israel-sets-agrivoltaics-standards-supports-enlights-300-mw-near-gaza",
+      "name": "TaiyangNews — Israel sets agrivoltaics standards; supports Enlight's 300 MW near Gaza, 24 Feb 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-border-agripv-fields-plan-not-build/",
+      "name": "SPFI — Two border solar fields get a fast track to plan, not to build, 12 Dec 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+      "name": "SPFI — Innovation Authority AgriPV pilot call (default heights), 18 Dec 2026"
+    }
+  ],
+  "originalTableNote": "Steps 3 to 7 have no dates yet.",
+  "id": "tatl-233-planning-stages",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/tatl-233-planning-stages-en.svg",
+    "he": "/assets/charts/tatl-233-planning-stages-he.svg"
+  }
+}

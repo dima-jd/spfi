@@ -1,0 +1,204 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 12,
+  "title": {
+    "en": "What a consent binds, and what a plan record shows",
+    "he": "מה היתר מחייב, ומה רשומת תוכנית מראה"
+  },
+  "subtitle": {
+    "en": "The Bendemeer consent of 17 December 2026 next to an \"approved\" record in Israel's AGRO register",
+    "he": "היתר בנדמיר מ־17 בדצמבר 2026 לצד רשומה \"מאושרת\" במאגר AGRO הישראלי"
+  },
+  "note": {
+    "en": "Two different documents, not a ranking of two systems. An Israeli plan's conditions sit in its own regulations and later permits, which the register does not show. On 17 Dec 2026 the register held 129 plan records: 64 at threshold, 22 at deposit, 43 approved. Consent read from a copy saved 18 Dec 2026; AGRO register read 17 Dec 2026 (129 records: 64 threshold, 22 deposit, 43 approved).",
+    "he": "שני מסמכים שונים, לא דירוג של שתי מערכות. התנאים של תוכנית ישראלית נמצאים בהוראות התוכנית ובהיתרים שאחריה, והמאגר לא מציג אותם. ב־17.12.2026 היו במאגר 129 רשומות: 64 בתנאי סף, 22 בהפקדה, 43 מאושרות."
+  },
+  "caption": {
+    "en": "What the Bendemeer consent binds, next to what an approved record in Israel's AGRO register shows. Two documents compared, not two planning systems.",
+    "he": "מה היתר בנדמיר מחייב, לצד מה שרשומה מאושרת במאגר AGRO בישראל מראה. השוואה בין שני מסמכים, לא בין שתי מערכות תכנון."
+  },
+  "alt": {
+    "en": "Table comparing ten topics. For each, the Bendemeer consent sets a condition with its clause number: clearing limits, offsets, ground cover and grazing where practicable, battery size cap, battery fire study, final layout and as-built plans, incident and breach reporting, audits and public records, and decommissioning. An approved record in Israel's AGRO register shows only the plan boundary and its stage, and none of the other topics.",
+    "he": "טבלה שמשווה עשרה נושאים. בכל אחד, היתר בנדמיר קובע תנאי עם מספר סעיף: מגבלות בירוא, קיזוז, כיסוי קרקע ומרעה ככל שמעשי, תקרת גודל לסוללה, סקר אש לסוללה, פריסה סופית ותוכניות לאחר ביצוע, דיווח על אירועים והפרות, ביקורות ומידע לציבור, ופירוק. רשומה מאושרת במאגר AGRO בישראל מראה רק את גבול התוכנית ואת השלב שלה, ואף לא אחד מהנושאים האחרים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: Independent Planning Commission of NSW, development consent SSD-36651552 (17 Dec 2026); Planning Administration AGRO register. Chart: SPFI",
+        "he": "מקורות: ועדת התכנון העצמאית של ניו סאות׳ ויילס, היתר מס׳ SSD-36651552 מ־17.12.2026; מאגר AGRO של מינהל התכנון. תרשים: SPFI"
+      },
+      "url": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Topic",
+        "Bendemeer consent (clause)",
+        "Israel AGRO approved record"
+      ],
+      "he": [
+        "נושא",
+        "היתר בנדמיר (סעיף)",
+        "רשומה מאושרת במאגר AGRO"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Where clearing may happen",
+          "Only inside the disturbance areas in the EIS (B10)",
+          "Not on the record"
+        ],
+        [
+          "Offsets",
+          "Retire credits and show proof before works (B11, B12)",
+          "Not on the record"
+        ],
+        [
+          "Farming under panels",
+          "Ground cover within 3 months; grazing \"where practicable\" (B16)",
+          "Not on the record"
+        ],
+        [
+          "Battery size",
+          "At most 150 MW and 344 MWh (A5)",
+          "Not on the record"
+        ],
+        [
+          "Battery fire safety",
+          "No battery works before a fire study is approved (B30)",
+          "Not on the record"
+        ],
+        [
+          "Final layout",
+          "Before building; as-built plans before operating (C8, C9)",
+          "Plan boundary only"
+        ],
+        [
+          "Reporting problems",
+          "Incidents in 24 hours; breaches in 7 days (C10, C12)",
+          "Not on the record"
+        ],
+        [
+          "Audits and public records",
+          "Independent audits; results posted on the company website (C13, C14)",
+          "Not on the record"
+        ],
+        [
+          "End of life",
+          "Plan within 3 years of operating; land restored within 18 months of closing (B37, B38)",
+          "Not on the record"
+        ],
+        [
+          "Stage",
+          "Consent granted on 17 Dec 2026",
+          "Threshold, deposit or approved"
+        ]
+      ],
+      "he": [
+        [
+          "איפה מותר לבראות",
+          "רק בתוך אזורי ההפרעה בתסקיר (B10)",
+          "לא ברשומה"
+        ],
+        [
+          "קיזוז",
+          "לממש זיכויים ולהציג הוכחה לפני העבודות (B11, B12)",
+          "לא ברשומה"
+        ],
+        [
+          "חקלאות מתחת לפאנלים",
+          "כיסוי קרקע תוך 3 חודשים; מרעה \"ככל שמעשי\" (B16)",
+          "לא ברשומה"
+        ],
+        [
+          "גודל הסוללה",
+          "לכל היותר 150 מגה־ואט ו־344 מגה־ואט־שעה (A5)",
+          "לא ברשומה"
+        ],
+        [
+          "בטיחות אש בסוללה",
+          "אין עבודות סוללה לפני אישור סקר אש (B30)",
+          "לא ברשומה"
+        ],
+        [
+          "פריסה סופית",
+          "לפני הבנייה; תוכניות לאחר ביצוע לפני ההפעלה (C8, C9)",
+          "גבול התוכנית בלבד"
+        ],
+        [
+          "דיווח על תקלות",
+          "אירועים תוך 24 שעות; הפרות תוך 7 ימים (C10, C12)",
+          "לא ברשומה"
+        ],
+        [
+          "ביקורות ומידע לציבור",
+          "ביקורות בלתי תלויות; תוצאות באתר החברה (C13, C14)",
+          "לא ברשומה"
+        ],
+        [
+          "סוף חיי המתקן",
+          "תוכנית תוך 3 שנים מההפעלה; שיקום תוך 18 חודשים מהסגירה (B37, B38)",
+          "לא ברשומה"
+        ],
+        [
+          "שלב",
+          "ניתן היתר ב־17.12.2026",
+          "תנאי סף, הפקדה או מאושרת"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "What a consent binds, and what a plan record shows",
+      "he": "מה היתר מחייב, ומה רשומת תוכנית מראה"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+      "name": "Independent Planning Commission of NSW — Bendemeer Solar Farm case SSD-36651552: development consent and statement of reasons (17 Dec 2026); read from copies saved 18 Dec 2026"
+    },
+    {
+      "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+      "name": "NSW Department of Planning, Housing and Infrastructure — assessment report, Bendemeer Solar Farm (November 2026, PDF)"
+    },
+    {
+      "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Recommended%20conditions%20of%20consent_0.pdf",
+      "name": "NSW Department of Planning, Housing and Infrastructure — recommended conditions of consent (November 2026, PDF)"
+    },
+    {
+      "url": "https://reneweconomy.com.au/we-need-to-diversify-solar-and-battery-project-approved-less-than-two-weeks-after-public-meeting/",
+      "name": "Giles Parkinson, RenewEconomy — Bendemeer solar and battery project approved (17 Dec 2026)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+      "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft cultivation procedure and tariff hearing (17 Sep 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Anat Gilad, Bizportal — up to 20% tariff cut for AgriPV facilities (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.pulseem.co.il/Pulseem/ClientDocs/13557/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%A4%D7%A8%D7%A7_%D7%94%D7%9E%D7%AA%D7%A7%D7%A0%D7%99%D7%9D_%D7%94%D7%90%D7%92%D7%A8%D7%95_%D7%95%D7%95%D7%9C%D7%98%D7%90%D7%99%D7%99%D7%9D_-_%D7%AA%D7%9E%D7%90_1_24_-_%D7%A0%D7%95%D7%A1%D7%97_%D7%A9%D7%90%D7%95%D7%A9%D7%A8_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_15.pdf",
+      "name": "TAMA 1/24, agrivoltaic chapter, text approved by the government on 15 Feb 2026 (Annex B'13; sections 3.2.4, 4.3.2)"
+    }
+  ],
+  "originalTableNote": "Consent read from a copy saved 18 Dec 2026; AGRO register read 17 Dec 2026 (129 records: 64 threshold, 22 deposit, 43 approved).",
+  "id": "bendemeer-consent-vs-agro-record",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "17 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/bendemeer-consent-vs-agro-record-en.svg",
+    "he": "/assets/charts/bendemeer-consent-vs-agro-record-he.svg"
+  }
+}

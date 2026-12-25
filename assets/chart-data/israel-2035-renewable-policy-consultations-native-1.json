@@ -1,0 +1,162 @@
+{
+  "afterParagraph": 3,
+  "kind": "stack",
+  "title": {
+    "en": "In the ministry draft, about 14 of the 26 GW for 2035 is new",
+    "he": "בטיוטת המשרד, כ-14 מתוך 26 הג'יגה-וואט ל-2035 הם חדשים"
+  },
+  "subtitle": {
+    "en": "Gigawatts of renewable capacity, rounded, on one scale",
+    "he": "ג'יגה-וואט של הספק מתחדש, בעיגול, על סקאלה אחת"
+  },
+  "max": 26,
+  "rows": [
+    {
+      "label": {
+        "en": "Energy Ministry draft",
+        "he": "טיוטת משרד האנרגיה"
+      },
+      "total": {
+        "en": "about 26 GW, no binding share",
+        "he": "כ-26 ג'יגה-וואט, בלי יעד מחייב"
+      },
+      "segments": [
+        {
+          "v": 8,
+          "display": {
+            "en": "≈8",
+            "he": "כ-8"
+          },
+          "label": {
+            "en": "installed",
+            "he": "מותקנים"
+          },
+          "tone": "context"
+        },
+        {
+          "v": 4,
+          "display": {
+            "en": "≈4",
+            "he": "כ-4"
+          },
+          "label": {
+            "en": "being built",
+            "he": "בהקמה"
+          },
+          "tone": "second"
+        },
+        {
+          "v": 14,
+          "display": {
+            "en": "≈14",
+            "he": "כ-14"
+          },
+          "label": {
+            "en": "new",
+            "he": "חדשים"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Where the new ≈14 GW would go",
+        "he": "לאן ילכו כ-14 הג'יגה-וואט החדשים"
+      },
+      "segments": [
+        {
+          "v": 5,
+          "display": {
+            "en": "5",
+            "he": "5"
+          },
+          "label": {
+            "en": "over crops",
+            "he": "מעל גידולים"
+          },
+          "tone": "accent"
+        },
+        {
+          "v": 4.5,
+          "display": {
+            "en": "4.5",
+            "he": "4.5"
+          },
+          "label": {
+            "en": "on the ground, capped",
+            "he": "קרקעי, בתקרה"
+          },
+          "tone": "warm"
+        },
+        {
+          "v": 4,
+          "display": {
+            "en": "4",
+            "he": "4"
+          },
+          "label": {
+            "en": "roofs, reservoirs and similar",
+            "he": "גגות, מאגרים ודומיהם"
+          },
+          "tone": "second"
+        },
+        {
+          "v": 0.5,
+          "display": {
+            "en": "0.5",
+            "he": "0.5"
+          },
+          "label": {
+            "en": "other",
+            "he": "אחר"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Electricity Authority recommendation",
+        "he": "המלצת רשות החשמל"
+      },
+      "total": {
+        "en": "35% renewables, about 22 GW",
+        "he": "35% מתחדשות, כ-22 ג'יגה-וואט"
+      },
+      "segments": [
+        {
+          "v": 22,
+          "display": {
+            "en": "≈22",
+            "he": "כ-22"
+          },
+          "label": {
+            "en": "in that outlook",
+            "he": "בתחזית הזו"
+          },
+          "tone": "context",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "The capacity mix belongs to the ministry draft, not to the Authority's recommendation.",
+    "he": "החלוקה לפי סוג שייכת לטיוטת המשרד, לא להמלצת הרשות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, Jan 2026, and Energy Ministry draft, May 2026",
+        "he": "רשות החשמל, ינואר 2026, וטיוטת משרד האנרגיה, מאי 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf"
+    }
+  ],
+  "id": "israel-2035-renewable-policy-consultations-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,144 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "US batteries: one main job, many side jobs",
+    "he": "סוללות בארה״ב: תפקיד ראשי אחד, הרבה תפקידים נוספים"
+  },
+  "subtitle": {
+    "en": "Share of operating battery capacity reporting each use, 2025",
+    "he": "שיעור מהספק הסוללות הפועלות שדיווח על כל שימוש, 2025"
+  },
+  "note": {
+    "en": "Each battery reports one main use and can report several others, so the light bars overlap and do not add up. 43,135 MW in 981 operating units. Self-reported uses, not measured service.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Share of US operating battery capacity by main use and by any reported use, 2025.",
+    "he": "שיעור מהספק הסוללות הפועלות בארה״ב לפי שימוש ראשי ולפי כל שימוש מדווח, 2025."
+  },
+  "alt": {
+    "en": "Paired bar chart of US operating battery capacity in 2025. Main use and any use: arbitrage 45% and 68%, frequency regulation 18% and 67%, excess wind and solar 12% and 30%, peak shaving 9% and 22%, spinning reserve 2% and 41%, voltage support 1% and 33%, grid upgrade deferral under 1% and 3%.",
+    "he": "תרשים עמודות זוגיות של הספק הסוללות הפועלות בארה״ב ב־2025. שימוש ראשי ושימוש כלשהו: ארביטראז׳ 45% ו־68%, ויסות תדר 18% ו־67%, עודפי רוח ושמש 12% ו־30%, קיצוץ שיא 9% ו־22%, רזרבה מסתובבת 2% ו־41%, תמיכה במתח 1% ו־33%, דחיית שדרוג רשת פחות מ־1% ו־3%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: US EIA, Form EIA-860 2025 final data, Schedule 3.4. Chart: SPFI",
+        "he": "SPFI chart; data: US EIA, Form EIA-860"
+      },
+      "url": "https://www.eia.gov/electricity/data/eia860/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Use",
+        "Main use (%)",
+        "Any use (%)"
+      ],
+      "he": [
+        "שימוש",
+        "שימוש עיקרי (%)",
+        "שימוש כלשהו (%)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Arbitrage",
+          45,
+          68
+        ],
+        [
+          "Frequency regulation",
+          18,
+          67
+        ],
+        [
+          "Excess wind and solar",
+          12,
+          30
+        ],
+        [
+          "Peak shaving",
+          9,
+          22
+        ],
+        [
+          "Spinning reserve",
+          2,
+          41
+        ],
+        [
+          "Voltage support",
+          1,
+          33
+        ],
+        [
+          "Grid upgrade deferral",
+          "<1",
+          3
+        ]
+      ],
+      "he": [
+        [
+          "ארביטראז׳",
+          45,
+          68
+        ],
+        [
+          "ויסות תדר",
+          18,
+          67
+        ],
+        [
+          "עודפי רוח וסולאר",
+          12,
+          30
+        ],
+        [
+          "הפחתת שיא",
+          9,
+          22
+        ],
+        [
+          "עתודה סובבת",
+          2,
+          41
+        ],
+        [
+          "תמיכת מתח",
+          1,
+          33
+        ],
+        [
+          "דחיית שדרוג רשת",
+          "<1",
+          3
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.eia.gov/electricity/data/eia860/",
+      "name": "US Energy Information Administration — Form EIA-860, 2025 final data, schedule 3.4 energy storage, operable units (SPFI calculation)"
+    }
+  ],
+  "id": "us-battery-uses-2025",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/us-battery-uses-2025-en.svg",
+    "he": "/assets/charts/us-battery-uses-2025-he.svg"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "140 research plots planned, 12 reported active",
+    "he": "140 חלקות מחקר תוכננו, 12 דווחו כפעילות"
+  },
+  "subtitle": {
+    "en": "Israel’s national AgriPV demonstration programme. Each square is one plot.",
+    "he": "תוכנית ההדגמה הלאומית לאגרו־וולטאיקה. כל ריבוע הוא חלקה אחת."
+  },
+  "note": {
+    "en": "The report does not say when the 12 were counted or name them. It reports no results from the plots.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Each square is one planned research plot; 12 of 140 are reported active.",
+    "he": "כל ריבוע הוא חלקת מחקר מתוכננת אחת; 12 מתוך 140 דווחו כפעילות."
+  },
+  "alt": {
+    "en": "Grid of 140 squares, one for each planned AgriPV research plot, with 12 filled to show plots reported active.",
+    "he": "רשת של 140 ריבועים, אחד לכל חלקת מחקר מתוכננת, ו־12 מהם מלאים כדי להראות חלקות שדווחו כפעילות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Israeli Agrivoltaic Forum and Heschel Center, Agrivoltaics in Israel: Current Status 2026, p. 26. Chart: SPFI",
+        "he": "SPFI chart; data: Israeli Agrivoltaic Forum and Heschel Center"
+      },
+      "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Programme",
+        "Reported active",
+        "Planned"
+      ],
+      "he": [
+        "תוכנית",
+        "דווחו פעילות",
+        "מתוכננות"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Research plots",
+          12,
+          140
+        ]
+      ],
+      "he": [
+        [
+          "חלקות מחקר",
+          12,
+          140
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "units",
+    "series": [
+      1,
+      2
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+      "name": "Israeli Agrivoltaic Forum and Heschel Center — Agrivoltaics in Israel: Current Status 2026, pp. 26–27 and 44 (Hebrew)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration AGRO layer, read 13 Dec 2026"
+    }
+  ],
+  "id": "research-plots-140-12",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/research-plots-140-12-en.svg",
+    "he": "/assets/charts/research-plots-140-12-he.svg"
+  }
+}

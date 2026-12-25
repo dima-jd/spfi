@@ -1,0 +1,124 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 9,
+  "title": {
+    "en": "One roof, two energy paths",
+    "he": "גג אחד, שני מסלולי אנרגיה"
+  },
+  "subtitle": {
+    "en": "How Rahat's PVT tender is meant to work, and what it checks. A concept, not an as-built drawing",
+    "he": "איך מכרז ה־PVT של רהט אמור לעבוד, ומה הוא בודק. תרשים עקרוני, לא תוכנית ביצוע"
+  },
+  "note": {
+    "en": "Capacity is the tender ceiling, not a measured output. The price form has separate fields for electrical and thermal kilowatts; no thermal figure is set. Warranties cover storage tanks, heat pumps and circulation pumps. 200 kW is the tender ceiling, not a measured output. A heat meter is SPFI's suggestion, not a tender term.",
+    "he": ""
+  },
+  "caption": {
+    "en": "How Rahat's PVT tender splits one roof into an electricity path and a heat path, and what it checks. A concept, not an as-built drawing.",
+    "he": "איך מכרז ה־PVT של רהט מפצל גג אחד למסלול חשמל ולמסלול חום, ומה הוא בודק. תרשים עקרוני, לא תוכנית ביצוע."
+  },
+  "alt": {
+    "en": "Flow diagram. Sunlight reaches PVT panels on the roof, up to 200 kW electrical. The electricity path runs through an inverter and an electricity meter to the grid under a tariff route. The heat path runs through water-heating equipment and hot-water storage to hot water used on site. The tender checks electricity: tests before and after connection, two weeks at the design performance ratio, and a yearly 95% of the modelled ratio. No heat target was found; SPFI suggests a heat meter.",
+    "he": "תרשים זרימה. אור שמש מגיע לפאנלי PVT על הגג, עד 200 קוו״ט חשמלי. מסלול החשמל עובר דרך ממיר ומונה חשמל לרשת במסלול תעריפי. מסלול החום עובר דרך מערכת חימום מים ואגירת מים חמים למים חמים לשימוש באתר. המכרז בודק את החשמל: בדיקות לפני ואחרי החיבור, שבועיים ביחס הביצועים המתוכנן, ו־95% שנתי מהיחס המחושב. לא נמצא יעד חום; SPFI מציעה מונה חום."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Rahat Economic Company, tender 14/2026, pp. 7–8, 45, 74, 92, 94, 101. Diagram: SPFI",
+        "he": "תרשים SPFI; מקור: מכרז 14/2026 של החברה הכלכלית רהט"
+      },
+      "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Path",
+        "Route in the tender",
+        "Check in the tender"
+      ],
+      "he": [
+        "מסלול",
+        "המסלול במכרז",
+        "הבדיקה במכרז"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Electricity",
+          "PVT panels, inverter, meter, grid under a tariff route",
+          "Tests before and after connection; 2 weeks at design ratio; yearly 95% of modelled ratio"
+        ],
+        [
+          "Heat",
+          "Water-heating equipment, hot-water storage, hot water on site",
+          "No heat target found; warranties on tanks, heat pumps and circulation pumps"
+        ]
+      ],
+      "he": [
+        [
+          "חשמל",
+          "פאנלי PVT, ממיר, מונה, רשת במסלול תעריפי",
+          "בדיקות לפני ואחרי החיבור; שבועיים ביחס המתוכנן; 95% שנתי מהיחס המחושב"
+        ],
+        [
+          "חום",
+          "מערכת חימום מים, אגירת מים חמים, מים חמים באתר",
+          "לא נמצא יעד חום; אחריות על מיכלים, משאבות חום ומשאבות סחרור"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "What Rahat's tender checks, by energy path",
+      "he": "מה מכרז רהט בודק, לפי מסלול אנרגיה"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.givat-shmuel.muni.il/bids/?id=800",
+      "name": "Givat Shmuel Municipality — public tender 90/2026, PV and storage facilities, notice (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.givat-shmuel.muni.il/uploads/n/1797490026.8817.pdf",
+      "name": "Givat Shmuel Municipality — tender 90/2026 summary of terms, PDF (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.netanya.muni.il/tenders",
+      "name": "Netanya Municipality — tenders page; tender 77/26 notice read from a saved copy of the city's page, 18 Dec 2026"
+    },
+    {
+      "url": "https://ecrahat.com/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "name": "Rahat Economic Company — tenders page, tender 14/2026"
+    },
+    {
+      "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+      "name": "Rahat Economic Company — tender 14/2026, updated documents (pp. 7–8, 45, 74, 80, 92, 94, 101)"
+    },
+    {
+      "url": "https://www.tel-aviv.gov.il/AuctionAndCareers/DocLib4/%D7%9E%D7%9B%D7%A8%D7%96%20%D7%A4%D7%95%D7%9E%D7%91%D7%99%20%D7%9E%D7%A1%D7%A4%D7%A8%20134.2026%20%D7%9C%D7%90%D7%A1%D7%A4%D7%A7%D7%94,%20%D7%94%D7%AA%D7%A7%D7%A0%D7%94%20%D7%95%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94%20%D7%A9%D7%9C%20%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA%20%D7%91%D7%A7%D7%A8%D7%94,%20%D7%A0%D7%99%D7%94%D7%95%D7%9C%20%D7%95%D7%A0%D7%99%D7%98%D7%95%D7%A8%20%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94%20%D7%91%D7%90%D7%AA%D7%A8%D7%99%D7%9D%20%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%99%D7%9D%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%A4%D7%95.pdf",
+      "name": "Tel Aviv–Yafo Municipality — public tender 134/2026 documents, energy control, management and monitoring at municipal sites; clarification file 1 of 17 Dec 2026 read from a copy"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+      "name": "State Comptroller — Solar energy systems in the urban space, local government report 2026 (summary)"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+      "name": "State Comptroller — Solar energy systems in the urban space, full chapter"
+    }
+  ],
+  "originalTableNote": "200 kW is the tender ceiling, not a measured output. A heat meter is SPFI's suggestion, not a tender term.",
+  "id": "rahat-pvt-power-heat-flow",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/rahat-pvt-power-heat-flow-en.svg",
+    "he": "/assets/charts/rahat-pvt-power-heat-flow-he.svg"
+  }
+}

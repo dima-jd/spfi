@@ -1,0 +1,136 @@
+{
+  "afterParagraph": 5,
+  "kind": "figures",
+  "title": {
+    "en": "Two power beaming records, measured in different ways",
+    "he": "שני שיאי העברת אנרגיה, שנמדדו בדרכים שונות"
+  },
+  "subtitle": {
+    "en": "Ground tests, so the beam crossed the atmosphere both times",
+    "he": "ניסויי קרקע, כך שבשני המקרים האלומה עברה באטמוספרה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "DARPA POWER programme, May 2025",
+        "he": "תוכנית POWER של DARPA, מאי 2025"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "800 W",
+            "he": "800 ואט"
+          },
+          "label": {
+            "en": "Received, held for 30 seconds",
+            "he": "נקלטו, למשך 30 שניות"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "8.6 km",
+            "he": "8.6 ק\"מ"
+          },
+          "label": {
+            "en": "Distance, White Sands Missile Range",
+            "he": "מרחק, טווח הטילים White Sands"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "Custom",
+            "he": "ייעודי"
+          },
+          "label": {
+            "en": "Receiver built for the beam: mirror and dozens of cells",
+            "he": "מקלט שנבנה לאלומה: מראה ועשרות תאים"
+          },
+          "tone": "second",
+          "note": {
+            "en": "Over 20% laser to electricity at shorter range",
+            "he": "יותר מ-20% מלייזר לחשמל בטווח קצר יותר"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Star Catcher at Kennedy, October 2025",
+        "he": "Star Catcher בקנדי, אוקטובר 2025"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "1.1 kW",
+            "he": "1.1 קילו-ואט"
+          },
+          "label": {
+            "en": "Electrical power delivered",
+            "he": "הספק חשמלי שסופק"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Duration not published",
+            "he": "משך לא פורסם"
+          }
+        },
+        {
+          "value": {
+            "en": ">1 km",
+            "he": "יותר מק\"מ"
+          },
+          "label": {
+            "en": "Distance, as reported by Bloomberg and Aviation Week",
+            "he": "מרחק, לפי בלומברג ו-Aviation Week"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "Off the shelf",
+            "he": "מוצרי מדף"
+          },
+          "label": {
+            "en": "Commercial single- and triple-junction panels",
+            "he": "פאנלים מסחריים חד- ותלת-צומתיים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Efficiency not published",
+            "he": "יעילות לא פורסמה"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "DARPA, May 2025",
+        "he": "DARPA, מאי 2025"
+      },
+      "url": "https://www.darpa.mil/news/2025/darpa-program-distance-record-power-beaming"
+    },
+    {
+      "label": {
+        "en": "Star Catcher, 4 Nov 2025",
+        "he": "Star Catcher, ‏4 בנובמבר 2025"
+      },
+      "url": "https://www.prnewswire.com/news-releases/record-breaking-optical-power-beaming-proves-path-to-scalable-power-grid-for-space-302603462.html"
+    },
+    {
+      "label": {
+        "en": "Bloomberg, 4 Nov 2025",
+        "he": "בלומברג, 4 בנובמבר 2025"
+      },
+      "url": "https://www.bloomberg.com/news/articles/2025-11-04/space-startup-beams-more-laser-energy-to-panels-than-ever-before"
+    }
+  ],
+  "id": "star-catcher-laser-power-beaming-kennedy-protostar-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

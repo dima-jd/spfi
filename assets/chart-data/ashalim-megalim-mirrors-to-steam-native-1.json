@@ -1,0 +1,155 @@
+{
+  "afterParagraph": 0,
+  "kind": "bars",
+  "title": {
+    "en": "Ashalim's two mirror plants still make up most of its operating capacity",
+    "he": "שתי תחנות המראות באשלים עדיין מהוות את רוב ההספק הפועל שלה"
+  },
+  "subtitle": {
+    "en": "Contracted capacity, MW, on one scale",
+    "he": "הספק חוזי, במגה-וואט, על סקאלה אחת"
+  },
+  "max": 150,
+  "groups": [
+    {
+      "label": {
+        "en": "Operating, mirror plants",
+        "he": "פועלות, תחנות מראות"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Plot A, Negev Energy",
+            "he": "מגרש A, נגב אנרגיה"
+          },
+          "detail": {
+            "en": "troughs with heat storage, since Q2 2019",
+            "he": "שקתות עם אגירת חום, מרבעון 2 של 2019"
+          },
+          "value": 121,
+          "display": {
+            "en": "121 MW",
+            "he": "121 מגה-וואט"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Plot B, Megalim",
+            "he": "מגרש B, מגלים"
+          },
+          "detail": {
+            "en": "solar tower, since Q2 2019",
+            "he": "מגדל סולארי, מרבעון 2 של 2019"
+          },
+          "value": 121,
+          "display": {
+            "en": "121 MW",
+            "he": "121 מגה-וואט"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Operating, solar panels",
+        "he": "פועלות, פאנלים סולאריים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "PV1, Ashalim Sun",
+            "he": "PV1, אשלים סאן"
+          },
+          "detail": {
+            "en": "since 28 Dec 2017",
+            "he": "מ-28 בדצמבר 2017"
+          },
+          "value": 30,
+          "display": {
+            "en": "30 MW",
+            "he": "30 מגה-וואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "PV2, Ashalim Solar Park",
+            "he": "PV2, אשלים סולאר פארק"
+          },
+          "detail": {
+            "en": "since July 2023",
+            "he": "מיולי 2023"
+          },
+          "value": 40,
+          "display": {
+            "en": "40 MW",
+            "he": "40 מגה-וואט"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Not operating yet",
+        "he": "עדיין לא פועלים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "PV3, Ashalim 3 Green Energy",
+            "he": "PV3, אשלים 3 אנרגיה ירוקה"
+          },
+          "detail": {
+            "en": "under construction; financial close end of 2025",
+            "he": "בהקמה; סגירה פיננסית בסוף 2025"
+          },
+          "value": 100,
+          "display": {
+            "en": "100 MW",
+            "he": "100 מגה-וואט"
+          },
+          "tone": "accent",
+          "hollow": true
+        },
+        {
+          "name": {
+            "en": "Solar and storage, Shikun & Binui with Noy Fund",
+            "he": "סולארי ואגירה, שיכון ובינוי עם קרן נוי"
+          },
+          "detail": {
+            "en": "panel rating; storage about 400–460 MWh",
+            "he": "הספק פאנלים; אגירה כ-400–460 מגה-וואט-שעה"
+          },
+          "value": 150,
+          "display": {
+            "en": "150 MW",
+            "he": "150 מגה-וואט"
+          },
+          "tone": "context",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "SolarPACES lists Plot A at 110 MW nominal. The licence table gives the solar and storage plant 80 MW and 462.8 MWh.",
+    "he": "SolarPACES מציין למגרש A הספק נומינלי של 110 מגה-וואט. בטבלת הרישיונות למתקן הסולארי והאגירה 80 מגה-וואט ו-462.8 מגה-וואט-שעה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Accountant General 2025 financial statements; SolarPACES; Shikun & Binui Energy",
+        "he": "הדוחות הכספיים של החשב הכללי ל-2025; SolarPACES; שיכון ובינוי אנרגיה"
+      },
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/financial-reports-2025/he/financial-reports_financial-reports-2025-AccessibleFile.pdf"
+    }
+  ],
+  "id": "ashalim-megalim-mirrors-to-steam-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

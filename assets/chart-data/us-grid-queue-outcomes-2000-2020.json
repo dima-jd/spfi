@@ -1,0 +1,137 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Most US grid requests never get built",
+    "he": "רוב הבקשות לחיבור לרשת בארה״ב לא נבנות"
+  },
+  "subtitle": {
+    "en": "Requests to connect, filed 2000–2020, by status at the end of 2025, share of requests",
+    "he": "בקשות חיבור שהוגשו ב־2000–2020, לפי מצבן בסוף 2025, שיעור מהבקשות"
+  },
+  "note": {
+    "en": "Counted by number of requests. Covers seven US grid operators and 33 other balancing areas with full status data. A request is not a project: one plant can file more than once.",
+    "he": ""
+  },
+  "caption": {
+    "en": "US grid connection requests filed 2000–2020, by status at the end of 2025.",
+    "he": "בקשות חיבור לרשת בארה״ב שהוגשו ב־2000–2020, לפי מצבן בסוף 2025."
+  },
+  "alt": {
+    "en": "Stacked bar chart of requests filed 2000 to 2020 by status at the end of 2025. Solar, 8,448 requests: 14% operating, 13% still in the queue, 74% withdrawn. Solar plus battery: 8%, 29%, 63%. Wind: 20%, 5%, 74%. Gas: 31%, 3%, 66%. Battery: 9%, 19%, 71%.",
+    "he": "תרשים עמודות מוערמות של בקשות שהוגשו ב־2000 עד 2020 לפי מצבן בסוף 2025. סולארי, 8,448 בקשות: 14% פועל, 13% עדיין בתור, 74% נמשך. סולארי + סוללה: 8%, 29%, 63%. רוח: 20%, 5%, 74%. גז: 31%, 3%, 66%. סוללה: 9%, 19%, 71%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Lawrence Berkeley National Laboratory and Interconnection.fyi, queue data through 2025 (May 2026). Chart: SPFI",
+        "he": "SPFI chart; data: Lawrence Berkeley National Laboratory and Interconnection.fyi"
+      },
+      "url": "https://emp.lbl.gov/queues"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Technology",
+        "Operating (%)",
+        "Still queued (%)",
+        "Withdrawn (%)"
+      ],
+      "he": [
+        "טכנולוגיה",
+        "פועל (%)",
+        "בתור (%)",
+        "נמשך (%)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Solar (8,448 requests)",
+          14,
+          13,
+          74
+        ],
+        [
+          "Solar + battery (1,221 requests)",
+          8,
+          29,
+          63
+        ],
+        [
+          "Wind (5,282 requests)",
+          20,
+          5,
+          74
+        ],
+        [
+          "Gas (2,652 requests)",
+          31,
+          3,
+          66
+        ],
+        [
+          "Battery (1,424 requests)",
+          9,
+          19,
+          71
+        ]
+      ],
+      "he": [
+        [
+          "סולאר (8,448 בקשות)",
+          14,
+          13,
+          74
+        ],
+        [
+          "סולאר ואגירה (1,221 בקשות)",
+          8,
+          29,
+          63
+        ],
+        [
+          "רוח (5,282 בקשות)",
+          20,
+          5,
+          74
+        ],
+        [
+          "גז (2,652 בקשות)",
+          31,
+          3,
+          66
+        ],
+        [
+          "אגירה (1,424 בקשות)",
+          9,
+          19,
+          71
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "stack",
+    "series": [
+      1,
+      2,
+      3
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://emp.lbl.gov/queues",
+      "name": "Lawrence Berkeley National Laboratory and Interconnection.fyi — Queued Up: interconnection queue data through 2025 (May 2026); completion rates by type and complete queue data (SPFI calculation)"
+    }
+  ],
+  "id": "us-grid-queue-outcomes-2000-2020",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/us-grid-queue-outcomes-2000-2020-en.svg",
+    "he": "/assets/charts/us-grid-queue-outcomes-2000-2020-he.svg"
+  }
+}

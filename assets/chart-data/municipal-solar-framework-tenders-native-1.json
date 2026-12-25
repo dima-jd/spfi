@@ -1,0 +1,180 @@
+{
+  "afterParagraph": 0,
+  "kind": "groups",
+  "title": {
+    "en": "One of eight local energy tenders has a winner so far",
+    "he": "רק לאחד משמונה מכרזי האנרגיה המקומיים יש זוכה עד כה"
+  },
+  "subtitle": {
+    "en": "Where each tender stood on 19 December 2026",
+    "he": "היכן עמד כל מכרז ב-19 בדצמבר 2026"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Winner announced",
+        "he": "הוכרז זוכה"
+      },
+      "tone": "accent",
+      "items": [
+        {
+          "name": {
+            "en": "Coastal Plain cluster",
+            "he": "אשכול מישור החוף"
+          },
+          "detail": {
+            "en": "Awarded to Allegri Power",
+            "he": "הוכרז: אלגרי פאוור"
+          },
+          "value": {
+            "en": "Jul 2026",
+            "he": "יולי 2026"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Bids closed, no award found",
+        "he": "ההגשה נסגרה, לא נמצא זוכה"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Hof Ashkelon",
+            "he": "חוף אשקלון"
+          },
+          "detail": {
+            "en": "Solar canopies over sports courts",
+            "he": "קירוי סולארי למגרשי ספורט"
+          },
+          "value": {
+            "en": "14 Jun 2026",
+            "he": "14 ביוני 2026"
+          }
+        },
+        {
+          "name": {
+            "en": "Emek HaYarden",
+            "he": "עמק הירדן"
+          },
+          "detail": {
+            "en": "Solar, storage, charging and monitoring",
+            "he": "סולארי, אגירה, טעינה וניטור"
+          },
+          "value": {
+            "en": "6 Aug 2026",
+            "he": "6 באוגוסט 2026"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Tender published",
+        "he": "המכרז פורסם"
+      },
+      "tone": "muted",
+      "items": [
+        {
+          "name": {
+            "en": "Sdot Negev",
+            "he": "שדות נגב"
+          },
+          "detail": {
+            "en": "Running existing rooftop systems",
+            "he": "הפעלת מערכות גגות קיימות"
+          },
+          "value": {
+            "en": "Aug 2026",
+            "he": "אוגוסט 2026"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Bids due",
+        "he": "מועד הגשה"
+      },
+      "tone": "second",
+      "items": [
+        {
+          "name": {
+            "en": "Tel Aviv–Yafo",
+            "he": "תל אביב-יפו"
+          },
+          "detail": {
+            "en": "Energy monitoring and air-conditioning control",
+            "he": "ניטור אנרגיה ושליטה במיזוג"
+          },
+          "value": {
+            "en": "29 Dec 2026",
+            "he": "29 בדצמבר 2026"
+          }
+        },
+        {
+          "name": {
+            "en": "Netanya",
+            "he": "נתניה"
+          },
+          "detail": {
+            "en": "Solar and storage on municipal roofs",
+            "he": "סולארי ואגירה על גגות עירוניים"
+          },
+          "value": {
+            "en": "30 Dec 2026",
+            "he": "30 בדצמבר 2026"
+          }
+        },
+        {
+          "name": {
+            "en": "Rahat",
+            "he": "רהט"
+          },
+          "detail": {
+            "en": "One roof for electricity and hot water",
+            "he": "גג אחד לחשמל ולמים חמים"
+          },
+          "value": {
+            "en": "10 Jan 2027",
+            "he": "10 בינואר 2027"
+          }
+        },
+        {
+          "name": {
+            "en": "Givat Shmuel",
+            "he": "גבעת שמואל"
+          },
+          "detail": {
+            "en": "Solar and storage at several sites",
+            "he": "סולארי ואגירה בכמה אתרים"
+          },
+          "value": {
+            "en": "20 Jan 2027",
+            "he": "20 בינואר 2027"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Deadlines can change. This is a sample, not a full register of tenders.",
+    "he": "מועדים עשויים להשתנות. זה מדגם, לא רשימה מלאה של מכרזים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "tender notices; Bizportal and Funder",
+        "he": "הודעות המכרזים; ביזפורטל ופאנדר"
+      },
+      "url": "https://www.bizportal.co.il/energy/news/article/20036099"
+    }
+  ],
+  "id": "municipal-solar-framework-tenders-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,190 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 16,
+  "title": {
+    "en": "How the Bar-Ilan team measured light and wheat",
+    "he": "איך צוות בר־אילן מדד אור וחיטה"
+  },
+  "subtitle": {
+    "en": "The 2025–26 field setup from the published paper, simplified. Not to scale and not a pilot layout.",
+    "he": "מערך השדה של 2025–26 מתוך המאמר שפורסם, בפישוט. לא בקנה מידה ולא תכנון לפיילוט."
+  },
+  "note": {
+    "en": "A separate wheat study by Bar-Ilan researchers, funded by Doral Energy; the funder had no role in design or analysis, the paper says. Not a grant-funded result and not a protocol the call requires. Funded by Doral Energy; the paper says the funder had no role in design or analysis.",
+    "he": ""
+  },
+  "caption": {
+    "en": "How a separate Bar-Ilan wheat study measured light row by row in the 2025–26 season. Its yield benchmark came from outside the trial; there was no control plot.",
+    "he": "איך מחקר חיטה נפרד בבר־אילן מדד אור שורה אחר שורה בעונת 2025–26. יבול הייחוס שלו הגיע מחוץ לניסוי; לא הייתה חלקת ביקורת."
+  },
+  "alt": {
+    "en": "Schematic of 19 wheat rows across an 8-metre corridor between an eastern and a western tracking array mounted 1.7 metres high, row 1 under the eastern array and row 19 under the western one, with a light sensor in every row. Notes: 17 containers per row, rows in three blocks, a reference sensor 5 metres above the field, and a 5.5 tonnes per hectare benchmark from published open-field figures, not a control plot.",
+    "he": "סכמה של 19 שורות חיטה במעבר של 8 מטרים בין מערך עוקב מזרחי למערך מערבי בגובה 1.7 מטרים, שורה 1 מתחת למערך המזרחי ושורה 19 מתחת למערבי, עם חיישן אור בכל שורה. הערות: 17 מכלים בשורה, שורות בשלושה בלוקים, חיישן ייחוס 5 מטרים מעל השדה, ויבול ייחוס של 5.5 טון להקטר מנתונים שפורסמו לשדה פתוח, לא חלקת ביקורת."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Ben Naim and Cohen, Agronomy 16(16) 1530 (2026), sections 2.1 to 2.3 and figure 1. Diagram: SPFI",
+        "he": "תרשים SPFI; מקור: בן נעים וכהן, Agronomy (2026)"
+      },
+      "url": "https://doi.org/10.3390/agronomy16161530"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Item",
+        "Value"
+      ],
+      "he": [
+        "פריט",
+        "ערך"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Rows",
+          "19, one light sensor each"
+        ],
+        [
+          "Corridor between arrays",
+          "8 m"
+        ],
+        [
+          "Array height",
+          "1.7 m"
+        ],
+        [
+          "Containers per row",
+          "17"
+        ],
+        [
+          "Reference light sensor",
+          "5 m above the field"
+        ],
+        [
+          "Yield benchmark",
+          "5.5 t/ha, from outside the trial"
+        ]
+      ],
+      "he": [
+        [
+          "שורות",
+          "19, חיישן אור בכל אחת"
+        ],
+        [
+          "מעבר בין המערכים",
+          "8 מ׳"
+        ],
+        [
+          "גובה המערכים",
+          "1.7 מ׳"
+        ],
+        [
+          "מכלים בשורה",
+          "17"
+        ],
+        [
+          "חיישן אור לייחוס",
+          "5 מ׳ מעל השדה"
+        ],
+        [
+          "יבול ייחוס",
+          "5.5 טון להקטר, מחוץ לניסוי"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "The wheat trial setup",
+      "he": "מערך ניסוי החיטה"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "table"
+  },
+  "articleReferences": [
+    {
+      "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+      "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots: grant rates, applicant and plot conditions, barriers, ministry support, criteria, documents, deadline 17 Feb 2027 12:00 (read 17–18 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/programprocess/requeststages",
+      "name": "Israel Innovation Authority — stages of a request: review, Research Committee decision, reconsideration within 45 days (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://innovationisrael.org.il/rules/?pid=5031",
+      "name": "Israel Innovation Authority — coordination and visit of the review team (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO spatial register of agrivoltaic plans, all 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/maale-gilboa-agro",
+      "name": "Doral — Ma'ale Gilboa agrivoltaic project page (read 17 Dec 2026)"
+    },
+    {
+      "url": "https://doral-energy.com/en/projects/revadim-agro",
+      "name": "Doral — Revadim agrivoltaic avocado project page (read 18 Dec 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Bizportal, Anat Gilad — Brodner-Mor quote and Eiffer projection (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.ynet.co.il/environment-science/article/hkvzucq2f",
+      "name": "ynet, Noa Fisher — the 2022 agrivoltaic pilot (11 Jan 2022)"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-025-27602-9",
+      "name": "Ben Naim, Ladell and Cohen — agri-photovoltaic technology for tomato production and electricity generation, Scientific Reports 15, 43717 (2025)"
+    },
+    {
+      "url": "https://israelagri.com/?p=11143",
+      "name": "IsraelAgri, Liron Amdur — REGACE agrivoltaic greenhouses at Zemer: steel and investment per kW (31 Aug 2025)"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2017/harvesting-the-sun-for-power-and-produce-agrophotovoltaics-increases-the-land-use-efficiency-by-over-60-percent.html",
+      "name": "Fraunhofer ISE — Heggelbach agrivoltaic first-year results (23 Nov 2017)"
+    },
+    {
+      "url": "https://next2sun.com/en/agripv/agripv-for-farmers-and-open-land-owners",
+      "name": "Next2Sun — vertical bifacial agrivoltaics, Donaueschingen-Aasen"
+    },
+    {
+      "url": "https://www.banquedesterritoires.fr/developpement-de-lagrivoltaisme-le-decret-cadre-publie",
+      "name": "Banque des Territoires (Localtis), Philie Marcangelo-Leos — France's agrivoltaics decree 2024-318 (9 Apr 2024)"
+    },
+    {
+      "url": "https://laves.niedersachsen.de/download/210771/Din_Spec_Agri_PV.pdf",
+      "name": "DIN SPEC 91434:2021-05 — agri-photovoltaic systems, §5.2.3 and §5.2.10"
+    },
+    {
+      "url": "https://www.nippon.com/en/news/yjj2026082100707/",
+      "name": "Jiji Press via Nippon.com — Japan to tighten rules on solar over farmland"
+    },
+    {
+      "url": "https://www.energy.gov/eere/solar/foundational-agrivoltaic-research-megawatt-scale-farms-funding-program",
+      "name": "US Department of Energy — FARMS funding programme and selections"
+    },
+    {
+      "url": "https://gse.it/media_site/media-gallery_site/Documents/Presentazione%20DM%20Agrivoltaico.pdf",
+      "name": "GSE — DM Agrivoltaico presentation: about €1.099 billion, capital contribution up to 40% plus tariff, 300 MW registry and 740 MW auctions"
+    },
+    {
+      "url": "https://www.pv-tech.org/italy-awards-1-5gw-in-oversubscribed-agripv-tender",
+      "name": "PV Tech, Jonathan Touriño Jacobo — Italy awards 1.5 GW in agrivoltaic tender (2 Dec 2024)"
+    }
+  ],
+  "originalTableNote": "Funded by Doral Energy; the paper says the funder had no role in design or analysis.",
+  "id": "bar-ilan-wheat-measurement-setup",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/bar-ilan-wheat-measurement-setup-en.svg",
+    "he": "/assets/charts/bar-ilan-wheat-measurement-setup-he.svg"
+  }
+}

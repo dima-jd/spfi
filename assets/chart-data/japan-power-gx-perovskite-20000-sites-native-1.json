@@ -1,0 +1,207 @@
+{
+  "afterParagraph": 2,
+  "kind": "status",
+  "title": {
+    "en": "Japan's perovskite targets and what is built so far",
+    "he": "יעדי הפרובסקיט של יפן ומה נבנה עד עכשיו"
+  },
+  "subtitle": {
+    "en": "Targets from the Power GX Strategy, 21 December 2026; installations as announced",
+    "he": "יעדים מאסטרטגיית Power GX, ‏21 בדצמבר 2026; התקנות כפי שהוכרזו"
+  },
+  "items": [
+    {
+      "group": {
+        "en": "Government targets",
+        "he": "יעדי הממשלה"
+      },
+      "name": {
+        "en": "Concentrated deployment, first three years",
+        "he": "התקנה מרוכזת, שלוש השנים הראשונות"
+      },
+      "date": {
+        "en": "FY2027 to FY2029",
+        "he": "שנות הכספים 2027 עד 2029"
+      },
+      "status": {
+        "en": "Target",
+        "he": "יעד"
+      },
+      "tone": "context",
+      "facts": [
+        {
+          "label": {
+            "en": "Sites",
+            "he": "אתרים"
+          },
+          "value": {
+            "en": "at least 20,000",
+            "he": "לפחות 20,000"
+          }
+        }
+      ],
+      "statusNote": {
+        "en": "Mainly public facilities and infrastructure",
+        "he": "בעיקר מבני ציבור ותשתיות"
+      }
+    },
+    {
+      "group": {
+        "en": "Government targets",
+        "he": "יעדי הממשלה"
+      },
+      "name": {
+        "en": "Public facilities and infrastructure",
+        "he": "מבני ציבור ותשתיות"
+      },
+      "date": {
+        "en": "By 2035",
+        "he": "עד 2035"
+      },
+      "status": {
+        "en": "Target",
+        "he": "יעד"
+      },
+      "tone": "context",
+      "facts": [
+        {
+          "label": {
+            "en": "Capacity",
+            "he": "הספק"
+          },
+          "value": {
+            "en": "5 GW",
+            "he": "‏5 ג׳יגה־ואט"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Government targets",
+        "he": "יעדי הממשלה"
+      },
+      "name": {
+        "en": "Nationwide",
+        "he": "בכל המדינה"
+      },
+      "date": {
+        "en": "By 2040",
+        "he": "עד 2040"
+      },
+      "status": {
+        "en": "Target",
+        "he": "יעד"
+      },
+      "tone": "context",
+      "facts": [
+        {
+          "label": {
+            "en": "Capacity",
+            "he": "הספק"
+          },
+          "value": {
+            "en": "about 20 GW",
+            "he": "כ־20 ג׳יגה־ואט"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Built so far",
+        "he": "מה נבנה עד עכשיו"
+      },
+      "name": {
+        "en": "Osaka SIF Building wall",
+        "he": "קיר בניין Osaka SIF"
+      },
+      "date": {
+        "en": "Announced 15 Dec 2026",
+        "he": "הוכרז ב־15 בדצמבר 2026"
+      },
+      "status": {
+        "en": "Installed",
+        "he": "הותקן"
+      },
+      "tone": "in-force",
+      "facts": [
+        {
+          "label": {
+            "en": "Modules",
+            "he": "יריעות"
+          },
+          "value": {
+            "en": "39",
+            "he": "39"
+          }
+        },
+        {
+          "label": {
+            "en": "Capacity",
+            "he": "הספק"
+          },
+          "value": {
+            "en": "not published",
+            "he": "לא פורסם"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Built so far",
+        "he": "מה נבנה עד עכשיו"
+      },
+      "name": {
+        "en": "Iina Terrace Kashiihama roof, Fukuoka",
+        "he": "גג Iina Terrace Kashiihama, פוקואוקה"
+      },
+      "date": {
+        "en": "Installed 1 to 20 Dec 2026",
+        "he": "הותקן בין 1 ל־20 בדצמבר 2026"
+      },
+      "status": {
+        "en": "Installed",
+        "he": "הותקן"
+      },
+      "tone": "in-force",
+      "facts": [
+        {
+          "label": {
+            "en": "Capacity",
+            "he": "הספק"
+          },
+          "value": {
+            "en": "10.56 kW, reported",
+            "he": "10.56 קילו־ואט, לפי דיווח"
+          }
+        },
+        {
+          "label": {
+            "en": "Generation",
+            "he": "ייצור"
+          },
+          "value": {
+            "en": "from 9 Jan 2027",
+            "he": "מ־9 בינואר 2027"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Power GX Strategy (Cabinet Secretariat); TEPCO, 15 Dec 2026; Business Next, 22 Dec 2026",
+        "he": "אסטרטגיית Power GX (מזכירות הממשלה); ‏TEPCO, ‏15 בדצמבר 2026; ‏Business Next, ‏22 בדצמבר 2026"
+      },
+      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/index.html"
+    }
+  ],
+  "id": "japan-power-gx-perovskite-20000-sites-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

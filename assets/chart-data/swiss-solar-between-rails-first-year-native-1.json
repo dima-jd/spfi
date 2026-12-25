@@ -1,0 +1,151 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "The Buttes pilot in numbers",
+    "he": "הפיילוט בבוט במספרים"
+  },
+  "subtitle": {
+    "en": "Reported by the company, the operator and SNCF; not independently audited",
+    "he": "כפי שדיווחו החברה, המפעילה ו־SNCF; לא נבדק באופן עצמאי"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "The installation",
+        "he": "המתקן"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "100 m",
+            "he": "100 מ׳"
+          },
+          "label": {
+            "en": "Length of track covered",
+            "he": "אורך המסילה המכוסה"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "48 × 380 W",
+            "he": "‏48 × 380 ואט"
+          },
+          "label": {
+            "en": "Removable panels between the rails",
+            "he": "פאנלים נשלפים בין המסילות"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "about 18 kWp",
+            "he": "כ־18 קילו־ואט־שיא"
+          },
+          "label": {
+            "en": "Total capacity",
+            "he": "הספק כולל"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "The first year, to June 2026",
+        "he": "השנה הראשונה, עד יוני 2026"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "over 16,000 kWh",
+            "he": "יותר מ־16,000 קוט״ש"
+          },
+          "label": {
+            "en": "Fed into the local grid since 20 May 2025",
+            "he": "הוזנו לרשת המקומית מאז 20 במאי 2025"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "over 11,000",
+            "he": "יותר מ־11,000"
+          },
+          "label": {
+            "en": "Trains that passed over the panels",
+            "he": "רכבות שעברו מעל הפאנלים"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "about 1 month",
+            "he": "כחודש"
+          },
+          "label": {
+            "en": "Time out of service",
+            "he": "זמן השבתה"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": "about 10 min",
+            "he": "כ־10 דקות"
+          },
+          "label": {
+            "en": "To remove one panel",
+            "he": "להוצאת פאנל אחד"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "What comes next",
+        "he": "מה הלאה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "3 years",
+            "he": "3 שנים"
+          },
+          "label": {
+            "en": "Pilot length set by the Federal Office of Transport",
+            "he": "משך הפיילוט שקבע המשרד הפדרלי לתחבורה"
+          },
+          "tone": "context"
+        },
+        {
+          "value": {
+            "en": "April 2028",
+            "he": "אפריל 2028"
+          },
+          "label": {
+            "en": "End of SNCF's evaluation",
+            "he": "סוף ההערכה של SNCF"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "SNCF, 4 Feb 2026; Swissinfo, 23 Jun 2026; SRF, 29 Jun 2026",
+        "he": "‏SNCF, ‏4 בפברואר 2026; ‏Swissinfo, ‏23 ביוני 2026; ‏SRF, ‏29 ביוני 2026"
+      },
+      "url": "https://www.swissinfo.ch/eng/emissions-reduction/solar-energy-from-railways-shows-first-positive-results-in-switzerland/91628036"
+    }
+  ],
+  "id": "swiss-solar-between-rails-first-year-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

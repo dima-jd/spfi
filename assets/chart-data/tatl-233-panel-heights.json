@@ -1,0 +1,139 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 3,
+  "title": {
+    "en": "How high the panels may go",
+    "he": "עד איזה גובה מותר להרים את הפאנלים"
+  },
+  "subtitle": {
+    "en": "Maximum or default panel height, metres. TATL 233 figures are from the draft plan and the committee decision.",
+    "he": "גובה פאנלים מרבי או ברירת מחדל, במטרים. נתוני תת\"ל 233 מתוך טיוטת התוכנית והחלטת הוועדה."
+  },
+  "note": {
+    "en": "The committee raised the maximum to 7 m so orchards fit under the panels, with a 4.5 m minimum over orchards. The draft keeps the lowest panel edge at 1.5 m or more. Defaults are from the Innovation Authority's AgriPV pilot call (Dec 2026). The decision also sets a 4.5 m minimum over orchards; the draft keeps the lowest panel edge at 1.5 m or more.",
+    "he": "הוועדה העלתה את הגובה המרבי ל־7 מ' כדי שמטעים ייכנסו מתחת לפאנלים, עם מינימום של 4.5 מ' מעל מטעים. בטיוטה הקצה התחתון של פאנל נשאר 1.5 מ' לפחות. ברירות המחדל מהקול הקורא של רשות החדשנות לפיילוטים אגרו־וולטאיים (דצמבר 2026)."
+  },
+  "caption": {
+    "en": "The committee's condition raises TATL 233's maximum panel height from 4.5 to 7 metres, above today's default heights.",
+    "he": "התנאי של הוועדה מעלה את גובה הפאנלים המרבי בתת\"ל 233 מ־4.5 ל־7 מטרים, מעל גבהי ברירת המחדל של היום."
+  },
+  "alt": {
+    "en": "Bar chart of panel heights in metres: field crops default 1.5, other uses default 4.5, TATL 233 as filed 4.5, TATL 233 with the committee condition 7.",
+    "he": "תרשים עמודות של גובה פאנלים במטרים: גידולי שדה ברירת מחדל 1.5, שימושים אחרים ברירת מחדל 4.5, תת\"ל 233 כפי שהוגשה 4.5, תת\"ל 233 עם תנאי הוועדה 7."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: National Infrastructure Committee decision, 14 Dec 2026; TATL 233 draft plan, 8 Dec 2026; Israel Innovation Authority pilot call. Chart: SPFI",
+        "he": "מקורות: החלטת הוועדה לתשתיות לאומיות, 14 בדצמבר 2026; טיוטת תת\"ל 233, 8 בדצמבר 2026; הקול הקורא של רשות החדשנות. תרשים: SPFI"
+      },
+      "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Case",
+        "Metres",
+        "Source"
+      ],
+      "he": [
+        "מקרה",
+        "מטרים",
+        "מקור"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Field crops, default",
+          "1.5",
+          "Innovation Authority pilot call"
+        ],
+        [
+          "Other uses, default",
+          "4.5",
+          "Innovation Authority pilot call"
+        ],
+        [
+          "TATL 233 as filed",
+          "4.5",
+          "Draft plan, 8 Dec 2026"
+        ],
+        [
+          "TATL 233 with condition",
+          "7",
+          "Committee decision, 14 Dec 2026"
+        ]
+      ],
+      "he": [
+        [
+          "גידולי שדה, ברירת מחדל",
+          "1.5",
+          "קול קורא של רשות החדשנות"
+        ],
+        [
+          "שימושים אחרים, ברירת מחדל",
+          "4.5",
+          "קול קורא של רשות החדשנות"
+        ],
+        [
+          "תת\"ל 233 כפי שהוגשה",
+          "4.5",
+          "טיוטת התוכנית, 8 בדצמבר 2026"
+        ],
+        [
+          "תת\"ל 233 עם התנאי",
+          "7",
+          "החלטת הוועדה, 14 בדצמבר 2026"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Panel heights (m)",
+      "he": "גובה פאנלים (מ')"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.funder.co.il/article/218186",
+      "name": "Funder — National Infrastructure Committee recommends moving Mashek Energy's 100 MW agrivoltaic project to public objections, 17 Dec 2026 (Hebrew)"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001516210",
+      "name": "Globes — Committee nixes solar fields in Gaza border settlements, 16 Jul 2025"
+    },
+    {
+      "url": "https://barlaw.co.il/practice_areas/infrastructure/energy/client_updates/four-gaza-envelope-kibbutzim-prevail-in-appeal-to-establish-solar-field-projects/",
+      "name": "Barnea Jaffa Lande — Four Gaza envelope kibbutzim prevail in appeal, 23 Mar 2026"
+    },
+    {
+      "url": "https://taiyangnews.info/markets/israel-sets-agrivoltaics-standards-supports-enlights-300-mw-near-gaza",
+      "name": "TaiyangNews — Israel sets agrivoltaics standards; supports Enlight's 300 MW near Gaza, 24 Feb 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-border-agripv-fields-plan-not-build/",
+      "name": "SPFI — Two border solar fields get a fast track to plan, not to build, 12 Dec 2026"
+    },
+    {
+      "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+      "name": "SPFI — Innovation Authority AgriPV pilot call (default heights), 18 Dec 2026"
+    }
+  ],
+  "originalTableNote": "The decision also sets a 4.5 m minimum over orchards; the draft keeps the lowest panel edge at 1.5 m or more.",
+  "id": "tatl-233-panel-heights",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/tatl-233-panel-heights-en.svg",
+    "he": "/assets/charts/tatl-233-panel-heights-he.svg"
+  }
+}

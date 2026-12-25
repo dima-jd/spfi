@@ -1,0 +1,295 @@
+{
+  "afterParagraph": 11,
+  "kind": "status",
+  "title": {
+    "en": "More paperwork done than hardware",
+    "he": "יותר ניירת הושלמה מאשר חומרה"
+  },
+  "subtitle": {
+    "en": "Where SPARC and ARC stand, checked 20 December 2026",
+    "he": "איפה עומדות SPARC ו־ARC, נבדק ב־20 בדצמבר 2026"
+  },
+  "items": [
+    {
+      "group": {
+        "en": "SPARC, Devens, Massachusetts",
+        "he": "SPARC, דבנס, מסצ׳וסטס"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "5 Sep 2021",
+        "he": "5 בספטמבר 2021"
+      },
+      "status": {
+        "en": "Done",
+        "he": "הושלם"
+      },
+      "name": {
+        "en": "Model magnet reaches 20 tesla",
+        "he": "מגנט דגם מגיע ל־20 טסלה"
+      }
+    },
+    {
+      "group": {
+        "en": "SPARC, Devens, Massachusetts",
+        "he": "SPARC, דבנס, מסצ׳וסטס"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "Sep 2026",
+        "he": "ספטמבר 2026"
+      },
+      "status": {
+        "en": "Done",
+        "he": "הושלם"
+      },
+      "name": {
+        "en": "Cooling plant runs at 8 kelvin",
+        "he": "מתקן הקירור פועל ב־8 קלווין"
+      }
+    },
+    {
+      "group": {
+        "en": "SPARC, Devens, Massachusetts",
+        "he": "SPARC, דבנס, מסצ׳וסטס"
+      },
+      "tone": "proposal",
+      "date": {
+        "en": "8 of 18 on 22 Sep 2026",
+        "he": "8 מתוך 18 ב־22 בספטמבר 2026"
+      },
+      "status": {
+        "en": "Under way",
+        "he": "בתהליך"
+      },
+      "name": {
+        "en": "Main magnets installed",
+        "he": "התקנת המגנטים הראשיים"
+      }
+    },
+    {
+      "group": {
+        "en": "SPARC, Devens, Massachusetts",
+        "he": "SPARC, דבנס, מסצ׳וסטס"
+      },
+      "tone": "proposal",
+      "date": {
+        "en": "Aimed for end of 2026",
+        "he": "מכוון לסוף 2026"
+      },
+      "status": {
+        "en": "Not yet confirmed",
+        "he": "עדיין לא אושר"
+      },
+      "name": {
+        "en": "Dry dress rehearsal, no plasma",
+        "he": "חזרה גנרלית יבשה, בלי פלזמה"
+      }
+    },
+    {
+      "group": {
+        "en": "SPARC, Devens, Massachusetts",
+        "he": "SPARC, דבנס, מסצ׳וסטס"
+      },
+      "tone": "proposal",
+      "date": {
+        "en": "Target 2027",
+        "he": "יעד: 2027"
+      },
+      "status": {
+        "en": "Not yet",
+        "he": "עדיין לא"
+      },
+      "name": {
+        "en": "Turn-on, then Q above 1",
+        "he": "הפעלה, ואחריה Q מעל 1"
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Needs",
+            "he": "דורש"
+          },
+          "value": {
+            "en": "Deuterium-tritium fuel; no date published",
+            "he": "דלק דאוטריום־טריטיום; לא פורסם תאריך"
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "ARC, Chesterfield County, Virginia",
+        "he": "ARC, מחוז צ׳סטרפילד, וירג׳יניה"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "Jun and Sep 2025",
+        "he": "יוני וספטמבר 2025"
+      },
+      "status": {
+        "en": "Signed",
+        "he": "נחתם"
+      },
+      "name": {
+        "en": "Power buyers: Google 200 MW, Eni over $1 billion",
+        "he": "קוני חשמל: Google ‏200 מגה־ואט, Eni מעל מיליארד דולר"
+      }
+    },
+    {
+      "group": {
+        "en": "ARC, Chesterfield County, Virginia",
+        "he": "ARC, מחוז צ׳סטרפילד, וירג׳יניה"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "Autumn 2025",
+        "he": "סתיו 2025"
+      },
+      "status": {
+        "en": "Approved",
+        "he": "אושר"
+      },
+      "name": {
+        "en": "County land-use permit",
+        "he": "היתר שימוש מחוזי"
+      }
+    },
+    {
+      "group": {
+        "en": "ARC, Chesterfield County, Virginia",
+        "he": "ARC, מחוז צ׳סטרפילד, וירג׳יניה"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "28 Apr 2026",
+        "he": "28 באפריל 2026"
+      },
+      "status": {
+        "en": "Filed",
+        "he": "הוגש"
+      },
+      "name": {
+        "en": "Grid connection request to PJM",
+        "he": "בקשת חיבור לרשת PJM"
+      }
+    },
+    {
+      "group": {
+        "en": "ARC, Chesterfield County, Virginia",
+        "he": "ARC, מחוז צ׳סטרפילד, וירג׳יניה"
+      },
+      "tone": "in-force",
+      "date": {
+        "en": "16 Dec 2026",
+        "he": "16 בדצמבר 2026"
+      },
+      "status": {
+        "en": "Approved",
+        "he": "אושר"
+      },
+      "name": {
+        "en": "Local and state incentives agreed",
+        "he": "הסכם תמריצים מקומיים ומדינתיים"
+      }
+    },
+    {
+      "group": {
+        "en": "ARC, Chesterfield County, Virginia",
+        "he": "ARC, מחוז צ׳סטרפילד, וירג׳יניה"
+      },
+      "tone": "proposal",
+      "date": {
+        "en": "Expected late 2026 to early 2027",
+        "he": "צפוי בין סוף 2026 לתחילת 2027"
+      },
+      "status": {
+        "en": "Not yet",
+        "he": "עדיין לא"
+      },
+      "name": {
+        "en": "Start of construction",
+        "he": "תחילת בנייה"
+      }
+    },
+    {
+      "group": {
+        "en": "ARC, Chesterfield County, Virginia",
+        "he": "ARC, מחוז צ׳סטרפילד, וירג׳יניה"
+      },
+      "tone": "proposal",
+      "date": {
+        "en": "Target early 2030s",
+        "he": "יעד: תחילת שנות ה־2030"
+      },
+      "status": {
+        "en": "Not yet",
+        "he": "עדיין לא"
+      },
+      "name": {
+        "en": "400 MW to the grid",
+        "he": "400 מגה־ואט לרשת"
+      }
+    }
+  ],
+  "note": {
+    "en": "Dates for steps not yet taken are company or regulator expectations.",
+    "he": "תאריכים לשלבים שעוד לא בוצעו הם ציפיות של החברה או של הרגולטור."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "MIT News, 8 Sep 2021",
+        "he": "MIT News, ‏8 בספטמבר 2021"
+      },
+      "url": "https://news.mit.edu/2021/MIT-CFS-major-advance-toward-fusion-energy-0908"
+    },
+    {
+      "label": {
+        "en": "CFS blog, 16 Sep 2026",
+        "he": "הבלוג של CFS, ‏16 בספטמבר 2026"
+      },
+      "url": "https://blog.cfs.energy/cryogenics-how-well-make-our-fusion-machine-magnets-colder-than-pluto/"
+    },
+    {
+      "label": {
+        "en": "POWER, 30 Jul 2026",
+        "he": "POWER, ‏30 ביולי 2026"
+      },
+      "url": "https://www.powermag.com/commonwealth-fusion-systems-raises-another-1-billion-as-work-on-commercial-power-plant-continues/"
+    },
+    {
+      "label": {
+        "en": "Greater Richmond Partnership, 7 Oct 2025",
+        "he": "Greater Richmond Partnership, ‏7 באוקטובר 2025"
+      },
+      "url": "https://www.grpva.com/news/chesterfield-approves-fusion-power-plant-permit/"
+    },
+    {
+      "label": {
+        "en": "Chesterfield County, 18 Dec 2026",
+        "he": "מחוז צ׳סטרפילד, ‏18 בדצמבר 2026"
+      },
+      "url": "https://www.chesterfield.gov/m/NewsFlash?cat=59"
+    },
+    {
+      "label": {
+        "en": "CFS slides, SOFT 2026",
+        "he": "שקפי CFS, ‏SOFT 2026"
+      },
+      "url": "https://soft2026.org/wp-content/uploads/2026/11/V.-Riccardo.pdf"
+    },
+    {
+      "label": {
+        "en": "Virginia regulator presentation, 12 Mar 2026",
+        "he": "מצגת הרגולטור בווירג׳יניה, ‏12 במרץ 2026"
+      },
+      "url": "https://www.nrc.gov/docs/ML2607/ML26076A122.pdf"
+    }
+  ],
+  "id": "cfs-sparc-fusion-tokamak-2027-native-3",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "20 December 2026",
+  "originalAsset": null
+}

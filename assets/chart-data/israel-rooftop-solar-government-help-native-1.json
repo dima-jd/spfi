@@ -1,0 +1,80 @@
+{
+  "afterParagraph": 0,
+  "kind": "figures",
+  "title": {
+    "en": "Requests filed by 31 December 2026 keep today's tariff",
+    "he": "בקשות שיוגשו עד 31 בדצמבר 2026 ישמרו על התעריף של היום"
+  },
+  "subtitle": {
+    "en": "The filing date decides which payment rules a home roof gets",
+    "he": "מועד ההגשה קובע לפי אילו כללים ישולם לגג ביתי"
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "value": {
+            "en": "31 Dec 2026",
+            "he": "31.12.2026"
+          },
+          "label": {
+            "en": "Last day to file under the current tariff",
+            "he": "היום האחרון להגשה לפי התעריף הנוכחי"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "26 years",
+            "he": "26 שנה"
+          },
+          "label": {
+            "en": "Paid from the distributor's response, in force today",
+            "he": "תשלום ממועד תשובת המחלק, בתוקף היום"
+          },
+          "note": {
+            "en": "Fixed rate, not linked to the price index",
+            "he": "תעריף קבוע, לא צמוד למדד"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "End of 2047",
+            "he": "סוף 2047"
+          },
+          "label": {
+            "en": "Proposed end of payments for new plants, October draft",
+            "he": "מועד סיום מוצע לתשלומים למתקנים חדשים, טיוטת אוקטובר"
+          },
+          "note": {
+            "en": "Not adopted; rates in the draft are examples",
+            "he": "לא אושר; התעריפים בטיוטה הם דוגמאות"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority Decision 70103",
+        "he": "רשות החשמל, החלטה 70103"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf"
+    },
+    {
+      "label": {
+        "en": "low-voltage consultation, 19 Oct 2026",
+        "he": "שימוע מתח נמוך, 19 באוקטובר 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+    }
+  ],
+  "id": "israel-rooftop-solar-government-help-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

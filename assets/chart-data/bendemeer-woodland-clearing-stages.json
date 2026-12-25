@@ -1,0 +1,129 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 4,
+  "title": {
+    "en": "Each redesign cut the woodland on the clearing plan",
+    "he": "כל תכנון מחדש צמצם את החורש בתוכנית הבירוא"
+  },
+  "subtitle": {
+    "en": "Box-Gum Woodland proposed for clearing at Bendemeer Solar Farm, by design stage (hectares)",
+    "he": "חורש Box-Gum שהוצע לבירוא בחוות השמש בנדמיר, לפי שלב תכנון (הקטר)"
+  },
+  "note": {
+    "en": "Proposed clearing at each stage, not woodland actually cleared. The site holds about 180 ha of this woodland; the consent also sets aside a 103 ha conservation area. Woodland listed under the NSW Biodiversity Conservation Act. Proposed areas, not measured clearing. Woodland listed under the NSW Biodiversity Conservation Act; about 180 ha on the site.",
+    "he": "בירוא מוצע בכל שלב, לא חורש שבוער בפועל. באתר כ־180 הקטר מהחורש הזה; ההיתר מייעד גם אזור שימור של 103 הקטר. חורש לפי חוק שימור המגוון הביולוגי של ניו סאות׳ ויילס."
+  },
+  "caption": {
+    "en": "Box-Gum Woodland proposed for clearing at each design stage of Bendemeer Solar Farm. Proposed areas, not woodland actually cleared.",
+    "he": "חורש Box-Gum שהוצע לבירוא בכל שלב תכנון של חוות השמש בנדמיר. שטחים מוצעים, לא חורש שבוער בפועל."
+  },
+  "alt": {
+    "en": "Bar chart of Box-Gum Woodland proposed for clearing at Bendemeer Solar Farm: 154.5 hectares in the preliminary design, 103.8 in the environmental impact statement and 55.3 in the amended project given consent. These are proposed areas, not measured clearing.",
+    "he": "תרשים עמודות של חורש Box-Gum שהוצע לבירוא בחוות השמש בנדמיר: 154.5 הקטר בתכנון הראשוני, 103.8 בתסקיר ההשפעה על הסביבה ו־55.3 בפרויקט המתוקן שקיבל היתר. אלה שטחים מוצעים, לא בירוא מדוד."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: NSW Department of Planning assessment report (Nov 2026), table 8; Independent Planning Commission statement of reasons (17 Dec 2026). Read 18 Dec 2026. Chart: SPFI",
+        "he": "מקורות: דוח ההערכה של משרד התכנון של ניו סאות׳ ויילס (נובמבר 2026), טבלה 8; נימוקי ועדת התכנון העצמאית (17.12.2026). נקרא ב־18.12.2026. תרשים: SPFI"
+      },
+      "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Design stage",
+        "Proposed clearing (ha)"
+      ],
+      "he": [
+        "שלב תכנון",
+        "בירוא מוצע (הקטר)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Preliminary design",
+          "154.5"
+        ],
+        [
+          "Environmental impact statement",
+          "103.8"
+        ],
+        [
+          "Amended project given consent",
+          "55.3"
+        ]
+      ],
+      "he": [
+        [
+          "תכנון ראשוני",
+          "154.5"
+        ],
+        [
+          "תסקיר השפעה על הסביבה",
+          "103.8"
+        ],
+        [
+          "הפרויקט המתוקן שקיבל היתר",
+          "55.3"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Box-Gum Woodland proposed for clearing, by design stage",
+      "he": "חורש Box-Gum שהוצע לבירוא, לפי שלב תכנון"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.ipcn.nsw.gov.au/cases/bendemeer-solar-farm",
+      "name": "Independent Planning Commission of NSW — Bendemeer Solar Farm case SSD-36651552: development consent and statement of reasons (17 Dec 2026); read from copies saved 18 Dec 2026"
+    },
+    {
+      "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_0.pdf",
+      "name": "NSW Department of Planning, Housing and Infrastructure — assessment report, Bendemeer Solar Farm (November 2026, PDF)"
+    },
+    {
+      "url": "https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Recommended%20conditions%20of%20consent_0.pdf",
+      "name": "NSW Department of Planning, Housing and Infrastructure — recommended conditions of consent (November 2026, PDF)"
+    },
+    {
+      "url": "https://reneweconomy.com.au/we-need-to-diversify-solar-and-battery-project-approved-less-than-two-weeks-after-public-meeting/",
+      "name": "Giles Parkinson, RenewEconomy — Bendemeer solar and battery project approved (17 Dec 2026)"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://www.calcalist.co.il/local_news/article/r1sfplyfzg",
+      "name": "Hagit Ben Moshe (Barnea Jaffa Lande), Calcalist — analysis of the draft cultivation procedure and tariff hearing (17 Sep 2026)"
+    },
+    {
+      "url": "https://www.bizportal.co.il/energy/news/article/20041802",
+      "name": "Anat Gilad, Bizportal — up to 20% tariff cut for AgriPV facilities (10 Sep 2026)"
+    },
+    {
+      "url": "https://www.pulseem.co.il/Pulseem/ClientDocs/13557/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%A4%D7%A8%D7%A7_%D7%94%D7%9E%D7%AA%D7%A7%D7%A0%D7%99%D7%9D_%D7%94%D7%90%D7%92%D7%A8%D7%95_%D7%95%D7%95%D7%9C%D7%98%D7%90%D7%99%D7%99%D7%9D_-_%D7%AA%D7%9E%D7%90_1_24_-_%D7%A0%D7%95%D7%A1%D7%97_%D7%A9%D7%90%D7%95%D7%A9%D7%A8_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_15.pdf",
+      "name": "TAMA 1/24, agrivoltaic chapter, text approved by the government on 15 Feb 2026 (Annex B'13; sections 3.2.4, 4.3.2)"
+    }
+  ],
+  "originalTableNote": "Proposed areas, not measured clearing. Woodland listed under the NSW Biodiversity Conservation Act; about 180 ha on the site.",
+  "id": "bendemeer-woodland-clearing-stages",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": "18 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/bendemeer-woodland-clearing-stages-en.svg",
+    "he": "/assets/charts/bendemeer-woodland-clearing-stages-he.svg"
+  }
+}

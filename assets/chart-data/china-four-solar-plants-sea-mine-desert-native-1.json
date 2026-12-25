@@ -1,0 +1,120 @@
+{
+  "afterParagraph": 1,
+  "kind": "figures",
+  "title": {
+    "en": "Four plants, four kinds of hard site",
+    "he": "ארבע תחנות, ארבעה סוגים של אתר קשה"
+  },
+  "subtitle": {
+    "en": "Rated capacity and status as reported; not on one scale",
+    "he": "הספק מדורג ומצב כפי שדווחו; לא על אותה סקאלה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Dongying, Shandong: at sea",
+        "he": "דונגיינג, שאנדונג: בים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "1 GW",
+            "he": "1 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Panels on 2,934 pile-mounted platforms, about 8 km offshore",
+            "he": "פאנלים על 2,934 פלטפורמות על כלונסאות, כ־8 ק״מ בים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Connected 26 Dec 2025",
+            "he": "חובר ב־26 בדצמבר 2025"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Huainan, Anhui: on mine water",
+        "he": "הואינאן, אנחווי: על מי מכרה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "150 MW",
+            "he": "150 מגה־ואט"
+          },
+          "label": {
+            "en": "Floating panels on flooded coal-mining land",
+            "he": "פאנלים צפים על קרקע כרייה מוצפת"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Partly connected Dec 2017",
+            "he": "חובר חלקית בדצמבר 2017"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Ordos, Inner Mongolia: on sunken coal land",
+        "he": "אורדוס, מונגוליה הפנימית: על אדמת פחם ששקעה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "3 GW",
+            "he": "3 ג׳יגה־ואט"
+          },
+          "label": {
+            "en": "Lanhai plant, over 5.9 million modules on about 7,000 ha",
+            "he": "תחנת Lanhai, יותר מ־5.9 מיליון פאנלים על כ־7,000 הקטאר"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Fully connected 5 Nov 2024",
+            "he": "חוברה במלואה ב־5 בנובמבר 2024"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Guazhou, Gansu: mirrors and two towers",
+        "he": "גואג׳ואו, גאנסו: מראות ושני מגדלים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "100 MW",
+            "he": "100 מגה־ואט"
+          },
+          "label": {
+            "en": "One turbine fed by two 200 m towers and about 27,000 mirrors, about 6 hours of storage",
+            "he": "טורבינה אחת שמוזנת משני מגדלים של 200 מ׳ וכ־27,000 מראות, אגירה לכ־6 שעות"
+          },
+          "tone": "warm",
+          "note": {
+            "en": "Full-system trial from 2 Oct 2025",
+            "he": "הרצה של כל המערכת מ־2 באוקטובר 2025"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Power Technology; China Daily; PV Tech; Science and Technology Daily",
+        "he": "‏Power Technology; ‏China Daily; ‏PV Tech; עיתון המדע והטכנולוגיה"
+      },
+      "url": "https://www.stdaily.com/web/gdxw/2025-10/02/content_411330.html"
+    }
+  ],
+  "id": "china-four-solar-plants-sea-mine-desert-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

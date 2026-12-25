@@ -1,0 +1,331 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 5,
+  "title": {
+    "en": "2025's ten biggest solar markets",
+    "he": "עשרת שווקי הסולאר הגדולים של 2025"
+  },
+  "subtitle": {
+    "en": "Gigawatts (DC) added in 2025, as counted by IEA-PVPS in September 2026. China is off the scale.",
+    "he": "ג׳יגה־ואט (DC) שנוספו ב־2025, לפי ספירת IEA-PVPS בספטמבר 2026. סין מחוץ לסקאלה."
+  },
+  "note": {
+    "en": "Pakistan is an IEA-PVPS estimate; the official net-metering figure that SolarPower Europe cites is 3.7 GW. SolarPower Europe's own list has China at 382 GW, India at 45.7 GW and Japan instead of Pakistan. 2026 changes are from Ember's monthly capacity data as read by SPFI's researcher, not rechecked by SPFI; the unit follows each country's data.",
+    "he": ""
+  },
+  "caption": {
+    "en": "The ten biggest solar markets of 2025 in IEA-PVPS's count. The table adds each country's 2026 change so far, from Ember's monthly data.",
+    "he": "עשרת שווקי הסולאר הגדולים של 2025 לפי ספירת IEA-PVPS. הטבלה מוסיפה את השינוי של כל מדינה ב־2026 עד כה, מהנתונים החודשיים של Ember."
+  },
+  "alt": {
+    "en": "Bar chart of solar added in 2025 in GW: China 415, India 54, United States 43, Germany 18, Pakistan 14 (estimate), Brazil 12, Spain 12, France 7.4, Saudi Arabia 6.8, Italy 6.7.",
+    "he": "תרשים עמודות של סולאר שנוסף ב־2025 בג׳יגה־ואט: סין 415, הודו 54, ארצות הברית 43, גרמניה 18, פקיסטן 14 (הערכה), ברזיל 12, ספרד 12, צרפת 7.4, ערב הסעודית 6.8, איטליה 6.7."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: IEA-PVPS Trends in Photovoltaic Applications 2026. Chart: SPFI",
+        "he": "תרשים SPFI; נתונים: IEA-PVPS Trends 2026; Ember"
+      },
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/09/Trends-In-PV-Applications-2026.pdf"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Country",
+        "GW added in 2025",
+        "2026 so far vs same months of 2025"
+      ],
+      "he": [
+        "מדינה",
+        "ג׳יגה־ואט שנוספו ב־2025",
+        "2026 עד כה מול אותם חודשים ב־2025"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "China",
+          "415",
+          "-51% (Jan-Oct, DC)"
+        ],
+        [
+          "India",
+          "54",
+          "+27% (Jan-Aug, AC)"
+        ],
+        [
+          "United States",
+          "43",
+          "+3% (Jan-Sep, AC)"
+        ],
+        [
+          "Germany",
+          "18",
+          "+1% (Jan-Nov, DC)"
+        ],
+        [
+          "Pakistan (estimate)",
+          "14",
+          "no data"
+        ],
+        [
+          "Brazil",
+          "12",
+          "-14% (Jan-Oct)"
+        ],
+        [
+          "Spain",
+          "12",
+          "-14% (Jan-Sep)"
+        ],
+        [
+          "France",
+          "7.4",
+          "+11% (Jan-Sep, AC)"
+        ],
+        [
+          "Saudi Arabia",
+          "6.8",
+          "no data"
+        ],
+        [
+          "Italy",
+          "6.7",
+          "+19% (Jan-Oct)"
+        ]
+      ],
+      "he": [
+        [
+          "סין",
+          "415",
+          "‎-51% (ינואר-אוקטובר, DC)"
+        ],
+        [
+          "הודו",
+          "54",
+          "‎+27% (ינואר-אוגוסט, AC)"
+        ],
+        [
+          "ארצות הברית",
+          "43",
+          "‎+3% (ינואר-ספטמבר, AC)"
+        ],
+        [
+          "גרמניה",
+          "18",
+          "‎+1% (ינואר-נובמבר, DC)"
+        ],
+        [
+          "פקיסטן (הערכה)",
+          "14",
+          "אין נתון"
+        ],
+        [
+          "ברזיל",
+          "12",
+          "‎-14% (ינואר-אוקטובר)"
+        ],
+        [
+          "ספרד",
+          "12",
+          "‎-14% (ינואר-ספטמבר)"
+        ],
+        [
+          "צרפת",
+          "7.4",
+          "‎+11% (ינואר-ספטמבר, AC)"
+        ],
+        [
+          "ערב הסעודית",
+          "6.8",
+          "אין נתון"
+        ],
+        [
+          "איטליה",
+          "6.7",
+          "‎+19% (ינואר-אוקטובר)"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Top ten markets of 2025, and 2026 so far",
+      "he": "עשרת השווקים המובילים של 2025, ו־2026 עד כה"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.solarpowereurope.org/press-releases/new-report-global-solar-market-hits-new-record-of-664-gw-installation-in-2025-as-global-solar-fleet-passes-3-tw",
+      "name": "SolarPower Europe: Global Solar Market Outlook 2026-2030 (22 June 2026)"
+    },
+    {
+      "url": "https://iea-pvps.org/snapshot-reports/snapshot-2026/",
+      "name": "IEA-PVPS: Snapshot of Global PV Markets 2026 (15 April 2026)"
+    },
+    {
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/09/Trends-In-PV-Applications-2026.pdf",
+      "name": "IEA-PVPS: Trends in Photovoltaic Applications 2026 (September 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/irena-world-adds-510gw-of-new-solar-pv-capacity-in-2025/",
+      "name": "PV Tech: IRENA Renewable Capacity Statistics 2026 (1 April 2026)"
+    },
+    {
+      "url": "https://www.iea.org/reports/global-energy-review-2026/technology-solar-pv-and-wind",
+      "name": "IEA: Global Energy Review 2026, solar PV and wind"
+    },
+    {
+      "url": "https://www.pv-tech.org/global-solar-pv-installations-reached-647gw-in-2025/",
+      "name": "PV Tech: Ember count of 2025 installations (20 March 2026)"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+      "name": "Ember: Global Electricity Review 2026 (21 April 2026)"
+    },
+    {
+      "url": "https://mercomindia.com/china-adds-124-gw-of-solar-capacity-in-january-october-2026-down-51-yoy",
+      "name": "Mercom: China adds 124 GW in January-October 2026 (NEA data)"
+    },
+    {
+      "url": "https://solarquarter.com/2026/12/15/indias-solar-capacity-crosses-180-gw-in-november-2026-adding-around-44-gw-during-january-november/",
+      "name": "SolarQuarter: India passes 180 GW (MNRE data, 15 December 2026)"
+    },
+    {
+      "url": "https://woodmac.com/press-releases/u.s.-solar-capacity-surpasses-300-gw-as-solar-and-storage-drive-76-of-2026-grid-capacity-additions",
+      "name": "Wood Mackenzie: US solar passes 300 GW (8 December 2026)"
+    },
+    {
+      "url": "https://solarquarter.com/2026/12/16/eu-solar-capacity-set-to-reach-480-gw-in-2026-as-market-growth-slows-despite-record-generation/",
+      "name": "SolarQuarter: SolarPower Europe EU Solar Market Outlook 2026-2030"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/the-take-off-in-african-solar-that-official-statistics-cant-yet-see/chapter-1-africas-solar-boom-accelerates-into-2026",
+      "name": "Ember: The take-off in African solar that official statistics can't yet see"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2026/06/Report-The-solarisation-of-Pakistans-energy-economy.pdf",
+      "name": "Ember: The solarisation of Pakistan's energy economy (25 June 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/module-test-failures-continue-to-increase-in-kiwa-pvels-2026-module-reliability-scorecard/",
+      "name": "PV Tech: Kiwa PVEL's 2026 Module Reliability Scorecard (27 May 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+      "name": "PV Tech: ITRPV 2026, 17th edition (25 June 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
+      "name": "PV Tech: China's PV prices, first week of December 2026"
+    },
+    {
+      "url": "https://www.pv-tech.org/china-pv-industry-review-2026-market-rebalancing-slump-not-over/",
+      "name": "PV Tech: 2026 China PV review (11 December 2026)"
+    },
+    {
+      "url": "https://taiyangnews.info/business/2025-global-solar-tracker-shipments-top-134-gw-dc",
+      "name": "TaiyangNews: Wood Mackenzie global tracker market share 2026"
+    },
+    {
+      "url": "https://www.iea.org/news/energy-security-concerns-spur-faster-renewables-growth-across-a-widening-constellation-of-countries",
+      "name": "IEA: Renewables 2026 press release (6 November 2026)"
+    },
+    {
+      "url": "https://www.energy-storage.news/bloombergnef-forecasts-158gw-of-global-energy-storage-deployments-in-2026/",
+      "name": "Energy-Storage.News: BloombergNEF Energy Storage Outlook H1 2026"
+    },
+    {
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+      "name": "BloombergNEF: battery pack price survey 2026 (1 December 2026)"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/batteries-have-unlocked-the-era-of-anytime-solar",
+      "name": "Ember: Batteries have unlocked the era of anytime solar (12 August 2026)"
+    },
+    {
+      "url": "https://www.aap.com.au/aapreleases/cision20260623ae89821/",
+      "name": "CATL press release: TENER sodium-ion storage system (23 June 2026)"
+    },
+    {
+      "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+      "name": "LONGi: 35.5% perovskite-silicon tandem cell (15 July 2026)"
+    },
+    {
+      "url": "https://actu.epfl.ch/news/record-efficiency-for-perovskite-silicon-triple--5",
+      "name": "EPFL: record perovskite-silicon triple-junction cell (18 March 2026)"
+    },
+    {
+      "url": "https://lssf.cas.cn/en/news/rh/202607/t20260731_5117751.html",
+      "name": "Chinese Academy of Sciences: perovskite-organic tandem record (31 July 2026)"
+    },
+    {
+      "url": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
+      "name": "PV Tech: BloombergNEF Global PV Market Outlook Q4 2026 (30 November 2026)"
+    },
+    {
+      "url": "https://www.energy-storage.news/global-energy-storage-deployments-will-see-45-year-on-year-growth-surge-in-2026-bloombergnef/",
+      "name": "Energy-Storage.News: BloombergNEF Energy Storage Market Outlook H2 2026 (22 October 2026)"
+    },
+    {
+      "url": "https://www.woodmac.com/press-releases/u.s.-energy-storage-market-posts-another-record-quarter-with-62.7-gw-of-installations",
+      "name": "Wood Mackenzie and ACP: US Energy Storage Monitor Q4 2026 (15 December 2026)"
+    },
+    {
+      "url": "https://www.aemo.com.au/newsroom/media-release/qed-q3-2026",
+      "name": "AEMO: Quarterly Energy Dynamics Q3 2026 (23 October 2026)"
+    },
+    {
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260105_Smard.html",
+      "name": "Bundesnetzagentur: SMARD electricity market 2025 (5 January 2026)"
+    },
+    {
+      "url": "https://www.caiso.com/documents/key-statistics-jul-2026.pdf",
+      "name": "CAISO: Key statistics, July 2026"
+    },
+    {
+      "url": "https://now.solar/2026/12/15/solar-efficiency-tables-confirm-35-5-tandem-cell-efficiency-solarbytes/",
+      "name": "now.solar: Solar cell efficiency tables, version 69 (Joule, 15 December 2026)"
+    },
+    {
+      "url": "https://ember-energy.org/data/monthly-wind-and-solar-capacity-data/",
+      "name": "Ember: Monthly wind and solar capacity data (CC BY 4.0, updated 7 December 2026)"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1073/19/2/539",
+      "name": "Renno and Di Marino, Energies 19(2):539, review of 82 agrivoltaic studies (21 January 2026)"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-4395/16/11/1111",
+      "name": "You et al., Agronomy 16(11):1111, wheat under agrivoltaics in Jiangsu (4 June 2026)"
+    },
+    {
+      "url": "https://www.osti.gov/biblio/3020423",
+      "name": "National Laboratory of the Rockies: PV Lifetime Project, 2025 annual report (OSTI 3020423)"
+    },
+    {
+      "url": "https://www.epj-pv.org/articles/epjpv/abs/2026/01/pv20250053/pv20250053.html",
+      "name": "Gebhardt et al. (Fraunhofer ISE), EPJ Photovoltaics 17:15, UV-induced degradation test vs outdoor (17 March 2026)"
+    },
+    {
+      "url": "https://doaj.org/article/64cb2aceed07479aad78923723d6bb77",
+      "name": "Ayitey et al., Environmental Research Communications 8(2):025029, agrivoltaic design in Sub-Saharan Africa (January 2026)"
+    }
+  ],
+  "originalTableNote": "2026 changes are from Ember's monthly capacity data as read by SPFI's researcher, not rechecked by SPFI; the unit follows each country's data.",
+  "id": "solar-2025-top-ten-markets",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/solar-2025-top-ten-markets-en.svg",
+    "he": "/assets/charts/solar-2025-top-ten-markets-he.svg"
+  }
+}

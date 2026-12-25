@@ -1,0 +1,185 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 1,
+  "title": {
+    "en": "Four audited cities, four very different gaps",
+    "he": "ארבע רשויות שנבדקו, ארבעה פערים שונים מאוד"
+  },
+  "subtitle": {
+    "en": "Installed rooftop solar against the modelled rooftop potential, end of 2023 (MW)",
+    "he": "סולאר מותקן על גגות מול פוטנציאל הגגות המחושב, סוף 2023 (מגה־ואט)"
+  },
+  "note": {
+    "en": "The State Comptroller audited these four local authorities; they are not a ranking. Potential is the Energy Ministry's dual-use index: systems up to 700 kW on existing roofs across the whole municipal area, at the ministry's medium coefficient. Tirat Carmel's 21% sits on homes, state and private buildings, not municipal roofs. Potential is the Energy Ministry dual-use index at its medium coefficient.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Installed rooftop solar against modelled rooftop potential in the four authorities the State Comptroller audited, end of 2023. Not a ranking.",
+    "he": "סולאר מותקן על גגות מול פוטנציאל הגגות המחושב בארבע הרשויות שבדק מבקר המדינה, סוף 2023. לא דירוג."
+  },
+  "alt": {
+    "en": "Bar chart for the end of 2023: Tel Aviv–Yafo 11.0 of 272.5 MW, 4%; Holon 10.0 of 114.5 MW, 9%; Tirat Carmel 4.0 of 18.8 MW, 21%; Jatt 0.18 of 16.8 MW, 1%.",
+    "he": "תרשים עמודות לסוף 2023: תל אביב–יפו 11.0 מתוך 272.5 מגה־ואט, 4%; חולון 10.0 מתוך 114.5, 9%; טירת כרמל 4.0 מתוך 18.8, 21%; ג׳ת 0.18 מתוך 16.8, 1%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: State Comptroller, urban solar audit (June 2026), table 8, from Energy Ministry data to December 2023. Chart: SPFI",
+        "he": "תרשים SPFI; נתונים: מבקר המדינה, יוני 2026, לוח 8"
+      },
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Authority",
+        "Installed (MW)",
+        "Potential (MW)",
+        "Share"
+      ],
+      "he": [
+        "רשות",
+        "מותקן (מגה־ואט)",
+        "פוטנציאל (מגה־ואט)",
+        "שיעור"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "Tel Aviv–Yafo",
+          "11.0",
+          "272.5",
+          "4%"
+        ],
+        [
+          "Holon",
+          "10.0",
+          "114.5",
+          "9%"
+        ],
+        [
+          "Tirat Carmel",
+          "4.0",
+          "18.8",
+          "21%"
+        ],
+        [
+          "Jatt",
+          "0.18",
+          "16.8",
+          "1%"
+        ]
+      ],
+      "he": [
+        [
+          "תל אביב–יפו",
+          "11.0",
+          "272.5",
+          "4%"
+        ],
+        [
+          "חולון",
+          "10.0",
+          "114.5",
+          "9%"
+        ],
+        [
+          "טירת כרמל",
+          "4.0",
+          "18.8",
+          "21%"
+        ],
+        [
+          "ג'ת",
+          "0.18",
+          "16.8",
+          "1%"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Four audited authorities, end of 2023",
+      "he": "ארבע הרשויות שנבדקו, סוף 2023"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "progress",
+    "series": [
+      3
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+      "name": "State Comptroller — Solar energy systems in the urban space, local government report (June 2026), report page"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+      "name": "State Comptroller — full chapter, tables 7 and 8 and pages 42 to 47; read from a saved copy and checked against the summary"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+      "name": "State Comptroller — summary: realisation of 1% to 21% in the audited authorities"
+    },
+    {
+      "url": "https://www.ice.co.il/local-news/news/article/1042815",
+      "name": "ice — the Energy Ministry's first dual-use index for local authorities (17 Dec 2024)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Ministry of Energy and Infrastructure — draft renewable energy strategy to 2035 (May 2026), pages 41 and 42 and figure 13; read from a saved copy"
+    },
+    {
+      "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+      "name": "Israel Meteorological Service — solar radiation atlas for Israel (July 2020), table 1"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — connected generation facilities file; SPFI analysis of a saved copy dated October 2026"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://www.berlin.de/umweltatlas/en/energy/solar-systems/continually-updated/methodology/",
+      "name": "Berlin Environmental Atlas — solar systems, methodology"
+    },
+    {
+      "url": "https://www.nrel.gov/reopt/projects/case-study-grid-ready-nyc",
+      "name": "US National Renewable Energy Laboratory — Grid Ready NYC case study"
+    },
+    {
+      "url": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
+      "name": "Copernicus — Sentinel data licence (rev. 1): reuse terms and the credit line for modified data"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright/en.html",
+      "name": "OpenStreetMap — copyright and licence (ODbL); district counts are SPFI analysis of OpenStreetMap data"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-shikun-binui-inaugurates-israels-biggest-floating-pv-field-1001386475",
+      "name": "Globes — Shikun & Binui inaugurates Israel's biggest floating PV field (6 Oct 2021)"
+    },
+    {
+      "url": "https://solarquarter.com/2025/02/10/teralight-begins-commercial-operation-of-150-mw-taanach-1-solar-project-expands-renewable-energy-in-israel/",
+      "name": "SolarQuarter — Teralight announces commercial operation of Ta'anach 1 (10 Feb 2025)"
+    },
+    {
+      "url": "https://www.gem.wiki/Ta%E2%80%99anach_solar_farm",
+      "name": "Global Energy Monitor — Ta'anach solar farm: location, phases and owners"
+    }
+  ],
+  "originalTableNote": "Potential is the Energy Ministry dual-use index at its medium coefficient.",
+  "id": "four-audited-cities-rooftop-potential-2023",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/four-audited-cities-rooftop-potential-2023-en.svg",
+    "he": "/assets/charts/four-audited-cities-rooftop-potential-2023-he.svg"
+  }
+}

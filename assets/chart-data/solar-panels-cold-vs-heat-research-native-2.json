@@ -1,0 +1,287 @@
+{
+  "afterParagraph": 4,
+  "kind": "dots",
+  "title": {
+    "en": "Same sunlight, different air: power falls as the air warms",
+    "he": "אותה קרינה, אוויר אחר: ההספק יורד ככל שהאוויר מתחמם"
+  },
+  "subtitle": {
+    "en": "Power as % of nameplate rating at 1,000 W/m² and a 2 m/s breeze, by air temperature",
+    "he": "הספק כאחוז מההספק הנקוב ב־1,000 ואט למ״ר ובבריזה של 2 מטר לשנייה, לפי טמפרטורת האוויר"
+  },
+  "xmin": -20,
+  "xmax": 45,
+  "ticks": [
+    {
+      "x": -20,
+      "label": {
+        "en": "-20°C",
+        "he": "-20°C"
+      }
+    },
+    {
+      "x": -5,
+      "label": {
+        "en": "-5°C",
+        "he": "-5°C"
+      }
+    },
+    {
+      "x": 10,
+      "label": {
+        "en": "10°C",
+        "he": "10°C"
+      }
+    },
+    {
+      "x": 25,
+      "label": {
+        "en": "25°C",
+        "he": "25°C"
+      }
+    },
+    {
+      "x": 40,
+      "label": {
+        "en": "40°C",
+        "he": "40°C"
+      }
+    }
+  ],
+  "panels": [
+    {
+      "min": 80,
+      "max": 108,
+      "height": 220,
+      "refs": [
+        {
+          "v": 100,
+          "tone": "context",
+          "label": {
+            "en": "Nameplate rating",
+            "he": "הספק נקוב"
+          }
+        }
+      ],
+      "series": [
+        {
+          "tone": "warm",
+          "line": true,
+          "points": [
+            {
+              "x": -20,
+              "v": 106.7
+            },
+            {
+              "x": -10,
+              "v": 103.2
+            },
+            {
+              "x": -5,
+              "v": 101.5,
+              "display": {
+                "en": "102",
+                "he": "102"
+              },
+              "label": "above"
+            },
+            {
+              "x": 0,
+              "v": 99.7
+            },
+            {
+              "x": 10,
+              "v": 96.2
+            },
+            {
+              "x": 20,
+              "v": 92.7
+            },
+            {
+              "x": 30,
+              "v": 89.2
+            },
+            {
+              "x": 35,
+              "v": 87.5
+            },
+            {
+              "x": 40,
+              "v": 85.7,
+              "display": {
+                "en": "86",
+                "he": "86"
+              },
+              "label": "above"
+            },
+            {
+              "x": 45,
+              "v": 84.0
+            }
+          ]
+        },
+        {
+          "tone": "second",
+          "line": true,
+          "points": [
+            {
+              "x": -20,
+              "v": 105.7
+            },
+            {
+              "x": -10,
+              "v": 102.7
+            },
+            {
+              "x": -5,
+              "v": 101.2,
+              "display": {
+                "en": "101",
+                "he": "101"
+              },
+              "label": "end"
+            },
+            {
+              "x": 0,
+              "v": 99.7
+            },
+            {
+              "x": 10,
+              "v": 96.7
+            },
+            {
+              "x": 20,
+              "v": 93.7
+            },
+            {
+              "x": 30,
+              "v": 90.7
+            },
+            {
+              "x": 35,
+              "v": 89.2
+            },
+            {
+              "x": 40,
+              "v": 87.7,
+              "display": {
+                "en": "88",
+                "he": "88"
+              },
+              "label": "end"
+            },
+            {
+              "x": 45,
+              "v": 86.2
+            }
+          ]
+        },
+        {
+          "tone": "accent",
+          "line": true,
+          "points": [
+            {
+              "x": -20,
+              "v": 104.6
+            },
+            {
+              "x": -10,
+              "v": 102.2
+            },
+            {
+              "x": -5,
+              "v": 101.0,
+              "display": {
+                "en": "101",
+                "he": "101"
+              },
+              "label": "below"
+            },
+            {
+              "x": 0,
+              "v": 99.8
+            },
+            {
+              "x": 10,
+              "v": 97.4
+            },
+            {
+              "x": 20,
+              "v": 95.0
+            },
+            {
+              "x": 30,
+              "v": 92.6
+            },
+            {
+              "x": 35,
+              "v": 91.4
+            },
+            {
+              "x": 40,
+              "v": 90.2,
+              "display": {
+                "en": "90",
+                "he": "90"
+              },
+              "label": "below"
+            },
+            {
+              "x": 45,
+              "v": 89.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "tone": "warm",
+      "label": {
+        "en": "PERC, -0.35%/°C",
+        "he": "PERC, ‏‎-0.35% למעלה"
+      }
+    },
+    {
+      "tone": "second",
+      "label": {
+        "en": "n-type Tiger Neo, -0.30%/°C",
+        "he": "Tiger Neo מסוג N, ‏‎-0.30% למעלה"
+      }
+    },
+    {
+      "tone": "accent",
+      "label": {
+        "en": "Heterojunction, -0.24%/°C",
+        "he": "הטרו־צומת, ‏‎-0.24% למעלה"
+      }
+    }
+  ],
+  "annotation": {
+    "en": "At -5°C the cells sit near the laboratory's 25°C; at 40°C they reach about 66°C.",
+    "he": "ב־‎-5°C התאים קרובים ל־25°C של המעבדה; ב־40°C הם מגיעים לכ־66°C."
+  },
+  "note": "",
+  "sources": [
+    {
+      "label": {
+        "en": "SPFI calculation with pvlib, 20 Dec 2026",
+        "he": "חישוב SPFI ב־pvlib, ‏20 בדצמבר 2026"
+      },
+      "url": "https://pvlib-python.readthedocs.io/en/v0.9.4/reference/generated/pvlib.temperature.faiman.html"
+    },
+    {
+      "label": {
+        "en": "LONGi, Jinko and REC datasheets",
+        "he": "דפי הנתונים של LONGi, ‏Jinko ו־REC"
+      },
+      "url": "https://recgroup.com/sites/default/files/2025-01/Web_DS_REC_Alpha_Pure-R_EN%20US.pdf"
+    }
+  ],
+  "id": "solar-panels-cold-vs-heat-research-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

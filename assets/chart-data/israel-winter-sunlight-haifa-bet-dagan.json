@@ -1,0 +1,140 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 5,
+  "title": {
+    "en": "Winter sun is stronger in the south, and far below July",
+    "he": "שמש החורף חזקה יותר בדרום, ורחוקה מאוד משמש יולי"
+  },
+  "subtitle": {
+    "en": "Average daily solar radiation on flat ground, kWh per square metre",
+    "he": "קרינת שמש יומית ממוצעת על משטח אופקי, קוט״ש למ״ר"
+  },
+  "note": {
+    "en": "Winter months: SPFI calculation from IMS hourly measurements, using the 807 days with complete readings at all four stations. July: station means for 2014–2017 from the IMS Radiation Atlas, shown for Haifa and Bet Dagan only. Sede Boqer is left out because its station has no readings after 2016.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Average daily solar radiation on flat ground in winter at four IMS stations, with July for Haifa and Bet Dagan.",
+    "he": "ממוצע הקרינה הסולארית היומית על משטח אופקי בחורף בארבע תחנות של השירות המטאורולוגי, ולצדו יולי בחיפה ובבית דגן."
+  },
+  "alt": {
+    "en": "Grouped column chart in kWh per square metre per day, on the 807 days from December 2016 to February 2026 with complete readings at all four stations. Haifa, Bet Dagan, Besor Farm and Yotvata: December 2.4, 2.7, 3.0 and 3.4; January 2.7, 3.0, 3.3 and 3.6; February 3.6, 3.9, 4.1 and 4.6. July, station means for 2014 to 2017 from the IMS Radiation Atlas: Haifa 7.9, Bet Dagan 7.8.",
+    "he": "תרשים עמודות מקובצות בקילוואט־שעה למטר רבוע ליום, ב־807 הימים מדצמבר 2016 עד פברואר 2026 שבהם יש נתונים מלאים בכל ארבע התחנות. חיפה, בית דגן, חוות הבשור ויטבתה: דצמבר 2.4, 2.7, 3.0 ו־3.4; ינואר 2.7, 3.0, 3.3 ו־3.6; פברואר 3.6, 3.9, 4.1 ו־4.6. יולי, ממוצעי התחנות ל־2014 עד 2017 מאטלס הקרינה של השירות המטאורולוגי: חיפה 7.9, בית דגן 7.8."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Israel Meteorological Service, hourly global radiation and Radiation Atlas for Israel (2020). Chart: SPFI",
+        "he": "SPFI chart; data: Israel Meteorological Service"
+      },
+      "url": "https://ims.gov.il/en/data_gov"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Month",
+        "Haifa",
+        "Bet Dagan",
+        "Besor Farm",
+        "Yotvata"
+      ],
+      "he": [
+        "חודש",
+        "חיפה",
+        "בית דגן",
+        "חוות הבשור",
+        "יטבתה"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "December",
+          2.4,
+          2.7,
+          3.0,
+          3.4
+        ],
+        [
+          "January",
+          2.7,
+          3.0,
+          3.3,
+          3.6
+        ],
+        [
+          "February",
+          3.6,
+          3.9,
+          4.1,
+          4.6
+        ],
+        [
+          "July",
+          7.9,
+          7.8,
+          null,
+          null
+        ]
+      ],
+      "he": [
+        [
+          "דצמבר",
+          2.4,
+          2.7,
+          3.0,
+          3.4
+        ],
+        [
+          "ינואר",
+          2.7,
+          3.0,
+          3.3,
+          3.6
+        ],
+        [
+          "פברואר",
+          3.6,
+          3.9,
+          4.1,
+          4.6
+        ],
+        [
+          "יולי",
+          7.9,
+          7.8,
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+      "name": "Israel Meteorological Service — Radiation Atlas for Israel (July 2020), Table 1, station averages 2014–2017"
+    },
+    {
+      "url": "https://ims.gov.il/en/data_gov",
+      "name": "Israel Meteorological Service — open data; hourly global radiation, Haifa Technion, Bet Dagan, Besor Farm and Yotvata, Dec–Feb 2016–2026 (SPFI calculation: hours ending 04–17 UTC, complete days only)"
+    }
+  ],
+  "id": "israel-winter-sunlight-haifa-bet-dagan",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/israel-winter-sunlight-haifa-bet-dagan-en.svg",
+    "he": "/assets/charts/israel-winter-sunlight-haifa-bet-dagan-he.svg"
+  }
+}

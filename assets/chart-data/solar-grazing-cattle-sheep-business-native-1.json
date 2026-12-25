@@ -1,0 +1,133 @@
+{
+  "afterParagraph": 5,
+  "kind": "figures",
+  "title": {
+    "en": "Two grazing models: a service bought, or a plant redesigned",
+    "he": "שני מודלים של רעייה: שירות שנקנה, או מתקן שתוכנן מחדש"
+  },
+  "subtitle": {
+    "en": "What the December reports say; company figures are their own claims",
+    "he": "מה אומרים הדיווחים מדצמבר; נתוני החברות הם טענות שלהן"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Sheep for hire: 1L Farms, Iowa",
+        "he": "כבשים להשכרה: 1L Farms, איווה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "150 sheep",
+            "he": "150 כבשים"
+          },
+          "label": {
+            "en": "Grazing an 80-acre solar block",
+            "he": "רועות בגוש סולארי של כ־320 דונם"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "About 7 months",
+            "he": "כשבעה חודשים"
+          },
+          "label": {
+            "en": "Grazing season on the solar site each year",
+            "he": "עונת רעייה באתר הסולארי בכל שנה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Moved daily with virtual-fencing collars",
+            "he": "מוזזות כל יום עם קולרים של גידור וירטואלי"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Cattle by design: Colorado and beyond",
+        "he": "בקר בתכנון: קולורדו ומעבר לה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "About 30 : 1",
+            "he": "כ־30 : 1"
+          },
+          "label": {
+            "en": "Cattle to sheep in Colorado; solar there is grazed by sheep",
+            "he": "בקר לכבשים בקולורדו; את הסולארי שם רועות כבשים"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "+3%",
+            "he": "+3%"
+          },
+          "label": {
+            "en": "Silicon Ranch's stated added structural cost for cattle",
+            "he": "התוספת לעלות המבנה לבקר לפי Silicon Ranch"
+          },
+          "tone": "warm",
+          "note": {
+            "en": "Company claim; no itemised comparison seen",
+            "he": "טענת החברה; לא נראתה השוואה מפורטת"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Israel",
+        "he": "ישראל"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "None found",
+            "he": "לא נמצא"
+          },
+          "label": {
+            "en": "Published site with animals grazing between panels",
+            "he": "אתר מתועד עם בעלי חיים שרועים בין הפאנלים"
+          },
+          "tone": "context",
+          "note": {
+            "en": "Land Council allows agrivoltaic deals only over irrigated crops or orchards",
+            "he": "מועצת מקרקעי ישראל מתירה עסקאות אגרו־וולטאיות רק מעל גידולים מושקים או מטעים"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Storm Lake Radio, 11 Dec 2026",
+        "he": "Storm Lake Radio, ‏11 בדצמבר 2026"
+      },
+      "url": "https://stormlakeradio.com/news/pocahontas-county-farmers-solar-grazing-business-vies-for-state-award/"
+    },
+    {
+      "label": {
+        "en": "Big Pivots via Pagosa Daily Post, 11 Dec 2026",
+        "he": "Big Pivots דרך Pagosa Daily Post, ‏11 בדצמבר 2026"
+      },
+      "url": "https://pagosadailypost.com/2026/12/11/big-pivots-cows-grass-and-renewable-energy"
+    },
+    {
+      "label": {
+        "en": "Israel Land Council, 20 Mar 2024",
+        "he": "מועצת מקרקעי ישראל, 20 במרץ 2024"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/council-discuss-20032024/he/council_decisions_20032024_D7.3.pdf"
+    }
+  ],
+  "id": "solar-grazing-cattle-sheep-business-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

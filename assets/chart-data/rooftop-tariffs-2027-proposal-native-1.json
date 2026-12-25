@@ -1,0 +1,53 @@
+{
+  "afterParagraph": 1,
+  "kind": "columns",
+  "title": {
+    "en": "The draft would cut the largest eligible roof from 630 to 300 kW",
+    "he": "הטיוטה תקטין את הגג הגדול ביותר הזכאי מ-630 ל-300 קילו-וואט"
+  },
+  "subtitle": {
+    "en": "Largest system eligible for the rooftop tariff, kW. 2026 is in force; 2027 to 2030 are the October draft.",
+    "he": "המערכת הגדולה ביותר שזכאית לתעריף הגגות, בקילו-וואט. 2026 בתוקף; 2027 עד 2030 לפי טיוטת אוקטובר."
+  },
+  "points": [
+    {
+      "label": "2026",
+      "value": 630,
+      "tone": "second"
+    },
+    {
+      "label": "2027",
+      "value": 630,
+      "tone": "context"
+    },
+    {
+      "label": "2028",
+      "value": 520,
+      "tone": "context"
+    },
+    {
+      "label": "2029",
+      "value": 410,
+      "tone": "context"
+    },
+    {
+      "label": "2030",
+      "value": 300,
+      "tone": "accent"
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, low-voltage consultation, 19 Oct 2026",
+        "he": "רשות החשמל, שימוע מתח נמוך, 19 באוקטובר 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+    }
+  ],
+  "id": "rooftop-tariffs-2027-proposal-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

@@ -1,0 +1,152 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "OPC's planned Ramat Beka reports four times the storage of any other named project",
+    "he": "רמת בקע של OPC מדווחת על פי ארבעה אגירה מכל פרויקט אחר בשם"
+  },
+  "subtitle": {
+    "en": "Storage energy that companies report for named Israeli projects, MWh, at different stages",
+    "he": "אנרגיית אגירה שחברות מדווחות לפרויקטים בשם בישראל, במגה-וואט-שעה, בשלבים שונים"
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "OPC Energy, Ramat Beka",
+            "he": "או.פי.סי אנרג'יה, רמת בקע"
+          },
+          "detail": {
+            "en": "advanced development, 10 Nov 2026",
+            "he": "פיתוח מתקדם, 10 בנובמבר 2026"
+          },
+          "value": 4200,
+          "display": {
+            "en": "≈4,200",
+            "he": "כ-4,200"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Rapac with Shamir, south of Beersheba",
+            "he": "רפק עם שמיר, דרומית לבאר שבע"
+          },
+          "detail": {
+            "en": "financing closed, 3 Feb 2026",
+            "he": "מימון נסגר, 3 בפברואר 2026"
+          },
+          "value": 974,
+          "display": {
+            "en": "974",
+            "he": "974"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Shikun & Binui with Noy Fund, Ashalim",
+            "he": "שיכון ובינוי עם קרן נוי, אשלים"
+          },
+          "detail": {
+            "en": "construction from early 2026, 9 Jan 2026",
+            "he": "הקמה מתחילת 2026, 9 בינואר 2026"
+          },
+          "value": 460,
+          "display": {
+            "en": "≈460",
+            "he": "כ-460"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Energix, Yasif",
+            "he": "אנרג'יקס, יאסיף"
+          },
+          "detail": {
+            "en": "under or nearing construction, 12 Aug 2026",
+            "he": "בהקמה או לקראתה, 12 באוגוסט 2026"
+          },
+          "value": 400,
+          "display": {
+            "en": "400",
+            "he": "400"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Arava Power with Kibbutz Hatzerim",
+            "he": "ערבה פאוור עם קיבוץ חצרים"
+          },
+          "detail": {
+            "en": "agreements signed, 9 Dec 2026",
+            "he": "הסכמים נחתמו, 9 בדצמבר 2026"
+          },
+          "value": 60,
+          "display": {
+            "en": ">60",
+            "he": "יותר מ-60"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "asideLabel": {
+    "en": "Reported as fleets or deals, not on the scale",
+    "he": "דווחו כצי מתקנים או כעסקה, לא על הסקאלה"
+  },
+  "aside": [
+    {
+      "name": {
+        "en": "Doral fleet:",
+        "he": "צי דוראל:"
+      },
+      "detail": {
+        "en": "1,592 MWh connected and 1,130 ready to connect, 31 Dec 2025",
+        "he": "1,592 מגה-וואט-שעה מחוברים ו-1,130 מוכנים לחיבור, 31 בדצמבר 2025"
+      }
+    },
+    {
+      "name": {
+        "en": "Ormat with Allied:",
+        "he": "אורמת עם אלייד:"
+      },
+      "detail": {
+        "en": "1,200 MWh at two sites, operation expected 2028",
+        "he": "1,200 מגה-וואט-שעה בשני אתרים, הפעלה צפויה ב-2028"
+      }
+    },
+    {
+      "name": {
+        "en": "Nofar with Cellcom Energy:",
+        "he": "נופר עם סלקום אנרג'י:"
+      },
+      "detail": {
+        "en": "about 500 MWh, site not named",
+        "he": "כ-500 מגה-וואט-שעה, האתר לא צוין"
+      }
+    }
+  ],
+  "note": {
+    "en": "Enlight's Ohad (193 FMW) is not given in MWh and is left out.",
+    "he": "אוהד של אנלייט (193 FMW) לא מדווח במגה-וואט-שעה ולכן לא מוצג."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "company disclosures listed in the table below",
+        "he": "דיווחי החברות המפורטים בטבלה שלמטה"
+      },
+      "url": ""
+    }
+  ],
+  "id": "storage-policy-tama1-amendment-native-2",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

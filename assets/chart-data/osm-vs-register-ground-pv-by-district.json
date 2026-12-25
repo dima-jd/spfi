@@ -1,0 +1,223 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 14,
+  "title": {
+    "en": "Two counts of ground-mounted solar, by district",
+    "he": "שתי ספירות של סולארי קרקעי, לפי מחוז"
+  },
+  "subtitle": {
+    "en": "Left: solar plants mapped in OpenStreetMap after SPFI screening. Right: ground-class solar rows in the Electricity Authority register, in MW. Different units, so read the panels side by side, not against each other.",
+    "he": "מימין: מתקנים סולאריים שמופו ב־OpenStreetMap אחרי סינון של SPFI. משמאל: שורות סולאריות בסיווג קרקעי במאגר רשות החשמל, במגה־ואט. היחידות שונות, אז קוראים את הלוחות זה לצד זה ולא זה מול זה."
+  },
+  "note": {
+    "en": "SPFI analysis. The two columns do not match one to one: an OSM object can be one plant or part of one, and a register row is an entry, not a site. Do not subtract them. OSM rows are candidates, not verified sites; Habonim's floating array is left out of the OSM count. Judea and Samaria has no separate area in the boundary file used for OSM. An OSM object can be a whole plant or part of one; a register row is an entry, not a site. Habonim's floating array is left out of the OSM count.",
+    "he": "ניתוח של SPFI. שתי העמודות לא מתאימות אחת לאחת: אובייקט ב־OSM יכול להיות מתקן שלם או חלק ממנו, ושורה במאגר היא רישום ולא אתר. אין לחסר ביניהן. שורות OSM הן מועמדים ולא אתרים מאומתים; המערך הצף בהבונים לא נכלל בספירת OSM. ליהודה ושומרון אין אזור נפרד בקובץ הגבולות ששימש ל־OSM."
+  },
+  "caption": {
+    "en": "Mapped solar plants in OpenStreetMap after screening, and ground-class solar rows in the Electricity Authority register, by district. Different units; do not subtract. SPFI analysis.",
+    "he": "מתקנים סולאריים ממופים ב־OpenStreetMap אחרי סינון, ושורות סולאריות בסיווג קרקעי במאגר רשות החשמל, לפי מחוז. יחידות שונות; אין לחסר. ניתוח של SPFI."
+  },
+  "alt": {
+    "en": "Two side-by-side bar panels by district. OpenStreetMap candidates: South 149, North 41, Haifa 1, Jerusalem 1, Central 0, Tel Aviv 0, Judea and Samaria no matching area. Register ground-class solar: South 1,587.4 MW, North 374.0, Judea and Samaria 30.8, Central 30.3, Haifa 17.2, Jerusalem 16.4, Tel Aviv 0.",
+    "he": "שני לוחות עמודות זה לצד זה לפי מחוז. מועמדים ב־OpenStreetMap: דרום 149, צפון 41, חיפה 1, ירושלים 1, מרכז 0, תל אביב 0, יהודה ושומרון אין אזור תואם. סולארי קרקעי במאגר: דרום 1,587.4 מגה־ואט, צפון 374.0, יהודה ושומרון 30.8, מרכז 30.3, חיפה 17.2, ירושלים 16.4, תל אביב 0."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Sources: © OpenStreetMap contributors, ODbL (openstreetmap.org/copyright), read Dec 2026; Electricity Authority register file, Oct 2026; district boundaries: geoBoundaries (simplified). Chart: SPFI",
+        "he": "מקורות: © תורמי OpenStreetMap, רישיון ODbL ‏(openstreetmap.org/copyright), נקרא בדצמבר 2026; קובץ מאגר רשות החשמל, אוקטובר 2026; גבולות מחוזות: geoBoundaries (מפושט). תרשים: SPFI"
+      },
+      "url": "https://www.openstreetmap.org/copyright/en.html"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "District",
+        "OSM candidates",
+        "Register rows",
+        "Register MW"
+      ],
+      "he": [
+        "מחוז",
+        "מועמדים ב־OSM",
+        "שורות במאגר",
+        "מגה־ואט במאגר"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "South",
+          "149",
+          "184",
+          "1,587.4"
+        ],
+        [
+          "North",
+          "41",
+          "65",
+          "374.0"
+        ],
+        [
+          "Judea and Samaria",
+          "no matching area",
+          "15",
+          "30.8"
+        ],
+        [
+          "Central",
+          "0",
+          "22",
+          "30.3"
+        ],
+        [
+          "Haifa",
+          "1",
+          "17",
+          "17.2"
+        ],
+        [
+          "Jerusalem",
+          "1",
+          "3",
+          "16.4"
+        ],
+        [
+          "Tel Aviv",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "he": [
+        [
+          "דרום",
+          "149",
+          "184",
+          "1,587.4"
+        ],
+        [
+          "צפון",
+          "41",
+          "65",
+          "374.0"
+        ],
+        [
+          "יהודה ושומרון",
+          "אין אזור תואם",
+          "15",
+          "30.8"
+        ],
+        [
+          "מרכז",
+          "0",
+          "22",
+          "30.3"
+        ],
+        [
+          "חיפה",
+          "1",
+          "17",
+          "17.2"
+        ],
+        [
+          "ירושלים",
+          "1",
+          "3",
+          "16.4"
+        ],
+        [
+          "תל אביב",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "caption": {
+      "en": "Ground-mounted solar by district: two counts",
+      "he": "סולארי קרקעי לפי מחוז: שתי ספירות"
+    },
+    "csv": null
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1,
+      3
+    ],
+    "separateSeries": true
+  },
+  "articleReferences": [
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10572-5.aspx",
+      "name": "State Comptroller — Solar energy systems in the urban space, local government report (June 2026), report page"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar.pdf",
+      "name": "State Comptroller — full chapter, tables 7 and 8 and pages 42 to 47; read from a saved copy and checked against the summary"
+    },
+    {
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Shilton/2026-Shilton-201-Solar-Taktzir.pdf",
+      "name": "State Comptroller — summary: realisation of 1% to 21% in the audited authorities"
+    },
+    {
+      "url": "https://www.ice.co.il/local-news/news/article/1042815",
+      "name": "ice — the Energy Ministry's first dual-use index for local authorities (17 Dec 2024)"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf",
+      "name": "Ministry of Energy and Infrastructure — draft renewable energy strategy to 2035 (May 2026), pages 41 and 42 and figure 13; read from a saved copy"
+    },
+    {
+      "url": "https://ims.gov.il/sites/default/files/2025-02/%D7%90%D7%98%D7%9C%D7%A1%20%D7%A7%D7%A8%D7%99%D7%A0%D7%94%20%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20.pdf",
+      "name": "Israel Meteorological Service — solar radiation atlas for Israel (July 2020), table 1"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/bipua2024",
+      "name": "Electricity Authority — connected generation facilities file; SPFI analysis of a saved copy dated October 2026"
+    },
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Planning Administration — AGRO register of agrivoltaic plans, 129 records read 17 Dec 2026"
+    },
+    {
+      "url": "https://www.berlin.de/umweltatlas/en/energy/solar-systems/continually-updated/methodology/",
+      "name": "Berlin Environmental Atlas — solar systems, methodology"
+    },
+    {
+      "url": "https://www.nrel.gov/reopt/projects/case-study-grid-ready-nyc",
+      "name": "US National Renewable Energy Laboratory — Grid Ready NYC case study"
+    },
+    {
+      "url": "https://ewds.climate.copernicus.eu/licences/ec-sentinel",
+      "name": "Copernicus — Sentinel data licence (rev. 1): reuse terms and the credit line for modified data"
+    },
+    {
+      "url": "https://www.openstreetmap.org/copyright/en.html",
+      "name": "OpenStreetMap — copyright and licence (ODbL); district counts are SPFI analysis of OpenStreetMap data"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-shikun-binui-inaugurates-israels-biggest-floating-pv-field-1001386475",
+      "name": "Globes — Shikun & Binui inaugurates Israel's biggest floating PV field (6 Oct 2021)"
+    },
+    {
+      "url": "https://solarquarter.com/2025/02/10/teralight-begins-commercial-operation-of-150-mw-taanach-1-solar-project-expands-renewable-energy-in-israel/",
+      "name": "SolarQuarter — Teralight announces commercial operation of Ta'anach 1 (10 Feb 2025)"
+    },
+    {
+      "url": "https://www.gem.wiki/Ta%E2%80%99anach_solar_farm",
+      "name": "Global Energy Monitor — Ta'anach solar farm: location, phases and owners"
+    }
+  ],
+  "originalTableNote": "An OSM object can be a whole plant or part of one; a register row is an entry, not a site. Habonim's floating array is left out of the OSM count.",
+  "id": "osm-vs-register-ground-pv-by-district",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published bilingual data table attached to original SVG in articles.json",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/osm-vs-register-ground-pv-by-district-en.svg",
+    "he": "/assets/charts/osm-vs-register-ground-pv-by-district-he.svg"
+  }
+}

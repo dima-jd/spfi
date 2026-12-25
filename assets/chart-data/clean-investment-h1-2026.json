@@ -1,0 +1,107 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 3,
+  "title": {
+    "en": "Global clean investment fell in the first half of 2026",
+    "he": "ההשקעה העולמית בטכנולוגיות נקיות ירדה במחצית הראשונה של 2026"
+  },
+  "subtitle": {
+    "en": "Change against the first half of 2025",
+    "he": "שינוי לעומת המחצית הראשונה של 2025"
+  },
+  "note": {
+    "en": "Bars show the size of each fall. Rhodium attributes the global drop mainly to China; new solar and wind investment elsewhere was stable or growing.",
+    "he": ""
+  },
+  "caption": {
+    "en": "Change in global clean investment, first half of 2026 against first half of 2025.",
+    "he": "השינוי בהשקעה העולמית בטכנולוגיות נקיות, מחצית ראשונה של 2026 מול 2025."
+  },
+  "alt": {
+    "en": "Bar chart of falls against the first half of 2025: all clean investment down 17%, new solar installations down 33%, new wind down 10%.",
+    "he": "תרשים עמודות של ירידות לעומת המחצית הראשונה של 2025: כלל ההשקעה הנקייה ירדה ב־17%, מתקנים סולאריים חדשים ב־33%, מתקני רוח חדשים ב־10%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: Rhodium Group, Clean Investment Monitor, H1 2026. Chart: SPFI",
+        "he": "SPFI chart; data: Rhodium Group"
+      },
+      "url": "https://rhg.com/research/clean-investment-monitor-global-h1-2026/"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Category",
+        "Change (%)"
+      ],
+      "he": [
+        "קטגוריה",
+        "שינוי (%)"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "All clean investment",
+          -17
+        ],
+        [
+          "New solar installations",
+          -33
+        ],
+        [
+          "New wind",
+          -10
+        ]
+      ],
+      "he": [
+        [
+          "כל ההשקעות הנקיות",
+          -17
+        ],
+        [
+          "התקנות סולאריות חדשות",
+          -33
+        ],
+        [
+          "רוח חדשה",
+          -10
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "bars",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://www.ksat.com/tech/2026/09/17/the-iran-war-is-driving-clean-energy-development-its-not-enough-to-help-the-planet-yet/",
+      "name": "Jennifer McDermott / Associated Press via KSAT"
+    },
+    {
+      "url": "https://www.iea.org/data-and-statistics/data-tools/2026-energy-crisis-policy-response-tracker",
+      "name": "IEA — Energy Crisis Policy Response Tracker"
+    },
+    {
+      "url": "https://rhg.com/research/clean-investment-monitor-global-h1-2026/",
+      "name": "Rhodium Group — Clean Investment Monitor H1 2026"
+    },
+    {
+      "url": "https://www.climatetrace.org/news/climate-trace-data-show-marginal-increase-in-global-emissions-in-the-first-half-of-2026",
+      "name": "Climate TRACE — first-half 2026 emissions release"
+    }
+  ],
+  "id": "clean-investment-h1-2026",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": null,
+  "originalAsset": {
+    "en": "/assets/charts/clean-investment-h1-2026-en.svg",
+    "he": "/assets/charts/clean-investment-h1-2026-he.svg"
+  }
+}

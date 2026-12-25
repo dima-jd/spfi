@@ -1,0 +1,167 @@
+{
+  "kind": "legacy",
+  "afterParagraph": 2,
+  "title": {
+    "en": "Most AgriPV plans arrived in the last two years",
+    "he": "רוב תוכניות האגרו־וולטאיקה הגיעו בשנתיים האחרונות"
+  },
+  "subtitle": {
+    "en": "Plans in the AGRO register by year received (122 plans)",
+    "he": "תוכניות במאגר AGRO לפי שנת קבלה (122 תוכניות)"
+  },
+  "note": {
+    "en": "2026 counts plans received to 13 Dec. Only 28 plans arrived in 2017–2024.",
+    "he": ""
+  },
+  "caption": {
+    "en": "AgriPV plans in the AGRO register by year received, read 13 Dec 2026.",
+    "he": "תוכניות אגרו־וולטאיות במאגר AGRO לפי שנת קבלה, נכון ל־13 בדצמבר 2026."
+  },
+  "alt": {
+    "en": "Column chart of 122 AgriPV plans by year received: 1 in 2017, none in 2018 to 2020, 3 in 2021, 2 in 2022, 9 in 2023, 13 in 2024, 40 in 2025 and 54 in 2026 to 13 December.",
+    "he": "תרשים עמודות של 122 תוכניות אגרו־וולטאיות לפי שנת קבלה: 1 ב־2017, אף אחת ב־2018 עד 2020, 3 ב־2021, 2 ב־2022, 9 ב־2023, 13 ב־2024, 40 ב־2025 ו־54 ב־2026 עד 13 בדצמבר."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Source: AGRO plan register, public ArcGIS layer, read 13 Dec 2026. Chart: SPFI",
+        "he": "SPFI chart; data: AGRO plan register"
+      },
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+    }
+  ],
+  "dataset": {
+    "headers": {
+      "en": [
+        "Year",
+        "Plans received"
+      ],
+      "he": [
+        "שנה",
+        "תוכניות שהתקבלו"
+      ]
+    },
+    "rows": {
+      "en": [
+        [
+          "2017",
+          1
+        ],
+        [
+          "2018",
+          0
+        ],
+        [
+          "2019",
+          0
+        ],
+        [
+          "2020",
+          0
+        ],
+        [
+          "2021",
+          3
+        ],
+        [
+          "2022",
+          2
+        ],
+        [
+          "2023",
+          9
+        ],
+        [
+          "2024",
+          13
+        ],
+        [
+          "2025",
+          40
+        ],
+        [
+          "2026",
+          54
+        ]
+      ],
+      "he": [
+        [
+          "2017",
+          1
+        ],
+        [
+          "2018",
+          0
+        ],
+        [
+          "2019",
+          0
+        ],
+        [
+          "2020",
+          0
+        ],
+        [
+          "2021",
+          3
+        ],
+        [
+          "2022",
+          2
+        ],
+        [
+          "2023",
+          9
+        ],
+        [
+          "2024",
+          13
+        ],
+        [
+          "2025",
+          40
+        ],
+        [
+          "2026",
+          54
+        ]
+      ]
+    }
+  },
+  "spec": {
+    "mode": "columns",
+    "series": [
+      1
+    ]
+  },
+  "articleReferences": [
+    {
+      "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+      "name": "Public AGRO plan layer on ArcGIS, queried 13 Dec 2026"
+    },
+    {
+      "url": "https://www.pv-tech.org/global-solar-council-urges-legislative-unity-33tw-agrivoltaics-opportunity/",
+      "name": "PV Tech — Global Solar Council on a 33 TW agrivoltaics opportunity, 7 Dec 2026"
+    },
+    {
+      "url": "https://pveurope.eu/agriculture/repowers-150-hectare-agri-pv-plant-goes-live-sicily",
+      "name": "pv Europe — Repower’s 150-hectare agri-PV plant goes live in Sicily, 11 Dec 2026"
+    },
+    {
+      "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+      "name": "CINEA — RENEWFM selects eight solar projects, 11 Dec 2026"
+    },
+    {
+      "url": "https://www.milanofinanza.it/news/repower-70-mln-a-ciminna-2725666",
+      "name": "Milano Finanza — Repower, 70 mln a Ciminna (MF Sicilia, 27 Nov 2026, Italian)"
+    }
+  ],
+  "id": "agro-plans-by-year",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
+  "checkedDate": "13 Dec 2026",
+  "originalAsset": {
+    "en": "/assets/charts/agro-plans-by-year-en.svg",
+    "he": "/assets/charts/agro-plans-by-year-he.svg"
+  }
+}

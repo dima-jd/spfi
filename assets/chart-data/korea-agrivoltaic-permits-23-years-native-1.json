@@ -1,0 +1,104 @@
+{
+  "afterParagraph": 4,
+  "kind": "bars",
+  "title": {
+    "en": "Korea's new ceiling is close to Israel's land term",
+    "he": "התקרה החדשה בקוריאה קרובה לתקופת הקרקע בישראל"
+  },
+  "subtitle": {
+    "en": "Years an agrivoltaic plant may stay on farmland, on one scale",
+    "he": "שנים שמתקן אגרו־וולטאי יכול לעמוד על אדמה חקלאית, על סקאלה אחת"
+  },
+  "max": 24,
+  "groups": [
+    {
+      "label": {
+        "en": "South Korea",
+        "he": "דרום קוריאה"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Before 17 Dec 2026",
+            "he": "לפני 17 בדצמבר 2026"
+          },
+          "detail": {
+            "en": "general limit",
+            "he": "המגבלה הכללית"
+          },
+          "value": 8,
+          "display": {
+            "en": "8 years",
+            "he": "8 שנים"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "From 17 Dec 2026",
+            "he": "מ־17 בדצמבר 2026"
+          },
+          "detail": {
+            "en": "5 years, then up to six 3-year extensions",
+            "he": "5 שנים, ואחריהן עד שש הארכות של 3 שנים"
+          },
+          "value": 23,
+          "display": {
+            "en": "up to 23 years",
+            "he": "עד 23 שנה"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Israel",
+        "he": "ישראל"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Israel Land Authority project term",
+            "he": "תקופת המיזם של רשות מקרקעי ישראל"
+          },
+          "detail": {
+            "en": "includes building and dismantling; extension possible",
+            "he": "כולל הקמה ופירוק; אפשר להאריך"
+          },
+          "value": 24,
+          "display": {
+            "en": "24 years",
+            "he": "24 שנה"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Israel's approved plan, TAMA 1/24, sets no number of years in the clauses SPFI read; it can lapse after two failing farm years. The agrivoltaic pilot tariff ends by 31 Dec 2049.",
+    "he": "התוכנית המאושרת בישראל, תמ\"א 1/24, לא קובעת מספר שנים בסעיפים ש־SPFI קראה; היא יכולה לפקוע אחרי שנתיים של אי־עמידה חקלאית. תעריף הפיילוטים האגרו־וולטאיים מסתיים לכל המאוחר ב־31 בדצמבר 2049."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "MAFRA, 16 Dec 2026",
+        "he": "משרד החקלאות של קוריאה, 16 בדצמבר 2026"
+      },
+      "url": "https://www.mafra.go.kr/bbs/home/792/612217/download.do"
+    },
+    {
+      "label": {
+        "en": "Israel Land Council decision, 20 Mar 2024",
+        "he": "החלטת מועצת מקרקעי ישראל, 20 במרץ 2024"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/council-discuss-20032024/he/council_decisions_20032024_D7.3.pdf"
+    }
+  ],
+  "id": "korea-agrivoltaic-permits-23-years-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": null,
+  "originalAsset": null
+}

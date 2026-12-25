@@ -1,0 +1,139 @@
+{
+  "afterParagraph": 0,
+  "kind": "groups",
+  "title": {
+    "en": "Four of eight research entries have published crop results",
+    "he": "בארבע משמונה רשומות המחקר פורסמו תוצאות על גידולים"
+  },
+  "subtitle": {
+    "en": "What the sources SPFI read document; this is not a ranking of the institutions",
+    "he": "מה שהמקורות ש-SPFI קראה מתעדים; זה לא דירוג של המוסדות"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Published crop result found",
+        "he": "נמצאה תוצאה מפורסמת על גידול"
+      },
+      "tone": "accent",
+      "items": [
+        {
+          "name": {
+            "en": "Volcani with Ben-Gurion University",
+            "he": "וולקני עם אוניברסיטת בן-גוריון"
+          },
+          "detail": {
+            "en": "Tomatoes",
+            "he": "עגבניות"
+          }
+        },
+        {
+          "name": {
+            "en": "Ramat Negev R&D",
+            "he": "מו\"פ רמת הנגב"
+          },
+          "detail": {
+            "en": "Tomatoes",
+            "he": "עגבניות"
+          }
+        },
+        {
+          "name": {
+            "en": "Northern R&D (MIGAL)",
+            "he": "מו\"פ צפון (מיגל)"
+          },
+          "detail": {
+            "en": "Table grapes",
+            "he": "ענבי מאכל"
+          }
+        },
+        {
+          "name": {
+            "en": "Bar-Ilan University",
+            "he": "אוניברסיטת בר-אילן"
+          },
+          "detail": {
+            "en": "Wheat",
+            "he": "חיטה"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "No crop result found in the sources checked",
+        "he": "לא נמצאה תוצאה על גידול במקורות שנבדקו"
+      },
+      "tone": "context",
+      "items": [
+        {
+          "name": {
+            "en": "Southern Arava R&D",
+            "he": "מו\"פ ערבה דרומית"
+          },
+          "detail": {
+            "en": "Field crops",
+            "he": "גידולי שדה"
+          }
+        },
+        {
+          "name": {
+            "en": "Central and Northern Arava-Tamar R&D",
+            "he": "מו\"פ ערבה תיכונה וצפונית-תמר"
+          },
+          "detail": {
+            "en": "Greenhouse vegetables",
+            "he": "ירקות בחממה"
+          }
+        },
+        {
+          "name": {
+            "en": "Shamir R&D",
+            "he": "מו\"פ שמיר"
+          },
+          "detail": {
+            "en": "Orchard",
+            "he": "מטע"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Solar materials research, not a crop trial",
+        "he": "מחקר חומרים סולאריים, לא ניסוי גידולים"
+      },
+      "tone": "muted",
+      "items": [
+        {
+          "name": {
+            "en": "Ben-Gurion University",
+            "he": "אוניברסיטת בן-גוריון"
+          },
+          "detail": {
+            "en": "Perovskite solar cells",
+            "he": "תאי שמש פרובסקייטיים"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Checked 19 Dec 2026.",
+    "he": "נבדק ב-19 בדצמבר 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Israeli AgriPV Forum and the studies listed below",
+        "he": "פורום האגרו-וולטאי והמחקרים המפורטים למטה"
+      },
+      "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf"
+    }
+  ],
+  "id": "israel-agricultural-research-institutions-guide-native-1",
+  "migrationAuditDate": "2026-12-25",
+  "provenance": "published native chart data in articles.json",
+  "checkedDate": "19 Dec 2026",
+  "originalAsset": null
+}
