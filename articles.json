@@ -1839,7 +1839,15 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Batteries instead of diesel in new Israeli buildings",
+      "he": "סוללות במקום דיזל בבניינים חדשים בישראל"
+    },
+    "seoDescription": {
+      "en": "A planning subcommittee approved letting builders fit batteries instead of diesel generators in new apartment blocks. The National Council must still agree.",
+      "he": "ועדת משנה אישרה לאפשר לקבלנים להתקין סוללות במקום גנרטורי דיזל בבנייני מגורים חדשים. השינוי עוד צריך את המועצה הארצית."
+    }
   },
   {
     "id": "california-solar-curtailment-april-2026",
@@ -2357,7 +2365,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Four Chinese solar plants on hard sites",
+      "he": "ארבע תחנות סולאריות בסין באתרים קשים"
+    },
+    "seoDescription": {
+      "en": "China built large solar plants at sea, on mine water, on sunken coal land and around two towers. Public data does not yet show the sites paid off.",
+      "he": "סין בנתה תחנות סולאריות גדולות בים, על מי מכרה, על אדמת פחם ששקעה וסביב שני מגדלים. נתונים פומביים עוד לא מראים שהאתרים השתלמו."
+    }
   },
   {
     "id": "china-solar-technology-export-controls",
@@ -3466,7 +3482,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Energy Dome's CO₂ battery: Sardinia, then Ireland",
+      "he": "סוללת ה־CO₂ של Energy Dome: סרדיניה, ואחר כך אירלנד"
+    },
+    "seoDescription": {
+      "en": "Energy Dome stores power by turning CO₂ into a liquid. Its 20 MW plant in Sardinia has run since 2025; Google signed for a second in Ireland, due 2028.",
+      "he": "‏Energy Dome אוגרת חשמל בדחיסת CO₂ לנוזל. המתקן בסרדיניה, 20 מגה־ואט, פועל מאז 2025, וגוגל חתמה על מתקן שני באירלנד ל־2028."
+    }
   },
   {
     "id": "energy-security-clean-investment-emissions-2026",
@@ -4021,7 +4045,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Google's Minnesota plan: a 100-hour iron-air battery",
+      "he": "תוכנית גוגל במינסוטה: סוללת ברזל־אוויר ל־100 שעות"
+    },
+    "seoDescription": {
+      "en": "Xcel proposes wind, solar and a 300 MW, 30 GWh iron-air battery for Google's Pine Island data centre. The state regulator has not yet decided.",
+      "he": "‏Xcel מציעה רוח, סולארי וסוללת ברזל־אוויר של 300 מגה־ואט ו־30 ג׳יגה־ואט־שעה למרכז הנתונים של גוגל. הרגולטור עוד לא החליט."
+    }
   },
   {
     "id": "government-solar-calculator-guide",
@@ -4610,7 +4642,15 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "How far can you concentrate sunlight?",
+      "he": "עד כמה אפשר לרכז את אור השמש?"
+    },
+    "seoDescription": {
+      "en": "The most efficient solar cells work under hundreds of suns: 47.6% at 665 suns. A 2026 review explains why such modules are rarely built.",
+      "he": "תאי השמש היעילים ביותר עובדים תחת מאות שמשות: 47.6% ב־665 שמשות. סקירה מ־2026 מסבירה למה מודולים כאלה כמעט לא נבנים."
+    }
   },
   {
     "id": "how-to-read-electricity-authority-register",
@@ -8827,7 +8867,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Japan's perovskite plan starts with two buildings",
+      "he": "תוכנית הפרובסקיט של יפן מתחילה בשני בניינים"
+    },
+    "seoDescription": {
+      "en": "Japan aims for at least 20,000 sites with flexible perovskite solar film from 2027 to 2029. In December, buildings in Osaka and Fukuoka got the film.",
+      "he": "יפן מכוונת ללפחות 20,000 אתרים עם יריעות סולאריות מפרובסקיט ב־2027 עד 2029. בדצמבר קיבלו את היריעות בניינים באוסקה ובפוקואוקה."
+    }
   },
   {
     "id": "ketura-solar-cleaning-service",
@@ -10528,7 +10576,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Pakistan's solar boom, behind the meter",
+      "he": "תנופת הסולארי של פקיסטן, מאחורי המונה"
+    },
+    "seoDescription": {
+      "en": "Panels on homes, shops and farms supplied an estimated 28% of Pakistan's electricity in the year to June 2025. The figure is modelled, not metered.",
+      "he": "לפי הערכה, פאנלים על בתים, חנויות וחוות סיפקו 28% מהחשמל בפקיסטן בשנה עד יוני 2025. הנתון מבוסס על מודל, לא על מונים."
+    }
   },
   {
     "id": "pears-under-solar-canopies",
@@ -10842,7 +10898,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Quaise's Oregon geothermal plant has a buyer: Google",
+      "he": "לתחנה הגאותרמית של Quaise באורגון יש קונה: גוגל"
+    },
+    "seoDescription": {
+      "en": "Google agreed in November to buy 50 MW from Quaise's planned Oregon plant from as early as 2030. The first phase uses ordinary drilling.",
+      "he": "גוגל הסכימה בנובמבר לקנות 50 מגה־ואט מהתחנה המתוכננת של Quaise באורגון, כבר מ־2030. השלב הראשון משתמש בקידוח רגיל."
+    }
   },
   {
     "id": "rahat-pvt-solar-heat-power-tender",
@@ -12107,7 +12171,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "SmartFlower: what you buy besides electricity",
+      "he": "SmartFlower: מה קונים מלבד חשמל"
+    },
+    "seoDescription": {
+      "en": "A 2.5 kWp solar unit that unfolds each morning and follows the sun. It makes a good teaching object, but cheap power comes from a fixed array.",
+      "he": "יחידה סולארית של 2.5 קילו־ואט־שיא שנפתחת כל בוקר ועוקבת אחרי השמש. אובייקט לימודי טוב, אבל חשמל זול בא ממערך קבוע."
+    }
   },
   {
     "id": "solar-2026-in-numbers",
@@ -16692,7 +16764,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Solar between the rails: a Swiss pilot's first year",
+      "he": "סולארי בין המסילות: שנה ראשונה לפיילוט בשווייץ"
+    },
+    "seoDescription": {
+      "en": "Trains in western Switzerland run over 48 removable solar panels. The company reports over 16,000 kWh in year one; upkeep is the real test.",
+      "he": "רכבות במערב שווייץ עוברות מעל 48 פאנלים סולאריים נשלפים. החברה מדווחת על יותר מ־16,000 קוט״ש בשנה הראשונה; התחזוקה היא המבחן."
+    }
   },
   {
     "id": "tandem-module-record",
@@ -17204,7 +17284,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Solar pumps along China's Tarim desert highway",
+      "he": "משאבות סולאריות לאורך כביש המדבר טארים"
+    },
+    "seoDescription": {
+      "en": "86 small solar plants run the wells that water a 522-km belt of trees, reportedly saving 1,000 t of diesel a year. Groundwater effects are unreported.",
+      "he": "‏86 תחנות סולאריות קטנות מפעילות את הבארות שמשקות חגורת עצים לאורך 522 ק״מ, וחוסכות לפי הדיווח כ־1,000 טונות דיזל בשנה."
+    }
   },
   {
     "id": "tatl-233-agripv-nir-yitzhak-kerem-shalom",
@@ -17659,7 +17747,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "US plug-in solar: ten state laws, six in force",
+      "he": "סולארי בתקע בארה״ב: עשרה חוקים, שישה בתוקף"
+    },
+    "seoDescription": {
+      "en": "Ten US states have passed plug-in solar laws, but only six are in force, and New York's governor vetoed the state's bill on 19 December.",
+      "he": "עשר מדינות בארה״ב חוקקו חוק לסולארי בתקע, אבל רק בשש הוא בתוקף, ומושלת ניו יורק הטילה וטו על הצעת החוק ב־19 בדצמבר."
+    }
   },
   {
     "id": "virtual-power-plants-home-batteries-israel-2026",
