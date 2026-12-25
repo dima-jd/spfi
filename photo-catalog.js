@@ -2145,3 +2145,57 @@ Object.assign(assignments, {
   "pakistan-solar-boom-behind-the-meter": "r90-pakistan-solar-boom-behind-the-meter",
   "quaise-google-geothermal-oregon-obsidian": "r90-quaise-google-geothermal-oregon-obsidian"
 });
+
+// Sam's drafts batch 2, 25 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "japan-power-gx-perovskite-20000-sites": null,
+  "china-four-solar-plants-sea-mine-desert": null,
+  "tarim-desert-highway-solar-pumps-shelterbelt": null,
+  "smartflower-solar-tracker-what-you-buy": null,
+  "google-minnesota-iron-air-battery-100-hours": null
+});
+
+// Sam's drafts batch 2, photos from SPFI's researcher's round 91 (25 Dec 2026)
+Object.assign(photos, {
+  "r91-china-four-solar-plants-sea-mine-desert": {
+    "src": "./assets/photos/r91-china-four-solar-plants-sea-mine-desert.jpg",
+    "w800": true,
+    "sourceUrl": "https://doi.org/10.3390/en19102419",
+    "credit": "Quanhua Gong, Muhammad Imran Khan, Shuhai Liu and Liquan Xie, Energies 19(10), 2419",
+    "alt": {"en": "Rows of solar panels on platforms above the sea off Dongying, China, with construction cranes in the distance", "he": "שורות של פאנלים סולאריים על פלטפורמות מעל הים מול דונגיינג, סין, ועגורני בנייה ברקע"},
+    "platform": "MDPI Energies",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "Figure 1 of an open-access paper under CC BY 4.0; author and licence as listed by SPFI's researcher on 25 Dec 2026 (SPFI could not open the paper itself); margins cropped by the researcher and resized by SPFI. The Dongying 1 GW offshore project during construction."
+  },
+  "r91-smartflower-solar-tracker-what-you-buy": {
+    "src": "./assets/photos/r91-smartflower-solar-tracker-what-you-buy.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smartflower_Solar_Panel_at_Merlin_House_-_geograph.org.uk_-_7918959.jpg",
+    "credit": "Sandy Gerrard / Geograph",
+    "alt": {"en": "An open SmartFlower solar unit with fan-shaped petals on a lawn in front of an office building in Perth, Scotland", "he": "יחידת SmartFlower סולארית פתוחה עם עלי כותרת בצורת מניפה על מדשאה מול בניין משרדים בפרת׳, סקוטלנד"},
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "CC BY-SA 2.0 on Wikimedia Commons (from Geograph); author and licence as listed by SPFI's researcher on 25 Dec 2026 (SPFI could not open the file page itself); resized for the web by SPFI. A unit in Perth, Scotland, photographed in September 2024, not the Connecticut College unit."
+  },
+  "r91-tarim-desert-highway-solar-pumps-shelterbelt": {
+    "src": "./assets/photos/r91-tarim-desert-highway-solar-pumps-shelterbelt.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taklamakan_Desert_Tarim_Desert_Highway_Qarqan_Xinjiang_China_%E6%96%B0%E7%96%86_%E4%B8%94%E6%9C%AB_%E5%A1%94%E9%87%8C%E6%9C%A8%E6%B2%99%E6%BC%A0%E5%85%AC%E8%B7%AF_%E5%A1%94%E4%B8%AD_%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0_-_panoramio.jpg",
+    "credit": "Hiroki Ogawa",
+    "alt": {"en": "A narrow green strip of shrubs running through sand dunes along the Tarim Desert Highway, photographed in 2015", "he": "רצועה ירוקה צרה של שיחים שעוברת בין דיונות חול לאורך כביש המדבר טארים, צולם ב־2015"},
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checkedAt": "2026-12-25",
+    "rights": "CC BY 3.0 on Wikimedia Commons (from Panoramio); author and licence as listed by SPFI's researcher on 25 Dec 2026 (SPFI could not open the file page itself); resized for the web by SPFI. Taken in 2015, before the solar pumps were installed; it shows the shelterbelt, not the panels."
+  }
+});
+Object.assign(assignments, {
+  "china-four-solar-plants-sea-mine-desert": "r91-china-four-solar-plants-sea-mine-desert",
+  "smartflower-solar-tracker-what-you-buy": "r91-smartflower-solar-tracker-what-you-buy",
+  "tarim-desert-highway-solar-pumps-shelterbelt": "r91-tarim-desert-highway-solar-pumps-shelterbelt"
+});

@@ -3210,6 +3210,192 @@
     ]
   },
   {
+    "id": "china-four-solar-plants-sea-mine-desert",
+    "topic": "industry",
+    "title": {
+      "en": "Four Chinese solar plants built where solar usually isn't: at sea, on mine water, on sunken coal land and around two towers",
+      "he": "ארבע תחנות סולאריות בסין שנבנו במקומות שבהם בדרך כלל אין סולארי: בים, על מים של מכרה, על אדמת פחם ששקעה וסביב שני מגדלים"
+    },
+    "excerpt": {
+      "en": "China has put large solar plants on piles at sea, on flooded mining land, on sunken coal fields and on a desert mirror field. Each one shows that a plant reached the grid. None yet shows, in public data, that the choice of site paid off.",
+      "he": "סין הקימה תחנות סולאריות גדולות על כלונסאות בים, על אדמת מכרות שהוצפה, על שדות פחם ששקעו ועל שדה מראות במדבר. כל אחת מהן מראה שתחנה הגיעה לרשת. אף אחת עוד לא מראה, בנתונים פומביים, שבחירת האתר השתלמה."
+    },
+    "body": {
+      "en": [
+        "Most solar farms go on cheap, flat, empty land. These four Chinese projects were built on land or water that developers usually avoid. That makes them worth watching, but each claim needs to be read for what it actually proves.",
+        "Off Dongying, on the Shandong coast, CHN Energy's Guohua unit built 1 GW of panels on 2,934 platforms about 8 km out to sea, Power Technology reported. The platforms stand on steel piles, not floats, so the engineering questions are foundations, access for maintenance and salt corrosion. The first units connected in November 2024, and China Daily reported on 30 December 2025 that the project connected to the grid that Friday, 26 December. Its expected output of about 1.78 TWh a year is a forecast. Power Technology reported that the project combines solar with fish farming; SPFI found no published figures on fish.",
+        "In Huainan, Anhui, China Three Gorges built a 150 MW floating plant on water that filled ground sunk by coal mining. It was partly connected in December 2017, with the rest planned for May 2018, China Daily and PV Tech reported at the time. The site shows that flooded mine land can carry panels. SPFI found no published comparison of water quality or fish before and after.",
+        "In Otog Front Banner, Ordos, Inner Mongolia, National Energy Group's Lanhai plant reached full grid connection on 5 November 2024, Science and Technology Daily reported: 3 GW, more than 5.9 million modules on about 7,000 hectares of land that sank after coal mining, with expected output of about 5.7 TWh a year. Ordos describes it as part of a 4 GW base on mining land. Grid connection shows that the plant was built, not that the land recovered.",
+        "At Guazhou, Gansu, about 27,000 mirrors focus sunlight on two 200-metre towers about 1 km apart that feed a single 100 MW turbine, with molten salt storage for about six hours at full load. It is the solar thermal part of a 700 MW complex that also has 200 MW of solar panels and 400 MW of wind. The thermal plant entered full-system trial operation on 2 October 2025, Science and Technology Daily reported. Its 100 MW is the turbine's rating, not the whole complex.",
+        "These four are not a ranking. Each takes a place that developers usually avoid and puts it at the centre of the design. The useful comparison is which ones saved valuable land, which ones moved the cost into steel and maintenance, and which can show better results after several years. Israel has few comparable sites, but reservoirs, quarries and landfill already appear in its solar plans.",
+        "What SPFI does not know yet: the measured yearly output of any of the four plants; the extra cost of building at sea or on sunken land compared with flat ground; whether fish farming at Dongying and Huainan has produced results; and how the Guazhou towers perform at night through a full year."
+      ],
+      "he": [
+        "רוב החוות הסולאריות נבנות על קרקע זולה, שטוחה וריקה. ארבעת הפרויקטים האלה בסין נבנו על קרקע או על מים שיזמים בדרך כלל מתרחקים מהם. זה הופך אותם למעניינים, אבל צריך לקרוא כל טענה לפי מה שהיא באמת מוכיחה.",
+        "מול דונגיינג, בחוף שאנדונג, בנתה חברת Guohua של CHN Energy ג׳יגה־ואט אחד של פאנלים על 2,934 פלטפורמות, כ־8 ק״מ בתוך הים, לפי Power Technology. הפלטפורמות עומדות על כלונסאות פלדה, לא על מצופים, ולכן שאלות ההנדסה הן יסודות, גישה לתחזוקה וקורוזיה ממלח. היחידות הראשונות חוברו בנובמבר 2024, ו־China Daily דיווח ב־30 בדצמבר 2025 שהפרויקט חובר לרשת ביום שישי, 26 בדצמבר. הייצור הצפוי, כ־1.78 טרה־ואט־שעה בשנה, הוא תחזית. ‏Power Technology דיווח שהפרויקט משלב סולארי עם גידול דגים; SPFI לא מצאה נתונים שפורסמו על הדגים.",
+        "בהואינאן שבמחוז אנחווי בנתה China Three Gorges תחנה צפה של 150 מגה־ואט על מים שמילאו קרקע ששקעה בגלל כריית פחם. היא חוברה חלקית בדצמבר 2017, ושאר ההספק תוכנן למאי 2018, כך דיווחו China Daily ו־PV Tech באותה תקופה. האתר מראה שקרקע מכרות מוצפת יכולה לשאת פאנלים. SPFI לא מצאה השוואה שפורסמה של איכות המים או של הדגים לפני ואחרי.",
+        "באוטוג פרונט באנר שבאורדוס, מונגוליה הפנימית, הגיעה תחנת Lanhai של קבוצת האנרגיה הלאומית לחיבור מלא לרשת ב־5 בנובמבר 2024, כך דיווח עיתון המדע והטכנולוגיה: 3 ג׳יגה־ואט, יותר מ־5.9 מיליון פאנלים על כ־7,000 הקטאר של קרקע ששקעה אחרי כריית פחם, עם ייצור צפוי של כ־5.7 טרה־ואט־שעה בשנה. אורדוס מתארת אותה כחלק מבסיס של 4 ג׳יגה־ואט על אדמות כרייה. חיבור לרשת מראה שהתחנה נבנתה, לא שהקרקע השתקמה.",
+        "בגואג׳ואו שבמחוז גאנסו, כ־27,000 מראות ממקדות אור שמש על שני מגדלים בגובה 200 מטר, במרחק של כקילומטר זה מזה, שמזינים טורבינה אחת של 100 מגה־ואט, עם אגירה במלח מותך לכ־6 שעות בהספק מלא. זה החלק התרמו־סולארי של מתחם של 700 מגה־ואט, שיש בו גם 200 מגה־ואט של פאנלים סולאריים ו־400 מגה־ואט של רוח. התחנה התרמית נכנסה להרצה של כל המערכת ב־2 באוקטובר 2025, כך דיווח עיתון המדע והטכנולוגיה. ה־100 מגה־ואט הם ההספק של הטורבינה, לא של המתחם כולו.",
+        "ארבעת אלה הם לא דירוג. כל אחד לוקח מקום שיזמים בדרך כלל נמנעים ממנו ושם אותו במרכז התכנון. ההשוואה המועילה היא אילו מהם חסכו קרקע יקרה, אילו העבירו את העלות לפלדה ולתחזוקה, ואילו יוכלו להראות תוצאות טובות יותר אחרי כמה שנים. לישראל יש מעט אתרים דומים, אבל מאגרי מים, מחצבות ומטמנות כבר מופיעים בתוכניות הסולאר שלה.",
+        "מה SPFI עוד לא יודעת: מה הייצור השנתי הנמדד של כל אחת מארבע התחנות; מה העלות הנוספת של בנייה בים או על קרקע ששקעה לעומת קרקע שטוחה; האם גידול הדגים בדונגיינג ובהואינאן הניב תוצאות; ואיך מגדלי גואג׳ואו מתפקדים בלילה לאורך שנה שלמה."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://power-technology.com/news/chn-energy-1gw-offshore-pv-project",
+        "name": "Power Technology — CHN Energy's 1 GW offshore PV project off Dongying, Nov 2024"
+      },
+      {
+        "url": "https://subsites.chinadaily.com.cn/shandong/2025-12/30/c_1151334_3.htm",
+        "name": "China Daily — Shandong connects 1,000 MW offshore solar project to the grid, 30 Dec 2025"
+      },
+      {
+        "url": "https://www.chinadaily.com.cn/a/201712/12/WS5a2f231ca3108bc8c67219ec.html",
+        "name": "China Daily — China Three Gorges floating solar plant in Huainan, Dec 2017"
+      },
+      {
+        "url": "https://www.pv-tech.org/worlds-largest-floating-solar-plant-comes-partially-online-in-china",
+        "name": "PV Tech — 150 MW floating plant in Huainan partly online, 11 Dec 2017"
+      },
+      {
+        "url": "https://www.stdaily.com/web/gdxw/2024-11/05/content_253289.html",
+        "name": "Science and Technology Daily — Mengxi Lanhai 3 GW plant on coal mining land fully connected, 5 Nov 2024 (Chinese)"
+      },
+      {
+        "url": "https://cnsubsites.chinadaily.com.cn/investordos/2024-07/03/c_182454.htm",
+        "name": "Invest Ordos — 4 GW new energy base in Otog Front Banner, Jul 2024"
+      },
+      {
+        "url": "https://www.stdaily.com/web/gdxw/2025-10/02/content_411330.html",
+        "name": "Science and Technology Daily — Guazhou two-tower solar thermal plant enters full-system trial operation, 2 Oct 2025 (Chinese)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "figures",
+        "title": {
+          "en": "Four plants, four kinds of hard site",
+          "he": "ארבע תחנות, ארבעה סוגים של אתר קשה"
+        },
+        "subtitle": {
+          "en": "Rated capacity and status as reported; not on one scale",
+          "he": "הספק מדורג ומצב כפי שדווחו; לא על אותה סקאלה"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Dongying, Shandong: at sea",
+              "he": "דונגיינג, שאנדונג: בים"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "1 GW",
+                  "he": "1 ג׳יגה־ואט"
+                },
+                "label": {
+                  "en": "Panels on 2,934 pile-mounted platforms, about 8 km offshore",
+                  "he": "פאנלים על 2,934 פלטפורמות על כלונסאות, כ־8 ק״מ בים"
+                },
+                "tone": "accent",
+                "note": {
+                  "en": "Connected 26 Dec 2025",
+                  "he": "חובר ב־26 בדצמבר 2025"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Huainan, Anhui: on mine water",
+              "he": "הואינאן, אנחווי: על מי מכרה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "150 MW",
+                  "he": "150 מגה־ואט"
+                },
+                "label": {
+                  "en": "Floating panels on flooded coal-mining land",
+                  "he": "פאנלים צפים על קרקע כרייה מוצפת"
+                },
+                "tone": "accent",
+                "note": {
+                  "en": "Partly connected Dec 2017",
+                  "he": "חובר חלקית בדצמבר 2017"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Ordos, Inner Mongolia: on sunken coal land",
+              "he": "אורדוס, מונגוליה הפנימית: על אדמת פחם ששקעה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "3 GW",
+                  "he": "3 ג׳יגה־ואט"
+                },
+                "label": {
+                  "en": "Lanhai plant, over 5.9 million modules on about 7,000 ha",
+                  "he": "תחנת Lanhai, יותר מ־5.9 מיליון פאנלים על כ־7,000 הקטאר"
+                },
+                "tone": "accent",
+                "note": {
+                  "en": "Fully connected 5 Nov 2024",
+                  "he": "חוברה במלואה ב־5 בנובמבר 2024"
+                }
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Guazhou, Gansu: mirrors and two towers",
+              "he": "גואג׳ואו, גאנסו: מראות ושני מגדלים"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "100 MW",
+                  "he": "100 מגה־ואט"
+                },
+                "label": {
+                  "en": "One turbine fed by two 200 m towers and about 27,000 mirrors, about 6 hours of storage",
+                  "he": "טורבינה אחת שמוזנת משני מגדלים של 200 מ׳ וכ־27,000 מראות, אגירה לכ־6 שעות"
+                },
+                "tone": "warm",
+                "note": {
+                  "en": "Full-system trial from 2 Oct 2025",
+                  "he": "הרצה של כל המערכת מ־2 באוקטובר 2025"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Power Technology; China Daily; PV Tech; Science and Technology Daily",
+              "he": "‏Power Technology; ‏China Daily; ‏PV Tech; עיתון המדע והטכנולוגיה"
+            },
+            "url": "https://www.stdaily.com/web/gdxw/2025-10/02/content_411330.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "china-solar-technology-export-controls",
     "topic": "research",
     "title": {
@@ -5638,6 +5824,253 @@
     ],
     "glossary": [],
     "images": []
+  },
+  {
+    "id": "google-minnesota-iron-air-battery-100-hours",
+    "topic": "storage",
+    "title": {
+      "en": "Google's Minnesota power plan includes a 100-hour iron-air battery. Regulators have not approved it yet",
+      "he": "תוכנית החשמל של גוגל במינסוטה כוללת סוללת ברזל־אוויר של 100 שעות. הרגולטור עוד לא אישר אותה"
+    },
+    "excerpt": {
+      "en": "For a new Google data centre in Pine Island, Minnesota, the utility Xcel Energy proposes 1,400 MW of wind, 200 MW of solar and a 300 MW iron-air battery that stores 30 GWh, about 100 hours at full output. The agreement behind it is still before the state regulator, and the state's attorney general has raised concerns about costs.",
+      "he": "בשביל מרכז נתונים חדש של גוגל בפיין איילנד, מינסוטה, חברת החשמל Xcel Energy מציעה 1,400 מגה־ואט של רוח, 200 מגה־ואט של סולארי וסוללת ברזל־אוויר של 300 מגה־ואט שאוגרת 30 ג׳יגה־ואט־שעה, כ־100 שעות בהספק מלא. ההסכם שמאחוריה עדיין מונח לפני הרגולטור של המדינה, והתובע הכללי של המדינה העלה חששות לגבי העלויות."
+    },
+    "body": {
+      "en": [
+        "In February 2026, Google and the utility Xcel Energy announced how a new Google data centre in Pine Island, Minnesota, would be supplied: 1,400 MW of new wind, 200 MW of solar and a 300 MW battery from Form Energy that stores 30 GWh, Energy-Storage.News reported. Divide 30 GWh by 300 MW and you get 100 hours at full output, from a full charge. Form Energy's chief executive called it the largest battery by energy capacity ever announced.",
+        "The battery does not run on rust the way an engine runs on fuel. When it discharges, iron reacts with oxygen and turns to iron oxide; charging reverses the reaction. Its purpose is to cover long gaps, several days of weak wind and sun, rather than a single evening peak. The trade-offs are lower efficiency than lithium-ion, the land it needs, how fast it can recharge after a long event, and the cost of standing idle between the events it was built for.",
+        "This is a grid portfolio, not a battery that runs the campus by itself. Xcel would add the resources to its own system to serve Google's load. The batteries are to be made at Form Energy's factory in Weirton, West Virginia, according to the company.",
+        "The deal is not final. The electric service agreement between Xcel and Echo Zone, the company behind the data centre, was filed with the Minnesota Public Utilities Commission on 14 April 2026 as docket 26-170, and public comments ran until 8 September, the commission's page shows. On 1 October the state's attorney general, Keith Ellison, told the commission that other customers could face costs in the billions and that it should not approve the agreement until those risks are better addressed. The commission has not published a decision.",
+        "For Israel, the practical question is whether a multi-day battery can cut the need for gas plants held in reserve for long, weak-solar winter spells. A fair test compares it with four-hour batteries, imports where they exist, and flexible demand, on the same hour-by-hour model. The number to watch is shortage avoided, not batteries bought.",
+        "What SPFI does not know yet: when the commission will decide and on what terms; when the battery would come online; its cost and who pays it; and how efficient a full-size iron-air system is in practice."
+      ],
+      "he": [
+        "בפברואר 2026 הודיעו גוגל וחברת החשמל Xcel Energy איך יסופק החשמל למרכז נתונים חדש של גוגל בפיין איילנד, מינסוטה: 1,400 מגה־ואט של רוח חדשה, 200 מגה־ואט של סולארי וסוללה של 300 מגה־ואט מתוצרת Form Energy שאוגרת 30 ג׳יגה־ואט־שעה, כך דיווח Energy-Storage.News. מחלקים 30 ג׳יגה־ואט־שעה ב־300 מגה־ואט ומקבלים 100 שעות בהספק מלא, מטעינה מלאה. מנכ״ל Form Energy כינה אותה הסוללה הגדולה ביותר בקיבולת אנרגיה שהוכרזה אי פעם.",
+        "הסוללה לא פועלת על חלודה כמו שמנוע פועל על דלק. כשהיא נפרקת, ברזל מגיב עם חמצן והופך לתחמוצת ברזל; הטעינה הופכת את התגובה. המטרה שלה היא לכסות פערים ארוכים, כמה ימים של רוח ושמש חלשות, ולא שיא ערב אחד. נקודות התורפה הן נצילות נמוכה מזו של ליתיום־יון, הקרקע שהיא צריכה, כמה מהר היא נטענת מחדש אחרי אירוע ארוך, ועלות העמידה בלי שימוש בין האירועים שבשבילם נבנתה.",
+        "זה סל של משאבים ברשת, לא סוללה שמפעילה את הקמפוס לבד. ‏Xcel תוסיף את המשאבים למערכת שלה כדי לשרת את הצריכה של גוגל. לפי החברה, הסוללות ייוצרו במפעל של Form Energy בווירטון, מערב וירג׳יניה.",
+        "העסקה לא סופית. הסכם אספקת החשמל בין Xcel לבין Echo Zone, החברה שמאחורי מרכז הנתונים, הוגש לוועדת השירותים הציבוריים של מינסוטה ב־14 באפריל 2026 בתיק 26-170, ותקופת ההערות לציבור נמשכה עד 8 בספטמבר, כך מראה דף הוועדה. ב־1 באוקטובר אמר התובע הכללי של המדינה, קית׳ אליסון, לוועדה שלקוחות אחרים עלולים לשאת בעלויות של מיליארדים, ושאין לאשר את ההסכם עד שהסיכונים האלה יטופלו טוב יותר. הוועדה עוד לא פרסמה החלטה.",
+        "בשביל ישראל, השאלה המעשית היא האם סוללה של כמה ימים יכולה להקטין את הצורך בתחנות גז שמוחזקות ברזרבה לתקופות חורף ארוכות עם מעט שמש. מבחן הוגן משווה אותה לסוללות של ארבע שעות, ליבוא חשמל במקום שהוא קיים ולגמישות בצריכה, על אותו מודל שעה אחר שעה. המספר שכדאי לעקוב אחריו הוא מחסור שנמנע, לא כמות הסוללות שנקנו.",
+        "מה SPFI עוד לא יודעת: מתי הוועדה תחליט ובאילו תנאים; מתי הסוללה תתחיל לפעול; מה העלות שלה ומי ישלם אותה; ומה הנצילות של מערכת ברזל־אוויר בגודל מלא בפועל."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.energy-storage.news/google-minnesota-data-centre-energy-deal-includes-30gwh-multi-day-iron-air-batteries-from-form-energy/",
+        "name": "Energy-Storage.News — Google's Minnesota data centre deal includes 30 GWh iron-air batteries, 26 Feb 2026"
+      },
+      {
+        "url": "https://mn.gov/puc/activities/v-l-e-c/data-centers/",
+        "name": "Minnesota Public Utilities Commission — data centers, docket 26-170, checked Dec 2026"
+      },
+      {
+        "url": "https://ag.state.mn.us/Office/Communications/2026/10/01_XCEL-Energy.asp",
+        "name": "Minnesota Attorney General — comments on the Xcel and Google electric service agreement, 1 Oct 2026"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
+        "name": "Google — Pine Island data centre announcement, Feb 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "kind": "bars",
+        "title": {
+          "en": "What Xcel proposes for Google's Pine Island data centre",
+          "he": "מה Xcel מציעה למרכז הנתונים של גוגל בפיין איילנד"
+        },
+        "subtitle": {
+          "en": "Rated power, MW, on one scale. The battery stores 30 GWh, about 100 hours at full output.",
+          "he": "הספק מדורג, מגה־ואט, על סקאלה אחת. הסוללה אוגרת 30 ג׳יגה־ואט־שעה, כ־100 שעות בהספק מלא."
+        },
+        "groups": [
+          {
+            "bars": [
+              {
+                "name": {
+                  "en": "Wind",
+                  "he": "רוח"
+                },
+                "value": 1400,
+                "display": {
+                  "en": "1,400 MW",
+                  "he": "1,400 מגה־ואט"
+                },
+                "tone": "context"
+              },
+              {
+                "name": {
+                  "en": "Iron-air battery",
+                  "he": "סוללת ברזל־אוויר"
+                },
+                "detail": {
+                  "en": "30 GWh",
+                  "he": "‏30 ג׳יגה־ואט־שעה"
+                },
+                "value": 300,
+                "display": {
+                  "en": "300 MW",
+                  "he": "300 מגה־ואט"
+                },
+                "tone": "accent"
+              },
+              {
+                "name": {
+                  "en": "Solar",
+                  "he": "סולארי"
+                },
+                "value": 200,
+                "display": {
+                  "en": "200 MW",
+                  "he": "200 מגה־ואט"
+                },
+                "tone": "warm"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Energy-Storage.News, 26 Feb 2026",
+              "he": "‏Energy-Storage.News, ‏26 בפברואר 2026"
+            },
+            "url": "https://www.energy-storage.news/google-minnesota-data-centre-energy-deal-includes-30gwh-multi-day-iron-air-batteries-from-form-energy/"
+          }
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "kind": "status",
+        "title": {
+          "en": "Where the agreement stands",
+          "he": "איפה ההסכם עומד"
+        },
+        "subtitle": {
+          "en": "Minnesota Public Utilities Commission docket 26-170",
+          "he": "תיק 26-170 בוועדת השירותים הציבוריים של מינסוטה"
+        },
+        "items": [
+          {
+            "group": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "name": {
+              "en": "Plan announced by Google and Xcel",
+              "he": "התוכנית הוכרזה על ידי גוגל ו־Xcel"
+            },
+            "date": {
+              "en": "Feb 2026",
+              "he": "פברואר 2026"
+            },
+            "status": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "name": {
+              "en": "Electric service agreement filed",
+              "he": "הסכם אספקת החשמל הוגש"
+            },
+            "date": {
+              "en": "14 Apr 2026",
+              "he": "14 באפריל 2026"
+            },
+            "status": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "name": {
+              "en": "Public comments close",
+              "he": "תקופת ההערות לציבור נסגרת"
+            },
+            "date": {
+              "en": "8 Sep 2026",
+              "he": "8 בספטמבר 2026"
+            },
+            "status": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "tone": "in-force",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "name": {
+              "en": "Attorney general asks for cost protections",
+              "he": "התובע הכללי מבקש הגנות מפני עלויות"
+            },
+            "date": {
+              "en": "1 Oct 2026",
+              "he": "1 באוקטובר 2026"
+            },
+            "status": {
+              "en": "Done",
+              "he": "נעשה"
+            },
+            "tone": "warm",
+            "facts": []
+          },
+          {
+            "group": {
+              "en": "Pending",
+              "he": "ממתין"
+            },
+            "name": {
+              "en": "Commission decision",
+              "he": "החלטת הוועדה"
+            },
+            "date": {
+              "en": "No date published",
+              "he": "לא פורסם מועד"
+            },
+            "status": {
+              "en": "Pending",
+              "he": "ממתין"
+            },
+            "tone": "context",
+            "facts": []
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Minnesota PUC; Minnesota Attorney General",
+              "he": "ועדת השירותים הציבוריים של מינסוטה; התובע הכללי של מינסוטה"
+            },
+            "url": "https://mn.gov/puc/activities/v-l-e-c/data-centers/"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "government-solar-calculator-guide",
@@ -13572,6 +14005,267 @@
     ]
   },
   {
+    "id": "japan-power-gx-perovskite-20000-sites",
+    "topic": "research",
+    "title": {
+      "en": "Japan's plan for 20,000 perovskite solar sites starts with two buildings",
+      "he": "התוכנית של יפן ל־20,000 אתרי פרובסקיט סולאריים מתחילה בשני בניינים"
+    },
+    "excerpt": {
+      "en": "Japan's government has set a target of at least 20,000 sites with flexible perovskite solar film by early 2030, mostly on public buildings. In December the first commercial installations went into an Osaka office tower wall and onto a Fukuoka shopping centre roof. One of them has published its capacity; the other has not.",
+      "he": "ממשלת יפן קבעה יעד של לפחות 20,000 אתרים עם יריעות סולאריות גמישות מפרובסקיט עד תחילת 2030, רובם על מבני ציבור. בדצמבר נכנסו ההתקנות המסחריות הראשונות לקיר של מגדל משרדים באוסקה ולגג של מרכז קניות בפוקואוקה. אחת מהן פרסמה את ההספק שלה, השנייה לא."
+    },
+    "body": {
+      "en": [
+        "On 21 December 2026, Japan's GX Implementation Council, the cabinet-level body that sets the country's green transformation policy, adopted a Power GX Strategy. Most of the 35-page document is about energy security: fuel supply, nuclear power and offshore wind. One section is about perovskite solar cells, a thin-film technology that can be printed on flexible plastic and that Japan treats as a home-grown industry.",
+        "The targets are specific. The strategy calls 2027 the first year of perovskite deployment, when full-scale mass production of film-type cells is due to begin. It names the five years from fiscal 2027 as a concentrated deployment period, with at least 20,000 sites in the first three years, mainly public facilities and infrastructure. It aims for 5 GW on public facilities and infrastructure by 2035 and about 20 GW nationwide by 2040. The government plans to publish installation plans for its own buildings by spring 2027 and a wider plan for municipalities and infrastructure by summer 2027.",
+        "These are targets, not orders. The strategy promises to expand support for early demand but does not say how many of the 20,000 sites are funded. The Ministry of the Environment's budget for perovskite installation models in fiscal 2026 is ¥7 billion, according to SPFI's researcher, who read the ministry's budget brochure. The strategy also says the government will review rules that slow installation, including the standards for solar built into building materials.",
+        "The first commercial projects are small. On 15 December, Tokyo Electric Power and the Senko Group announced 39 film modules made by Sekisui Solar Film, fitted inside the east-facing spandrel panels of floors 8 to 13 of the 13-storey Osaka SIF Building. The release gives no kilowatt figure, no area and no expected yield. The modules are designed to be replaced from inside the building.",
+        "In Fukuoka, the local firm Shin-Idemitsu said that film perovskite was installed between 1 and 20 December on a commercial facility of Aeon Kyushu, Iina Terrace Kashiihama, with support from the Environment Ministry and Fukuoka City. Business Next, citing Nikkei Asia, reported 96 panels on about 260 square metres with 10.56 kW, starting generation on 9 January 2027 and covering about 2.6% of the site's yearly electricity use. SPFI's researcher reports that Aeon's own update of 23 December gives the same 10.56 kW. These are expected figures, not readings.",
+        "For Israel, the interesting part is the order of steps. Japan is building demand on its own buildings first, while factories ramp up, and is writing installation guides and rule changes at the same time. Israel has no perovskite production line and no target for building-integrated solar, so the more useful lesson is the method: publish a list of public roofs and walls, set a count, and report what was installed.",
+        "What SPFI does not know yet: the capacity of the Osaka wall; how much of the 20,000-site target is funded; how the film modules hold up after several years of sun, heat and humidity; and how the government will count a site, whether by building or by installation."
+      ],
+      "he": [
+        "ב־21 בדצמבר 2026 אימצה מועצת היישום של GX, הגוף הממשלתי שקובע את מדיניות המעבר הירוק של יפן, את אסטרטגיית Power GX. רוב המסמך, בן 35 עמודים, עוסק בביטחון אנרגטי: אספקת דלקים, אנרגיה גרעינית וטורבינות רוח בים. פרק אחד עוסק בתאים סולאריים מפרובסקיט, טכנולוגיה של שכבה דקה שאפשר להדפיס על פלסטיק גמיש, ושיפן רואה בה תעשייה מקומית.",
+        "היעדים מפורטים. האסטרטגיה מכנה את 2027 שנת ההתקנה הראשונה של פרובסקיט, השנה שבה אמור להתחיל ייצור המוני מלא של תאים ביריעות. היא קובעת את חמש השנים מ־2027 כתקופת התקנה מרוכזת, עם לפחות 20,000 אתרים בשלוש השנים הראשונות, בעיקר מבני ציבור ותשתיות. היא מכוונת ל־5 ג׳יגה־ואט על מבני ציבור ותשתיות עד 2035, ולכ־20 ג׳יגה־ואט בכל המדינה עד 2040. הממשלה מתכננת לפרסם תוכניות התקנה לבניינים שלה עד אביב 2027, ותוכנית רחבה יותר לרשויות מקומיות ולתשתיות עד קיץ 2027.",
+        "אלה יעדים, לא הזמנות. האסטרטגיה מבטיחה להרחיב את התמיכה בביקוש הראשוני, אבל לא אומרת כמה מתוך 20,000 האתרים ממומנים. התקציב של משרד הסביבה למודלים של התקנת פרובסקיט בשנת הכספים 2026 הוא 7 מיליארד ין, לפי החוקר של SPFI, שקרא את חוברת התקציב של המשרד. האסטרטגיה גם אומרת שהממשלה תבחן מחדש כללים שמאטים התקנה, ובהם התקנים לסולארי שמשולב בחומרי בנייה.",
+        "הפרויקטים המסחריים הראשונים קטנים. ב־15 בדצמבר הודיעו חברת החשמל של טוקיו וקבוצת סנקו על 39 יריעות מתוצרת Sekisui Solar Film, שהותקנו בתוך לוחות החזית בצד המזרחי של קומות 8 עד 13 בבניין Osaka SIF, בן 13 הקומות. ההודעה לא נותנת נתון בקילו־ואט, לא שטח ולא ייצור צפוי. היריעות בנויות כך שאפשר להחליף אותן מתוך הבניין.",
+        "בפוקואוקה מסרה החברה המקומית שין־אידמיטסו שיריעות פרובסקיט הותקנו בין 1 ל־20 בדצמבר על מתחם מסחרי של Aeon Kyushu, ‏Iina Terrace Kashiihama, בתמיכת משרד הסביבה ועיריית פוקואוקה. ‏Business Next, בהסתמך על Nikkei Asia, דיווח על 96 יריעות בשטח של כ־260 מ״ר עם הספק של 10.56 קילו־ואט, שיתחילו לייצר ב־9 בינואר 2027 ויכסו כ־2.6% מצריכת החשמל השנתית של המתחם. החוקר של SPFI מדווח שהעדכון של Aeon עצמה מ־23 בדצמבר נותן את אותם 10.56 קילו־ואט. אלה נתונים צפויים, לא מדידות.",
+        "בשביל ישראל, החלק המעניין הוא סדר הצעדים. יפן בונה ביקוש קודם כול על הבניינים שלה, בזמן שהמפעלים מגדילים ייצור, ובמקביל כותבת מדריכי התקנה ושינויי כללים. לישראל אין קו ייצור של פרובסקיט ואין יעד לסולארי משולב בבניינים, ולכן הלקח השימושי יותר הוא השיטה: לפרסם רשימה של גגות וקירות ציבוריים, לקבוע מספר, ולדווח מה הותקן.",
+        "מה SPFI עוד לא יודעת: מה ההספק של הקיר באוסקה; כמה מתוך יעד 20,000 האתרים ממומן; איך היריעות מחזיקות אחרי כמה שנים של שמש, חום ולחות; ואיך הממשלה תספור אתר, לפי בניין או לפי התקנה."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/index.html",
+        "name": "Cabinet Secretariat — GX Implementation Council, Power GX Strategy adopted 21 Dec 2026 (Japanese; SPFI read the strategy text, section III 2(1), printed pp. 11-12)"
+      },
+      {
+        "url": "https://www.tepco.co.jp/press/release/2026/1673800_21588.html",
+        "name": "TEPCO — film perovskite solar cells installed at the Senko Group's Osaka SIF Building, 15 Dec 2026 (Japanese)"
+      },
+      {
+        "url": "https://www.logi-today.com/1034627",
+        "name": "LogiToday — Shin-Idemitsu installs film perovskite at Iina Terrace Kashiihama, 21 Dec 2026 (Japanese)"
+      },
+      {
+        "url": "https://www.bnext.com.tw/article/93611/aeon-perovskite-solar-mall",
+        "name": "Business Next — Aeon's Fukuoka perovskite installation, citing Nikkei Asia, 22 Dec 2026 (Chinese)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "status",
+        "title": {
+          "en": "Japan's perovskite targets and what is built so far",
+          "he": "יעדי הפרובסקיט של יפן ומה נבנה עד עכשיו"
+        },
+        "subtitle": {
+          "en": "Targets from the Power GX Strategy, 21 December 2026; installations as announced",
+          "he": "יעדים מאסטרטגיית Power GX, ‏21 בדצמבר 2026; התקנות כפי שהוכרזו"
+        },
+        "items": [
+          {
+            "group": {
+              "en": "Government targets",
+              "he": "יעדי הממשלה"
+            },
+            "name": {
+              "en": "Concentrated deployment, first three years",
+              "he": "התקנה מרוכזת, שלוש השנים הראשונות"
+            },
+            "date": {
+              "en": "FY2027 to FY2029",
+              "he": "שנות הכספים 2027 עד 2029"
+            },
+            "status": {
+              "en": "Target",
+              "he": "יעד"
+            },
+            "tone": "context",
+            "facts": [
+              {
+                "label": {
+                  "en": "Sites",
+                  "he": "אתרים"
+                },
+                "value": {
+                  "en": "at least 20,000",
+                  "he": "לפחות 20,000"
+                }
+              }
+            ],
+            "statusNote": {
+              "en": "Mainly public facilities and infrastructure",
+              "he": "בעיקר מבני ציבור ותשתיות"
+            }
+          },
+          {
+            "group": {
+              "en": "Government targets",
+              "he": "יעדי הממשלה"
+            },
+            "name": {
+              "en": "Public facilities and infrastructure",
+              "he": "מבני ציבור ותשתיות"
+            },
+            "date": {
+              "en": "By 2035",
+              "he": "עד 2035"
+            },
+            "status": {
+              "en": "Target",
+              "he": "יעד"
+            },
+            "tone": "context",
+            "facts": [
+              {
+                "label": {
+                  "en": "Capacity",
+                  "he": "הספק"
+                },
+                "value": {
+                  "en": "5 GW",
+                  "he": "‏5 ג׳יגה־ואט"
+                }
+              }
+            ]
+          },
+          {
+            "group": {
+              "en": "Government targets",
+              "he": "יעדי הממשלה"
+            },
+            "name": {
+              "en": "Nationwide",
+              "he": "בכל המדינה"
+            },
+            "date": {
+              "en": "By 2040",
+              "he": "עד 2040"
+            },
+            "status": {
+              "en": "Target",
+              "he": "יעד"
+            },
+            "tone": "context",
+            "facts": [
+              {
+                "label": {
+                  "en": "Capacity",
+                  "he": "הספק"
+                },
+                "value": {
+                  "en": "about 20 GW",
+                  "he": "כ־20 ג׳יגה־ואט"
+                }
+              }
+            ]
+          },
+          {
+            "group": {
+              "en": "Built so far",
+              "he": "מה נבנה עד עכשיו"
+            },
+            "name": {
+              "en": "Osaka SIF Building wall",
+              "he": "קיר בניין Osaka SIF"
+            },
+            "date": {
+              "en": "Announced 15 Dec 2026",
+              "he": "הוכרז ב־15 בדצמבר 2026"
+            },
+            "status": {
+              "en": "Installed",
+              "he": "הותקן"
+            },
+            "tone": "in-force",
+            "facts": [
+              {
+                "label": {
+                  "en": "Modules",
+                  "he": "יריעות"
+                },
+                "value": {
+                  "en": "39",
+                  "he": "39"
+                }
+              },
+              {
+                "label": {
+                  "en": "Capacity",
+                  "he": "הספק"
+                },
+                "value": {
+                  "en": "not published",
+                  "he": "לא פורסם"
+                }
+              }
+            ]
+          },
+          {
+            "group": {
+              "en": "Built so far",
+              "he": "מה נבנה עד עכשיו"
+            },
+            "name": {
+              "en": "Iina Terrace Kashiihama roof, Fukuoka",
+              "he": "גג Iina Terrace Kashiihama, פוקואוקה"
+            },
+            "date": {
+              "en": "Installed 1 to 20 Dec 2026",
+              "he": "הותקן בין 1 ל־20 בדצמבר 2026"
+            },
+            "status": {
+              "en": "Installed",
+              "he": "הותקן"
+            },
+            "tone": "in-force",
+            "facts": [
+              {
+                "label": {
+                  "en": "Capacity",
+                  "he": "הספק"
+                },
+                "value": {
+                  "en": "10.56 kW, reported",
+                  "he": "10.56 קילו־ואט, לפי דיווח"
+                }
+              },
+              {
+                "label": {
+                  "en": "Generation",
+                  "he": "ייצור"
+                },
+                "value": {
+                  "en": "from 9 Jan 2027",
+                  "he": "מ־9 בינואר 2027"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Power GX Strategy (Cabinet Secretariat); TEPCO, 15 Dec 2026; Business Next, 22 Dec 2026",
+              "he": "אסטרטגיית Power GX (מזכירות הממשלה); ‏TEPCO, ‏15 בדצמבר 2026; ‏Business Next, ‏22 בדצמבר 2026"
+            },
+            "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/index.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ketura-solar-cleaning-service",
     "topic": "industry",
     "title": {
@@ -19221,6 +19915,149 @@
               "he": "Utility Dive על Lazard, ‏16 ביולי 2026"
             },
             "url": "https://www.utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smartflower-solar-tracker-what-you-buy",
+    "topic": "industry",
+    "title": {
+      "en": "A solar array that opens like a flower: what you are buying besides electricity",
+      "he": "מערך סולארי שנפתח כמו פרח: מה קונים מלבד חשמל"
+    },
+    "excerpt": {
+      "en": "SmartFlower is a 2.5 kWp solar unit that unfolds each morning, follows the sun and folds at night. It makes a visible teaching object for a campus or a visitor centre. As a way to buy cheap kilowatt-hours, it has to compete with a plain fixed array or a shade canopy.",
+      "he": "SmartFlower היא יחידה סולארית של 2.5 קילו־ואט־שיא שנפתחת בכל בוקר, עוקבת אחרי השמש ומתקפלת בלילה. היא אובייקט לימודי בולט לקמפוס או למרכז מבקרים. כדרך לקנות קילו־ואט־שעה זול, היא צריכה להתחרות במערך קבוע פשוט או בסככת צל."
+    },
+    "body": {
+      "en": [
+        "At Connecticut College, a solar unit beside Woodworth House opens each morning, turns to follow the sun through the day and folds up at night. The college expected it to make about 5,000 kWh a year, about 40% of the building's electricity, when it announced the unit in November 2023. Students paid for it with $35,000 from a fund run by the student government. The 5,000 kWh is an estimate, not a meter reading.",
+        "The maker, SmartFlower, rates the standard unit at 2.5 kWp of panel capacity and expects 4,000 to 6,500 kWh a year, depending on region and weather. The unit weighs about 700 kg. It folds into a first safety position in winds above about 50 km/h and a second above about 65 km/h. The company does not list a price on its specification page and sells through a site visit.",
+        "Tracking the sun on two axes lets a panel catch more light than a fixed one at the same site. It does not make the cells more efficient. A yield figure only means something next to a fixed system of the same size, facing the same way, on the same site, and the motors, the wind stops and any repair time count against it.",
+        "So the useful question is what the buyer wants. A university or a visitor centre may want a teaching object that people notice, which a fixed rack on a roof never is. A homeowner after the cheapest kilowatt-hour is buying something else. A fixed canopy over a seating area could give both electricity and shade with fewer moving parts.",
+        "For a public building in Israel, SPFI would put a SmartFlower and a shaded seating canopy in the same brief and ask both to bid on the whole job: yearly net electricity, service cost over the system's life, and what the site gets besides power.",
+        "What SPFI does not know yet: the measured yearly output of the Connecticut College unit; the installed price in Israel; how often units stop for wind or repair; and how the tracker's output compares with a fixed array of the same size at the same site."
+      ],
+      "he": [
+        "בקולג׳ קונטיקט, יחידה סולארית ליד Woodworth House נפתחת בכל בוקר, מסתובבת אחרי השמש במשך היום ומתקפלת בלילה. הקולג׳ ציפה שהיא תייצר כ־5,000 קוט״ש בשנה, כ־40% מהחשמל של הבניין, כשהודיע עליה בנובמבר 2023. הסטודנטים מימנו אותה ב־35,000 דולר מקרן שמנהלת אגודת הסטודנטים. ה־5,000 קוט״ש הם הערכה, לא קריאת מונה.",
+        "היצרנית, SmartFlower, מדרגת את היחידה הרגילה ב־2.5 קילו־ואט־שיא של פאנלים, ומצפה ל־4,000 עד 6,500 קוט״ש בשנה, לפי האזור ומזג האוויר. היחידה שוקלת כ־700 ק״ג. היא נכנסת למצב בטיחות ראשון ברוח של יותר מכ־50 קמ״ש ולמצב שני ביותר מכ־65 קמ״ש. החברה לא מפרסמת מחיר בדף המפרט ומוכרת אחרי ביקור באתר.",
+        "מעקב אחרי השמש בשני צירים מאפשר לפאנל לקלוט יותר אור מפאנל קבוע באותו מקום. הוא לא הופך את התאים ליעילים יותר. נתון ייצור משמעותי רק לצד מערכת קבועה באותו גודל, באותו כיוון ובאותו אתר, והמנועים, עצירות הרוח וזמן התיקונים נספרים נגדו.",
+        "לכן השאלה המועילה היא מה הקונה רוצה. אוניברסיטה או מרכז מבקרים עשויים לרצות אובייקט לימודי שאנשים שמים לב אליו, מה שמתקן קבוע על גג אף פעם לא יהיה. בעל בית שמחפש את הקילו־ואט־שעה הזול ביותר קונה משהו אחר. סככה קבועה מעל אזור ישיבה יכולה לתת גם חשמל וגם צל, עם פחות חלקים נעים.",
+        "במבנה ציבור בישראל, SPFI הייתה מכניסה SmartFlower וסככת צל עם מקומות ישיבה לאותו מכרז, ומבקשת מהשתיים להציע מחיר על כל העבודה: חשמל נטו בשנה, עלות שירות לאורך חיי המערכת, ומה האתר מקבל מלבד חשמל.",
+        "מה SPFI עוד לא יודעת: מה הייצור השנתי הנמדד של היחידה בקולג׳ קונטיקט; מה המחיר המותקן בישראל; כמה פעמים יחידות נעצרות בגלל רוח או תיקון; ואיך הייצור של העוקב משתווה למערך קבוע באותו גודל באותו אתר."
+      ]
+    },
+    "type": {
+      "en": "Technology explained",
+      "he": "טכנולוגיה בגובה העיניים"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.conncoll.edu/news/news-archive/2023/smartflower/",
+        "name": "Connecticut College — solar SmartFlower blooms at Conn, 20 Nov 2023"
+      },
+      {
+        "url": "https://smartflower.com/tech-specs",
+        "name": "SmartFlower — technical specifications, checked Dec 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "figures",
+        "title": {
+          "en": "SmartFlower: the claims and what backs them",
+          "he": "SmartFlower: הטענות ועל מה הן נשענות"
+        },
+        "subtitle": {
+          "en": "All figures are estimates or maker specifications, not meter readings",
+          "he": "כל הנתונים הם הערכות או מפרט של היצרן, לא קריאות מונה"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Maker's specification",
+              "he": "מפרט היצרן"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "2.5 kWp",
+                  "he": "2.5 קילו־ואט־שיא"
+                },
+                "label": {
+                  "en": "Panel capacity",
+                  "he": "הספק הפאנלים"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "4,000 to 6,500 kWh",
+                  "he": "4,000 עד 6,500 קוט״ש"
+                },
+                "label": {
+                  "en": "Expected each year, by region",
+                  "he": "צפוי בכל שנה, לפי אזור"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "about 700 kg",
+                  "he": "כ־700 ק״ג"
+                },
+                "label": {
+                  "en": "Weight",
+                  "he": "משקל"
+                },
+                "tone": "context"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Connecticut College unit, 2023",
+              "he": "היחידה בקולג׳ קונטיקט, 2023"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "about 5,000 kWh",
+                  "he": "כ־5,000 קוט״ש"
+                },
+                "label": {
+                  "en": "College's yearly estimate, about 40% of the building",
+                  "he": "הערכה שנתית של הקולג׳, כ־40% מהבניין"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "$35,000",
+                  "he": "35,000 דולר"
+                },
+                "label": {
+                  "en": "Funding from the student fund",
+                  "he": "מימון מקרן הסטודנטים"
+                },
+                "tone": "accent"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "SmartFlower specifications; Connecticut College, 20 Nov 2023",
+              "he": "מפרט SmartFlower; ‏Connecticut College, ‏20 בנובמבר 2023"
+            },
+            "url": "https://smartflower.com/tech-specs"
           }
         ]
       }
@@ -29203,6 +30040,190 @@
               "he": "Perovskite-Info, ‏26 ביוני 2025"
             },
             "url": "https://www.perovskite-info.com/gcl-launches-gw-scale-perovskite-tandem-module-manufacturing-facility"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tarim-desert-highway-solar-pumps-shelterbelt",
+    "topic": "environment",
+    "title": {
+      "en": "Solar pumps keep a green belt alive along a desert highway in China. The water question is still open",
+      "he": "משאבות סולאריות שומרות על חגורה ירוקה לאורך כביש מדבר בסין. שאלת המים עדיין פתוחה"
+    },
+    "excerpt": {
+      "en": "Along the 522-km Tarim Desert Highway, 86 small solar plants now run the wells that water a strip of trees holding back the sand. The switch from diesel is reported to save about 1,000 tonnes of fuel a year. What it does to the groundwater is not reported.",
+      "he": "לאורך כביש המדבר טארים, באורך 522 ק״מ, 86 תחנות סולאריות קטנות מפעילות היום את הבארות שמשקות רצועת עצים שעוצרת את החול. לפי הדיווחים, המעבר מדיזל חוסך כ־1,000 טונות דלק בשנה. מה הוא עושה למי התהום לא מדווח."
+    },
+    "body": {
+      "en": [
+        "The Tarim Desert Highway crosses the Taklamakan Desert in Xinjiang for 522 km. To stop dunes from burying it, a belt of drought-tolerant trees and shrubs runs beside the road, covering more than 3,100 hectares, and that belt needs water from wells. For years the well pumps ran on diesel.",
+        "Around 2022, PetroChina's Tarim Oilfield branch, which runs the road's upkeep, moved the pumps to solar. It built 86 small solar plants with a combined 3,540 kW, and all 109 wells along the road now pump with electricity from them, China's State Council information office reported in June 2024. By then the plants had produced more than 5 million kWh. The operator expects the change to cut diesel use by about 1,000 tonnes and carbon dioxide by about 3,410 tonnes a year.",
+        "The panels do not power the traffic and are not part of the road surface. Their job is narrow: run the pumps that keep the shelterbelt alive. That makes this a clean energy story about one load, irrigation, not a claim that the highway itself runs on the sun.",
+        "The harder question sits under the panels. The trees live on groundwater from the Tarim Basin, where rain is scarce. Research from Xinjiang University has found that groundwater in the basin is being overused, Dialogue Earth reported in 2024. Swapping a diesel pump for a solar one cleans up the energy, but it does not change how much water the belt draws, and cheaper pumping can even make it easier to draw more. Dust is a practical cost too: sand on the panels can cut output by up to 30%, Dialogue Earth quoted Wang Yankui as saying, and washing them takes water.",
+        "For Israel, the comparison is with pumping loads in the Negev and the Arava, where wells, drip lines and remote sites already run on diesel or long power lines. Solar pumps are mature. What a fair test should measure is the cost of pumping and upkeep before and after, the groundwater level and salinity, and how often sand closes the road.",
+        "What SPFI does not know yet: how much water the shelterbelt uses each year and whether that has changed since the switch; the groundwater trend along the road; how often the panels are cleaned and with how much water; and the measured output of the 86 plants each year."
+      ],
+      "he": [
+        "כביש המדבר טארים חוצה את מדבר טקלמקאן שבשינג׳יאנג לאורך 522 ק״מ. כדי שהדיונות לא יקברו אותו, לאורך הכביש עוברת חגורה של עצים ושיחים שעמידים לבצורת, על פני יותר מ־3,100 הקטאר, והחגורה הזו צריכה מים מבארות. במשך שנים המשאבות של הבארות פעלו על דיזל.",
+        "בסביבות 2022 העביר סניף טארים של PetroChina, שאחראי על תחזוקת הכביש, את המשאבות לסולארי. הוא בנה 86 תחנות סולאריות קטנות בהספק כולל של 3,540 קילו־ואט, וכל 109 הבארות לאורך הכביש שואבות היום בחשמל מהן, כך דיווח משרד המידע של מועצת המדינה בסין ביוני 2024. עד אז ייצרו התחנות יותר מ־5 מיליון קוט״ש. המפעיל מצפה שהשינוי יקטין את צריכת הדיזל בכ־1,000 טונות ואת פליטות הפחמן הדו־חמצני בכ־3,410 טונות בשנה.",
+        "הפאנלים לא מזינים את התנועה ואינם חלק ממשטח הכביש. התפקיד שלהם צר: להפעיל את המשאבות ששומרות על החגורה הירוקה. לכן זה סיפור על אנרגיה נקייה לצרכן אחד, השקיה, ולא טענה שהכביש עצמו פועל על שמש.",
+        "השאלה הקשה יותר נמצאת מתחת לפאנלים. העצים חיים על מי תהום מאגן טארים, שבו גשם נדיר. מחקר מאוניברסיטת שינג׳יאנג מצא שיש שאיבת יתר של מי התהום באגן, כך דיווח Dialogue Earth ב־2024. החלפת משאבת דיזל במשאבה סולארית מנקה את האנרגיה, אבל לא משנה כמה מים החגורה שואבת, ושאיבה זולה יותר אפילו יכולה להקל על שאיבה של יותר מים. גם אבק הוא עלות מעשית: חול על הפאנלים יכול להוריד את הייצור בעד 30%, כך ציטט Dialogue Earth את וואנג יאנקוי, והשטיפה שלהם דורשת מים.",
+        "בשביל ישראל, ההשוואה היא לעומסי שאיבה בנגב ובערבה, שבהם בארות, קווי טפטוף ואתרים מרוחקים כבר פועלים על דיזל או על קווי חשמל ארוכים. משאבות סולאריות הן טכנולוגיה בשלה. מה שמבחן הוגן צריך למדוד הוא את עלות השאיבה והתחזוקה לפני ואחרי, את מפלס מי התהום ואת המליחות שלהם, וכמה פעמים החול סוגר את הכביש.",
+        "מה SPFI עוד לא יודעת: כמה מים החגורה הירוקה צורכת בכל שנה והאם זה השתנה מאז המעבר; מה המגמה של מי התהום לאורך הכביש; כמה פעמים מנקים את הפאנלים ובכמה מים; ומה הייצור הנמדד של 86 התחנות בכל שנה."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://english.www.gov.cn/news/202406/14/content_WS666ba4ebc6d0868f4e8e818e.html",
+        "name": "State Council of China — China's first zero-carbon desert highway, Jun 2024"
+      },
+      {
+        "url": "https://dialogue.earth/en/digest/solar-panels-power-afforestation-in-xinjiang-desert/",
+        "name": "Dialogue Earth — solar panels power afforestation in Xinjiang desert, 20 Jun 2024"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "kind": "figures",
+        "title": {
+          "en": "The Tarim highway shelterbelt in numbers",
+          "he": "החגורה הירוקה של כביש טארים במספרים"
+        },
+        "subtitle": {
+          "en": "Operator's figures, reported June 2024",
+          "he": "נתוני המפעיל, כפי שדווחו ביוני 2024"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "The road and the belt",
+              "he": "הכביש והחגורה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "522 km",
+                  "he": "522 ק״מ"
+                },
+                "label": {
+                  "en": "Highway length",
+                  "he": "אורך הכביש"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "over 3,100 ha",
+                  "he": "יותר מ־3,100 הקטאר"
+                },
+                "label": {
+                  "en": "Shelterbelt watered by wells",
+                  "he": "חגורה ירוקה שמושקית מבארות"
+                },
+                "tone": "context"
+              },
+              {
+                "value": {
+                  "en": "109",
+                  "he": "109"
+                },
+                "label": {
+                  "en": "Wells now pumping on solar power",
+                  "he": "בארות ששואבות היום בחשמל סולארי"
+                },
+                "tone": "context"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "The solar plants",
+              "he": "התחנות הסולאריות"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "86",
+                  "he": "86"
+                },
+                "label": {
+                  "en": "Small solar plants",
+                  "he": "תחנות סולאריות קטנות"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "3,540 kW",
+                  "he": "3,540 קילו־ואט"
+                },
+                "label": {
+                  "en": "Combined capacity",
+                  "he": "הספק כולל"
+                },
+                "tone": "accent"
+              },
+              {
+                "value": {
+                  "en": "over 5 million kWh",
+                  "he": "יותר מ־5 מיליון קוט״ש"
+                },
+                "label": {
+                  "en": "Generated by June 2024",
+                  "he": "יוצרו עד יוני 2024"
+                },
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Expected savings each year",
+              "he": "חיסכון צפוי בכל שנה"
+            },
+            "items": [
+              {
+                "value": {
+                  "en": "about 1,000 t",
+                  "he": "כ־1,000 טונות"
+                },
+                "label": {
+                  "en": "Diesel",
+                  "he": "דיזל"
+                },
+                "tone": "second"
+              },
+              {
+                "value": {
+                  "en": "about 3,410 t",
+                  "he": "כ־3,410 טונות"
+                },
+                "label": {
+                  "en": "Carbon dioxide",
+                  "he": "פחמן דו־חמצני"
+                },
+                "tone": "second"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "State Council of China, June 2024",
+              "he": "מועצת המדינה של סין, יוני 2024"
+            },
+            "url": "https://english.www.gov.cn/news/202406/14/content_WS666ba4ebc6d0868f4e8e818e.html"
           }
         ]
       }
