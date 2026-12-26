@@ -140,7 +140,7 @@
 .chart-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .chart-tooltip{position:absolute;z-index:5;inset-inline:12px;max-width:calc(100% - 24px);padding:10px 12px;color:#fff;background:#173c31;border-radius:5px;font-size:.8rem;box-shadow:0 4px 14px #0003;pointer-events:none;overflow-wrap:anywhere}
 .spfi-chart [data-chart-point]{cursor:pointer;touch-action:manipulation}
-.spfi-chart [data-chart-point]:focus-visible{outline:2px solid #153eeb;outline-offset:3px}
+.spfi-chart [data-chart-point]:focus-visible{outline:2px solid var(--blue,#075940);outline-offset:3px}
 .chart-original{max-width:100%;height:auto}
 .legacy-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.77rem;margin-block:8px 12px}
 .legacy-legend span::before{content:'';display:inline-block;width:9px;height:9px;background:var(--lc,#17664d);margin-inline-end:5px}
