@@ -44,6 +44,8 @@ export function renderArticleBody(article,lang='en'){
   return out+escape(value.slice(offset));
  };
  const paragraphs=article.body?.[lang]||[];
+ // Optional sentence after a paragraph that links to one of SPFI's own data pages, such as the solar tracker.
+ const toolLinks=after=>(article.toolLinks||[]).filter(x=>x.afterParagraph===after&&local(x.label,lang)&&safeURL(local(x.url,lang))).map(x=>`<p class="article-tool-link">${escape(local(x.before,lang))}<a href="${escape(safeURL(local(x.url,lang)))}">${escape(local(x.label,lang))}</a>${escape(local(x.after,lang))}</p>`).join('');
  const figures=after=>(article.images||[]).filter(x=>x.afterParagraph===after&&x.rights?.status==='cleared'&&(x.chartImage||(local(x.alt,lang)&&safeURL(x.src)))).map(x=>{
   if(x.chartImage)return articleChart(x,lang);
   // Relative images remain relative to this site's origin, not the production domain.
@@ -54,7 +56,7 @@ export function renderArticleBody(article,lang='en'){
  }).join('');
  const glossary=terms.size?`<details class="article-glossary"><summary>${lang==='he'?'מונחים בכתבה':'Words in this story'} (${terms.size})</summary><dl>${[...terms.values()].map(x=>`<dt>${escape(local(x.term,lang))}</dt><dd>${escape(local(x.definition,lang))}</dd>`).join('')}</dl></details>`:'';
  const tables=after=>(article.charts||[]).filter(x=>x.afterParagraph===after).map(x=>articleChart(x,lang)).join('')+(article.tables||[]).filter(x=>x.afterParagraph===after).map(x=>articleTable(x,lang)).join('');
- return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${tables(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${figures(i+1)}${tables(i+1)}`).join('')}${mapLinks(article,lang)}${glossary}`;
+ return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${tables(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${toolLinks(i+1)}${figures(i+1)}${tables(i+1)}`).join('')}${mapLinks(article,lang)}${glossary}`;
 }
 export function bindArticleInteractions(root, article, language){
  bindArticleCharts(root,language);

@@ -168,3 +168,4 @@
 [dir=rtl] .spfi-chart .dot-value{unicode-bidi:plaintext}
 .legacy-bar-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(3em,auto)}
 .legacy-bar{max-width:100%}
+.article-tool-link{border-inline-start:3px solid var(--blue);padding-inline:14px 0;color:var(--muted,#4b5563)}.article-tool-link a{color:var(--blue);font-weight:600}
