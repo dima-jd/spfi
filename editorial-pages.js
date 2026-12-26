@@ -8,7 +8,7 @@ export const editorialPages={
  sponsored:{en:'Sponsored',he:'תוכן ממומן'},
  press:{en:'Announcements',he:'הודעות רשמיות'},
  popular:{en:'Editor’s picks',he:'בחירת העורך'},
- learn:{en:'Solar, explained',he:'סולארי, בפשטות'},
+ learn:{en:'Solar, explained',he:'סולארי, בפשטות',seoTitle:{en:'Solar energy in Israel, explained simply',he:'אנרגיה סולארית בישראל, בפשטות'}},
  organisations:{en:'Organisations working with solar',he:'ארגונים העוסקים באנרגיה סולארית'},
  about:{en:'About SPFI',he:'אודות SPFI'}
 };

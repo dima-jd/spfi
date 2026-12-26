@@ -12,8 +12,8 @@ const NOSCRIPT={
  en:'<noscript><p>Without JavaScript, this list shows the calendar as it stood when the page was last built. Upcoming and past dates are not updated while you read. The same issuer records are in the calendar data file.</p></noscript>',
  he:'<noscript><p>ללא JavaScript, הרשימה מציגה את לוח המועדים כפי שהיה כשהעמוד נבנה לאחרונה. המועדים הקרובים ומועדים שחלפו אינם מתעדכנים בזמן הקריאה. אותן רשומות מקור זמינות בקובץ הנתונים.</p></noscript>'};
 const OG={
- en:{title:'Tenders & deadlines — SPFI',locale:'en_US',alt:'he_IL'},
- he:{title:'מכרזים ומועדים — SPFI',locale:'he_IL',alt:'en_US'}};
+ en:{title:'Israel solar and storage tenders: deadlines and calls — SPFI',locale:'en_US',alt:'he_IL'},
+ he:{title:'מכרזי סולארי ואגירה בישראל: מועדים וקולות קוראים — SPFI',locale:'he_IL',alt:'en_US'}};
 for(const lang of ['en','he']){
  const f=join(root,lang,'tenders-deadlines','index.html');let s=readFileSync(f,'utf8');
  const body=renderCalendar(data,lang,new Date());
