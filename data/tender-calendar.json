@@ -118,7 +118,7 @@
       "time": null,
       "event": {
         "en": "mandatory digital tour coordination cutoff",
-        "he": "מועד אחרון לתיאום סיור דיגיטלי חובה"
+        "he": "מועד אחרון לתיאום סיור דיגיטלי (חובה)"
       },
       "issuer": {
         "en": "Netanya Municipality",
@@ -156,7 +156,7 @@
       "time": "11:00",
       "event": {
         "en": "optional contractor tour",
-        "he": "סיור קבלנים רשות"
+        "he": "סיור קבלנים (רשות)"
       },
       "issuer": {
         "en": "Rahat Economic Company",
@@ -415,7 +415,7 @@
       "time": "15:00",
       "event": {
         "en": "mandatory digital tour coordination cutoff",
-        "he": "מועד אחרון לתיאום סיור דיגיטלי חובה"
+        "he": "מועד אחרון לתיאום סיור דיגיטלי (חובה)"
       },
       "issuer": {
         "en": "Economic Company for Development of Sderot",
@@ -1128,11 +1128,11 @@
       "checkedDate": "2026-12-25",
       "status": {
         "en": "Issuer index only",
-        "he": "אינדוקס אתר המפרסם בלבד"
+        "he": "מידע מאינדקס החיפוש של אתר המפרסם בלבד"
       },
       "notes": {
-        "en": "Indexed issuer page states 17 Feb 12:00; live page did not open in this check. Not a tender purchase.",
-        "he": "לפי אינדוקס אתר המפרסם המועד הוא 17 בפברואר בשעה 12:00; הדף החי לא נפתח בבדיקה זו. אין מדובר ברכישת מכרז."
+        "en": "Indexed issuer page states 17 Feb 12:00; live page did not open in this check. A grant call, not a procurement tender.",
+        "he": "לפי אינדקס החיפוש של אתר המפרסם המועד הוא 17 בפברואר בשעה 12:00; הדף החי לא נפתח בבדיקה זו. זה קול קורא למענקים, לא מכרז לרכישת ציוד או שירותים."
       },
       "operative": true,
       "story": {

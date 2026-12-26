@@ -23,7 +23,7 @@
           },
           "label": {
             "en": "Solar under examination",
-            "he": "סולארי שנבחן"
+            "he": "הספק סולארי שנבחן"
           },
           "tone": "accent"
         },
@@ -45,7 +45,7 @@
           },
           "label": {
             "en": "Batteries at seven sites, for resilience",
-            "he": "סוללות בשבעה אתרים, לחוסן"
+            "he": "קיבולת אגירה בשבעה אתרים, לחוסן עירוני"
           },
           "tone": "accent",
           "note": {
@@ -68,7 +68,7 @@
           },
           "label": {
             "en": "Yearly use of city meters, 2023 to 2025",
-            "he": "צריכה שנתית של מוני העירייה, 2023 עד 2025"
+            "he": "צריכת החשמל השנתית הממוצעת שנמדדה במוני העירייה, 2023 עד 2025"
           },
           "tone": "second"
         },
@@ -79,7 +79,7 @@
           },
           "label": {
             "en": "Discount on the generation tariff; highest wins",
-            "he": "הנחה על תעריף הייצור; הגבוהה זוכה"
+            "he": "הנחה על תעריף הייצור המשוקלל; ההנחה הגבוהה ביותר זוכה"
           },
           "tone": "second"
         },
