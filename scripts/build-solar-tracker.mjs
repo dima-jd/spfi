@@ -100,6 +100,18 @@ add({kind:'columns',unit:b('MW','מגה־ואט'),
  sources:[link('register')],
  alt:b(`Solar at facilities combined with storage, January to October: ${fmt(JO(2024,'storagePairedPV'))} MW in 2024, ${fmt(JO(2025,'storagePairedPV'))} in 2025, ${fmt(JO(2026,'storagePairedPV'))} in 2026.`,`סולארי במתקנים משולבי אגירה, ינואר עד אוקטובר: ${fmt(JO(2024,'storagePairedPV'))} מגה־ואט ב־2024, ${fmt(JO(2025,'storagePairedPV'))} ב־2025, ${fmt(JO(2026,'storagePairedPV'))} ב־2026.`)});
 
+// 6b. Battery floor from named sites
+const BS=src.batterySites, byOwner={};for(const x of BS.sites)byOwner[x.owner]=(byOwner[x.owner]||0)+x.mwh;
+const OWN={'Enlight':'אנלייט','Energix':'אנרג׳יקס','Doral':'דוראל','Shikun & Binui Energy':'שיכון ובינוי אנרגיה','Prime Energy':'פריים אנרג׳י','Meshek Energy':'משק אנרגיה'};
+const ownRows=Object.entries(byOwner).sort((a,b)=>b[1]-a[1]);
+add({kind:'bars',unit:b('MWh','מגה־ואט־שעה'),
+ title:b(`At least ${fmt(BS.totalMWh/1000,1)} GWh of batteries at ${BS.sites.length} named sites`,`לפחות ${fmt(BS.totalMWh/1000,1)} ג׳יגה־ואט־שעה של סוללות ב־${BS.sites.length} אתרים מזוהים`),
+ subtitle:b('Battery capacity at solar-plus-storage sites their owners report as operating, by owner, MWh','קיבולת סוללות באתרי סולארי ואגירה שבעליהם מדווחים שהם פועלים, לפי בעלים, מגה־ואט־שעה'),
+ groups:[{bars:ownRows.map(([o,v],i)=>({name:b(o,OWN[o]||o),value:Math.round(v),display:b(fmt(v),fmt(v)),detail:b(`${BS.sites.filter(x=>x.owner===o).length} sites`,`${BS.sites.filter(x=>x.owner===o).length} אתרים`),tone:i===0?'accent':'context'}))}],
+ note:b(`A floor, not a national total: the list misses sites, and some owners report more in their own filings. Figures are the owners' or installers' own, gross; SPFI checked a sample against the owners' pages. Not counted: 58 MWh at Nofar's Phoenicia, connected but not confirmed in commercial operation, behind-the-meter systems and sites still commissioning.`,`רצפה, לא סך ארצי: ברשימה חסרים אתרים, וחלק מהבעלים מדווחים על יותר בדיווחים שלהם. הנתונים הם של הבעלים או המתקינים, ברוטו; SPFI בדקה מדגם מול דפי הבעלים. לא נספרו: 58 מגה־ואט־שעה באתר פניציה של נופר, שחובר אך הפעלתו המסחרית לא אושרה, מערכות מאחורי המונה ואתרים שעדיין בהרצה.`),
+ sources:[link('batterysites')],
+ alt:b(`Battery capacity at ${BS.sites.length} named operating sites, by owner: ${ownRows.map(([o,v])=>`${o} ${fmt(v)} MWh`).join(', ')}; at least ${fmt(BS.totalMWh)} MWh in all.`,`קיבולת סוללות ב־${BS.sites.length} אתרים פועלים מזוהים, לפי בעלים: ${ownRows.map(([o,v])=>`${OWN[o]||o} ${fmt(v)} מגה־ואט־שעה`).join(', ')}; לפחות ${fmt(BS.totalMWh)} מגה־ואט־שעה בסך הכול.`)});
+
 // 7. Awards
 add({kind:'status',
  title:b('Three awards set 1,865 MW; none is operating yet','שלוש זכיות קובעות 1,865 מגה־ואט; אף אחת עוד לא פועלת'),
@@ -109,8 +121,18 @@ add({kind:'status',
   {tone:'accent',date:b('Aug 2024','אוגוסט 2024'),name:b('Dimona solar field, second tender','שדה סולארי דימונה, מכרז שני'),status:b('Financed, not yet operating','מומן, עוד לא פועל'),facts:[{label:b('Size','היקף'),value:b('265 MW','265 מגה־ואט')},{label:b('Price','מחיר'),value:b('Below 6.5 agorot per kWh, 25 years','פחות מ־6.5 אגורות לקוט״ש, 25 שנה')}],statusNote:b('EDF Renewables; financial close 30 Apr 2026, power expected late 2028 or early 2029','EDF אנרגיות מתחדשות; סגירה פיננסית ב־30 באפריל 2026, חשמל צפוי בסוף 2028 או בתחילת 2029')},
   {tone:'second',date:b('12 Feb 2025','12 בפברואר 2025'),name:b('High-voltage battery tender, decision 70501','מכרז סוללות במתח עליון, החלטה 70501'),status:b('Awarded, not yet operating','הוענק, עוד לא פועל'),facts:[{label:b('Size','היקף'),value:b('1,500 MW, 11 plants','1,500 מגה־ואט, 11 מתקנים')},{label:b('Price','מחיר'),value:b('1.80 to 3.83 agorot per available kW','1.80 עד 3.83 אגורות לקו״ט זמין')}],statusNote:b('Paid monthly on capacity available in each half-hour; not a price per kWh','משולם מדי חודש לפי ההספק הזמין בכל חצי שעה; אינו מחיר לקוט״ש')}],
  note:b('Open tenders, land deals, framework agreements and connection quotas are not awards for a set amount of power and are left out. Prices as published, not adjusted for inflation.','מכרזים פתוחים, עסקאות קרקע, הסכמי מסגרת ומכסות חיבור אינם זכייה בכמות הספק מוגדרת ואינם כלולים. המחירים כפי שפורסמו, ללא תיאום לאינפלציה.'),
- sources:[link('dimona'),link('d70501')],
+ sources:[{label:{en:S.dimona.label.en,he:''},url:'https://spfi.co.il/en/article-dimona-edf-financial-close/'},{label:{en:'',he:S.dimona.label.he},url:'https://spfi.co.il/he/article-dimona-edf-financial-close/'},link('d70501')],
  alt:b('Ashalim PV3, 100 MW, Q3 2024, price not published; Dimona, 265 MW, August 2024, below 6.5 agorot per kWh; high-voltage batteries, 1,500 MW, February 2025, 1.80 to 3.83 agorot per available kW.','אשלים PV3, 100 מגה־ואט, רבעון 3 2024, מחיר לא פורסם; דימונה, 265 מגה־ואט, אוגוסט 2024, פחות מ־6.5 אגורות לקוט״ש; סוללות במתח עליון, 1,500 מגה־ואט, פברואר 2025, 1.80 עד 3.83 אגורות לקו״ט זמין.')});
+
+// 7b. Plan stages
+const STG=[['בבדיקה תכנונית','Under planning review','בבדיקה תכנונית'],['במילוי תנאים להפקדה','Meeting conditions before deposit','במילוי תנאים להפקדה'],['בהמתנה להכרעה','Awaiting a decision','בהמתנה להכרעה'],['בהפקדה','Deposited for objections','בהפקדה להתנגדויות'],['בהליך אישור','In the approval process','בהליך אישור'],['הופק נוסח אישור','Approved, publication pending','אושרה, הפרסום ממתין'],['פורסם לאישור','Approved and published','אושרה ופורסמה']];
+add({kind:'bars',
+ title:b(`${ag.plans-ag.approved} of the ${ag.plans} AgriPV plans are still in planning`,`${ag.plans-ag.approved} מתוך ${ag.plans} התוכניות האגרו־וולטאיות עדיין בתכנון`),
+ subtitle:b('Every plan in the Planning Administration AGRO register by its current stage, earliest first','כל תוכנית במרשם AGRO של מינהל התכנון לפי השלב הנוכחי שלה, מהמוקדם למאוחר'),
+ groups:[{bars:STG.map(([k,en,he],i)=>({name:b(en,he),value:ag.stages[k]||0,display:b(String(ag.stages[k]||0),String(ag.stages[k]||0)),tone:i>=5?'accent':'context'}))}],
+ note:b(`Stages as the register names them, read ${ag.readDateText.en}. Plans are counted, not hectares or megawatts.`,`השלבים כפי שהמרשם קורא להם, נקרא ב־${ag.readDateText.he}. נספרות תוכניות, לא דונמים או מגה־ואטים.`),
+ sources:[link('agro')],
+ alt:b(`AgriPV plans by stage: ${STG.map(([k,en])=>`${en} ${ag.stages[k]||0}`).join(', ')}.`,`תוכניות אגרו־וולטאיות לפי שלב: ${STG.map(([k,,he])=>`${he} ${ag.stages[k]||0}`).join(', ')}.`)});
 
 // 8. AgriPV approvals by year
 const AY=[2021,2022,2023,2024,2025,2026];
@@ -125,7 +147,7 @@ add({kind:'columns',
 for(const c of charts)writeFileSync(join(root,'assets/chart-data',c.id+'.json'),JSON.stringify(c,null,1)+'\n');
 const dataOut={title:b('SPFI Israel solar tracker','מעקב הסולארי של SPFI לישראל'),checkedDate:src.checkedDate,
  measures:b('Separate measures: solar entering commercial operation (MW), storage figures, state tender awards, and AgriPV plan approvals. They are not one total.','מדדים נפרדים: סולארי שנכנס להפעלה מסחרית (מגה־ואט), נתוני אגירה, זכיות במכרזי המדינה ואישורי תוכניות אגרו־וולטאיות. הם אינם סכום אחד.'),
- sources:S,pvMonthly:pv,pvYearly:years.map(y=>({year:y,mw:Math.round(tot[y]*1000)/1000,registerRows:rowsN(y),months:y===2026?'Jan-Oct':'Jan-Dec'})),agro:ag,charts:charts.map(c=>c.dataPath)};
+ sources:S,pvMonthly:pv,pvYearly:years.map(y=>({year:y,mw:Math.round(tot[y]*1000)/1000,registerRows:rowsN(y),months:y===2026?'Jan-Oct':'Jan-Dec'})),agro:ag,batterySites:src.batterySites,charts:charts.map(c=>c.dataPath)};
 writeFileSync(join(root,'data/solar-tracker.json'),JSON.stringify(dataOut,null,1)+'\n');
 const T={
  en:{title:'Israel solar tracker',desc:'Monthly solar connections, storage, state tender awards and AgriPV plan approvals in Israel, built from the official records with the source and date of every figure.',
@@ -133,16 +155,16 @@ const T={
   lede:'Israel\'s solar build-out, read from the official records: what entered operation, what storage exists, which state tenders were awarded and which AgriPV plans are approved. Each measure is kept apart, because an approved plan is not a built field and an award is not a working plant.',
   updated:'Updated',edition:'Register edition: October 2026',data:'Download the data (JSON)',
   readingsH:'Key readings',
-  readings:[`Solar connections fell ${drop}% in January to October 2026 against the same months of 2025.`,`The fall is in fields over 5 MW, down ${Math.abs(pc(big25,big26))}%. Systems of 15 to 100 kW rose ${pc(mid25,mid26)}%.`,`${agY(2026)} AgriPV site plans had their approval published in 2026, against ${agY(2025)} in 2025.`,'No official count of batteries connected since the end of 2024 has been published.'],
+  readings:[`Solar connections fell ${drop}% in January to October 2026 against the same months of 2025.`,`The fall is in fields over 5 MW, down ${Math.abs(pc(big25,big26))}%. Systems of 15 to 100 kW rose ${pc(mid25,mid26)}%.`,`${agY(2026)} AgriPV site plans had their approval published in 2026, against ${agY(2025)} in 2025.`,`No official count of batteries connected since the end of 2024 has been published; named sites add up to at least ${fmt(src.batterySites.totalMWh/1000,1)} GWh.`],
   sec:[['01','Solar connections','The Electricity Authority lists every connected renewable facility with the date it began commercial operation. SPFI sums the solar rows by month. The October 2026 edition, updated on 29 November 2026, is the latest.'],
    ['02','By system size','Comparing the same ten months of each year shows where the slowdown sits.'],
    ['03','Storage','Storage is the least documented series. The Authority\'s September 2025 report gives a national total for the end of 2024; since then, only individual additions and awards are on record.'],
    ['04','State tender awards',''],
    ['05','AgriPV planning','The Planning Administration\'s AGRO layer lists agrivoltaic plans and their status.']],
   unknownH:'What SPFI does not know yet',
-  unknown:'how much solar connected in November and December 2026, until the next register edition; how much battery capacity, in MW and MWh, has connected since the end of 2024; the exact winning prices at Ashalim PV3 and Dimona; and how many approved AgriPV plans have been built.',
+  unknown:'how much solar connected in November and December 2026, until the next register edition; how much battery capacity, in MW and MWh, is connected nationally, beyond the named sites; the exact winning prices at Ashalim PV3 and Dimona; and how many approved AgriPV plans have been built.',
   methodsH:'Method and sources',
-  methods:[['Solar connections','Sum of all photovoltaic rows in the Electricity Authority register by recorded date of commercial operation. Size bands set by SPFI.','register'],['Storage','National total from the Authority\'s sector report; the 1,500 MW award from decision 70501; solar combined with storage from the register, shown as a stand-in.','report'],['Tender awards','Awards that fix an amount of power, checked against the documents listed in SPFI\'s Dimona story and decision 70501.','dimona'],['AgriPV approvals','Approved site plans in the AGRO layer, by gazette publication date of the approval.','agro']],
+  methods:[['Solar connections','Sum of all photovoltaic rows in the Electricity Authority register by recorded date of commercial operation. Size bands set by SPFI.','register'],['Storage','National total from the Authority\'s sector report; the 1,500 MW award from decision 70501; solar combined with storage from the register, shown as a stand-in; the battery floor from owners\' and installers\' pages for 27 named sites, a sample checked by SPFI.','report'],['Tender awards','Awards that fix an amount of power, checked against the documents listed in SPFI\'s Dimona story and decision 70501.','dimona'],['AgriPV approvals','Approved site plans in the AGRO layer, by gazette publication date of the approval.','agro']],
   how:'When a new register edition is published, SPFI re-reads it and rebuilds the page. Later editions can change past months.',
   related:'Related reading',nav:['Home','Solar in numbers','Tenders & deadlines','Search'],other:'עברית',
   foot:'Independent, source-based reporting. Each official source is the authority for its own figures.'},
@@ -151,16 +173,16 @@ const T={
   lede:'הקמת הסולארי בישראל, מתוך הרשומות הרשמיות: מה נכנס להפעלה, כמה אגירה קיימת, אילו מכרזי מדינה הוענקו ואילו תוכניות אגרו־וולטאיות אושרו. כל מדד נשמר בנפרד, כי תוכנית מאושרת אינה שדה בנוי, וזכייה במכרז אינה תחנה פועלת.',
   updated:'עודכן',edition:'מהדורת המרשם: אוקטובר 2026',data:'הורדת הנתונים (JSON)',
   readingsH:'עיקרי הדברים',
-  readings:[`חיבורי הסולארי ירדו ב־${drop}% בינואר עד אוקטובר 2026, לעומת אותם חודשים ב־2025.`,`הירידה היא בשדות מעל 5 מגה־ואט, שירדו ב־${Math.abs(pc(big25,big26))}%. מערכות של 15 עד 100 קילו־ואט עלו ב־${pc(mid25,mid26)}%.`,`ב־2026 פורסם אישורן של ${agY(2026)} תוכניות אתר אגרו־וולטאיות, לעומת ${agY(2025)} ב־2025.`,'לא פורסמה ספירה רשמית של סוללות שחוברו מאז סוף 2024.'],
+  readings:[`חיבורי הסולארי ירדו ב־${drop}% בינואר עד אוקטובר 2026, לעומת אותם חודשים ב־2025.`,`הירידה היא בשדות מעל 5 מגה־ואט, שירדו ב־${Math.abs(pc(big25,big26))}%. מערכות של 15 עד 100 קילו־ואט עלו ב־${pc(mid25,mid26)}%.`,`ב־2026 פורסם אישורן של ${agY(2026)} תוכניות אתר אגרו־וולטאיות, לעומת ${agY(2025)} ב־2025.`,`לא פורסמה ספירה רשמית של סוללות שחוברו מאז סוף 2024; אתרים מזוהים מצטברים ללפחות ${fmt(src.batterySites.totalMWh/1000,1)} ג׳יגה־ואט־שעה.`],
   sec:[['01','חיבורי סולארי','רשות החשמל מפרסמת את כל מתקני האנרגיה המתחדשת המחוברים, עם המועד שבו כל אחד התחיל לפעול מסחרית. SPFI סוכמת את שורות הסולארי לפי חודש. מהדורת אוקטובר 2026, שעודכנה ב־29 בנובמבר 2026, היא האחרונה.'],
    ['02','לפי גודל המערכת','השוואה בין אותם עשרה חודשים בכל שנה מראה איפה נמצאת ההאטה.'],
    ['03','אגירה','האגירה היא הסדרה המתועדת פחות מכולן. הדוח של הרשות מספטמבר 2025 נותן סך ארצי לסוף 2024; מאז רשומות רק תוספות בודדות וזכיות.'],
    ['04','זכיות במכרזי המדינה',''],
    ['05','תכנון אגרו־וולטאי','שכבת AGRO של מינהל התכנון מונה תוכניות אגרו־וולטאיות ואת מעמדן.']],
   unknownH:'מה SPFI עוד לא יודעת',
-  unknown:'כמה סולארי חובר בנובמבר ובדצמבר 2026, עד מהדורת המרשם הבאה; כמה הספק סוללות, במגה־ואט ובמגה־ואט־שעה, חובר מאז סוף 2024; מה המחירים המדויקים שזכו באשלים PV3 ובדימונה; וכמה מהתוכניות האגרו־וולטאיות המאושרות נבנו.',
+  unknown:'כמה סולארי חובר בנובמבר ובדצמבר 2026, עד מהדורת המרשם הבאה; כמה הספק סוללות, במגה־ואט ובמגה־ואט־שעה, מחובר בכל הארץ, מעבר לאתרים המזוהים; מה המחירים המדויקים שזכו באשלים PV3 ובדימונה; וכמה מהתוכניות האגרו־וולטאיות המאושרות נבנו.',
   methodsH:'שיטה ומקורות',
-  methods:[['חיבורי סולארי','סכום כל שורות הפוטו־וולטאי במרשם רשות החשמל לפי מועד ההפעלה המסחרית הרשום. טווחי הגודל נקבעו ב־SPFI.','register'],['אגירה','הסך הארצי מתוך דוח מצב המשק של הרשות; זכיית 1,500 המגה־ואט מתוך החלטה 70501; סולארי משולב אגירה מתוך המרשם, כמדד עקיף.','report'],['זכיות במכרזים','זכיות שקובעות כמות הספק, שנבדקו מול המסמכים שבכתבת דימונה של SPFI ומול החלטה 70501.','dimona'],['אישורי אגרו־וולטאיקה','תוכניות אתר מאושרות בשכבת AGRO, לפי מועד פרסום האישור ברשומות.','agro']],
+  methods:[['חיבורי סולארי','סכום כל שורות הפוטו־וולטאי במרשם רשות החשמל לפי מועד ההפעלה המסחרית הרשום. טווחי הגודל נקבעו ב־SPFI.','register'],['אגירה','הסך הארצי מתוך דוח מצב המשק של הרשות; זכיית 1,500 המגה־ואט מתוך החלטה 70501; סולארי משולב אגירה מתוך המרשם, כמדד עקיף; רצפת הסוללות מדפי הבעלים והמתקינים ל־27 אתרים מזוהים, שמדגם מהם נבדק ב־SPFI.','report'],['זכיות במכרזים','זכיות שקובעות כמות הספק, שנבדקו מול המסמכים שבכתבת דימונה של SPFI ומול החלטה 70501.','dimona'],['אישורי אגרו־וולטאיקה','תוכניות אתר מאושרות בשכבת AGRO, לפי מועד פרסום האישור ברשומות.','agro']],
   how:'כשמתפרסמת מהדורה חדשה של המרשם, SPFI קוראת אותה מחדש ובונה את העמוד מחדש. מהדורות מאוחרות יכולות לשנות חודשים קודמים.',
   related:'לקריאה נוספת',nav:['דף הבית','סולארי במספרים','מכרזים ומועדים','חיפוש'],other:'EN',
   foot:'דיווח עצמאי מבוסס מקורות. כל מקור רשמי הוא הסמכות לנתונים שלו.'}};
@@ -191,9 +213,9 @@ for(const lang of ['en','he']){
 ${ch(0)}
 ${sec(0,[1,2])}
 ${sec(1,[3])}
-${sec(2,[4,5])}
-${sec(3,[6])}
-${sec(4,[7])}
+${sec(2,[4,6,5])}
+${sec(3,[7])}
+${sec(4,[8,9])}
 <aside class="tracker-unknown"><strong>${esc(t.unknownH)}:</strong> ${esc(t.unknown)}</aside>
 <section class="tracker-section tracker-methods" aria-labelledby="ts-m"><div class="tracker-section-head"><h2 id="ts-m">${esc(t.methodsH)}</h2></div><dl>${meth}</dl><p class="minor">${esc(t.how)}</p></section>
 <section class="tracker-section" aria-labelledby="ts-rel"><div class="tracker-section-head"><h2 id="ts-rel">${esc(t.related)}</h2></div><ul class="tracker-related">${REL.map(id=>`<li><a href="/${lang}/article-${id}/">${esc(ART[id].title[lang])}</a></li>`).join('')}</ul></section>

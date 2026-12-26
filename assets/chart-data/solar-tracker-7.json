@@ -1,163 +1,137 @@
 {
  "checkedDate": "2026-12-26",
  "sourceCheckType": "new-source-recheck",
- "kind": "status",
+ "kind": "bars",
+ "unit": {
+  "en": "MWh",
+  "he": "מגה־ואט־שעה"
+ },
  "title": {
-  "en": "Three awards set 1,865 MW; none is operating yet",
-  "he": "שלוש זכיות קובעות 1,865 מגה־ואט; אף אחת עוד לא פועלת"
+  "en": "At least 1.6 GWh of batteries at 27 named sites",
+  "he": "לפחות 1.6 ג׳יגה־ואט־שעה של סוללות ב־27 אתרים מזוהים"
  },
  "subtitle": {
-  "en": "State tender awards that fix an amount of power, 2024 to 2026; spacing not to scale",
-  "he": "זכיות במכרזי המדינה שקובעות כמות הספק, 2024 עד 2026; המרווחים אינם בקנה מידה"
+  "en": "Battery capacity at solar-plus-storage sites their owners report as operating, by owner, MWh",
+  "he": "קיבולת סוללות באתרי סולארי ואגירה שבעליהם מדווחים שהם פועלים, לפי בעלים, מגה־ואט־שעה"
  },
- "items": [
+ "groups": [
   {
-   "tone": "accent",
-   "date": {
-    "en": "Q3 2024",
-    "he": "רבעון 3, 2024"
-   },
-   "name": {
-    "en": "Ashalim PV3 solar field",
-    "he": "שדה סולארי אשלים PV3"
-   },
-   "status": {
-    "en": "Under construction",
-    "he": "בהקמה"
-   },
-   "facts": [
+   "bars": [
     {
-     "label": {
-      "en": "Size",
-      "he": "היקף"
+     "name": {
+      "en": "Enlight",
+      "he": "אנלייט"
      },
-     "value": {
-      "en": "100 MW contracted",
-      "he": "100 מגה־ואט חוזי"
-     }
+     "value": 856,
+     "display": {
+      "en": "856",
+      "he": "856"
+     },
+     "detail": {
+      "en": "12 sites",
+      "he": "12 אתרים"
+     },
+     "tone": "accent"
     },
     {
-     "label": {
-      "en": "Price",
-      "he": "מחיר"
+     "name": {
+      "en": "Energix",
+      "he": "אנרג׳יקס"
      },
-     "value": {
-      "en": "Not published",
-      "he": "לא פורסם"
-     }
-    }
-   ],
-   "statusNote": {
-    "en": "Ashalim 3 Green Energy; financial close end of 2025",
-    "he": "אשלים 3 אנרגיה ירוקה; סגירה פיננסית בסוף 2025"
-   }
-  },
-  {
-   "tone": "accent",
-   "date": {
-    "en": "Aug 2024",
-    "he": "אוגוסט 2024"
-   },
-   "name": {
-    "en": "Dimona solar field, second tender",
-    "he": "שדה סולארי דימונה, מכרז שני"
-   },
-   "status": {
-    "en": "Financed, not yet operating",
-    "he": "מומן, עוד לא פועל"
-   },
-   "facts": [
-    {
-     "label": {
-      "en": "Size",
-      "he": "היקף"
+     "value": 291,
+     "display": {
+      "en": "291",
+      "he": "291"
      },
-     "value": {
-      "en": "265 MW",
-      "he": "265 מגה־ואט"
-     }
+     "detail": {
+      "en": "5 sites",
+      "he": "5 אתרים"
+     },
+     "tone": "context"
     },
     {
-     "label": {
-      "en": "Price",
-      "he": "מחיר"
+     "name": {
+      "en": "Doral",
+      "he": "דוראל"
      },
-     "value": {
-      "en": "Below 6.5 agorot per kWh, 25 years",
-      "he": "פחות מ־6.5 אגורות לקוט״ש, 25 שנה"
-     }
-    }
-   ],
-   "statusNote": {
-    "en": "EDF Renewables; financial close 30 Apr 2026, power expected late 2028 or early 2029",
-    "he": "EDF אנרגיות מתחדשות; סגירה פיננסית ב־30 באפריל 2026, חשמל צפוי בסוף 2028 או בתחילת 2029"
-   }
-  },
-  {
-   "tone": "second",
-   "date": {
-    "en": "12 Feb 2025",
-    "he": "12 בפברואר 2025"
-   },
-   "name": {
-    "en": "High-voltage battery tender, decision 70501",
-    "he": "מכרז סוללות במתח עליון, החלטה 70501"
-   },
-   "status": {
-    "en": "Awarded, not yet operating",
-    "he": "הוענק, עוד לא פועל"
-   },
-   "facts": [
-    {
-     "label": {
-      "en": "Size",
-      "he": "היקף"
+     "value": 220,
+     "display": {
+      "en": "220",
+      "he": "220"
      },
-     "value": {
-      "en": "1,500 MW, 11 plants",
-      "he": "1,500 מגה־ואט, 11 מתקנים"
-     }
+     "detail": {
+      "en": "5 sites",
+      "he": "5 אתרים"
+     },
+     "tone": "context"
     },
     {
-     "label": {
-      "en": "Price",
-      "he": "מחיר"
+     "name": {
+      "en": "Shikun & Binui Energy",
+      "he": "שיכון ובינוי אנרגיה"
      },
-     "value": {
-      "en": "1.80 to 3.83 agorot per available kW",
-      "he": "1.80 עד 3.83 אגורות לקו״ט זמין"
-     }
+     "value": 103,
+     "display": {
+      "en": "103",
+      "he": "103"
+     },
+     "detail": {
+      "en": "2 sites",
+      "he": "2 אתרים"
+     },
+     "tone": "context"
+    },
+    {
+     "name": {
+      "en": "Prime Energy",
+      "he": "פריים אנרג׳י"
+     },
+     "value": 70,
+     "display": {
+      "en": "70",
+      "he": "70"
+     },
+     "detail": {
+      "en": "1 sites",
+      "he": "1 אתרים"
+     },
+     "tone": "context"
+    },
+    {
+     "name": {
+      "en": "Meshek Energy",
+      "he": "משק אנרגיה"
+     },
+     "value": 59,
+     "display": {
+      "en": "59",
+      "he": "59"
+     },
+     "detail": {
+      "en": "2 sites",
+      "he": "2 אתרים"
+     },
+     "tone": "context"
     }
-   ],
-   "statusNote": {
-    "en": "Paid monthly on capacity available in each half-hour; not a price per kWh",
-    "he": "משולם מדי חודש לפי ההספק הזמין בכל חצי שעה; אינו מחיר לקוט״ש"
-   }
+   ]
   }
  ],
  "note": {
-  "en": "Open tenders, land deals, framework agreements and connection quotas are not awards for a set amount of power and are left out. Prices as published, not adjusted for inflation.",
-  "he": "מכרזים פתוחים, עסקאות קרקע, הסכמי מסגרת ומכסות חיבור אינם זכייה בכמות הספק מוגדרת ואינם כלולים. המחירים כפי שפורסמו, ללא תיאום לאינפלציה."
+  "en": "A floor, not a national total: the list misses sites, and some owners report more in their own filings. Figures are the owners' or installers' own, gross; SPFI checked a sample against the owners' pages. Not counted: 58 MWh at Nofar's Phoenicia, connected but not confirmed in commercial operation, behind-the-meter systems and sites still commissioning.",
+  "he": "רצפה, לא סך ארצי: ברשימה חסרים אתרים, וחלק מהבעלים מדווחים על יותר בדיווחים שלהם. הנתונים הם של הבעלים או המתקינים, ברוטו; SPFI בדקה מדגם מול דפי הבעלים. לא נספרו: 58 מגה־ואט־שעה באתר פניציה של נופר, שחובר אך הפעלתו המסחרית לא אושרה, מערכות מאחורי המונה ואתרים שעדיין בהרצה."
  },
  "sources": [
   {
    "label": {
-    "en": "SPFI — the Dimona story, with the sources for each state solar tender",
-    "he": "SPFI — כתבת דימונה, עם המקורות לכל מכרז סולארי של המדינה"
+    "en": "Owners' and installers' project pages for 27 named battery sites, read 26 Dec 2026 (list in the tracker data file)",
+    "he": "דפי הפרויקטים של הבעלים והמתקינים ל־27 אתרי סוללות, נקראו ב־26 בדצמבר 2026 (הרשימה בקובץ נתוני המעקב)"
    },
-   "url": "https://spfi.co.il/en/article-dimona-edf-financial-close/"
-  },
-  {
-   "label": {
-    "en": "Electricity Authority — decision 70501 of 12 Feb 2025 and tariff table 6.5-15, in the tariff book of July 2026, p. 128 (Hebrew)",
-    "he": "רשות החשמל — החלטה 70501 מ־12 בפברואר 2025 ולוח תעריפים 6.5-15, בספר התעריפים של יולי 2026, עמ׳ 128"
-   },
-   "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf"
+   "url": "https://spfi.co.il/data/solar-tracker.json"
   }
  ],
  "alt": {
-  "en": "Ashalim PV3, 100 MW, Q3 2024, price not published; Dimona, 265 MW, August 2024, below 6.5 agorot per kWh; high-voltage batteries, 1,500 MW, February 2025, 1.80 to 3.83 agorot per available kW.",
-  "he": "אשלים PV3, 100 מגה־ואט, רבעון 3 2024, מחיר לא פורסם; דימונה, 265 מגה־ואט, אוגוסט 2024, פחות מ־6.5 אגורות לקוט״ש; סוללות במתח עליון, 1,500 מגה־ואט, פברואר 2025, 1.80 עד 3.83 אגורות לקו״ט זמין."
+  "en": "Battery capacity at 27 named operating sites, by owner: Enlight 856 MWh, Energix 291 MWh, Doral 220 MWh, Shikun & Binui Energy 103 MWh, Prime Energy 70 MWh, Meshek Energy 59 MWh; at least 1,599 MWh in all.",
+  "he": "קיבולת סוללות ב־27 אתרים פועלים מזוהים, לפי בעלים: אנלייט 856 מגה־ואט־שעה, אנרג׳יקס 291 מגה־ואט־שעה, דוראל 220 מגה־ואט־שעה, שיכון ובינוי אנרגיה 103 מגה־ואט־שעה, פריים אנרג׳י 70 מגה־ואט־שעה, משק אנרגיה 59 מגה־ואט־שעה; לפחות 1,599 מגה־ואט־שעה בסך הכול."
  },
  "id": "solar-tracker-7",
  "dataPath": "/assets/chart-data/solar-tracker-7.json"
