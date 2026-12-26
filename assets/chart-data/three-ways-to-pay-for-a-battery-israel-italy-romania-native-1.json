@@ -39,7 +39,7 @@
           "tone": "accent",
           "note": {
             "en": "Discount to the generation price, with a floor",
-            "he": "הנחה ממחיר הייצור, עם רצפה"
+            "he": "הנחה מרכיב הייצור בתעריף, בכפוף למחיר מינימום"
           }
         }
       ]
@@ -57,7 +57,7 @@
           },
           "label": {
             "en": "Batteries, nominal; 4.5 GW counted as reliable",
-            "he": "סוללות, הספק נקוב; 4.5 ג׳יגה־ואט נספרים כאמינים"
+            "he": "סוללות, הספק נקוב; 4.5 ג׳יגה־ואט מוכרים לצורכי שוק הקיבולת"
           },
           "tone": "second"
         },

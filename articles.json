@@ -634,8 +634,8 @@
         "name": "Jaysa Dold · Adirondack Explorer · Crown Point farm"
       },
       {
-        "url": "https://extension.psu.edu/downloadable/download/sample/sample_id/119853/",
-        "name": "David Hartman · Penn State Extension · Sheep grazing and solar sites"
+        "url": "https://extension.psu.edu/sheep-grazing-to-maintain-solar-energy-sites-in-pennsylvania",
+        "name": "David Hartman · Penn State Extension · Sheep grazing to maintain solar energy sites in Pennsylvania (updated Apr 2026)"
       },
       {
         "url": "https://www.energy.gov/cmei/systems/farmers-guide-going-solar",
@@ -1017,7 +1017,7 @@
         "name": "IRENA — Renewable capacity statistics 2026, © IRENA 2026"
       },
       {
-        "url": "https://www.energy.gov/cmei/systems/concentrating-solar-thermal-power-basics",
+        "url": "https://www.energy.gov/eere/solar/concentrating-solar-thermal-power-basics",
         "name": "US Department of Energy — concentrating solar-thermal power basics"
       }
     ],
@@ -7900,8 +7900,8 @@
         "name": "Rahat Economic Company — framework tender 14/2026, entry conditions §12"
       },
       {
-        "url": "https://www.jewishpress.com/news/business-economy/iec-transfers-systems-operation-unit-to-noga/2021/11/01",
-        "name": "Jewish Press — IEC transfers its system operation unit to Noga"
+        "url": "https://www.israelnationalnews.com/news/316098",
+        "name": "Israel National News — grid management passes from the Israel Electric Corporation to Noga, Nov 2021"
       },
       {
         "url": "https://www.calcalist.co.il/article/by11lekz0zl",
@@ -14591,7 +14591,7 @@
         "name": "pvlib python documentation: Faiman temperature model; SPFI calculations used pvlib 0.16.2, Ineichen clear-sky model with Linke turbidity climatology, 20 Dec 2026"
       },
       {
-        "url": "https://documents1.worldbank.org/curated/en/466331592817725242/pdf/Global-Photovoltaic-Power-Potential-by-Country.pdf/",
+        "url": "https://openknowledge.worldbank.org/entities/publication/54953ca8-b949-520a-aceb-74e9e3c68833",
         "name": "World Bank and ESMAP, Solargis: Global Photovoltaic Power Potential by Country (June 2020)"
       },
       {
@@ -16324,24 +16324,24 @@
       "en": [
         "Solar panels produce most at midday, and Israelis use most electricity in the evening. Storage moves the power between the two. The Energy Ministry's draft national storage policy, published for comment in November 2026, counts about 600 MW of lithium-ion batteries beside solar fields and two [[pumped-storage|pumped-storage]] plants, Gilboa at 300 MW and Kochav HaYarden at 344 MW, which connected in February 2025. The Electricity Authority projects about 9,250 MW of storage, holding about 40,200 MWh, by 2030. At a conference in November 2026 the ministry's director-general spoke of about 10,000 MW.",
         "The plans do not use one number. The 9,250 MW projection adds up the quotas the Authority has opened and the projects grid operators expect. The transmission development plan approved in November 2023 asks for 1,800 to 2,000 MW of four-hour storage to absorb renewables, plus 400 to 500 MW for grid services. The distribution plan approved in November 2024 expects about 3,600 MW by 2030. Another 800 MW of pumped storage is planned, including a plant at Manara. The draft policy notes that Israel has no national storage target at all, and proposes setting targets by voltage level and region.",
-        "Most new storage arrives through four routes. In February 2025 the Authority awarded a tender for 1,500 MW of high-voltage batteries: 11 plants by six developers in three areas, the north, the western Negev and the Arava. Each must deliver its full power for four hours, and each winner is paid the availability tariff it bid, about 1.8 to 3.83 agorot per kW under decision 70501, according to a review of the decision by the law firm Olgan Rub & Co. A bilateral market on the transmission grid allows 2,000 MW of solar-plus-storage and 600 MW of storage alone; demand was so high that the first 900 MW of standalone requests went to a lottery. Decision 75104 of 18 October 2026 adds a second 2,000 MW quota. On local high-voltage lines, 2,500 MW were allocated in March 2024, and a further 500 MW for the centre of the country by August 2025.",
+        "Most new storage arrives through four routes. In February 2025 the Authority awarded a tender for 1,500 MW of high-voltage batteries: 11 plants by six developers in three areas, the north, the western Negev and the Arava. Each must deliver its full power for four hours, and each winner is paid the availability tariff it bid under decision 70501, from 1.80 to 3.83 agorot per available kW, counted for each half-hour of availability and paid monthly. A bilateral market on the transmission grid allows 2,000 MW of solar-plus-storage and 600 MW of storage alone; demand was so high that the first 900 MW of standalone requests went to a lottery. Decision 75104 of 18 October 2026 adds a second 2,000 MW quota. On local high-voltage lines, 2,500 MW were allocated in March 2024, and a further 500 MW for the centre of the country by August 2025.",
         "Who is building it. The six tender winners, as named by Mercom and Enerdata, are Noy's storage company, Enlight, EDF, B-Light, Allied and Ormat. Ormat and Allied hold two 15-year agreements for 300 MW and 1,200 MWh due in 2028. Doral reports 1,153 MWh of storage in commercial operation in Israel at 30 September 2026, by SPFI's sum of its quarterly report; its wider year-end count was 1,592 MWh connected. OPC's planned Ramat Beka park would hold about 4,200 MWh. Smaller deals show new business models: Nofar will sell Cellcom Energy power from about 100 MW and 500 MWh of batteries, and Kibbutz Hatzerim plans a battery of more than 60 MWh inside its own network.",
         "Where batteries may stand. Storage sites are governed by a chapter of the national infrastructure plan, [[tama-1|TAMA 1]], approved in 2023 and first amended in 2024. On 6 October 2026 the National Planning Council sent a second amendment out for public objections. It would allow storage beside solar on reservoirs and fish ponds, even inside protected landscape areas, subject to conditions and case-by-case review. It gives priority to sites next to built land, eases storage in industrial zones and updates the definition of a large storage facility. Bizportal reported that it still needs further approval after objections; SPFI found no approval by 19 December. The Israel Land Authority has cut its land price for storage to NIS 30,000 per MWh, according to the draft policy.",
         "Businesses and farms have their own routes. Under the Authority's Decision 70104 of January 2025, a [[limited-export-route|limited-export]] system up to 630 kVA may send no more than 15 kVA to the grid; the rest must be stored or used on site, and excess export pays a 150% penalty tariff. In the self-consumption route, storage up to 8 MVA is allowed if it never exports; above 630 kVA it may be at most 20% of the existing connection. The draft policy admits that distribution operators often refuse or delay low-voltage storage, sometimes for years, because they lack the software to manage it.",
         "What holds storage back. The draft policy surveyed 17 developers. They ranked regulatory complexity first (29% of weighted answers), economic uncertainty second (23%) and long connection times third (22%). Fire safety adds cost: the US NFPA 855 standard is applied automatically, it clashes with the European IEC standard, and water supply rules are strict even on open farmland. The extra tariff for low-voltage storage expires at the end of 2026 with unclear terms after it, and there is no framework yet for an aggregator to pool small home and business batteries.",
         "What SPFI will watch: whether the storage policy and the TAMA 1 amendment are adopted, and in what form; when the 1,500 MW tender plants start operating, which Enerdata put in 2027 and the draft policy in 2028; and where the first large battery parks appear on the map. Batteries are industrial objects with fences, cooling and fire roads. Beside a reservoir or at a village edge, they change the place.",
-        "Correction, 26 Dec 2026: an earlier version gave the 1,500 MW tender prices as US$49.41 to US$74.20 per kWh of capacity, as reported by pv magazine. A review of decision 70501 gives availability tariffs of about 1.8 to 3.83 agorot per kW."
+        "Correction, 26 Dec 2026: an earlier version gave the 1,500 MW tender prices as US$49.41 to US$74.20 per kWh of capacity, as reported by pv magazine. Decision 70501 and its tariff table give availability tariffs of 1.80 to 3.83 agorot per available kW, counted each half-hour and paid monthly."
       ],
       "he": [
         "פאנלים סולאריים מייצרים הכי הרבה בצהריים, והישראלים צורכים הכי הרבה חשמל בערב. האגירה מעבירה את החשמל בין השניים. טיוטת מדיניות האגירה הלאומית של משרד האנרגיה, שפורסמה להערות בנובמבר 2026, סופרת כ-600 מגה-וואט של סוללות ליתיום-יון לצד שדות סולאריים ושתי תחנות [[pumped-storage|אגירה שאובה]], גלבוע 300 מגה-וואט וכוכב הירדן 344 מגה-וואט, שחוברה בפברואר 2025. רשות החשמל צופה כ-9,250 מגה-וואט של אגירה, בקיבולת של כ-40,200 מגה-וואט-שעה, עד 2030. בכנס בנובמבר 2026 דיבר מנכ\"ל המשרד על כ-10,000 מגה-וואט.",
         "התוכניות אינן משתמשות במספר אחד. תחזית ה-9,250 מגה-וואט מחברת את המכסות שהרשות פתחה ואת הפרויקטים שמנהלי הרשת צופים. תוכנית פיתוח ההולכה שאושרה בנובמבר 2023 מבקשת 1,800 עד 2,000 מגה-וואט של אגירה לארבע שעות לקליטת מתחדשות, ועוד 400 עד 500 מגה-וואט לשירותי רשת. תוכנית החלוקה שאושרה בנובמבר 2024 צופה כ-3,600 מגה-וואט עד 2030. עוד 800 מגה-וואט של אגירה שאובה מתוכננים, כולל תחנה במנרה. הטיוטה מציינת שלישראל אין יעד אגירה לאומי כלל, ומציעה לקבוע יעדים לפי מתח ואזור.",
-        "רוב האגירה החדשה מגיעה בארבעה מסלולים. בפברואר 2025 הכריזה הרשות על זוכים במכרז ל-1,500 מגה-וואט של סוללות במתח עליון: 11 מתקנים של שישה יזמים בשלושה אזורים, הצפון, הנגב המערבי והערבה. כל מתקן חייב לספק את מלוא ההספק שלו לארבע שעות, וכל זוכה מקבל את תעריף הזמינות שהציע, כ־1.8 עד 3.83 אגורות לקילו־ואט לפי החלטה 70501, לפי סקירה של ההחלטה ממשרד עורכי הדין אולגן רוב ושות׳. שוק דו-צדדי ברשת ההולכה מאפשר 2,000 מגה-וואט של סולארי עם אגירה ו-600 מגה-וואט של אגירה בלבד; הביקוש היה כה גבוה עד ש-900 המגה-וואט הראשונים של בקשות לאגירה עצמאית הוכרעו בהגרלה. החלטה 75104 מ-18 באוקטובר 2026 מוסיפה מכסה שנייה של 2,000 מגה-וואט. בקווי מתח גבוה מקומיים הוקצו 2,500 מגה-וואט במרץ 2024, ועוד 500 מגה-וואט למרכז הארץ עד אוגוסט 2025.",
+        "רוב האגירה החדשה מגיעה בארבעה מסלולים. בפברואר 2025 הכריזה הרשות על זוכים במכרז ל-1,500 מגה-וואט של סוללות במתח עליון: 11 מתקנים של שישה יזמים בשלושה אזורים, הצפון, הנגב המערבי והערבה. כל מתקן חייב לספק את מלוא ההספק שלו לארבע שעות, וכל זוכה מקבל את תעריף הזמינות שהציע לפי החלטה 70501, בין 1.80 ל־3.83 אגורות לקילו־ואט זמין, בחישוב לכל חצי שעה של זמינות ובתשלום חודשי. שוק דו-צדדי ברשת ההולכה מאפשר 2,000 מגה-וואט של סולארי עם אגירה ו-600 מגה-וואט של אגירה בלבד; הביקוש היה כה גבוה עד ש-900 המגה-וואט הראשונים של בקשות לאגירה עצמאית הוכרעו בהגרלה. החלטה 75104 מ-18 באוקטובר 2026 מוסיפה מכסה שנייה של 2,000 מגה-וואט. בקווי מתח גבוה מקומיים הוקצו 2,500 מגה-וואט במרץ 2024, ועוד 500 מגה-וואט למרכז הארץ עד אוגוסט 2025.",
         "מי בונה. שש הזוכות במכרז, כפי ש-Mercom ו-Enerdata מציינות, הן נוי אגירה, אנלייט, EDF, בי-לייט, אלייד ואורמת. לאורמת ואלייד שני הסכמים ל-15 שנה ל-300 מגה-וואט ו-1,200 מגה-וואט-שעה, שצפויים לפעול ב-2028. דוראל מדווחת על 1,153 מגה-וואט-שעה של אגירה בהפעלה מסחרית בישראל ב-30 בספטמבר 2026, לפי הסיכום של SPFI לדוח הרבעוני שלה; הספירה הרחבה שלה לסוף השנה הייתה 1,592 מגה-וואט-שעה מחוברים. פארק רמת בקע המתוכנן של או.פי.סי יכיל כ-4,200 מגה-וואט-שעה. עסקאות קטנות יותר מראות מודלים עסקיים חדשים: נופר תמכור לסלקום אנרג'י חשמל מכ-100 מגה-וואט ו-500 מגה-וואט-שעה של סוללות, וקיבוץ חצרים מתכנן סוללה של יותר מ-60 מגה-וואט-שעה בתוך רשת החשמל שלו.",
         "איפה מותר להציב סוללות. אתרי אגירה מוסדרים בפרק של תוכנית המתאר הארצית לתשתיות, [[tama-1|תמ\"א 1]], שאושר ב-2023 ותוקן לראשונה ב-2024. ב-6 באוקטובר 2026 שלחה המועצה הארצית לתכנון ולבנייה תיקון שני להתנגדויות הציבור. הוא יאפשר אגירה לצד סולארי על מאגרים ובריכות דגים, גם בתוך מכלולי נוף, בכפוף לתנאים ולבדיקה פרטנית. הוא נותן עדיפות לאתרים סמוכים לשטח בנוי, מקל על אגירה באזורי תעשייה ומעדכן את ההגדרה של מתקן אגירה גדול. ביזפורטל דיווח שאחרי ההתנגדויות הוא עוד יידרש להמשך הליכי אישור; SPFI לא מצאה אישור עד 19 בדצמבר. רשות מקרקעי ישראל הורידה את מחיר הקרקע לאגירה ל-30,000 ש\"ח למגה-וואט-שעה, לפי טיוטת המדיניות.",
         "לעסקים ולחקלאים יש מסלולים משלהם. לפי החלטה 70104 של הרשות מינואר 2025, מערכת ב[[limited-export-route|מסלול הזרמה מוגבלת]] עד 630 קילו-וולט-אמפר רשאית להזרים לרשת לא יותר מ-15 קילו-וולט-אמפר; השאר חייב להיאגר או להיצרך במקום, והזרמה עודפת משלמת תעריף קנס של 150%. במסלול הצריכה העצמית מותרת אגירה עד 8 מגה-וולט-אמפר אם היא לעולם אינה מזרימה; מעל 630 קילו-וולט-אמפר היא יכולה להיות לכל היותר 20% מהחיבור הקיים. הטיוטה מודה שמנהלי רשת החלוקה מסרבים לעיתים קרובות לאגירה במתח נמוך או מעכבים אותה, לפעמים שנים, כי אין להם תוכנה לנהל אותה.",
         "מה מעכב את האגירה. טיוטת המדיניות סקרה 17 יזמים. הם דירגו את המורכבות הרגולטורית ראשונה (29% מהתשובות המשוקללות), את אי-הוודאות הכלכלית שנייה (23%) ואת זמני החיבור הארוכים שלישיים (22%). בטיחות אש מוסיפה עלות: התקן האמריקאי NFPA 855 מוחל אוטומטית, הוא מתנגש עם התקן האירופי IEC, ודרישות אספקת המים מחמירות גם בשטח חקלאי פתוח. התעריף הנוסף לאגירה במתח נמוך פוקע בסוף 2026 ללא תנאים ברורים אחריו, ועדיין אין מסגרת למצרף שיאגד סוללות קטנות של בתים ועסקים.",
         "מה SPFI תעקוב אחריו: האם מדיניות האגירה ותיקון תמ\"א 1 יאומצו, ובאיזו צורה; מתי יתחילו לפעול מתקני מכרז ה-1,500 מגה-וואט, ש-Enerdata תיארכה ל-2027 והטיוטה ל-2028; ואיפה יופיעו על המפה פארקי הסוללות הגדולים הראשונים. סוללות הן מתקנים תעשייתיים עם גדרות, קירור ודרכי כיבוי. לצד מאגר או בשולי יישוב, הן משנות את המקום.",
-        "תיקון, 26 בדצמבר 2026: בגרסה קודמת הופיעו מחירי מכרז ה-1,500 מגה-וואט כ-49.41 עד 74.20 דולר לקוט״ש של קיבולת, לפי pv magazine. לפי סקירה של החלטה 70501, תעריפי הזמינות הם כ-1.8 עד 3.83 אגורות לקילו-ואט."
+        "תיקון, 26 בדצמבר 2026: בגרסה קודמת הופיעו מחירי מכרז ה-1,500 מגה-וואט כ-49.41 עד 74.20 דולר לקוט״ש של קיבולת, לפי pv magazine. לפי החלטה 70501 ולוח התעריפים שלה, תעריפי הזמינות הם 1.80 עד 3.83 אגורות לקילו-ואט זמין, בחישוב לכל חצי שעה ובתשלום חודשי."
       ]
     },
     "type": {
@@ -16415,8 +16415,8 @@
         "name": "SPFI — Targets against delivery, 11 Nov 2026"
       },
       {
-        "url": "https://olgan-rub.com/wp-content/uploads/2025/03/%D7%A1%D7%A7%D7%99%D7%A8%D7%94-%D7%AA%D7%A7%D7%95%D7%A4%D7%AA%D7%99%D7%AA-%D7%A1%D7%95%D7%A4%D7%99-10.3.2025-.pdf",
-        "name": "Olgan Rub & Co. — electricity sector policy and regulation review, 10 Mar 2025, on Electricity Authority decision 70501 (PDF, Hebrew)"
+        "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf",
+        "name": "Electricity Authority — decision 70501 of 12 Feb 2025 (winning bids, appendix p. 5), tariff table 6.5-15 and Gazette 13291 of 20 Mar 2025, p. 5300; link: the Authority's tariff book, July 2026, table 6.5-15 on p. 128 (Hebrew; SPFI read copies of the decision, table and Gazette)"
       }
     ],
     "glossary": [
@@ -16501,7 +16501,7 @@
             [
               "State tender, high voltage",
               "1,500 MW, 11 plants",
-              "Four hours at full power; pay as bid, about 1.8 to 3.83 agorot per kW",
+              "Four hours at full power; pay as bid, 1.80 to 3.83 agorot per available kW each half-hour",
               "Awarded Feb 2025; operation 2027 to 2028"
             ],
             [
@@ -16539,7 +16539,7 @@
             [
               "מכרז מדינה, מתח עליון",
               "1,500 מגה-וואט, 11 מתקנים",
-              "ארבע שעות במלוא ההספק; תשלום לפי הצעה, כ־1.8 עד 3.83 אגורות לקילו־ואט",
+              "ארבע שעות במלוא ההספק; תשלום לפי הצעה, 1.80 עד 3.83 אגורות לקילו־ואט זמין לכל חצי שעה",
               "הוכרז בפברואר 2025; הפעלה 2027 עד 2028"
             ],
             [
@@ -16575,8 +16575,8 @@
           ]
         },
         "note": {
-          "en": "From the ministry's draft storage policy (Nov 2026), Decisions 70104 and 75104, Enerdata, Mercom and a law-firm review of Decision 70501.",
-          "he": "מתוך טיוטת מדיניות האגירה של המשרד (נובמבר 2026), החלטות 70104 ו-75104, Enerdata,‏ Mercom וסקירה משפטית של החלטה 70501."
+          "en": "From the ministry's draft storage policy (Nov 2026), Decisions 70104 and 75104, Enerdata, Mercom and Decision 70501 and tariff table 6.5-15.",
+          "he": "מתוך טיוטת מדיניות האגירה של המשרד (נובמבר 2026), החלטות 70104 ו-75104, Enerdata,‏ Mercom והחלטה 70501 ולוח תעריף 6.5-15."
         }
       },
       {
@@ -17716,10 +17716,10 @@
         "In Italy, the grid operator Terna held its capacity market auction for 2028 on 21 and 22 December and awarded about 44 GW, Qualenergia reported. Batteries were the largest new item: 12 GW of nominal power, which Terna counts as 4.5 GW of capacity it can rely on, because a battery that empties is not available all day. ESS News reports that new capacity in the north cleared at 86,000 euros per MW per year, against 48,000 for existing plants, and that contracts for new capacity run up to 15 years.",
         "That payment is for being available, measured in euros per megawatt per year. It is not a price per kilowatt-hour, and it does not tell you how much energy the batteries will deliver. Italy buys storage capacity, measured in energy, through a separate scheme, MACSE, which has already procured 10 GWh for 2028 and 16 GWh for 2029, according to ESS News.",
         "In Romania, Scatec, a Norwegian company listed in Oslo, began building an 88 MW, 176 MWh battery at Buciumi in Bacău County after closing its financing. The European Bank for Reconstruction and Development lent 23.4 million euros, backed by a first-loss guarantee under the EU's InvestEU programme, the bank said on 22 December. The battery has no contract for its output. It will earn from ancillary services and from trading on the day-ahead and intraday markets, Romania Insider reported. All the price risk stays with the owner, and a public guarantee takes on part of the lenders' credit risk.",
-        "Israel already uses a fourth tool for large batteries. In February 2025 the Electricity Authority awarded 1.5 GW of high-voltage storage across 11 projects under decision 70501, at availability tariffs of about 1.8 to 3.83 agorot per kW, each set by the winner's own bid, according to a review of the decision by the law firm Olgan Rub & Co. That review does not say over what period the rate is counted, so SPFI does not convert it. Enerdata reported operation scheduled from 2027. That is closer to Italy's availability payment than to Meshek's deal. Meshek's contract shows a second route opening: private supply, where a battery's value is sold to a business customer as cheaper power.",
+        "Israel already uses a fourth tool for large batteries. In February 2025 the Electricity Authority awarded 1.5 GW of high-voltage storage across 11 projects under decision 70501, at availability tariffs of 1.80 to 3.83 agorot per available kW, each set by the winner's own bid. Under the Authority's tariff table the rate is applied to the capacity available in each half-hour and paid monthly, so it is not a price per kWh discharged. Enerdata reported operation scheduled from 2027. That is closer to Italy's availability payment than to Meshek's deal. Meshek's contract shows a second route opening: private supply, where a battery's value is sold to a business customer as cheaper power.",
         "These numbers should not be put on one chart as if they were tariffs. One is a contract total in shekels over ten years, one is euros per megawatt per year, and one has no fixed price at all. What can be compared is what happens to the battery's income when power prices fall. In Israel's private deal the price falls too, but only down to the floor. In Italy the availability payment is fixed, so it does not fall. In Romania there is no contract, so the owner and its lenders feel all of it.",
         "What SPFI does not know yet: the size of Meshek's discount and floor, and where its 12 plants are; how Italy's availability payments differ by zone outside the north; the Buciumi battery's total cost and start date; and whether any of these batteries will be built on time.",
-        "Correction, 26 Dec 2026: an earlier version gave the February 2025 storage tariffs as 49.41 to 74.20 dollars per kWh, as reported by Enerdata. A review of decision 70501 gives them as about 1.8 to 3.83 agorot per kW."
+        "Correction, 26 Dec 2026: an earlier version gave the February 2025 storage tariffs as 49.41 to 74.20 dollars per kWh, as reported by Enerdata. Decision 70501 and its tariff table give availability tariffs of 1.80 to 3.83 agorot per available kW, counted each half-hour and paid monthly. An earlier correction cited a law firm's review of the decision; it now cites the decision itself."
       ],
       "he": [
         "סוללה מרוויחה כסף רק בכמה דרכים. היא יכולה למכור חשמל אגור למישהו בחוזה, לקבל תשלום על כך שהיא מוכנה כשהרשת צריכה אותה, או לקנות בזול ולמכור ביוקר בשוק ולקחת את הסיכון. בשבוע שלפני חג המולד, שלוש עסקאות הראו את שלושתן. אף אחת מהסוללות בעסקאות האלה עוד לא פועלת.",
@@ -17728,10 +17728,10 @@
         "באיטליה, מפעילת הרשת Terna ערכה ב־21 וב־22 בדצמבר את מכרז שוק הקיבולת ל־2028 והעניקה כ־44 ג׳יגה־ואט, לפי Qualenergia. סוללות היו הפריט החדש הגדול ביותר: 12 ג׳יגה־ואט של הספק נקוב, ש־Terna מכירה בהם כ־4.5 ג׳יגה־ואט של הספק לצורכי שוק הקיבולת, כי סוללה שמתרוקנת לא זמינה כל היום. לפי ESS News, קיבולת חדשה בצפון נסגרה ב־86,000 אירו למגה־ואט לשנה, מול 48,000 למתקנים קיימים, והחוזים לקיבולת חדשה נמשכים עד 15 שנה.",
         "התשלום הזה הוא על זמינות, ונמדד באירו למגה־ואט לשנה. זה לא מחיר לקוט״ש, והוא לא אומר כמה אנרגיה הסוללות יספקו. איטליה רוכשת קיבולת אגירה, הנמדדת באנרגיה, בתוכנית נפרדת, MACSE, שכבר רכשה 10 ג׳יגה־ואט־שעה ל־2028 ו־16 ג׳יגה־ואט־שעה ל־2029, לפי ESS News.",
         "ברומניה, Scatec, חברה נורווגית שנסחרת באוסלו, התחילה לבנות סוללה של 88 מגה־ואט ו־176 מגה־ואט־שעה בבוצ׳ומי שבמחוז באקאו, אחרי שסגרה את המימון. הבנק האירופי לשיקום ולפיתוח הלווה 23.4 מיליון אירו, עם ערבות הפסד ראשון מתוכנית InvestEU של האיחוד האירופי, כך מסר הבנק ב־22 בדצמבר. לסוללה אין חוזה על התפוקה שלה. היא תרוויח משירותי עזר ומסחר בשוק היום־מראש ובשוק התוך־יומי, לפי Romania Insider. כל סיכון המחיר נשאר אצל הבעלים, וערבות ציבורית מצמצמת חלק מסיכון האשראי של המממנים.",
-        "ישראל כבר משתמשת בכלי רביעי לסוללות גדולות. בפברואר 2025 העניקה רשות החשמל 1.5 ג׳יגה־ואט של אגירה במתח עליון ב־11 פרויקטים, בהחלטה 70501, בתעריפי זמינות של כ־1.8 עד 3.83 אגורות לקילו־ואט, שכל אחד מהם נקבע לפי הצעת הזוכה, לפי סקירה של ההחלטה ממשרד עורכי הדין אולגן רוב ושות׳. הסקירה אינה מציינת לאיזו תקופה התעריף נמדד, ולכן SPFI לא ממירה אותו. Enerdata דיווחה על הפעלה מתוכננת מ־2027. זה קרוב יותר לתשלום הזמינות האיטלקי מאשר לעסקה של משק אנרגיה. החוזה של משק אנרגיה מראה שנפתח מסלול שני: אספקה פרטית, שבה הערך של סוללה נמכר ללקוח עסקי כחשמל זול יותר.",
+        "ישראל כבר משתמשת בכלי רביעי לסוללות גדולות. בפברואר 2025 העניקה רשות החשמל 1.5 ג׳יגה־ואט של אגירה במתח עליון ב־11 פרויקטים, בהחלטה 70501, בתעריפי זמינות של 1.80 עד 3.83 אגורות לקילו־ואט זמין, שכל אחד מהם נקבע לפי הצעת הזוכה. לפי לוח התעריפים של הרשות, התעריף מוחל על ההספק הזמין בכל חצי שעה ומשולם מדי חודש, ולכן הוא אינו מחיר לקוט״ש שנפרק. Enerdata דיווחה על הפעלה מתוכננת מ־2027. זה קרוב יותר לתשלום הזמינות האיטלקי מאשר לעסקה של משק אנרגיה. החוזה של משק אנרגיה מראה שנפתח מסלול שני: אספקה פרטית, שבה הערך של סוללה נמכר ללקוח עסקי כחשמל זול יותר.",
         "אסור לשים את המספרים האלה על תרשים אחד כאילו היו תעריפים. אחד הוא סכום חוזה בשקלים לעשר שנים, אחד הוא אירו למגה־ואט לשנה, ובמקרה השלישי אין מחיר קבוע למכירת התפוקה. מה שאפשר להשוות הוא מה קורה להכנסה של הסוללה כשמחירי החשמל יורדים. בעסקה הפרטית בישראל המחיר יורד גם הוא, אבל רק עד מחיר המינימום. באיטליה תשלום הזמינות קבוע, ולכן הוא לא יורד. ברומניה אין חוזה, ולכן הבעלים והמממנים שלו מרגישים את כל הירידה.",
         "מה SPFI עוד לא יודעת: מה גובה ההנחה והרצפה בעסקה של משק אנרגיה, ואיפה יוקמו 12 התחנות שלה; איך תשלומי הזמינות באיטליה משתנים בין האזורים מחוץ לצפון; מה העלות הכוללת של הסוללה בבוצ׳ומי ומתי היא תתחיל לפעול; והאם הסוללות האלה ייבנו בזמן.",
-        "תיקון, 26 בדצמבר 2026: בגרסה קודמת הופיעו תעריפי האגירה מפברואר 2025 כ־49.41 עד 74.20 דולר לקוט״ש, כפי שדיווחה Enerdata. לפי סקירה של החלטה 70501, התעריפים הם כ־1.8 עד 3.83 אגורות לקילו־ואט."
+        "תיקון, 26 בדצמבר 2026: בגרסה קודמת הופיעו תעריפי האגירה מפברואר 2025 כ־49.41 עד 74.20 דולר לקוט״ש, כפי שדיווחה Enerdata. לפי החלטה 70501 ולוח התעריפים שלה, תעריפי הזמינות הם 1.80 עד 3.83 אגורות לקילו־ואט זמין, בחישוב לכל חצי שעה ובתשלום חודשי. תיקון קודם הסתמך על סקירה של משרד עורכי דין; כעת הוא מפנה להחלטה עצמה."
       ]
     },
     "type": {
@@ -17773,8 +17773,8 @@
         "name": "Enerdata — Israel awards 1.5 GW of energy storage across 11 projects, 24 Feb 2025"
       },
       {
-        "url": "https://olgan-rub.com/wp-content/uploads/2025/03/%D7%A1%D7%A7%D7%99%D7%A8%D7%94-%D7%AA%D7%A7%D7%95%D7%A4%D7%AA%D7%99%D7%AA-%D7%A1%D7%95%D7%A4%D7%99-10.3.2025-.pdf",
-        "name": "Olgan Rub & Co. — electricity sector policy and regulation review, 10 Mar 2025, on Electricity Authority decision 70501 (PDF, Hebrew)"
+        "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf",
+        "name": "Electricity Authority — decision 70501 of 12 Feb 2025 (winning bids, appendix p. 5), tariff table 6.5-15 and Gazette 13291 of 20 Mar 2025, p. 5300; link: the Authority's tariff book, July 2026, table 6.5-15 on p. 128 (Hebrew; SPFI read copies of the decision, table and Gazette)"
       }
     ],
     "glossary": [],
