@@ -38,6 +38,22 @@
     "he": "SPFI — כתבת דימונה, עם המקורות לכל מכרז סולארי של המדינה"
    },
    "url": "https://spfi.co.il/en/article-dimona-edf-financial-close/"
+  },
+  "batterysites": {
+   "label": {
+    "en": "Owners' and installers' project pages for 28 named battery sites, read 26 Dec 2026 (list in the tracker data file)",
+    "he": "דפי הפרויקטים של הבעלים והמתקינים ל־28 אתרי סוללות, נקראו ב־26 בדצמבר 2026 (הרשימה בקובץ נתוני המעקב)"
+   },
+   "url": "https://spfi.co.il/data/solar-tracker.json",
+   "read": "2026-12-26"
+  },
+  "interim": {
+   "label": {
+    "en": "Electricity Authority — selected charts from the State of the Electricity Sector report: 2025 summary and Q1 2026 (June 2026, Hebrew)",
+    "he": "רשות החשמל — לוחות נבחרים מדוח מצב משק החשמל: סיכום 2025 ונתונים מהרבעון הראשון של 2026 (יוני 2026)"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
+   "read": "2026-12-26"
   }
  },
  "pv": [
@@ -477,6 +493,247 @@
    "2026-11": 3,
    "2026-12": 1
   },
-  "countedBy": "date the approval was published in the official gazette (תאריך פרסום אישור ברשומות), Israel time"
+  "countedBy": "date the approval was published in the official gazette (תאריך פרסום אישור ברשומות), Israel time",
+  "stages": {
+   "פורסם לאישור": 42,
+   "בבדיקה תכנונית": 24,
+   "במילוי תנאים להפקדה": 37,
+   "בהליך אישור": 6,
+   "בהמתנה להכרעה": 3,
+   "בהפקדה": 13,
+   "הופק נוסח אישור": 4
+  }
+ },
+ "batterySites": {
+  "read": "2026-12-26",
+  "totalMWh": 1638.59,
+  "basis": "Battery capacity each owner or its installer states for a named solar-plus-storage site it reports as operating; gross, not equity-weighted. SPFI checked a sample of the owners' project pages (Bar-On, Emek Zevulun, Sde Nitzan, Beit Shikma). Not a national total.",
+  "excluded": "58 MWh at Nofar's Phoenicia (connected, commercial operation unconfirmed); behind-the-meter systems; sites still commissioning.",
+  "sites": [
+   {
+    "site": {
+     "en": "Halutziot 2",
+     "he": "חלוציות 2"
+    },
+    "owner": "Enlight",
+    "mwh": 66
+   },
+   {
+    "site": {
+     "en": "Arad Valley 1–3",
+     "he": "בקעת ערד 1–3"
+    },
+    "owner": "Enlight",
+    "mwh": 173
+   },
+   {
+    "site": {
+     "en": "Lavi",
+     "he": "לביא"
+    },
+    "owner": "Enlight",
+    "mwh": 74
+   },
+   {
+    "site": {
+     "en": "Sde Nitzan",
+     "he": "שדה ניצן"
+    },
+    "owner": "Enlight",
+    "mwh": 50
+   },
+   {
+    "site": {
+     "en": "Re'im",
+     "he": "רעים"
+    },
+    "owner": "Enlight",
+    "mwh": 61
+   },
+   {
+    "site": {
+     "en": "Revivim 2",
+     "he": "רביבים 2"
+    },
+    "owner": "Enlight",
+    "mwh": 47
+   },
+   {
+    "site": {
+     "en": "Ein HaBesor",
+     "he": "עין הבשור"
+    },
+    "owner": "Enlight",
+    "mwh": 36
+   },
+   {
+    "site": {
+     "en": "Machanaim",
+     "he": "מחניים"
+    },
+    "owner": "Enlight",
+    "mwh": 36
+   },
+   {
+    "site": {
+     "en": "Faran",
+     "he": "פארן"
+    },
+    "owner": "Enlight",
+    "mwh": 60.5
+   },
+   {
+    "site": {
+     "en": "Yesha 1–2",
+     "he": "ישע 1–2"
+    },
+    "owner": "Enlight",
+    "mwh": 50
+   },
+   {
+    "site": {
+     "en": "Hoshen",
+     "he": "חושן"
+    },
+    "owner": "Enlight",
+    "mwh": 42
+   },
+   {
+    "site": {
+     "en": "Bar-On reservoir",
+     "he": "מאגר בר־און"
+    },
+    "owner": "Enlight",
+    "mwh": 160.5
+   },
+   {
+    "site": {
+     "en": "Emek Zevulun",
+     "he": "עמק זבולון"
+    },
+    "owner": "Energix",
+    "mwh": 122.11
+   },
+   {
+    "site": {
+     "en": "Patish",
+     "he": "פטיש"
+    },
+    "owner": "Energix",
+    "mwh": 75.18
+   },
+   {
+    "site": {
+     "en": "Mash'en",
+     "he": "משען"
+    },
+    "owner": "Energix",
+    "mwh": 29.03
+   },
+   {
+    "site": {
+     "en": "Yad Natan",
+     "he": "יד נתן"
+    },
+    "owner": "Energix",
+    "mwh": 34.35
+   },
+   {
+    "site": {
+     "en": "Bitzaron",
+     "he": "ביצרון"
+    },
+    "owner": "Energix",
+    "mwh": 30.64
+   },
+   {
+    "site": {
+     "en": "Holit",
+     "he": "חולית"
+    },
+    "owner": "Doral",
+    "mwh": 11.2
+   },
+   {
+    "site": {
+     "en": "Yahel",
+     "he": "יהל"
+    },
+    "owner": "Doral",
+    "mwh": 34.2
+   },
+   {
+    "site": {
+     "en": "Ramat David",
+     "he": "רמת דוד"
+    },
+    "owner": "Doral",
+    "mwh": 80.6
+   },
+   {
+    "site": {
+     "en": "Kfar Warburg",
+     "he": "כפר ורבורג"
+    },
+    "owner": "Doral",
+    "mwh": 64.36
+   },
+   {
+    "site": {
+     "en": "Ram-On",
+     "he": "רם־און"
+    },
+    "owner": "Doral",
+    "mwh": 30
+   },
+   {
+    "site": {
+     "en": "Ein Yahav",
+     "he": "עין יהב"
+    },
+    "owner": "Meshek Energy",
+    "mwh": 29.82
+   },
+   {
+    "site": {
+     "en": "Kissufim",
+     "he": "כיסופים"
+    },
+    "owner": "Meshek Energy",
+    "mwh": 29.4
+   },
+   {
+    "site": {
+     "en": "Netiv HaAsara",
+     "he": "נתיב העשרה"
+    },
+    "owner": "Shikun & Binui Energy",
+    "mwh": 48
+   },
+   {
+    "site": {
+     "en": "Tidhar",
+     "he": "תדהר"
+    },
+    "owner": "Shikun & Binui Energy",
+    "mwh": 54.5
+   },
+   {
+    "site": {
+     "en": "Tifrach phase 1",
+     "he": "תפרח שלב 1"
+    },
+    "owner": "Prime Energy",
+    "mwh": 69.7
+   },
+   {
+    "site": {
+     "en": "Beit Shikma",
+     "he": "בית שקמה"
+    },
+    "owner": "Enlight",
+    "mwh": 39.5
+   }
+  ]
  }
 }

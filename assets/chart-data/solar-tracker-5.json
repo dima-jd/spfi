@@ -7,8 +7,8 @@
   "he": "אגירה: מותקן, נוסף והוענק"
  },
  "subtitle": {
-  "en": "Three official figures of different scope; no monthly count of connected storage is published",
-  "he": "שלושה נתונים רשמיים בהיקף שונה; לא מתפרסמת ספירה חודשית של אגירה מחוברת"
+  "en": "Four official figures of different scope; no monthly count of connected storage is published",
+  "he": "ארבעה נתונים רשמיים בהיקף שונה; לא מתפרסמת ספירה חודשית של אגירה מחוברת"
  },
  "groups": [
   {
@@ -30,6 +30,25 @@
      "note": {
       "en": "About 3,428 MWh, on assumed hours of 4 for batteries and 8 for pumped storage",
       "he": "כ־3,428 מגה־ואט־שעה, לפי הנחה של 4 שעות לסוללות ו־8 לאגירה שאובה"
+     }
+    },
+    {
+     "value": {
+      "en": "0.6",
+      "he": "0.6"
+     },
+     "unit": {
+      "en": "GW",
+      "he": "ג׳יגה־ואט"
+     },
+     "label": {
+      "en": "Batteries installed, end of 2025",
+      "he": "סוללות מותקנות, סוף 2025"
+     },
+     "tone": "accent",
+     "note": {
+      "en": "A first estimate that may change; power only, no MWh given",
+      "he": "אומדן ראשוני שעשוי להשתנות; הספק בלבד, ללא קיבולת במגה־ואט־שעה"
      }
     },
     {
@@ -83,6 +102,13 @@
   },
   {
    "label": {
+    "en": "Electricity Authority — selected charts from the State of the Electricity Sector report: 2025 summary and Q1 2026 (June 2026, Hebrew)",
+    "he": "רשות החשמל — לוחות נבחרים מדוח מצב משק החשמל: סיכום 2025 ונתונים מהרבעון הראשון של 2026 (יוני 2026)"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf"
+  },
+  {
+   "label": {
     "en": "Electricity Authority — decision 70501 of 12 Feb 2025 and tariff table 6.5-15, in the tariff book of July 2026, p. 128 (Hebrew)",
     "he": "רשות החשמל — החלטה 70501 מ־12 בפברואר 2025 ולוח תעריפים 6.5-15, בספר התעריפים של יולי 2026, עמ׳ 128"
    },
@@ -90,8 +116,8 @@
   }
  ],
  "alt": {
-  "en": "557 MW of storage installed at the end of 2024, about 3,428 MWh; 344 MW of pumped storage connected in February 2025; 1,500 MW of batteries awarded in February 2025, not yet operating.",
-  "he": "557 מגה־ואט אגירה מותקנת בסוף 2024, כ־3,428 מגה־ואט־שעה; 344 מגה־ואט אגירה שאובה חוברו בפברואר 2025; 1,500 מגה־ואט סוללות הוענקו בפברואר 2025 ועוד לא פועלים."
+  "en": "557 MW of storage installed at the end of 2024, about 3,428 MWh; about 0.6 GW of batteries at the end of 2025, a first estimate; 344 MW of pumped storage connected in February 2025; 1,500 MW of batteries awarded in February 2025, not yet operating.",
+  "he": "557 מגה־ואט אגירה מותקנת בסוף 2024, כ־3,428 מגה־ואט־שעה; כ־0.6 ג׳יגה־ואט סוללות בסוף 2025, אומדן ראשוני; 344 מגה־ואט אגירה שאובה חוברו בפברואר 2025; 1,500 מגה־ואט סוללות הוענקו בפברואר 2025 ועוד לא פועלים."
  },
  "id": "solar-tracker-5",
  "dataPath": "/assets/chart-data/solar-tracker-5.json"

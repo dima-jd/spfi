@@ -1,105 +1,170 @@
 {
  "checkedDate": "2026-12-26",
  "sourceCheckType": "new-source-recheck",
- "kind": "columns",
+ "kind": "status",
  "title": {
-  "en": "AgriPV approvals more than doubled in 2026",
-  "he": "אישורי האגרו־וולטאיקה יותר מהוכפלו ב־2026"
+  "en": "Three awards set 1,865 MW; none is operating yet",
+  "he": "שלוש זכיות קובעות 1,865 מגה־ואט; אף אחת עוד לא פועלת"
  },
  "subtitle": {
-  "en": "Approved AgriPV site plans by year the approval was published",
-  "he": "תוכניות אתר אגרו־וולטאיות מאושרות לפי שנת פרסום האישור"
+  "en": "State tender awards that fix an amount of power, 2024 to 2026; spacing not to scale",
+  "he": "זכיות במכרזי המדינה שקובעות כמות הספק, 2024 עד 2026; המרווחים אינם בקנה מידה"
  },
- "points": [
+ "items": [
   {
-   "label": {
-    "en": "2021",
-    "he": "2021"
+   "tone": "accent",
+   "date": {
+    "en": "Q3 2024",
+    "he": "רבעון 3, 2024"
    },
-   "value": 1,
-   "display": {
-    "en": "1",
-    "he": "1"
+   "name": {
+    "en": "Ashalim PV3 solar field",
+    "he": "שדה סולארי אשלים PV3"
    },
-   "tone": "context"
+   "status": {
+    "en": "Under construction",
+    "he": "בהקמה"
+   },
+   "facts": [
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "100 MW contracted",
+      "he": "100 מגה־ואט חוזי"
+     }
+    },
+    {
+     "label": {
+      "en": "Price",
+      "he": "מחיר"
+     },
+     "value": {
+      "en": "Not published",
+      "he": "לא פורסם"
+     }
+    }
+   ],
+   "statusNote": {
+    "en": "Ashalim 3 Green Energy; financial close end of 2025",
+    "he": "אשלים 3 אנרגיה ירוקה; סגירה פיננסית בסוף 2025"
+   }
   },
   {
-   "label": {
-    "en": "2022",
-    "he": "2022"
+   "tone": "accent",
+   "date": {
+    "en": "Aug 2024",
+    "he": "אוגוסט 2024"
    },
-   "value": 0,
-   "display": {
-    "en": "0",
-    "he": "0"
+   "name": {
+    "en": "Dimona solar field, second tender",
+    "he": "שדה סולארי דימונה, מכרז שני"
    },
-   "tone": "context"
+   "status": {
+    "en": "Financed, not yet operating",
+    "he": "מומן, עוד לא פועל"
+   },
+   "facts": [
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "265 MW",
+      "he": "265 מגה־ואט"
+     }
+    },
+    {
+     "label": {
+      "en": "Price",
+      "he": "מחיר"
+     },
+     "value": {
+      "en": "Below 6.5 agorot per kWh, 25 years",
+      "he": "פחות מ־6.5 אגורות לקוט״ש, 25 שנה"
+     }
+    }
+   ],
+   "statusNote": {
+    "en": "EDF Renewables; financial close 30 Apr 2026, power expected late 2028 or early 2029",
+    "he": "EDF אנרגיות מתחדשות; סגירה פיננסית ב־30 באפריל 2026, חשמל צפוי בסוף 2028 או בתחילת 2029"
+   }
   },
   {
-   "label": {
-    "en": "2023",
-    "he": "2023"
+   "tone": "second",
+   "date": {
+    "en": "12 Feb 2025",
+    "he": "12 בפברואר 2025"
    },
-   "value": 2,
-   "display": {
-    "en": "2",
-    "he": "2"
+   "name": {
+    "en": "High-voltage battery tender, decision 70501",
+    "he": "מכרז סוללות במתח עליון, החלטה 70501"
    },
-   "tone": "context"
-  },
-  {
-   "label": {
-    "en": "2024",
-    "he": "2024"
+   "status": {
+    "en": "Awarded, not yet operating",
+    "he": "הוענק, עוד לא פועל"
    },
-   "value": 8,
-   "display": {
-    "en": "8",
-    "he": "8"
-   },
-   "tone": "context"
-  },
-  {
-   "label": {
-    "en": "2025",
-    "he": "2025"
-   },
-   "value": 9,
-   "display": {
-    "en": "9",
-    "he": "9"
-   },
-   "tone": "context"
-  },
-  {
-   "label": {
-    "en": "2026*",
-    "he": "2026*"
-   },
-   "value": 21,
-   "display": {
-    "en": "21",
-    "he": "21"
-   },
-   "tone": "accent"
+   "facts": [
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "1,500 MW, 11 plants",
+      "he": "1,500 מגה־ואט, 11 מתקנים"
+     }
+    },
+    {
+     "label": {
+      "en": "Price",
+      "he": "מחיר"
+     },
+     "value": {
+      "en": "1.80 to 3.83 agorot per available kW",
+      "he": "1.80 עד 3.83 אגורות לקו״ט זמין"
+     }
+    }
+   ],
+   "statusNote": {
+    "en": "Paid monthly on capacity available in each half-hour; not a price per kWh",
+    "he": "משולם מדי חודש לפי ההספק הזמין בכל חצי שעה; אינו מחיר לקוט״ש"
+   }
   }
  ],
  "note": {
-  "en": "*To 25 Dec 2026, when SPFI read the register. Counted by the gazette publication date of each approval. 4 approved plans have no publication date yet and are not counted, nor is the national framework plan for AgriPV research (September 2023). A plan is not a field: approval does not mean anything has been built.",
-  "he": "*עד 25 בדצמבר 2026, המועד שבו SPFI קראה את המרשם. כל אישור נספר לפי מועד פרסומו ברשומות. 4 תוכניות מאושרות שעוד אין להן מועד פרסום אינן נספרות, וכך גם תוכנית המתאר הארצית למחקר אגרו־וולטאי (ספטמבר 2023). תוכנית אינה שדה: אישור אינו אומר שמשהו נבנה."
+  "en": "Open tenders, land deals, framework agreements and connection quotas are not awards for a set amount of power and are left out. Prices as published, not adjusted for inflation.",
+  "he": "מכרזים פתוחים, עסקאות קרקע, הסכמי מסגרת ומכסות חיבור אינם זכייה בכמות הספק מוגדרת ואינם כלולים. המחירים כפי שפורסמו, ללא תיאום לאינפלציה."
  },
  "sources": [
   {
    "label": {
-    "en": "Planning Administration — AGRO layer of agrivoltaic plans",
-    "he": "מינהל התכנון — שכבת AGRO של תוכניות אגרו־וולטאיות"
+    "en": "SPFI — the Dimona story, with the sources for each state solar tender",
+    "he": ""
    },
-   "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+   "url": "https://spfi.co.il/en/article-dimona-edf-financial-close/"
+  },
+  {
+   "label": {
+    "en": "",
+    "he": "SPFI — כתבת דימונה, עם המקורות לכל מכרז סולארי של המדינה"
+   },
+   "url": "https://spfi.co.il/he/article-dimona-edf-financial-close/"
+  },
+  {
+   "label": {
+    "en": "Electricity Authority — decision 70501 of 12 Feb 2025 and tariff table 6.5-15, in the tariff book of July 2026, p. 128 (Hebrew)",
+    "he": "רשות החשמל — החלטה 70501 מ־12 בפברואר 2025 ולוח תעריפים 6.5-15, בספר התעריפים של יולי 2026, עמ׳ 128"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf"
   }
  ],
  "alt": {
-  "en": "AgriPV site plans approved by year: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 21.",
-  "he": "תוכניות אתר אגרו־וולטאיות שאושרו לפי שנה: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 21."
+  "en": "Ashalim PV3, 100 MW, Q3 2024, price not published; Dimona, 265 MW, August 2024, below 6.5 agorot per kWh; high-voltage batteries, 1,500 MW, February 2025, 1.80 to 3.83 agorot per available kW.",
+  "he": "אשלים PV3, 100 מגה־ואט, רבעון 3 2024, מחיר לא פורסם; דימונה, 265 מגה־ואט, אוגוסט 2024, פחות מ־6.5 אגורות לקוט״ש; סוללות במתח עליון, 1,500 מגה־ואט, פברואר 2025, 1.80 עד 3.83 אגורות לקו״ט זמין."
  },
  "id": "solar-tracker-8",
  "dataPath": "/assets/chart-data/solar-tracker-8.json"

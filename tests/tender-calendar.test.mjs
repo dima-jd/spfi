@@ -4,8 +4,8 @@ import {partitionCalendar,renderCalendar,israelNow} from '../tender-calendar.js'
 const data=JSON.parse(readFileSync(new URL('../data/tender-calendar.json',import.meta.url)));
 const byId=id=>data.events.find(e=>e.id===id);
 const at=s=>new Date(s);
-assert.equal(data.events.length,32);
-assert.equal(new Set(data.events.map(e=>e.id)).size,32);
+assert.equal(data.events.length,37);
+assert.equal(new Set(data.events.map(e=>e.id)).size,37);
 for(const e of data.events){
  assert.match(e.date,/^\d{4}-\d{2}-\d{2}$/);
  if(e.time!==null)assert.match(e.time,/^\d{2}:\d{2}$/);
@@ -17,7 +17,7 @@ for(const e of data.events){
 }
 assert.deepEqual(israelNow(at('2027-01-04T13:00:00Z')),{date:'2027-01-04',time:'15:00'});
 let state=partitionCalendar(data.events,at('2026-12-25T12:00:00Z'));
-assert.equal(state.upcoming.length,31);
+assert.equal(state.upcoming.length,36);
 assert.equal(state.closed.length,0);
 assert.deepEqual(state.superseded.map(x=>x.id),['r97-06']);
 assert.ok(state.upcoming.every((e,i,a)=>i===0||e.date>=a[i-1].date));
@@ -31,12 +31,14 @@ state=partitionCalendar(data.events,at('2027-01-13T22:00:00Z'));
 assert.ok(state.closed.includes(byId('r97-23')));
 assert.ok(state.closed.includes(byId('r97-24')));
 state=partitionCalendar(data.events,at('2027-03-01T00:00:00Z'));
+assert.deepEqual(state.upcoming.map(x=>x.id),['r145-05']);
+state=partitionCalendar(data.events,at('2027-04-01T00:00:00Z'));
 assert.equal(state.upcoming.length,0);
-assert.equal(state.closed.length,31);
+assert.equal(state.closed.length,36);
 for(const lang of ['en','he']){
  const markup=renderCalendar(data,lang,at('2026-12-25T12:00:00Z'));
- assert.equal((markup.match(/class="calendar-event"/g)||[]).length,32);
- assert.equal((markup.match(/class="calendar-sources"/g)||[]).length,32);
+ assert.equal((markup.match(/class="calendar-event"/g)||[]).length,37);
+ assert.equal((markup.match(/class="calendar-sources"/g)||[]).length,37);
  assert.ok(markup.includes('id="superseded"'));
  assert.ok(markup.includes('/'+lang+'/article-innovation-authority-agripv-pilot-call/'));
  assert.ok(markup.includes('dir="ltr">15:00'));
@@ -49,4 +51,4 @@ for(const lang of ['en','he']){
 }
 assert.ok(renderCalendar({...data,events:[{...byId('r97-01'),sourceUrl:'javascript:alert(1)',scope:{en:'<script>alert(1)</script>',he:'x'}}]},'en').includes('&lt;script&gt;'));
 assert.ok(!renderCalendar({...data,events:[{...byId('r97-01'),sourceUrl:'javascript:alert(1)'}]},'en').includes('javascript:alert'));
-console.log('PASS: 32 issuer records, 31 operative plus one non-operative, timezone boundaries, no-hour handling, both language renderings and links, escaped text and URL validation.');
+console.log('PASS: 37 issuer records, 36 operative plus one non-operative, timezone boundaries, no-hour handling, both language renderings and links, escaped text and URL validation.');
