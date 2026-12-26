@@ -1,0 +1,159 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "groups",
+ "title": {
+  "en": "Storage: three different numbers, none of them a monthly count",
+  "he": "אגירה: שלושה מספרים שונים, ואף אחד מהם אינו ספירה חודשית"
+ },
+ "subtitle": {
+  "en": "What official sources show about batteries and other storage",
+  "he": "מה המקורות הרשמיים מראים על סוללות ואגירה אחרת"
+ },
+ "groups": [
+  {
+   "label": {
+    "en": "Installed, national total",
+    "he": "מותקן, סך ארצי"
+   },
+   "tone": "accent",
+   "items": [
+    {
+     "name": {
+      "en": "All storage at the end of 2024",
+      "he": "כל האגירה בסוף 2024"
+     },
+     "value": {
+      "en": "557 MW",
+      "he": "557 מגה־ואט"
+     },
+     "detail": {
+      "en": "About 3,428 MWh, on an assumed 4 hours for batteries and 8 for pumped storage; Electricity Authority report, September 2025",
+      "he": "כ־3,428 מגה־ואט־שעה, לפי הנחה של 4 שעות לסוללות ו־8 לאגירה שאובה; דוח רשות החשמל, ספטמבר 2025"
+     }
+    },
+    {
+     "name": {
+      "en": "Kochav HaYarden pumped storage, connected February 2025",
+      "he": "אגירה שאובה בכוכב הירדן, חוברה בפברואר 2025"
+     },
+     "value": {
+      "en": "344 MW",
+      "he": "344 מגה־ואט"
+     },
+     "detail": {
+      "en": "Water, not batteries; same report",
+      "he": "מים, לא סוללות; אותו דוח"
+     }
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "Awarded, not yet operating",
+    "he": "זכו במכרז, עוד לא פועלים"
+   },
+   "tone": "second",
+   "items": [
+    {
+     "name": {
+      "en": "High-voltage batteries, decision 70501, February 2025",
+      "he": "סוללות במתח עליון, החלטה 70501, פברואר 2025"
+     },
+     "value": {
+      "en": "1,500 MW",
+      "he": "1,500 מגה־ואט"
+     },
+     "detail": {
+      "en": "11 plants, four hours each",
+      "he": "11 מתקנים, ארבע שעות כל אחד"
+     }
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "Solar at sites listed with storage (a stand-in, not battery size)",
+    "he": "סולארי באתרים שרשומים עם אגירה (מדד עקיף, לא גודל הסוללה)"
+   },
+   "tone": "context",
+   "items": [
+    {
+     "name": {
+      "en": "2024",
+      "he": "2024"
+     },
+     "value": {
+      "en": "466 MW of solar",
+      "he": "466 מגה־ואט סולארי"
+     },
+     "detail": {
+      "en": "Register category \"combined with storage\"; the MW are the solar panels', not the battery's",
+      "he": "קטגוריית \"משולב אגירה\" במרשם; ההספק הוא של הפאנלים, לא של הסוללה"
+     }
+    },
+    {
+     "name": {
+      "en": "2025",
+      "he": "2025"
+     },
+     "value": {
+      "en": "447 MW of solar",
+      "he": "447 מגה־ואט סולארי"
+     },
+     "detail": {
+      "en": "Register category \"combined with storage\"; the MW are the solar panels', not the battery's",
+      "he": "קטגוריית \"משולב אגירה\" במרשם; ההספק הוא של הפאנלים, לא של הסוללה"
+     }
+    },
+    {
+     "name": {
+      "en": "2026, January to October",
+      "he": "2026, ינואר עד אוקטובר"
+     },
+     "value": {
+      "en": "257 MW of solar",
+      "he": "257 מגה־ואט סולארי"
+     },
+     "detail": {
+      "en": "Register category \"combined with storage\"; the MW are the solar panels', not the battery's",
+      "he": "קטגוריית \"משולב אגירה\" במרשם; ההספק הוא של הפאנלים, לא של הסוללה"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "en": "SPFI has not found an official monthly count of storage connected to the grid. The three groups measure different things and should not be added.",
+  "he": "SPFI לא מצאה ספירה חודשית רשמית של אגירה שחוברה לרשת. שלוש הקבוצות מודדות דברים שונים ואין לחבר ביניהן."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Electricity Authority — Report on the State of the Electricity Sector, 2024 summary and 2025 trends (Sep 2025)",
+    "he": "רשות החשמל — דוח מצב משק החשמל, סיכום 2024 ומגמות 2025 (ספטמבר 2025, באנגלית)"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf"
+  },
+  {
+   "label": {
+    "en": "Electricity Authority — decision 70501 of 12 Feb 2025 and tariff table 6.5-15, in the tariff book of July 2026, p. 128 (Hebrew)",
+    "he": "רשות החשמל — החלטה 70501 מ־12 בפברואר 2025 ולוח תעריפים 6.5-15, בספר התעריפים של יולי 2026, עמ׳ 128"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf"
+  },
+  {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024"
+  }
+ ],
+ "alt": {
+  "en": "Storage figures: 557 MW installed at the end of 2024, including about 3,428 MWh; 344 MW pumped storage connected February 2025; 1,500 MW of batteries awarded February 2025 and not yet operating; solar at sites listed with storage by year.",
+  "he": "נתוני אגירה: 557 מגה־ואט מותקנים בסוף 2024, כ־3,428 מגה־ואט־שעה; 344 מגה־ואט אגירה שאובה חוברו בפברואר 2025; 1,500 מגה־ואט סוללות זכו בפברואר 2025 ועוד לא פועלים; סולארי באתרים שרשומים עם אגירה לפי שנה."
+ },
+ "id": "solar-tracker-4",
+ "dataPath": "/assets/chart-data/solar-tracker-4.json"
+}

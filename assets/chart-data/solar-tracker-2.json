@@ -1,0 +1,163 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "monthly",
+ "months": [
+  {
+   "en": "J",
+   "he": "ינו"
+  },
+  {
+   "en": "F",
+   "he": "פבר"
+  },
+  {
+   "en": "M",
+   "he": "מרץ"
+  },
+  {
+   "en": "A",
+   "he": "אפר"
+  },
+  {
+   "en": "M",
+   "he": "מאי"
+  },
+  {
+   "en": "J",
+   "he": "יוני"
+  },
+  {
+   "en": "J",
+   "he": "יולי"
+  },
+  {
+   "en": "A",
+   "he": "אוג"
+  },
+  {
+   "en": "S",
+   "he": "ספט"
+  },
+  {
+   "en": "O",
+   "he": "אוק"
+  },
+  {
+   "en": "N",
+   "he": "נוב"
+  },
+  {
+   "en": "D",
+   "he": "דצמ"
+  }
+ ],
+ "totalLabel": {
+  "en": "Year, MW",
+  "he": "שנה, מגה־ואט"
+ },
+ "rows": [
+  {
+   "label": {
+    "en": "2024",
+    "he": "2024"
+   },
+   "values": [
+    74.3,
+    49.9,
+    64,
+    48.9,
+    56.1,
+    186.1,
+    89.1,
+    111.5,
+    75,
+    86.4,
+    36.8,
+    88.9
+   ],
+   "total": {
+    "en": "967",
+    "he": "967"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2025",
+    "he": "2025"
+   },
+   "values": [
+    224.9,
+    48.8,
+    63.4,
+    59.9,
+    176.8,
+    86.5,
+    63.3,
+    61.3,
+    208.6,
+    40.2,
+    98.3,
+    154.5
+   ],
+   "total": {
+    "en": "1,287",
+    "he": "1,287"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2026*",
+    "he": "2026*"
+   },
+   "values": [
+    58.3,
+    58.7,
+    56.1,
+    48.7,
+    69.7,
+    63.6,
+    143.1,
+    80.1,
+    35.2,
+    68,
+    null,
+    null
+   ],
+   "total": {
+    "en": "681",
+    "he": "681"
+   },
+   "tone": "accent"
+  }
+ ],
+ "title": {
+  "en": "New solar capacity by month it began commercial operation",
+  "he": "הספק סולארי חדש לפי חודש תחילת ההפעלה המסחרית"
+ },
+ "subtitle": {
+  "en": "MW, from the Electricity Authority register, October 2026 edition",
+  "he": "מגה־ואט, ממרשם רשות החשמל, מהדורת אוקטובר 2026"
+ },
+ "note": {
+  "en": "*2026 is January to October; November and December are blank, not zero. Recent months tend to grow when later editions add facilities under the month they started. One large facility can make a month spike.",
+  "he": "*2026 הוא ינואר עד אוקטובר; נובמבר ודצמבר ריקים, לא אפס. החודשים האחרונים נוטים לגדול כשמהדורות מאוחרות מוסיפות מתקנים תחת החודש שבו התחילו לפעול. מתקן גדול אחד יכול להקפיץ חודש."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024"
+  }
+ ],
+ "alt": {
+  "en": "Monthly new solar capacity, 2024 to October 2026. Yearly totals 967 MW in 2024, 1,287 MW in 2025 and 681 MW from January to October 2026.",
+  "he": "הספק סולארי חדש בכל חודש, 2024 עד אוקטובר 2026. סיכומים שנתיים: 967 מגה־ואט ב־2024, 1,287 ב־2025 ו־681 בינואר עד אוקטובר 2026."
+ },
+ "id": "solar-tracker-2",
+ "dataPath": "/assets/chart-data/solar-tracker-2.json"
+}

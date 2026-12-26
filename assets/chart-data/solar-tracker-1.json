@@ -1,0 +1,124 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "figures",
+ "title": {
+  "en": "Israel solar tracker: the latest official figures",
+  "he": "מעקב הסולארי של ישראל: הנתונים הרשמיים האחרונים"
+ },
+ "subtitle": {
+  "en": "Four different measures. They are not one total and should not be added up.",
+  "he": "ארבעה מדדים שונים. הם אינם סכום אחד ואין לחבר ביניהם."
+ },
+ "groups": [
+  {
+   "items": [
+    {
+     "value": {
+      "en": "681",
+      "he": "681"
+     },
+     "unit": {
+      "en": "MW",
+      "he": "מגה־ואט"
+     },
+     "label": {
+      "en": "Solar that entered commercial operation, January to October 2026",
+      "he": "סולארי שנכנס להפעלה מסחרית, ינואר עד אוקטובר 2026"
+     },
+     "tone": "accent",
+     "note": {
+      "en": "34% less than the 1,034 MW of January to October 2025",
+      "he": "34% פחות מ־1,034 מגה־ואט בינואר עד אוקטובר 2025"
+     }
+    },
+    {
+     "value": {
+      "en": "1,287",
+      "he": "1,287"
+     },
+     "unit": {
+      "en": "MW",
+      "he": "מגה־ואט"
+     },
+     "label": {
+      "en": "Solar that entered commercial operation in 2025",
+      "he": "סולארי שנכנס להפעלה מסחרית ב־2025"
+     },
+     "tone": "second",
+     "note": {
+      "en": "967 MW in 2024",
+      "he": "967 מגה־ואט ב־2024"
+     }
+    },
+    {
+     "value": {
+      "en": "46 of 129",
+      "he": "46 מתוך 129"
+     },
+     "label": {
+      "en": "AgriPV plans in the Planning Administration register that are approved",
+      "he": "תוכניות אגרו־וולטאיות במרשם מינהל התכנון שאושרו"
+     },
+     "tone": "accent",
+     "note": {
+      "en": "Approved plans, not built fields",
+      "he": "תוכניות מאושרות, לא שדות שנבנו"
+     }
+    },
+    {
+     "value": {
+      "en": "557",
+      "he": "557"
+     },
+     "unit": {
+      "en": "MW",
+      "he": "מגה־ואט"
+     },
+     "label": {
+      "en": "Electricity storage installed at the end of 2024",
+      "he": "אגירת חשמל מותקנת בסוף 2024"
+     },
+     "tone": "context",
+     "note": {
+      "en": "The latest national figure SPFI has found; about 3,428 MWh on assumed hours",
+      "he": "הנתון הארצי האחרון ש־SPFI מצאה; כ־3,428 מגה־ואט־שעה לפי שעות אגירה משוערות"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "en": "Solar figures sum every photovoltaic row in the Electricity Authority's October 2026 register by its recorded date of commercial operation. November and December 2026 are not out yet.",
+  "he": "נתוני הסולארי הם סכום כל שורות הפוטו־וולטאי במרשם רשות החשמל מאוקטובר 2026, לפי מועד ההפעלה המסחרית הרשום. נובמבר ודצמבר 2026 עוד לא פורסמו."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024"
+  },
+  {
+   "label": {
+    "en": "Planning Administration — AGRO layer of agrivoltaic plans",
+    "he": "מינהל התכנון — שכבת AGRO של תוכניות אגרו־וולטאיות"
+   },
+   "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+  },
+  {
+   "label": {
+    "en": "Electricity Authority — Report on the State of the Electricity Sector, 2024 summary and 2025 trends (Sep 2025)",
+    "he": "רשות החשמל — דוח מצב משק החשמל, סיכום 2024 ומגמות 2025 (ספטמבר 2025, באנגלית)"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf"
+  }
+ ],
+ "alt": {
+  "en": "Four figures: 681 MW of solar entered commercial operation from January to October 2026, 34% less than a year earlier; 1,287 MW in 2025; 46 of 129 AgriPV plans approved; 557 MW of storage at the end of 2024.",
+  "he": "ארבעה נתונים: 681 מגה־ואט סולארי נכנסו להפעלה מסחרית בינואר עד אוקטובר 2026, 34% פחות משנה קודם; 1,287 מגה־ואט ב־2025; 46 מתוך 129 תוכניות אגרו־וולטאיות אושרו; 557 מגה־ואט אגירה בסוף 2024."
+ },
+ "id": "solar-tracker-1",
+ "dataPath": "/assets/chart-data/solar-tracker-1.json"
+}

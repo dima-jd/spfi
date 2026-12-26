@@ -1,0 +1,9 @@
+/* SPFI Israel solar tracker: reuses the tenders page shell and the article chart styles. */
+.tracker-main{max-width:860px}
+.tracker-main>.spfi-chart{margin-top:28px}
+.tracker-section{margin-block:40px 8px}
+.tracker-section h2{font-size:clamp(23px,4vw,31px);border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+.tracker-section>p{font-size:17px;line-height:1.65;max-width:720px}
+.tracker-unknown{border-inline-start:3px solid var(--blue);padding-inline-start:14px}
+.tracker-sources,.tracker-related{padding-inline-start:20px;line-height:1.7}
+.tracker-sources a,.tracker-related a,.tracker-main .calendar-snapshot a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}

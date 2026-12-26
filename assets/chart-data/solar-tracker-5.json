@@ -1,0 +1,164 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "status",
+ "title": {
+  "en": "State tender awards for solar and storage, 2024 to 2026",
+  "he": "זכיות במכרזי המדינה לסולארי ולאגירה, 2024 עד 2026"
+ },
+ "subtitle": {
+  "en": "Awards SPFI has checked; the spacing is not to scale",
+  "he": "זכיות ש־SPFI בדקה; המרווחים אינם בקנה מידה"
+ },
+ "items": [
+  {
+   "tone": "accent",
+   "date": {
+    "en": "Q3 2024",
+    "he": "רבעון 3, 2024"
+   },
+   "name": {
+    "en": "Ashalim PV3 solar field",
+    "he": "שדה סולארי אשלים PV3"
+   },
+   "status": {
+    "en": "Under construction",
+    "he": "בהקמה"
+   },
+   "facts": [
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "100 MW contracted",
+      "he": "100 מגה־ואט חוזי"
+     }
+    },
+    {
+     "label": {
+      "en": "Price",
+      "he": "מחיר"
+     },
+     "value": {
+      "en": "Not published",
+      "he": "לא פורסם"
+     }
+    }
+   ],
+   "statusNote": {
+    "en": "Ashalim 3 Green Energy; financial close at the end of 2025",
+    "he": "אשלים 3 אנרגיה ירוקה; סגירה פיננסית בסוף 2025"
+   }
+  },
+  {
+   "tone": "accent",
+   "date": {
+    "en": "Aug 2024",
+    "he": "אוגוסט 2024"
+   },
+   "name": {
+    "en": "Dimona solar field, second tender",
+    "he": "שדה סולארי דימונה, מכרז שני"
+   },
+   "status": {
+    "en": "Financial close; not yet operating",
+    "he": "סגירה פיננסית; עוד לא פועל"
+   },
+   "facts": [
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "265 MW",
+      "he": "265 מגה־ואט"
+     }
+    },
+    {
+     "label": {
+      "en": "Price",
+      "he": "מחיר"
+     },
+     "value": {
+      "en": "Below 6.5 agorot per kWh, 25 years",
+      "he": "פחות מ־6.5 אגורות לקוט״ש, 25 שנה"
+     }
+    }
+   ],
+   "statusNote": {
+    "en": "EDF Renewables; financial close 30 April 2026, power expected late 2028 or early 2029",
+    "he": "EDF אנרגיות מתחדשות; סגירה פיננסית ב־30 באפריל 2026, חשמל צפוי בסוף 2028 או בתחילת 2029"
+   }
+  },
+  {
+   "tone": "second",
+   "date": {
+    "en": "12 Feb 2025",
+    "he": "12 בפברואר 2025"
+   },
+   "name": {
+    "en": "High-voltage battery tender, decision 70501",
+    "he": "מכרז סוללות במתח עליון, החלטה 70501"
+   },
+   "status": {
+    "en": "Awarded; not yet operating",
+    "he": "הוענק; עוד לא פועל"
+   },
+   "facts": [
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "1,500 MW, 11 plants",
+      "he": "1,500 מגה־ואט, 11 מתקנים"
+     }
+    },
+    {
+     "label": {
+      "en": "Price",
+      "he": "מחיר"
+     },
+     "value": {
+      "en": "1.80 to 3.83 agorot per available kW",
+      "he": "1.80 עד 3.83 אגורות לקו״ט זמין"
+     }
+    }
+   ],
+   "statusNote": {
+    "en": "Paid on the capacity available in each half-hour, monthly; not a price per kWh",
+    "he": "משולם לפי ההספק הזמין בכל חצי שעה, מדי חודש; אינו מחיר לקוט״ש"
+   }
+  }
+ ],
+ "note": {
+  "en": "Open tenders, land deals, framework agreements and connection quotas are left out: they are not awards for a set amount of power.",
+  "he": "מכרזים פתוחים, עסקאות קרקע, הסכמי מסגרת ומכסות חיבור אינם כלולים: הם אינם זכייה בכמות הספק מוגדרת."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "SPFI — the Dimona story, with the sources for each state solar tender",
+    "he": "SPFI — כתבת דימונה, עם המקורות לכל מכרז סולארי של המדינה"
+   },
+   "url": "https://spfi.co.il/en/article-dimona-edf-financial-close/"
+  },
+  {
+   "label": {
+    "en": "Electricity Authority — decision 70501 of 12 Feb 2025 and tariff table 6.5-15, in the tariff book of July 2026, p. 128 (Hebrew)",
+    "he": "רשות החשמל — החלטה 70501 מ־12 בפברואר 2025 ולוח תעריפים 6.5-15, בספר התעריפים של יולי 2026, עמ׳ 128"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf"
+  }
+ ],
+ "alt": {
+  "en": "Three awards: Ashalim PV3, 100 MW, Q3 2024, price not published; Dimona, 265 MW, August 2024, below 6.5 agorot per kWh; high-voltage batteries, 1,500 MW, February 2025, 1.80 to 3.83 agorot per available kW.",
+  "he": "שלוש זכיות: אשלים PV3, 100 מגה־ואט, רבעון 3 2024, מחיר לא פורסם; דימונה, 265 מגה־ואט, אוגוסט 2024, פחות מ־6.5 אגורות לקוט״ש; סוללות במתח עליון, 1,500 מגה־ואט, פברואר 2025, 1.80 עד 3.83 אגורות לקו״ט זמין."
+ },
+ "id": "solar-tracker-5",
+ "dataPath": "/assets/chart-data/solar-tracker-5.json"
+}
