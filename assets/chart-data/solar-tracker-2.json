@@ -1,0 +1,291 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "dots",
+ "xmin": 0,
+ "xmax": 11,
+ "ticks": [
+  {
+   "x": 0,
+   "label": {
+    "en": "Jan",
+    "he": "ינו׳"
+   }
+  },
+  {
+   "x": 2,
+   "label": {
+    "en": "Mar",
+    "he": "מרץ"
+   }
+  },
+  {
+   "x": 4,
+   "label": {
+    "en": "May",
+    "he": "מאי"
+   }
+  },
+  {
+   "x": 6,
+   "label": {
+    "en": "Jul",
+    "he": "יולי"
+   }
+  },
+  {
+   "x": 8,
+   "label": {
+    "en": "Sep",
+    "he": "ספט׳"
+   }
+  },
+  {
+   "x": 9,
+   "label": {
+    "en": "Oct",
+    "he": "אוק׳"
+   }
+  },
+  {
+   "x": 11,
+   "label": {
+    "en": "Dec",
+    "he": "דצמ׳"
+   }
+  }
+ ],
+ "panels": [
+  {
+   "min": 0,
+   "max": 1350,
+   "height": 260,
+   "series": [
+    {
+     "tone": "context",
+     "hollow": true,
+     "line": true,
+     "label": {
+      "en": "2024",
+      "he": "2024"
+     },
+     "points": [
+      {
+       "x": 0,
+       "v": 74
+      },
+      {
+       "x": 1,
+       "v": 124
+      },
+      {
+       "x": 2,
+       "v": 188
+      },
+      {
+       "x": 3,
+       "v": 237
+      },
+      {
+       "x": 4,
+       "v": 293
+      },
+      {
+       "x": 5,
+       "v": 479
+      },
+      {
+       "x": 6,
+       "v": 568
+      },
+      {
+       "x": 7,
+       "v": 680
+      },
+      {
+       "x": 8,
+       "v": 755
+      },
+      {
+       "x": 9,
+       "v": 841
+      },
+      {
+       "x": 10,
+       "v": 878
+      },
+      {
+       "x": 11,
+       "v": 967,
+       "display": {
+        "en": "2024: 967",
+        "he": "2024: 967"
+       },
+       "label": "above",
+       "strong": false
+      }
+     ]
+    },
+    {
+     "tone": "second",
+     "hollow": false,
+     "line": true,
+     "label": {
+      "en": "2025",
+      "he": "2025"
+     },
+     "points": [
+      {
+       "x": 0,
+       "v": 225
+      },
+      {
+       "x": 1,
+       "v": 274
+      },
+      {
+       "x": 2,
+       "v": 337
+      },
+      {
+       "x": 3,
+       "v": 397
+      },
+      {
+       "x": 4,
+       "v": 574
+      },
+      {
+       "x": 5,
+       "v": 660
+      },
+      {
+       "x": 6,
+       "v": 724
+      },
+      {
+       "x": 7,
+       "v": 785
+      },
+      {
+       "x": 8,
+       "v": 994
+      },
+      {
+       "x": 9,
+       "v": 1034,
+       "display": {
+        "en": "1,034",
+        "he": "1,034"
+       },
+       "label": "above",
+       "strong": false
+      },
+      {
+       "x": 10,
+       "v": 1132
+      },
+      {
+       "x": 11,
+       "v": 1287,
+       "display": {
+        "en": "2025: 1,287",
+        "he": "2025: 1,287"
+       },
+       "label": "above",
+       "strong": false
+      }
+     ]
+    },
+    {
+     "tone": "accent",
+     "hollow": false,
+     "line": true,
+     "label": {
+      "en": "2026",
+      "he": "2026"
+     },
+     "points": [
+      {
+       "x": 0,
+       "v": 58
+      },
+      {
+       "x": 1,
+       "v": 117
+      },
+      {
+       "x": 2,
+       "v": 173
+      },
+      {
+       "x": 3,
+       "v": 222
+      },
+      {
+       "x": 4,
+       "v": 291
+      },
+      {
+       "x": 5,
+       "v": 355
+      },
+      {
+       "x": 6,
+       "v": 498
+      },
+      {
+       "x": 7,
+       "v": 578
+      },
+      {
+       "x": 8,
+       "v": 613
+      },
+      {
+       "x": 9,
+       "v": 681,
+       "display": {
+        "en": "2026: 681",
+        "he": "2026: 681"
+       },
+       "label": "below",
+       "strong": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": {
+  "en": "2026 is running 34% behind 2025",
+  "he": "ב־2026 הקצב נמוך ב־34% מ־2025"
+ },
+ "subtitle": {
+  "en": "Solar capacity entering commercial operation, running total from January, MW",
+  "he": "הספק סולארי שנכנס להפעלה מסחרית, מצטבר מינואר, מגה־ואט"
+ },
+ "annotation": {
+  "en": "By the end of October: 681 MW in 2026 against 1,034 MW in 2025 and 841 MW in 2024.",
+  "he": "עד סוף אוקטובר: 681 מגה־ואט ב־2026, לעומת 1,034 ב־2025 ו־841 ב־2024."
+ },
+ "note": {
+  "en": "Hollow line: 2024. November and December 2026 are not yet published.",
+  "he": "קו חלול: 2024. נובמבר ודצמבר 2026 עוד לא פורסמו."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024"
+  }
+ ],
+ "alt": {
+  "en": "Line chart of solar entering commercial operation, running total. 2024 reached 967 MW, 2025 1,287 MW, and 2026 681 MW by October, against 1,034 MW by October 2025.",
+  "he": "תרשים קווי של סולארי שנכנס להפעלה מסחרית, מצטבר. 2024 הגיעה ל־967 מגה־ואט, 2025 ל־1,287, ו־2026 ל־681 עד אוקטובר, לעומת 1,034 עד אוקטובר 2025."
+ },
+ "id": "solar-tracker-2",
+ "dataPath": "/assets/chart-data/solar-tracker-2.json"
+}

@@ -1,0 +1,482 @@
+{
+ "checkedDate": "2026-12-26",
+ "sources": {
+  "register": {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024",
+   "read": "2026-12-26",
+   "fileSha256": "ee88d43cde86ab0a0b11a65c55fe54b457667a95fd392fd175223b07534d1dc9"
+  },
+  "agro": {
+   "label": {
+    "en": "Planning Administration — AGRO layer of agrivoltaic plans",
+    "he": "מינהל התכנון — שכבת AGRO של תוכניות אגרו־וולטאיות"
+   },
+   "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+   "read": "2026-12-25"
+  },
+  "report": {
+   "label": {
+    "en": "Electricity Authority — Report on the State of the Electricity Sector, 2024 summary and 2025 trends (Sep 2025)",
+    "he": "רשות החשמל — דוח מצב משק החשמל, סיכום 2024 ומגמות 2025 (ספטמבר 2025, באנגלית)"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf"
+  },
+  "d70501": {
+   "label": {
+    "en": "Electricity Authority — decision 70501 of 12 Feb 2025 and tariff table 6.5-15, in the tariff book of July 2026, p. 128 (Hebrew)",
+    "he": "רשות החשמל — החלטה 70501 מ־12 בפברואר 2025 ולוח תעריפים 6.5-15, בספר התעריפים של יולי 2026, עמ׳ 128"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf"
+  },
+  "dimona": {
+   "label": {
+    "en": "SPFI — the Dimona story, with the sources for each state solar tender",
+    "he": "SPFI — כתבת דימונה, עם המקורות לכל מכרז סולארי של המדינה"
+   },
+   "url": "https://spfi.co.il/en/article-dimona-edf-financial-close/"
+  }
+ },
+ "pv": [
+  {
+   "month": "2024-01",
+   "all": 74.319,
+   "le15kw": 1.091,
+   "15-100kw": 11.941,
+   "100-630kw": 22.377,
+   "0.63-5mw": 0.0,
+   "gt5mw": 38.91,
+   "storagePairedPV": 33.12,
+   "rows": 672
+  },
+  {
+   "month": "2024-02",
+   "all": 49.912,
+   "le15kw": 0.653,
+   "15-100kw": 10.419,
+   "100-630kw": 14.766,
+   "0.63-5mw": 10.593,
+   "gt5mw": 13.482,
+   "storagePairedPV": 0.0,
+   "rows": 598
+  },
+  {
+   "month": "2024-03",
+   "all": 63.978,
+   "le15kw": 0.458,
+   "15-100kw": 10.457,
+   "100-630kw": 14.437,
+   "0.63-5mw": 3.68,
+   "gt5mw": 34.945,
+   "storagePairedPV": 29.67,
+   "rows": 560
+  },
+  {
+   "month": "2024-04",
+   "all": 48.901,
+   "le15kw": 0.334,
+   "15-100kw": 8.862,
+   "100-630kw": 15.438,
+   "0.63-5mw": 8.627,
+   "gt5mw": 15.64,
+   "storagePairedPV": 15.64,
+   "rows": 495
+  },
+  {
+   "month": "2024-05",
+   "all": 56.129,
+   "le15kw": 0.682,
+   "15-100kw": 11.423,
+   "100-630kw": 12.973,
+   "0.63-5mw": 6.554,
+   "gt5mw": 24.498,
+   "storagePairedPV": 11.498,
+   "rows": 641
+  },
+  {
+   "month": "2024-06",
+   "all": 186.103,
+   "le15kw": 0.815,
+   "15-100kw": 12.222,
+   "100-630kw": 16.467,
+   "0.63-5mw": 0.0,
+   "gt5mw": 156.599,
+   "storagePairedPV": 150.599,
+   "rows": 715
+  },
+  {
+   "month": "2024-07",
+   "all": 89.093,
+   "le15kw": 0.799,
+   "15-100kw": 18.85,
+   "100-630kw": 26.962,
+   "0.63-5mw": 4.067,
+   "gt5mw": 38.415,
+   "storagePairedPV": 32.198,
+   "rows": 946
+  },
+  {
+   "month": "2024-08",
+   "all": 111.482,
+   "le15kw": 0.674,
+   "15-100kw": 14.633,
+   "100-630kw": 18.275,
+   "0.63-5mw": 8.318,
+   "gt5mw": 69.582,
+   "storagePairedPV": 57.544,
+   "rows": 768
+  },
+  {
+   "month": "2024-09",
+   "all": 75.0,
+   "le15kw": 0.649,
+   "15-100kw": 13.779,
+   "100-630kw": 13.427,
+   "0.63-5mw": 0.754,
+   "gt5mw": 46.391,
+   "storagePairedPV": 39.33,
+   "rows": 770
+  },
+  {
+   "month": "2024-10",
+   "all": 86.389,
+   "le15kw": 0.324,
+   "15-100kw": 10.422,
+   "100-630kw": 10.907,
+   "0.63-5mw": 0.79,
+   "gt5mw": 63.946,
+   "storagePairedPV": 46.92,
+   "rows": 549
+  },
+  {
+   "month": "2024-11",
+   "all": 36.825,
+   "le15kw": 0.667,
+   "15-100kw": 14.504,
+   "100-630kw": 20.24,
+   "0.63-5mw": 1.414,
+   "gt5mw": 0.0,
+   "storagePairedPV": 0.0,
+   "rows": 807
+  },
+  {
+   "month": "2024-12",
+   "all": 88.942,
+   "le15kw": 0.637,
+   "15-100kw": 14.794,
+   "100-630kw": 22.207,
+   "0.63-5mw": 1.397,
+   "gt5mw": 49.908,
+   "storagePairedPV": 49.908,
+   "rows": 862
+  },
+  {
+   "month": "2025-01",
+   "all": 224.902,
+   "le15kw": 0.43,
+   "15-100kw": 14.639,
+   "100-630kw": 19.954,
+   "0.63-5mw": 3.6,
+   "gt5mw": 186.279,
+   "storagePairedPV": 13.018,
+   "rows": 790
+  },
+  {
+   "month": "2025-02",
+   "all": 48.77,
+   "le15kw": 0.234,
+   "15-100kw": 12.742,
+   "100-630kw": 13.946,
+   "0.63-5mw": 2.958,
+   "gt5mw": 18.89,
+   "storagePairedPV": 7.13,
+   "rows": 689
+  },
+  {
+   "month": "2025-03",
+   "all": 63.37,
+   "le15kw": 0.374,
+   "15-100kw": 14.033,
+   "100-630kw": 16.072,
+   "0.63-5mw": 3.518,
+   "gt5mw": 29.372,
+   "storagePairedPV": 21.62,
+   "rows": 777
+  },
+  {
+   "month": "2025-04",
+   "all": 59.915,
+   "le15kw": 0.257,
+   "15-100kw": 10.53,
+   "100-630kw": 13.047,
+   "0.63-5mw": 0.0,
+   "gt5mw": 36.081,
+   "storagePairedPV": 21.029,
+   "rows": 582
+  },
+  {
+   "month": "2025-05",
+   "all": 176.803,
+   "le15kw": 0.41,
+   "15-100kw": 15.785,
+   "100-630kw": 21.764,
+   "0.63-5mw": 4.271,
+   "gt5mw": 134.572,
+   "storagePairedPV": 103.383,
+   "rows": 849
+  },
+  {
+   "month": "2025-06",
+   "all": 86.515,
+   "le15kw": 0.362,
+   "15-100kw": 16.387,
+   "100-630kw": 18.89,
+   "0.63-5mw": 3.723,
+   "gt5mw": 47.154,
+   "storagePairedPV": 34.454,
+   "rows": 862
+  },
+  {
+   "month": "2025-07",
+   "all": 63.344,
+   "le15kw": 0.488,
+   "15-100kw": 20.464,
+   "100-630kw": 18.782,
+   "0.63-5mw": 1.53,
+   "gt5mw": 22.08,
+   "storagePairedPV": 22.08,
+   "rows": 1093
+  },
+  {
+   "month": "2025-08",
+   "all": 61.307,
+   "le15kw": 0.301,
+   "15-100kw": 15.567,
+   "100-630kw": 12.11,
+   "0.63-5mw": 0.694,
+   "gt5mw": 32.635,
+   "storagePairedPV": 25.277,
+   "rows": 803
+  },
+  {
+   "month": "2025-09",
+   "all": 208.635,
+   "le15kw": 0.404,
+   "15-100kw": 16.541,
+   "100-630kw": 16.405,
+   "0.63-5mw": 11.6,
+   "gt5mw": 163.684,
+   "storagePairedPV": 78.2,
+   "rows": 915
+  },
+  {
+   "month": "2025-10",
+   "all": 40.16,
+   "le15kw": 0.208,
+   "15-100kw": 12.232,
+   "100-630kw": 12.7,
+   "0.63-5mw": 0.85,
+   "gt5mw": 14.169,
+   "storagePairedPV": 0.0,
+   "rows": 654
+  },
+  {
+   "month": "2025-11",
+   "all": 98.258,
+   "le15kw": 0.344,
+   "15-100kw": 21.143,
+   "100-630kw": 12.55,
+   "0.63-5mw": 5.732,
+   "gt5mw": 58.489,
+   "storagePairedPV": 53.289,
+   "rows": 1124
+  },
+  {
+   "month": "2025-12",
+   "all": 154.535,
+   "le15kw": 0.326,
+   "15-100kw": 19.817,
+   "100-630kw": 19.197,
+   "0.63-5mw": 15.3,
+   "gt5mw": 99.896,
+   "storagePairedPV": 67.307,
+   "rows": 1098
+  },
+  {
+   "month": "2026-01",
+   "all": 58.336,
+   "le15kw": 0.331,
+   "15-100kw": 20.629,
+   "100-630kw": 16.142,
+   "0.63-5mw": 2.836,
+   "gt5mw": 18.398,
+   "storagePairedPV": 18.398,
+   "rows": 1060
+  },
+  {
+   "month": "2026-02",
+   "all": 58.662,
+   "le15kw": 0.416,
+   "15-100kw": 19.184,
+   "100-630kw": 14.497,
+   "0.63-5mw": 2.139,
+   "gt5mw": 22.426,
+   "storagePairedPV": 0.0,
+   "rows": 1025
+  },
+  {
+   "month": "2026-03",
+   "all": 56.092,
+   "le15kw": 0.364,
+   "15-100kw": 17.689,
+   "100-630kw": 20.622,
+   "0.63-5mw": 5.94,
+   "gt5mw": 11.477,
+   "storagePairedPV": 11.477,
+   "rows": 969
+  },
+  {
+   "month": "2026-04",
+   "all": 48.653,
+   "le15kw": 0.292,
+   "15-100kw": 14.422,
+   "100-630kw": 10.501,
+   "0.63-5mw": 5.461,
+   "gt5mw": 17.977,
+   "storagePairedPV": 16.077,
+   "rows": 754
+  },
+  {
+   "month": "2026-05",
+   "all": 69.656,
+   "le15kw": 0.5,
+   "15-100kw": 20.493,
+   "100-630kw": 19.826,
+   "0.63-5mw": 1.469,
+   "gt5mw": 27.368,
+   "storagePairedPV": 27.368,
+   "rows": 1054
+  },
+  {
+   "month": "2026-06",
+   "all": 63.608,
+   "le15kw": 0.392,
+   "15-100kw": 20.853,
+   "100-630kw": 22.448,
+   "0.63-5mw": 6.114,
+   "gt5mw": 13.8,
+   "storagePairedPV": 13.8,
+   "rows": 1092
+  },
+  {
+   "month": "2026-07",
+   "all": 143.106,
+   "le15kw": 0.341,
+   "15-100kw": 19.202,
+   "100-630kw": 18.181,
+   "0.63-5mw": 3.446,
+   "gt5mw": 101.936,
+   "storagePairedPV": 101.936,
+   "rows": 1033
+  },
+  {
+   "month": "2026-08",
+   "all": 80.126,
+   "le15kw": 0.245,
+   "15-100kw": 18.265,
+   "100-630kw": 9.616,
+   "0.63-5mw": 2.117,
+   "gt5mw": 49.882,
+   "storagePairedPV": 42.32,
+   "rows": 979
+  },
+  {
+   "month": "2026-09",
+   "all": 35.18,
+   "le15kw": 0.327,
+   "15-100kw": 18.262,
+   "100-630kw": 15.159,
+   "0.63-5mw": 1.432,
+   "gt5mw": 0.0,
+   "storagePairedPV": 0.0,
+   "rows": 939
+  },
+  {
+   "month": "2026-10",
+   "all": 67.988,
+   "le15kw": 0.301,
+   "15-100kw": 20.62,
+   "100-630kw": 18.13,
+   "0.63-5mw": 3.637,
+   "gt5mw": 25.3,
+   "storagePairedPV": 25.3,
+   "rows": 1087
+  },
+  {
+   "month": "2026-11",
+   "all": null,
+   "le15kw": null,
+   "15-100kw": null,
+   "100-630kw": null,
+   "0.63-5mw": null,
+   "gt5mw": null,
+   "storagePairedPV": null,
+   "rows": null
+  },
+  {
+   "month": "2026-12",
+   "all": null,
+   "le15kw": null,
+   "15-100kw": null,
+   "100-630kw": null,
+   "0.63-5mw": null,
+   "gt5mw": null,
+   "storagePairedPV": null,
+   "rows": null
+  }
+ ],
+ "agro": {
+  "plans": 129,
+  "approved": 46,
+  "approvedSitePlans": 45,
+  "nationalPlans": 1,
+  "undated": 4,
+  "latestDated": "2026-12-13",
+  "readDateText": {
+   "en": "25 Dec 2026",
+   "he": "25 בדצמבר 2026"
+  },
+  "byMonth": {
+   "2021-08": 1,
+   "2023-08": 1,
+   "2023-12": 1,
+   "2024-05": 2,
+   "2024-06": 1,
+   "2024-10": 2,
+   "2024-11": 1,
+   "2024-12": 2,
+   "2025-01": 1,
+   "2025-03": 1,
+   "2025-06": 1,
+   "2025-07": 1,
+   "2025-09": 1,
+   "2025-10": 3,
+   "2025-11": 1,
+   "2026-01": 2,
+   "2026-02": 1,
+   "2026-03": 2,
+   "2026-04": 1,
+   "2026-05": 2,
+   "2026-07": 1,
+   "2026-08": 2,
+   "2026-09": 1,
+   "2026-10": 5,
+   "2026-11": 3,
+   "2026-12": 1
+  },
+  "countedBy": "date the approval was published in the official gazette (תאריך פרסום אישור ברשומות), Israel time"
+ }
+}

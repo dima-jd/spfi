@@ -1,0 +1,251 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "stack",
+ "max": 1100,
+ "title": {
+  "en": "Fields over 5 MW fell 58%; systems of 15 to 100 kW grew 27%",
+  "he": "שדות מעל 5 מגה־ואט ירדו ב־58%; מערכות של 15 עד 100 קילו־ואט עלו ב־27%"
+ },
+ "subtitle": {
+  "en": "Solar entering commercial operation, January to October of each year, by size of register row, MW",
+  "he": "סולארי שנכנס להפעלה מסחרית, ינואר עד אוקטובר בכל שנה, לפי גודל השורה במרשם, מגה־ואט"
+ },
+ "rows": [
+  {
+   "label": {
+    "en": "Jan–Oct 2024",
+    "he": "ינו׳–אוק׳ 2024"
+   },
+   "total": {
+    "en": "841 MW",
+    "he": "841 מגה־ואט"
+   },
+   "segments": [
+    {
+     "v": 6.5,
+     "display": {
+      "en": "6",
+      "he": "6"
+     },
+     "label": {
+      "en": "Up to 15 kW",
+      "he": "עד 15 קילו־ואט"
+     },
+     "tone": "muted"
+    },
+    {
+     "v": 123,
+     "display": {
+      "en": "123",
+      "he": "123"
+     },
+     "label": {
+      "en": "15 to 100 kW",
+      "he": "15 עד 100 קילו־ואט"
+     },
+     "tone": "second"
+    },
+    {
+     "v": 166,
+     "display": {
+      "en": "166",
+      "he": "166"
+     },
+     "label": {
+      "en": "100 to 630 kW",
+      "he": "100 עד 630 קילו־ואט"
+     },
+     "tone": "warm"
+    },
+    {
+     "v": 43.4,
+     "display": {
+      "en": "43",
+      "he": "43"
+     },
+     "label": {
+      "en": "630 kW to 5 MW",
+      "he": "630 קילו־ואט עד 5 מגה־ואט"
+     },
+     "tone": "context"
+    },
+    {
+     "v": 502.4,
+     "display": {
+      "en": "502",
+      "he": "502"
+     },
+     "label": {
+      "en": "Over 5 MW",
+      "he": "מעל 5 מגה־ואט"
+     },
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "Jan–Oct 2025",
+    "he": "ינו׳–אוק׳ 2025"
+   },
+   "total": {
+    "en": "1,034 MW",
+    "he": "1,034 מגה־ואט"
+   },
+   "segments": [
+    {
+     "v": 3.5,
+     "display": {
+      "en": "3",
+      "he": "3"
+     },
+     "label": {
+      "en": "Up to 15 kW",
+      "he": "עד 15 קילו־ואט"
+     },
+     "tone": "muted"
+    },
+    {
+     "v": 148.9,
+     "display": {
+      "en": "149",
+      "he": "149"
+     },
+     "label": {
+      "en": "15 to 100 kW",
+      "he": "15 עד 100 קילו־ואט"
+     },
+     "tone": "second"
+    },
+    {
+     "v": 163.7,
+     "display": {
+      "en": "164",
+      "he": "164"
+     },
+     "label": {
+      "en": "100 to 630 kW",
+      "he": "100 עד 630 קילו־ואט"
+     },
+     "tone": "warm"
+    },
+    {
+     "v": 32.7,
+     "display": {
+      "en": "33",
+      "he": "33"
+     },
+     "label": {
+      "en": "630 kW to 5 MW",
+      "he": "630 קילו־ואט עד 5 מגה־ואט"
+     },
+     "tone": "context"
+    },
+    {
+     "v": 684.9,
+     "display": {
+      "en": "685",
+      "he": "685"
+     },
+     "label": {
+      "en": "Over 5 MW",
+      "he": "מעל 5 מגה־ואט"
+     },
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "Jan–Oct 2026",
+    "he": "ינו׳–אוק׳ 2026"
+   },
+   "total": {
+    "en": "681 MW",
+    "he": "681 מגה־ואט"
+   },
+   "segments": [
+    {
+     "v": 3.5,
+     "display": {
+      "en": "4",
+      "he": "4"
+     },
+     "label": {
+      "en": "Up to 15 kW",
+      "he": "עד 15 קילו־ואט"
+     },
+     "tone": "muted"
+    },
+    {
+     "v": 189.6,
+     "display": {
+      "en": "190",
+      "he": "190"
+     },
+     "label": {
+      "en": "15 to 100 kW",
+      "he": "15 עד 100 קילו־ואט"
+     },
+     "tone": "second"
+    },
+    {
+     "v": 165.1,
+     "display": {
+      "en": "165",
+      "he": "165"
+     },
+     "label": {
+      "en": "100 to 630 kW",
+      "he": "100 עד 630 קילו־ואט"
+     },
+     "tone": "warm"
+    },
+    {
+     "v": 34.6,
+     "display": {
+      "en": "35",
+      "he": "35"
+     },
+     "label": {
+      "en": "630 kW to 5 MW",
+      "he": "630 קילו־ואט עד 5 מגה־ואט"
+     },
+     "tone": "context"
+    },
+    {
+     "v": 288.6,
+     "display": {
+      "en": "289",
+      "he": "289"
+     },
+     "label": {
+      "en": "Over 5 MW",
+      "he": "מעל 5 מגה־ואט"
+     },
+     "tone": "accent"
+    }
+   ]
+  }
+ ],
+ "note": {
+  "en": "Size bands are SPFI's, set on each row's MW, not the Authority's tariff classes. A register row is not always a whole installation, and the register does not say whether MW are AC or DC.",
+  "he": "טווחי הגודל נקבעו ב־SPFI לפי ההספק של כל שורה, ואינם מסלולי התעריף של הרשות. שורה במרשם אינה תמיד מתקן שלם, והמרשם אינו מציין אם ההספק הוא AC או DC."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024"
+  }
+ ],
+ "alt": {
+  "en": "January to October by size. Over 5 MW: 502, 685 and 289 MW in 2024, 2025 and 2026. 15 to 100 kW: 123, 149 and 190 MW.",
+  "he": "ינואר עד אוקטובר לפי גודל. מעל 5 מגה־ואט: 502, 685 ו־289 מגה־ואט ב־2024, 2025 ו־2026. 15 עד 100 קילו־ואט: 123, 149 ו־190 מגה־ואט."
+ },
+ "id": "solar-tracker-4",
+ "dataPath": "/assets/chart-data/solar-tracker-4.json"
+}

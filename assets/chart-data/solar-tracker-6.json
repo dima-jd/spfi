@@ -1,0 +1,77 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "columns",
+ "unit": {
+  "en": "MW",
+  "he": "מגה־ואט"
+ },
+ "title": {
+  "en": "Solar built together with storage",
+  "he": "סולארי שנבנה יחד עם אגירה"
+ },
+ "subtitle": {
+  "en": "Solar MW at facilities the register lists as combined with storage, January to October of each year",
+  "he": "הספק סולארי במתקנים שהמרשם מסווג כמשולבי אגירה, ינואר עד אוקטובר בכל שנה"
+ },
+ "points": [
+  {
+   "label": {
+    "en": "2024",
+    "he": "2024"
+   },
+   "value": 417,
+   "display": {
+    "en": "417",
+    "he": "417"
+   },
+   "tone": "context",
+   "hollow": true
+  },
+  {
+   "label": {
+    "en": "2025",
+    "he": "2025"
+   },
+   "value": 326,
+   "display": {
+    "en": "326",
+    "he": "326"
+   },
+   "tone": "context",
+   "hollow": true
+  },
+  {
+   "label": {
+    "en": "2026",
+    "he": "2026"
+   },
+   "value": 257,
+   "display": {
+    "en": "257",
+    "he": "257"
+   },
+   "tone": "accent",
+   "hollow": true
+  }
+ ],
+ "note": {
+  "en": "A stand-in only: these are the panels' MW. The register gives no battery MW or MWh for these sites.",
+  "he": "מדד עקיף בלבד: זה ההספק של הפאנלים. המרשם אינו נותן הספק או קיבולת סוללה לאתרים האלה."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Electricity Authority — connected generation facilities, October 2026 edition, page updated 29 Nov 2026 (Hebrew)",
+    "he": "רשות החשמל — מתקני ייצור מחוברים, מהדורת אוקטובר 2026, הדף עודכן ב־29 בנובמבר 2026"
+   },
+   "url": "https://www.gov.il/he/pages/bipua2024"
+  }
+ ],
+ "alt": {
+  "en": "Solar at facilities combined with storage, January to October: 417 MW in 2024, 326 in 2025, 257 in 2026.",
+  "he": "סולארי במתקנים משולבי אגירה, ינואר עד אוקטובר: 417 מגה־ואט ב־2024, 326 ב־2025, 257 ב־2026."
+ },
+ "id": "solar-tracker-6",
+ "dataPath": "/assets/chart-data/solar-tracker-6.json"
+}
