@@ -25,5 +25,11 @@ for(const lang of ['en','he']){
   const tags=`<meta property="og:site_name" content="SPFI"><meta property="og:type" content="website"><meta property="og:title" content="${o.title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://spfi.co.il/assets/photos/pexels-kelly-11815854.jpg"><meta property="og:image:alt" content="${lang==='he'?'שורות מקבילות של פאנלים סולאריים במבט מלמעלה':'Parallel rows of solar panels viewed from above'}"><meta property="og:locale" content="${o.locale}"><meta property="og:locale:alternate" content="${o.alt}"><meta name="twitter:card" content="summary_large_image">`;
   s=s.replace(/(<link rel="canonical"[^>]*>)/,`$1\n${tags}`);
  }
+ const ld={'@context':'https://schema.org','@type':'CollectionPage',name:OG[lang].title.replace(' — SPFI',''),url:`https://spfi.co.il/${lang}/tenders-deadlines/`,inLanguage:lang,isPartOf:{'@type':'WebSite',name:'SPFI',url:'https://spfi.co.il/'},
+  mainEntity:{'@type':'Dataset',name:lang==='he'?'לוח מכרזים ומועדים של SPFI':'SPFI tenders and deadlines calendar',description:lang==='he'?'מועדי מכרזים, קולות קוראים ואבני דרך רגולטוריות בישראל, כפי שנבדקו מול מסמכי המפרסמים.':'Israeli tender, public-call and regulatory dates, as checked against the issuers\' own documents.',
+   dateModified:data.snapshotDate,temporalCoverage:`${data.windowStart}/${data.windowEnd}`,creator:{'@type':'Organization',name:'SPFI'},
+   distribution:{'@type':'DataDownload',encodingFormat:'application/json',contentUrl:'https://spfi.co.il/data/tender-calendar.json'}}};
+ const tag='<script type="application/ld+json" id="tenders-ld">'+JSON.stringify(ld).replace(/</g,'\\u003c')+'</script>';
+ s=s.includes('id="tenders-ld"')?s.replace(/<script type="application\/ld\+json" id="tenders-ld">[\s\S]*?<\/script>/,tag):s.replace('</head>',tag+'</head>');
  writeFileSync(f,s);console.log(lang,(s.match(/class="calendar-event"/g)||[]).length,'events in static page');
 }
