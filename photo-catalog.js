@@ -2278,3 +2278,73 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "rooftop-tariff-decision-2027": null
 });
+
+// Round 156: Commons photos, licence and author checked on each file page 26 Dec 2026
+Object.assign(photos, {
+  "r156-alpacas-solar-grazing": {
+    "src": "./assets/photos/r156-alpacas-solar-grazing.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_outside_the_SAS_Institute_solar_farm.jpg",
+    "credit": "SAS Institute",
+    "alt": {
+      "en": "Sheep grazing in grass beside solar arrays at SAS Institute headquarters in Cary, North Carolina. Context only: sheep at a US solar farm, not the alpacas in this story.",
+      "he": "כבשים רועות בדשא לצד מערכים סולאריים במטה מכון SAS בקרי, צפון קרוליינה. לצורך הקשר בלבד: כבשים בחוות סולארית בארה״ב, לא האלפקות שבכתבה."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-26",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read on the file page on 26 Dec 2026; resized by SPFI. Sheep grazing outside the solar farm at SAS Institute headquarters in Cary, North Carolina, 24 Sep 2023; Commons notes a VRT permission ticket. Context only: sheep at a US solar farm, not the alpacas at Indian Ridge farm in this story."
+  },
+  "r156-california-tomatoes-vertical-panels": {
+    "src": "./assets/photos/r156-california-tomatoes-vertical-panels.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_installation_Foulum.jpg",
+    "credit": "Marta Victoria",
+    "alt": {
+      "en": "Rows of vertical bifacial solar panels with green crops growing between the rows at Foulum agrivoltaic trial, Denmark. Context only: a Danish vertical-panel trial, not the California tomato study.",
+      "he": "שורות מודולים סולאריים דו־צדדיים אנכיים שביניהן גדלים גידולים ירוקים באתר הניסוי האגרו־וולטאי בפולום, דנמרק. לצורך הקשר בלבד: ניסוי פאנלים אנכיים בדנמרק, לא מחקר העגבניות בקליפורניה."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-26",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read on the file page on 26 Dec 2026; resized by SPFI. Own work by Marta Victoria, 18 Jun 2023: Aarhus University agrivoltaic demonstration in Foulum, Denmark, installed 2022 for the Hyperfarm project. Context only: a vertical bifacial layout, not the UC Davis tomato trial."
+  },
+  "r156-community-garden-solar-question": {
+    "src": "./assets/photos/r156-community-garden-solar-question.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_shed_in_the_community_garden_at_the_Museum_of_Nature_in_Jerusalem_-_D.jpg",
+    "credit": "Korenn",
+    "alt": {
+      "en": "Visitors beneath the solar-powered wooden shade structure in the community garden at Jerusalem’s Natural History Museum. Context only: an Israeli garden example, not the gardens in this story.",
+      "he": "מבקרים תחת סככת עץ המופעלת באנרגיה סולארית בגינה הקהילתית במוזיאון הטבע בירושלים. לצורך הקשר בלבד: דוגמה מגינה בישראל, לא הגינות שבכתבה."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-26",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read on the file page on 26 Dec 2026; resized by SPFI. Own work by Korenn, 27 Oct 2021 (Commons also tags Israeli freedom of panorama). Context only: an Israeli community-garden solar shade, not the gardens discussed in this story."
+  },
+  "r156-huawei-idee-2026-grid-forming": {
+    "src": "./assets/photos/r156-huawei-idee-2026-grid-forming.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bregenz-indoor_swimming_pool_(in_construction)--PV-Inverter_Huawei_SUN2000-10KTL-(M2)-01ASD.jpg",
+    "credit": "Asurnipal",
+    "alt": {
+      "en": "A white Huawei SUN2000 photovoltaic inverter mounted on a wall at the Seebad pool construction site in Bregenz, Austria. Context only: not the equipment shown at IDEE 2026.",
+      "he": "מהפך פוטו־וולטאי לבן של Huawei מדגם SUN2000 המותקן על קיר באתר הקמת בריכת זיבאד בברגנץ, אוסטריה. לצורך הקשר בלבד: לא הציוד שהוצג ב־IDEE 2026."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-26",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read on the file page on 26 Dec 2026; resized by SPFI. Own work by Asurnipal, 24 Jan 2025: a Huawei SUN2000-10KTL-M2 inverter at the Seebad construction site in Bregenz, Austria. Context only: not the IDEE 2026 exhibition equipment and no evidence of grid-forming capability."
+  }
+});
+Object.assign(assignments, {
+  "alpacas-solar-grazing": "r156-alpacas-solar-grazing",
+  "california-tomatoes-vertical-panels": "r156-california-tomatoes-vertical-panels",
+  "community-garden-solar-question": "r156-community-garden-solar-question",
+  "huawei-idee-2026-grid-forming": "r156-huawei-idee-2026-grid-forming"
+});

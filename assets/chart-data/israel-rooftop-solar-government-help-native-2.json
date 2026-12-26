@@ -2,12 +2,12 @@
   "afterParagraph": 1,
   "kind": "dots",
   "title": {
-    "en": "Under the draft, both roof sizes would earn about 23% less by 2030",
-    "he": "לפי הטיוטה, שני גדלי הגג ירוויחו כ-23% פחות עד 2030"
+    "en": "Under decision 75705, both roof sizes earn about 19% less by 2031",
+    "he": "לפי החלטה 75705, שני גדלי הגג ירוויחו כ-19% פחות עד 2031"
   },
   "subtitle": {
-    "en": "Average rate in agorot per kWh. Today is for requests filed by 31 Dec 2026.",
-    "he": "תעריף ממוצע באגורות לקוט\"ש. \"היום\" הוא לבקשות שיוגשו עד 31 בדצמבר 2026."
+    "en": "Average rate in agorot per kWh. Today is for requests filed by 31 Dec 2026; later years are the decision's illustrative table.",
+    "he": "תעריף ממוצע באגורות לקוט\"ש. \"היום\" הוא לבקשות שיוגשו עד 31 בדצמבר 2026; השנים הבאות לפי הטבלה להמחשה בהחלטה."
   },
   "xmin": 0,
   "xmax": 2,
@@ -29,8 +29,8 @@
     {
       "x": 2,
       "label": {
-        "en": "2030",
-        "he": "2030"
+        "en": "2031",
+        "he": "2031"
       }
     }
   ],
@@ -63,18 +63,18 @@
           "points": [
             {
               "x": 1,
-              "v": 45.44,
+              "v": 46.02,
               "display": {
-                "en": "45.44",
-                "he": "45.44"
+                "en": "46.02",
+                "he": "46.02"
               }
             },
             {
               "x": 2,
-              "v": 36.77,
+              "v": 38.99,
               "display": {
-                "en": "36.77",
-                "he": "36.77"
+                "en": "38.99",
+                "he": "38.99"
               }
             }
           ]
@@ -109,18 +109,18 @@
           "points": [
             {
               "x": 1,
-              "v": 36.84,
+              "v": 37.31,
               "display": {
-                "en": "36.84",
-                "he": "36.84"
+                "en": "37.31",
+                "he": "37.31"
               }
             },
             {
               "x": 2,
-              "v": 29.81,
+              "v": 31.61,
               "display": {
-                "en": "29.81",
-                "he": "29.81"
+                "en": "31.61",
+                "he": "31.61"
               }
             }
           ]
@@ -140,8 +140,8 @@
       "tone": "warm",
       "hollow": true,
       "label": {
-        "en": "Draft example, not adopted",
-        "he": "דוגמה מהטיוטה, לא אושרה"
+        "en": "Decision 75705 table, moves with exchange rates",
+        "he": "טבלת החלטה 75705, משתנה עם שערי המטבע"
       }
     }
   ],
@@ -155,15 +155,15 @@
     },
     {
       "label": {
-        "en": "low-voltage consultation, 19 Oct 2026",
-        "he": "שימוע מתח נמוך, 19 באוקטובר 2026"
+        "en": "Electricity Authority Decision 75705",
+        "he": "רשות החשמל, החלטה 75705"
       },
-      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+      "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf"
     }
   ],
   "id": "israel-rooftop-solar-government-help-native-2",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": null,
+  "checkedDate": "2026-12-26",
   "originalAsset": null
 }
