@@ -2,12 +2,12 @@
   "afterParagraph": 1,
   "kind": "status",
   "title": {
-    "en": "One rule is in force; two are still proposals",
-    "he": "כלל אחד בתוקף, שניים עדיין הצעות"
+    "en": "All three rules are now final",
+    "he": "שלושת הכללים סופיים עכשיו"
   },
   "subtitle": {
-    "en": "Electricity Authority moves, October to November 2026",
-    "he": "מהלכי רשות החשמל, אוקטובר עד נובמבר 2026"
+    "en": "Electricity Authority moves, October to December 2026",
+    "he": "מהלכי רשות החשמל, אוקטובר עד דצמבר 2026"
   },
   "items": [
     {
@@ -48,18 +48,18 @@
       ]
     },
     {
-      "tone": "proposal",
+      "tone": "in-force",
       "date": {
-        "en": "19 Oct 2026",
-        "he": "19 באוקטובר 2026"
+        "en": "Decided 16 Dec 2026",
+        "he": "הוחלט ב-16 בדצמבר 2026"
       },
       "status": {
-        "en": "Proposal",
-        "he": "הצעה"
+        "en": "Final, from 1 Jan 2027",
+        "he": "סופית, מ-1 בינואר 2027"
       },
       "name": {
-        "en": "Low-voltage consultation",
-        "he": "שימוע מתח נמוך"
+        "en": "Decision 75705, low voltage",
+        "he": "החלטה 75705, מתח נמוך"
       },
       "facts": [
         {
@@ -78,29 +78,29 @@
             "he": "השינוי העיקרי"
           },
           "value": {
-            "en": "Tariff cut about 5% a year; size cap down to 300 kW by 2030; discount contest from 2028",
-            "he": "קיצוץ תעריף כ-5% בשנה; תקרת גודל יורדת ל-300 קילו-וואט עד 2030; תחרות הנחות מ-2028"
+            "en": "Tariff cut about 8% in 2027, then 3% a year; size cap down to 300 kW by July 2031; discount contest from 2028",
+            "he": "קיצוץ תעריף של כ-8% ב-2027 ואז 3% בשנה; תקרת גודל יורדת ל-300 קילו-וואט עד יולי 2031; תחרות הנחות מ-2028"
           }
         }
       ],
       "statusNote": {
-        "en": "No decision found by 19 Dec",
-        "he": "לא נמצאה החלטה עד 19 בדצמבר"
+        "en": "Proposed 19 Oct; final text published 20 Dec",
+        "he": "הוצעה ב-19 באוקטובר; הנוסח הסופי פורסם ב-20 בדצמבר"
       }
     },
     {
-      "tone": "proposal",
+      "tone": "in-force",
       "date": {
-        "en": "Reported 22 Nov 2026",
-        "he": "דווח ב-22 בנובמבר 2026"
+        "en": "Decided 16 Dec 2026",
+        "he": "הוחלט ב-16 בדצמבר 2026"
       },
       "status": {
-        "en": "Proposal",
-        "he": "הצעה"
+        "en": "Final, from 1 Jan 2027",
+        "he": "סופית, מ-1 בינואר 2027"
       },
       "name": {
-        "en": "Urban premium consultation",
-        "he": "שימוע פרמיה עירונית"
+        "en": "Decision 75704, urban premium",
+        "he": "החלטה 75704, פרמיה עירונית"
       },
       "facts": [
         {
@@ -119,20 +119,20 @@
             "he": "השינוי העיקרי"
           },
           "value": {
-            "en": "6 agorot per kWh until 2037 for new entrants; no standalone storage",
-            "he": "6 אגורות לקוט\"ש עד 2037 למצטרפים חדשים; בלי אגירה עצמאית"
+            "en": "Open to connection requests filed 2027 to 2031; paid until 2037 at the latest; no batteries without solar",
+            "he": "פתוחה לבקשות חיבור שיוגשו מ-2027 עד 2031; משולמת עד 2037 לכל המאוחר; בלי סוללות ללא סולארי"
           }
         }
       ],
       "statusNote": {
-        "en": "Comments closed 23 Nov; no decision found by 19 Dec",
-        "he": "ההערות נסגרו ב-23 בנובמבר; לא נמצאה החלטה עד 19 בדצמבר"
+        "en": "Proposed in November; final text published 20 Dec",
+        "he": "הוצעה בנובמבר; הנוסח הסופי פורסם ב-20 בדצמבר"
       }
     }
   ],
   "note": {
-    "en": "Status checked 19 Dec 2026.",
-    "he": "המעמד נבדק ב-19 בדצמבר 2026."
+    "en": "Status checked 26 Dec 2026.",
+    "he": "המעמד נבדק ב-26 בדצמבר 2026."
   },
   "sources": [
     {
@@ -144,22 +144,22 @@
     },
     {
       "label": {
-        "en": "low-voltage consultation",
-        "he": "שימוע מתח נמוך"
+        "en": "Decision 75705",
+        "he": "החלטה 75705"
       },
-      "url": "https://www.gov.il/BlobFolder/rfp/shim_asdara_namuch_19102026/he/Files_Shimuah_shim_asdara_namuch_malle.pdf"
+      "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf"
     },
     {
       "label": {
-        "en": "Bizportal, 22 Nov",
-        "he": "ביזפורטל, 22 בנובמבר"
+        "en": "Decision 75704",
+        "he": "החלטה 75704"
       },
-      "url": "https://www.bizportal.co.il/energy/news/article/20049538"
+      "url": "https://www.gov.il/BlobFolder/policy/75704/he/Files_Hachlatot_75704.pdf"
     }
   ],
   "id": "electricity-authority-connection-rules-2026-native-1",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published native chart data in articles.json",
-  "checkedDate": "19 Dec 2026",
+  "checkedDate": "26 Dec 2026",
   "originalAsset": null
 }
