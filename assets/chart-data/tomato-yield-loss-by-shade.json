@@ -6,28 +6,28 @@
     "he": "ככל שהצל כבד יותר, אובדן היבול גדול יותר"
   },
   "subtitle": {
-    "en": "Processing-tomato yield loss against open field, by row position (Bar-Ilan University trials)",
-    "he": "ירידה ביבול עגבניות תעשייה לעומת שדה פתוח, לפי מיקום השורה (ניסויי אוניברסיטת בר־אילן)"
+    "en": "Processing-tomato yield loss by row, against the sunniest row inside the field (Bar-Ilan University, springs 2022 and 2023)",
+    "he": "ירידה ביבול עגבניות תעשייה לפי שורה, לעומת השורה המוארת ביותר בחלקה (אוניברסיטת בר־אילן, אביב 2022 ו־2023)"
   },
   "note": {
-    "en": "Ranges as reported in the summary; the heavy-shade loss is given as “up to 40–55%”. With electricity income counted, revenue per area was 9 to 10 times that of tomatoes alone.",
-    "he": ""
+    "en": "Losses are against row 4, the sunniest row under the system, which got about 2% less light than the open field beside it; there was no separate open-field crop. With electricity income counted, the authors put annual net profit at about 9.5 times that of tomatoes alone, a model, not measured farm profit.",
+    "he": "הירידה מחושבת לעומת שורה 4, המוארת ביותר במערכת, שקיבלה כ־2% פחות אור מהשדה הפתוח לצידה; לא היה גידול נפרד בשדה פתוח. כשהכנסות החשמל נכללות, החוקרים מעריכים רווח נקי שנתי של פי 9.5 בערך מעגבניות בלבד, וזה מודל ולא רווח שנמדד בחווה."
   },
   "caption": {
     "en": "Processing-tomato yield loss by shade level in the Bar-Ilan trials.",
     "he": "ירידת היבול בעגבניות תעשייה לפי רמת הצל בניסויי בר־אילן."
   },
   "alt": {
-    "en": "Range chart of tomato yield loss against open field: up to 40–55% under heavy shade, 10–20% under moderate shade, and little or none in near-full sun.",
-    "he": "תרשים טווחים של ירידת יבול העגבניות לעומת שדה פתוח: עד 40%–55% בצל כבד, 10%–20% בצל בינוני, ומעט או כלום בשמש כמעט מלאה."
+    "en": "Range chart of processing-tomato yield loss by row, against the sunniest row inside the same field: 42% and 57% in the two most shaded rows, 13% and 20% in moderate shade, and 0% and 6% in near-full sun.",
+    "he": "תרשים טווחים של ירידת יבול עגבניות התעשייה לפי שורה, לעומת השורה המוארת ביותר באותה חלקה: 42% ו־57% בשתי השורות המוצלות ביותר, 13% ו־20% בצל בינוני, ו־0% ו־6% בשמש כמעט מלאה."
   },
   "sources": [
     {
       "label": {
-        "en": "Source: Tomato News, 19 Dec 2025, summarising Naim, Ladell & Cohen, Scientific Reports 15, 43717. Chart: SPFI",
-        "he": "SPFI chart; data: Tomato News summary of Naim, Ladell & Cohen"
+        "en": "Source: Naim, Ladell & Cohen, Scientific Reports 15, 43717 (Dec 2025), abstract and Table 3, via the Now.Solar mirror. Chart: SPFI",
+        "he": "מקור: נעים, לאדל וכהן, Scientific Reports 15, 43717 (דצמבר 2025), תקציר וטבלה 3, דרך העותק ב־Now.Solar. תרשים: SPFI"
       },
-      "url": "https://tomatonews.com/?p=153526"
+      "url": "https://now.solar/2025/12/20/agri-photovoltaic-technology-allows-dual-use-of-land-for-tomato-production-and-electricity-generation-scientific-reports-nature/"
     }
   ],
   "dataset": {
@@ -48,42 +48,42 @@
     "rows": {
       "en": [
         [
-          "Heavy shade",
-          40,
-          55,
-          "Up to 40–55%"
+          "Heavy shade (rows 1 and 7)",
+          42,
+          57,
+          "42% and 57%"
         ],
         [
-          "Moderate shade",
-          10,
+          "Moderate shade (rows 2 and 6)",
+          13,
           20,
-          "10–20%"
+          "13% and 20%"
         ],
         [
-          "Near-full sun",
-          null,
-          null,
-          "Little or none"
+          "Near-full sun (rows 3 and 5)",
+          0,
+          6,
+          "0% and 6%"
         ]
       ],
       "he": [
         [
-          "הצללה כבדה",
-          40,
-          55,
-          "עד 40–55%"
+          "צל כבד (שורות 1 ו־7)",
+          42,
+          57,
+          "42% ו־57%"
         ],
         [
-          "הצללה בינונית",
-          10,
+          "צל בינוני (שורות 2 ו־6)",
+          13,
           20,
-          "10–20%"
+          "13% ו־20%"
         ],
         [
-          "קרינה כמעט מלאה",
-          null,
-          null,
-          "מועט או ללא הפסד"
+          "שמש כמעט מלאה (שורות 3 ו־5)",
+          0,
+          6,
+          "0% ו־6%"
         ]
       ]
     }
@@ -152,7 +152,7 @@
   "id": "tomato-yield-loss-by-shade",
   "migrationAuditDate": "2026-12-25",
   "provenance": "published SVG text and exact EN/HE alt text; no geometry-derived values",
-  "checkedDate": "2026-12-25",
+  "checkedDate": "2026-12-26",
   "originalAsset": {
     "en": "/assets/charts/tomato-yield-loss-by-shade-en.svg",
     "he": "/assets/charts/tomato-yield-loss-by-shade-he.svg"
