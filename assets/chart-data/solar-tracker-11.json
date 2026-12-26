@@ -1,0 +1,237 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "stack",
+ "title": {
+  "en": "101 of 128 AgriPV site plans are in areas the grid map rates very low for new connections",
+  "he": "101 מתוך 128 תוכניות האתר האגרו־וולטאיות נמצאות באזורים שבהם הסבירות לחיבור חדש נמוכה מאוד"
+ },
+ "subtitle": {
+  "en": "Site plans in the AGRO register by the likelihood the Israel Electric Corporation map gives for connecting new daytime high-voltage generation in their area, by district",
+  "he": "תוכניות אתר במרשם AGRO לפי הסבירות שמפת חברת החשמל נותנת לחיבור ייצור חדש במתח גבוה בשעות היום באזור שלהן, לפי מחוז"
+ },
+ "rows": [
+  {
+   "label": {
+    "en": "North district",
+    "he": "מחוז צפון"
+   },
+   "total": {
+    "en": "63 plans, 21 approved",
+    "he": "63 תוכניות, 21 מאושרות"
+   },
+   "segments": [
+    {
+     "v": 61,
+     "display": {
+      "en": "61",
+      "he": "61"
+     },
+     "label": {
+      "en": "Very low",
+      "he": "נמוכה מאוד"
+     },
+     "tone": "accent"
+    },
+    {
+     "v": 1,
+     "display": {
+      "en": "1",
+      "he": "1"
+     },
+     "label": {
+      "en": "Low",
+      "he": "נמוכה"
+     },
+     "tone": "warm"
+    },
+    {
+     "v": 1,
+     "display": {
+      "en": "1",
+      "he": "1"
+     },
+     "label": {
+      "en": "Very high",
+      "he": "גבוהה מאוד"
+     },
+     "tone": "context"
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "South district",
+    "he": "מחוז דרום"
+   },
+   "total": {
+    "en": "54 plans, 20 approved",
+    "he": "54 תוכניות, 20 מאושרות"
+   },
+   "segments": [
+    {
+     "v": 33,
+     "display": {
+      "en": "33",
+      "he": "33"
+     },
+     "label": {
+      "en": "Very low",
+      "he": "נמוכה מאוד"
+     },
+     "tone": "accent"
+    },
+    {
+     "v": 7,
+     "display": {
+      "en": "7",
+      "he": "7"
+     },
+     "label": {
+      "en": "Low",
+      "he": "נמוכה"
+     },
+     "tone": "warm"
+    },
+    {
+     "v": 2,
+     "display": {
+      "en": "2",
+      "he": "2"
+     },
+     "label": {
+      "en": "High",
+      "he": "גבוהה"
+     },
+     "tone": "second"
+    },
+    {
+     "v": 11,
+     "display": {
+      "en": "11",
+      "he": "11"
+     },
+     "label": {
+      "en": "Very high",
+      "he": "גבוהה מאוד"
+     },
+     "tone": "context"
+    },
+    {
+     "v": 1,
+     "display": {
+      "en": "1",
+      "he": "1"
+     },
+     "label": {
+      "en": "No class on the map",
+      "he": "ללא סיווג במפה"
+     },
+     "tone": "muted"
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "Haifa district",
+    "he": "מחוז חיפה"
+   },
+   "total": {
+    "en": "9 plans, 3 approved",
+    "he": "9 תוכניות, 3 מאושרות"
+   },
+   "segments": [
+    {
+     "v": 7,
+     "display": {
+      "en": "7",
+      "he": "7"
+     },
+     "label": {
+      "en": "Very low",
+      "he": "נמוכה מאוד"
+     },
+     "tone": "accent"
+    },
+    {
+     "v": 1,
+     "display": {
+      "en": "1",
+      "he": "1"
+     },
+     "label": {
+      "en": "Low",
+      "he": "נמוכה"
+     },
+     "tone": "warm"
+    },
+    {
+     "v": 1,
+     "display": {
+      "en": "1",
+      "he": "1"
+     },
+     "label": {
+      "en": "High",
+      "he": "גבוהה"
+     },
+     "tone": "second"
+    }
+   ]
+  },
+  {
+   "label": {
+    "en": "Jerusalem district",
+    "he": "מחוז ירושלים"
+   },
+   "total": {
+    "en": "2 plans, 1 approved",
+    "he": "2 תוכניות, 1 מאושרות"
+   },
+   "segments": [
+    {
+     "v": 2,
+     "display": {
+      "en": "2",
+      "he": "2"
+     },
+     "label": {
+      "en": "High",
+      "he": "גבוהה"
+     },
+     "tone": "second"
+    }
+   ]
+  }
+ ],
+ "annotation": {
+  "en": "Approved plans are no exception: 35 of the 45 approved site plans are in very-low areas.",
+  "he": "גם התוכניות המאושרות אינן יוצאות דופן: 35 מתוך 45 תוכניות האתר המאושרות נמצאות באזורים בסבירות נמוכה מאוד."
+ },
+ "note": {
+  "en": "The map shows likelihood, not a freeze, a refusal or free capacity in MW. It rates the area of each transmission substation from Noga's transmission limits and is meant as a first estimate; each project still needs a formal answer from the distributor. Map updated 13 December 2026; register read 26 December 2026. SPFI matched each plan's outline to the map area it overlaps most. 28 plans straddle two areas, so the very-low count would be 96 to 106 under other rules. A plan is not a field, and its connection point may lie outside the outline. The national framework plan for AgriPV research covers several sites and is left out.",
+  "he": "המפה מראה סבירות, לא הקפאה, סירוב או קיבולת פנויה במגה־ואט. היא מדרגת את אזור כל תחנת משנה לפי מגבלות ההולכה של נגה, ונועדה להערכה ראשונית; כל פרויקט עדיין צריך תשובת מחלק רשמית. המפה עודכנה ב־13 בדצמבר 2026; המרשם נקרא ב־26 בדצמבר 2026. SPFI התאימה את גבולות כל תוכנית לאזור במפה שהיא חופפת לו יותר מכול. 28 תוכניות חוצות שני אזורים, ולכן לפי כללים אחרים המספר בסבירות נמוכה מאוד היה 96 עד 106. תוכנית אינה שדה, ונקודת החיבור שלה יכולה להיות מחוץ לגבולותיה. תוכנית המתאר הארצית למחקר אגרו־וולטאי חלה על כמה אתרים ואינה כלולה."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Israel Electric Corporation — map of the likelihood of connecting new generation facilities",
+    "he": "חברת החשמל — מפת הסבירות לחיבור מתקני ייצור חדשים לרשת החשמל"
+   },
+   "url": "https://www.iec.co.il/content/renewableenergy/contentpages/probabilitymap"
+  },
+  {
+   "label": {
+    "en": "Planning Administration — AGRO layer of agrivoltaic plans",
+    "he": "מינהל התכנון — שכבת AGRO של תוכניות אגרו־וולטאיות"
+   },
+   "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+  }
+ ],
+ "alt": {
+  "en": "AgriPV site plans by daytime high-voltage connection likelihood on the IEC map: North district, 63 plans: very low 61, low 1, very high 1; South district, 54 plans: very low 33, low 7, high 2, very high 11, no class on the map 1; Haifa district, 9 plans: very low 7, low 1, high 1; Jerusalem district, 2 plans: high 2.",
+  "he": "תוכניות אתר אגרו־וולטאיות לפי סבירות לחיבור במתח גבוה בשעות היום במפת חברת החשמל: מחוז צפון, 63 תוכניות: נמוכה מאוד 61, נמוכה 1, גבוהה מאוד 1; מחוז דרום, 54 תוכניות: נמוכה מאוד 33, נמוכה 7, גבוהה 2, גבוהה מאוד 11, ללא סיווג במפה 1; מחוז חיפה, 9 תוכניות: נמוכה מאוד 7, נמוכה 1, גבוהה 1; מחוז ירושלים, 2 תוכניות: גבוהה 2."
+ },
+ "id": "solar-tracker-11",
+ "dataPath": "/assets/chart-data/solar-tracker-11.json"
+}

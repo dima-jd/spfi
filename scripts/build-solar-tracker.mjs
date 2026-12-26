@@ -17,6 +17,8 @@ const b=(en,he)=>({en,he});
 const fmt=(n,d=0)=>n==null?null:Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const MONTHS=[['J','ינו'],['F','פבר'],['M','מרץ'],['A','אפר'],['M','מאי'],['J','יוני'],['J','יולי'],['A','אוג'],['S','ספט'],['O','אוק'],['N','נוב'],['D','דצמ']].map(([en,he])=>({en,he}));
 const S=src.sources;
+const heDate=d=>{const [y,m,dd]=d.split('-').map(Number);return `${dd} ב${['ינואר','פברואר','מרץ','אפריל','מאי','יוני','יולי','אוגוסט','ספטמבר','אוקטובר','נובמבר','דצמבר'][m-1]} ${y}`;};
+const enDate=d=>{const [y,m,dd]=d.split('-').map(Number);return `${dd} ${['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]} ${y}`;};
 const link=k=>({label:S[k].label,url:S[k].url});
 const pv=src.pv, years=[2024,2025,2026];
 const sumY=(y,k='all',to=12)=>pv.filter(r=>+r.month.slice(0,4)===y&&+r.month.slice(5)<=to&&r[k]!=null).reduce((s,r)=>s+r[k],0);
@@ -145,6 +147,20 @@ add({kind:'columns',
  sources:[link('agro')],
  alt:b(`AgriPV site plans approved by year: ${AY.map(y=>`${y} ${agY(y)}`).join(', ')}.`,`תוכניות אתר אגרו־וולטאיות שאושרו לפי שנה: ${AY.map(y=>`${y} ${agY(y)}`).join(', ')}.`)});
 
+// 9. AgriPV plans by grid-connection likelihood (IEC map)
+const GL=ag.gridLikelihood;
+const DIST={Northern:['North district','מחוז צפון'],Southern:['South district','מחוז דרום'],Haifa:['Haifa district','מחוז חיפה'],Jerusalem:['Jerusalem district','מחוז ירושלים']};
+const CLS=[['Very low','Very low','נמוכה מאוד','accent'],['Low','Low','נמוכה','warm'],['High','High','גבוהה','second'],['Very high','Very high','גבוהה מאוד','context'],['none','No class on the map','ללא סיווג במפה','muted']];
+add({kind:'stack',
+ title:b(`${GL.veryLow} of ${GL.sitePlans} AgriPV site plans are in areas the grid map rates very low for new connections`,`${GL.veryLow} מתוך ${GL.sitePlans} תוכניות האתר האגרו־וולטאיות נמצאות באזורים שבהם הסבירות לחיבור חדש נמוכה מאוד`),
+ subtitle:b('Site plans in the AGRO register by the likelihood the Israel Electric Corporation map gives for connecting new daytime high-voltage generation in their area, by district','תוכניות אתר במרשם AGRO לפי הסבירות שמפת חברת החשמל נותנת לחיבור ייצור חדש במתח גבוה בשעות היום באזור שלהן, לפי מחוז'),
+ rows:GL.byDistrict.map(d=>({label:b(DIST[d.district][0],DIST[d.district][1]),total:b(`${d.plans} plans, ${d.approved} approved`,`${d.plans} תוכניות, ${d.approved} מאושרות`),
+  segments:CLS.filter(([k])=>d.dayHV[k]).map(([k,en,he,tn])=>({v:d.dayHV[k],display:b(String(d.dayHV[k]),String(d.dayHV[k])),label:b(en,he),tone:tn}))})),
+ annotation:b(`Approved plans are no exception: ${GL.veryLowApproved} of the ${GL.approvedSitePlans} approved site plans are in very-low areas.`,`גם התוכניות המאושרות אינן יוצאות דופן: ${GL.veryLowApproved} מתוך ${GL.approvedSitePlans} תוכניות האתר המאושרות נמצאות באזורים בסבירות נמוכה מאוד.`),
+ note:b(`The map shows likelihood, not a freeze, a refusal or free capacity in MW. It rates the area of each transmission substation from Noga's transmission limits and is meant as a first estimate; each project still needs a formal answer from the distributor. Map updated ${enDate(GL.mapUpdated)}; register read ${enDate(GL.registerRead)}. SPFI matched each plan's outline to the map area it overlaps most. ${GL.mixedOverlap} plans straddle two areas, so the very-low count would be ${GL.allOverlapVeryLow} to ${GL.anyOverlapVeryLow} under other rules. A plan is not a field, and its connection point may lie outside the outline. The national framework plan for AgriPV research covers several sites and is left out.`,`המפה מראה סבירות, לא הקפאה, סירוב או קיבולת פנויה במגה־ואט. היא מדרגת את אזור כל תחנת משנה לפי מגבלות ההולכה של נגה, ונועדה להערכה ראשונית; כל פרויקט עדיין צריך תשובת מחלק רשמית. המפה עודכנה ב־${heDate(GL.mapUpdated)}; המרשם נקרא ב־${heDate(GL.registerRead)}. SPFI התאימה את גבולות כל תוכנית לאזור במפה שהיא חופפת לו יותר מכול. ${GL.mixedOverlap} תוכניות חוצות שני אזורים, ולכן לפי כללים אחרים המספר בסבירות נמוכה מאוד היה ${GL.allOverlapVeryLow} עד ${GL.anyOverlapVeryLow}. תוכנית אינה שדה, ונקודת החיבור שלה יכולה להיות מחוץ לגבולותיה. תוכנית המתאר הארצית למחקר אגרו־וולטאי חלה על כמה אתרים ואינה כלולה.`),
+ sources:[link('iecmap'),link('agro')],
+ alt:b(`AgriPV site plans by daytime high-voltage connection likelihood on the IEC map: ${GL.byDistrict.map(d=>`${DIST[d.district][0]}, ${d.plans} plans: ${CLS.filter(([k])=>d.dayHV[k]).map(([k,en])=>`${en.toLowerCase()} ${d.dayHV[k]}`).join(', ')}`).join('; ')}.`,`תוכניות אתר אגרו־וולטאיות לפי סבירות לחיבור במתח גבוה בשעות היום במפת חברת החשמל: ${GL.byDistrict.map(d=>`${DIST[d.district][1]}, ${d.plans} תוכניות: ${CLS.filter(([k])=>d.dayHV[k]).map(([k,,he])=>`${he} ${d.dayHV[k]}`).join(', ')}`).join('; ')}.`)});
+
 for(const c of charts)writeFileSync(join(root,'assets/chart-data',c.id+'.json'),JSON.stringify(c,null,1)+'\n');
 const dataOut={title:b('SPFI Israel solar tracker','מעקב הסולארי של SPFI לישראל'),checkedDate:src.checkedDate,
  measures:b('Separate measures: solar entering commercial operation (MW), storage figures, state tender awards, and AgriPV plan approvals. They are not one total.','מדדים נפרדים: סולארי שנכנס להפעלה מסחרית (מגה־ואט), נתוני אגירה, זכיות במכרזי המדינה ואישורי תוכניות אגרו־וולטאיות. הם אינם סכום אחד.'),
@@ -161,11 +177,11 @@ const T={
    ['02','By system size','Comparing the same ten months of each year shows where the slowdown sits.'],
    ['03','Storage','Storage is the least documented series. The Authority\'s September 2025 report gives a national total for the end of 2024; since then, only individual additions and awards are on record.'],
    ['04','State tender awards',''],
-   ['05','AgriPV planning','The Planning Administration\'s AGRO layer lists agrivoltaic plans and their status.']],
+   ['05','AgriPV planning','The Planning Administration\'s AGRO layer lists agrivoltaic plans and their status. The electricity company\'s connection map shows how likely a new plant is to get a grid connection in each area.']],
   unknownH:'What SPFI does not know yet',
-  unknown:'how much solar connected in November and December 2026, until the next register edition; how much battery capacity is connected nationally in MWh, and the final end-2025 MW figure; the exact winning prices at Ashalim PV3 and Dimona; and how many approved AgriPV plans have been built.',
+  unknown:'how much solar connected in November and December 2026, until the next register edition; how much battery capacity is connected nationally in MWh, and the final end-2025 MW figure; the exact winning prices at Ashalim PV3 and Dimona; how many approved AgriPV plans have been built; and which of them already hold a grid connection or a place in the queue.',
   methodsH:'Method and sources',
-  methods:[['Solar connections','Sum of all photovoltaic rows in the Electricity Authority register by recorded date of commercial operation. Size bands set by SPFI.','register'],['Storage','National total from the Authority\'s sector report; the 1,500 MW award from decision 70501; solar combined with storage from the register, shown as a stand-in; the battery floor from owners\' and installers\' pages for 28 named sites, a sample checked by SPFI; the end-2025 battery estimate from the Authority\'s June 2026 charts.','report'],['Tender awards','Awards that fix an amount of power, checked against the documents listed in SPFI\'s Dimona story and decision 70501.','dimona'],['AgriPV approvals','Approved site plans in the AGRO layer, by gazette publication date of the approval.','agro']],
+  methods:[['Solar connections','Sum of all photovoltaic rows in the Electricity Authority register by recorded date of commercial operation. Size bands set by SPFI.','register'],['Storage','National total from the Authority\'s sector report; the 1,500 MW award from decision 70501; solar combined with storage from the register, shown as a stand-in; the battery floor from owners\' and installers\' pages for 28 named sites, a sample checked by SPFI; the end-2025 battery estimate from the Authority\'s June 2026 charts.','report'],['Tender awards','Awards that fix an amount of power, checked against the documents listed in SPFI\'s Dimona story and decision 70501.','dimona'],['AgriPV approvals','Approved site plans in the AGRO layer, by gazette publication date of the approval.','agro'],['Grid likelihood','Each AgriPV site plan outline matched to the area of the Israel Electric Corporation daytime high-voltage map it overlaps most; counts by district. Likelihood only, not capacity.','iecmap']],
   how:'When a new register edition is published, SPFI re-reads it and rebuilds the page. Later editions can change past months.',
   related:'Related reading',nav:['Home','Solar in numbers','Tenders & deadlines','Search'],other:'עברית',
   foot:'Independent, source-based reporting. Each official source is the authority for its own figures.'},
@@ -179,16 +195,14 @@ const T={
    ['02','לפי גודל המערכת','השוואה בין אותם עשרה חודשים בכל שנה מראה איפה נמצאת ההאטה.'],
    ['03','אגירה','האגירה היא הסדרה המתועדת פחות מכולן. הדוח של הרשות מספטמבר 2025 נותן סך ארצי לסוף 2024; מאז רשומות רק תוספות בודדות וזכיות.'],
    ['04','זכיות במכרזי המדינה',''],
-   ['05','תכנון אגרו־וולטאי','שכבת AGRO של מינהל התכנון מונה תוכניות אגרו־וולטאיות ואת מעמדן.']],
+   ['05','תכנון אגרו־וולטאי','שכבת AGRO של מינהל התכנון מונה תוכניות אגרו־וולטאיות ואת מעמדן. מפת החיבורים של חברת החשמל מראה עד כמה סביר שמתקן חדש יקבל חיבור לרשת בכל אזור.']],
   unknownH:'מה SPFI עוד לא יודעת',
-  unknown:'כמה סולארי חובר בנובמבר ובדצמבר 2026, עד מהדורת המרשם הבאה; כמה קיבולת סוללות, במגה־ואט־שעה, מחוברת בכל הארץ, ומה הנתון הסופי בסוף 2025 במגה־ואט; מה המחירים המדויקים שזכו באשלים PV3 ובדימונה; וכמה מהתוכניות האגרו־וולטאיות המאושרות נבנו.',
+  unknown:'כמה סולארי חובר בנובמבר ובדצמבר 2026, עד מהדורת המרשם הבאה; כמה קיבולת סוללות, במגה־ואט־שעה, מחוברת בכל הארץ, ומה הנתון הסופי בסוף 2025 במגה־ואט; מה המחירים המדויקים שזכו באשלים PV3 ובדימונה; כמה מהתוכניות האגרו־וולטאיות המאושרות נבנו; ולאילו מהן כבר יש חיבור לרשת או מקום בתור.',
   methodsH:'שיטה ומקורות',
-  methods:[['חיבורי סולארי','סכום כל שורות הפוטו־וולטאי במרשם רשות החשמל לפי מועד ההפעלה המסחרית הרשום. טווחי הגודל נקבעו ב־SPFI.','register'],['אגירה','הסך הארצי מתוך דוח מצב המשק של הרשות; זכיית 1,500 המגה־ואט מתוך החלטה 70501; סולארי משולב אגירה מתוך המרשם, כמדד עקיף; רצפת הסוללות מדפי הבעלים והמתקינים ל־28 אתרים מזוהים, שמדגם מהם נבדק ב־SPFI; אומדן הסוללות לסוף 2025 מתוך הלוחות של הרשות מיוני 2026.','report'],['זכיות במכרזים','זכיות שקובעות כמות הספק, שנבדקו מול המסמכים שבכתבת דימונה של SPFI ומול החלטה 70501.','dimona'],['אישורי אגרו־וולטאיקה','תוכניות אתר מאושרות בשכבת AGRO, לפי מועד פרסום האישור ברשומות.','agro']],
+  methods:[['חיבורי סולארי','סכום כל שורות הפוטו־וולטאי במרשם רשות החשמל לפי מועד ההפעלה המסחרית הרשום. טווחי הגודל נקבעו ב־SPFI.','register'],['אגירה','הסך הארצי מתוך דוח מצב המשק של הרשות; זכיית 1,500 המגה־ואט מתוך החלטה 70501; סולארי משולב אגירה מתוך המרשם, כמדד עקיף; רצפת הסוללות מדפי הבעלים והמתקינים ל־28 אתרים מזוהים, שמדגם מהם נבדק ב־SPFI; אומדן הסוללות לסוף 2025 מתוך הלוחות של הרשות מיוני 2026.','report'],['זכיות במכרזים','זכיות שקובעות כמות הספק, שנבדקו מול המסמכים שבכתבת דימונה של SPFI ומול החלטה 70501.','dimona'],['אישורי אגרו־וולטאיקה','תוכניות אתר מאושרות בשכבת AGRO, לפי מועד פרסום האישור ברשומות.','agro'],['סבירות לחיבור','גבולות כל תוכנית אתר אגרו־וולטאית הותאמו לאזור במפת חברת החשמל למתח גבוה בשעות היום שהיא חופפת לו יותר מכול; ספירה לפי מחוז. סבירות בלבד, לא קיבולת.','iecmap']],
   how:'כשמתפרסמת מהדורה חדשה של המרשם, SPFI קוראת אותה מחדש ובונה את העמוד מחדש. מהדורות מאוחרות יכולות לשנות חודשים קודמים.',
   related:'לקריאה נוספת',nav:['דף הבית','סולארי במספרים','מכרזים ומועדים','חיפוש'],other:'EN',
   foot:'דיווח עצמאי מבוסס מקורות. כל מקור רשמי הוא הסמכות לנתונים שלו.'}};
-const heDate=d=>{const [y,m,dd]=d.split('-').map(Number);return `${dd} ב${['ינואר','פברואר','מרץ','אפריל','מאי','יוני','יולי','אוגוסט','ספטמבר','אוקטובר','נובמבר','דצמבר'][m-1]} ${y}`;};
-const enDate=d=>{const [y,m,dd]=d.split('-').map(Number);return `${dd} ${['January','February','March','April','May','June','July','August','September','October','November','December'][m-1]} ${y}`;};
 for(const lang of ['en','he']){
  const t=T[lang],o=lang==='en'?'he':'en',url=`https://spfi.co.il/${lang}/solar-tracker/`;
  const ch=i=>articleChart(charts[i],lang);
@@ -216,7 +230,7 @@ ${sec(0,[1,2])}
 ${sec(1,[3])}
 ${sec(2,[4,6,5])}
 ${sec(3,[7])}
-${sec(4,[8,9])}
+${sec(4,[8,9,10])}
 <aside class="tracker-unknown"><strong>${esc(t.unknownH)}:</strong> ${esc(t.unknown)}</aside>
 <section class="tracker-section tracker-methods" aria-labelledby="ts-m"><div class="tracker-section-head"><h2 id="ts-m">${esc(t.methodsH)}</h2></div><dl>${meth}</dl><p class="minor">${esc(t.how)}</p></section>
 <section class="tracker-section" aria-labelledby="ts-rel"><div class="tracker-section-head"><h2 id="ts-rel">${esc(t.related)}</h2></div><ul class="tracker-related">${REL.map(id=>`<li><a href="/${lang}/article-${id}/">${esc(ART[id].title[lang])}</a></li>`).join('')}</ul></section>

@@ -62,6 +62,14 @@
    },
    "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
    "read": "2026-12-26"
+  },
+  "iecmap": {
+   "label": {
+    "en": "Israel Electric Corporation — map of the likelihood of connecting new generation facilities",
+    "he": "חברת החשמל — מפת הסבירות לחיבור מתקני ייצור חדשים לרשת החשמל"
+   },
+   "url": "https://www.iec.co.il/content/renewableenergy/contentpages/probabilitymap",
+   "read": "2026-12-26"
   }
  },
  "pvMonthly": [
@@ -530,6 +538,97 @@
    "בהמתנה להכרעה": 3,
    "בהפקדה": 13,
    "הופק נוסח אישור": 4
+  },
+  "gridLikelihood": {
+   "mapUpdated": "2026-12-13",
+   "registerRead": "2026-12-26",
+   "layer": "Daytime, high-voltage distribution",
+   "method": "Each site plan matched to the map area it overlaps most",
+   "sitePlans": 128,
+   "veryLow": 101,
+   "veryLowApproved": 35,
+   "approvedSitePlans": 45,
+   "mixedOverlap": 28,
+   "anyOverlapVeryLow": 106,
+   "allOverlapVeryLow": 96,
+   "byDistrict": [
+    {
+     "district": "Northern",
+     "plans": 63,
+     "approved": 21,
+     "dayHV": {
+      "Very low": 61,
+      "Low": 1,
+      "High": 0,
+      "Very high": 1,
+      "none": 0
+     },
+     "dayHVApproved": {
+      "Very low": 19,
+      "Low": 1,
+      "High": 0,
+      "Very high": 1,
+      "none": 0
+     }
+    },
+    {
+     "district": "Southern",
+     "plans": 54,
+     "approved": 20,
+     "dayHV": {
+      "Very low": 33,
+      "Low": 7,
+      "High": 2,
+      "Very high": 11,
+      "none": 1
+     },
+     "dayHVApproved": {
+      "Very low": 14,
+      "Low": 1,
+      "High": 2,
+      "Very high": 3,
+      "none": 0
+     }
+    },
+    {
+     "district": "Haifa",
+     "plans": 9,
+     "approved": 3,
+     "dayHV": {
+      "Very low": 7,
+      "Low": 1,
+      "High": 1,
+      "Very high": 0,
+      "none": 0
+     },
+     "dayHVApproved": {
+      "Very low": 2,
+      "Low": 1,
+      "High": 0,
+      "Very high": 0,
+      "none": 0
+     }
+    },
+    {
+     "district": "Jerusalem",
+     "plans": 2,
+     "approved": 1,
+     "dayHV": {
+      "Very low": 0,
+      "Low": 0,
+      "High": 2,
+      "Very high": 0,
+      "none": 0
+     },
+     "dayHVApproved": {
+      "Very low": 0,
+      "Low": 0,
+      "High": 1,
+      "Very high": 0,
+      "none": 0
+     }
+    }
+   ]
   }
  },
  "batterySites": {
@@ -774,6 +873,7 @@
   "/assets/chart-data/solar-tracker-7.json",
   "/assets/chart-data/solar-tracker-8.json",
   "/assets/chart-data/solar-tracker-9.json",
-  "/assets/chart-data/solar-tracker-10.json"
+  "/assets/chart-data/solar-tracker-10.json",
+  "/assets/chart-data/solar-tracker-11.json"
  ]
 }
