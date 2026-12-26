@@ -10,7 +10,8 @@ const safeURL=value=>{
 };
 const TONES=['accent','second','warm','context','muted'];
 const tone=v=>TONES.includes(v)?v:'context';
-const FILL={accent:'#17664d',second:'#153eeb',warm:'#b4570d',context:'#b9c2bf',muted:'#e4e8e5'};
+// Chart palette from MERIDIAN (round 117), checked on paper #F7F7EE: every data colour reaches 3:1.
+const FILL={accent:'#075940',second:'#092B25',warm:'#7a6a00',context:'#849088',muted:'#e4e8e5'};
 const pct=v=>Math.max(0,Math.min(100,Math.round(v*10)/10));
 const unitsSVG=(n,f,tn)=>{const cols=20,rows=Math.ceil(n/cols);let r='';for(let i=0;i<n;i++)r+=`<rect x="${(i%cols)*10}" y="${Math.floor(i/cols)*10}" width="8.4" height="8.4" rx="1.2"${i<f?` class="on" fill="${FILL[tn]}"`:' fill="#e4e8e5"'}/>`;return `<svg class="units-grid" viewBox="0 0 ${cols*10-1.6} ${rows*10-1.6}" aria-hidden="true" focusable="false">${r}</svg>`;};
 const KINDS={
@@ -23,7 +24,7 @@ const KINDS={
    return `${head}<li class="status-item${cls}">${meta}<div class="status-name">${t(it.name)}</div>${(it.facts||[]).length?`<dl>${it.facts.map(f=>`<div><dt>${t(f.label)}</dt><dd>${t(f.value)}</dd></div>`).join('')}</dl>`:''}${t(it.statusNote)?`<div class="status-note">${t(it.statusNote)}</div>`:''}</li>`;}).join('')}</ol>`;
  },
  units(c,t){
-  return `<div class="units-groups">${(c.groups||[]).map(g=>{const n=Math.max(0,Math.min(400,g.size|0)),f=Math.max(0,Math.min(n,g.filled|0));return `<div class="units-group tone-${tone(g.tone)}"><div class="units-label"><strong>${t(g.label)}</strong> <span>${t(g.detail)}</span></div>${unitsSVG(n,f,tone(g.tone))}</div>`;}).join('')}</div>${t(c.key)?`<div class="units-key"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><rect width="10" height="10" rx="1.5" fill="#17664d"/></svg>${t(c.key)}</div>`:''}`;
+  return `<div class="units-groups">${(c.groups||[]).map(g=>{const n=Math.max(0,Math.min(400,g.size|0)),f=Math.max(0,Math.min(n,g.filled|0));return `<div class="units-group tone-${tone(g.tone)}"><div class="units-label"><strong>${t(g.label)}</strong> <span>${t(g.detail)}</span></div>${unitsSVG(n,f,tone(g.tone))}</div>`;}).join('')}</div>${t(c.key)?`<div class="units-key"><svg viewBox="0 0 10 10" aria-hidden="true" focusable="false"><rect width="10" height="10" rx="1.5" fill="#075940"/></svg>${t(c.key)}</div>`:''}`;
  },
  columns(c,t,lang){
   const pts=c.points||[];const max=c.max||Math.max(...pts.map(p=>+p.value||0),1);
