@@ -1,0 +1,106 @@
+{
+ "checkedDate": "2026-12-26",
+ "sourceCheckType": "new-source-recheck",
+ "kind": "columns",
+ "title": {
+  "en": "AgriPV approvals more than doubled in 2026",
+  "he": "אישורי האגרו־וולטאיקה יותר מהוכפלו ב־2026"
+ },
+ "subtitle": {
+  "en": "Approved AgriPV site plans by year the approval was published",
+  "he": "תוכניות אתר אגרו־וולטאיות מאושרות לפי שנת פרסום האישור"
+ },
+ "points": [
+  {
+   "label": {
+    "en": "2021",
+    "he": "2021"
+   },
+   "value": 1,
+   "display": {
+    "en": "1",
+    "he": "1"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2022",
+    "he": "2022"
+   },
+   "value": 0,
+   "display": {
+    "en": "0",
+    "he": "0"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2023",
+    "he": "2023"
+   },
+   "value": 2,
+   "display": {
+    "en": "2",
+    "he": "2"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2024",
+    "he": "2024"
+   },
+   "value": 8,
+   "display": {
+    "en": "8",
+    "he": "8"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2025",
+    "he": "2025"
+   },
+   "value": 9,
+   "display": {
+    "en": "9",
+    "he": "9"
+   },
+   "tone": "context"
+  },
+  {
+   "label": {
+    "en": "2026*",
+    "he": "2026*"
+   },
+   "value": 21,
+   "display": {
+    "en": "21",
+    "he": "21"
+   },
+   "tone": "accent"
+  }
+ ],
+ "note": {
+  "en": "*To 25 Dec 2026, when SPFI read the register. Counted by the gazette publication date of each approval. 4 approved plans have no publication date yet and are not counted, nor is the national framework plan for AgriPV research (September 2023). A plan is not a field: approval does not mean anything has been built.",
+  "he": "*עד 25 בדצמבר 2026, המועד שבו SPFI קראה את המרשם. כל אישור נספר לפי מועד פרסומו ברשומות. 4 תוכניות מאושרות שעוד אין להן מועד פרסום אינן נספרות, וכך גם תוכנית המתאר הארצית למחקר אגרו־וולטאי (ספטמבר 2023). תוכנית אינה שדה: אישור אינו אומר שמשהו נבנה."
+ },
+ "sources": [
+  {
+   "label": {
+    "en": "Planning Administration — AGRO layer of agrivoltaic plans",
+    "he": "מינהל התכנון — שכבת AGRO של תוכניות אגרו־וולטאיות"
+   },
+   "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1"
+  }
+ ],
+ "alt": {
+  "en": "AgriPV site plans approved by year: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 21.",
+  "he": "תוכניות אתר אגרו־וולטאיות שאושרו לפי שנה: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 21."
+ },
+ "id": "solar-tracker-8",
+ "dataPath": "/assets/chart-data/solar-tracker-8.json"
+}

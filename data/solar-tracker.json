@@ -5,8 +5,8 @@
  },
  "checkedDate": "2026-12-26",
  "measures": {
-  "en": "Four separate measures: solar entering commercial operation (MW), storage benchmarks, state tender awards, and AgriPV plan approvals. They are not one total.",
-  "he": "ארבעה מדדים נפרדים: סולארי שנכנס להפעלה מסחרית (מגה־ואט), נתוני ייחוס לאגירה, זכיות במכרזי המדינה ואישורי תוכניות אגרו־וולטאיות. הם אינם סכום אחד."
+  "en": "Separate measures: solar entering commercial operation (MW), storage figures, state tender awards, and AgriPV plan approvals. They are not one total.",
+  "he": "מדדים נפרדים: סולארי שנכנס להפעלה מסחרית (מגה־ואט), נתוני אגירה, זכיות במכרזי המדינה ואישורי תוכניות אגרו־וולטאיות. הם אינם סכום אחד."
  },
  "sources": {
   "register": {
@@ -513,6 +513,8 @@
   "/assets/chart-data/solar-tracker-3.json",
   "/assets/chart-data/solar-tracker-4.json",
   "/assets/chart-data/solar-tracker-5.json",
-  "/assets/chart-data/solar-tracker-6.json"
+  "/assets/chart-data/solar-tracker-6.json",
+  "/assets/chart-data/solar-tracker-7.json",
+  "/assets/chart-data/solar-tracker-8.json"
  ]
 }

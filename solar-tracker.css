@@ -1,9 +1,25 @@
-/* SPFI Israel solar tracker: reuses the tenders page shell and the article chart styles. */
-.tracker-main{max-width:860px}
-.tracker-main>.spfi-chart{margin-top:28px}
-.tracker-section{margin-block:40px 8px}
-.tracker-section h2{font-size:clamp(23px,4vw,31px);border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
-.tracker-section>p{font-size:17px;line-height:1.65;max-width:720px}
-.tracker-unknown{border-inline-start:3px solid var(--blue);padding-inline-start:14px}
-.tracker-sources,.tracker-related{padding-inline-start:20px;line-height:1.7}
-.tracker-sources a,.tracker-related a,.tracker-main .calendar-snapshot a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+/* SPFI Israel solar tracker: tenders page shell + article chart styles, tuned for a data page. */
+.tracker-main{max-width:900px}
+.tracker-hero{padding-block:40px 22px}
+.tracker-hero h1{letter-spacing:-.01em}
+.tracker-hero>p{font-size:18px;line-height:1.6;max-width:760px}
+.tracker-meta{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 0;padding:0;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tracker-meta a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tracker-readings{margin:28px 0 8px;padding:18px 22px;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--blue)}
+.tracker-readings h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+.tracker-readings ol{margin:0;padding-inline-start:20px;display:grid;gap:6px;font-size:16px;line-height:1.5}
+.tracker-section{margin-block:52px 8px}
+.tracker-section-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+.tracker-section-head h2{font-size:clamp(23px,4vw,30px);margin:0}
+.tracker-num{font:700 13px/1 var(--font);letter-spacing:.08em;color:var(--blue);font-variant-numeric:tabular-nums}
+.tracker-section>p{font-size:16px;line-height:1.65;max-width:720px;color:var(--muted)}
+/* Charts carry the data here; the per-chart tables are not shown (the JSON download has every value). */
+.tracker-page .chart-data{display:none}
+.tracker-page .spfi-chart{margin-block:26px 36px;padding-top:4px}
+.tracker-page .spfi-chart-title{font-size:19px}
+.tracker-unknown{display:block;margin:48px 0 0;padding:16px 20px;background:#E5F0E4;border-inline-start:3px solid var(--blue);font-size:16px;line-height:1.6}
+.tracker-methods dl{margin:0;display:grid;gap:14px}
+.tracker-methods dt{font-weight:700;font-size:15px}
+.tracker-methods dd{margin:2px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.tracker-methods a,.tracker-related a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.tracker-related{padding-inline-start:20px;line-height:1.8}
