@@ -49,10 +49,18 @@
   },
   "batterysites": {
    "label": {
-    "en": "Owners' and installers' project pages for 27 named battery sites, read 26 Dec 2026 (list in the tracker data file)",
-    "he": "דפי הפרויקטים של הבעלים והמתקינים ל־27 אתרי סוללות, נקראו ב־26 בדצמבר 2026 (הרשימה בקובץ נתוני המעקב)"
+    "en": "Owners' and installers' project pages for 28 named battery sites, read 26 Dec 2026 (list in the tracker data file)",
+    "he": "דפי הפרויקטים של הבעלים והמתקינים ל־28 אתרי סוללות, נקראו ב־26 בדצמבר 2026 (הרשימה בקובץ נתוני המעקב)"
    },
    "url": "https://spfi.co.il/data/solar-tracker.json",
+   "read": "2026-12-26"
+  },
+  "interim": {
+   "label": {
+    "en": "Electricity Authority — selected charts from the State of the Electricity Sector report: 2025 summary and Q1 2026 (June 2026, Hebrew)",
+    "he": "רשות החשמל — לוחות נבחרים מדוח מצב משק החשמל: סיכום 2025 ונתונים מהרבעון הראשון של 2026 (יוני 2026)"
+   },
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/Files_doch_meshek_hashmal_luhot_niv_15062026.pdf",
    "read": "2026-12-26"
   }
  },
@@ -526,8 +534,8 @@
  },
  "batterySites": {
   "read": "2026-12-26",
-  "totalMWh": 1599.09,
-  "basis": "Battery capacity each owner or its installer states for a named solar-plus-storage site it reports as operating; gross, not equity-weighted. SPFI checked a sample of the owners' project pages (Bar-On, Emek Zevulun, Sde Nitzan). Not a national total.",
+  "totalMWh": 1638.59,
+  "basis": "Battery capacity each owner or its installer states for a named solar-plus-storage site it reports as operating; gross, not equity-weighted. SPFI checked a sample of the owners' project pages (Bar-On, Emek Zevulun, Sde Nitzan, Beit Shikma). Not a national total.",
   "excluded": "58 MWh at Nofar's Phoenicia (connected, commercial operation unconfirmed); behind-the-meter systems; sites still commissioning.",
   "sites": [
    {
@@ -745,6 +753,14 @@
     },
     "owner": "Prime Energy",
     "mwh": 69.7
+   },
+   {
+    "site": {
+     "en": "Beit Shikma",
+     "he": "בית שקמה"
+    },
+    "owner": "Enlight",
+    "mwh": 39.5
    }
   ]
  },

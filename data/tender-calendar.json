@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "Asia/Jerusalem",
   "windowStart": "2026-12-28",
-  "windowEnd": "2027-02-28",
-  "snapshotDate": "2026-12-25",
+  "windowEnd": "2027-03-31",
+  "snapshotDate": "2026-12-26",
   "events": [
     {
       "id": "r97-01",
@@ -779,6 +779,37 @@
       }
     },
     {
+      "id": "r145-01",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Israel Land Authority tender site, Judea and Samaria region",
+        "he": "אתר המכרזים של רמ״י, מרחב יהודה ושומרון"
+      },
+      "reference": "196/2025",
+      "scope": {
+        "en": "Land for renewable energy at Kiryat Arba and Har Manoah, in Judea and Samaria; initiative tender",
+        "he": "קרקע לאנרגיה מתחדשת בקריית ארבע ובהר מנוח, ביהודה ושומרון; מכרז ייזום"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20250196",
+      "sourceSection": "ILA tender page, deadline field",
+      "checkedDate": "2026-12-26",
+      "status": {
+        "en": "Booklet not yet published",
+        "he": "החוברת טרם פורסמה"
+      },
+      "notes": {
+        "en": "In Judea and Samaria, not inside Israel's pre-1967 lines. Bidding has not opened on the ILA page. Recheck before bidding.",
+        "he": "ביהודה ושומרון, מחוץ לקווי 1967. ההגשה עוד לא נפתחה בדף המכרז של רמ״י. יש לבדוק שוב לפני הגשה."
+      },
+      "operative": true,
+      "story": null
+    },
+    {
       "id": "r97-23",
       "date": "2027-01-13",
       "time": null,
@@ -1000,6 +1031,82 @@
       }
     },
     {
+      "id": "r145-02",
+      "date": "2027-01-24",
+      "time": null,
+      "event": {
+        "en": "bidding opens",
+        "he": "פתיחת ההגשה"
+      },
+      "issuer": {
+        "en": "Israel Land Authority (South District)",
+        "he": "רשות מקרקעי ישראל (מרחב דרום)"
+      },
+      "reference": "BS/304/2025",
+      "scope": {
+        "en": "24-year lease of 574 dunams in Dimona and Ramat Negev for solar with ancillary storage, or standalone storage",
+        "he": "חכירה ל־24 שנה של 574 דונם בדימונה ובמ״א רמת נגב לסולארי עם אגירה נלווית, או לאגירה עצמאית"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20250304",
+      "sourceSection": "ILA tender page, opening field; first notice p1",
+      "checkedDate": "2026-12-26",
+      "status": {
+        "en": "Scheduled",
+        "he": "מתוכנן"
+      },
+      "notes": {
+        "en": "Opening date as the ILA tender page lists it; hour not stated. The deadline has moved five times since July 2025.",
+        "he": "מועד הפתיחה כפי שהוא מופיע בדף המכרז של רמ״י; השעה לא צוינה. המועד האחרון נדחה חמש פעמים מאז יולי 2025."
+      },
+      "operative": true,
+      "story": {
+        "slug": "ila-land-records-solar",
+        "title": {
+          "en": "The land paper trail",
+          "he": "שביל הניירת של הקרקע"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r145-03",
+      "date": "2027-01-25",
+      "time": "10:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Israel Land Authority (South District)",
+        "he": "רשות מקרקעי ישראל (מרחב דרום)"
+      },
+      "reference": "BS/223/2023",
+      "scope": {
+        "en": "Renewable-energy land at Eilot and Timna; initiative tender",
+        "he": "קרקע לאנרגיה מתחדשת באילות ובתמנע; מכרז ייזום"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20230223",
+      "sourceSection": "ILA tender page, deadline field",
+      "checkedDate": "2026-12-26",
+      "status": {
+        "en": "Booklet not yet published",
+        "he": "החוברת טרם פורסמה"
+      },
+      "notes": {
+        "en": "Bidding has not opened on the ILA page. Recheck before bidding.",
+        "he": "ההגשה עוד לא נפתחה בדף המכרז של רמ״י. יש לבדוק שוב לפני הגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "ila-land-records-solar",
+        "title": {
+          "en": "The land paper trail",
+          "he": "שביל הניירת של הקרקע"
+        },
+        "relation": "background"
+      }
+    },
+    {
       "id": "r97-29",
       "date": "2027-02-08",
       "time": "12:00",
@@ -1033,7 +1140,7 @@
     {
       "id": "r97-30",
       "date": "2027-02-15",
-      "time": "12:00",
+      "time": "10:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -1047,16 +1154,16 @@
         "en": "Lease of two Dudaim-area sites for PV with or without storage, or standalone storage",
         "he": "החכרת שני אתרים באזור דודאים לסולארי עם או בלי אגירה, או לאגירה עצמאית"
       },
-      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/api/MichrazDetailsApi/GetFileContent?fileName=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D+%D7%94%D7%9E%D7%9C%D7%90.pdf&fileType=application%2Fpdf&michrazId=20260123&rowId=-1&size=324200&teur=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D+%D7%94%D7%9E%D7%9C%D7%90&typePirsum=2#page=1",
-      "sourceSection": "Nov22 issuer notice p1",
-      "checkedDate": "2026-12-25",
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260123",
+      "sourceSection": "ILA tender page, deadline field",
+      "checkedDate": "2026-12-26",
       "status": {
         "en": "Amended",
         "he": "מועד מעודכן"
       },
       "notes": {
-        "en": "Supersedes 30 Nov. Latest indexed issuer notice found; recheck before bids.",
-        "he": "מחליף את 30 בנובמבר. הודעת המפרסם האחרונה שנמצאה באינדקס; יש לבדוק שוב לפני הגשה."
+        "en": "The ILA tender page lists 10:00; SPFI's earlier listing gave 12:00. Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
+        "he": "דף המכרז באתר רמ״י מציין 10:00; ברשימה הקודמת של SPFI הופיעה השעה 12:00. חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
       },
       "operative": true,
       "story": {
@@ -1071,7 +1178,7 @@
     {
       "id": "r97-31",
       "date": "2027-02-15",
-      "time": "12:00",
+      "time": "10:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -1085,16 +1192,54 @@
         "en": "Lease site south of Segev Shalom for PV with or without storage, or standalone storage",
         "he": "החכרת אתר מדרום לשגב שלום לסולארי עם או בלי אגירה, או לאגירה עצמאית"
       },
-      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/api/MichrazDetailsApi/GetFileContent?fileName=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D+%D7%94%D7%9E%D7%9C%D7%90.pdf&fileType=application%2Fpdf&michrazId=20260126&rowId=-1&size=321308&typePirsum=2#page=1",
-      "sourceSection": "Nov22 issuer notice p1",
-      "checkedDate": "2026-12-25",
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260126",
+      "sourceSection": "ILA tender page, deadline field",
+      "checkedDate": "2026-12-26",
       "status": {
         "en": "Amended",
         "he": "מועד מעודכן"
       },
       "notes": {
-        "en": "Supersedes 30 Nov. Latest indexed issuer notice found; recheck before bids.",
-        "he": "מחליף את 30 בנובמבר. הודעת המפרסם האחרונה שנמצאה באינדקס; יש לבדוק שוב לפני הגשה."
+        "en": "The ILA tender page lists 10:00; SPFI's earlier listing gave 12:00. Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
+        "he": "דף המכרז באתר רמ״י מציין 10:00; ברשימה הקודמת של SPFI הופיעה השעה 12:00. חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "ila-land-records-solar",
+        "title": {
+          "en": "The land paper trail",
+          "he": "שביל הניירת של הקרקע"
+        },
+        "relation": "background"
+      }
+    },
+    {
+      "id": "r145-04",
+      "date": "2027-02-15",
+      "time": "10:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Israel Land Authority (South District)",
+        "he": "רשות מקרקעי ישראל (מרחב דרום)"
+      },
+      "reference": "BS/125/2026",
+      "scope": {
+        "en": "Renewable-energy land at Ar'ara BaNegev, south of Road 80; initiative tender",
+        "he": "קרקע לאנרגיה מתחדשת בערערה בנגב, מדרום לכביש 80; מכרז ייזום"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260125",
+      "sourceSection": "ILA tender page, deadline field",
+      "checkedDate": "2026-12-26",
+      "status": {
+        "en": "Booklet not yet published",
+        "he": "החוברת טרם פורסמה"
+      },
+      "notes": {
+        "en": "Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
+        "he": "חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
       },
       "operative": true,
       "story": {
@@ -1142,6 +1287,44 @@
           "he": "קול קורא לבחון את כללי האגרו־וולטאי בשטח: הכסף, החלקות והשופטים"
         },
         "relation": "coverage"
+      }
+    },
+    {
+      "id": "r145-05",
+      "date": "2027-03-22",
+      "time": "10:00",
+      "event": {
+        "en": "bid deadline",
+        "he": "מועד אחרון להגשת הצעות"
+      },
+      "issuer": {
+        "en": "Israel Land Authority (South District)",
+        "he": "רשות מקרקעי ישראל (מרחב דרום)"
+      },
+      "reference": "BS/304/2025",
+      "scope": {
+        "en": "24-year lease of 574 dunams in Dimona and Ramat Negev for solar with ancillary storage, or standalone storage",
+        "he": "חכירה ל־24 שנה של 574 דונם בדימונה ובמ״א רמת נגב לסולארי עם אגירה נלווית, או לאגירה עצמאית"
+      },
+      "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20250304",
+      "sourceSection": "ILA tender page, deadline field; date-change notice of 14 Dec 2026",
+      "checkedDate": "2026-12-26",
+      "status": {
+        "en": "Amended",
+        "he": "מועד מעודכן"
+      },
+      "notes": {
+        "en": "Latest of five postponements; supersedes the December 2026 date. Recheck before bidding.",
+        "he": "הדחייה האחרונה מתוך חמש; מחליפה את המועד מדצמבר 2026. יש לבדוק שוב לפני הגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "ila-land-records-solar",
+        "title": {
+          "en": "The land paper trail",
+          "he": "שביל הניירת של הקרקע"
+        },
+        "relation": "background"
       }
     }
   ]

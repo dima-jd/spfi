@@ -7,8 +7,8 @@
   "he": "מגה־ואט־שעה"
  },
  "title": {
-  "en": "At least 1.6 GWh of batteries at 27 named sites",
-  "he": "לפחות 1.6 ג׳יגה־ואט־שעה של סוללות ב־27 אתרים מזוהים"
+  "en": "At least 1.6 GWh of batteries at 28 named sites",
+  "he": "לפחות 1.6 ג׳יגה־ואט־שעה של סוללות ב־28 אתרים מזוהים"
  },
  "subtitle": {
   "en": "Battery capacity at solar-plus-storage sites their owners report as operating, by owner, MWh",
@@ -22,14 +22,14 @@
       "en": "Enlight",
       "he": "אנלייט"
      },
-     "value": 856,
+     "value": 896,
      "display": {
-      "en": "856",
-      "he": "856"
+      "en": "896",
+      "he": "896"
      },
      "detail": {
-      "en": "12 sites",
-      "he": "12 אתרים"
+      "en": "13 sites",
+      "he": "13 אתרים"
      },
      "tone": "accent"
     },
@@ -123,15 +123,15 @@
  "sources": [
   {
    "label": {
-    "en": "Owners' and installers' project pages for 27 named battery sites, read 26 Dec 2026 (list in the tracker data file)",
-    "he": "דפי הפרויקטים של הבעלים והמתקינים ל־27 אתרי סוללות, נקראו ב־26 בדצמבר 2026 (הרשימה בקובץ נתוני המעקב)"
+    "en": "Owners' and installers' project pages for 28 named battery sites, read 26 Dec 2026 (list in the tracker data file)",
+    "he": "דפי הפרויקטים של הבעלים והמתקינים ל־28 אתרי סוללות, נקראו ב־26 בדצמבר 2026 (הרשימה בקובץ נתוני המעקב)"
    },
    "url": "https://spfi.co.il/data/solar-tracker.json"
   }
  ],
  "alt": {
-  "en": "Battery capacity at 27 named operating sites, by owner: Enlight 856 MWh, Energix 291 MWh, Doral 220 MWh, Shikun & Binui Energy 103 MWh, Prime Energy 70 MWh, Meshek Energy 59 MWh; at least 1,599 MWh in all.",
-  "he": "קיבולת סוללות ב־27 אתרים פועלים מזוהים, לפי בעלים: אנלייט 856 מגה־ואט־שעה, אנרג׳יקס 291 מגה־ואט־שעה, דוראל 220 מגה־ואט־שעה, שיכון ובינוי אנרגיה 103 מגה־ואט־שעה, פריים אנרג׳י 70 מגה־ואט־שעה, משק אנרגיה 59 מגה־ואט־שעה; לפחות 1,599 מגה־ואט־שעה בסך הכול."
+  "en": "Battery capacity at 28 named operating sites, by owner: Enlight 896 MWh, Energix 291 MWh, Doral 220 MWh, Shikun & Binui Energy 103 MWh, Prime Energy 70 MWh, Meshek Energy 59 MWh; at least 1,639 MWh in all.",
+  "he": "קיבולת סוללות ב־28 אתרים פועלים מזוהים, לפי בעלים: אנלייט 896 מגה־ואט־שעה, אנרג׳יקס 291 מגה־ואט־שעה, דוראל 220 מגה־ואט־שעה, שיכון ובינוי אנרגיה 103 מגה־ואט־שעה, פריים אנרג׳י 70 מגה־ואט־שעה, משק אנרגיה 59 מגה־ואט־שעה; לפחות 1,639 מגה־ואט־שעה בסך הכול."
  },
  "id": "solar-tracker-7",
  "dataPath": "/assets/chart-data/solar-tracker-7.json"
