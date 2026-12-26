@@ -2748,6 +2748,27 @@
         },
         "chartImage": true
       }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "The later count, 129 plans, and approvals by year are in the ",
+          "he": "הספירה המאוחרת יותר, 129 תוכניות, והאישורים לפי שנה מופיעים ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
     ]
   },
   {
@@ -3010,6 +3031,27 @@
           "he": "תחנות המראות באשלים נחתמו במחיר גבוה פי עשרה בערך משדות הסולארי שבאו אחריהן"
         },
         "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 6,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "The ",
+          "he": ""
+        },
+        "after": {
+          "en": " lists the awards that fix an amount of power, apart from capacity already operating.",
+          "he": " מציג את הזכיות שקובעות כמות הספק, בנפרד מהספק שכבר פועל."
+        }
       }
     ]
   },
@@ -4800,7 +4842,28 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "The ",
+          "he": ""
+        },
+        "after": {
+          "en": " applies this method to the October 2026 edition.",
+          "he": " מיישם את השיטה הזו על מהדורת אוקטובר 2026."
+        }
+      }
+    ]
   },
   {
     "id": "huawei-idee-2026-grid-forming",
@@ -5989,6 +6052,27 @@
           "he": "המתחדשות הגיעו ל-16.7% ב-2025, מתחת ליעד של 20%"
         },
         "kind": "dots"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "The ",
+          "he": ""
+        },
+        "after": {
+          "en": " follows the solar capacity entering operation each month, in MW, not the renewable share of generation.",
+          "he": " עוקב אחר ההספק הסולארי שנכנס להפעלה בכל חודש, במגה־ואט, ולא אחר חלקן של האנרגיות המתחדשות בייצור."
+        }
       }
     ]
   },
@@ -7182,6 +7266,27 @@
           "he": "יחידות פוטו-וולטאיות במתח גבוה בלבד. לשדה PV אין יחידה מוצהרת, ולכן הסכומים מושווים כמדד ולא מומרים למגה-וואט או למגה-וואט-שעה. נבדק ב-20 בדצמבר 2026."
         }
       }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 6,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "Capacity entering commercial operation each month, a third measure, is in the ",
+          "he": "ההספק שנכנס להפעלה מסחרית בכל חודש, מדד שלישי, מופיע ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
     ]
   },
   {
@@ -7704,6 +7809,27 @@
           "he": "2025 הוסיפה הכי הרבה סולארי; 2026 מפגרת הרבה מאחוריה"
         },
         "kind": "monthly"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 3,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "For the monthly additions, a different measure from the size of the fleet, see the ",
+          "he": "לתוספות החודשיות, מדד שונה מגודל הצי, ראו את "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
       }
     ]
   },
@@ -8413,6 +8539,27 @@
           "note": "SPFI original chart from public data"
         },
         "chartImage": true
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "The ",
+          "he": ""
+        },
+        "after": {
+          "en": " shows this monthly count beside storage, tender awards and AgriPV approvals.",
+          "he": " מציג את הספירה החודשית הזו לצד אגירה, זכיות במכרזים ואישורי תוכניות אגרו־וולטאיות."
+        }
       }
     ]
   },
@@ -13075,6 +13222,27 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
         }
       }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 20,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "Israel's own figures for the year, read from the official records, are in the ",
+          "he": "הנתונים של ישראל לשנה הזו, מתוך הרשומות הרשמיות, מופיעים ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
     ]
   },
   {
@@ -16044,6 +16212,27 @@
           "he": "מרשם רשות החשמל, מהדורת אוקטובר 2026, לפי מועד ההפעלה המסחרית בפועל; נבדק ב-20 בדצמבר 2026. רשומות אינן אתרים; לא מצוין אם AC או DC; תיקונים מאוחרים יכולים להוסיף שורות. מגה-וואט-שעה של אגירה אינם נספרים כאן."
         }
       }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 7,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "Monthly connections by system size are in the ",
+          "he": "החיבורים החודשיים לפי גודל המערכת מופיעים ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
     ]
   },
   {
@@ -16759,6 +16948,27 @@
           "he": "רמת בקע של OPC מדווחת על פי ארבעה אגירה מכל פרויקט אחר בשם"
         },
         "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 2,
+        "url": {
+          "en": "/en/solar-tracker/",
+          "he": "/he/solar-tracker/"
+        },
+        "label": {
+          "en": "Israel solar tracker",
+          "he": "מעקב הסולארי של ישראל"
+        },
+        "before": {
+          "en": "The ",
+          "he": ""
+        },
+        "after": {
+          "en": " keeps the official storage figures, the battery awards and named operating sites apart; it is not a national count of connected batteries.",
+          "he": " מפריד בין נתוני האגירה הרשמיים, זכיות הסוללות ואתרים פועלים מזוהים; הוא אינו ספירה ארצית של סוללות מחוברות."
+        }
       }
     ]
   },
