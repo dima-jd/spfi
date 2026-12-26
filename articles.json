@@ -459,7 +459,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "agripv-legal-name-gsc-checklist"
+    ]
   },
   {
     "id": "agripv-research-plots-140-planned-12-active",
@@ -678,7 +681,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "solar-grazing-cattle-sheep-business"
+    ]
   },
   {
     "id": "antora-carbon-heat-storage",
@@ -854,7 +860,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 787
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
@@ -870,7 +878,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 787
       }
     ]
   },
@@ -936,7 +946,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "apollo-iko-first-roofing-order"
+    ]
   },
   {
     "id": "ashalim-megalim-mirrors-to-steam",
@@ -1288,6 +1301,10 @@
         },
         "kind": "figures"
       }
+    ],
+    "relatedPins": [
+      "ciminna-sicily-agripv-switched-on",
+      "saint-loup-senonchamps-agripv-objections"
     ]
   },
   {
@@ -1553,7 +1570,10 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "aemo-demand-side-outlook-draft"
+    ]
   },
   {
     "id": "bgu-solar-cells-through-seasons",
@@ -1639,7 +1659,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "winter-sunlight-haifa-bet-dagan"
+    ]
   },
   {
     "id": "border-agripv-fields-plan-not-build",
@@ -1847,7 +1870,10 @@
     "seoDescription": {
       "en": "A planning subcommittee approved letting builders fit batteries instead of diesel generators in new apartment blocks. The National Council must still agree.",
       "he": "ועדת משנה אישרה לאפשר לקבלנים להתקין סוללות במקום גנרטורי דיזל בבנייני מגורים חדשים. השינוי עוד צריך את המועצה הארצית."
-    }
+    },
+    "relatedPins": [
+      "hatzerim-kibbutz-battery-ngrid"
+    ]
   },
   {
     "id": "california-solar-curtailment-april-2026",
@@ -1914,6 +1940,9 @@
         },
         "chartImage": true
       }
+    ],
+    "relatedPins": [
+      "aemo-demand-side-outlook-draft"
     ]
   },
   {
@@ -1998,7 +2027,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "tomato-tunnel-organic-pv-two-summers"
+    ]
   },
   {
     "id": "cfs-sparc-fusion-tokamak-2027",
@@ -2250,7 +2282,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons (from Phys. Plasmas 30, 090601, 2023); file page checked by SPFI 20 Dec 2026; re-encoded as JPG by SPFI"
-        }
+        },
+        "width": 700,
+        "height": 525
       }
     ],
     "charts": [
@@ -2373,7 +2407,10 @@
     "seoDescription": {
       "en": "China built large solar plants at sea, on mine water, on sunken coal land and around two towers. Public data does not yet show the sites paid off.",
       "he": "סין בנתה תחנות סולאריות גדולות בים, על מי מכרה, על קרקע ששקעה בעקבות כריית פחם וסביב שני מגדלים. נתונים פומביים עוד לא מראים שהאתרים השתלמו."
-    }
+    },
+    "relatedPins": [
+      "masdar-malaysia-floating-solar-murum"
+    ]
   },
   {
     "id": "china-solar-technology-export-controls",
@@ -2769,6 +2806,10 @@
           "he": "."
         }
       }
+    ],
+    "relatedPins": [
+      "publish-the-megawatts",
+      "agripv-legal-name-gsc-checklist"
     ]
   },
   {
@@ -3053,6 +3094,9 @@
           "he": " מציג את הזכיות שקובעות כמות הספק, בנפרד מהספק שכבר פועל."
         }
       }
+    ],
+    "relatedPins": [
+      "ramat-beka-land-paid-not-built"
     ]
   },
   {
@@ -3108,7 +3152,31 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "landfill-solar-share-of-site-us"
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/tenders-deadlines/",
+          "he": "/he/tenders-deadlines/"
+        },
+        "label": {
+          "en": "tenders and deadlines calendar",
+          "he": "לוח המכרזים והמועדים"
+        },
+        "before": {
+          "en": "This tender's dates sit alongside other Israeli solar, storage and AgriPV calls in SPFI's ",
+          "he": "מועדי המכרז הזה מופיעים לצד קולות קוראים נוספים בסולארי, אגירה ואגרו־וולטאיקה ב"
+        },
+        "after": {
+          "en": ".",
+          "he": " של SPFI."
+        }
+      }
+    ]
   },
   {
     "id": "egypt-desert-solar-water-pilot",
@@ -3249,6 +3317,9 @@
         },
         "kind": "figures"
       }
+    ],
+    "relatedPins": [
+      "saint-loup-senonchamps-agripv-objections"
     ]
   },
   {
@@ -3963,7 +4034,10 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "germany-plug-in-solar-israel-route"
+    ]
   },
   {
     "id": "germany-italy-solar-auctions-december-2026",
@@ -4062,6 +4136,9 @@
         },
         "kind": "figures"
       }
+    ],
+    "relatedPins": [
+      "germany-bundestag-solar-feed-in-caps"
     ]
   },
   {
@@ -4218,7 +4295,7 @@
         "The calculator asks whether you already have an installer’s quote. Choosing yes reveals fields for installed system power and total system cost including VAT. Enter the corresponding figures from the proposal, keeping the units consistent. This lets you ask a more precise question than “Is solar profitable?”: what does this particular proposal assume about the equipment and its cost? The distinction between a model input and a confirmed project specification matters.",
         "Two units help make the numbers readable. A [[kilowatt|kilowatt]] measures power, while a [[kilowatt-hour|kilowatt-hour]] measures energy over time. In a simplified example, a device supplying one kilowatt steadily for three hours delivers three kilowatt-hours. This is an illustration of the units, not a forecast for your roof. A solar system’s rated power cannot be multiplied by every hour of the year as though its output stayed constant.",
         "Finally, treat any estimate as an invitation to compare assumptions. Imagine two proposals with the same installation price: they can still differ in what maintenance, monitoring or later replacement is included. Keep those questions beside the calculator result and ask the installer to explain any difference between their proposal and the model. The useful outcome is a clearer discussion of the roof and the offer, rather than a number detached from the conditions that produced it.",
-        "Update, 20 December 2026: the calculator does not know which tariff a roof will get. Connection requests filed by 31 December 2026 keep today's rate of 48 agorot per kWh for the first 15 kW, paid for 26 years; the Electricity Authority's draft for 2027 pays less and only until the end of 2047. Ask the installer which rate the quote assumes. The calculator file SPFI read still uses 39.36 agorot for the band above 15 kW, the rate for requests filed in 2025; for requests filed in 2026, decision 70103 sets 37.31 agorot for that band, up to 100 kW. SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" has the details."
+        "Update, 20 December 2026: the calculator does not know which tariff a roof will get. Connection requests filed by 31 December 2026 keep today's rate of 48 agorot per kWh for the first 15 kW, paid for 26 years; under the Electricity Authority's final decision for requests from 2027, new roofs get less, paid only until the end of 2048. Ask the installer which rate the quote assumes. The calculator file SPFI read still uses 39.36 agorot for the band above 15 kW, the rate for requests filed in 2025; for requests filed in 2026, decision 70103 sets 37.31 agorot for that band, up to 100 kW. SPFI's guide \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" has the details."
       ],
       "he": [
         "גג יכול להיראות גדול מהרחוב, ובכל זאת להשאיר את בעליו עם שאלה קטנה: מאיפה מתחילים? משרד האנרגיה והתשתיות מציע מחשבון רשמי למערכות סולאריות על גגות. ערכו הוא כנקודת מוצא לבדיקה. [[estimate|אומדן]] יכול לעזור לארגן שיחה, אך את המספר שעל המסך צריך לקרוא לצד הנתונים שהוזנו וההנחות שמאחוריו. כך אפשר להתקדם משאלה כללית לשיחה ממוקדת על הגג המסוים.",
@@ -4226,7 +4303,7 @@
         "המחשבון שואל אם כבר התקבלה הצעת מחיר ממתקין. בחירה בכן פותחת שדות להספק המותקן ולעלות הכוללת של המערכת, כולל מע״מ. מזינים את הנתונים המתאימים מההצעה, תוך הקפדה על יחידות תואמות. כך אפשר לשאול שאלה מדויקת יותר מהאם סולארי משתלם: מה ההצעה המסוימת הזאת מניחה לגבי הציוד ועלותו? חשוב להבחין בין נתון שמזינים למודל לבין מפרט של פרויקט שכבר נבדק ואושר.",
         "שתי יחידות עוזרות להבין את המספרים. [[kilowatt|קילוואט]] מודד הספק, ואילו [[kilowatt-hour|קילוואט־שעה]] מודד אנרגיה לאורך זמן. בדוגמה פשוטה, מתקן שמספק קילוואט אחד ברציפות במשך שלוש שעות מספק שלושה קילוואט־שעה. זו המחשה של היחידות, ולא תחזית לגג שלכם. אי אפשר להכפיל את ההספק הנקוב של מערכת סולארית בכל שעות השנה כאילו התפוקה שלה נשארת קבועה.",
         "לבסוף, מתייחסים לכל אומדן כהזמנה להשוות הנחות. דמיינו שתי הצעות עם אותו מחיר התקנה: הן עדיין עשויות להבדיל זו מזו בשאלה אילו שירותי תחזוקה, ניטור או החלפת רכיבים בהמשך כלולים במחיר. שומרים את השאלות לצד תוצאת המחשבון ומבקשים מהמתקין להסביר פערים בין ההצעה למודל. התוצאה המועילה היא שיחה ברורה יותר על הגג ועל ההצעה, ולא מספר שמנותק מהתנאים שהולידו אותו.",
-        "עדכון, 20 בדצמבר 2026: המחשבון לא יודע איזה תעריף הגג יקבל. בקשות חיבור שיוגשו עד 31 בדצמבר 2026 שומרות על התעריף הנוכחי, 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, ל-26 שנה; הטיוטה של רשות החשמל ל-2027 משלמת פחות ורק עד סוף 2047. כדאי לשאול את המתקין לאיזה תעריף ההצעה מניחה. קובץ המחשבון ש-SPFI קראה עדיין משתמש ב-39.36 אגורות למדרגה שמעל 15 קילו-וואט, התעריף לבקשות שהוגשו ב-2025; לבקשות שמוגשות ב-2026 החלטה 70103 קובעת 37.31 אגורות למדרגה הזאת, עד 100 קילו-וואט. הפרטים במדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\"."
+        "עדכון, 20 בדצמבר 2026: המחשבון לא יודע איזה תעריף הגג יקבל. בקשות חיבור שיוגשו עד 31 בדצמבר 2026 שומרות על התעריף הנוכחי, 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, ל-26 שנה; לפי ההחלטה הסופית של רשות החשמל לבקשות מ-2027, גגות חדשים יקבלו פחות, ורק עד סוף 2048. כדאי לשאול את המתקין לאיזה תעריף ההצעה מניחה. קובץ המחשבון ש-SPFI קראה עדיין משתמש ב-39.36 אגורות למדרגה שמעל 15 קילו-וואט, התעריף לבקשות שהוגשו ב-2025; לבקשות שמוגשות ב-2026 החלטה 70103 קובעת 37.31 אגורות למדרגה הזאת, עד 100 קילו-וואט. הפרטים במדריך של SPFI \"סולארי על הגג בישראל: מה חל ב-2026 ומה משתנה ב-2027\"."
       ]
     },
     "type": {
@@ -4294,7 +4371,36 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Israel's government solar roof calculator: a guide",
+      "he": "המחשבון הסולארי הממשלתי לגג: מדריך"
+    },
+    "seoDescription": {
+      "en": "How to use Israel's official solar calculator for your roof: what its inputs mean, what the estimate leaves out, and which questions to take to an installer.",
+      "he": "איך להשתמש במחשבון הסולארי הרשמי לגג: מה המשמעות של הנתונים שמזינים, מה האומדן לא כולל ואילו שאלות לשאול את המתקין."
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/learn/",
+          "he": "/he/learn/"
+        },
+        "label": {
+          "en": "Solar, explained",
+          "he": "סולארי, בפשטות"
+        },
+        "before": {
+          "en": "New to solar? ",
+          "he": "חדשים בסולארי? "
+        },
+        "after": {
+          "en": " answers the basic questions in a few lines.",
+          "he": " עונה על השאלות הבסיסיות בכמה שורות."
+        }
+      }
+    ]
   },
   {
     "id": "grapes-under-panels-gilboa-australia",
@@ -4507,7 +4613,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain (US government work) on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1390,
+        "height": 1738
       },
       {
         "src": "/assets/photos/r75-heat-pump-grant-proposal-consultation.jpg",
@@ -4523,7 +4631,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain (US government work) on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1390,
+        "height": 1738
       }
     ],
     "tables": [
@@ -4720,7 +4830,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
-        }
+        },
+        "width": 1496,
+        "height": 844
       },
       {
         "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
@@ -4736,7 +4848,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
-        }
+        },
+        "width": 1496,
+        "height": 844
       }
     ]
   },
@@ -5186,7 +5300,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1320,
+        "height": 990
       },
       {
         "src": "/assets/photos/r75-ila-land-records-solar.jpg",
@@ -5202,7 +5318,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1320,
+        "height": 990
       }
     ],
     "tables": [
@@ -5401,6 +5519,9 @@
           "he": "הודעות על כוונה, לא הסכמים חתומים. השטח והשווי לקוחים מפרטי העסקה בכל הודעה, ונבדקו ב-20 בדצמבר 2026; הם אינם הספק, עלות הקמה או הוכחה לחכירה. תכניות שמופיעות בהודעות: צאלים, תת\"ל 51; מגן 1, 651-0773119; אילות, 608-0847293."
         }
       }
+    ],
+    "relatedPins": [
+      "ramat-beka-land-paid-not-built"
     ]
   },
   {
@@ -5669,7 +5790,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 1067
       },
       {
         "src": "/assets/photos/pilot-call-orchard-israel.jpg",
@@ -5685,7 +5808,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 1067
       },
       {
         "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
@@ -5701,7 +5826,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 900
       },
       {
         "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
@@ -5717,7 +5844,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 900
       },
       {
         "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
@@ -5733,7 +5862,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 450,
+        "height": 600
       },
       {
         "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
@@ -5749,7 +5880,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 450,
+        "height": 600
       }
     ],
     "mapLinks": [
@@ -5807,6 +5940,35 @@
         "note": {
           "en": "Approved plan 351-0998922; no permit or works found.",
           "he": "תוכנית מאושרת 351-0998922; לא נמצאו היתר או עבודות."
+        }
+      }
+    ],
+    "seoTitle": {
+      "en": "Israel's AgriPV pilot call: money, plots and deadline",
+      "he": "קול קורא לפיילוט אגרו־וולטאי: תקציב, חלקות ומועד"
+    },
+    "seoDescription": {
+      "en": "The Innovation Authority funds 20% to 50% of up to NIS 4 million to test agrivoltaics on an active farm plot. Applications close 17 February 2027 at noon.",
+      "he": "רשות החדשנות תממן 20% עד 50% מתקציב מאושר של עד 4 מיליון ש\"ח לבחינת אגרו־וולטאיקה בחלקה פעילה. ההגשה נסגרת ב־17 בפברואר 2027 בצהריים."
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/tenders-deadlines/",
+          "he": "/he/tenders-deadlines/"
+        },
+        "label": {
+          "en": "tenders and deadlines calendar",
+          "he": "לוח המכרזים והמועדים"
+        },
+        "before": {
+          "en": "The closing date sits alongside other Israeli solar, storage and AgriPV calls in SPFI's ",
+          "he": "מועד הסגירה מופיע לצד קולות קוראים נוספים בסולארי, אגירה ואגרו־וולטאיקה ב"
+        },
+        "after": {
+          "en": ".",
+          "he": " של SPFI."
         }
       }
     ]
@@ -6074,7 +6236,15 @@
           "he": " עוקב אחר ההספק הסולארי שנכנס להפעלה בכל חודש, במגה־ואט, ולא אחר חלקן של האנרגיות המתחדשות בייצור."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israel's renewable electricity target: 30% by 2030",
+      "he": "יעד החשמל המתחדש של ישראל: 30% עד 2030"
+    },
+    "seoDescription": {
+      "en": "Israel aims for 30% renewable electricity by 2030. Renewables met 16.7% of consumption in 2025, and the Energy Ministry's draft plan sees the target about two years late.",
+      "he": "היעד של ישראל: 30% חשמל מתחדש עד 2030. המתחדשות כיסו 16.7% מהצריכה ב־2025, וטיוטת התוכנית של משרד האנרגיה צופה איחור של כשנתיים."
+    }
   },
   {
     "id": "israel-2035-renewable-policy-consultations",
@@ -7156,7 +7326,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 3.0 on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 970,
+        "height": 1294
       },
       {
         "src": "/assets/photos/r75-israel-july-solar-data-window.jpg",
@@ -7172,7 +7344,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 3.0 on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 970,
+        "height": 1294
       }
     ],
     "date": "2026-12-20",
@@ -7302,26 +7476,26 @@
     },
     "body": {
       "en": [
-        "The date that matters for a home roof this month is the connection request, not the installation. Connection requests filed by the end of 2026 keep the current tariff, Globes reported on 15 December. Under the Electricity Authority's decision 70103, that means 48 agorot per kWh for the first 15 kW of a roof, paid for 26 years from the distributor's response and not linked to the consumer price index. For 2027 the Authority has proposed lower rates, partly linked to exchange rates and paid only until the end of 2047. Update, 22 December: on 20 December the Authority published its final decision, 75705, which cuts less than the draft: about 8% during 2027, in two steps, and then 3% a year. For a 15 kW home roof its table gives 46.02 agorot for requests in the first half of 2027 and 44.04 in the second half. The 2027 figures below are still the October draft's (see “Israel decides its rooftop tariff: a smaller cut than proposed, and a contest from 2028”).",
+        "The date that matters for a home roof this month is the connection request, not the installation. Connection requests filed by the end of 2026 keep the current tariff, Globes reported on 15 December. Under the Electricity Authority's decision 70103, that means 48 agorot per kWh for the first 15 kW of a roof, paid for 26 years from the distributor's response and not linked to the consumer price index. Requests filed from 1 January 2027 fall under the Authority's final decision 75705, published on 20 December, which cuts less than its October draft: about 8% during 2027, in two steps, and then 3% a year. For a 15 kW home roof the decision's table gives 46.02 agorot for requests in the first half of 2027 and 44.04 in the second half (see “Israel decides its rooftop tariff: a smaller cut than proposed, and a contest from 2028”). Update, 26 December: this guide now uses the decision's figures in place of the October draft's.",
         "The [[tariff|tariff]] works in steps, like tax brackets. A roof is paid 48 agorot per kWh for its first 15 kW, 37.31 agorot for capacity from 15 to 100 kW on requests filed in 2026, 34.37 from 100 to 300 kW and 28.44 from 300 to 630 kW. A 100 kW roof therefore averages 38.91 agorot. How much of that becomes income depends on the settlement method the owner chooses with the distributor, because power used at home and power sent to the grid can be treated differently.",
-        "The October draft would cut the rates by 5% a year to 2030 and link 40% of each rate to exchange rates, 20% to the dollar and 20% to the euro. The Authority's own worked examples, which it calls illustrative, give a 15 kW home roof an average of 45.44 agorot for requests in the first half of 2027, falling to 36.77 in 2030. The largest roof that can get a tariff would shrink from 630 kW to 300 kW by 2030. From January 2028 roofs above 15 kW would compete for scarce room on the local line by the lowest tariff they accept, while homes up to 15 kW stay outside that contest (see \"Who gets the last kilowatt on a crowded feeder?\"). On 17 December six environmental groups asked the Energy Minister to suspend the cut, Greenpeace Israel said.",
+        "Decision 75705 links 40% of each rate to exchange rates, 20% to the dollar and 20% to the euro, so the binding numbers will move with them. The Authority's own table, which it calls illustrative, gives a 15 kW home roof 40.20 agorot in 2030 and 38.99 in 2031; the October draft had 36.77 for 2030. Payments to every new plant stop at one date, the end of 2048. The largest roof that can take a tariff stays at 630 kW until June 2029, then shrinks in steps to 300 kW in July 2031. From 1 January 2028 projects compete for scarce room on the local line by offering a discount on their tariff, in steps of 10% up to 50%. Plants on the fast-track connection route stay outside the contest, and the decision says that route's size limit is under review (see \"Who gets the last kilowatt on a crowded feeder?\"). On 17 December, before the decision was published, six environmental groups asked the Energy Minister to suspend the cut, Greenpeace Israel said.",
         "Many owners are moving now. More than 40,000 homes generate solar power, and almost 5,000 household systems connected in the first half of 2026, 37% more than a year earlier, according to Energy Ministry figures reported by Bizportal. Small rooftop systems connected about 134 MW in the first nine months of the year, Calcalist reported, while large projects struggled with grid limits. The ministry's 100,000 roofs programme, launched on 18 February 2025, aims for 100,000 more residential solar roofs by 2030.",
         "New buildings no longer have a choice. Since 11 December 2025, Planning Administration regulations make solar a condition of a building permit for every new house, at least 5 kW, Globes reported. Non-residential buildings with roofs over 250 m² must install 1 kW for every 20 m² of roof, up to 15 kW. Sheds without walls, buildings on the first line to the sea, preserved buildings and low roofs are exempt.",
         "The state offers three tools for checking a roof. The ministry's calculator asks for the building type and the address or block and parcel, and can compare an installer's quote: enter its system size and total price including VAT. The solar potential map, processed by the Survey of Israel, shows the modelled potential of a roof. The Mitkhadeshet portal, a pilot for rooftop systems up to 630 kW when SPFI checked it, turns a short questionnaire into a list of requirements, forms, costs and processing times, and lets users report a specific obstacle.",
         "Apartment buildings are harder. A shared roof needs the residents' agreement and a way to split costs and income; Sun for Everyone, a nonprofit initiative of the Israeli Energy Forum with KKL-JNF and the Energy Ministry, guides building committees through that sequence. Plug-in panels for balconies, common in Germany, have no legal route in Israel yet: the ministry's May 2026 draft plan only lists examining them. The State Comptroller's June 2026 audit found that about 15% of local authorities' solar potential in built-up areas had been used by the end of 2023.",
         "Before signing, five questions are worth asking an installer. When will the connection request be filed, and does the offer depend on that date? Which settlement method does the offer assume? What is the system's size in kW, and its total price including VAT? Who maintains the panels and the inverter, and for how long? If power during outages matters, does the offer include storage with a hybrid inverter, which the ministry's site describes for [[backup-power|backup power]]?",
-        "What SPFI does not know yet: the binding 2027 rates that the decision's formula gives; whether the minister acts on the groups' request; and how many requests were filed in December to beat the deadline. SPFI will update this guide from decision 75705."
+        "What SPFI does not know yet: the binding 2027 rates once the exchange-rate link is applied; the size limit of the fast-track route that keeps small roofs out of the contest; whether the minister acts on the groups' request; and how many requests were filed in December to beat the deadline."
       ],
       "he": [
-        "התאריך שקובע החודש לגג ביתי הוא בקשת החיבור, לא ההתקנה. לפי גלובס מ-15 בדצמבר, בקשות חיבור שיוגשו עד סוף 2026 ישמרו על התעריף הנוכחי. לפי החלטה 70103 של רשות החשמל, המשמעות היא 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים של הגג, שמשולמים 26 שנה ממועד תשובת המחלק ואינם צמודים למדד המחירים לצרכן. ל-2027 הציעה הרשות תעריפים נמוכים יותר, צמודים בחלקם לשערי מטבע ומשולמים רק עד סוף 2047. עדכון, 22 בדצמבר: ב-20 בדצמבר פרסמה הרשות את החלטתה הסופית, 75705, שמקצצת פחות מהטיוטה: כ-8% במהלך 2027, בשני שלבים, ואחר כך 3% בשנה. לגג ביתי של 15 קילו-וואט הטבלה שבה נותנת 46.02 אגורות בבקשות במחצית הראשונה של 2027 ו-44.04 במחצית השנייה. המספרים ל-2027 בהמשך הם עדיין של טיוטת אוקטובר (ראו “ישראל הכריעה בתעריף הגגות: קיצוץ קטן מההצעה, ותחרות מ־2028”).",
+        "התאריך שקובע החודש לגג ביתי הוא בקשת החיבור, לא ההתקנה. לפי גלובס מ-15 בדצמבר, בקשות חיבור שיוגשו עד סוף 2026 ישמרו על התעריף הנוכחי. לפי החלטה 70103 של רשות החשמל, המשמעות היא 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים של הגג, שמשולמים 26 שנה ממועד תשובת המחלק ואינם צמודים למדד המחירים לצרכן. בקשות שיוגשו מ-1 בינואר 2027 כפופות להחלטה הסופית של הרשות, 75705, שפורסמה ב-20 בדצמבר ומקצצת פחות מטיוטת אוקטובר: כ-8% במהלך 2027, בשני שלבים, ואחר כך 3% בשנה. לגג ביתי של 15 קילו-וואט הטבלה שבהחלטה נותנת 46.02 אגורות בבקשות במחצית הראשונה של 2027 ו-44.04 במחצית השנייה (ראו “ישראל הכריעה בתעריף הגגות: קיצוץ מתון מזה שהוצע, ותחרות מ־2028”). עדכון, 26 בדצמבר: המדריך משתמש עכשיו במספרי ההחלטה במקום אלה של טיוטת אוקטובר.",
         "ה[[tariff|תעריף]] עובד במדרגות, כמו מדרגות מס. גג מקבל 48 אגורות לקוט\"ש על 15 הקילו-וואט הראשונים, 37.31 אגורות על הספק שבין 15 ל-100 קילו-וואט בבקשות שהוגשו ב-2026, 34.37 בין 100 ל-300 קילו-וואט ו-28.44 בין 300 ל-630 קילו-וואט. לכן גג של 100 קילו-וואט מקבל בממוצע 38.91 אגורות. כמה מזה הופך להכנסה תלוי בשיטת ההתחשבנות שהבעלים בוחר מול המחלק, כי חשמל שנצרך בבית וחשמל שנשלח לרשת יכולים להיות מטופלים אחרת.",
-        "טיוטת אוקטובר תקצץ את התעריפים ב-5% בשנה עד 2030 ותצמיד 40% מכל תעריף לשערי מטבע, 20% לדולר ו-20% לאירו. בדוגמאות של הרשות עצמה, שהיא מגדירה להמחשה, גג ביתי של 15 קילו-וואט יקבל בממוצע 45.44 אגורות בבקשות במחצית הראשונה של 2027, ו-36.77 ב-2030. הגג הגדול ביותר שיכול לקבל תעריף יצטמצם מ-630 ל-300 קילו-וואט עד 2030. מינואר 2028 גגות מעל 15 קילו-וואט יתחרו על מקום פנוי בקו המקומי לפי התעריף הנמוך ביותר שהם מוכנים לקבל, ובתים עד 15 קילו-וואט יישארו מחוץ לתחרות (ראו \"מי מקבל את הקילוואט האחרון בקו עמוס?\"). ב-17 בדצמבר ביקשו שישה ארגוני סביבה משרת האנרגיה להשהות את הקיצוץ, לפי גרינפיס ישראל.",
+        "החלטה 75705 מצמידה 40% מכל תעריף לשערי מטבע, 20% לדולר ו-20% לאירו, ולכן המספרים המחייבים ישתנו איתם. בטבלה של הרשות עצמה, שהיא מגדירה להמחשה, גג ביתי של 15 קילו-וואט מקבל 40.20 אגורות ב-2030 ו-38.99 ב-2031; בטיוטת אוקטובר היו 36.77 ל-2030. התשלומים לכל מתקן חדש מסתיימים במועד אחד, סוף 2048. הגג הגדול ביותר שיכול לקבל תעריף נשאר 630 קילו-וואט עד יוני 2029, ואחר כך מצטמצם בשלבים ל-300 קילו-וואט ביולי 2031. מ-1 בינואר 2028 פרויקטים יתחרו על מקום פנוי בקו המקומי באמצעות הנחה על התעריף שלהם, במדרגות של 10% עד 50%. מתקנים במסלול החיבור המהיר נשארים מחוץ לתחרות, ולפי ההחלטה תקרת ההספק של המסלול הזה נבחנת (ראו \"מי מקבל את הקילוואט האחרון בקו עמוס?\"). ב-17 בדצמבר, לפני שההחלטה פורסמה, ביקשו שישה ארגוני סביבה משרת האנרגיה להשהות את הקיצוץ, לפי גרינפיס ישראל.",
         "בעלי גגות רבים זזים עכשיו. יותר מ-40,000 בתים מייצרים חשמל סולארי, וכמעט 5,000 מערכות ביתיות חוברו במחצית הראשונה של 2026, 37% יותר מבשנה הקודמת, לפי נתוני משרד האנרגיה שפרסם ביזפורטל. מערכות גגות קטנות חיברו כ-134 מגה-וואט בתשעת החודשים הראשונים של השנה, לפי כלכליסט, בזמן שפרויקטים גדולים נתקלו במגבלות רשת. תוכנית 100 אלף הגגות של המשרד, שהושקה ב-18 בפברואר 2025, מכוונת ל-100,000 גגות סולאריים נוספים בבתי מגורים עד 2030.",
         "לבניינים חדשים כבר אין ברירה. מאז 11 בדצמבר 2025 תקנות מינהל התכנון הופכות מערכת סולארית לתנאי להיתר בנייה בכל בית חדש, לפחות 5 קילו-וואט, לפי גלובס. מבנים שאינם למגורים עם גג של יותר מ-250 מ\"ר צריכים להתקין קילו-וואט אחד לכל 20 מ\"ר גג, עד 15 קילו-וואט. סככות בלי קירות, מבנים בקו הראשון לים, מבנים לשימור וגגות נמוכים פטורים.",
         "המדינה מציעה שלושה כלים לבדיקת גג. המחשבון של המשרד מבקש את סוג המבנה ואת הכתובת או הגוש והחלקה, ויכול להשוות הצעת מתקין: מזינים את גודל המערכת ואת המחיר הכולל כולל מע\"מ. מפת הפוטנציאל הסולארי, בעיבוד המרכז למיפוי ישראל, מציגה את הפוטנציאל המחושב של גג. פורטל \"מתחדשת\", פיילוט למערכות גג עד 630 קילו-וואט כשבדקנו אותו, הופך שאלון קצר לרשימת דרישות, טפסים, עלויות וזמני טיפול, ומאפשר לדווח על חסם מסוים.",
         "בבנייני דירות זה קשה יותר. גג משותף דורש הסכמת הדיירים ודרך לחלק עלויות והכנסות; \"שמש לכולם\", יוזמה ללא מטרות רווח של פורום האנרגיה הישראלי עם קק\"ל ומשרד האנרגיה, מלווה ועדי בתים בתהליך. לפאנלים למרפסת, הנפוצים בגרמניה, עדיין אין מסלול חוקי בישראל: טיוטת התוכנית של המשרד ממאי 2026 רק מציינת בחינה שלהם. דוח מבקר המדינה מיוני 2026 מצא שעד סוף 2023 נוצלו כ-15% מהפוטנציאל הסולארי של הרשויות המקומיות בשטחים בנויים.",
         "לפני חתימה כדאי לשאול את המתקין חמש שאלות. מתי תוגש בקשת החיבור, והאם ההצעה תלויה במועד הזה? איזו שיטת התחשבנות ההצעה מניחה? מה גודל המערכת בקילו-וואט ומה המחיר הכולל כולל מע\"מ? מי מתחזק את הפאנלים ואת הממיר, ולכמה זמן? ואם חשוב שיהיה חשמל בהפסקות, האם ההצעה כוללת אגירה עם ממיר היברידי, שאתר המשרד מתאר עבור [[backup-power|חשמל לגיבוי]]?",
-        "מה SPFI עוד לא יודעת: מה התעריפים המחייבים ל-2027 שהנוסחה בהחלטה נותנת; האם השרה תיענה לבקשת הארגונים; וכמה בקשות הוגשו בדצמבר כדי להקדים את המועד. SPFI תעדכן את המדריך לפי החלטה 75705."
+        "מה SPFI עוד לא יודעת: מה יהיו התעריפים המחייבים ל-2027 אחרי ההצמדה לשערי המטבע; מה תהיה תקרת ההספק של מסלול החיבור המהיר שמשאיר גגות קטנים מחוץ לתחרות; האם השרה תיענה לבקשת הארגונים; וכמה בקשות הוגשו בדצמבר כדי להקדים את המועד."
       ]
     },
     "type": {
@@ -7332,6 +7506,10 @@
       {
         "url": "https://www.globes.co.il/news/article.aspx?did=1001567534",
         "name": "Globes — preview of the Electricity Authority's 16 Dec plenum; requests filed by end-2026 keep the tariff, 15 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
+        "name": "Electricity Authority — decision 75705, extending and updating the low-voltage arrangement, 16 Dec 2026 (Hebrew)"
       },
       {
         "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
@@ -7432,19 +7610,19 @@
       {
         "afterParagraph": 1,
         "caption": {
-          "en": "A home roof in Israel: requests filed in 2026 against the Electricity Authority's October draft",
-          "he": "גג ביתי בישראל: בקשות שהוגשו ב-2026 מול טיוטת אוקטובר של רשות החשמל"
+          "en": "A home roof in Israel: requests filed in 2026 against decision 75705 for requests from 2027",
+          "he": "גג ביתי בישראל: בקשות שהוגשו ב-2026 מול החלטה 75705 לבקשות מ-2027"
         },
         "headers": {
           "en": [
             "Item",
             "Requests filed by 31 Dec 2026 (decision 70103)",
-            "October 2026 draft for 2027–2030"
+            "Decision 75705, requests from 1 Jan 2027"
           ],
           "he": [
             "נושא",
             "בקשות עד 31 בדצמבר 2026 (החלטה 70103)",
-            "טיוטת אוקטובר 2026 לשנים 2027–2030"
+            "החלטה 75705, בקשות מ-1 בינואר 2027"
           ]
         },
         "rows": {
@@ -7452,80 +7630,80 @@
             [
               "Rate for the first 15 kW",
               "48 agorot per kWh",
-              "Example: 15 kW roof averages 45.44 agorot (first half 2027), 36.77 (2030)"
+              "Table: 15 kW roof 46.02 agorot (first half 2027), 44.04 (second half), 40.20 (2030)"
             ],
             [
               "Average for a 100 kW roof",
               "38.91 agorot per kWh",
-              "Example: 36.84 agorot (first half 2027), 29.81 (2030)"
+              "Table: 37.31 agorot (first half 2027), 31.61 (2031)"
             ],
             [
               "Change over time",
               "Fixed; not linked to the consumer price index",
-              "Cut 5% a year to 2030; 40% linked to the dollar and the euro"
+              "About 8% less during 2027, then 3% a year; 40% linked to the dollar and the euro"
             ],
             [
               "Paid until",
               "26 years from the distributor's response",
-              "End of 2047"
+              "End of 2048"
             ],
             [
               "Largest roof with a tariff",
               "630 kW",
-              "630 kW in 2027, falling to 300 kW in 2030"
+              "630 kW until June 2029, then 520, 410 and 300 kW by July 2031"
             ],
             [
               "Getting room on a full line",
               "Queue",
-              "From 1 Jan 2028, roofs above 15 kW compete by lowest tariff; up to 15 kW stay out"
+              "From 1 Jan 2028, contest by tariff discount; fast-track route stays out, its size limit under review"
             ],
             [
               "Status",
               "In force",
-              "Draft; plenum discussed 16 Dec 2026, no decision published by 19 Dec"
+              "Final; decided 16 Dec, published 20 Dec 2026, applies from 1 Jan 2027"
             ]
           ],
           "he": [
             [
               "תעריף ל-15 הקילו-וואט הראשונים",
               "48 אגורות לקוט\"ש",
-              "דוגמה: גג 15 קילו-וואט בממוצע 45.44 אגורות (מחצית א' 2027), 36.77 (2030)"
+              "טבלה: גג 15 קילו-וואט 46.02 אגורות (מחצית א' 2027), 44.04 (מחצית ב'), 40.20 (2030)"
             ],
             [
               "ממוצע לגג של 100 קילו-וואט",
               "38.91 אגורות לקוט\"ש",
-              "דוגמה: 36.84 אגורות (מחצית א' 2027), 29.81 (2030)"
+              "טבלה: 37.31 אגורות (מחצית א' 2027), 31.61 (2031)"
             ],
             [
               "שינוי לאורך זמן",
               "קבוע; לא צמוד למדד המחירים לצרכן",
-              "קיצוץ של 5% בשנה עד 2030; 40% צמוד לדולר ולאירו"
+              "כ-8% פחות במהלך 2027, ואחר כך 3% בשנה; 40% צמוד לדולר ולאירו"
             ],
             [
               "משולם עד",
               "26 שנה ממועד תשובת המחלק",
-              "סוף 2047"
+              "סוף 2048"
             ],
             [
               "הגג הגדול ביותר שמקבל תעריף",
               "630 קילו-וואט",
-              "630 קילו-וואט ב-2027, יורד ל-300 ב-2030"
+              "630 קילו-וואט עד יוני 2029, ואחר כך 520, 410 ו-300 קילו-וואט עד יולי 2031"
             ],
             [
               "מקום בקו מלא",
               "תור",
-              "מ-1 בינואר 2028 גגות מעל 15 קילו-וואט מתחרים לפי התעריף הנמוך; עד 15 קילו-וואט מחוץ לתחרות"
+              "מ-1 בינואר 2028 תחרות לפי הנחה בתעריף; מסלול החיבור המהיר מחוץ לתחרות, ותקרתו נבחנת"
             ],
             [
               "סטטוס",
               "בתוקף",
-              "טיוטה; המליאה דנה ב-16 בדצמבר 2026, לא פורסמה החלטה עד 19 בדצמבר"
+              "סופי; הוחלט ב-16 בדצמבר, פורסם ב-20 בדצמבר 2026, חל מ-1 בינואר 2027"
             ]
           ]
         },
         "note": {
-          "en": "The draft figures are the Authority's illustrative examples from its hearing, not final rates. Agorot are hundredths of a shekel.",
-          "he": "נתוני הטיוטה הם דוגמאות להמחשה מהשימוע של הרשות, לא תעריפים סופיים."
+          "en": "Figures for 2027 on come from the illustrative table in decision 75705; 40% of each rate moves with the dollar and the euro. Agorot are hundredths of a shekel.",
+          "he": "המספרים מ-2027 ואילך לקוחים מהטבלה להמחשה בהחלטה 75705; 40% מכל תעריף משתנה עם הדולר והאירו."
         }
       }
     ],
@@ -7545,10 +7723,31 @@
         "id": "israel-rooftop-solar-government-help-native-2",
         "afterParagraph": 1,
         "title": {
-          "en": "Under the draft, both roof sizes would earn about 23% less by 2030",
-          "he": "לפי הטיוטה, שני גדלי הגג ירוויחו כ-23% פחות עד 2030"
+          "en": "Under decision 75705, both roof sizes earn about 19% less by 2031",
+          "he": "לפי החלטה 75705, שני גדלי הגג ירוויחו כ-19% פחות עד 2031"
         },
         "kind": "dots"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/learn/",
+          "he": "/he/learn/"
+        },
+        "label": {
+          "en": "Solar, explained",
+          "he": "סולארי, בפשטות"
+        },
+        "before": {
+          "en": "New to solar? ",
+          "he": "חדשים בסולארי? "
+        },
+        "after": {
+          "en": " answers the basic questions in a few lines.",
+          "he": " עונה על השאלות הבסיסיות בכמה שורות."
+        }
       }
     ]
   },
@@ -7831,6 +8030,10 @@
           "he": "."
         }
       }
+    ],
+    "relatedPins": [
+      "how-to-read-electricity-authority-register",
+      "israel-solar-relative-to-population-2025"
     ]
   },
   {
@@ -8561,6 +8764,9 @@
           "he": " מציג את הספירה החודשית הזו לצד אגירה, זכיות במכרזים ואישורי תוכניות אגרו־וולטאיות."
         }
       }
+    ],
+    "relatedPins": [
+      "how-to-read-electricity-authority-register"
     ]
   },
   {
@@ -8758,7 +8964,9 @@
         "rights": {
           "status": "cleared",
           "note": "Copernicus Sentinel data licence rev. 1: contains modified Copernicus Sentinel data 2022, 2026; scenes chosen by SPFI's researcher, crop and layout by SPFI"
-        }
+        },
+        "width": 1000,
+        "height": 438
       },
       {
         "src": "/assets/charts/satellite-taanach-2022-2026-he.svg",
@@ -8774,7 +8982,9 @@
         "rights": {
           "status": "cleared",
           "note": "Copernicus Sentinel data licence rev. 1: contains modified Copernicus Sentinel data 2022, 2026; scenes chosen by SPFI's researcher, crop and layout by SPFI"
-        }
+        },
+        "width": 1000,
+        "height": 438
       },
       {
         "src": "/assets/charts/satellite-habonim-reservoir-2018-2026-en.svg",
@@ -8790,7 +9000,9 @@
         "rights": {
           "status": "cleared",
           "note": "Copernicus Sentinel data licence rev. 1: contains modified Copernicus Sentinel data 2018, 2026; scenes chosen by SPFI's researcher, crop and layout by SPFI"
-        }
+        },
+        "width": 1000,
+        "height": 523
       },
       {
         "src": "/assets/charts/satellite-habonim-reservoir-2018-2026-he.svg",
@@ -8806,7 +9018,9 @@
         "rights": {
           "status": "cleared",
           "note": "Copernicus Sentinel data licence rev. 1: contains modified Copernicus Sentinel data 2018, 2026; scenes chosen by SPFI's researcher, crop and layout by SPFI"
-        }
+        },
+        "width": 1000,
+        "height": 523
       },
       {
         "src": "/assets/charts/satellite-tel-aviv-2018-2026-en.svg",
@@ -8822,7 +9036,9 @@
         "rights": {
           "status": "cleared",
           "note": "Copernicus Sentinel data licence rev. 1: contains modified Copernicus Sentinel data 2018, 2026; scenes chosen by SPFI's researcher, crop and layout by SPFI"
-        }
+        },
+        "width": 1000,
+        "height": 521
       },
       {
         "src": "/assets/charts/satellite-tel-aviv-2018-2026-he.svg",
@@ -8838,7 +9054,9 @@
         "rights": {
           "status": "cleared",
           "note": "Copernicus Sentinel data licence rev. 1: contains modified Copernicus Sentinel data 2018, 2026; scenes chosen by SPFI's researcher, crop and layout by SPFI"
-        }
+        },
+        "width": 1000,
+        "height": 521
       },
       {
         "dataPath": "/assets/chart-data/osm-vs-register-ground-pv-by-district.json",
@@ -8859,6 +9077,9 @@
         },
         "chartImage": true
       }
+    ],
+    "relatedPins": [
+      "winter-sunlight-haifa-bet-dagan"
     ]
   },
   {
@@ -9030,7 +9251,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain (NASA work, GPN-2003-00108) on Wikimedia Commons; licence page checked 20 Dec 2026; cropped and resized for the web"
-        }
+        },
+        "width": 1600,
+        "height": 1067
       },
       {
         "src": "/assets/photos/r80-japan-ohisama-satellite-to-ground-test.jpg",
@@ -9046,7 +9269,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain (NASA work, GPN-2003-00108) on Wikimedia Commons; licence page checked 20 Dec 2026; cropped and resized for the web"
-        }
+        },
+        "width": 1600,
+        "height": 1067
       }
     ]
   },
@@ -9125,7 +9350,10 @@
     "seoDescription": {
       "en": "Japan aims for at least 20,000 flexible perovskite solar sites in the three years from fiscal 2027. In December, Osaka and Fukuoka buildings got the film.",
       "he": "יפן מכוונת ללפחות 20,000 אתרים עם יריעות סולאריות מפרובסקיט בשלוש השנים החל משנת הכספים 2027. בדצמבר קיבלו את היריעות בניינים באוסקה ובפוקואוקה."
-    }
+    },
+    "relatedPins": [
+      "heliatek-helianova-bonded-facade"
+    ]
   },
   {
     "id": "ketura-solar-cleaning-service",
@@ -9475,7 +9703,10 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "tomato-tunnel-organic-pv-two-summers"
+    ]
   },
   {
     "id": "korea-agrivoltaic-permits-23-years",
@@ -9859,7 +10090,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "solar-grazing-cattle-sheep-business"
+    ]
   },
   {
     "id": "municipal-solar-framework-tenders",
@@ -10314,7 +10548,9 @@
         "rights": {
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
-        }
+        },
+        "width": 1268,
+        "height": 950
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-taipower-solar-shell.jpg",
@@ -10330,7 +10566,9 @@
         "rights": {
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
-        }
+        },
+        "width": 1268,
+        "height": 950
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-wind-turbines.jpg",
@@ -10346,7 +10584,9 @@
         "rights": {
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
-        }
+        },
+        "width": 818,
+        "height": 613
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-wind-turbines.jpg",
@@ -10362,7 +10602,9 @@
         "rights": {
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
-        }
+        },
+        "width": 818,
+        "height": 613
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-roof-walkway.jpg",
@@ -10378,7 +10620,9 @@
         "rights": {
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
-        }
+        },
+        "width": 818,
+        "height": 545
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-roof-walkway.jpg",
@@ -10394,8 +10638,13 @@
         "rights": {
           "status": "cleared",
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
-        }
+        },
+        "width": 818,
+        "height": 545
       }
+    ],
+    "relatedPins": [
+      "heliatek-helianova-bonded-facade"
     ]
   },
   {
@@ -10753,7 +11002,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "solar-sports-roofs-shade-first"
+    ]
   },
   {
     "id": "pakistan-solar-boom-behind-the-meter",
@@ -11207,7 +11459,28 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/tenders-deadlines/",
+          "he": "/he/tenders-deadlines/"
+        },
+        "label": {
+          "en": "tenders and deadlines calendar",
+          "he": "לוח המכרזים והמועדים"
+        },
+        "before": {
+          "en": "This tender's dates sit alongside other Israeli solar, storage and AgriPV calls in SPFI's ",
+          "he": "מועדי המכרז הזה מופיעים לצד קולות קוראים נוספים בסולארי, אגירה ואגרו־וולטאיקה ב"
+        },
+        "after": {
+          "en": ".",
+          "he": " של SPFI."
+        }
+      }
+    ]
   },
   {
     "id": "ramat-beka-land-paid-not-built",
@@ -11383,7 +11656,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 (open-access article, Fig. 1); licence read on the article page 20 Dec 2026; original pixels and framing, re-encoded as JPG by SPFI"
-        }
+        },
+        "width": 1016,
+        "height": 1355
       }
     ],
     "charts": [
@@ -11476,7 +11751,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "masdar-malaysia-floating-solar-murum"
+    ]
   },
   {
     "id": "rooftop-rates-germany-israel-2027",
@@ -11658,7 +11936,15 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Israel's 2027 rooftop solar tariffs: the final decision",
+      "he": "תעריפי הגגות הסולאריים ל־2027: ההחלטה הסופית"
+    },
+    "seoDescription": {
+      "en": "Decision 75705 sets what new rooftop solar in Israel is paid from 2027: about 8% less in 2027, then 3% a year, and a contest for grid room from 2028.",
+      "he": "החלטה 75705 קובעת כמה ישולם לגגות סולאריים חדשים בישראל מ־2027: כ־8% פחות ב־2027, אחר כך 3% בשנה, ותחרות על מקום ברשת מ־2028."
+    }
   },
   {
     "id": "rooftop-tariffs-2027-proposal",
@@ -11959,6 +12245,9 @@
         },
         "kind": "figures"
       }
+    ],
+    "relatedPins": [
+      "eu-agrivoltaics-potential-ceiling"
     ]
   },
   {
@@ -12038,6 +12327,9 @@
         },
         "kind": "status"
       }
+    ],
+    "relatedPins": [
+      "ciminna-sicily-agripv-switched-on"
     ]
   },
   {
@@ -12112,6 +12404,27 @@
           "he": "שני מכרזים, שתי דרכים הפוכות לקנות"
         },
         "kind": "figures"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/tenders-deadlines/",
+          "he": "/he/tenders-deadlines/"
+        },
+        "label": {
+          "en": "tenders and deadlines calendar",
+          "he": "לוח המכרזים והמועדים"
+        },
+        "before": {
+          "en": "This tender's dates sit alongside other Israeli solar, storage and AgriPV calls in SPFI's ",
+          "he": "מועדי המכרז הזה מופיעים לצד קולות קוראים נוספים בסולארי, אגירה ואגרו־וולטאיקה ב"
+        },
+        "after": {
+          "en": ".",
+          "he": " של SPFI."
+        }
       }
     ]
   },
@@ -12916,7 +13229,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 1050
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-battery-storage.jpg",
@@ -12932,7 +13247,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 1050
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
@@ -12948,7 +13265,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 787
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
@@ -12964,7 +13283,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 787
       },
       {
         "src": "/assets/illustrations/ill-2026-afterlight.jpg",
@@ -12980,7 +13301,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-afterlight.jpg",
@@ -12996,7 +13319,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-first-light.jpg",
@@ -13012,7 +13337,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-first-light.jpg",
@@ -13028,7 +13355,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-understory.jpg",
@@ -13044,7 +13373,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-understory.jpg",
@@ -13060,7 +13391,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-stored-light.jpg",
@@ -13076,7 +13409,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/illustrations/ill-2026-stored-light.jpg",
@@ -13092,7 +13427,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original AI-generated illustration made for SPFI in round 64 (18 Dec 2026); style references used for mood only; labelled as an illustration, not a photograph"
-        }
+        },
+        "width": 1280,
+        "height": 720
       },
       {
         "src": "/assets/photos/photo-2026-india-rooftops-mehsana.jpg",
@@ -13108,7 +13445,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 1205
       },
       {
         "src": "/assets/photos/photo-2026-india-rooftops-mehsana.jpg",
@@ -13124,7 +13463,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 1205
       },
       {
         "src": "/assets/photos/photo-2026-egypt-benban-sentinel.jpg",
@@ -13140,7 +13481,9 @@
         "rights": {
           "status": "cleared",
           "note": "EU Copernicus image published on Wikimedia Commons; credit as printed on the image; source and terms as supplied by SPFI's researcher on 18 Dec 2026; converted to JPEG and resized for the web"
-        }
+        },
+        "width": 1600,
+        "height": 1131
       },
       {
         "src": "/assets/photos/photo-2026-egypt-benban-sentinel.jpg",
@@ -13156,7 +13499,9 @@
         "rights": {
           "status": "cleared",
           "note": "EU Copernicus image published on Wikimedia Commons; credit as printed on the image; source and terms as supplied by SPFI's researcher on 18 Dec 2026; converted to JPEG and resized for the web"
-        }
+        },
+        "width": 1600,
+        "height": 1131
       },
       {
         "src": "/assets/photos/photo-2026-chile-gemini-south-solar-night.jpg",
@@ -13172,7 +13517,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 under NOIRLab image terms; credit read from the NOIRLab image page; cropped and resized for the web"
-        }
+        },
+        "width": 1600,
+        "height": 1200
       },
       {
         "src": "/assets/photos/photo-2026-chile-gemini-south-solar-night.jpg",
@@ -13188,7 +13535,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 under NOIRLab image terms; credit read from the NOIRLab image page; cropped and resized for the web"
-        }
+        },
+        "width": 1600,
+        "height": 1200
       },
       {
         "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
@@ -13204,7 +13553,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
-        }
+        },
+        "width": 1496,
+        "height": 844
       },
       {
         "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
@@ -13220,7 +13571,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
-        }
+        },
+        "width": 1496,
+        "height": 844
       }
     ],
     "toolLinks": [
@@ -13373,6 +13726,9 @@
         },
         "chartImage": true
       }
+    ],
+    "relatedPins": [
+      "publish-the-megawatts"
     ]
   },
   {
@@ -13449,7 +13805,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "solar-sports-roofs-shade-first"
+    ]
   },
   {
     "id": "solar-carports-netherlands-seattle",
@@ -13536,7 +13895,10 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "smartflower-solar-tracker-what-you-buy"
+    ]
   },
   {
     "id": "solar-grazing-cattle-sheep-business",
@@ -14207,7 +14569,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original technical illustration made for SPFI (round 88, 21 Dec 2026); labelled as an illustration in its caption; not archival imagery. The link goes to the primary source it is drawn from."
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl02.webp",
@@ -14225,7 +14589,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original technical illustration made for SPFI (round 88, 21 Dec 2026); labelled as an illustration in its caption; not archival imagery. The link goes to the primary source it is drawn from."
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl03.webp",
@@ -14243,7 +14609,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain on Wikimedia Commons (A_team_of_Vanguard_I_scientists_mount_the_satellite_in_the_rocket.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl04.webp",
@@ -14261,7 +14629,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 2.0 on Wikimedia Commons (Telstar_solar_cells,_c_1980s._(9660571563).jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/licenses/by-sa/2.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl05.webp",
@@ -14279,7 +14649,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain on Wikimedia Commons (Nimbus-1_image.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl06.webp",
@@ -14297,7 +14669,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons (Triple_junction_amorphous_photovoltaic_tiles.png); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/licenses/by-sa/4.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl07.webp",
@@ -14315,7 +14689,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 3.0 on Wikimedia Commons (Solar-cell-polycrystalline.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/licenses/by-sa/3.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl08.webp",
@@ -14333,7 +14709,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original technical illustration made for SPFI (round 88, 21 Dec 2026); labelled as an illustration in its caption; not archival imagery. The link goes to the primary source it is drawn from."
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl09.webp",
@@ -14351,7 +14729,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original technical illustration made for SPFI (round 88, 21 Dec 2026); labelled as an illustration in its caption; not archival imagery. The link goes to the primary source it is drawn from."
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl10.webp",
@@ -14369,7 +14749,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain on Wikimedia Commons (MCAS_Miramar_concentrated_solar_panels.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl11.webp",
@@ -14387,7 +14769,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons (Solar_PV_Freiburg_Baden-Wuerttemburg0034.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/licenses/by-sa/4.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl12.webp",
@@ -14405,7 +14789,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons (Residential_rooftop_photovoltaic_array_of_four_panels_in_Syria.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/licenses/by-sa/4.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl13.webp",
@@ -14423,7 +14809,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons (Solar_Panel_108.jpg); licence and author read from the Commons file metadata by SPFI 21 Dec 2026; resized to WebP for the web; licence: https://creativecommons.org/licenses/by/4.0/"
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl14.webp",
@@ -14441,7 +14829,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original technical illustration made for SPFI (round 88, 21 Dec 2026); labelled as an illustration in its caption; not archival imagery. The link goes to the primary source it is drawn from."
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-tl15.webp",
@@ -14459,7 +14849,9 @@
         "rights": {
           "status": "cleared",
           "note": "Original technical illustration made for SPFI (round 88, 21 Dec 2026); labelled as an illustration in its caption; not archival imagery. The link goes to the primary source it is drawn from."
-        }
+        },
+        "width": 1440,
+        "height": 960
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-becquerel.jpg",
@@ -14477,7 +14869,9 @@
         "rights": {
           "status": "cleared",
           "note": "Public domain on Wikimedia Commons (Edmond_Becquerel_by_Nadar.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://commons.wikimedia.org/wiki/Commons:Licensing"
-        }
+        },
+        "width": 407,
+        "height": 560
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-telstar.jpg",
@@ -14495,7 +14889,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons (Telstar_1_replica.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by/4.0/"
-        }
+        },
+        "width": 509,
+        "height": 560
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-green.jpg",
@@ -14513,7 +14909,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 2.0 on Wikimedia Commons (Martin_Green_(cropped).jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by-sa/2.0/"
-        }
+        },
+        "width": 462,
+        "height": 560
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-shi.jpg",
@@ -14531,7 +14929,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 2.0 on Wikimedia Commons (Shi_Zhengrong_-_World_Economic_Forum_Annual_Meeting_2012.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by-sa/2.0/"
-        }
+        },
+        "width": 754,
+        "height": 720
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-suntech.jpg",
@@ -14549,7 +14949,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons (WuxiSuntech2010.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by-sa/4.0/"
-        }
+        },
+        "width": 800,
+        "height": 534
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-faiman.jpg",
@@ -14567,7 +14969,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 3.0 on Wikimedia Commons (David_Faiman_of_the_Ben-Gurion_National_Solar_Energy_Center.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by/3.0/"
-        }
+        },
+        "width": 800,
+        "height": 600
       },
       {
         "src": "/assets/photos/commons-israel-july-solar-data-window.jpg",
@@ -14585,7 +14989,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 3.0 on Wikimedia Commons (File:APC.Ketura.jpg); already cleared in the SPFI photo catalogue (checked 25 Nov 2026)."
-        }
+        },
+        "width": 1024,
+        "height": 736
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-miyasaka.jpg",
@@ -14603,7 +15009,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 4.0 on Wikimedia Commons (Tsutomu_Miyasaka_202611.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by/4.0/"
-        }
+        },
+        "width": 418,
+        "height": 560
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-snaith.jpg",
@@ -14621,7 +15029,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons (Henry_James_Snaith_FRS.jpg); licence and author read from the file page metadata by SPFI 20 Dec 2026; cropped and resized for the web by SPFI; licence: https://creativecommons.org/licenses/by-sa/4.0/"
-        }
+        },
+        "width": 374,
+        "height": 560
       }
     ],
     "charts": [
@@ -15852,7 +16262,28 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/learn/",
+          "he": "/he/learn/"
+        },
+        "label": {
+          "en": "Solar, explained",
+          "he": "סולארי, בפשטות"
+        },
+        "before": {
+          "en": "New to solar? ",
+          "he": "חדשים בסולארי? "
+        },
+        "after": {
+          "en": " answers the basic questions in a few lines.",
+          "he": " עונה על השאלות הבסיסיות בכמה שורות."
+        }
+      }
+    ]
   },
   {
     "id": "solar-sports-roofs-shade-first",
@@ -16045,7 +16476,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 1067
       },
       {
         "src": "/assets/photos/r75-solar-targets-vs-connections-2026.jpg",
@@ -16061,7 +16494,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 1067
       },
       {
         "dataPath": "/assets/chart-data/israel-solar-requests-vs-connections-2026.json",
@@ -16456,7 +16891,9 @@
         "caption": {
           "en": "Protostar, left, beside a CubeSat with standard off-the-shelf solar panels, the kind of spacecraft it was built to release and beam power to."
         },
-        "credit": "Image courtesy of Star Catcher"
+        "credit": "Image courtesy of Star Catcher",
+        "width": 1219,
+        "height": 813
       },
       {
         "src": "/assets/photos/r85-star-catcher-protostar-cubesat.jpg",
@@ -16472,7 +16909,9 @@
         "caption": {
           "he": "Protostar, משמאל, לצד קובייה־לוויין עם פאנלים סולאריים מסחריים סטנדרטיים, סוג החללית שהוא נבנה לשחרר ולשדר אליה חשמל."
         },
-        "credit": "באדיבות Star Catcher"
+        "credit": "באדיבות Star Catcher",
+        "width": 1219,
+        "height": 813
       }
     ],
     "charts": [
@@ -17366,7 +17805,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 2.5 on Wikimedia Commons; frame from a Stanford ENERGY video; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 900
       },
       {
         "src": "/assets/photos/r75-tandem-module-record.jpg",
@@ -17382,7 +17823,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY 2.5 on Wikimedia Commons; frame from a Stanford ENERGY video; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
-        }
+        },
+        "width": 1600,
+        "height": 900
       }
     ],
     "tables": [
@@ -17887,7 +18330,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 1050
       },
       {
         "src": "/assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom-orchard.jpg",
@@ -17903,7 +18348,9 @@
         "rights": {
           "status": "cleared",
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
-        }
+        },
+        "width": 1400,
+        "height": 1050
       }
     ]
   },
@@ -18236,6 +18683,9 @@
         },
         "chartImage": true
       }
+    ],
+    "relatedPins": [
+      "us-battery-uses-primary-vs-any-2025"
     ]
   },
   {
@@ -18321,7 +18771,10 @@
     "seoDescription": {
       "en": "Ten US states have passed plug-in solar laws, but only six are in force, and New York's governor vetoed the state's bill on 19 December.",
       "he": "עשר מדינות בארה״ב חוקקו חוק לסולארי בתקע, אבל רק בשש הוא בתוקף, ומושלת ניו יורק הטילה וטו על הצעת החוק ב־19 בדצמבר."
-    }
+    },
+    "relatedPins": [
+      "germany-plug-in-solar-israel-route"
+    ]
   },
   {
     "id": "virtual-power-plants-home-batteries-israel-2026",
@@ -18513,6 +18966,9 @@
         },
         "kind": "bars"
       }
+    ],
+    "relatedPins": [
+      "hatzerim-kibbutz-battery-ngrid"
     ]
   },
   {
@@ -18666,6 +19122,9 @@
         },
         "chartImage": true
       }
+    ],
+    "relatedPins": [
+      "israel-solar-potential-by-region"
     ]
   },
   {
@@ -18725,6 +19184,9 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "relatedPins": [
+      "apollo-iko-first-roofing-order"
+    ]
   }
 ]

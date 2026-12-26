@@ -52,7 +52,7 @@ export function renderArticleBody(article,lang='en'){
   const src=/^(?:https:)?\/\//i.test(x.src)?safeURL(x.src):x.src;
   if(/^[a-z][a-z0-9+.-]*:/i.test(src)&&!src.startsWith('https:'))return '';
   const credit=escape(x.credit||'');const source=safeURL(x.sourceUrl);
-  return `<figure class="article-figure"><img src="${escape(src)}" alt="${escape(local(x.alt,lang))}" loading="lazy" decoding="async"><figcaption>${escape(local(x.caption,lang))}${credit?` <span class="image-credit">${lang==='he'?'קרדיט:':'Credit:'} ${source?`<a href="${escape(source)}" target="_blank" rel="noopener noreferrer">${credit}</a>`:credit}</span>`:''}</figcaption></figure>`+chartTable(x.table,lang);
+  return `<figure class="article-figure"><img src="${escape(src)}" alt="${escape(local(x.alt,lang))}"${x.width>0&&x.height>0?` width="${Math.round(x.width)}" height="${Math.round(x.height)}"`:''} loading="lazy" decoding="async"><figcaption>${escape(local(x.caption,lang))}${credit?` <span class="image-credit">${lang==='he'?'קרדיט:':'Credit:'} ${source?`<a href="${escape(source)}" target="_blank" rel="noopener noreferrer">${credit}</a>`:credit}</span>`:''}</figcaption></figure>`+chartTable(x.table,lang);
  }).join('');
  const glossary=terms.size?`<details class="article-glossary"><summary>${lang==='he'?'מונחים בכתבה':'Words in this story'} (${terms.size})</summary><dl>${[...terms.values()].map(x=>`<dt>${escape(local(x.term,lang))}</dt><dd>${escape(local(x.definition,lang))}</dd>`).join('')}</dl></details>`:'';
  const tables=after=>(article.charts||[]).filter(x=>x.afterParagraph===after).map(x=>articleChart(x,lang)).join('')+(article.tables||[]).filter(x=>x.afterParagraph===after).map(x=>articleTable(x,lang)).join('');
