@@ -18,7 +18,7 @@ export function magazinePage(stories,metadata,lang,{topic='all',section='all',pa
  if(article)return back+`<div id="article-page-content" class="standalone-article" aria-live="polite"><p>${bi('Loading article…','טוען כתבה…')}</p></div>`;
  const title=section!=='all'?sections[section]:topic!=='all'?sectionPages[topic]:editorialPages[page];
  const desc=section!=='all'?deskDetails[section]:topic!=='all'?sectionPages[topic].intro:pageIntros[page]||null;
- const titleHTML=`${back}<div class="mag-section-head"><h1>${esc(t(title))}</h1></div>${desc?`<p class="mag-note">${esc(t(desc))}</p>`:''}`;
+ const titleHTML=`${back}<div class="mag-section-head"><h1>${esc(t(title))}</h1></div>${desc?`<p class="mag-note">${esc(t(desc))}</p>`:''}${topic==='agripv'&&section==='all'?`<p class="mag-note hub-plans"><a href="https://agripv.spfi.co.il/plans/${lang==='he'?'he/':''}">${bi('All 129 AgriPV plans in the planning register, one page each, with status, dates and outline','כל 129 התוכניות לאגרו־וולטאי במרשם התכנון, עמוד לכל תוכנית, עם סטטוס, מועדים וקווי מתאר')}</a></p>`:''}`;
  const card=(s,i,a,h='h2')=>`<article class="mag-card">${storyArt(s.id,lang,'section',null,s.cardPhoto)}<div class="mag-card-copy"><span class="tag">${esc(t(sectionPages[s.topic]))}</span><${h}><a href="${articleHref(s,lang)}">${esc(t(s.title))}</a></${h}><p>${esc(t(s.excerpt))}</p><div class="story-meta">${esc(t(s.type))}${s.date?` · ${bi('Source dated','תאריך המקור')} ${esc(readableDate(s.date,lang))}`:''}</div></div></article>`;
  if(Object.hasOwn(readerPages,page))return titleHTML+readerPage(page,lang);
  if(['learn','organisations','about'].includes(page))return titleHTML;
