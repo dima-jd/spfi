@@ -34,10 +34,11 @@ export function legacyVisual(c,l){const {headers:h,rows}=chartRows(c,l);const s=
  return s.separateSeries?series.map(j=>`<h4>${e(h[j])}</h4>`+group([j],Math.max(1,...rows.map(r=>Math.abs(num(r[j])||0))))).join(''):legend+group(series,s.mode==='progress'?100:max);
 }
 const MONTHS={Jan:'בינואר',Feb:'בפברואר',Mar:'במרץ',Apr:'באפריל',May:'במאי',Jun:'ביוני',Jul:'ביולי',Aug:'באוגוסט',Sep:'בספטמבר',Oct:'באוקטובר',Nov:'בנובמבר',Dec:'בדצמבר'};
-const heDate=d=>String(d).replace(/\b(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{4})\b/g,(_,a,b,c)=>`${a} ${MONTHS[b]} ${c}`);
+const HEMONTH={Jan:'ינואר',Feb:'פברואר',Mar:'מרץ',Apr:'אפריל',May:'מאי',Jun:'יוני',Jul:'יולי',Aug:'אוגוסט',Sep:'ספטמבר',Oct:'אוקטובר',Nov:'נובמבר',Dec:'דצמבר'};
+const heDate=d=>String(d).replace(/\b(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{4})\b/g,(_,a,b,c)=>`${a} ${MONTHS[b]} ${c}`).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{4})\b/g,(_,b,c)=>`${HEMONTH[b]} ${c}`);
 // Prints nothing when no source-check date is recorded.
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const isoDate=d=>String(d).replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g,(_,y,m,dd)=>`${+dd} ${MON[+m-1]} ${y}`);
+const isoDate=d=>String(d).replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g,(_,y,m,dd)=>`${+dd} ${MON[+m-1]} ${y}`).replace(/\b(\d{4})-(0[1-9]|1[0-2])\b(?!-)/g,(_,y,m)=>`${MON[+m-1]} ${y}`);
 export function chartCheckDate(c,l){const dt=x=>l==='he'?heDate(isoDate(x)):isoDate(x);if(c.checkedDate)return (c.sourceCheckType==='new-source-recheck'?tr(l,'Rechecked: ','נבדק מחדש: '):tr(l,'Source checked: ','המקור נבדק: '))+dt(c.checkedDate);if(c.sourceCheckEvidence?.length){const values=[...new Set(c.sourceCheckEvidence.filter(x=>x.kind!=='calculation-date').map(x=>x.date))];if(values.length)return tr(l,'Partial source check: ','בדיקת מקור חלקית: ')+values.map(dt).join(', ');}return '';}
 const cache=new Map();
 async function fetchData(ref){if(!/^\/assets\/chart-data\/[a-z0-9-]+\.json$/.test(ref.dataPath))throw Error('Invalid chart path');if(!cache.has(ref.dataPath))cache.set(ref.dataPath,fetch(ref.dataPath,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Chart data unavailable');return r.json()}).then(d=>{if(d.id!==ref.id)throw Error('Chart data mismatch');return d}).catch(err=>{cache.delete(ref.dataPath);throw err}));return {...ref,...await cache.get(ref.dataPath)};}
