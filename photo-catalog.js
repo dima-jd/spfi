@@ -2351,24 +2351,6 @@ Object.assign(assignments, {
 
 // Manhattan facade story and AgriPV host guide, 27 Dec 2026: licensed photos (Wikimedia Commons)
 Object.assign(photos, {
-  "r171-262-fifth-avenue-dec-2025": {
-    "src": "./assets/photos/r171-262-fifth-avenue-dec-2025.jpg",
-    "note": {
-      "en": "262 Fifth Avenue, left, beside the Empire State Building in December 2025, a year before crews began cladding the core walls with solar glass. The photo does not show the solar façade.",
-      "he": "262 בשדרה החמישית, משמאל, לצד בניין האמפייר סטייט בדצמבר 2025, שנה לפני שהצוותים החלו לחפות את קירות הליבה בזכוכית סולארית. התמונה אינה מראה את החזית הסולארית."
-    },
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:262_Fifth_Avenue_and_Empire_State_(55005704848).jpg",
-    "credit": "Ethan Long, cropped by SPFI",
-    "alt": {
-      "en": "A slim tower under construction rising beside the Empire State Building above bare trees",
-      "he": "מגדל צר בבנייה מתנשא לצד בניין האמפייר סטייט מעל עצים חשופים"
-    },
-    "platform": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "checkedAt": "2026-12-27",
-    "rights": "CC BY-SA 4.0 on Wikimedia Commons (Flickr review 23 Mar 2026); file page checked by SPFI 27 Dec 2026; cropped and resized for the web by SPFI."
-  },
   "r171-host-guide-orchard-israel": {
     "src": "./assets/photos/pilot-call-orchard-israel.jpg",
     "note": {
@@ -2389,6 +2371,294 @@ Object.assign(photos, {
   }
 });
 Object.assign(assignments, {
-  "manhattan-262-fifth-avenue-solar-core-walls": "r171-262-fifth-avenue-dec-2025",
   "agripv-pilot-call-host-farmer-guide": "r171-host-guide-orchard-israel"
+});
+
+// Round 170 photo pack and newer 262 Fifth Avenue photo, 27 Dec 2026: licences read from Commons file records
+Object.assign(photos, {
+  "r170-apollo-iko-first-roofing-order": {
+    "src": "./assets/photos/r170-apollo-iko-first-roofing-order.jpg",
+    "note": {
+      "en": "For comparison: CertainTeed solar shingles in 2025, not an Apollo or IKO product.",
+      "he": "להשוואה: רעפים סולאריים של CertainTeed ב־2025, לא מוצר של Apollo או IKO."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_shingle_roof_CertainTeed_Solstice_Madison_WI_Sun_Vault_Roofing_2025.jpg",
+    "credit": "Sun Vault Roofing",
+    "alt": {
+      "en": "A house with solar roof shingles in Madison, Wisconsin",
+      "he": "בית עם רעפים סולאריים במדיסון, ויסקונסין"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-germany-italy-solar-auctions-december-2026": {
+    "src": "./assets/photos/r170-germany-italy-solar-auctions-december-2026.jpg",
+    "note": {
+      "en": "A German solar park in 2023. Illustrative: not a project that won either auction.",
+      "he": "חווה סולארית בגרמניה ב־2023. להמחשה: לא פרויקט שזכה באחד המכרזים."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solarpark-W%C3%B6rrstadt.jpg",
+    "credit": "Matthias Eckert",
+    "alt": {
+      "en": "Aerial view of the Wörrstadt solar park in Germany",
+      "he": "מבט אווירי על החווה הסולארית בוורשטאט, גרמניה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-japan-ohisama-satellite-to-ground-test": {
+    "src": "./assets/photos/r170-japan-ohisama-satellite-to-ground-test.jpg",
+    "note": {
+      "en": "Solar arrays on the International Space Station, 2016. Illustrative: not OHISAMA and not a power-beaming test.",
+      "he": "מערכי שמש בתחנת החלל הבין־לאומית, 2016. להמחשה: לא OHISAMA ולא ניסוי של העברת חשמל אלחוטית."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS-50_Solar_arrays_on_the_International_Space_Station.jpg",
+    "credit": "NASA",
+    "alt": {
+      "en": "Solar arrays of the International Space Station above Earth",
+      "he": "מערכי השמש של תחנת החלל הבין־לאומית מעל כדור הארץ"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "checkedAt": "2026-12-27",
+    "rights": "Public domain on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-masdar-malaysia-floating-solar-murum": {
+    "src": "./assets/photos/r170-masdar-malaysia-floating-solar-murum.jpg",
+    "note": {
+      "en": "The Murum dam in 2015, years before the floating solar project. No panels are shown.",
+      "he": "סכר מורום ב־2015, שנים לפני פרויקט הסולארי הצף. לא נראים פאנלים."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murum_Dam_view_from_afar.jpg",
+    "credit": "UNIMAS Sarawak",
+    "alt": {
+      "en": "The Murum dam and reservoir among forested hills in Sarawak",
+      "he": "סכר מורום והמאגר שלו בין גבעות מיוערות בסרוואק"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY 2.5 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-mvrdv-sun-rock-taipower-solar-shell": {
+    "src": "./assets/photos/r170-mvrdv-sun-rock-taipower-solar-shell.jpg",
+    "note": {
+      "en": "Industrial solar in Kaohsiung, Taiwan, 2023. Illustrative: not Sun Rock or its façade.",
+      "he": "סולארי תעשייתי בקאוסיונג, טאיוואן, 2023. להמחשה: לא Sun Rock ולא החזית שלו."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_at_the_factory_of_China_Steel_in_Kaohsiung_2023-02-13.jpg",
+    "credit": "Makoto Lin / Office of the President (Taiwan)",
+    "alt": {
+      "en": "Rows of solar panels at the China Steel factory in Kaohsiung, Taiwan",
+      "he": "שורות של פאנלים סולאריים במפעל China Steel בקאוסיונג, טאיוואן"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY 2.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-negev-solar-farm-crops-between-rows": {
+    "src": "./assets/photos/r170-negev-solar-farm-crops-between-rows.jpg",
+    "note": {
+      "en": "An agrivoltaic field in Israel, 2022. Illustrative: not the Negev trial or its results.",
+      "he": "שדה אגרו־וולטאי בישראל, 2022. להמחשה: לא הניסוי בנגב ולא תוצאותיו."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_field_in_Israel.jpg",
+    "credit": "Kinglir2026",
+    "alt": {
+      "en": "Crops growing in front of rows of solar panels at a field in Israel",
+      "he": "גידולים בשדה מול שורות של פאנלים סולאריים בישראל"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-portugal-apples-under-panels-preliminary": {
+    "src": "./assets/photos/r170-portugal-apples-under-panels-preliminary.jpg",
+    "note": {
+      "en": "For comparison: an apple trial under panels in Laterza, Italy, 2020, not the Portuguese trial.",
+      "he": "להשוואה: ניסוי תפוחים מתחת לפאנלים בלטרצה, איטליה, 2020, לא הניסוי בפורטוגל."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prova_piantagione_meli_agrivoltaica_Laterza_2020.jpg",
+    "credit": "Emilio Roggero",
+    "alt": {
+      "en": "Young apple trees under a raised solar structure in Laterza, Italy",
+      "he": "עצי תפוח צעירים מתחת למבנה סולארי מוגבה בלטרצה, איטליה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-rooftop-tariff-decision-2027": {
+    "src": "./assets/photos/r170-rooftop-tariff-decision-2027.jpg",
+    "note": {
+      "en": "A home rooftop system in 2013. Illustrative: not a system on the new tariff.",
+      "he": "מערכת על גג בית ב־2013. להמחשה: לא מערכת בתעריף החדש."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SolarHouse5253.JPG",
+    "credit": "יעקב (Wikimedia Commons user)",
+    "alt": {
+      "en": "A house with solar panels on its roof among trees",
+      "he": "בית עם פאנלים סולאריים על הגג בין עצים"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-sderot-tel-aviv-two-ways-city-buys-solar": {
+    "src": "./assets/photos/r170-sderot-tel-aviv-two-ways-city-buys-solar.jpg",
+    "note": {
+      "en": "Solar car park canopies, 2020. Illustrative: not a site in either Israeli tender.",
+      "he": "סוככים סולאריים בחניון, 2020. להמחשה: לא אתר באחד המכרזים בישראל."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar-Car-Park-PV-Structures.jpg",
+    "credit": "Flicker02",
+    "alt": {
+      "en": "Solar canopies shading a car park",
+      "he": "סוככים סולאריים שמצלים על חניון"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-solar-panels-cold-vs-heat-research": {
+    "src": "./assets/photos/r170-solar-panels-cold-vs-heat-research.jpg",
+    "note": {
+      "en": "A solar array in deep snow at a US national park, January 2023. Illustrative: not data from this story.",
+      "he": "מערך סולארי בשלג עמוק בפארק לאומי בארצות הברית, ינואר 2023. להמחשה: לא נתונים מהכתבה."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_solar_array_at_the_Entrance_Station_surrounded_by_deep_snow._(d19a22ec-9a1a-4980-bfd5-f5d41e5de634).JPG",
+    "credit": "NPS",
+    "alt": {
+      "en": "A small solar array standing in deep snow beside a building",
+      "he": "מערך סולארי קטן בשלג עמוק ליד מבנה"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "checkedAt": "2026-12-27",
+    "rights": "Public domain on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-solar-sports-roofs-shade-first": {
+    "src": "./assets/photos/r170-solar-sports-roofs-shade-first.jpg",
+    "note": {
+      "en": "Solar on a sports hall roof, 2013. Illustrative: not an Israeli court canopy.",
+      "he": "סולארי על גג אולם ספורט, 2013. להמחשה: לא קירוי של מגרש בישראל."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_systems_sports_hall-01.jpg",
+    "credit": "Asurnipal",
+    "alt": {
+      "en": "Solar panels on the roof of a sports hall",
+      "he": "פאנלים סולאריים על גג של אולם ספורט"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-swiss-solar-between-rails-first-year": {
+    "src": "./assets/photos/r170-swiss-solar-between-rails-first-year.jpg",
+    "note": {
+      "en": "Buttes station in 1998, long before the Sun-Ways pilot. No panels are shown.",
+      "he": "תחנת ביוט ב־1998, הרבה לפני ניסוי Sun-Ways. לא נראים פאנלים."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:11.11.98_Buttes_RVT_RABDe4_4_567315_(48940774201).jpg",
+    "credit": "Phil Richards",
+    "alt": {
+      "en": "A red regional train at Buttes station in Switzerland",
+      "he": "רכבת אזורית אדומה בתחנת ביוט בשווייץ"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 2.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-three-ways-to-pay-for-a-battery-israel-italy-romania": {
+    "src": "./assets/photos/r170-three-ways-to-pay-for-a-battery-israel-italy-romania.jpg",
+    "note": {
+      "en": "Container battery storage, 2021. Illustrative: not one of the three contracts.",
+      "he": "אגירה בסוללות במכולות, 2021. להמחשה: לא אחד משלושת החוזים."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesvolt_Batteriespeicher_in_Container.jpg",
+    "credit": "Tomás Freres",
+    "alt": {
+      "en": "Two white container battery storage units",
+      "he": "שתי יחידות אגירה במכולות לבנות"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r170-wuhan-library-longi-curved-roof": {
+    "src": "./assets/photos/r170-wuhan-library-longi-curved-roof.jpg",
+    "note": {
+      "en": "For comparison: solar built into a Taipei public library, 2011, not Wuhan's new library.",
+      "he": "להשוואה: סולארי משולב בספרייה ציבורית בטאיפיי, 2011, לא הספרייה החדשה בווהאן."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taipei_Public_Library_Solar_LEO_House_BIPV_20110207.jpg",
+    "credit": "Littleha",
+    "alt": {
+      "en": "Solar panels built into the façade and canopy of a library in Taipei",
+      "he": "פאנלים סולאריים המשולבים בחזית ובסוכך של ספרייה בטאיפיי"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY 2.5 on Wikimedia Commons; licence and author read by SPFI from the Commons file record on 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  },
+  "r171-262-fifth-avenue-aug-2026": {
+    "src": "./assets/photos/r171-262-fifth-avenue-aug-2026.jpg",
+    "note": {
+      "en": "262 Fifth Avenue in August 2026, while its façade was still being installed. The photo does not show which panels make power.",
+      "he": "262 בשדרה החמישית באוגוסט 2026, בזמן שהחזית עדיין הותקנה. התמונה אינה מראה אילו פאנלים מייצרים חשמל."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:262_Fifth_Avenue_015.jpg",
+    "credit": "Kidfly182",
+    "alt": {
+      "en": "262 Fifth Avenue seen from the street below, rising into a cloudy sky",
+      "he": "מגדל 262 בשדרה החמישית במבט מהרחוב, מתנשא אל שמיים מעוננים"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY 4.0 on Wikimedia Commons (own work by Kidfly182, 21 Aug 2026); file page checked by SPFI 27 Dec 2026; resized for the web by SPFI's researcher, not cropped."
+  }
+});
+Object.assign(assignments, {
+  "apollo-iko-first-roofing-order": "r170-apollo-iko-first-roofing-order",
+  "germany-italy-solar-auctions-december-2026": "r170-germany-italy-solar-auctions-december-2026",
+  "japan-ohisama-satellite-to-ground-test": "r170-japan-ohisama-satellite-to-ground-test",
+  "masdar-malaysia-floating-solar-murum": "r170-masdar-malaysia-floating-solar-murum",
+  "mvrdv-sun-rock-taipower-solar-shell": "r170-mvrdv-sun-rock-taipower-solar-shell",
+  "negev-solar-farm-crops-between-rows": "r170-negev-solar-farm-crops-between-rows",
+  "portugal-apples-under-panels-preliminary": "r170-portugal-apples-under-panels-preliminary",
+  "rooftop-tariff-decision-2027": "r170-rooftop-tariff-decision-2027",
+  "sderot-tel-aviv-two-ways-city-buys-solar": "r170-sderot-tel-aviv-two-ways-city-buys-solar",
+  "solar-panels-cold-vs-heat-research": "r170-solar-panels-cold-vs-heat-research",
+  "solar-sports-roofs-shade-first": "r170-solar-sports-roofs-shade-first",
+  "swiss-solar-between-rails-first-year": "r170-swiss-solar-between-rails-first-year",
+  "three-ways-to-pay-for-a-battery-israel-italy-romania": "r170-three-ways-to-pay-for-a-battery-israel-italy-romania",
+  "wuhan-library-longi-curved-roof": "r170-wuhan-library-longi-curved-roof",
+  "manhattan-262-fifth-avenue-solar-core-walls": "r171-262-fifth-avenue-aug-2026"
 });
