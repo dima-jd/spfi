@@ -41,6 +41,13 @@
       "secondary"
     ]
   },
+  "agripv-pilot-call-host-farmer-guide": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "agripv-research-plots-140-planned-12-active": {
     "section": "innovation-research",
     "scope": "israel",
@@ -541,6 +548,13 @@
   "maale-gilboa-grapes-first-season": {
     "section": "farmers-communities",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "manhattan-262-fifth-avenue-solar-core-walls": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]
