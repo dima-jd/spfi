@@ -544,26 +544,6 @@
         "chartImage": true
       },
       {
-        "src": "/assets/photos/pilot-call-orchard-israel.jpg",
-        "afterParagraph": 7,
-        "alt": {
-          "en": "Fruit trees growing in rows under raised solar panels in Israel",
-          "he": "עצי פרי בשורות מתחת לפאנלים סולאריים מוגבהים בישראל"
-        },
-        "caption": {
-          "en": "An agrivoltaic orchard in Israel, 2021. Illustrative: the source does not name the orchard, crop or operator, and the photo is not evidence of a host plot in the call.",
-          "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה: המקור אינו מציין את המטע, הגידול או המפעיל, והתמונה אינה ראיה לחלקה מארחת בקול הקורא."
-        },
-        "credit": "Kinglir2026 / Wikimedia Commons, CC BY 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
-        "rights": {
-          "status": "cleared",
-          "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
-        },
-        "width": 1600,
-        "height": 1067
-      },
-      {
         "dataPath": "/assets/chart-data/pilot-call-grant-at-ceiling.json",
         "id": "pilot-call-grant-at-ceiling",
         "afterParagraph": 11,
@@ -10198,28 +10178,7 @@
         }
       }
     ],
-    "images": [
-      {
-        "src": "/assets/photos/r171-262-fifth-avenue-dec-2025.jpg",
-        "afterParagraph": 2,
-        "alt": {
-          "en": "A slim tower under construction, with blue glass on one face and dark scaffolding on the other, rising beside the Empire State Building above bare trees and older brick buildings",
-          "he": "מגדל צר בבנייה, עם זכוכית כחולה בפאה אחת ופיגומים כהים בפאה האחרת, מתנשא לצד בניין האמפייר סטייט מעל עצים חשופים ובנייני לבנים ישנים"
-        },
-        "caption": {
-          "en": "262 Fifth Avenue, left, beside the Empire State Building in December 2025, a year before crews began cladding the core walls with solar glass. The photo does not show the solar façade.",
-          "he": "262 בשדרה החמישית, משמאל, לצד בניין האמפייר סטייט בדצמבר 2025, שנה לפני שהצוותים החלו לחפות את קירות הליבה בזכוכית סולארית. התמונה אינה מראה את החזית הסולארית."
-        },
-        "credit": "Ethan Long / Wikimedia Commons, CC BY-SA 4.0, cropped by SPFI",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:262_Fifth_Avenue_and_Empire_State_(55005704848).jpg",
-        "rights": {
-          "status": "cleared",
-          "note": "CC BY-SA 4.0 on Wikimedia Commons, confirmed by Commons' Flickr review on 23 Mar 2026; licence read by SPFI on the file page on 27 Dec 2026; cropped and resized for the web by SPFI"
-        },
-        "width": 659,
-        "height": 992
-      }
-    ],
+    "images": [],
     "relatedPins": [
       "wuhan-library-longi-curved-roof"
     ],
