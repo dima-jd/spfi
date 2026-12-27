@@ -2348,3 +2348,47 @@ Object.assign(assignments, {
   "community-garden-solar-question": "r156-community-garden-solar-question",
   "huawei-idee-2026-grid-forming": "r156-huawei-idee-2026-grid-forming"
 });
+
+// Manhattan facade story and AgriPV host guide, 27 Dec 2026: licensed photos (Wikimedia Commons)
+Object.assign(photos, {
+  "r171-262-fifth-avenue-dec-2025": {
+    "src": "./assets/photos/r171-262-fifth-avenue-dec-2025.jpg",
+    "note": {
+      "en": "262 Fifth Avenue beside the Empire State Building in December 2025, before the solar core cladding began.",
+      "he": "262 בשדרה החמישית לצד בניין האמפייר סטייט בדצמבר 2025, לפני תחילת החיפוי הסולארי של הליבה."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:262_Fifth_Avenue_and_Empire_State_(55005704848).jpg",
+    "credit": "Ethan Long",
+    "alt": {
+      "en": "A slim tower under construction rising beside the Empire State Building above bare trees",
+      "he": "מגדל צר בבנייה מתנשא לצד בניין האמפייר סטייט מעל עצים חשופים"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-27",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons (Flickr review 23 Mar 2026); file page checked by SPFI 27 Dec 2026; cropped and resized for the web by SPFI."
+  },
+  "r171-host-guide-orchard-israel": {
+    "src": "./assets/photos/pilot-call-orchard-israel.jpg",
+    "note": {
+      "en": "An agrivoltaic orchard in Israel, 2021. Illustrative only.",
+      "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה בלבד."
+    },
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+    "credit": "Kinglir2026",
+    "alt": {
+      "en": "Fruit trees growing in rows under raised solar panels in Israel",
+      "he": "עצי פרי בשורות מתחת לפאנלים סולאריים מוגבהים בישראל"
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-18",
+    "rights": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; already used in SPFI's pilot-call feature; resized for the web."
+  }
+});
+Object.assign(assignments, {
+  "manhattan-262-fifth-avenue-solar-core-walls": "r171-262-fifth-avenue-dec-2025",
+  "agripv-pilot-call-host-farmer-guide": "r171-host-guide-orchard-israel"
+});
