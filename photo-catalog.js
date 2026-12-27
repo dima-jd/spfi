@@ -2354,11 +2354,11 @@ Object.assign(photos, {
   "r171-262-fifth-avenue-dec-2025": {
     "src": "./assets/photos/r171-262-fifth-avenue-dec-2025.jpg",
     "note": {
-      "en": "262 Fifth Avenue beside the Empire State Building in December 2025, before the solar core cladding began.",
-      "he": "262 בשדרה החמישית לצד בניין האמפייר סטייט בדצמבר 2025, לפני תחילת החיפוי הסולארי של הליבה."
+      "en": "262 Fifth Avenue, left, beside the Empire State Building in December 2025, a year before crews began cladding the core walls with solar glass. The photo does not show the solar façade.",
+      "he": "262 בשדרה החמישית, משמאל, לצד בניין האמפייר סטייט בדצמבר 2025, שנה לפני שהצוותים החלו לחפות את קירות הליבה בזכוכית סולארית. התמונה אינה מראה את החזית הסולארית."
     },
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:262_Fifth_Avenue_and_Empire_State_(55005704848).jpg",
-    "credit": "Ethan Long",
+    "credit": "Ethan Long, cropped by SPFI",
     "alt": {
       "en": "A slim tower under construction rising beside the Empire State Building above bare trees",
       "he": "מגדל צר בבנייה מתנשא לצד בניין האמפייר סטייט מעל עצים חשופים"
@@ -2372,8 +2372,8 @@ Object.assign(photos, {
   "r171-host-guide-orchard-israel": {
     "src": "./assets/photos/pilot-call-orchard-israel.jpg",
     "note": {
-      "en": "An agrivoltaic orchard in Israel, 2021. Illustrative only.",
-      "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה בלבד."
+      "en": "An agrivoltaic orchard in Israel, 2021. Illustrative: the source does not name the orchard, crop or operator, and the photo is not evidence of a host plot in the call.",
+      "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה: המקור אינו מציין את המטע, הגידול או המפעיל, והתמונה אינה ראיה לחלקה מארחת בקול הקורא."
     },
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
     "credit": "Kinglir2026",
