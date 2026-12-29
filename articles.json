@@ -12106,6 +12106,89 @@
     ]
   },
   {
+    "id": "rooftop-solar-31-december-request-2026-rate",
+    "topic": "industry",
+    "title": {
+      "en": "Rooftop solar in Israel: why the 31 December filing date matters",
+      "he": "סולארי על הגג בישראל: למה חשוב מועד ההגשה של 31 בדצמבר"
+    },
+    "excerpt": {
+      "en": "The new rooftop rules apply only to connection requests filed from 1 January 2027. A request filed by 31 December keeps today's rate, 48 agorot per kWh for a home roof, against about 46 in early 2027. A quote from an installer is not a filed request.",
+      "he": "הכללים החדשים לגגות חלים רק על בקשות חיבור שיוגשו מ־1 בינואר 2027. בקשה שתוגש עד 31 בדצמבר נשארת בתעריף של היום, 48 אגורות לקוט\"ש לגג ביתי, לעומת כ־46 בתחילת 2027. הצעת מחיר של מתקין אינה בקשה שהוגשה."
+    },
+    "body": {
+      "en": [
+        "If you are planning solar on a roof in Israel, 31 December 2026 is the date in the new rules that matters. The Electricity Authority's decision 75705, adopted on 16 December, changes what new low-voltage solar systems are paid, and it says the changes apply only to connection requests filed after 1 January 2027. A request filed by 31 December stays under the rules in force today.",
+        "For a home roof the difference is a few agorot. Under decision 70103, systems up to 15 kW whose connection request is filed in 2026 are paid 48 agorot per kWh. The new decision's own table, which it calls illustrative, gives a 15 kW roof 46.02 agorot for requests in the first half of 2027 and 44.04 in the second half, about 4% and 8% less. The binding new rates come from a formula, so the final 2027 numbers may differ a little.",
+        "For a battery the date matters more. The decision says new low-voltage systems with storage that register with the distributor from 1 January 2027 no longer get the extra payment for storage, and that systems registered earlier keep it. Here the decision speaks of registration with the distributor, not of a filed request, so anyone adding a battery should ask the distributor which date counts for them.",
+        "Some things do not end on 31 December. The urban premium for roofs in cities stays open to connection requests filed from 2027 to the end of 2031, under a separate decision, 75704. And the contest for scarce room on the local line starts only on 1 January 2028.",
+        "In SPFI's reading, the date refers to a connection request actually filed with the electricity distributor, not to an installer's quote or a signed contract. The decision also warns that some distributor replies in the first quarter of 2027 may still show the old rates because of changes to their systems, and that these will be corrected by 1 April 2027. A reply that shows 48 agorot to a request filed in January is not a promise of the old rate.",
+        "What SPFI does not know yet: whether a request filed by 31 December but completed in January keeps the 2026 rate, how long a 2026 request stays valid if the system is not built, and how many requests were filed before the deadline."
+      ],
+      "he": [
+        "אם אתם מתכננים סולארי על גג בישראל, 31 בדצמבר 2026 הוא המועד שחשוב בכללים החדשים. החלטה 75705 של רשות החשמל, שהתקבלה ב־16 בדצמבר, משנה את התשלום למערכות סולאריות חדשות במתח נמוך, ולפיה השינויים חלים רק על בקשות חיבור שיוגשו לאחר 1 בינואר 2027. בקשה שתוגש עד 31 בדצמבר נשארת בכללים שבתוקף היום.",
+        "לגג ביתי ההפרש הוא כמה אגורות. לפי החלטה 70103, מערכות עד 15 קילו־ואט שבקשת החיבור שלהן מוגשת ב־2026 מקבלות 48 אגורות לקוט\"ש. הטבלה של ההחלטה החדשה, שהיא מגדירה כהמחשה, נותנת לגג של 15 קילו־ואט 46.02 אגורות לבקשות במחצית הראשונה של 2027 ו־44.04 במחצית השנייה, כ־4% ו־8% פחות. התעריפים המחייבים נקבעים לפי נוסחה, ולכן המספרים הסופיים ל־2027 עשויים להיות שונים מעט.",
+        "לסוללה המועד חשוב יותר. לפי ההחלטה, מערכות חדשות במתח נמוך עם אגירה שיירשמו אצל המחלק מ־1 בינואר 2027 לא יקבלו עוד את התשלום הנוסף על אגירה, ומערכות שנרשמו קודם שומרות עליו. כאן ההחלטה מדברת על רישום אצל המחלק ולא על בקשה שהוגשה, ולכן מי שמוסיף סוללה צריך לברר עם המחלק איזה מועד קובע לגביו.",
+        "חלק מהדברים לא נגמרים ב־31 בדצמבר. הפרמיה האורבנית לגגות בערים נשארת פתוחה לבקשות חיבור שיוגשו מ־2027 ועד סוף 2031, לפי החלטה נפרדת, 75704. והתחרות על מקום פנוי בקו המקומי מתחילה רק ב־1 בינואר 2028.",
+        "בקריאה של SPFI, המועד מתייחס לבקשת חיבור שהוגשה בפועל למחלק החשמל, ולא להצעת מחיר של מתקין או לחוזה חתום. ההחלטה גם מזהירה שחלק מתשובות המחלק ברבעון הראשון של 2027 עלולות עדיין להציג את התעריפים הישנים בגלל שינויים במערכות, ושהן יתוקנו עד 1 באפריל 2027. תשובה שמציגה 48 אגורות לבקשה שהוגשה בינואר אינה הבטחה לתעריף הישן.",
+        "מה SPFI עוד לא יודעת: האם בקשה שהוגשה עד 31 בדצמבר אבל הושלמה בינואר שומרת על תעריף 2026, כמה זמן בקשה מ־2026 נשארת בתוקף אם המערכת לא נבנית, וכמה בקשות הוגשו לפני המועד."
+      ]
+    },
+    "type": {
+      "en": "Explainer",
+      "he": "כתבת הסבר"
+    },
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
+        "name": "Electricity Authority — decision 75705, 16 Dec 2026: clause 4 (applies to requests filed after 1 Jan 2027), explanation 10 (first-quarter replies), rate table (Hebrew, read 29 Dec 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
+        "name": "Electricity Authority — decision 70103, 13 Jan 2025: current rates (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75704/he/Files_Hachlatot_75704.pdf",
+        "name": "Electricity Authority — decision 75704, extending the urban premium, 16 Dec 2026 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "relatedPins": [
+      "rooftop-tariff-decision-2027"
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/article-rooftop-tariff-decision-2027/",
+          "he": "/he/article-rooftop-tariff-decision-2027/"
+        },
+        "label": {
+          "en": "SPFI's explainer of decision 75705",
+          "he": "ההסבר של SPFI להחלטה 75705"
+        },
+        "before": {
+          "en": "The rates for larger roofs and the 2028 contest are in ",
+          "he": "התעריפים לגגות גדולים יותר והתחרות של 2028 מופיעים ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ],
+    "seoTitle": {
+      "en": "Rooftop solar Israel: file by 31 December for the 2026 rate",
+      "he": "סולארי על הגג: הגשה עד 31 בדצמבר לתעריף 2026"
+    },
+    "seoDescription": {
+      "en": "Israel's new rooftop solar rates apply to connection requests filed from 1 January 2027. What a request filed by 31 December keeps, and what still changes.",
+      "he": "התעריפים החדשים לגגות סולאריים בישראל חלים על בקשות חיבור מ־1 בינואר 2027. מה שומרת בקשה שהוגשה עד 31 בדצמבר, ומה עדיין משתנה."
+    }
+  },
+  {
     "id": "rooftop-tariff-decision-2027",
     "topic": "industry",
     "title": {

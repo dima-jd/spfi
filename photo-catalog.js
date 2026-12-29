@@ -2662,3 +2662,8 @@ Object.assign(assignments, {
   "wuhan-library-longi-curved-roof": "r170-wuhan-library-longi-curved-roof",
   "manhattan-262-fifth-avenue-solar-core-walls": "r171-262-fifth-avenue-aug-2026"
 });
+
+// 31 December rooftop filing explainer, 29 Dec 2026: reuses the licensed rooftop photo
+Object.assign(assignments, {
+  "rooftop-solar-31-december-request-2026-rate": "r170-rooftop-tariff-decision-2027"
+});

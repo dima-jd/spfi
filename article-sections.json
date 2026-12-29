@@ -692,6 +692,13 @@
       "secondary"
     ]
   },
+  "rooftop-solar-31-december-request-2026-rate": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "rooftop-tariff-decision-2027": {
     "section": "solar-in-numbers",
     "scope": "israel",
