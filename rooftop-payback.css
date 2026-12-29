@@ -1,0 +1,44 @@
+/* SPFI rooftop payback calculator: tenders/tracker page shell + article chart styles. Logical properties keep EN and HE symmetric. */
+.rp-main{max-width:1180px}
+.rp-page .calendar-disclaimer{margin-block:6px 26px}
+.rp-layout{display:grid;grid-template-columns:minmax(300px,380px) 1fr;gap:40px;align-items:start}
+.rp-form{position:sticky;top:16px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px 22px 18px}
+.rp-form h2,.rp-results-title{font-size:22px;margin:0 0 14px}
+.rp-group{border:0;margin:0 0 14px;padding:0}
+.rp-group legend{font-weight:700;font-size:14px;margin-bottom:6px;padding:0}
+.rp-radios{display:grid;gap:4px;margin-bottom:8px}
+.rp-radio{display:flex;align-items:start;gap:8px;font-size:14px;line-height:1.4;cursor:pointer}
+.rp-radio input{margin-top:3px;accent-color:var(--blue)}
+.rp-grid{display:grid;gap:12px;margin-bottom:12px}
+.rp-field{display:grid;gap:4px}
+.rp-field label{font-size:14px;font-weight:600;line-height:1.35}
+.rp-field input{width:100%;padding:8px 10px;border:1px solid #b5bdbb;border-radius:3px;background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}
+[dir=rtl] .rp-field input{text-align:right}
+.rp-field input:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
+.rp-field input[aria-invalid=true]{border-color:#a33a2a;box-shadow:0 0 0 1px #a33a2a}
+.rp-hint{font-size:12px;line-height:1.45;color:var(--muted)}
+.rp-hint a,.rp-assumptions a,.rp-page .tracker-meta a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.rp-advanced{border-top:1px solid var(--line);padding:12px 0 4px}
+.rp-advanced summary{font-size:14px}
+.rp-advanced .rp-grid{margin-top:12px}
+.rp-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.rp-results{min-width:0}
+#rp-results:focus{outline:none}
+#rp-results:focus-visible{outline:3px solid var(--blue);outline-offset:6px}
+.rp-page .spfi-chart{margin-block:8px 34px}
+.rp-page .spfi-chart-title{font-size:19px}
+.rp-page .chart-data{display:none}
+.rp-page .figures-grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.rp-page .figure-value{font-size:clamp(22px,4vw,28px)}
+.rp-page .bar-label span{color:var(--muted);font-size:13px}
+.rp-alert{padding:14px 18px;border-inline-start:4px solid #a33a2a;background:#F7E7E1;font-size:15px;margin-bottom:22px}
+.rp-alert p{margin:0 0 6px}.rp-alert p:last-child{margin:0}
+.rp-alert ul{margin:6px 0 0;padding-inline-start:20px}
+.rp-note{padding:12px 16px;border-inline-start:3px solid #7a6a00;background:#F4F0D8;font-size:14px;margin:0 0 20px}
+.rp-note p{margin:0}
+.rp-disclaimer{font-size:13px;color:var(--muted);max-width:760px;margin:8px 0}
+.rp-csv{margin:0 0 20px}
+.rp-assumptions{border-top:1px solid var(--line);padding:16px 0}
+.rp-assumptions ul{margin:10px 0;padding-inline-start:20px;display:grid;gap:7px;font-size:14px;line-height:1.55;color:#435246}
+.rp-assumptions h3{font-size:16px;margin:16px 0 4px}
+@media(max-width:900px){.rp-layout{grid-template-columns:1fr;gap:26px}.rp-form{position:static}}
