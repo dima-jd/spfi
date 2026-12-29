@@ -47,7 +47,7 @@ for (const lang of ['en', 'he']) {
 <title>${esc(m.title)}</title><meta name="description" content="${esc(m.desc)}">
 <link rel="canonical" href="${url}"><link rel="alternate" hreflang="en" href="https://spfi.co.il/en/rooftop-payback/"><link rel="alternate" hreflang="he" href="https://spfi.co.il/he/rooftop-payback/">
 <meta property="og:site_name" content="SPFI"><meta property="og:type" content="website"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://spfi.co.il/assets/photos/pexels-kelly-11815854.jpg"><meta property="og:image:alt" content="${lang === 'he' ? 'שורות מקבילות של פאנלים סולאריים במבט מלמעלה' : 'Parallel rows of solar panels viewed from above'}"><meta property="og:locale" content="${m.locale}"><meta property="og:locale:alternate" content="${m.alt}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/tender-calendar.css"><link rel="stylesheet" href="/article-reader.css"><link rel="stylesheet" href="/rooftop-payback.css">
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/tender-calendar.css"><link rel="stylesheet" href="/article-reader.css"><link rel="stylesheet" href="/rooftop-payback.css?v=2">
 <script type="module">import {boot} from '/rooftop-payback.js';boot('${lang}');</script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script></head><body class="tender-page tracker-page rp-page">
 <a class="skip" href="#main">${m.skip}</a>
