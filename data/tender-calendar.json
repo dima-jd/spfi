@@ -50,8 +50,8 @@
       },
       "reference": "134/2026",
       "scope": {
-        "en": "Monitoring and controls for solar systems",
-        "he": "ניטור ובקרה של מערכות סולאריות"
+        "en": "Energy control, management and monitoring at municipal sites",
+        "he": "בקרה, ניהול וניטור אנרגיה באתרים עירוניים"
       },
       "sourceUrl": "https://www.tel-aviv.gov.il/AuctionAndCareers/Documents/דחיית%20מועד%203%20מכרז%20134.pdf#page=1",
       "sourceSection": "extension no.3 p1",
@@ -61,8 +61,8 @@
         "he": "מועד מעודכן"
       },
       "notes": {
-        "en": "Latest issuer extension supersedes 15 Dec date; distinct from EDA 2/2026. SPFI’s linked article describes energy monitoring and remote control of air conditioning, rather than PV procurement; check the issuer specifications for the precise scope.",
-        "he": "ההארכה האחרונה של המפרסם מחליפה את 15 בדצמבר; זהו מכרז נפרד ממכרז 2/2026 של הרשות לפיתוח כלכלי. הכתבה המקושרת ב־SPFI עוסקת בניטור אנרגיה ובשליטה מרחוק במיזוג אוויר, ולא ברכש פאנלים; יש לבדוק את מפרט המפרסם להגדרת התכולה המדויקת."
+        "en": "Latest issuer extension supersedes 15 Dec date; distinct from EDA 2/2026. An energy-management tender, mainly remote control of air conditioning, not a solar purchase.",
+        "he": "ההארכה האחרונה של המפרסם מחליפה את 15 בדצמבר; זהו מכרז נפרד ממכרז 2/2026 של הרשות לפיתוח כלכלי. מכרז לניהול אנרגיה, בעיקר שליטה מרחוק במיזוג אוויר, ולא רכש סולארי."
       },
       "operative": true,
       "story": {
@@ -287,12 +287,12 @@
       },
       "operative": true,
       "story": {
-        "slug": "rooftop-tariffs-2027-proposal",
+        "slug": "rooftop-tariff-decision-2027",
         "title": {
-          "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
-          "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
+          "en": "Israel decides its rooftop tariff: a smaller cut than proposed, and a contest from 2028",
+          "he": "ישראל הכריעה בתעריף הגגות: קיצוץ מתון מזה שהוצע, ותחרות מ־2028"
         },
-        "relation": "background"
+        "relation": "coverage"
       }
     },
     {
@@ -325,12 +325,12 @@
       },
       "operative": true,
       "story": {
-        "slug": "rooftop-tariffs-2027-proposal",
+        "slug": "rooftop-tariff-decision-2027",
         "title": {
-          "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
-          "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
+          "en": "Israel decides its rooftop tariff: a smaller cut than proposed, and a contest from 2028",
+          "he": "ישראל הכריעה בתעריף הגגות: קיצוץ מתון מזה שהוצע, ותחרות מ־2028"
         },
-        "relation": "background"
+        "relation": "coverage"
       }
     },
     {
@@ -363,12 +363,12 @@
       },
       "operative": true,
       "story": {
-        "slug": "rooftop-tariffs-2027-proposal",
+        "slug": "rooftop-tariff-decision-2027",
         "title": {
-          "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
-          "he": "תעריף הגגות של ישראל ל-2027: ההצעה, המועדים ומה עוד לא הוחלט"
+          "en": "Israel decides its rooftop tariff: a smaller cut than proposed, and a contest from 2028",
+          "he": "ישראל הכריעה בתעריף הגגות: קיצוץ מתון מזה שהוצע, ותחרות מ־2028"
         },
-        "relation": "background"
+        "relation": "coverage"
       }
     },
     {
