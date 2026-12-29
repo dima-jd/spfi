@@ -12473,6 +12473,25 @@
           "en": ".",
           "he": "."
         }
+      },
+      {
+        "afterParagraph": 2,
+        "url": {
+          "en": "/en/rooftop-payback/",
+          "he": "/he/rooftop-payback/"
+        },
+        "label": {
+          "en": "SPFI's home rooftop payback calculator",
+          "he": "מחשבון החזר ההשקעה של SPFI למערכת ביתית"
+        },
+        "before": {
+          "en": "What those agorot mean for your own roof, over the whole tariff period, is in ",
+          "he": "מה המשמעות של האגורות האלה לגג שלכם, לאורך כל תקופת התעריף, אפשר לבדוק ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
       }
     ],
     "seoTitle": {
@@ -12565,7 +12584,28 @@
     "seoDescription": {
       "en": "Decision 75705 sets what new rooftop solar in Israel is paid from 2027: about 8% less in 2027, then 3% a year, and a contest for grid room from 2028.",
       "he": "החלטה 75705 קובעת כמה ישולם לגגות סולאריים חדשים בישראל מ־2027: כ־8% פחות ב־2027, אחר כך 3% בשנה, ותחרות על מקום ברשת מ־2028."
-    }
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 2,
+        "url": {
+          "en": "/en/rooftop-payback/",
+          "he": "/he/rooftop-payback/"
+        },
+        "label": {
+          "en": "SPFI's home rooftop payback calculator",
+          "he": "מחשבון החזר ההשקעה של SPFI למערכת ביתית"
+        },
+        "before": {
+          "en": "To compare the 2026 rate with each half of 2027 for a home roof up to 15 kW, use ",
+          "he": "להשוואה בין תעריף 2026 לכל אחת ממחציות 2027 לגג ביתי עד 15 קילוואט, היעזרו ב"
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
   },
   {
     "id": "rooftop-tariffs-2027-proposal",
