@@ -75,7 +75,7 @@ export const TEXT = {
   kwh: 'kWh',
   inForce: 'In force',
   illustrative: 'Illustration',
-  payFrom: 'Paid from',
+  payFrom: 'Paid from ',
   cashTitle: 'Cumulative cash, from installation to tariff end',
   cashSub: 'Shekels, before tax; years from the start of payments',
   breakEven: 'Break-even',
@@ -320,6 +320,13 @@ function cashChart(calc, lang) {
   let x = 0; const pts = [{x: 0, v: -r.flow.quote}];
   for (const y of r.flow.years) { x += y.fraction; pts.push({x: Math.round(x * 100) / 100, v: Math.round(y.cum)}); }
   return {name: L(r.cohort.label, lang), tone: TONES[r.cohort.id] || 'context', line: true, points: pts};
+ });
+ // Label the starting cost once and each line's end total; ends that share a year go right and below.
+ const endPlace = ['above', 'end', 'below'];
+ series.forEach((s, i) => {
+  if (i === 0) Object.assign(s.points[0], {display: fmtMoney(s.points[0].v, lang), label: 'end'});
+  const p = s.points.at(-1);
+  if (s.points.length > 1) Object.assign(p, {display: fmtMoney(p.v, lang), label: series.length === 1 ? 'above' : endPlace[i] || 'above'});
  });
  const xmax = Math.max(1, ...calc.results.map(r => Math.ceil(r.flow.span)));
  const vals = series.flatMap(s => s.points.map(p => p.v));

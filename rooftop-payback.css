@@ -42,3 +42,6 @@
 .rp-assumptions ul{margin:10px 0;padding-inline-start:20px;display:grid;gap:7px;font-size:14px;line-height:1.55;color:#435246}
 .rp-assumptions h3{font-size:16px;margin:16px 0 4px}
 @media(max-width:900px){.rp-layout{grid-template-columns:1fr;gap:26px}.rp-form{position:static}}
+.rp-page [hidden]{display:none!important}
+.rp-page .dots-plot .dot{width:7px;height:7px;margin:0 0 -3.5px -3.5px;border-width:1px}
+.rp-page .dot-value{font-size:13px}
