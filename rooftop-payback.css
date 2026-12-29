@@ -12,7 +12,7 @@
 .rp-grid{display:grid;gap:12px;margin-bottom:12px}
 .rp-field{display:grid;gap:4px}
 .rp-field label{font-size:14px;font-weight:600;line-height:1.35}
-.rp-field input{width:100%;padding:8px 10px;border:1px solid #b5bdbb;border-radius:3px;background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}
+.rp-field input{width:100%;padding:8px 10px;border:1px solid #72847b;border-radius:3px;background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}
 [dir=rtl] .rp-field input{text-align:right}
 .rp-field input:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
 .rp-field input[aria-invalid=true]{border-color:#a33a2a;box-shadow:0 0 0 1px #a33a2a}

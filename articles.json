@@ -1010,7 +1010,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 787
+        "height": 787,
+        "w800": true
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
@@ -1028,7 +1029,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 787
+        "height": 787,
+        "w800": true
       }
     ],
     "seoDescription": {
@@ -4905,7 +4907,8 @@
           "note": "Public domain (US government work) on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1390,
-        "height": 1738
+        "height": 1738,
+        "w800": true
       },
       {
         "src": "/assets/photos/r75-heat-pump-grant-proposal-consultation.jpg",
@@ -4923,7 +4926,8 @@
           "note": "Public domain (US government work) on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1390,
-        "height": 1738
+        "height": 1738,
+        "w800": true
       }
     ],
     "tables": [
@@ -5126,7 +5130,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
         },
         "width": 1496,
-        "height": 844
+        "height": 844,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
@@ -5144,7 +5149,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
         },
         "width": 1496,
-        "height": 844
+        "height": 844,
+        "w800": true
       }
     ],
     "seoDescription": {
@@ -5604,7 +5610,8 @@
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1320,
-        "height": 990
+        "height": 990,
+        "w800": true
       },
       {
         "src": "/assets/photos/r75-ila-land-records-solar.jpg",
@@ -5622,7 +5629,8 @@
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1320,
-        "height": 990
+        "height": 990,
+        "w800": true
       }
     ],
     "relatedPins": [
@@ -5913,7 +5921,8 @@
           "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 1067
+        "height": 1067,
+        "w800": true
       },
       {
         "src": "/assets/photos/pilot-call-orchard-israel.jpg",
@@ -5931,7 +5940,8 @@
           "note": "CC BY 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 1067
+        "height": 1067,
+        "w800": true
       },
       {
         "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
@@ -5949,7 +5959,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 900
+        "height": 900,
+        "w800": true
       },
       {
         "src": "/assets/photos/pilot-call-aasen-vertical-germany.jpg",
@@ -5967,7 +5978,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 900
+        "height": 900,
+        "w800": true
       },
       {
         "src": "/assets/photos/pilot-call-valpolicella-vineyard-italy.jpg",
@@ -7418,7 +7430,8 @@
           "note": "CC BY 3.0 on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 970,
-        "height": 1294
+        "height": 1294,
+        "w800": true
       },
       {
         "src": "/assets/photos/r75-israel-july-solar-data-window.jpg",
@@ -7436,7 +7449,8 @@
           "note": "CC BY 3.0 on Wikimedia Commons; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 970,
-        "height": 1294
+        "height": 1294,
+        "w800": true
       }
     ],
     "date": "2026-12-20",
@@ -9367,7 +9381,8 @@
           "note": "Public domain (NASA work, GPN-2003-00108) on Wikimedia Commons; licence page checked 20 Dec 2026; cropped and resized for the web"
         },
         "width": 1600,
-        "height": 1067
+        "height": 1067,
+        "w800": true
       },
       {
         "src": "/assets/photos/r80-japan-ohisama-satellite-to-ground-test.jpg",
@@ -9385,7 +9400,8 @@
           "note": "Public domain (NASA work, GPN-2003-00108) on Wikimedia Commons; licence page checked 20 Dec 2026; cropped and resized for the web"
         },
         "width": 1600,
-        "height": 1067
+        "height": 1067,
+        "w800": true
       }
     ],
     "seoTitle": {
@@ -10800,7 +10816,8 @@
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         },
         "width": 1268,
-        "height": 950
+        "height": 950,
+        "w800": true
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-taipower-solar-shell.jpg",
@@ -10818,7 +10835,8 @@
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         },
         "width": 1268,
-        "height": 950
+        "height": 950,
+        "w800": true
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-wind-turbines.jpg",
@@ -10836,7 +10854,8 @@
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         },
         "width": 818,
-        "height": 613
+        "height": 613,
+        "w800": true
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-wind-turbines.jpg",
@@ -10854,7 +10873,8 @@
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         },
         "width": 818,
-        "height": 613
+        "height": 613,
+        "w800": true
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-roof-walkway.jpg",
@@ -10872,7 +10892,8 @@
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         },
         "width": 818,
-        "height": 545
+        "height": 545,
+        "w800": true
       },
       {
         "src": "/assets/photos/r80-mvrdv-sun-rock-roof-walkway.jpg",
@@ -10890,7 +10911,8 @@
           "note": "MVRDV press room editorial terms checked 20 Dec 2026: free for publications about MVRDV and the building; photographer, MVRDV and project named near the image; MVRDV to receive a copy of or link to the publication (Dima to send). Resized for the web."
         },
         "width": 818,
-        "height": 545
+        "height": 545,
+        "w800": true
       }
     ],
     "relatedPins": [
@@ -11948,7 +11970,8 @@
           "note": "CC BY 4.0 (open-access article, Fig. 1); licence read on the article page 20 Dec 2026; original pixels and framing, re-encoded as JPG by SPFI"
         },
         "width": 1016,
-        "height": 1355
+        "height": 1355,
+        "w800": true
       }
     ],
     "charts": [
@@ -13692,7 +13715,8 @@
           "note": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 1050
+        "height": 1050,
+        "w800": true
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-battery-storage.jpg",
@@ -13710,7 +13734,8 @@
           "note": "CC0 1.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 1050
+        "height": 1050,
+        "w800": true
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
@@ -13728,7 +13753,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 787
+        "height": 787,
+        "w800": true
       },
       {
         "src": "/assets/photos/r67-solar-2026-in-numbers-israel-city-solar.jpg",
@@ -13746,7 +13772,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 787
+        "height": 787,
+        "w800": true
       },
       {
         "src": "/assets/illustrations/ill-2026-afterlight.jpg",
@@ -13908,7 +13935,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 1205
+        "height": 1205,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-india-rooftops-mehsana.jpg",
@@ -13926,7 +13954,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 1205
+        "height": 1205,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-egypt-benban-sentinel.jpg",
@@ -13944,7 +13973,8 @@
           "note": "EU Copernicus image published on Wikimedia Commons; credit as printed on the image; source and terms as supplied by SPFI's researcher on 18 Dec 2026; converted to JPEG and resized for the web"
         },
         "width": 1600,
-        "height": 1131
+        "height": 1131,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-egypt-benban-sentinel.jpg",
@@ -13962,7 +13992,8 @@
           "note": "EU Copernicus image published on Wikimedia Commons; credit as printed on the image; source and terms as supplied by SPFI's researcher on 18 Dec 2026; converted to JPEG and resized for the web"
         },
         "width": 1600,
-        "height": 1131
+        "height": 1131,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-chile-gemini-south-solar-night.jpg",
@@ -13980,7 +14011,8 @@
           "note": "CC BY 4.0 under NOIRLab image terms; credit read from the NOIRLab image page; cropped and resized for the web"
         },
         "width": 1600,
-        "height": 1200
+        "height": 1200,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-chile-gemini-south-solar-night.jpg",
@@ -13998,7 +14030,8 @@
           "note": "CC BY 4.0 under NOIRLab image terms; credit read from the NOIRLab image page; cropped and resized for the web"
         },
         "width": 1600,
-        "height": 1200
+        "height": 1200,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
@@ -14016,7 +14049,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
         },
         "width": 1496,
-        "height": 844
+        "height": 844,
+        "w800": true
       },
       {
         "src": "/assets/photos/photo-2026-perovskite-module-specific.jpg",
@@ -14034,7 +14068,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; credit and licence as supplied by SPFI's researcher on 18 Dec 2026; otherwise unchanged"
         },
         "width": 1496,
-        "height": 844
+        "height": 844,
+        "w800": true
       }
     ],
     "toolLinks": [
@@ -15476,7 +15511,8 @@
           "note": "CC BY 3.0 on Wikimedia Commons (File:APC.Ketura.jpg); already cleared in the SPFI photo catalogue (checked 25 Nov 2026)."
         },
         "width": 1024,
-        "height": 736
+        "height": 736,
+        "w800": true
       },
       {
         "src": "/assets/photos/r88-solar-panel-evolution-history-miyasaka.jpg",
@@ -16796,7 +16832,8 @@
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 1067
+        "height": 1067,
+        "w800": true
       },
       {
         "src": "/assets/photos/r75-solar-targets-vs-connections-2026.jpg",
@@ -16814,7 +16851,8 @@
           "note": "CC BY 2.5 on Wikimedia Commons (PikiWiki Israel); licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 1067
+        "height": 1067,
+        "w800": true
       },
       {
         "dataPath": "/assets/chart-data/israel-solar-requests-vs-connections-2026.json",
@@ -17112,7 +17150,8 @@
         },
         "credit": "Image courtesy of Star Catcher",
         "width": 1219,
-        "height": 813
+        "height": 813,
+        "w800": true
       },
       {
         "src": "/assets/photos/r85-star-catcher-protostar-cubesat.jpg",
@@ -17130,7 +17169,8 @@
         },
         "credit": "באדיבות Star Catcher",
         "width": 1219,
-        "height": 813
+        "height": 813,
+        "w800": true
       }
     ],
     "charts": [
@@ -18050,7 +18090,8 @@
           "note": "CC BY 2.5 on Wikimedia Commons; frame from a Stanford ENERGY video; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 900
+        "height": 900,
+        "w800": true
       },
       {
         "src": "/assets/photos/r75-tandem-module-record.jpg",
@@ -18068,7 +18109,8 @@
           "note": "CC BY 2.5 on Wikimedia Commons; frame from a Stanford ENERGY video; licence page checked 20 Dec 2026; resized for the web, otherwise unchanged"
         },
         "width": 1600,
-        "height": 900
+        "height": 900,
+        "w800": true
       }
     ],
     "seoDescription": {
@@ -18504,7 +18546,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 1050
+        "height": 1050,
+        "w800": true
       },
       {
         "src": "/assets/photos/r67-tatl-233-agripv-nir-yitzhak-kerem-shalom-orchard.jpg",
@@ -18522,7 +18565,8 @@
           "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence as listed by SPFI's researcher on 19 Dec 2026 (SPFI could not open the file page itself); resized JPEG export; resized for the web by SPFI."
         },
         "width": 1400,
-        "height": 1050
+        "height": 1050,
+        "w800": true
       }
     ],
     "seoTitle": {
