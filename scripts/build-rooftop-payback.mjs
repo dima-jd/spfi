@@ -42,12 +42,13 @@ for (const lang of ['en', 'he']) {
  const m = META[lang], t = TEXT[lang], url = `https://spfi.co.il/${lang}/rooftop-payback/`;
  const ld = {'@context': 'https://schema.org', '@type': 'WebApplication', name: t.title, url, inLanguage: lang, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: {'@type': 'Offer', price: '0', priceCurrency: 'ILS'}, dateModified: tariffs.checkedAt, publisher: {'@type': 'Organization', name: 'SPFI', url: 'https://spfi.co.il/'}};
  const related = RELATED.map(id => articles.find(a => a.id === id)).filter(Boolean).map(a => `<li><a href="/${lang}/article-${a.id}/">${esc(a.title[lang])}</a></li>`).join('');
+ const hubLink = `<li><a href="/${lang}/rooftop-solar/">${lang === 'he' ? 'כל המדריכים: מערכת סולארית על הגג בישראל' : 'All guides: rooftop solar in Israel'}</a></li>`;
  const html = `<!doctype html>
 <html lang="${lang}" dir="${lang === 'he' ? 'rtl' : 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#075940">
 <title>${esc(m.title)}</title><meta name="description" content="${esc(m.desc)}">
 <link rel="canonical" href="${url}"><link rel="alternate" hreflang="en" href="https://spfi.co.il/en/rooftop-payback/"><link rel="alternate" hreflang="he" href="https://spfi.co.il/he/rooftop-payback/">
 <meta property="og:site_name" content="SPFI"><meta property="og:type" content="website"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://spfi.co.il/assets/photos/pexels-kelly-11815854.jpg"><meta property="og:image:alt" content="${lang === 'he' ? 'שורות מקבילות של פאנלים סולאריים במבט מלמעלה' : 'Parallel rows of solar panels viewed from above'}"><meta property="og:locale" content="${m.locale}"><meta property="og:locale:alternate" content="${m.alt}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/tender-calendar.css"><link rel="stylesheet" href="/article-reader.css"><link rel="stylesheet" href="/rooftop-payback.css?v=2">
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/tender-calendar.css"><link rel="stylesheet" href="/article-reader.css"><link rel="stylesheet" href="/rooftop-payback.css?v=3">
 <script type="module">import {boot} from '/rooftop-payback.js?v=2';boot('${lang}');</script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script></head><body class="tender-page tracker-page rp-page">
 <a class="skip" href="#main">${m.skip}</a>
@@ -61,7 +62,7 @@ ${renderForm(lang, DEFAULTS)}
 <section class="rp-results" aria-labelledby="rp-results-title"><h2 id="rp-results-title" class="rp-results-title">${esc(t.results)}</h2><noscript><p class="rp-note">${esc(t.noscript)}</p></noscript><div id="rp-results" tabindex="-1" aria-live="polite">${renderResults(calc, lang)}</div><button type="button" class="btn light rp-csv" id="rp-csv" hidden>${esc(t.csv)}</button>
 ${renderAssumptions(lang, tariffs)}</section>
 </div>
-<section class="tracker-section" aria-labelledby="rp-rel"><div class="tracker-section-head"><h2 id="rp-rel">${m.related}</h2></div><ul class="tracker-related">${related}</ul></section>
+<section class="tracker-section" aria-labelledby="rp-rel"><div class="tracker-section-head"><h2 id="rp-rel">${m.related}</h2></div><ul class="tracker-related">${hubLink}${related}</ul></section>
 </main><footer class="wrap"><div class="footer-row"><a class="brand" href="/${lang}/">SPFI</a><p>${m.footer}<br><a href="${m.about[0]}">${m.about[1]}</a> · <a href="${m.methods[0]}">${m.methods[1]}</a> · <a href="${m.corrections[0]}">${m.corrections[1]}</a></p></div></footer>
 </body></html>
 `;

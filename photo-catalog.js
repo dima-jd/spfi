@@ -2253,6 +2253,7 @@ Object.assign(assignments, {
 Object.assign(photos, {
   "r114-heliatek-heliasol-barcelona": {
     "src": "./assets/photos/r114-heliatek-heliasol-barcelona-moll-de-pescadors.jpg",
+    "w800": true,
     "sourceUrl": "https://www.icgc.cat/en/Geoinformation-and-Maps/Data-and-products/Image/Local-orthophoto",
     "credit": "Cartographic and Geological Institute of Catalonia (ICGC)",
     "alt": {"en": "Aerial photo of the fishermen's wharf in the Port of Barcelona, 2024: purple Heliatek HeliaSol solar film on the curved roofs along three sides of a yard; the dark rows of panels in the middle are conventional modules. This is Heliatek's earlier organic film, not HeliaNova", "he": "צילום אוויר של מזח הדייגים בנמל ברצלונה, 2024: יריעות סולאריות סגולות של HeliaSol של Heliatek על הגגות המעוגלים שבשלושה צדדים של חצר; שורות הפאנלים הכהות שבמרכז הן מודולים רגילים. זוהי היריעה האורגנית הקודמת של Heliatek, לא HeliaNova"},
@@ -2353,6 +2354,7 @@ Object.assign(assignments, {
 Object.assign(photos, {
   "r171-host-guide-orchard-israel": {
     "src": "./assets/photos/pilot-call-orchard-israel.jpg",
+    "w800": true,
     "note": {
       "en": "An agrivoltaic orchard in Israel, 2021. Illustrative: the source does not name the orchard, crop or operator, and the photo is not evidence of a host plot in the call.",
       "he": "מטע אגרו־וולטאי בישראל, 2021. להמחשה: המקור אינו מציין את המטע, הגידול או המפעיל, והתמונה אינה ראיה לחלקה מארחת בקול הקורא."
@@ -2378,6 +2380,7 @@ Object.assign(assignments, {
 Object.assign(photos, {
   "r170-apollo-iko-first-roofing-order": {
     "src": "./assets/photos/r170-apollo-iko-first-roofing-order.jpg",
+    "w800": true,
     "note": {
       "en": "For comparison: CertainTeed solar shingles in 2025, not an Apollo or IKO product.",
       "he": "להשוואה: רעפים סולאריים של CertainTeed ב־2025, לא מוצר של Apollo או IKO."
@@ -2396,6 +2399,7 @@ Object.assign(photos, {
   },
   "r170-germany-italy-solar-auctions-december-2026": {
     "src": "./assets/photos/r170-germany-italy-solar-auctions-december-2026.jpg",
+    "w800": true,
     "note": {
       "en": "A German solar park in 2023. Illustrative: not a project that won either auction.",
       "he": "חווה סולארית בגרמניה ב־2023. להמחשה: לא פרויקט שזכה באחד המכרזים."
@@ -2414,6 +2418,7 @@ Object.assign(photos, {
   },
   "r170-japan-ohisama-satellite-to-ground-test": {
     "src": "./assets/photos/r170-japan-ohisama-satellite-to-ground-test.jpg",
+    "w800": true,
     "note": {
       "en": "Solar arrays on the International Space Station, 2016. Illustrative: not OHISAMA and not a power-beaming test.",
       "he": "מערכי שמש בתחנת החלל הבין־לאומית, 2016. להמחשה: לא OHISAMA ולא ניסוי של העברת חשמל אלחוטית."
@@ -2431,6 +2436,7 @@ Object.assign(photos, {
   },
   "r170-masdar-malaysia-floating-solar-murum": {
     "src": "./assets/photos/r170-masdar-malaysia-floating-solar-murum.jpg",
+    "w800": true,
     "note": {
       "en": "The Murum dam in 2015, years before the floating solar project. No panels are shown.",
       "he": "סכר מורום ב־2015, שנים לפני פרויקט הסולארי הצף. לא נראים פאנלים."
@@ -2449,6 +2455,7 @@ Object.assign(photos, {
   },
   "r170-mvrdv-sun-rock-taipower-solar-shell": {
     "src": "./assets/photos/r170-mvrdv-sun-rock-taipower-solar-shell.jpg",
+    "w800": true,
     "note": {
       "en": "Industrial solar in Kaohsiung, Taiwan, 2023. Illustrative: not Sun Rock or its façade.",
       "he": "סולארי תעשייתי בקאוסיונג, טאיוואן, 2023. להמחשה: לא Sun Rock ולא החזית שלו."
@@ -2467,6 +2474,7 @@ Object.assign(photos, {
   },
   "r170-negev-solar-farm-crops-between-rows": {
     "src": "./assets/photos/r170-negev-solar-farm-crops-between-rows.jpg",
+    "w800": true,
     "note": {
       "en": "An agrivoltaic field in Israel, 2022. Illustrative: not the Negev trial or its results.",
       "he": "שדה אגרו־וולטאי בישראל, 2022. להמחשה: לא הניסוי בנגב ולא תוצאותיו."
@@ -2503,6 +2511,7 @@ Object.assign(photos, {
   },
   "r170-rooftop-tariff-decision-2027": {
     "src": "./assets/photos/r170-rooftop-tariff-decision-2027.jpg",
+    "w800": true,
     "note": {
       "en": "A home rooftop system in 2013. Illustrative: not a system on the new tariff.",
       "he": "מערכת על גג בית ב־2013. להמחשה: לא מערכת בתעריף החדש."
@@ -2521,6 +2530,7 @@ Object.assign(photos, {
   },
   "r170-sderot-tel-aviv-two-ways-city-buys-solar": {
     "src": "./assets/photos/r170-sderot-tel-aviv-two-ways-city-buys-solar.jpg",
+    "w800": true,
     "note": {
       "en": "Solar car park canopies, 2020. Illustrative: not a site in either Israeli tender.",
       "he": "סוככים סולאריים בחניון, 2020. להמחשה: לא אתר באחד המכרזים בישראל."
@@ -2539,6 +2549,7 @@ Object.assign(photos, {
   },
   "r170-solar-panels-cold-vs-heat-research": {
     "src": "./assets/photos/r170-solar-panels-cold-vs-heat-research.jpg",
+    "w800": true,
     "note": {
       "en": "A solar array in deep snow at a US national park, January 2023. Illustrative: not data from this story.",
       "he": "מערך סולארי בשלג עמוק בפארק לאומי בארצות הברית, ינואר 2023. להמחשה: לא נתונים מהכתבה."
@@ -2556,6 +2567,7 @@ Object.assign(photos, {
   },
   "r170-solar-sports-roofs-shade-first": {
     "src": "./assets/photos/r170-solar-sports-roofs-shade-first.jpg",
+    "w800": true,
     "note": {
       "en": "Solar on a sports hall roof, 2013. Illustrative: not an Israeli court canopy.",
       "he": "סולארי על גג אולם ספורט, 2013. להמחשה: לא קירוי של מגרש בישראל."
@@ -2574,6 +2586,7 @@ Object.assign(photos, {
   },
   "r170-swiss-solar-between-rails-first-year": {
     "src": "./assets/photos/r170-swiss-solar-between-rails-first-year.jpg",
+    "w800": true,
     "note": {
       "en": "Buttes station in 1998, long before the Sun-Ways pilot. No panels are shown.",
       "he": "תחנת ביוט ב־1998, הרבה לפני ניסוי Sun-Ways. לא נראים פאנלים."
@@ -2592,6 +2605,7 @@ Object.assign(photos, {
   },
   "r170-three-ways-to-pay-for-a-battery-israel-italy-romania": {
     "src": "./assets/photos/r170-three-ways-to-pay-for-a-battery-israel-italy-romania.jpg",
+    "w800": true,
     "note": {
       "en": "Container battery storage, 2021. Illustrative: not one of the three contracts.",
       "he": "אגירה בסוללות במכולות, 2021. להמחשה: לא אחד משלושת החוזים."
@@ -2610,6 +2624,7 @@ Object.assign(photos, {
   },
   "r170-wuhan-library-longi-curved-roof": {
     "src": "./assets/photos/r170-wuhan-library-longi-curved-roof.jpg",
+    "w800": true,
     "note": {
       "en": "For comparison: solar built into a Taipei public library, 2011, not Wuhan's new library.",
       "he": "להשוואה: סולארי משולב בספרייה ציבורית בטאיפיי, 2011, לא הספרייה החדשה בווהאן."
@@ -2628,6 +2643,7 @@ Object.assign(photos, {
   },
   "r171-262-fifth-avenue-aug-2026": {
     "src": "./assets/photos/r171-262-fifth-avenue-aug-2026.jpg",
+    "w800": true,
     "note": {
       "en": "262 Fifth Avenue in August 2026, while its façade was still being installed. The photo does not show which panels make power.",
       "he": "262 בשדרה החמישית באוגוסט 2026, בזמן שהחזית עדיין הותקנה. התמונה אינה מראה אילו פאנלים מייצרים חשמל."
