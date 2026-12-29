@@ -40,7 +40,11 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoDescription": {
+      "en": "Australia’s market operator has published its first draft outlook on what households, businesses and industry could do for the power system. It is a set of modelled opportunities, not savings anyone has made.",
+      "he": "מפעיל שוק החשמל של אוסטרליה פרסם טיוטה ראשונה של תחזית על מה שמשקי בית, עסקים ותעשייה יכולים לעשות בשביל מערכת החשמל."
+    }
   },
   {
     "id": "agripv-announcements-by-stage",
@@ -246,7 +250,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "In three days in December, one Italian agrivoltaic plant was sold and nine others were refinanced. The announcements gave megawatts, hectares and gigawatt-hours. They said almost nothing about who farms the land, what the farm owes, or who checks. SPFI looks at what the rules in Italy and Israel say about that, and what a buyer, a lender or a kibbutz assembly should ask.",
+      "he": "בשלושה ימים בדצמבר נמכר מתקן אגרו־וולטאי אחד באיטליה ותשעה אחרים קיבלו מימון בנקאי. ההודעות פירטו מגה־ואטים, הקטרים וג׳יגה־ואט־שעות."
+    }
   },
   {
     "id": "agripv-largest-plans-map",
@@ -330,7 +338,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "Most of Israel’s 122 farm-solar plans sit in the North and the South. The eleven largest still in process cover 500 to 800 dunam each, and all of them were received between late November 2025 and September 2026.",
+      "he": "רוב 122 התוכניות לאגרו־וולטאי נמצאות בצפון ובדרום. אחת־עשרה התוכניות הגדולות שעדיין בהליך משתרעות על 500 עד 800 דונם כל אחת."
+    }
   },
   {
     "id": "agripv-legal-name-gsc-checklist",
@@ -593,11 +605,11 @@
     ],
     "seoTitle": {
       "en": "AgriPV pilot call: a guide for host farmers",
-      "he": "קול קורא לפיילוט אגרו־וולטאי: מדריך לחקלאים מארחים"
+      "he": "קול קורא אגרו־וולטאי 2027: מדריך לחקלאים מארחים"
     },
     "seoDescription": {
       "en": "What Israel's AgriPV pilot call asks of a host plot, what it leaves to the company and the farmer, and questions to ask before signing a letter of intent. Closes 17 Feb 2027.",
-      "he": "מה הקול הקורא לפיילוט אגרו־וולטאי דורש מחלקה מארחת, מה הוא משאיר לחברה ולחקלאי, ואילו שאלות לשאול לפני חתימה על מכתב כוונות. נסגר ב־17 בפברואר 2027."
+      "he": "הקול הקורא של רשות החדשנות מממן חברות ולא משקים, אבל אף חברה לא יכולה להגיש בלי חלקה מארחת מאושרת ופעילה."
     }
   },
   {
@@ -1018,7 +1030,11 @@
         "width": 1400,
         "height": 787
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "Israel’s Apollo Power has a first commercial order, worth about $1 million, from Canadian roofing maker IKO, for delivery in Q2 2027. The order is a sales signal. Certified, installed roofs are the proof still to come.",
+      "he": "אפולו פאוור הישראלית קיבלה הזמנה מסחרית ראשונה, בהיקף של כמיליון דולר, מיצרנית הגגות הקנדית IKO, לאספקה ברבעון השני של 2027. ההזמנה היא סימן מכירות."
+    }
   },
   {
     "id": "apollo-lightweight-solar-roof-load",
@@ -1362,7 +1378,15 @@
         },
         "kind": "bars"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Ashalim: Israel's mirror plants, the solar fields beside them and what comes next",
+      "he": "אשלים: תחנות המראות והשדות הסולאריים בנגב"
+    },
+    "seoDescription": {
+      "en": "Ashalim in the Negev holds Israel's two concentrated solar power plants, contracted at 121 MW each and operating since 2019, plus three state solar panel fields of 30, 40 and 100 MW. A new solar and battery plant reached financial close in August 2026. The mirror plants' actual yearly output has not been published.",
+      "he": "באשלים שבנגב פועלות מאז 2019 שתי תחנות הכוח הסולאריות־התרמיות של ישראל, 121 מגה־וואט כל אחת, לצד שלושה שדות פאנלים ממשלתיים."
+    }
   },
   {
     "id": "asia-agrivoltaics-plans-vs-built",
@@ -1441,7 +1465,15 @@
     "relatedPins": [
       "ciminna-sicily-agripv-switched-on",
       "saint-loup-senonchamps-agripv-objections"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Asia's farm-solar push: gigawatts on the map, megawatts in the field",
+      "he": "אגרו־וולטאי באסיה: תוכניות מול הקמה"
+    },
+    "seoDescription": {
+      "en": "India counts 36 working agrivoltaic projects with 37.54 MW. Bangladesh has one 98 kW pilot. South Korea has just lengthened its permits. The potential studies speak in gigawatts; the evidence is still in kilowatts and megawatts.",
+      "he": "הודו סופרת 36 פרויקטים אגרו־וולטאיים פועלים עם 37.54 מגה־ואט. לבנגלדש יש פיילוט אחד של 98 קילו־ואט. דרום קוריאה הרגע האריכה את ההיתרים שלה."
+    }
   },
   {
     "id": "australia-solar-panel-recycling-collection",
@@ -1512,7 +1544,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Australia’s solar recycling challenge begins before the recycling plant",
+      "he": "אוסטרליה: איסוף פאנלים סולאריים למיחזור"
+    }
   },
   {
     "id": "bahan-reservoir-two-working-systems",
@@ -1855,7 +1891,15 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Two border solar fields get a fast track to plan, not to build",
+      "he": "אגרו־וולטאי בקו העימות: תכנון אינו הקמה"
+    },
+    "seoDescription": {
+      "en": "The government let two developers plan agrivoltaic fields near the Lebanon and Gaza borders, which the Energy Ministry puts at over 1,000 dunam each. Nothing has been approved to build.",
+      "he": "הממשלה התירה לשני יזמים לתכנן שדות אגרו־וולטאיים סמוך לגבול לבנון ולגבול רצועת עזה, שמשרד האנרגיה מעריך ביותר מ־1,000 דונם כל אחד."
+    }
   },
   {
     "id": "bradfield-biosolar-roof",
@@ -2079,7 +2123,11 @@
     ],
     "relatedPins": [
       "aemo-demand-side-outlook-draft"
-    ]
+    ],
+    "seoTitle": {
+      "en": "California turns down solar at noon, weekday or weekend",
+      "he": "קליפורניה: צמצום ייצור סולארי בצהריים"
+    }
   },
   {
     "id": "california-tomatoes-vertical-panels",
@@ -2454,7 +2502,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "SPARC, the fusion machine racing to make more power than it takes, is now aiming for 2027",
+      "he": "SPARC: מכונת היתוך שמכוונת ל־2027"
+    },
+    "seoDescription": {
+      "en": "Commonwealth Fusion Systems is assembling SPARC, a compact tokamak built around a new kind of magnet, in Massachusetts. The company says it will switch the machine on in 2027 and then try to show net fusion gain. SPFI sets out what is built, what has slipped, who has signed up for power from its successor, ARC, and what the critics say.",
+      "he": "Commonwealth Fusion Systems מרכיבה במסצ׳וסטס את SPARC, טוקמק קומפקטי שבנוי סביב סוג חדש של מגנט."
+    }
   },
   {
     "id": "china-four-solar-plants-sea-mine-desert",
@@ -2625,7 +2681,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoDescription": {
+      "en": "China has proposed banning exports of its most advanced solar-manufacturing know-how. Israeli projects can still buy panels. Israeli factories and licensing deals may find the door closing.",
+      "he": "סין הציעה לאסור ייצוא של הידע המתקדם ביותר שלה לייצור סולארי. פרויקטים בישראל עדיין יכולים לקנות פאנלים."
+    }
   },
   {
     "id": "ciminna-sicily-agripv-switched-on",
@@ -2948,7 +3008,15 @@
     "relatedPins": [
       "publish-the-megawatts",
       "agripv-legal-name-gsc-checklist"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Counting AgriPV: 122 plans, 42 approved, no megawatt figure",
+      "he": "מרשם אגרו־וולטאי: תמונת מצב של 122 תוכניות"
+    },
+    "seoDescription": {
+      "en": "Israel’s public register of farm-solar plans is up to date and open to anyone. It counts plans and dunams, not megawatts or built sites. Abroad, the same week measured farm solar in terawatts, grant awards and one switched-on plant.",
+      "he": "המרשם הציבורי של תוכניות הסולאר החקלאי בישראל מעודכן ופתוח לכולם. הוא סופר תוכניות ודונמים, לא מגה־ואטים ולא מתקנים שנבנו."
+    }
   },
   {
     "id": "dimona-edf-financial-close",
@@ -3235,7 +3303,15 @@
     ],
     "relatedPins": [
       "ramat-beka-land-paid-not-built"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Dimona: Israel's cheapest solar tender, from award to power in 2028",
+      "he": "דימונה: מכרז הסולארי של EDF והדרך להפעלה"
+    },
+    "seoDescription": {
+      "en": "EDF won the state's Dimona tender in August 2024 with a price below 6.5 agorot per kWh and closed financing at the end of April 2026. The 265 MW field on about 3,000 dunams is due to produce power in late 2028 or early 2029, without storage. SPFI sets it beside the other state solar tenders.",
+      "he": "EDF זכתה במכרז המדינה בדימונה באוגוסט 2024 במחיר של פחות מ-6.5 אגורות לקוט\"ש וסגרה מימון בסוף אפריל 2026."
+    }
   },
   {
     "id": "dudaim-landfill-solar-storage-tender",
@@ -3314,7 +3390,11 @@
           "he": " של SPFI."
         }
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "Bids for a solar field on the Dudaim landfill, with a separate battery compound, close on 14 January 2027. The design figures are 16 MW of panels and 82 MWh of storage; there is no building permit or financing yet.",
+      "he": "ההצעות לשדה סולארי על מטמנת דודאים, עם מתחם סוללות נפרד, ייסגרו ב־14 בינואר 2027."
+    }
   },
   {
     "id": "egypt-desert-solar-water-pilot",
@@ -3458,7 +3538,15 @@
     ],
     "relatedPins": [
       "saint-loup-senonchamps-agripv-objections"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Spain lends €3 million to vertical farm-solar with batteries",
+      "he": "ספרד: הלוואה ציבורית לאגרו־וולטאי אנכי עם אגירה"
+    },
+    "seoDescription": {
+      "en": "A Spanish public fund has lent €3.04 million to the startup Eki Labs for three agrivoltaic projects totalling 7 MW, each with battery storage. The panels stand upright between crop strips. It is a financing decision, not a working plant.",
+      "he": "קרן ציבורית ספרדית הלוותה 3.04 מיליון אירו לסטארט־אפ Eki Labs לשלושה פרויקטים אגרו־וולטאיים של 7 מגה־ואט בסך הכול, כל אחד עם אגירה בסוללות."
+    }
   },
   {
     "id": "electricity-authority-connection-rules-2026",
@@ -3609,7 +3697,15 @@
         },
         "kind": "columns"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "The grid decides: Israel's 2026 connection rules for large and small solar",
+      "he": "כללי חיבור לרשת החשמל בישראל ב־2026"
+    },
+    "seoDescription": {
+      "en": "One decision and two proposals from the Electricity Authority in October and November 2026 set who can connect, how much they earn and who pays when the grid is full. Update, 26 December: the low-voltage and urban-premium rules became final on 16 December too, with a smaller tariff cut than proposed.",
+      "he": "החלטה אחת ושתי הצעות של רשות החשמל באוקטובר ובנובמבר 2026 קובעות מי יתחבר, כמה ירוויח ומי משלם כשהרשת מלאה."
+    }
   },
   {
     "id": "energix-lithuania-hybrid-project-stages",
@@ -3670,7 +3766,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Beyond Energix’s Lithuania deal: what a hybrid project still has to deliver",
+      "he": "אנרג׳יקס בליטא: מה הפרויקט המשולב עוד צריך לספק"
+    }
   },
   {
     "id": "energy-dome-co2-battery-sardinia-ireland",
@@ -3905,7 +4005,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "A European Commission study finds room for 1.8 to 9.1 terawatts of solar panels over EU farmland. Every figure in it is a modelled potential. None of it is built, planned or applied for.",
+      "he": "מחקר של הנציבות האירופית מוצא מקום ל־1.8 עד 9.1 טרה־ואט של פאנלים סולאריים מעל שטחי חקלאות באיחוד. כל המספרים בו הם פוטנציאל ממודל."
+    }
   },
   {
     "id": "feeder-last-kilowatt-allocation",
@@ -4041,7 +4145,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "On many low-voltage lines in Israel there is less room to export solar power than there are roofs that want it. Since October the Electricity Authority has proposed replacing the queue with a contest in which projects bid away part of their tariff. SPFI sets out what is proposed, what is settled, and what nobody can judge until the final decision is published.",
+      "he": "בקווי מתח נמוך רבים בישראל יש פחות מקום ליצוא חשמל סולארי מאשר גגות שרוצים אותו."
+    }
   },
   {
     "id": "fresno-earth-mounted-solar",
@@ -4187,7 +4295,15 @@
     "images": [],
     "relatedPins": [
       "germany-plug-in-solar-israel-route"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Germany votes to cap how much new solar can feed into the grid",
+      "he": "גרמניה: תקרות הזרמת חשמל סולארי לרשת"
+    },
+    "seoDescription": {
+      "en": "The Bundestag passed EEG 2027 and a grid connection package: new open-field solar parks may feed in at most 70% of their installed capacity, and mid-sized rooftops 50%. The Bundesrat let it through on 18 December; Brussels still has a say.",
+      "he": "הבונדסטאג העביר את EEG 2027 וחבילת חיבור לרשת: חוות סולאריות קרקעיות חדשות יוכלו להזרים לכל היותר 70% מההספק המותקן שלהן, וגגות בינוניים 50%."
+    }
   },
   {
     "id": "germany-italy-solar-auctions-december-2026",
@@ -4289,7 +4405,15 @@
     ],
     "relatedPins": [
       "germany-bundestag-solar-feed-in-caps"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Germany and Italy auctioned solar in the same week. Israel is about to auction room on the wire instead",
+      "he": "מכרזי הסולארי בגרמניה ובאיטליה בדצמבר 2026"
+    },
+    "seoDescription": {
+      "en": "On 22 December Germany awarded 2,231 MW of solar at an average 4.48 euro cents per kWh, and Italy awarded 3,414 MW at an average 61.4 euros per MWh. Both auctions hand out support money. Israel's new rooftop rules, decided by the Electricity Authority the same week, will instead make mid-size roofs compete for scarce grid capacity from 2028.",
+      "he": "ב־22 בדצמבר גרמניה העניקה 2,231 מגה־ואט סולארי במחיר ממוצע של 4.48 סנט אירו לקוט״ש, ואיטליה העניקה 3,414 מגה־ואט במחיר ממוצע של 61.4 אירו למגה־ואט־שעה."
+    }
   },
   {
     "id": "germany-plug-in-solar-israel-route",
@@ -4340,7 +4464,11 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Germany counts plug-in solar by the hundred thousand. Israel is still examining it",
+      "he": "סולארי בתקע בגרמניה: מה ישראל בוחנת"
+    }
   },
   {
     "id": "google-minnesota-iron-air-battery-100-hours",
@@ -4625,7 +4753,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "A kibbutz vineyard under solar panels picked 30 tons in 2026, with no open vines reported to compare it against. Australian trials did compare: more acid under panels, and yields from no clear difference to less than half.",
+      "he": "כרם קיבוצי מתחת לפאנלים סולאריים קטף 30 טון ב־2026, בלי נתון על גפנים פתוחות להשוואה."
+    }
   },
   {
     "id": "hatzerim-kibbutz-battery-ngrid",
@@ -4674,7 +4806,11 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoDescription": {
+      "en": "Kibbutz Hatzerim, Arava Power and the supplier nGrid have signed 20-year agreements for a battery of more than 60 MWh inside the kibbutz’s own network. It is a signed deal, not a working plant.",
+      "he": "קיבוץ חצרים, ערבה פאוור וספקית החשמל nGrid חתמו על הסכמים ל־20 שנה למתקן אגירה של יותר מ־60 מגה־ואט־שעה בתוך רשת החשמל של הקיבוץ."
+    }
   },
   {
     "id": "heat-pump-grant-proposal-consultation",
@@ -4900,7 +5036,11 @@
           "he": "הנתונים מטיוטת המשרד; שנות ההחזר הן תוצאות מודל, לא הבטחה לדירה מסוימת."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "A NIS 1,200 heat-pump grant is proposed, not yet open",
+      "he": "הצעת מענק למשאבות חום בישראל: 1,200 ש״ח"
+    }
   },
   {
     "id": "heliatek-helianova-bonded-facade",
@@ -5006,7 +5146,11 @@
         "width": 1496,
         "height": 844
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "Heliatek has started selling a 1.6 kg perovskite module that bonds onto existing cladding. The specification is clear. Certification, expected in 2027, and years of outdoor data are what turn a launch into a building product.",
+      "he": "הליאטק החלה למכור מודול פרובסקיט במשקל 1.6 ק\"ג שמודבק על חיפוי קיים. המפרט ברור."
+    }
   },
   {
     "id": "how-far-can-you-concentrate-sunlight",
@@ -5207,7 +5351,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Huawei’s expo announcement puts grid-forming controls alongside AI",
+      "he": "וואווי: בקרת רשת ובינה מלאכותית בסולארי"
+    }
   },
   {
     "id": "huji-printing-solar-windows",
@@ -5676,7 +5824,11 @@
     ],
     "relatedPins": [
       "ramat-beka-land-paid-not-built"
-    ]
+    ],
+    "seoDescription": {
+      "en": "Before a solar field appears in the news, it appears in a land record. Ten Israel Land Authority notices from August to November 2026, set out in a dated table, show where projects are moving, and what a land notice does and does not prove.",
+      "he": "לפני ששדה סולארי מופיע בחדשות, הוא מופיע ברישום קרקע. עשר הודעות של רשות מקרקעי ישראל מאוגוסט עד נובמבר 2026, בטבלה מתוארכת."
+    }
   },
   {
     "id": "innovation-authority-agripv-pilot-call",
@@ -6684,7 +6836,15 @@
         },
         "kind": "stack"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israel's 2035 renewable plan: 35% or 40%, and about 26 GW to build",
+      "he": "אנרגיה מתחדשת בישראל: יעדי 2035"
+    },
+    "seoDescription": {
+      "en": "The Electricity Authority recommended 35% renewable electricity by 2035. The Energy Ministry's draft strategy plans for about 26 GW, more than three times today's fleet, with most new solar on farmland and buildings. Both consultations have closed, and no final target has been adopted.",
+      "he": "רשות החשמל המליצה על 35% חשמל מתחדש עד 2035, וטיוטת משרד האנרגיה מתכננת כ־26 ג'יגה־וואט. שני השימועים נסגרו, ויעד סופי טרם אומץ."
+    }
   },
   {
     "id": "israel-agricultural-research-institutions-guide",
@@ -6962,7 +7122,15 @@
         },
         "kind": "groups"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Who researches farming under solar in Israel: the institutes and what they have published",
+      "he": "מכוני המחקר האגרו־וולטאי בישראל"
+    },
+    "seoDescription": {
+      "en": "Israel's agrivoltaic research runs through the Volcani Institute, regional R&D centres from the Galilee to the Arava, and two universities. SPFI lists who runs solar trials, on which crops, with which developers, and which of them have published results.",
+      "he": "המחקר האגרו-וולטאי בישראל עובר דרך מכון וולקני, מרכזי מו\"פ אזוריים מהגליל ועד הערבה, ושתי אוניברסיטאות."
+    }
   },
   {
     "id": "israel-agripv-evidence-gap",
@@ -7299,7 +7467,15 @@
         },
         "kind": "columns"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israel's AgriPV evidence: what the field trials show, and what is missing",
+      "he": "אגרו־וולטאי בישראל: הראיות מניסויי השדה"
+    },
+    "seoDescription": {
+      "en": "Israel's rules assume a crop under solar panels keeps at least 75% of its yield. SPFI lined up every Israeli field result it has reported on. They agree on one thing, that yield follows light, and leave most of the questions a farmer or a regulator would ask still open.",
+      "he": "הכללים בישראל מניחים שגידול מתחת לפאנלים סולאריים שומר על 75% לפחות מהיבול. SPFI ריכזה את כל תוצאות השטח הישראליות שדיווחה עליהן."
+    }
   },
   {
     "id": "israel-ai-power-nuclear-solar-system",
@@ -7373,7 +7549,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Powering Israel’s AI ambitions: the system behind the nuclear debate",
+      "he": "בינה מלאכותית וחשמל בישראל: סולארי וגרעין"
+    }
   },
   {
     "id": "israel-july-solar-data-window",
@@ -8188,7 +8368,11 @@
     "relatedPins": [
       "how-to-read-electricity-authority-register",
       "israel-solar-relative-to-population-2025"
-    ]
+    ],
+    "seoDescription": {
+      "en": "IRENA counts 7,121 MW of solar panels in Israel at the end of 2025. The Energy Ministry speaks of about 8 GW of renewables. The Electricity Authority's register shows 1,287 MW entering operation in 2025 alone. SPFI sets the counts side by side and explains what each one measures.",
+      "he": "IRENA סופרת 7,121 מגה-וואט של פאנלים סולאריים בישראל בסוף 2025. משרד האנרגיה מדבר על כ-8 ג'יגה-וואט של מתחדשות."
+    }
   },
   {
     "id": "israel-solar-company-roles",
@@ -8840,7 +9024,11 @@
         },
         "kind": "bars"
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "An Israeli solar project passes through a dozen hands, from the developer that finds the land to the operator that balances the grid. SPFI names the companies in each role and sets out what the largest players report about their Israeli megawatts, with dates and units.",
+      "he": "פרויקט סולארי בישראל עובר דרך תריסר ידיים, מהיזם שמוצא את הקרקע ועד המפעיל שמאזן את הרשת."
+    }
   },
   {
     "id": "israel-solar-month-by-month-2020-2026",
@@ -8929,7 +9117,11 @@
     ],
     "relatedPins": [
       "how-to-read-electricity-authority-register"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israeli solar month by month: 2025 was the biggest year in the regulator's register",
+      "he": "חיבורי סולארי בישראל לפי חודש: 2020–2026"
+    }
   },
   {
     "id": "israel-solar-potential-by-region",
@@ -9242,7 +9434,11 @@
     ],
     "relatedPins": [
       "winter-sunlight-haifa-bet-dagan"
-    ]
+    ],
+    "seoDescription": {
+      "en": "At the end of 2023 Tel Aviv–Yafo used about 4% of its modelled rooftop potential, Tirat Carmel 21%. The sun is not the reason: in July every measuring station in the country gets about the same light. SPFI looked at what does differ from place to place, roofs, land, the electricity grid and the yardstick itself, and at what a fair regional comparison would need.",
+      "he": "בסוף 2023 ניצלה תל אביב–יפו כ־4% מפוטנציאל הגגות המחושב שלה, וטירת כרמל 21%. השמש היא לא הסיבה: ביולי כל תחנות המדידה בארץ מקבלות בערך אותו אור."
+    }
   },
   {
     "id": "israel-solar-relative-to-population-2025",
@@ -9435,7 +9631,15 @@
         "width": 1600,
         "height": 1067
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Japan plans to beam power from orbit in 2027. Here is what has been shown so far",
+      "he": "יפן: ניסוי OHISAMA לשידור חשמל מהחלל"
+    },
+    "seoDescription": {
+      "en": "Japan Space Systems plans a satellite-to-ground power test in fiscal 2027. A 2024 aircraft test and Caltech’s 2023 demonstration in orbit came first. Each step proves something different, and none yet delivers useful power to the ground.",
+      "he": "Japan Space Systems מתכננת ניסוי העברת חשמל מלוויין לקרקע בשנת הכספים 2027. קדמו לו ניסוי ממטוס ב־2024 והדגמה של קלטק במסלול ב־2023."
+    }
   },
   {
     "id": "japan-power-gx-perovskite-20000-sites",
@@ -9754,7 +9958,15 @@
         },
         "kind": "groups"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "After the ribbon: who keeps Israeli solar clean, watched and running",
+      "he": "תחזוקת מתקנים סולאריים בישראל: ניקוי וניטור"
+    },
+    "seoDescription": {
+      "en": "A solar field earns only if it is kept clean, watched and repaired for 25 years. From waterless robots at Ketura in the Arava to council contracts that set output tests, SPFI looks at who does the upkeep in Israel and what the public documents say about it.",
+      "he": "שדה סולארי מרוויח רק אם שומרים עליו נקי, מנוטר ומתוקן במשך 25 שנה."
+    }
   },
   {
     "id": "kibbutz-assembly-solar-land-deals",
@@ -9868,7 +10080,11 @@
     "images": [],
     "relatedPins": [
       "tomato-tunnel-organic-pv-two-summers"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Tomatoes under tracking panels at Kmehin: a smaller and later harvest",
+      "he": "כמהין: יבול עגבניות מתחת לפאנלים עוקבים"
+    }
   },
   {
     "id": "korea-agrivoltaic-permits-23-years",
@@ -9941,7 +10157,15 @@
         },
         "kind": "bars"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "South Korea lets solar share farmland for up to 23 years. Israel's land deal runs 24",
+      "he": "דרום קוריאה: היתרים לאגרו־וולטאי עד 23 שנה"
+    },
+    "seoDescription": {
+      "en": "Since 17 December, Korean farmers can keep agrivoltaic panels on eligible farmland for up to 23 years, up from eight. Israel's closest clock is the Israel Land Authority's 24-year AgriPV term, which already counts building and dismantling.",
+      "he": "מאז 17 בדצמבר חקלאים בקוריאה יכולים להשאיר פאנלים אגרו־וולטאיים על אדמה חקלאית מתאימה עד 23 שנה, במקום שמונה."
+    }
   },
   {
     "id": "landfill-solar-share-of-site-us",
@@ -10004,7 +10228,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "How much of a landfill does a solar project use? US records give a range, not a rule",
+      "he": "סולארי במטמנות: כמה משטח האתר מנוצל?"
+    }
   },
   {
     "id": "maale-gilboa-grapes-first-season",
@@ -10125,7 +10353,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Ma'ale Gilboa: Israel's best-documented agrivoltaic farm and what its grapes show so far",
+      "he": "מעלה גלבוע: מה מראים הענבים מתחת לפאנלים"
+    },
+    "seoDescription": {
+      "en": "At Kibbutz Ma'ale Gilboa, a 10 MW solar plant above grapes, lychee and mango entered commercial operation in February 2026 under the agrivoltaic pilot track. The first measured grape season showed lower but not significantly different yields; the July 2026 harvest of 30 tons came with no comparison to open vines.",
+      "he": "בקיבוץ מעלה גלבוע נכנס בפברואר 2026 להפעלה מסחרית מתקן סולארי של 10 מגה-וואט מעל ענבים, ליצ'י ומנגו, במסלול הפיילוט האגרו-וולטאי."
+    }
   },
   {
     "id": "manhattan-262-fifth-avenue-solar-core-walls",
@@ -10204,7 +10440,7 @@
     },
     "seoDescription": {
       "en": "Crews have begun cladding the core walls of an 860-foot Manhattan tower with black photovoltaic glass. What is known, what SPFI estimates, and what is not published.",
-      "he": "צוותים החלו לחפות את קירות הליבה של מגדל בגובה 860 רגל במנהטן בזכוכית פוטו־וולטאית שחורה. מה ידוע, מה SPFI מעריך ומה לא פורסם."
+      "he": "צוותים במגדל 262 בשדרה החמישית, מגדל דירות בגובה 860 רגל ברובע נומד, החלו לחפות את קירות הליבה שלו בפאנלים פוטו־וולטאיים שחורים."
     }
   },
   {
@@ -10248,7 +10484,11 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Malaysia: 400 MW of floating solar on a hydropower reservoir",
+      "he": "מלזיה: פרויקט סולאר צף במאגר מורום"
+    }
   },
   {
     "id": "michigan-solar-grazing-economics",
@@ -10335,7 +10575,11 @@
     "images": [],
     "relatedPins": [
       "solar-grazing-cattle-sheep-business"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Counting the work sheep could bring to a Michigan solar site",
+      "he": "כבשים בשדות סולאריים במישיגן: הצד הכלכלי"
+    }
   },
   {
     "id": "municipal-solar-framework-tenders",
@@ -10570,7 +10814,15 @@
         },
         "kind": "groups"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Councils buy solar in bulk: Israel's municipal energy tenders in 2026",
+      "he": "מכרזי סולארי לרשויות מקומיות בישראל ב־2026"
+    },
+    "seoDescription": {
+      "en": "In 2026 Israeli councils moved from buying one solar roof to hiring one contractor for many sites. SPFI lists eight municipal energy tenders, from a framework of up to NIS 1 billion for 16 authorities to a council paying a contractor to connect roofs that were built and never switched on.",
+      "he": "ב-2026 עברו רשויות בישראל מקניית גג סולארי אחד לשכירת קבלן אחד לאתרים רבים."
+    }
   },
   {
     "id": "municipal-solar-what-cities-buy",
@@ -10887,7 +11139,15 @@
     ],
     "relatedPins": [
       "heliatek-helianova-bonded-facade"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Sun Rock: a power company’s building wrapped in 2,270 solar panels",
+      "he": "סאן רוק בטייוואן: 2,270 פאנלים על בניין"
+    },
+    "seoDescription": {
+      "en": "MVRDV has finished building Taipower’s Sun Rock in Changhua, with solar panels on almost every outer surface. Its yearly output and grid surplus are design estimates until the building runs and meters them.",
+      "he": "MVRDV סיימה לבנות את סאן רוק של חברת החשמל של טייוואן בצ'אנגחואה, עם פאנלים סולאריים כמעט על כל משטח חיצוני."
+    }
   },
   {
     "id": "negev-solar-farm-crops-between-rows",
@@ -10932,7 +11192,11 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Crops under a Negev solar farm cooled the panels; the deepest shade cost the crop",
+      "he": "גידולים בחווה סולארית בנגב: צל ויבול"
+    }
   },
   {
     "id": "new-battery-chemistries-sodium-iron-solid-state-2026",
@@ -11172,7 +11436,15 @@
         },
         "kind": "groups"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Beyond lithium: sodium, iron and solid-state batteries, and the cheap LFP they have to beat",
+      "he": "סוללות נתרן, ברזל ומצב מוצק מול LFP"
+    },
+    "seoDescription": {
+      "en": "Sodium-ion storage systems are now in batch production, the first iron-air battery is due online in 2027, and solid-state cells are on the road in test cars. SPFI sets out where each new chemistry stands, what it costs against lithium iron phosphate, and what it could mean for Israel's plan to reach about 9 GW of storage by 2030.",
+      "he": "מערכות אגירה של נתרן־יון כבר בייצור סדרתי, סוללת הברזל־אוויר הראשונה אמורה לעלות ב־2027, ותאי מצב מוצק נוסעים ברכבי ניסוי."
+    }
   },
   {
     "id": "one-roof-many-users-wheeling",
@@ -11487,7 +11759,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoDescription": {
+      "en": "A new law lets Israel’s poorer peripheral towns ask for state land for solar without a land tender. Environmental groups warned about open space; the final text tries to balance both.",
+      "he": "חוק חדש מאפשר לרשויות פריפריאליות חלשות לבקש קרקע מדינה לסולאר בלי מכרז קרקע."
+    }
   },
   {
     "id": "portugal-apples-under-panels-preliminary",
@@ -11528,7 +11804,15 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "Apples under panels in Portugal: a promising first number, not yet a result",
+      "he": "תפוחים מתחת לפאנלים בפורטוגל: ממצא ראשוני"
+    },
+    "seoDescription": {
+      "en": "A Dutch government dispatch reports that apple trees under solar panels at a Portuguese research station gave about 33% more fruit. It calls the findings first results and gives no sample size or trial length.",
+      "he": "דיווח של ממשלת הולנד מוסר שעצי תפוח מתחת לפאנלים סולאריים בתחנת מחקר בפורטוגל נתנו כ־33% יותר פרי."
+    }
   },
   {
     "id": "publish-the-megawatts",
@@ -11722,7 +12006,15 @@
           "he": " של SPFI."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Rahat tenders a solar roof that makes both power and hot water",
+      "he": "מכרז רהט: גג סולארי לחשמל ולמים חמים"
+    },
+    "seoDescription": {
+      "en": "Rahat's economic company wants one contractor to design, build and run panels that make electricity and heat, up to 200 kilowatts, starting with the Al-Ghadir country club roof. Bids are due on 10 January. No winner and no budget figure yet.",
+      "he": "החברה הכלכלית של רהט מחפשת קבלן אחד שיתכנן, יקים ויפעיל פאנלים שמייצרים חשמל וחום, עד 200 קילוואט, החל מגג הקאנטרי אל־ע'דיר. ההצעות מוגשות עד 10 בינואר."
+    }
   },
   {
     "id": "ramat-beka-land-paid-not-built",
@@ -12103,7 +12395,11 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Germany fixes 7 cents for small roofs; Israel pays about twice that, for now",
+      "he": "תעריפי גגות סולאריים בגרמניה ובישראל ב־2027"
+    }
   },
   {
     "id": "rooftop-solar-31-december-request-2026-rate",
@@ -12495,7 +12791,15 @@
         },
         "kind": "dots"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israel's 2027 rooftop tariff: the proposal, the dates and what is still undecided",
+      "he": "תעריף גגות סולאריים 2027: ההצעה מאוקטובר"
+    },
+    "seoDescription": {
+      "en": "In July a press report floated NIS 0.35 per kWh for rooftop solar from 2027. The Electricity Authority's October proposal went further: lower rates each year, a partial link to the dollar and euro, payments that stop in 2047 and a contest for grid room from 2028. Here is the timeline and what is still open.",
+      "he": "ביולי דווח בעיתונות על 35 אגורות לקוט\"ש לסולארי על גגות מ-2027."
+    }
   },
   {
     "id": "row-crops-under-panels-land-arithmetic",
@@ -12573,7 +12877,11 @@
     ],
     "relatedPins": [
       "eu-agrivoltaics-potential-ceiling"
-    ]
+    ],
+    "seoDescription": {
+      "en": "A 20-author perspective on US Midwest cropland finds corn, soy and wheat hard to farm under panels: rows two to three times wider, build costs 30-40% higher and, in one estimate, about 20% more land for the same soybean harvest.",
+      "he": "סקירה של 20 חוקרים על המערב התיכון בארה\"ב מוצאת שקשה לגדל תירס, סויה וחיטה מתחת לפאנלים: שורות רחבות פי שניים עד שלושה ועלויות הקמה גבוהות יותר."
+    }
   },
   {
     "id": "saint-loup-senonchamps-agripv-objections",
@@ -12655,7 +12963,15 @@
     ],
     "relatedPins": [
       "ciminna-sicily-agripv-switched-on"
-    ]
+    ],
+    "seoTitle": {
+      "en": "In France and Belgium, two farm-solar plans hit a local no that is not the last word",
+      "he": "צרפת ובלגיה: התנגדויות לתוכניות אגרו־וולטאיות"
+    },
+    "seoDescription": {
+      "en": "A public-inquiry commissioner at Saint-Loup, France, and the council of Bastogne, Belgium, came out against agrivoltaic plans in late 2026. Higher authorities still decide. Their reasons read like a checklist for Israeli developers.",
+      "he": "נציב חקירה ציבורית בסן־לו שבצרפת ומועצת בסטון שבבלגיה התנגדו לתוכניות אגרו־וולטאיות בסוף 2026. רשויות גבוהות יותר עדיין יחליטו."
+    }
   },
   {
     "id": "sderot-tel-aviv-two-ways-city-buys-solar",
@@ -12751,7 +13067,15 @@
           "he": " של SPFI."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Sderot buys the solar systems. Tel Aviv buys a discount on its power bill",
+      "he": "מכרזי סולארי: שדרות מול תל אביב–יפו"
+    },
+    "seoDescription": {
+      "en": "Two municipal tenders published in late December show opposite ways for an Israeli city to get value from solar. Sderot's economic company wants up to three contractors per chapter to build solar, batteries and canopies it would pay for and own. Tel Aviv–Yafo's economic development authority wants a private supplier to sell the city power at a discount, with an option, which the city does not promise to use, to build on city property.",
+      "he": "שני מכרזים עירוניים שפורסמו בסוף דצמבר מראים שתי דרכים הפוכות שבהן עיר בישראל יכולה להפיק ערך ממערכות סולאריות."
+    }
   },
   {
     "id": "shade-crops-weather",
@@ -13146,7 +13470,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Small modular reactors in 2026: two running, a wave of permits, and the first budget reset",
+      "he": "כורים מודולריים קטנים ב־2026: מבחן המציאות"
+    },
+    "seoDescription": {
+      "en": "The West's first small modular reactor under construction will miss its 2030 date and its budget, its owner said in November. In the same year US regulators issued three construction permits and Britain signed its first contract. SPFI sets out what is running, what is being built, what the costs look like, and how far Israel's nuclear talk has gone.",
+      "he": "הכור המודולרי הקטן הראשון שנבנה במערב יחמיץ את יעד 2030 ואת התקציב שלו, כך אמרה הבעלים שלו בנובמבר."
+    }
   },
   {
     "id": "smartflower-solar-tracker-what-you-buy",
@@ -13929,7 +14261,15 @@
           "he": "."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Solar's 2026 in numbers: fewer new panels, more batteries, records in the lab",
+      "he": "שנת הסולארי 2026 במספרים"
+    },
+    "seoDescription": {
+      "en": "The world will probably install less solar in 2026 than in 2025, mostly because China's additions fell by about half. Yet solar made a record 10% of the world's electricity in the first half, batteries are heading for about 45% growth, and a lab cell reached a certified 35.5%. SPFI sorted the year's numbers into what was counted, what is partial and what is still a forecast.",
+      "he": "העולם צפוי להתקין ב־2026 פחות סולאר מאשר ב־2025, בעיקר כי ההתקנות בסין ירדו בכמחצית."
+    }
   },
   {
     "id": "solar-approval-what-it-binds",
@@ -14062,7 +14402,11 @@
     ],
     "relatedPins": [
       "publish-the-megawatts"
-    ]
+    ],
+    "seoDescription": {
+      "en": "On 17 December an Australian planning commission approved a 200 MW solar farm with a battery on grazing land. The headline said approved. The consent says much more: where woodland may be cleared, what must happen before the battery is built, what the farm must keep doing, and what the company must publish. SPFI reads it clause by clause and sets it next to what an approved record in Israel's AgriPV plan register can tell you.",
+      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה על אדמת מרעה. הכותרת אמרה אושר."
+    }
   },
   {
     "id": "solar-canopies-sports-courts",
@@ -14302,7 +14646,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Cattle under panels and sheep for hire: the grazing side of solar becomes a business",
+      "he": "מרעה בקר וכבשים בין הפאנלים הסולאריים"
+    },
+    "seoDescription": {
+      "en": "In Colorado, developers redesign solar farms so cattle can graze them. In Iowa, a young farmer sells sheep grazing to an energy company instead of mowing. SPFI found no published Israeli site where animals graze between the panels.",
+      "he": "בקולורדו יזמים מתכננים מחדש חוות סולאריות כדי שבקר יוכל לרעות בהן. באיווה חקלאי צעיר מוכר לחברת אנרגיה רעיית כבשים במקום כיסוח."
+    }
   },
   {
     "id": "solar-growth-grid-bottleneck",
@@ -14554,7 +14906,11 @@
         }
       }
     ],
-    "images": []
+    "images": [],
+    "seoDescription": {
+      "en": "In New Zealand, a solar farm’s fate turned on fire risk, glare and a conflict of interest. In the Netherlands, researchers asked what makes a solar field feel like a landscape. Both lessons point to process.",
+      "he": "בניו זילנד, גורלו של שדה סולארי נקבע סביב סיכון שריפה, סנוור וניגוד עניינים. בהולנד שאלו חוקרים מה גורם לשדה סולארי להרגיש כמו נוף."
+    }
   },
   {
     "id": "solar-panel-evolution-history",
@@ -15408,7 +15764,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Who really built the solar panel: 187 years from a Paris laboratory to tandem cells",
+      "he": "ההיסטוריה של הפאנל הסולארי: מהמעבדה לטנדם"
+    },
+    "seoDescription": {
+      "en": "A viral \"evolution of the solar panel\" timeline is circulating on social media. Its pictures appear to be computer-made, and several of its dates and labels do not match the record. SPFI checked all 15 steps and tells the longer story: the scientists, engineers and companies who turned a laboratory curiosity into the cheapest electricity ever built.",
+      "he": "ציר זמן ויראלי של \"התפתחות הפאנל הסולארי\" מסתובב ברשתות החברתיות. התמונות בו נראות כמו יצירת מחשב, וכמה מהתאריכים והתוויות בו לא תואמים את התיעוד."
+    }
   },
   {
     "id": "solar-panels-cold-vs-heat-research",
@@ -16503,7 +16867,15 @@
           "he": "ממוצעים ארציים: הבנק העולמי ו־Solargis, פוטנציאל פוטו־וולטאי עולמי לפי מדינה (2020), ‏PVOUT Level 1 יומי × 365, הטיה קבועה אופטימלית; נורווגיה מכוסה רק עד 60° צפון וצ׳ילה עד 45° דרום. עמודות האתר: הרצות PVGIS 5.3 של החוקר של SPFI, ‏20 בדצמבר 2026: ‏1 קילוואט סיליקון גבישי, הפסדי מערכת 14%, התקנה קבועה בזווית האופטימלית של PVGIS, מזג אוויר 2005 עד 2023; קלאמה, סנטיאגו, סידני, אליס ספרינגס וניירובי בזוויות קבועות (23°, ‏33°, ‏34°, ‏24°, ‏5°) כי האופטימיזציה החזירה זוויות לא סבירות; סינגפור ב־5°. ממוצעים ארציים ואתרים בודדים הם מדדים שונים."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Do solar panels make more power in the cold? Yes at any given moment, no over a season",
+      "he": "פאנלים סולאריים בקור ובחום: מה אומר המחקר"
+    },
+    "seoDescription": {
+      "en": "A popular claim says a panel makes more power on a freezing sunny day than in a heatwave under the same sun. SPFI checked it against datasheets, a standard heat model, clear-sky calculations and the European Commission's PVGIS model for 34 places on six continents. Under the same sunlight the claim holds: 12% to 18% more power, depending on the panel. Over a day or a season it usually fails, because winter brings less light.",
+      "he": "טענה נפוצה אומרת שפאנל מפיק יותר הספק ביום קפוא ושטוף שמש מאשר בגל חום, תחת אותה שמש."
+    }
   },
   {
     "id": "solar-rooftop-plan-explained-simply",
@@ -16691,7 +17063,15 @@
         },
         "chartImage": true
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Shade first: what Israel’s solar sports roofs should be judged on",
+      "he": "קירוי סולארי למגרשי ספורט: קודם צל"
+    },
+    "seoDescription": {
+      "en": "Israel has funded about 9.5 MW of solar canopies over public courts against a stated potential of 500 MW. The useful test for each roof is whether children can still play under it, and for how many more hours.",
+      "he": "ישראל מימנה כ־9.5 מגה־ואט של קירוי סולארי מעל מגרשים ציבוריים, מול פוטנציאל מוצהר של 500 מגה־ואט."
+    }
   },
   {
     "id": "solar-targets-vs-connections-2026",
@@ -17268,7 +17648,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Star Catcher says it set a laser power record on a Kennedy runway. Its first test in orbit is now flying",
+      "he": "Star Catcher: העברת אנרגיה בלייזר"
+    },
+    "seoDescription": {
+      "en": "Lasers delivered more than 1.1 kW to off-the-shelf solar panels, including a type already flying on satellites. Protostar launched on 1 October 2026 to repeat the trick between two spacecraft; no result has been published yet.",
+      "he": "לייזרים סיפקו יותר מ־1.1 קילו־ואט לפאנלים סולאריים מסחריים, ובהם סוג שכבר טס על לוויינים."
+    }
   },
   {
     "id": "storage-policy-tama1-amendment",
@@ -17742,7 +18130,15 @@
           "he": " מפריד בין נתוני האגירה הרשמיים, זכיות הסוללות ואתרים פועלים מזוהים; הוא אינו ספירה ארצית של סוללות מחוברות."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israel's batteries: from about 1 GW today to a planned 9 GW by 2030",
+      "he": "אגירת אנרגיה בישראל: יעדי ההספק עד 2030"
+    },
+    "seoDescription": {
+      "en": "Israel has about 600 MW of batteries beside solar fields and two pumped-storage plants. The Electricity Authority projects about 9,250 MW and 40,200 MWh by 2030. A state tender, a transmission quota and company deals are building it, while a draft storage policy and a planning amendment, both still drafts, decide the rules.",
+      "he": "לישראל כ-600 מגה-וואט של סוללות לצד שדות סולאריים ושתי תחנות אגירה שאובה. רשות החשמל צופה כ-9,250 מגה-וואט ו-40,200 מגה-וואט-שעה עד 2030."
+    }
   },
   {
     "id": "subsea-hvdc-cables-israel-great-sea-interconnector-2026",
@@ -17942,7 +18338,15 @@
         },
         "kind": "status"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Israel is an energy island. The deep-sea cable meant to change that now aims at 2034",
+      "he": "כבל חשמל תת־ימי לישראל: היעד הוא 2034"
+    },
+    "seoDescription": {
+      "en": "Subsea power cables now cross 700 km of sea and have been laid more than two kilometres deep. The Great Sea Interconnector would go deeper still to link Greece, Cyprus and, later, Israel. SPFI sets out the technology, the supply squeeze, where each section stands after the 2026 restart, and what a 1,000 MW link would and would not change for Israel's grid.",
+      "he": "כבלי חשמל תת־ימיים חוצים היום 700 ק״מ של ים והונחו בעומק של יותר משני קילומטרים."
+    }
   },
   {
     "id": "swiss-solar-between-rails-first-year",
@@ -18251,7 +18655,11 @@
           "he": "השטחים הם שטחי ההארה המוגדרים בטבלאות הנצילות. יש להשוות רק שורות מאותו סוג; התוצאה של טרינה סולאר לא הופיעה בטבלאות ש-SPFI קראה."
         }
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "Trinasolar's 907-watt tandem module in June was followed by an independently confirmed 35.5% tandem cell from LONGi. A dated table sets the records side by side, by device class, and explains what still separates a test result from a dependable product.",
+      "he": "אחרי המודול של טרינה סולאר בהספק 907 ואט ביוני הגיע תא טנדם של לונג'י בנצילות 35.5%, שאומתה באופן עצמאי."
+    }
   },
   {
     "id": "tandem-solar-cells-record-to-factory-2026",
@@ -18472,7 +18880,11 @@
         },
         "kind": "bars"
       }
-    ]
+    ],
+    "seoDescription": {
+      "en": "Perovskite-silicon tandem cells have gained almost six points of efficiency in five years, and the first lines are making modules. SPFI sets out the records by device size, who is building what, the durability gap that still separates a record from a product, and why the technology matters to a country short of land.",
+      "he": "תאי טנדם של פרובסקייט על סיליקון הוסיפו כמעט שש נקודות נצילות בחמש שנים, והקווים הראשונים כבר מייצרים מודולים."
+    }
   },
   {
     "id": "tarim-desert-highway-solar-pumps-shelterbelt",
@@ -18685,7 +19097,15 @@
         "width": 1400,
         "height": 1050
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "A 100 MW AgriPV plan near Gaza moves toward public objections, with taller panels for orchards",
+      "he": "תת״ל 233: תוכנית אגרו־וולטאית ליד עזה"
+    },
+    "seoDescription": {
+      "en": "On 14 December the National Infrastructure Committee unanimously decided to send TATL 233, a joint agrivoltaic plan of Kibbutz Nir Yitzhak and Kibbutz Kerem Shalom, to district comments and public objections. The referral comes with seven conditions, objections are not open yet, and one condition lets the panels rise to 7 metres so orchards fit underneath.",
+      "he": "ב־14 בדצמבר העבירה הוועדה לתשתיות לאומיות את תת\"ל 233, תוכנית אגרו־וולטאית של ניר יצחק וכרם שלום, להערות ולהשגות, בכפוף לשבעה תיקונים."
+    }
   },
   {
     "id": "three-ways-to-pay-for-a-battery-israel-italy-romania",
@@ -18780,7 +19200,15 @@
         },
         "kind": "figures"
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Three ways to pay for a battery: one week of storage deals in Israel, Italy and Romania",
+      "he": "שלוש דרכים למימון אגירת אנרגיה"
+    },
+    "seoDescription": {
+      "en": "Between 21 and 23 December, an Israeli supply deal, an Italian capacity auction and a Romanian battery loan each paid for storage in a different way: a ten-year private contract at a discount with a floor, a fixed payment for being available, and no contract at all. The difference decides who carries the risk when prices move.",
+      "he": "בין 21 ל־23 בדצמבר, עסקה ישראלית, מכרז איטלקי והלוואה ברומניה מימנו כל אחד אגירה בדרך אחרת. ההבדל קובע מי נושא בסיכון כשהמחירים זזים."
+    }
   },
   {
     "id": "tidal-energy-forecast-2031-context",
@@ -18890,7 +19318,11 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [],
+    "seoTitle": {
+      "en": "A solar film on a tomato tunnel: the result depended on what it was compared with",
+      "he": "סרט סולארי על מנהרת עגבניות: השוואת יבול"
+    }
   },
   {
     "id": "us-battery-uses-primary-vs-any-2025",
@@ -19019,7 +19451,11 @@
     ],
     "relatedPins": [
       "us-battery-uses-primary-vs-any-2025"
-    ]
+    ],
+    "seoDescription": {
+      "en": "Of 8,448 US solar grid requests filed from 2000 to 2020, 14% were operating at the end of 2025 and 74% had been withdrawn. A signed agreement helps, but it settles less than headlines suggest.",
+      "he": "מתוך 8,448 בקשות חיבור לרשת של פרויקטים סולאריים בארה״ב שהוגשו ב־2000–2020, 14% פעלו בסוף 2025 ו־74% נמשכו."
+    }
   },
   {
     "id": "us-plug-in-solar-ten-states-new-york-veto",
@@ -19302,7 +19738,15 @@
     ],
     "relatedPins": [
       "hatzerim-kibbutz-battery-ngrid"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Virtual power plants: 580 MW from home batteries in California, and the rules Israel is only now drafting",
+      "he": "תחנות כוח וירטואליות: סוללות ביתיות והכללים בישראל"
+    },
+    "seoDescription": {
+      "en": "On one September evening, more than 140,000 home batteries in California sent over 580 MW to the grid. North America now counts about 47 GW of flexible capacity in virtual power plants. SPFI sets out how they work, how they get paid, where they fall short, and why Israel's 35,000 solar roofs are not yet one.",
+      "he": "בערב אחד בספטמבר שלחו יותר מ־140,000 סוללות ביתיות בקליפורניה יותר מ־580 מגה־ואט לרשת."
+    }
   },
   {
     "id": "vivescia-tse-cooperative-solar",
@@ -19520,6 +19964,14 @@
     "images": [],
     "relatedPins": [
       "apollo-iko-first-roofing-order"
-    ]
+    ],
+    "seoTitle": {
+      "en": "Solar modules follow the curves of Wuhan’s new library roof",
+      "he": "גג סולארי מעוקל בספרייה החדשה בווהאן"
+    },
+    "seoDescription": {
+      "en": "LONGi has supplied custom all-black modules for the curved roof of the new Wuhan Library. They cover about half the roof and are meant to supply about 30% of its electricity, a design figure until the building opens and meters it.",
+      "he": "לונג'י סיפקה מודולים שחורים בהתאמה אישית לגג המעוגל של הספרייה החדשה בווהאן."
+    }
   }
 ]
