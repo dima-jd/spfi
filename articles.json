@@ -5625,210 +5625,25 @@
         "height": 990
       }
     ],
-    "tables": [
-      {
-        "afterParagraph": 3,
-        "caption": {
-          "en": "ILA notices of intent to allocate land without a tender, August to November 2026",
-          "he": "הודעות רמ\"י על כוונה להקצות קרקע ללא מכרז, אוגוסט עד נובמבר 2026"
-        },
-        "headers": {
-          "en": [
-            "Place",
-            "Published",
-            "Notice no.",
-            "Area (dunams)",
-            "Stated value incl. VAT (NIS)",
-            "Proposed right"
-          ],
-          "he": [
-            "מקום",
-            "פורסם",
-            "מס' הודעה",
-            "שטח (דונם)",
-            "שווי מוצהר כולל מע\"מ (ש\"ח)",
-            "הזכות המוצעת"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "Eilot",
-              "19 Aug 2026",
-              "4000621074",
-              "251.1",
-              "1,713,189",
-              "Use authorisation"
-            ],
-            [
-              "Nir Israel (separate parcel)",
-              "18 Oct 2026",
-              "4000622910",
-              "1.0",
-              "31,736",
-              "Lease without development"
-            ],
-            [
-              "Tze'elim",
-              "25 Oct 2026",
-              "4000623243",
-              "882.3",
-              "33,366,704",
-              "Development agreement leading to lease"
-            ],
-            [
-              "Nir Israel",
-              "1 Nov 2026",
-              "4000623509",
-              "1.0",
-              "31,770",
-              "Lease without development"
-            ],
-            [
-              "Rosh Hanikra",
-              "3 Nov 2026",
-              "4000623712",
-              "4.7",
-              "55,100",
-              "Use authorisation"
-            ],
-            [
-              "Nahalal",
-              "4 Nov 2026",
-              "4000623793",
-              "1.0",
-              "31,045",
-              "Use authorisation"
-            ],
-            [
-              "Hazore'im",
-              "10 Nov 2026",
-              "4000624084",
-              "1.0",
-              "46,576",
-              "Use authorisation"
-            ],
-            [
-              "Olesh",
-              "11 Nov 2026",
-              "4000624088",
-              "1.0",
-              "29,376",
-              "Lease without development"
-            ],
-            [
-              "Magen 1",
-              "15 Nov 2026",
-              "4000624331",
-              "180.2",
-              "5,872,693",
-              "Development agreement leading to lease"
-            ],
-            [
-              "Kfar Yehoshua",
-              "19 Nov 2026",
-              "4000624617",
-              "0.9",
-              "47,093",
-              "Use authorisation"
-            ]
-          ],
-          "he": [
-            [
-              "אילות",
-              "19 באוגוסט 2026",
-              "4000621074",
-              "251.1",
-              "1,713,189",
-              "הרשאה לשימוש"
-            ],
-            [
-              "ניר ישראל (חלקה נפרדת)",
-              "18 באוקטובר 2026",
-              "4000622910",
-              "1.0",
-              "31,736",
-              "חכירה ללא פיתוח"
-            ],
-            [
-              "צאלים",
-              "25 באוקטובר 2026",
-              "4000623243",
-              "882.3",
-              "33,366,704",
-              "הסכם פיתוח לחכירה"
-            ],
-            [
-              "ניר ישראל",
-              "1 בנובמבר 2026",
-              "4000623509",
-              "1.0",
-              "31,770",
-              "חכירה ללא פיתוח"
-            ],
-            [
-              "ראש הנקרה",
-              "3 בנובמבר 2026",
-              "4000623712",
-              "4.7",
-              "55,100",
-              "הרשאה לשימוש"
-            ],
-            [
-              "נהלל",
-              "4 בנובמבר 2026",
-              "4000623793",
-              "1.0",
-              "31,045",
-              "הרשאה לשימוש"
-            ],
-            [
-              "הזורעים",
-              "10 בנובמבר 2026",
-              "4000624084",
-              "1.0",
-              "46,576",
-              "הרשאה לשימוש"
-            ],
-            [
-              "עולש",
-              "11 בנובמבר 2026",
-              "4000624088",
-              "1.0",
-              "29,376",
-              "חכירה ללא פיתוח"
-            ],
-            [
-              "מגן 1",
-              "15 בנובמבר 2026",
-              "4000624331",
-              "180.2",
-              "5,872,693",
-              "הסכם פיתוח לחכירה"
-            ],
-            [
-              "כפר יהושע",
-              "19 בנובמבר 2026",
-              "4000624617",
-              "0.9",
-              "47,093",
-              "הרשאה לשימוש"
-            ]
-          ]
-        },
-        "note": {
-          "en": "Notices of intent, not signed agreements. Area and value come from each notice's transaction details, checked on 20 Dec 2026; they are not capacity, cost of building or proof of a lease. Plans named in the notices: Tze'elim, National Infrastructure Plan 51; Magen 1, 651-0773119; Eilot, 608-0847293.",
-          "he": "הודעות על כוונה, לא הסכמים חתומים. השטח והשווי לקוחים מפרטי העסקה בכל הודעה, ונבדקו ב-20 בדצמבר 2026; הם אינם הספק, עלות הקמה או הוכחה לחכירה. תכניות שמופיעות בהודעות: צאלים, תת\"ל 51; מגן 1, 651-0773119; אילות, 608-0847293."
-        }
-      }
-    ],
     "relatedPins": [
       "ramat-beka-land-paid-not-built"
     ],
     "seoDescription": {
       "en": "Before a solar field appears in the news, it appears in a land record. Ten Israel Land Authority notices from August to November 2026, set out in a dated table, show where projects are moving, and what a land notice does and does not prove.",
       "he": "לפני ששדה סולארי מופיע בחדשות, הוא מופיע ברישום קרקע. עשר הודעות של רשות מקרקעי ישראל מאוגוסט עד נובמבר 2026, בטבלה מתוארכת."
-    }
+    },
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/ila-land-records-solar-native-1.json",
+        "id": "ila-land-records-solar-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Three notices cover almost all the land and value",
+          "he": "שלוש הודעות מכסות כמעט את כל הקרקע והערך"
+        },
+        "kind": "bars"
+      }
+    ]
   },
   {
     "id": "innovation-authority-agripv-pilot-call",
@@ -6754,75 +6569,6 @@
           "en": "Authority figures as reported by Maariv, 22 Jan 2026; ministry figures as summarised by Enerdata, 29 May 2026, and the draft itself.",
           "he": "נתוני הרשות כפי שדווחו במעריב, 22 בינואר 2026; נתוני המשרד כפי שסוכמו ב-Enerdata, 29 במאי 2026, ובטיוטה עצמה."
         }
-      },
-      {
-        "afterParagraph": 3,
-        "caption": {
-          "en": "Where the ministry's draft puts the new 14 GW",
-          "he": "איפה טיוטת המשרד מציבה את 14 הג'יגה-וואט החדשים"
-        },
-        "headers": {
-          "en": [
-            "Type",
-            "New capacity to 2035",
-            "Installed, Nov 2025"
-          ],
-          "he": [
-            "סוג",
-            "הספק חדש עד 2035",
-            "מותקן, נובמבר 2025"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "Agrivoltaics above crops",
-              "About 5 GW",
-              "Not counted separately"
-            ],
-            [
-              "Ground-mounted",
-              "About 4.5 GW, capped",
-              "3,033 MW"
-            ],
-            [
-              "Dual use: roofs, reservoirs and similar",
-              "About 4 GW",
-              "4,316 MW"
-            ],
-            [
-              "Other",
-              "About 0.5 GW",
-              "—"
-            ]
-          ],
-          "he": [
-            [
-              "אגרו-וולטאי מעל גידולים",
-              "כ-5 ג'יגה-וואט",
-              "לא נספר בנפרד"
-            ],
-            [
-              "קרקעי",
-              "כ-4.5 ג'יגה-וואט, בתקרה",
-              "3,033 מגה-וואט"
-            ],
-            [
-              "שימוש כפול: גגות, מאגרים ודומיהם",
-              "כ-4 ג'יגה-וואט",
-              "4,316 מגה-וואט"
-            ],
-            [
-              "אחר",
-              "כחצי ג'יגה-וואט",
-              "—"
-            ]
-          ]
-        },
-        "note": {
-          "en": "Rounded figures from the draft. The 8 GW installed and 4 GW under construction come on top.",
-          "he": "נתונים מעוגלים מהטיוטה. 8 הג'יגה-וואט המותקנים ו-4 הג'יגה-וואט בהקמה נוספים עליהם."
-        }
       }
     ],
     "charts": [
@@ -6835,6 +6581,16 @@
           "he": "בטיוטת המשרד, כ-14 מתוך 26 הג'יגה-וואט ל-2035 הם חדשים"
         },
         "kind": "stack"
+      },
+      {
+        "dataPath": "/assets/chart-data/israel-2035-renewable-policy-consultations-native-2.json",
+        "id": "israel-2035-renewable-policy-consultations-native-2",
+        "afterParagraph": 3,
+        "title": {
+          "en": "The draft puts the most new solar above crops",
+          "he": "הטיוטה מציבה את רוב הסולארי החדש מעל גידולים"
+        },
+        "kind": "bars"
       }
     ],
     "seoTitle": {
@@ -16105,6 +15861,16 @@
         "kind": "bars"
       },
       {
+        "dataPath": "/assets/chart-data/solar-panels-cold-vs-heat-research-native-8.json",
+        "id": "solar-panels-cold-vs-heat-research-native-8",
+        "afterParagraph": 8,
+        "title": {
+          "en": "In real weather, winter output ranges from 6% to 135% of summer",
+          "he": "במזג אוויר אמיתי, ייצור החורף נע בין 6% ל־135% מהקיץ"
+        },
+        "kind": "bars"
+      },
+      {
         "dataPath": "/assets/chart-data/solar-panels-cold-vs-heat-research-native-6.json",
         "id": "solar-panels-cold-vs-heat-research-native-6",
         "afterParagraph": 9,
@@ -16215,207 +15981,6 @@
         "note": {
           "en": "SPFI calculation: 1,000 W/m², wind 2 m/s, Faiman heat model (U0 25, U1 6.84); cells at about 21°C on the freezing day and 66°C in the heatwave. The tandem figure is for laboratory cells, not a commercial module.",
           "he": "חישוב SPFI: ‏1,000 ואט למ״ר, רוח 2 מטר לשנייה, מודל החום של פיימן (U0 25, ‏U1 6.84); תאים בכ־21°C ביום הקפוא ובכ־66°C בגל החום. הנתון של הטנדם מתייחס לתאי מעבדה, לא למודול מסחרי."
-        }
-      },
-      {
-        "afterParagraph": 8,
-        "caption": {
-          "en": "Winter against summer at the same place: cloudless days and real weather",
-          "he": "חורף מול קיץ באותו מקום: ימים בהירים ומזג אוויר אמיתי"
-        },
-        "headers": {
-          "en": [
-            "Site",
-            "Cloudless winter day as share of summer day",
-            "Real weather, kWh/kWp, 3 winter / 3 summer months",
-            "Real weather, winter as share of summer",
-            "Best / worst month"
-          ],
-          "he": [
-            "אתר",
-            "יום חורף בהיר כחלק מיום קיץ בהיר",
-            "מזג אוויר אמיתי, קוט״ש לקילוואט, 3 חודשי חורף / 3 חודשי קיץ",
-            "מזג אוויר אמיתי, החורף כחלק מהקיץ",
-            "החודש הטוב / החלש"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "Eilat",
-              "76%",
-              "409 / 488",
-              "84%",
-              "Aug / Feb"
-            ],
-            [
-              "Tel Aviv",
-              "69%",
-              "330 / 499",
-              "66%",
-              "Jul / Dec"
-            ],
-            [
-              "Merom Golan, Golan Heights",
-              "70%",
-              "285 / 512",
-              "56%",
-              "Jul / Jan"
-            ],
-            [
-              "Madrid",
-              "65%",
-              "326 / 486",
-              "67%",
-              "Jul / Nov"
-            ],
-            [
-              "Davos",
-              "70%",
-              "122 / 376",
-              "32%",
-              "Apr / Dec"
-            ],
-            [
-              "Berlin",
-              "43%",
-              "121 / 378",
-              "32%",
-              "May / Dec"
-            ],
-            [
-              "London",
-              "41%",
-              "136 / 351",
-              "39%",
-              "Jul / Dec"
-            ],
-            [
-              "Oslo",
-              "26%",
-              "76 / 369",
-              "21%",
-              "Jun / Dec"
-            ],
-            [
-              "Tromsø",
-              "0%",
-              "17 / 298",
-              "6%",
-              "May / Dec"
-            ],
-            [
-              "Sydney",
-              "69%",
-              "350 / 407",
-              "86%",
-              "Oct / Jun"
-            ],
-            [
-              "New Delhi",
-              "85%",
-              "435 / 322",
-              "135%",
-              "Mar / Jul"
-            ],
-            [
-              "Lhasa",
-              "89%",
-              "523 / 415",
-              "126%",
-              "Jan / Jul"
-            ]
-          ],
-          "he": [
-            [
-              "אילת",
-              "76%",
-              "409 / 488",
-              "84%",
-              "אוג׳ / פבר׳"
-            ],
-            [
-              "תל אביב",
-              "69%",
-              "330 / 499",
-              "66%",
-              "יולי / דצמ׳"
-            ],
-            [
-              "מרום גולן",
-              "70%",
-              "285 / 512",
-              "56%",
-              "יולי / ינו׳"
-            ],
-            [
-              "מדריד",
-              "65%",
-              "326 / 486",
-              "67%",
-              "יולי / נוב׳"
-            ],
-            [
-              "דאבוס",
-              "70%",
-              "122 / 376",
-              "32%",
-              "אפר׳ / דצמ׳"
-            ],
-            [
-              "ברלין",
-              "43%",
-              "121 / 378",
-              "32%",
-              "מאי / דצמ׳"
-            ],
-            [
-              "לונדון",
-              "41%",
-              "136 / 351",
-              "39%",
-              "יולי / דצמ׳"
-            ],
-            [
-              "אוסלו",
-              "26%",
-              "76 / 369",
-              "21%",
-              "יוני / דצמ׳"
-            ],
-            [
-              "טרומסו",
-              "0%",
-              "17 / 298",
-              "6%",
-              "מאי / דצמ׳"
-            ],
-            [
-              "סידני",
-              "69%",
-              "350 / 407",
-              "86%",
-              "אוק׳ / יוני"
-            ],
-            [
-              "ניו דלהי",
-              "85%",
-              "435 / 322",
-              "135%",
-              "מרץ / יולי"
-            ],
-            [
-              "להסה",
-              "89%",
-              "523 / 415",
-              "126%",
-              "ינו׳ / יולי"
-            ]
-          ]
-        },
-        "note": {
-          "en": "Winter is December to February in the north and June to August in Sydney. The cloudless column is SPFI's pvlib calculation for the shortest and longest days. In real weather, cloud widens the gap in Europe; the monsoon reverses it in New Delhi. Davos sits in a deep valley, and PVGIS includes the terrain horizon, which likely explains its dark December. PVGIS 5.3 runs by SPFI's researcher, 20 Dec 2026: 1 kWp crystalline silicon, 14% system loss, fixed free-standing at PVGIS's optimal angle, weather 2005-2023; Calama, Santiago, Sydney, Alice Springs and Nairobi at fixed angles (23°, 33°, 34°, 24°, 5°) because the optimiser returned implausible tilts; Singapore at 5°.",
-          "he": "החורף הוא דצמבר עד פברואר בצפון ויוני עד אוגוסט בסידני. עמודת הימים הבהירים היא חישוב pvlib של SPFI ליום הקצר והארוך. במזג אוויר אמיתי, העננים מגדילים את הפער באירופה; המונסון הופך אותו בניו דלהי. דאבוס שוכנת בעמק עמוק, ו־PVGIS כולל את קו האופק של השטח, מה שכנראה מסביר את דצמבר החשוך שלה. הרצות PVGIS 5.3 של החוקר של SPFI, ‏20 בדצמבר 2026: ‏1 קילוואט סיליקון גבישי, הפסדי מערכת 14%, התקנה קבועה בזווית האופטימלית של PVGIS, מזג אוויר 2005 עד 2023; קלאמה, סנטיאגו, סידני, אליס ספרינגס וניירובי בזוויות קבועות (23°, ‏33°, ‏34°, ‏24°, ‏5°) כי האופטימיזציה החזירה זוויות לא סבירות; סינגפור ב־5°."
         }
       },
       {
@@ -17290,117 +16855,6 @@
         "chartImage": true
       }
     ],
-    "tables": [
-      {
-        "afterParagraph": 3,
-        "caption": {
-          "en": "Solar entering commercial operation in 2026, by register segment",
-          "he": "סולארי שנכנס להפעלה מסחרית ב-2026, לפי מקטע במרשם"
-        },
-        "headers": {
-          "en": [
-            "Register segment",
-            "Entries",
-            "MW"
-          ],
-          "he": [
-            "מקטע במרשם",
-            "רשומות",
-            "מגה-וואט"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "Dual use",
-              "9,972",
-              "412.9"
-            ],
-            [
-              "Solar with storage (panel rating)",
-              "16",
-              "256.7"
-            ],
-            [
-              "Labelled agrivoltaic",
-              "2",
-              "10.6"
-            ],
-            [
-              "Ground-mounted",
-              "1",
-              "0.8"
-            ],
-            [
-              "Other solar",
-              "1",
-              "0.5"
-            ],
-            [
-              "All solar, 1 Jan to 30 Oct 2026",
-              "9,992",
-              "681.4"
-            ],
-            [
-              "For comparison: 1 Jan to 30 Oct 2025",
-              "—",
-              "1,033.7"
-            ],
-            [
-              "For comparison: all of 2025",
-              "—",
-              "1,286.5"
-            ]
-          ],
-          "he": [
-            [
-              "שימוש כפול",
-              "9,972",
-              "412.9"
-            ],
-            [
-              "סולארי עם אגירה (הספק פאנלים)",
-              "16",
-              "256.7"
-            ],
-            [
-              "מסווג אגרו-וולטאי",
-              "2",
-              "10.6"
-            ],
-            [
-              "קרקעי",
-              "1",
-              "0.8"
-            ],
-            [
-              "סולארי אחר",
-              "1",
-              "0.5"
-            ],
-            [
-              "כל הסולארי, 1 בינואר עד 30 באוקטובר 2026",
-              "9,992",
-              "681.4"
-            ],
-            [
-              "להשוואה: 1 בינואר עד 30 באוקטובר 2025",
-              "—",
-              "1,033.7"
-            ],
-            [
-              "להשוואה: כל 2025",
-              "—",
-              "1,286.5"
-            ]
-          ]
-        },
-        "note": {
-          "en": "Electricity Authority register, October 2026 edition, by actual date of commercial operation; checked 20 Dec 2026. Entries are not sites; AC or DC is not stated; later corrections can add rows. Storage MWh is not counted here.",
-          "he": "מרשם רשות החשמל, מהדורת אוקטובר 2026, לפי מועד ההפעלה המסחרית בפועל; נבדק ב-20 בדצמבר 2026. רשומות אינן אתרים; לא מצוין אם AC או DC; תיקונים מאוחרים יכולים להוסיף שורות. מגה-וואט-שעה של אגירה אינם נספרים כאן."
-        }
-      }
-    ],
     "toolLinks": [
       {
         "afterParagraph": 7,
@@ -17420,6 +16874,18 @@
           "en": ".",
           "he": "."
         }
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/solar-targets-vs-connections-2026-native-1.json",
+        "id": "solar-targets-vs-connections-2026-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Roofs and other dual-use sites made up most of 2026's solar",
+          "he": "גגות ומתקנים בשימוש כפול היו רוב הסולארי של 2026"
+        },
+        "kind": "bars"
       }
     ]
   },
@@ -18605,101 +18071,22 @@
         "height": 900
       }
     ],
-    "tables": [
-      {
-        "afterParagraph": 5,
-        "caption": {
-          "en": "Perovskite–silicon tandem results, by device class",
-          "he": "תוצאות טנדם של פרובסקיט וסיליקון, לפי סוג מתקן"
-        },
-        "headers": {
-          "en": [
-            "Device",
-            "Efficiency",
-            "Area",
-            "Measured by",
-            "Reported"
-          ],
-          "he": [
-            "מתקן",
-            "נצילות",
-            "שטח",
-            "נמדד על ידי",
-            "דווח"
-          ]
-        },
-        "rows": {
-          "en": [
-            [
-              "LONGi research cell",
-              "35.5% ± 1.1 points",
-              "1.003 cm²",
-              "ESTI, Apr 2026",
-              "Announced 14 Jul 2026; efficiency tables, Dec 2026"
-            ],
-            [
-              "LONGi research module",
-              "31.6% ± 0.9 points",
-              "1,648.4 cm²",
-              "Fraunhofer ISE, Apr 2026",
-              "Efficiency tables, Dec 2026"
-            ],
-            [
-              "LONGi large module",
-              "29.4% ± 0.9 points",
-              "16,766 cm²",
-              "Fraunhofer ISE, Nov 2025",
-              "Efficiency tables, Dec 2026"
-            ],
-            [
-              "Trinasolar large module",
-              "29.2% full area; 907 W",
-              "Not given in the announcement",
-              "TÜV SÜD, according to Trinasolar",
-              "Company announcement, 9 Jun 2026"
-            ]
-          ],
-          "he": [
-            [
-              "תא מחקר של לונג'י",
-              "35.5% ± 1.1 נקודות",
-              "1.003 סמ\"ר",
-              "ESTI, אפריל 2026",
-              "הודעה ב-14 ביולי 2026; טבלאות הנצילות, דצמבר 2026"
-            ],
-            [
-              "מודול מחקר של לונג'י",
-              "31.6% ± 0.9 נקודות",
-              "1,648.4 סמ\"ר",
-              "פראונהופר ISE, אפריל 2026",
-              "טבלאות הנצילות, דצמבר 2026"
-            ],
-            [
-              "מודול גדול של לונג'י",
-              "29.4% ± 0.9 נקודות",
-              "16,766 סמ\"ר",
-              "פראונהופר ISE, נובמבר 2025",
-              "טבלאות הנצילות, דצמבר 2026"
-            ],
-            [
-              "מודול גדול של טרינה סולאר",
-              "29.2% על מלוא השטח; 907 ואט",
-              "לא צוין בהודעה",
-              "TÜV SÜD, לדברי טרינה סולאר",
-              "הודעת החברה, 9 ביוני 2026"
-            ]
-          ]
-        },
-        "note": {
-          "en": "Areas are the designated illumination areas in the efficiency tables. Compare rows of the same class only; the Trinasolar result was not in the tables SPFI read.",
-          "he": "השטחים הם שטחי ההארה המוגדרים בטבלאות הנצילות. יש להשוות רק שורות מאותו סוג; התוצאה של טרינה סולאר לא הופיעה בטבלאות ש-SPFI קראה."
-        }
-      }
-    ],
     "seoDescription": {
       "en": "Trinasolar's 907-watt tandem module in June was followed by an independently confirmed 35.5% tandem cell from LONGi. A dated table sets the records side by side, by device class, and explains what still separates a test result from a dependable product.",
       "he": "אחרי המודול של טרינה סולאר בהספק 907 ואט ביוני הגיע תא טנדם של לונג'י בנצילות 35.5%, שאומתה באופן עצמאי."
-    }
+    },
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/tandem-module-record-native-1.json",
+        "id": "tandem-module-record-native-1",
+        "afterParagraph": 5,
+        "title": {
+          "en": "LONGi's cell leads; large modules sit near 29%",
+          "he": "התא של לונג׳י מוביל; מודולים גדולים נמצאים סביב 29%"
+        },
+        "kind": "bars"
+      }
+    ]
   },
   {
     "id": "tandem-solar-cells-record-to-factory-2026",

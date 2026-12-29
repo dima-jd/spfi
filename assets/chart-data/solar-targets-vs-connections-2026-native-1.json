@@ -1,0 +1,172 @@
+{
+  "kind": "bars",
+  "max": 1300,
+  "title": {
+    "en": "Roofs and other dual-use sites made up most of 2026's solar",
+    "he": "גגות ומתקנים בשימוש כפול היו רוב הסולארי של 2026"
+  },
+  "subtitle": {
+    "en": "Solar entering commercial operation, 1 Jan to 30 Oct 2026, by register segment, MW",
+    "he": "סולארי שנכנס להפעלה מסחרית, 1 בינואר עד 30 באוקטובר 2026, לפי מקטע במרשם, מגה־ואט"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "By segment, 2026",
+        "he": "לפי מקטע, 2026"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Dual use",
+            "he": "שימוש כפול"
+          },
+          "value": 412.9,
+          "display": {
+            "en": "412.9 MW",
+            "he": "412.9 MW"
+          },
+          "detail": {
+            "en": "9,972 entries",
+            "he": "9,972 רשומות"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Solar with storage (panel rating)",
+            "he": "סולארי עם אגירה (הספק פאנלים)"
+          },
+          "value": 256.7,
+          "display": {
+            "en": "256.7 MW",
+            "he": "256.7 MW"
+          },
+          "detail": {
+            "en": "16 entries",
+            "he": "16 רשומות"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Labelled agrivoltaic",
+            "he": "מסווג אגרו-וולטאי"
+          },
+          "value": 10.6,
+          "display": {
+            "en": "10.6 MW",
+            "he": "10.6 MW"
+          },
+          "detail": {
+            "en": "2 entries",
+            "he": "2 רשומות"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Ground-mounted",
+            "he": "קרקעי"
+          },
+          "value": 0.8,
+          "display": {
+            "en": "0.8 MW",
+            "he": "0.8 MW"
+          },
+          "detail": {
+            "en": "1 entry",
+            "he": "רשומה אחת"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Other solar",
+            "he": "סולארי אחר"
+          },
+          "value": 0.5,
+          "display": {
+            "en": "0.5 MW",
+            "he": "0.5 MW"
+          },
+          "detail": {
+            "en": "1 entry",
+            "he": "רשומה אחת"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Totals and comparison",
+        "he": "סיכומים והשוואה"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "All solar, 1 Jan to 30 Oct 2026",
+            "he": "כל הסולארי, 1 בינואר עד 30 באוקטובר 2026"
+          },
+          "value": 681.4,
+          "display": {
+            "en": "681.4 MW",
+            "he": "681.4 MW"
+          },
+          "detail": {
+            "en": "9,992 entries",
+            "he": "9,992 רשומות"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "For comparison: 1 Jan to 30 Oct 2025",
+            "he": "להשוואה: 1 בינואר עד 30 באוקטובר 2025"
+          },
+          "value": 1033.7,
+          "display": {
+            "en": "1,033.7 MW",
+            "he": "1,033.7 MW"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "For comparison: all of 2025",
+            "he": "להשוואה: כל 2025"
+          },
+          "value": 1286.5,
+          "display": {
+            "en": "1,286.5 MW",
+            "he": "1,286.5 MW"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Electricity Authority register, October 2026 edition, by actual date of commercial operation; checked 20 Dec 2026. Entries are not sites; AC or DC is not stated; later corrections can add rows. Storage MWh is not counted here.",
+    "he": "מרשם רשות החשמל, מהדורת אוקטובר 2026, לפי מועד ההפעלה המסחרית בפועל; נבדק ב-20 בדצמבר 2026. רשומות אינן אתרים; לא מצוין אם AC או DC; תיקונים מאוחרים יכולים להוסיף שורות. מגה-וואט-שעה של אגירה אינם נספרים כאן."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority register of connected facilities, October 2026 edition. Chart: SPFI",
+        "he": "רשות החשמל, מרשם המתקנים המחוברים, מהדורת אוקטובר 2026. תרשים: SPFI"
+      },
+      "url": "https://www.gov.il/he/pages/bipua2024"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "solar-targets-vs-connections-2026-native-1",
+  "checkedDate": null,
+  "sourceCheckType": "published-table-conversion",
+  "provenance": "converted from the article's published data table, values unchanged (Sam round 187, 29 Dec 2026)",
+  "alt": {
+    "en": "Roofs and other dual-use sites made up most of 2026's solar. Solar entering commercial operation, 1 Jan to 30 Oct 2026, by register segment, MW",
+    "he": "גגות ומתקנים בשימוש כפול היו רוב הסולארי של 2026. סולארי שנכנס להפעלה מסחרית, 1 בינואר עד 30 באוקטובר 2026, לפי מקטע במרשם, מגה־ואט"
+  }
+}

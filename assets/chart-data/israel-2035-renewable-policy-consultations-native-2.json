@@ -1,0 +1,100 @@
+{
+  "kind": "bars",
+  "max": 5.5,
+  "title": {
+    "en": "The draft puts the most new solar above crops",
+    "he": "הטיוטה מציבה את רוב הסולארי החדש מעל גידולים"
+  },
+  "subtitle": {
+    "en": "New capacity to 2035 by type in the Energy Ministry's May 2026 draft, GW",
+    "he": "הספק חדש עד 2035 לפי סוג בטיוטת משרד האנרגיה ממאי 2026, ג׳יגה־ואט"
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Agrivoltaics above crops",
+            "he": "אגרו-וולטאי מעל גידולים"
+          },
+          "value": 5,
+          "display": {
+            "en": "About 5 GW",
+            "he": "כ-5 ג'יגה-וואט"
+          },
+          "tone": "accent",
+          "detail": {
+            "en": "Installed Nov 2025: Not counted separately",
+            "he": "מותקן בנובמבר 2025: לא נספר בנפרד"
+          }
+        },
+        {
+          "name": {
+            "en": "Ground-mounted",
+            "he": "קרקעי"
+          },
+          "value": 4.5,
+          "display": {
+            "en": "About 4.5 GW, capped",
+            "he": "כ-4.5 ג'יגה-וואט, בתקרה"
+          },
+          "tone": "second",
+          "detail": {
+            "en": "Installed Nov 2025: 3,033 MW",
+            "he": "מותקן בנובמבר 2025: 3,033 מגה-וואט"
+          }
+        },
+        {
+          "name": {
+            "en": "Dual use: roofs, reservoirs and similar",
+            "he": "שימוש כפול: גגות, מאגרים ודומיהם"
+          },
+          "value": 4,
+          "display": {
+            "en": "About 4 GW",
+            "he": "כ-4 ג'יגה-וואט"
+          },
+          "tone": "second",
+          "detail": {
+            "en": "Installed Nov 2025: 4,316 MW",
+            "he": "מותקן בנובמבר 2025: 4,316 מגה-וואט"
+          }
+        },
+        {
+          "name": {
+            "en": "Other",
+            "he": "אחר"
+          },
+          "value": 0.5,
+          "display": {
+            "en": "About 0.5 GW",
+            "he": "כחצי ג'יגה-וואט"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Rounded figures from a draft, not a decision. The 8 GW installed and 4 GW under construction come on top; installed figures are a separate count, not part of the 14 GW.",
+    "he": "מספרים מעוגלים מטיוטה, לא החלטה. 8 הג׳יגה־ואט המותקנים ו־4 הג׳יגה־ואט בהקמה באים בנוסף; הנתונים המותקנים הם ספירה נפרדת ואינם חלק מ־14 הג׳יגה־ואט."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Energy Ministry, national strategic plan for renewables to 2035, draft, May 2026. Chart: SPFI",
+        "he": "משרד האנרגיה, התוכנית האסטרטגית הלאומית למתחדשות עד 2035, טיוטה, מאי 2026. תרשים: SPFI"
+      },
+      "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "israel-2035-renewable-policy-consultations-native-2",
+  "checkedDate": null,
+  "sourceCheckType": "published-table-conversion",
+  "provenance": "converted from the article's published data table, values unchanged (Sam round 187, 29 Dec 2026)",
+  "alt": {
+    "en": "The draft puts the most new solar above crops. New capacity to 2035 by type in the Energy Ministry's May 2026 draft, GW",
+    "he": "הטיוטה מציבה את רוב הסולארי החדש מעל גידולים. הספק חדש עד 2035 לפי סוג בטיוטת משרד האנרגיה ממאי 2026, ג׳יגה־ואט"
+  }
+}
