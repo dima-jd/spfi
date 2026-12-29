@@ -1,0 +1,232 @@
+{
+  "kind": "bars",
+  "max": 140,
+  "title": {
+    "en": "In real weather, winter output ranges from 6% to 135% of summer",
+    "he": "במזג אוויר אמיתי, ייצור החורף נע בין 6% ל־135% מהקיץ"
+  },
+  "subtitle": {
+    "en": "Three winter months as a share of three summer months at the same place, PVGIS real weather; the cloudless-day share is in each row",
+    "he": "שלושה חודשי חורף כאחוז משלושה חודשי קיץ באותו מקום, מזג אוויר אמיתי לפי PVGIS; האחוז ביום בלי עננים מופיע בכל שורה"
+  },
+  "groups": [
+    {
+      "bars": [
+        {
+          "name": {
+            "en": "Eilat",
+            "he": "אילת"
+          },
+          "value": 84.0,
+          "display": {
+            "en": "84%",
+            "he": "84%"
+          },
+          "detail": {
+            "en": "cloudless day 76% · 409 / 488 kWh/kWp · best/worst Aug / Feb",
+            "he": "יום בלי עננים 76% · 409 / 488 קוט\"ש/קילוואט · הטוב/הגרוע אוג׳ / פבר׳"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Tel Aviv",
+            "he": "תל אביב"
+          },
+          "value": 66.0,
+          "display": {
+            "en": "66%",
+            "he": "66%"
+          },
+          "detail": {
+            "en": "cloudless day 69% · 330 / 499 kWh/kWp · best/worst Jul / Dec",
+            "he": "יום בלי עננים 69% · 330 / 499 קוט\"ש/קילוואט · הטוב/הגרוע יולי / דצמ׳"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Merom Golan, Golan Heights",
+            "he": "מרום גולן"
+          },
+          "value": 56.0,
+          "display": {
+            "en": "56%",
+            "he": "56%"
+          },
+          "detail": {
+            "en": "cloudless day 70% · 285 / 512 kWh/kWp · best/worst Jul / Jan",
+            "he": "יום בלי עננים 70% · 285 / 512 קוט\"ש/קילוואט · הטוב/הגרוע יולי / ינו׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Madrid",
+            "he": "מדריד"
+          },
+          "value": 67.0,
+          "display": {
+            "en": "67%",
+            "he": "67%"
+          },
+          "detail": {
+            "en": "cloudless day 65% · 326 / 486 kWh/kWp · best/worst Jul / Nov",
+            "he": "יום בלי עננים 65% · 326 / 486 קוט\"ש/קילוואט · הטוב/הגרוע יולי / נוב׳"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Davos",
+            "he": "דאבוס"
+          },
+          "value": 32.0,
+          "display": {
+            "en": "32%",
+            "he": "32%"
+          },
+          "detail": {
+            "en": "cloudless day 70% · 122 / 376 kWh/kWp · best/worst Apr / Dec",
+            "he": "יום בלי עננים 70% · 122 / 376 קוט\"ש/קילוואט · הטוב/הגרוע אפר׳ / דצמ׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Berlin",
+            "he": "ברלין"
+          },
+          "value": 32.0,
+          "display": {
+            "en": "32%",
+            "he": "32%"
+          },
+          "detail": {
+            "en": "cloudless day 43% · 121 / 378 kWh/kWp · best/worst May / Dec",
+            "he": "יום בלי עננים 43% · 121 / 378 קוט\"ש/קילוואט · הטוב/הגרוע מאי / דצמ׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "London",
+            "he": "לונדון"
+          },
+          "value": 39.0,
+          "display": {
+            "en": "39%",
+            "he": "39%"
+          },
+          "detail": {
+            "en": "cloudless day 41% · 136 / 351 kWh/kWp · best/worst Jul / Dec",
+            "he": "יום בלי עננים 41% · 136 / 351 קוט\"ש/קילוואט · הטוב/הגרוע יולי / דצמ׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Oslo",
+            "he": "אוסלו"
+          },
+          "value": 21.0,
+          "display": {
+            "en": "21%",
+            "he": "21%"
+          },
+          "detail": {
+            "en": "cloudless day 26% · 76 / 369 kWh/kWp · best/worst Jun / Dec",
+            "he": "יום בלי עננים 26% · 76 / 369 קוט\"ש/קילוואט · הטוב/הגרוע יוני / דצמ׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Tromsø",
+            "he": "טרומסו"
+          },
+          "value": 6.0,
+          "display": {
+            "en": "6%",
+            "he": "6%"
+          },
+          "detail": {
+            "en": "cloudless day 0% · 17 / 298 kWh/kWp · best/worst May / Dec",
+            "he": "יום בלי עננים 0% · 17 / 298 קוט\"ש/קילוואט · הטוב/הגרוע מאי / דצמ׳"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Sydney",
+            "he": "סידני"
+          },
+          "value": 86.0,
+          "display": {
+            "en": "86%",
+            "he": "86%"
+          },
+          "detail": {
+            "en": "cloudless day 69% · 350 / 407 kWh/kWp · best/worst Oct / Jun",
+            "he": "יום בלי עננים 69% · 350 / 407 קוט\"ש/קילוואט · הטוב/הגרוע אוק׳ / יוני"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "New Delhi",
+            "he": "ניו דלהי"
+          },
+          "value": 135.0,
+          "display": {
+            "en": "135%",
+            "he": "135%"
+          },
+          "detail": {
+            "en": "cloudless day 85% · 435 / 322 kWh/kWp · best/worst Mar / Jul",
+            "he": "יום בלי עננים 85% · 435 / 322 קוט\"ש/קילוואט · הטוב/הגרוע מרץ / יולי"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Lhasa",
+            "he": "להסה"
+          },
+          "value": 126.0,
+          "display": {
+            "en": "126%",
+            "he": "126%"
+          },
+          "detail": {
+            "en": "cloudless day 89% · 523 / 415 kWh/kWp · best/worst Jan / Jul",
+            "he": "יום בלי עננים 89% · 523 / 415 קוט\"ש/קילוואט · הטוב/הגרוע ינו׳ / יולי"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Winter is December to February in the north and June to August in Sydney. The cloudless column is SPFI's pvlib calculation for the shortest and longest days. In real weather, cloud widens the gap in Europe; the monsoon reverses it in New Delhi. Davos sits in a deep valley, and PVGIS includes the terrain horizon, which likely explains its dark December. PVGIS 5.3 runs by SPFI's researcher, 20 Dec 2026: 1 kWp crystalline silicon, 14% system loss, fixed free-standing at PVGIS's optimal angle, weather 2005-2023; Calama, Santiago, Sydney, Alice Springs and Nairobi at fixed angles (23°, 33°, 34°, 24°, 5°) because the optimiser returned implausible tilts; Singapore at 5°.",
+    "he": "החורף הוא דצמבר עד פברואר בצפון ויוני עד אוגוסט בסידני. עמודת הימים הבהירים היא חישוב pvlib של SPFI ליום הקצר והארוך. במזג אוויר אמיתי, העננים מגדילים את הפער באירופה; המונסון הופך אותו בניו דלהי. דאבוס שוכנת בעמק עמוק, ו־PVGIS כולל את קו האופק של השטח, מה שכנראה מסביר את דצמבר החשוך שלה. הרצות PVGIS 5.3 של החוקר של SPFI, ‏20 בדצמבר 2026: ‏1 קילוואט סיליקון גבישי, הפסדי מערכת 14%, התקנה קבועה בזווית האופטימלית של PVGIS, מזג אוויר 2005 עד 2023; קלאמה, סנטיאגו, סידני, אליס ספרינגס וניירובי בזוויות קבועות (23°, ‏33°, ‏34°, ‏24°, ‏5°) כי האופטימיזציה החזירה זוויות לא סבירות; סינגפור ב־5°."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "PVGIS 5.3 runs by SPFI's researcher, 20 Dec 2026; SPFI pvlib calculation. Chart: SPFI",
+        "he": "הרצות PVGIS 5.3 של חוקר SPFI, ‏20 בדצמבר 2026; חישוב SPFI ב־pvlib. תרשים: SPFI"
+      },
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/api-non-interactive-service_en"
+    }
+  ],
+  "afterParagraph": 8,
+  "id": "solar-panels-cold-vs-heat-research-native-8",
+  "checkedDate": null,
+  "sourceCheckType": "published-table-conversion",
+  "provenance": "converted from the article's published data table, values unchanged (Sam round 187, 29 Dec 2026)",
+  "alt": {
+    "en": "In real weather, winter output ranges from 6% to 135% of summer. Three winter months as a share of three summer months at the same place, PVGIS real weather; the cloudless-day share is in each row",
+    "he": "במזג אוויר אמיתי, ייצור החורף נע בין 6% ל־135% מהקיץ. שלושה חודשי חורף כאחוז משלושה חודשי קיץ באותו מקום, מזג אוויר אמיתי לפי PVGIS; האחוז ביום בלי עננים מופיע בכל שורה"
+  }
+}

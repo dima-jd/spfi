@@ -1,0 +1,117 @@
+{
+  "kind": "bars",
+  "max": 40,
+  "title": {
+    "en": "LONGi's cell leads; large modules sit near 29%",
+    "he": "התא של לונג׳י מוביל; מודולים גדולים נמצאים סביב 29%"
+  },
+  "subtitle": {
+    "en": "Perovskite–silicon tandem efficiency by device class, with the uncertainty the tables report",
+    "he": "נצילות טנדם של פרובסקיט וסיליקון לפי סוג מתקן, עם אי־הוודאות שבטבלאות"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "In the efficiency tables, Dec 2026",
+        "he": "בטבלאות הנצילות, דצמבר 2026"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "LONGi research cell",
+            "he": "תא מחקר של לונג'י"
+          },
+          "value": 35.5,
+          "display": {
+            "en": "35.5% ± 1.1 pts",
+            "he": "35.5% ± 1.1 נק׳"
+          },
+          "detail": {
+            "en": "1.003 cm² · ESTI, Apr 2026",
+            "he": "1.003 סמ\"ר · ESTI, אפריל 2026"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "LONGi research module",
+            "he": "מודול מחקר של לונג'י"
+          },
+          "value": 31.6,
+          "display": {
+            "en": "31.6% ± 0.9 pts",
+            "he": "31.6% ± 0.9 נק׳"
+          },
+          "detail": {
+            "en": "1,648.4 cm² · Fraunhofer ISE, Apr 2026",
+            "he": "1,648.4 סמ\"ר · פראונהופר ISE, אפריל 2026"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "LONGi large module",
+            "he": "מודול גדול של לונג'י"
+          },
+          "value": 29.4,
+          "display": {
+            "en": "29.4% ± 0.9 pts",
+            "he": "29.4% ± 0.9 נק׳"
+          },
+          "detail": {
+            "en": "16,766 cm² · Fraunhofer ISE, Nov 2025",
+            "he": "16,766 סמ\"ר · פראונהופר ISE, נובמבר 2025"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Company announcement only",
+        "he": "הודעת חברה בלבד"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Trinasolar large module",
+            "he": "מודול גדול של טרינה סולאר"
+          },
+          "value": 29.2,
+          "display": {
+            "en": "29.2%",
+            "he": "29.2%"
+          },
+          "detail": {
+            "en": "907 W · area not given · TÜV SÜD, according to Trinasolar",
+            "he": "907 ואט · השטח לא צוין · TÜV SÜD, לדברי טרינה סולאר"
+          },
+          "tone": "context",
+          "hollow": true
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Areas are the designated illumination areas in the efficiency tables; the LONGi cell is 1.003 cm². Compare bars of the same class only; no uncertainty was reported for the Trinasolar figure, which is not zero uncertainty.",
+    "he": "השטחים הם שטחי ההארה המוגדרים בטבלאות הנצילות; התא של לונג׳י הוא 1.003 סמ\"ר. יש להשוות רק עמודות מאותו סוג; לנתון של טרינה סולאר לא דווחה אי־ודאות, וזה אינו אומר שהיא אפס."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Green et al., Solar cell efficiency tables, version 69, Joule, Dec 2026; Trinasolar, 9 Jun 2026. Chart: SPFI",
+        "he": "Green ואחרים, טבלאות נצילות תאים סולאריים, גרסה 69, Joule, דצמבר 2026; טרינה סולאר, 9 ביוני 2026. תרשים: SPFI"
+      },
+      "url": "https://doi.org/10.1016/j.joule.2026.102753"
+    }
+  ],
+  "afterParagraph": 5,
+  "id": "tandem-module-record-native-1",
+  "checkedDate": null,
+  "sourceCheckType": "published-table-conversion",
+  "provenance": "converted from the article's published data table, values unchanged (Sam round 187, 29 Dec 2026)",
+  "alt": {
+    "en": "LONGi's cell leads; large modules sit near 29%. Perovskite–silicon tandem efficiency by device class, with the uncertainty the tables report",
+    "he": "התא של לונג׳י מוביל; מודולים גדולים נמצאים סביב 29%. נצילות טנדם של פרובסקיט וסיליקון לפי סוג מתקן, עם אי־הוודאות שבטבלאות"
+  }
+}

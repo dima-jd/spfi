@@ -1,0 +1,333 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Three notices cover almost all the land and value",
+    "he": "שלוש הודעות מכסות כמעט את כל הקרקע והערך"
+  },
+  "subtitle": {
+    "en": "ILA notices of intent to allocate land without a tender, Aug to Nov 2026: area in dunams, and stated value incl. VAT",
+    "he": "הודעות רשות מקרקעי ישראל על כוונה להקצות קרקע בפטור ממכרז, אוגוסט עד נובמבר 2026: שטח בדונמים, ושווי מוצהר כולל מע\"מ"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Area, dunams",
+        "he": "שטח, דונם"
+      },
+      "max": 900,
+      "bars": [
+        {
+          "name": {
+            "en": "Eilot",
+            "he": "אילות"
+          },
+          "value": 251.1,
+          "display": {
+            "en": "251.1",
+            "he": "251.1"
+          },
+          "detail": {
+            "en": "19 Aug 2026 · Use authorisation · no. 4000621074",
+            "he": "19 באוגוסט 2026 · הרשאה לשימוש · מס' 4000621074"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Nir Israel (separate parcel)",
+            "he": "ניר ישראל (חלקה נפרדת)"
+          },
+          "value": 1.0,
+          "display": {
+            "en": "1.0",
+            "he": "1.0"
+          },
+          "detail": {
+            "en": "18 Oct 2026 · Lease without development · no. 4000622910",
+            "he": "18 באוקטובר 2026 · חכירה ללא פיתוח · מס' 4000622910"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Tze'elim",
+            "he": "צאלים"
+          },
+          "value": 882.3,
+          "display": {
+            "en": "882.3",
+            "he": "882.3"
+          },
+          "detail": {
+            "en": "25 Oct 2026 · Development agreement leading to lease · no. 4000623243",
+            "he": "25 באוקטובר 2026 · הסכם פיתוח לחכירה · מס' 4000623243"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Nir Israel",
+            "he": "ניר ישראל"
+          },
+          "value": 1.0,
+          "display": {
+            "en": "1.0",
+            "he": "1.0"
+          },
+          "detail": {
+            "en": "1 Nov 2026 · Lease without development · no. 4000623509",
+            "he": "1 בנובמבר 2026 · חכירה ללא פיתוח · מס' 4000623509"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Rosh Hanikra",
+            "he": "ראש הנקרה"
+          },
+          "value": 4.7,
+          "display": {
+            "en": "4.7",
+            "he": "4.7"
+          },
+          "detail": {
+            "en": "3 Nov 2026 · Use authorisation · no. 4000623712",
+            "he": "3 בנובמבר 2026 · הרשאה לשימוש · מס' 4000623712"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Nahalal",
+            "he": "נהלל"
+          },
+          "value": 1.0,
+          "display": {
+            "en": "1.0",
+            "he": "1.0"
+          },
+          "detail": {
+            "en": "4 Nov 2026 · Use authorisation · no. 4000623793",
+            "he": "4 בנובמבר 2026 · הרשאה לשימוש · מס' 4000623793"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Hazore'im",
+            "he": "הזורעים"
+          },
+          "value": 1.0,
+          "display": {
+            "en": "1.0",
+            "he": "1.0"
+          },
+          "detail": {
+            "en": "10 Nov 2026 · Use authorisation · no. 4000624084",
+            "he": "10 בנובמבר 2026 · הרשאה לשימוש · מס' 4000624084"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Olesh",
+            "he": "עולש"
+          },
+          "value": 1.0,
+          "display": {
+            "en": "1.0",
+            "he": "1.0"
+          },
+          "detail": {
+            "en": "11 Nov 2026 · Lease without development · no. 4000624088",
+            "he": "11 בנובמבר 2026 · חכירה ללא פיתוח · מס' 4000624088"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Magen 1",
+            "he": "מגן 1"
+          },
+          "value": 180.2,
+          "display": {
+            "en": "180.2",
+            "he": "180.2"
+          },
+          "detail": {
+            "en": "15 Nov 2026 · Development agreement leading to lease · no. 4000624331",
+            "he": "15 בנובמבר 2026 · הסכם פיתוח לחכירה · מס' 4000624331"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Kfar Yehoshua",
+            "he": "כפר יהושע"
+          },
+          "value": 0.9,
+          "display": {
+            "en": "0.9",
+            "he": "0.9"
+          },
+          "detail": {
+            "en": "19 Nov 2026 · Use authorisation · no. 4000624617",
+            "he": "19 בנובמבר 2026 · הרשאה לשימוש · מס' 4000624617"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Stated value incl. VAT",
+        "he": "שווי מוצהר כולל מע\"מ"
+      },
+      "max": 34,
+      "bars": [
+        {
+          "name": {
+            "en": "Eilot",
+            "he": "אילות"
+          },
+          "value": 1.713189,
+          "display": {
+            "en": "NIS 1,713,189",
+            "he": "1,713,189 ש\"ח"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Nir Israel (separate parcel)",
+            "he": "ניר ישראל (חלקה נפרדת)"
+          },
+          "value": 0.031736,
+          "display": {
+            "en": "NIS 31,736",
+            "he": "31,736 ש\"ח"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Tze'elim",
+            "he": "צאלים"
+          },
+          "value": 33.366704,
+          "display": {
+            "en": "NIS 33,366,704",
+            "he": "33,366,704 ש\"ח"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Nir Israel",
+            "he": "ניר ישראל"
+          },
+          "value": 0.03177,
+          "display": {
+            "en": "NIS 31,770",
+            "he": "31,770 ש\"ח"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Rosh Hanikra",
+            "he": "ראש הנקרה"
+          },
+          "value": 0.0551,
+          "display": {
+            "en": "NIS 55,100",
+            "he": "55,100 ש\"ח"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Nahalal",
+            "he": "נהלל"
+          },
+          "value": 0.031045,
+          "display": {
+            "en": "NIS 31,045",
+            "he": "31,045 ש\"ח"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Hazore'im",
+            "he": "הזורעים"
+          },
+          "value": 0.046576,
+          "display": {
+            "en": "NIS 46,576",
+            "he": "46,576 ש\"ח"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Olesh",
+            "he": "עולש"
+          },
+          "value": 0.029376,
+          "display": {
+            "en": "NIS 29,376",
+            "he": "29,376 ש\"ח"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Magen 1",
+            "he": "מגן 1"
+          },
+          "value": 5.872693,
+          "display": {
+            "en": "NIS 5,872,693",
+            "he": "5,872,693 ש\"ח"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Kfar Yehoshua",
+            "he": "כפר יהושע"
+          },
+          "value": 0.047093,
+          "display": {
+            "en": "NIS 47,093",
+            "he": "47,093 ש\"ח"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Notices of intent, not signed agreements. Area and value come from each notice's transaction details, checked on 20 Dec 2026; they are not capacity, cost of building or proof of a lease. Plans named in the notices: Tze'elim, National Infrastructure Plan 51; Magen 1, 651-0773119; Eilot, 608-0847293.",
+    "he": "הודעות על כוונה, לא הסכמים חתומים. השטח והשווי לקוחים מפרטי העסקה בכל הודעה, ונבדקו ב-20 בדצמבר 2026; הם אינם הספק, עלות הקמה או הוכחה לחכירה. תכניות שמופיעות בהודעות: צאלים, תת\"ל 51; מגן 1, 651-0773119; אילות, 608-0847293."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Israel Land Authority, notices of intent, Aug to Nov 2026, checked 20 Dec 2026. Chart: SPFI",
+        "he": "רשות מקרקעי ישראל, הודעות כוונה, אוגוסט עד נובמבר 2026, נבדקו ב־20 בדצמבר 2026. תרשים: SPFI"
+      },
+      "url": "https://www.mr.gov.il/ilgstorefront/he/p/4000623243"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "ila-land-records-solar-native-1",
+  "checkedDate": null,
+  "sourceCheckType": "published-table-conversion",
+  "provenance": "converted from the article's published data table, values unchanged (Sam round 187, 29 Dec 2026)",
+  "alt": {
+    "en": "Three notices cover almost all the land and value. ILA notices of intent to allocate land without a tender, Aug to Nov 2026: area in dunams, and stated value incl. VAT",
+    "he": "שלוש הודעות מכסות כמעט את כל הקרקע והערך. הודעות רשות מקרקעי ישראל על כוונה להקצות קרקע בפטור ממכרז, אוגוסט עד נובמבר 2026: שטח בדונמים, ושווי מוצהר כולל מע\"מ"
+  }
+}
