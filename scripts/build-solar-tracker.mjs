@@ -223,7 +223,7 @@ for(const lang of ['en','he']){
 <header><div class="wrap header-row"><a class="brand" href="/${lang}/" aria-label="SPFI"><img class="brand-logo" src="/assets/brand/spfi-logo.svg" alt="SPFI" width="128" height="36"><small>SOLAR PLATFORM<br>FOR ISRAEL</small></a><nav class="hub-nav" aria-label="${lang==='he'?'ניווט':'Navigation'}">${t.nav.map((n,i)=>`<a href="${navHref[i]}">${esc(n)}</a>`).join('')}<a href="/${o}/solar-tracker/" hreflang="${o}" lang="${o}">${t.other}</a></nav></div></header>
 <main id="main" class="wrap tender-main tracker-main" tabindex="-1">
 <section class="calendar-hero tracker-hero"><span class="eyebrow">${esc(t.eyebrow)}</span><h1>${esc(t.title)}</h1><p>${esc(t.lede)}</p>
-<ul class="tracker-meta"><li>${esc(t.updated)}: <time datetime="${src.checkedDate}">${esc(lang==='he'?heDate(src.checkedDate):enDate(src.checkedDate))}</time></li><li>${esc(t.edition)}</li><li><a href="/data/solar-tracker.json">${esc(t.data)}</a></li></ul></section>
+<ul class="tracker-meta"><li>${esc(t.updated)}: <time datetime="${src.checkedDate}">${esc(lang==='he'?heDate(src.checkedDate):enDate(src.checkedDate))}</time></li><li>${esc(t.edition)}</li><li><a href="/data/solar-tracker.json">${esc(t.data)}</a></li><li><a href="${lang==='he'?'https://agripv.spfi.co.il/he/':'https://agripv.spfi.co.il/plans/'}">${lang==='he'?'אטלס האגרו־וולטאי — רשומות תכנון לפי יישוב ומחוז':'AgriPV atlas: planning records by place and district'}</a></li></ul></section>
 <section class="tracker-readings" aria-labelledby="ts-key"><h2 id="ts-key">${esc(t.readingsH)}</h2><ol>${t.readings.map(r=>`<li>${esc(r)}</li>`).join('')}</ol></section>
 ${ch(0)}
 ${sec(0,[1,2])}
