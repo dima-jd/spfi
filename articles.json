@@ -483,8 +483,8 @@
       "he": "אגרו־וולטאי צריך שם בחוק"
     },
     "excerpt": {
-      "en": "The Global Solar Council wants governments to write agrivoltaics into law. Israel is further along than most countries: its national plan sets the farming tests, but the procedure for checking them is still a draft.",
-      "he": "מועצת השמש העולמית קוראת לממשלות להכיר באגרו־וולטאי בחוק. ישראל מתקדמת יותר מרוב המדינות: התוכנית הארצית שלה קובעת את מבחני החקלאות, אבל הנוהל לבדיקתם עדיין בטיוטה."
+      "en": "The Global Solar Council wants governments to write agrivoltaics into law. Israel's national plan already sets the farming tests, but the procedure for checking them is still a draft.",
+      "he": "מועצת השמש העולמית קוראת לממשלות להכיר באגרו־וולטאי בחוק. בישראל התוכנית הארצית כבר קובעת את מבחני החקלאות, אבל הנוהל לבדיקתם עדיין בטיוטה."
     },
     "body": {
       "en": [
@@ -3633,8 +3633,8 @@
     "id": "dimona-edf-financial-close",
     "topic": "industry",
     "title": {
-      "en": "Dimona: Israel's cheapest solar tender, from award to power in 2028",
-      "he": "דימונה: מכרז הסולארי הזול בישראל, מהזכייה ועד חשמל ב-2028"
+      "en": "Dimona: Israel's cheapest solar tender and its road to power",
+      "he": "דימונה: מכרז הסולארי הזול בישראל והדרך להפעלה"
     },
     "excerpt": {
       "en": "EDF won the state's Dimona tender in August 2024 with a price below 6.5 agorot per kWh and closed financing at the end of April 2026. The 265 MW field on about 3,000 dunams is due to produce power in late 2028 or early 2029, without storage. SPFI sets it beside the other state solar tenders.",
@@ -3920,12 +3920,12 @@
       "ramat-beka-land-paid-not-built"
     ],
     "seoTitle": {
-      "en": "Dimona: Israel's cheapest solar tender, from award to power in 2028",
+      "en": "Dimona: Israel's cheapest solar tender and its road to power",
       "he": "דימונה: מכרז הסולארי של EDF והדרך להפעלה"
     },
     "seoDescription": {
-      "en": "EDF won the state's Dimona tender in August 2024 with a price below 6.5 agorot per kWh and closed financing at the end of April 2026. The 265 MW field on about 3,000 dunams is due to produce power in late 2028 or early 2029, without storage. SPFI sets it beside the other state solar tenders.",
-      "he": "EDF זכתה במכרז המדינה בדימונה באוגוסט 2024 במחיר של פחות מ-6.5 אגורות לקוט\"ש וסגרה מימון בסוף אפריל 2026."
+      "en": "EDF won the 265 MW Dimona solar tender in August 2024 at below 6.5 agorot per kWh and closed financing at the end of April 2026. Power is expected in late 2028 or early 2029.",
+      "he": "EDF זכתה במכרז המדינה בדימונה באוגוסט 2024 במחיר של פחות מ-6.5 אגורות לקוט\"ש וסגרה מימון בסוף אפריל 2026. החשמל צפוי בסוף 2028 או בתחילת 2029."
     }
   },
   {
@@ -4528,7 +4528,29 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r289-co2-tanks-bottling-plant.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Carbon dioxide tanks beside drink pallets at a bottling plant",
+          "he": "מכלי פחמן דו־חמצני לצד משטחי משקאות במפעל מילוי"
+        },
+        "caption": {
+          "en": "Carbon dioxide tanks at a drinks bottling plant on Cape Cod, Massachusetts, July 2011. Illustrative photo of industrial CO₂ storage: not an Energy Dome battery and not the Ottana site. SPFI found no photo of an Energy Dome plant that it may republish.",
+          "he": "מכלי פחמן דו־חמצני במפעל למילוי משקאות בקייפ קוד, מסצ'וסטס, יולי 2011. צילום להמחשה של אחסון CO₂ בתעשייה: לא סוללת Energy Dome ולא האתר באוטאנה. SPFI לא מצאה צילום של מתקן Energy Dome שמותר לפרסם מחדש."
+        },
+        "credit": "Kevin Rutherford (Ktr101) / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carbon_dioxide_tanks.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence read from the Commons metadata saved by SPFI's researcher on 30 Dec 2026; resized for the web, not cropped"
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      }
+    ],
     "charts": [
       {
         "dataPath": "/assets/chart-data/energy-dome-co2-battery-sardinia-ireland-native-1.json",
@@ -5058,7 +5080,11 @@
           "he": "."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Farming under uncertainty: what an Israeli farm should measure",
+      "he": "חקלאות בתנאי אי־ודאות: מה משק בישראל צריך למדוד"
+    }
   },
   {
     "id": "feeder-last-kilowatt-allocation",
@@ -16540,8 +16566,8 @@
       "publish-the-megawatts"
     ],
     "seoDescription": {
-      "en": "On 17 December an Australian planning commission approved a 200 MW solar farm with a battery on grazing land. The headline said approved. The consent says much more: where woodland may be cleared, what must happen before the battery is built, what the farm must keep doing, and what the company must publish. SPFI reads it clause by clause and sets it next to what an approved record in Israel's AgriPV plan register can tell you.",
-      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה על אדמת מרעה. הכותרת אמרה אושר."
+      "en": "An Australian commission approved a 200 MW solar farm with a battery on 17 December. SPFI reads what the consent binds, clause by clause, beside Israel's AgriPV plan register.",
+      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה. SPFI קוראת מה ההיתר מחייב, סעיף אחר סעיף, לצד מאגר תוכניות האגרו־וולטאיקה בישראל."
     }
   },
   {
