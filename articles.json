@@ -4900,8 +4900,9 @@
         "Water use needs the same care. In its preliminary figures for 2024, the Central Bureau of Statistics puts agriculture's water at 1,313 million cubic metres: 449 million of fresh water and 864 million of marginal water, which includes Shafdan water, other treated wastewater, brackish water and floodwater. A farm meter records the water applied. The UN's Food and Agriculture Organization warns that using less at the field does not always free the same amount for others, because part of the water would have flowed back to a river or an aquifer.",
         "Sustainability is broader than water. The FAO's method for the UN indicator on productive and sustainable agriculture, SDG 2.4.1, uses 11 sub-indicators, from farm output value per hectare and net income to soil degradation, water availability, fertiliser and pesticide use, biodiversity, wages, food insecurity and secure land tenure. Because farm data is scarce, an interim version uses seven of them from national statistics. A farm dashboard is not that indicator. As a starting point, SPFI suggests logging, for each field, saleable yield, water applied, pumping energy, soil moisture and salinity, income after costs and how each varies between years, with the date and the meter or sensor behind every number.",
         "Agrivoltaics makes this harder, because panels change the light, heat and water in the field. In a 2021 test inside an operating solar farm in the Negev, Evyatar Erell and colleagues found that partly shaded plots used 24% to 30% less irrigation water while plants were establishing and 7% to 11% less in midsummer. The plants under the panels produced about 60% of the biomass of those in full sun, and the plots' land equivalent ratio was 1.67. These were low ground-cover plants, not food crops, and shade does not always mean less water. In a May 2026 preprint, not yet peer reviewed, Dafna Eliyahou and Giora Rytwo measured higher daytime evapotranspiration under simulated panel shade than in full sun, in a plum orchard at Ayelet HaShahar and a nectarine orchard at Yiftah, along with higher CO₂ uptake. A potato study from Bar-Ilan University, published in October 2026, ran four experiments under panels between October 2023 and April 2026, but compared yields with an external benchmark of 0.9 kg per plant rather than with an open-field crop grown alongside.",
+        "Panels have a heat problem of their own. At Fraunhofer ISE's test site at Sde Boqer in the Negev, the average maximum power of one reference silicon module fell by 12.5 W, or 9.8%, during a heatwave from 14 to 22 May 2020, compared with the days before, according to a December 2025 report by the IEA's PV programme. That is one module in one event, not an annual or national loss. Other studies measure different things. A 2026 study of three monitored plants on the Iberian Peninsula found a largest daily loss of 17.59% during heatwaves, and a Los Angeles installer's data on 215 home systems shows 1.2% to 6.5% less output per unit of sunlight across ten heatwaves from 2022 to 2026. For an agrivoltaic trial, recording module temperature and output beside the crop measurements is the way to tell whether the shade helps the crop, the panels, or both.",
         "Two coming meetings will add evidence. The Volcani Institute's agricultural modelling seminar on 14 January 2027 lists a talk at 12:10 by Helena Vitoshkin on how spectrally splitting agrivoltaic collectors affect crop yield. The Technion's 15th Dahlia Greidinger International Symposium, in Haifa on 1 to 3 March 2027, covers climate-resilient and precision agriculture, digital tools and sustainability assessment; abstracts are due on 10 January. Both are scheduled events, not results.",
-        "What SPFI does not know yet: how the rest of the winter will compare with the 21 December forecast, which the Water Authority will review in January; whether shade under working panels saves or costs water in Israeli orchards; whether weekly zoning pays on Israeli farms beyond the one Gilat trial; how many Israeli farms already record yield, water and energy together for each field; and what the January and March meetings will report."
+        "What SPFI does not know yet: how the rest of the winter will compare with the 21 December forecast, which the Water Authority will review in January; whether shade under working panels saves or costs water in Israeli orchards; whether weekly zoning pays on Israeli farms beyond the one Gilat trial; how many Israeli farms already record yield, water and energy together for each field; how much heat costs a working agrivoltaic system in Israel over a whole year; and what the January and March meetings will report."
       ],
       "he": [
         "ב־21 בדצמבר פרסמה רשות המים את התחזית שלה לחורף 2026/27, והיא עלתה לאתר הרשות יומיים אחר כך. הגשם באזורים שמזינים את מערכת המים הארצית צפוי להגיע לכ־101% מהממוצע הרב־שנתי, אבל הרשות ממליצה להיערך למילוי חוזר של מקורות המים הטבעיים בשיעור של כ־80% עד 90% בלבד מהממוצע שלהם. העונה נפתחה בעוצמה: עד 15 בדצמבר ירדו באזורים האלה כ־159% מהממוצע לתקופה, ורובם בשנים־עשר ימי גשם בין 29 בנובמבר ל־10 בדצמבר. גשם ומילוי חוזר אינם אותו דבר: בעונה הקודמת, מציינת הרשות, הגשם היה קרוב לממוצע אבל המילוי החוזר הגיע לכ־70% בלבד. שני הנתונים החדשים הם תחזיות, ונמדדים מול שני ממוצעים שונים, והרשות מתכננת בחינה מלאה יותר בינואר.",
@@ -4912,8 +4913,9 @@
         "גם שימוש במים דורש את אותה זהירות. בנתונים המוקדמים ל־2024 מעריכה הלשכה המרכזית לסטטיסטיקה את המים בחקלאות ב־1,313 מיליון מ״ק: 449 מיליון מים שפירים ו־864 מיליון מים שוליים, ובהם מי שפד״ן, קולחים אחרים, מים מליחים ומי שיטפונות. מד המים במשק רושם את המים שהושקו. ארגון המזון והחקלאות של האו״ם (FAO) מזהיר ששימוש מופחת בשדה לא תמיד משחרר את אותה כמות לאחרים, כי חלק מהמים היו חוזרים לנחל או לאקוויפר.",
         "קיימות רחבה יותר ממים. השיטה של FAO למדד האו״ם לחקלאות יצרנית ובת־קיימא, SDG 2.4.1, משתמשת ב־11 מדדי משנה, מערך התוצרת לדונם והכנסה נטו ועד הידרדרות קרקע, זמינות מים, שימוש בדשנים ובחומרי הדברה, מגוון ביולוגי, שכר, אי־ביטחון תזונתי וזכויות בקרקע. מאחר שנתונים ממשקים מעטים, גרסת ביניים משתמשת בשבעה מהם מתוך סטטיסטיקה לאומית. לוח מחוונים של משק אינו המדד הזה. כנקודת פתיחה, SPFI מציעה לרשום לכל שדה יבול שיווקי, מים שהושקו, אנרגיה לשאיבה, לחות ומליחות קרקע, הכנסה אחרי עלויות ואת השונות של כל אחד מהם בין שנים, עם התאריך והמד או החיישן שמאחורי כל מספר.",
         "אגרו־וולטאי מקשה על כך, כי הפאנלים משנים את האור, החום והמים בשדה. בניסוי מ־2021 בתוך מתקן סולארי פעיל בנגב מצאו אביתר ארל ועמיתיו שחלקות מוצלות חלקית השתמשו ב־24% עד 30% פחות מי השקיה בזמן התבססות הצמחים, וב־7% עד 11% פחות באמצע הקיץ. הצמחים מתחת לפאנלים הניבו כ־60% מהביומסה של צמחים בשמש מלאה, ויחס שקילות הקרקע של החלקות היה 1.67. אלה היו צמחי כיסוי נמוכים, לא גידולי מזון, וצל אינו תמיד פחות מים. בטיוטת מאמר ממאי 2026, שעוד לא עברה ביקורת עמיתים, מדדו דפנה אליהו וגיורא ריטבו אידוי־דיות גבוה יותר בשעות היום בצל של פאנלים מדומים מאשר בשמש מלאה, במטע שזיפים באיילת השחר ובמטע נקטרינות ביפתח, לצד קליטת CO₂ גבוהה יותר. מחקר על תפוחי אדמה מאוניברסיטת בר־אילן, שפורסם באוקטובר 2026, כלל ארבעה ניסויים מתחת לפאנלים בין אוקטובר 2023 לאפריל 2026, אבל השווה את היבול לערך ייחוס חיצוני של 0.9 ק״ג לצמח ולא לגידול בשטח פתוח לצדו.",
+        "גם לפאנלים יש בעיית חום משלהם. באתר הניסויים של מכון פראונהופר ISE בשדה בוקר שבנגב, ההספק המרבי הממוצע של מודול סיליקון אחד ששימש לייחוס ירד ב־12.5 ואט, או 9.8%, במהלך גל החום של 14–22 במאי 2020, לעומת הימים שלפניו, לפי דוח מדצמבר 2025 של תוכנית ה־PV של סוכנות האנרגיה הבינלאומית. זו מדידה של מודול אחד באירוע אחד, לא הפסד שנתי או ארצי. מחקרים אחרים מודדים דברים אחרים. מחקר מ־2026 על שלושה מתקנים מנוטרים בחצי האי האיברי מצא שההפסד היומי הגדול ביותר בגלי חום היה 17.59%, ונתונים של מתקין מלוס אנג'לס על 215 מערכות ביתיות מראים תפוקה נמוכה ב־1.2% עד 6.5% ליחידת קרינת שמש בעשרה גלי חום בין 2022 ל־2026. בניסוי אגרו־וולטאי, רישום טמפרטורת המודולים והתפוקה שלהם לצד מדידות הגידול הוא הדרך לדעת אם הצל עוזר לגידול, לפאנלים, או לשניהם.",
         "שני כנסים קרובים יוסיפו ראיות. בסמינר המידול החקלאי של מכון וולקני ב־14 בינואר 2027 רשומה בשעה 12:10 הרצאה של הלנה ויטושקין על השפעת קולטים אגרו־וולטאיים מפצלי ספקטרום על יבול. הסימפוזיון הבינלאומי ה־15 ע״ש דליה גריידינגר בטכניון, בחיפה ב־1 עד 3 במרץ 2027, עוסק בחקלאות עמידה לאקלים ובחקלאות מדייקת, בכלים דיגיטליים ובהערכת קיימות; תקצירים יש להגיש עד 10 בינואר. שני האירועים מתוכננים, ואינם תוצאות.",
-        "מה SPFI עוד לא יודעת: איך יתפתח המשך החורף לעומת התחזית מ־21 בדצמבר, שרשות המים תבחן בינואר; אם צל של פאנלים פעילים חוסך מים או מוסיף צריכה במטעים בישראל; אם אזורי ניהול שבועיים משתלמים במשקים בישראל מעבר לניסוי האחד בגילת; כמה משקים בישראל כבר רושמים יבול, מים ואנרגיה יחד לכל שדה; ומה ידווחו הכנסים בינואר ובמרץ."
+        "מה SPFI עוד לא יודעת: איך יתפתח המשך החורף לעומת התחזית מ־21 בדצמבר, שרשות המים תבחן בינואר; אם צל של פאנלים פעילים חוסך מים או מוסיף צריכה במטעים בישראל; אם אזורי ניהול שבועיים משתלמים במשקים בישראל מעבר לניסוי האחד בגילת; כמה משקים בישראל כבר רושמים יבול, מים ואנרגיה יחד לכל שדה; כמה עולה החום למערכת אגרו־וולטאית פעילה בישראל לאורך שנה שלמה; ומה ידווחו הכנסים בינואר ובמרץ."
       ]
     },
     "type": {
@@ -4969,6 +4971,18 @@
       {
         "url": "https://www.preprints.org/manuscript/202605.1890",
         "name": "Eliyahou and Rytwo — evapotranspiration and CO₂ flux under simulated agrivoltaic shading in plum and nectarine orchards, Preprints.org, 27 May 2026 (not peer reviewed)"
+      },
+      {
+        "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-T13-33-2025-REPORT-Extreme-Weather-Impacts.pdf#page=48",
+        "name": "IEA PVPS Task 13 — Operational and Economic Impacts of Extreme Weather on PV Power Plants (T13-33:2025), Dec 2025, section 6.3 and Figure 28"
+      },
+      {
+        "url": "https://doi.org/10.1108/IJCCSM-09-2025-0305",
+        "name": "Pereira et al. — Analysis of photovoltaic power plant resilience under Iberian heatwaves, IJCCSM 18(1), 2026"
+      },
+      {
+        "url": "https://cali-energy.com/research/heat-wave-solar-output-los-angeles",
+        "name": "Cali Energy — heat waves and rooftop solar output in Los Angeles, updated 15 Oct 2026 (installer's own data)"
       },
       {
         "url": "https://www.agri.gov.il/wp-content/uploads/2026/10/Agriculture-Modeling-Seminar-3.pdf",
@@ -5058,11 +5072,21 @@
           "he": "שני שלישים ממי החקלאות הם כבר מים שוליים"
         },
         "kind": "stack"
+      },
+      {
+        "dataPath": "/assets/chart-data/farming-under-uncertainty-what-to-measure-native-4.json",
+        "id": "farming-under-uncertainty-what-to-measure-native-4",
+        "afterParagraph": 8,
+        "title": {
+          "en": "Heatwave losses: three different measures",
+          "he": "הפסדים בגלי חום: שלושה מדדים שונים"
+        },
+        "kind": "figures"
       }
     ],
     "toolLinks": [
       {
-        "afterParagraph": 9,
+        "afterParagraph": 10,
         "url": {
           "en": "/en/solar-events/",
           "he": "/he/solar-events/"
