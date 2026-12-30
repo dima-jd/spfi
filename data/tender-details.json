@@ -1,0 +1,895 @@
+{
+ "checkedDate": "2026-12-30",
+ "timezone": "Asia/Jerusalem",
+ "tenders": [
+  {
+   "id": "sderot-34-2026",
+   "slug": "sderot-34-2026",
+   "tenderNumber": "34/2026",
+   "issuer": {
+    "en": "Economic Development Company of Sderot Ltd.",
+    "he": "החברה הכלכלית לפיתוח שדרות בע״מ",
+    "url": "https://www.hakal.org.il/"
+   },
+   "place": {
+    "en": "Sderot",
+    "he": "שדרות"
+   },
+   "title": {
+    "en": "Solar, storage and canopy tender in Sderot — 34/2026",
+    "he": "מכרז סולארי, אגירה וקירוי בשדרות — 34/2026"
+   },
+   "description": {
+    "en": "Sderot's public EPC framework 34/2026: bid deadline 14 January 2027, 12:00; scope, fees, current documents and checked changes.",
+    "he": "מכרז 34/2026 של החברה הכלכלית לפיתוח שדרות: מועדים, היקף, דמי רכישה וערבות למתקנים סולאריים, אגירה וקירוי. הגשת הצעות עד 14 בינואר 2027 ב־12:00."
+   },
+   "noticeName": {
+    "en": "Public tender 34/2026: EPC framework for solar, storage and canopies",
+    "he": "מכרז פומבי 34/2026: מכרז קבלנות EPC לתכנון, אספקה, הקמה ותחזוקה של מתקנים פוטו־וולטאיים, אגירה וקירוי"
+   },
+   "datePublished": "2026-12-24",
+   "deadline": "2027-01-14T12:00:00+02:00",
+   "officialListing": "https://www.hakal.org.il/bids/44/",
+   "documents": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf",
+   "article": "sderot-tel-aviv-two-ways-city-buys-solar",
+   "articleLink": {
+    "en": "Read SPFI reporting: Sderot buys the solar systems. Tel Aviv buys a discount on its power bill",
+    "he": "לכתבה ב־SPFI: שדרות קונה את המערכות הסולאריות. תל אביב קונה הנחה בחשבון החשמל"
+   },
+   "calendarRefs": [
+    "34/2026"
+   ],
+   "milestones": [
+    {
+     "id": "s-pub",
+     "kind": "publication",
+     "datetime": "2026-12-24T09:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Publication and start of document sales",
+      "he": "פרסום ותחילת מכירת מסמכי המכרז"
+     },
+     "source": "S2",
+     "where": {
+      "en": "Table A, p.3",
+      "he": "טבלה א׳, עמ׳ 3"
+     },
+     "status": "current",
+     "note": {
+      "en": "The issuer’s tender page shows the notice posted at 14:09 the same day.",
+      "he": "בדף המכרז באתר החברה מופיע מועד הפרסום 14:09 באותו יום."
+     }
+    },
+    {
+     "id": "s-tour",
+     "kind": "tour-booking",
+     "datetime": "2027-01-03T15:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day to book the mandatory personal digital tour",
+      "he": "מועד אחרון לתיאום סיור דיגיטלי אישי (חובה)"
+     },
+     "source": "S2",
+     "where": {
+      "en": "Table A, p.3; §2.1, p.8",
+      "he": "טבלה א׳, עמ׳ 3; סעיף 2.1, עמ׳ 8"
+     },
+     "status": "current"
+    },
+    {
+     "id": "s-q",
+     "kind": "questions",
+     "datetime": "2027-01-04T15:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day for clarification questions",
+      "he": "מועד אחרון להגשת שאלות הבהרה"
+     },
+     "source": "S2",
+     "where": {
+      "en": "Table A, p.3; §2.1, p.8",
+      "he": "טבלה א׳, עמ׳ 3; סעיף 2.1, עמ׳ 8"
+     },
+     "status": "current",
+     "note": {
+      "en": "The cover notice on p.2 gives 31 December at 15:00. The tender says its timetable governs, so 4 January is the date in force.",
+      "he": "בהודעה שבעמ׳ 2 מופיע 31 בדצמבר ב־15:00. לפי המכרז לוח הזמנים הוא הקובע, ולכן המועד בתוקף הוא 4 בינואר."
+     }
+    },
+    {
+     "id": "s-docs",
+     "kind": "purchase-cutoff",
+     "datetime": "2027-01-10",
+     "precision": "date",
+     "label": {
+      "en": "Last day to buy the tender documents",
+      "he": "מועד אחרון לרכישת מסמכי המכרז"
+     },
+     "source": "S2",
+     "where": {
+      "en": "Table A, p.3",
+      "he": "טבלה א׳, עמ׳ 3"
+     },
+     "status": "current"
+    },
+    {
+     "id": "s-bid",
+     "kind": "bid-deadline",
+     "datetime": "2027-01-14T12:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Bids due by hand, and envelopes opened",
+      "he": "הגשת הצעות ידנית ופתיחת מעטפות"
+     },
+     "source": "S2",
+     "where": {
+      "en": "Table A, p.3; issuer tender page",
+      "he": "טבלה א׳, עמ׳ 3; דף המכרז באתר החברה"
+     },
+     "status": "current",
+     "note": {
+      "en": "Bids are delivered by hand to the company’s offices in Sderot.",
+      "he": "ההצעות מוגשות ידנית במשרדי החברה בשדרות."
+     }
+    }
+   ],
+   "scope": [
+    {
+     "label": {
+      "en": "What is bought",
+      "he": "מה נרכש"
+     },
+     "value": {
+      "en": "A framework of contractors for four chapters of work: solar systems, battery storage, maintenance, and steel canopies over car parks and sports fields that would carry panels. Up to three contractors per chapter.",
+      "he": "מכרז מסגרת של קבלנים לארבעה פרקי עבודה: מתקנים סולאריים, אגירה בסוללות, תחזוקה וקירוי פלדה לחניונים ולמגרשי ספורט שיישא פאנלים. עד שלושה קבלנים בכל פרק."
+     },
+     "source": "S2",
+     "where": {
+      "en": "§1.1, p.6",
+      "he": "סעיף 1.1, עמ׳ 6"
+     }
+    },
+    {
+     "label": {
+      "en": "Indicative size",
+      "he": "היקף משוער"
+     },
+     "value": {
+      "en": "About 15.6 MW of solar and 62,000 m² of canopies (49,000 m² low, 13,000 m² high). The tender calls it installed capacity but does not say whether it is DC or AC.",
+      "he": "כ־15.6 מגה־ואט סולארי ו־62,000 מ״ר קירוי (49,000 מ״ר נמוך ו־13,000 מ״ר גבוה). המכרז מכנה זאת הספק מותקן, אך אינו מציין אם מדובר ב־DC או ב־AC."
+     },
+     "source": "S2",
+     "where": {
+      "en": "§1.4, p.6",
+      "he": "סעיף 1.4, עמ׳ 6"
+     },
+     "basis": {
+      "en": "Estimate only, not an order or installed capacity",
+      "he": "היקף משוער בלבד, לא היקף מוזמן או מותקן"
+     }
+    },
+    {
+     "label": {
+      "en": "Indicative value",
+      "he": "שווי משוער"
+     },
+     "value": {
+      "en": "An estimated ₪130 million. The company says it cannot fund all of it and may buy about ₪90 million by the end of 2027, an estimate it calls non-binding. No minimum volume is promised.",
+      "he": "כ־130 מיליון ש״ח בהערכה. החברה כותבת שאין בידה מקורות למימון הכול, ושעד סוף 2027 תוכל לרכוש בכ־90 מיליון ש״ח, הערכה שאינה מחייבת. אין התחייבות להיקף מינימלי."
+     },
+     "source": "S2",
+     "where": {
+      "en": "§§1.4–1.5, p.6",
+      "he": "סעיפים 1.4–1.5, עמ׳ 6"
+     },
+     "basis": {
+      "en": "Estimate, not an award value",
+      "he": "הערכה, לא שווי זכייה"
+     }
+    },
+    {
+     "label": {
+      "en": "Storage",
+      "he": "אגירה"
+     },
+     "value": {
+      "en": "The storage annex lists seven sites with 5,981 kWh between them, 657 to 900 kWh each. It gives no power rating in MW.",
+      "he": "נספח האגירה מונה שבעה אתרים עם 5,981 קוט״ש בסך הכול, בין 657 ל־900 קוט״ש באתר. אין בו הספק במגה־ואט."
+     },
+     "source": "S2",
+     "where": {
+      "en": "p.129",
+      "he": "עמ׳ 129"
+     }
+    },
+    {
+     "label": {
+      "en": "How winners are chosen",
+      "he": "אופן הבחירה"
+     },
+     "value": {
+      "en": "Price 70 points, quality 30. When a site is ready, framework contractors quote no more than their tender price, and the cheapest gets the design order.",
+      "he": "מחיר 70 נקודות ואיכות 30. כשאתר מוכן, קבלני המסגרת מגישים הצעה שאינה עולה על מחיר המכרז, והזולה מקבלת את הזמנת התכנון."
+     },
+     "source": "S2",
+     "where": {
+      "en": "§§14.2–14.3, pp.22–24; pp.2–9",
+      "he": "סעיפים 14.2–14.3, עמ׳ 22–24; עמ׳ 2–9"
+     }
+    },
+    {
+     "label": {
+      "en": "Contract term",
+      "he": "תקופת ההתקשרות"
+     },
+     "value": {
+      "en": "Three years with extension options, five years in total by the tender’s own count. The clause is not consistent about how many extension periods there are.",
+      "he": "שלוש שנים עם אפשרויות הארכה, חמש שנים בסך הכול לפי ספירת המכרז עצמו. הסעיף אינו עקבי בשאלה כמה תקופות הארכה יש."
+     },
+     "source": "S2",
+     "where": {
+      "en": "§4.1, p.10",
+      "he": "סעיף 4.1, עמ׳ 10"
+     }
+    },
+    {
+     "label": {
+      "en": "Fees and guarantee",
+      "he": "דמי רכישה וערבות"
+     },
+     "value": {
+      "en": "Documents ₪1,000, non-refundable. Bid guarantee ₪10,000, an autonomous bank guarantee valid until 13 April 2027.",
+      "he": "מסמכי המכרז 1,000 ש״ח, שאינם מוחזרים. ערבות הצעה של 10,000 ש״ח, ערבות בנקאית אוטונומית בתוקף עד 13 באפריל 2027."
+     },
+     "source": "S2",
+     "where": {
+      "en": "p.2; Table A, p.3",
+      "he": "עמ׳ 2; טבלה א׳, עמ׳ 3"
+     }
+    }
+   ],
+   "changes": [],
+   "changesNone": {
+    "en": "The issuer’s tender page linked only the original tender document when SPFI checked it on 30 December 2026.",
+    "he": "בבדיקת SPFI ב־30 בדצמבר 2026 קושר בדף המכרז באתר החברה רק מסמך המכרז המקורי."
+   },
+   "award": {
+    "en": "No public award verified as of 30 December 2026. The tender sets no date for publishing the result; §18 (p.28) covers the notice to winners and §19.1 (p.30) the right of other bidders to inspect the record.",
+    "he": "נכון ל־30 בדצמבר 2026, לא אותרה הודעת זכייה פומבית מאומתת. המכרז אינו קובע מועד לפרסום התוצאה; סעיף 18 (עמ׳ 28) עוסק בהודעה לזוכים, וסעיף 19.1 (עמ׳ 30) בזכות העיון של מציעים שלא זכו."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "url": "https://www.hakal.org.il/bids/44/",
+     "name": {
+      "en": "Issuer tender page, Economic Development Company of Sderot (Hebrew)",
+      "he": "דף המכרז באתר החברה הכלכלית לפיתוח שדרות"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "S2",
+     "url": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf",
+     "name": {
+      "en": "Tender 34/2026, full document (Hebrew, 220 pages)",
+      "he": "מכרז 34/2026, המסמך המלא (220 עמודים)"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "rahat-14-2026",
+   "slug": "rahat-14-2026",
+   "tenderNumber": "14/2026",
+   "issuer": {
+    "en": "Rahat Economic Company (2015) Ltd.",
+    "he": "החברה הכלכלית רהט (2015) בע״מ",
+    "url": "https://ecrahat.com/"
+   },
+   "place": {
+    "en": "Rahat",
+    "he": "רהט"
+   },
+   "title": {
+    "en": "Rahat PVT solar roof tender — 14/2026",
+    "he": "מכרז רהט 14/2026: גג סולארי לחשמל ומים חמים"
+   },
+   "description": {
+    "en": "Rahat's PVT framework 14/2026, up to 200 kWp, starting at the Al-Ghadir country club. Bids due 10 January 2027, 15:00; dates, documents and award updates.",
+    "he": "מכרז מסגרת 14/2026 של החברה הכלכלית רהט למערכת PVT עד 200 קילוואט־שיא, החל מגג קאנטרי אל־ע׳דיר. הגשה עד 10 בינואר 2027 ב־15:00."
+   },
+   "noticeName": {
+    "en": "Public framework tender 14/2026: PVT solar system",
+    "he": "מכרז פומבי מסגרת 14/2026: מערכת סולארית בטכנולוגיית PVT"
+   },
+   "datePublished": "2026-12-16",
+   "deadline": "2027-01-10T15:00:00+02:00",
+   "officialListing": "https://ecrahat.com/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+   "documents": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+   "article": "rahat-pvt-solar-heat-power-tender",
+   "articleLink": {
+    "en": "Read SPFI reporting: Rahat tenders a solar roof that makes both power and hot water",
+    "he": "לכתבה ב־SPFI: רהט יוצאת למכרז על גג סולארי שמייצר גם חשמל וגם מים חמים"
+   },
+   "calendarRefs": [
+    "14/2026"
+   ],
+   "milestones": [
+    {
+     "id": "r-pub",
+     "kind": "publication",
+     "datetime": "2026-12-16T09:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Publication and start of document sales",
+      "he": "פרסום ותחילת מכירת מסמכי המכרז"
+     },
+     "source": "R2",
+     "where": {
+      "en": "timetable, p.5; issuer tender page",
+      "he": "לוח הזמנים, עמ׳ 5; דף המכרזים באתר החברה"
+     },
+     "status": "current"
+    },
+    {
+     "id": "r-tour",
+     "kind": "tour",
+     "datetime": "2026-12-31T11:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Contractors’ tour at the Al-Ghadir country club",
+      "he": "סיור קבלנים בקאנטרי אל־ע׳דיר"
+     },
+     "source": "R2",
+     "where": {
+      "en": "timetable, pp.5–6; §9.2",
+      "he": "לוח הזמנים, עמ׳ 5–6; סעיף 9.2"
+     },
+     "status": "current",
+     "note": {
+      "en": "The tender calls attendance optional.",
+      "he": "לפי המכרז ההשתתפות בסיור אינה חובה."
+     }
+    },
+    {
+     "id": "r-docs",
+     "kind": "purchase-cutoff",
+     "datetime": "2027-01-03T13:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day to buy the tender documents",
+      "he": "מועד אחרון לרכישת מסמכי המכרז"
+     },
+     "source": "R2",
+     "where": {
+      "en": "timetable, p.5",
+      "he": "לוח הזמנים, עמ׳ 5"
+     },
+     "status": "current"
+    },
+    {
+     "id": "r-reg",
+     "kind": "registration",
+     "datetime": "2027-01-04T14:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day to register in advance",
+      "he": "מועד אחרון להרשמה מראש"
+     },
+     "source": "R2",
+     "where": {
+      "en": "timetable, p.5; §§9.2.2–9.2.3",
+      "he": "לוח הזמנים, עמ׳ 5; סעיפים 9.2.2–9.2.3"
+     },
+     "status": "current",
+     "note": {
+      "en": "One clause makes registration mandatory and another lets the tour count instead. Registering covers both readings.",
+      "he": "סעיף אחד קובע שההרשמה חובה, וסעיף אחר מסתפק בהשתתפות בסיור. הרשמה עונה על שתי הקריאות."
+     }
+    },
+    {
+     "id": "r-q",
+     "kind": "questions",
+     "datetime": "2027-01-04T14:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day for clarification questions",
+      "he": "מועד אחרון להגשת שאלות הבהרה"
+     },
+     "source": "R2",
+     "where": {
+      "en": "timetable, p.5",
+      "he": "לוח הזמנים, עמ׳ 5"
+     },
+     "status": "current"
+    },
+    {
+     "id": "r-bid",
+     "kind": "bid-deadline",
+     "datetime": "2027-01-10T15:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Bids due in the tender box",
+      "he": "הגשת הצעות לתיבת המכרזים"
+     },
+     "source": "R2",
+     "where": {
+      "en": "timetable, p.5; issuer tender page",
+      "he": "לוח הזמנים, עמ׳ 5; דף המכרזים באתר החברה"
+     },
+     "status": "current"
+    }
+   ],
+   "scope": [
+    {
+     "label": {
+      "en": "What is bought",
+      "he": "מה נרכש"
+     },
+     "value": {
+      "en": "One contractor to design, supply, build, operate, connect and maintain a PVT system: panels that make electricity while water behind them collects heat. The price includes the heating system and heat storage.",
+      "he": "קבלן אחד לתכנון, אספקה, הקמה, הפעלה, חיבור ותחזוקה של מערכת PVT: פאנלים שמייצרים חשמל בזמן שמים מאחוריהם אוספים חום. המחיר כולל את מערכת החימום ואגירת החום."
+     },
+     "source": "R2",
+     "where": {
+      "en": "§§1.1, 1.4, p.8",
+      "he": "סעיפים 1.1, 1.4, עמ׳ 8"
+     }
+    },
+    {
+     "label": {
+      "en": "Site",
+      "he": "אתר"
+     },
+     "value": {
+      "en": "First named site: the roof of the Al-Ghadir country club in Rahat. Other sites owned by the municipality or the company may be added.",
+      "he": "האתר הראשון: גג קאנטרי אל־ע׳דיר ברהט. אפשר להוסיף אתרים אחרים של העירייה או של החברה."
+     },
+     "source": "R2",
+     "where": {
+      "en": "§1.1, p.8",
+      "he": "סעיף 1.1, עמ׳ 8"
+     }
+    },
+    {
+     "label": {
+      "en": "Size",
+      "he": "היקף"
+     },
+     "value": {
+      "en": "Up to 200 kWp in total, which the tender writes as “200 KWp AC” under a tariff arrangement. Work is ordered in stages, only when budget is available, and no estimated value is given.",
+      "he": "עד 200 קילוואט־שיא בסך הכול, שהמכרז מציין כ־“200 KWp AC” בהסדרה תעריפית. העבודה תוזמן בשלבים ורק כשיש תקציב, ואין במכרז אומדן שווי."
+     },
+     "source": "R2",
+     "where": {
+      "en": "§§1.1, 1.5, p.8",
+      "he": "סעיפים 1.1, 1.5, עמ׳ 8"
+     },
+     "basis": {
+      "en": "Ceiling, not a guaranteed order",
+      "he": "תקרה, לא הזמנה מובטחת"
+     }
+    },
+    {
+     "label": {
+      "en": "How the winner is chosen",
+      "he": "אופן הבחירה"
+     },
+     "value": {
+      "en": "Price 70%, quality 30%.",
+      "he": "מחיר 70%, איכות 30%."
+     },
+     "source": "R2",
+     "where": {
+      "en": "§15.2.2.2, p.29",
+      "he": "סעיף 15.2.2.2, עמ׳ 29"
+     }
+    },
+    {
+     "label": {
+      "en": "Contract term",
+      "he": "תקופת ההתקשרות"
+     },
+     "value": {
+      "en": "24 months with four optional one-year extensions. Maintenance runs 24 months plus one year of defect liability.",
+      "he": "24 חודשים עם ארבע אופציות הארכה של שנה. התחזוקה נמשכת 24 חודשים ועוד שנת בדק."
+     },
+     "source": "R2",
+     "where": {
+      "en": "§5.4, p.12; §1.4, p.8",
+      "he": "סעיף 5.4, עמ׳ 12; סעיף 1.4, עמ׳ 8"
+     }
+    },
+    {
+     "label": {
+      "en": "Who can bid",
+      "he": "תנאי סף"
+     },
+     "value": {
+      "en": "Contractor classification 160 or 191; at least 200 kW of systems built or maintained since 2022 for at least two clients; annual turnover of at least ₪1 million; a team with a water-heating consultant beside electrical and structural engineers.",
+      "he": "סיווג קבלני 160 או 191; לפחות 200 קילוואט של מערכות שהוקמו או תוחזקו מאז 2022 עבור שני לקוחות לפחות; מחזור שנתי של מיליון ש״ח לפחות; צוות שכולל יועץ חימום מים לצד מהנדסי חשמל וקונסטרוקציה."
+     },
+     "source": "R2",
+     "where": {
+      "en": "§§12.2.1, 12.2.4, 12.4.1, pp.21–22",
+      "he": "סעיפים 12.2.1, 12.2.4, 12.4.1, עמ׳ 21–22"
+     }
+    },
+    {
+     "label": {
+      "en": "Fees and guarantee",
+      "he": "דמי רכישה וערבות"
+     },
+     "value": {
+      "en": "Documents ₪1,500 including VAT, non-refundable. Bid guarantee ₪30,000 including VAT, an unconditional bank guarantee valid until 11 April 2027.",
+      "he": "מסמכי המכרז 1,500 ש״ח כולל מע״מ, שאינם מוחזרים. ערבות הצעה של 30,000 ש״ח כולל מע״מ, ערבות בנקאית בלתי מותנית בתוקף עד 11 באפריל 2027."
+     },
+     "source": "R2",
+     "where": {
+      "en": "pp.5–6",
+      "he": "עמ׳ 5–6"
+     }
+    }
+   ],
+   "changes": [],
+   "changesNone": {
+    "en": "The tender file is labelled as an updated version but lists no changes. The issuer’s tender page linked no clarification or extension for this tender when SPFI checked it on 30 December 2026.",
+    "he": "קובץ המכרז מסומן כגרסה מעודכנת, אך אינו מפרט מה השתנה. בבדיקת SPFI ב־30 בדצמבר 2026 לא קושרו בדף המכרזים הבהרה או הארכה למכרז הזה."
+   },
+   "award": {
+    "en": "No public award verified as of 30 December 2026. The winner signs within 7 business days of the notice (§5.5, p.12). The tender sets no date for publishing the result.",
+    "he": "נכון ל־30 בדצמבר 2026, לא אותרה הודעת זכייה פומבית מאומתת. הזוכה חותם בתוך 7 ימי עסקים מההודעה (סעיף 5.5, עמ׳ 12). המכרז אינו קובע מועד לפרסום התוצאה."
+   },
+   "sources": [
+    {
+     "id": "R1",
+     "url": "https://ecrahat.com/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+     "name": {
+      "en": "Issuer tenders page, Rahat Economic Company (Hebrew)",
+      "he": "דף המכרזים באתר החברה הכלכלית רהט"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "R2",
+     "url": "https://ecrahat.com/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-14.2026-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+     "name": {
+      "en": "Tender 14/2026, updated full document (Hebrew, 102 pages)",
+      "he": "מכרז 14/2026, המסמך המלא בגרסה המעודכנת (102 עמודים)"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "dudaim-10-2026",
+   "slug": "dudaim-10-2026",
+   "tenderNumber": "2026.D.10",
+   "tenderNumberHe": "10/ד/2026",
+   "issuer": {
+    "en": "Economic Company of the Bnei Shimon Regional Council Ltd.",
+    "he": "החברה הכלכלית למ.א. בני שמעון בע״מ",
+    "url": "https://www.dudaim.org.il/"
+   },
+   "place": {
+    "en": "Dudaim",
+    "he": "דודאים"
+   },
+   "title": {
+    "en": "Dudaim landfill solar and storage tender — 2026.D.10",
+    "he": "מכרז דודאים 10/ד/2026: סולארי ואגירה במטמנה משוקמת"
+   },
+   "description": {
+    "en": "Dudaim tender 2026.D.10: about 16 MW DC of panels and 82 MWh of storage in the preliminary design. Clarification 1 cancelled the bid guarantee and cut the fee; bids due 14 January 2027, 14:00.",
+    "he": "מכרז דודאים 10/ד/2026 לסולארי ואגירה: הודעת הבהרה 1 ביטלה את ערבות ההצעה והורידה את דמי הרכישה ל־1,000 ש״ח. הגשת הצעות עד 14 בינואר 2027 ב־14:00."
+   },
+   "noticeName": {
+    "en": "Public tender 2026.D.10: EPC solar with storage at Dudaim",
+    "he": "מכרז פומבי 10/ד/2026: הקמת מתקן סולארי משולב אגירה בדודאים"
+   },
+   "datePublished": null,
+   "deadline": "2027-01-14T14:00:00+02:00",
+   "officialListing": "https://www.dudaim.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+   "documents": "https://www.dudaim.org.il/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99-10.%D7%93.2026.pdf",
+   "article": "dudaim-landfill-solar-storage-tender",
+   "articleLink": {
+    "en": "Read SPFI reporting: At Dudaim, a solar and storage tender starts with the landfill cap",
+    "he": "לכתבה ב־SPFI: בדודאים, מכרז סולארי ואגירה מתחיל מכיסוי המטמנה"
+   },
+   "calendarRefs": [
+    "2026.D.10"
+   ],
+   "milestones": [
+    {
+     "id": "d-tour",
+     "kind": "tour",
+     "datetime": "2026-12-09T09:30:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Mandatory bidders’ meeting and site tour",
+      "he": "מפגש מציעים וסיור באתר (חובה)"
+     },
+     "source": "D2",
+     "where": {
+      "en": "§2.1, p.4; meeting slides",
+      "he": "סעיף 2.1, עמ׳ 4; מצגת המפגש"
+     },
+     "status": "current"
+    },
+    {
+     "id": "d-q-old",
+     "kind": "questions",
+     "datetime": "2026-12-24T14:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day for clarification questions",
+      "he": "מועד אחרון להגשת שאלות הבהרה"
+     },
+     "source": "D2",
+     "where": {
+      "en": "§2.1, p.4",
+      "he": "סעיף 2.1, עמ׳ 4"
+     },
+     "status": "superseded"
+    },
+    {
+     "id": "d-q",
+     "kind": "questions",
+     "datetime": "2026-12-30T14:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Last day for clarification questions",
+      "he": "מועד אחרון להגשת שאלות הבהרה"
+     },
+     "source": "D4",
+     "where": {
+      "en": "Clarification 1, §3; answers 01, row 5",
+      "he": "הודעת הבהרה 1, סעיף 3; תשובות 01, שורה 5"
+     },
+     "status": "current",
+     "supersedes": "d-q-old"
+    },
+    {
+     "id": "d-bid",
+     "kind": "bid-deadline",
+     "datetime": "2027-01-14T14:00:00+02:00",
+     "precision": "time",
+     "label": {
+      "en": "Bids due by hand, and envelopes opened",
+      "he": "הגשת הצעות ידנית ופתיחת מעטפות"
+     },
+     "source": "D2",
+     "where": {
+      "en": "§§2.1–2.2, p.4",
+      "he": "סעיפים 2.1–2.2, עמ׳ 4"
+     },
+     "status": "current",
+     "note": {
+      "en": "One section gives the bid date as 2026; the timetable, which the tender says governs, gives 2027. Clarification 1 did not change the bid date.",
+      "he": "בסעיף אחד מופיעה שנת 2026 למועד ההגשה; לוח הזמנים, שלפי המכרז הוא הקובע, מציין 2027. הודעת הבהרה 1 לא שינתה את מועד ההגשה."
+     }
+    }
+   ],
+   "scope": [
+    {
+     "label": {
+      "en": "What is bought",
+      "he": "מה נרכש"
+     },
+     "value": {
+      "en": "One EPC contractor to design, build and connect a solar field on the rehabilitated landfill slope, about 120 dunam, and a battery system in a separate compound of about 4 dunam, then operate and maintain them.",
+      "he": "קבלן EPC אחד לתכנון, הקמה וחיבור של שדה סולארי על מדרון המטמנה המשוקמת, כ־120 דונם, ושל מערכת סוללות במתחם נפרד של כ־4 דונם, ולאחר מכן לתפעול ולתחזוקה."
+     },
+     "source": "D3",
+     "where": {
+      "en": "slides 4–6",
+      "he": "שקפים 4–6"
+     }
+    },
+    {
+     "label": {
+      "en": "Preliminary design",
+      "he": "תכנון מקדמי"
+     },
+     "value": {
+      "en": "16 MW DC of panels and 82 MWh of storage, against a grid requirement of 13.7 MW over 5.8 hours a day. No battery power rating is given.",
+      "he": "16 מגה־ואט DC של פאנלים ו־82 מגה־ואט־שעה אגירה, מול דרישת רשת של 13.7 מגה־ואט במשך 5.8 שעות ביום. לא צוין הספק הסוללות."
+     },
+     "source": "D3",
+     "where": {
+      "en": "slides 4–6",
+      "he": "שקפים 4–6"
+     },
+     "basis": {
+      "en": "Design figures, not an installed plant",
+      "he": "נתוני תכנון, לא מתקן מותקן"
+     }
+    },
+    {
+     "label": {
+      "en": "Permit and financing",
+      "he": "היתר ומימון"
+     },
+     "value": {
+      "en": "No building permit and no financial close when the tender was published. The winner first gets an order for detailed design; full construction waits for the permit and financing. The building permit is generally the issuer’s responsibility, answers 01 row 4 says.",
+      "he": "בעת פרסום המכרז לא היו היתר בנייה וסגירה פיננסית. הזוכה יקבל תחילה הזמנה לתכנון מפורט בלבד, וההקמה המלאה תלויה בהיתר ובמימון. לפי התשובות לשאלות, שורה 4, היתר הבנייה ככלל באחריות המזמין."
+     },
+     "source": "D2",
+     "where": {
+      "en": "§§3.1, 3.3, 3.12, pp.4–5; answers 01, row 4",
+      "he": "סעיפים 3.1, 3.3, 3.12, עמ׳ 4–5; תשובות 01, שורה 4"
+     }
+    },
+    {
+     "label": {
+      "en": "How the winner is chosen",
+      "he": "אופן הבחירה"
+     },
+     "value": {
+      "en": "Price only: one fixed price for construction and separate prices for operation, maintenance and extended warranty.",
+      "he": "מחיר בלבד: מחיר פאושלי אחד להקמה ומחירים נפרדים לתפעול, לאחזקה ולהרחבת אחריות."
+     },
+     "source": "D2",
+     "where": {
+      "en": "tender document",
+      "he": "מסמך המכרז"
+     }
+    },
+    {
+     "label": {
+      "en": "Contract term",
+      "he": "תקופת ההתקשרות"
+     },
+     "value": {
+      "en": "At least three years of operation, which the company can extend up to 20 years.",
+      "he": "שלוש שנות תפעול לפחות, עם אפשרות הארכה בידי החברה עד 20 שנה."
+     },
+     "source": "D2",
+     "where": {
+      "en": "tender document",
+      "he": "מסמך המכרז"
+     }
+    },
+    {
+     "label": {
+      "en": "Fees and guarantee, as changed",
+      "he": "דמי רכישה וערבות, לאחר השינוי"
+     },
+     "value": {
+      "en": "No bid guarantee is required. Documents cost ₪1,000. Clarification 1 does not restate whether the fee includes VAT.",
+      "he": "לא נדרשת ערבות הצעה. מסמכי המכרז עולים 1,000 ש״ח. הודעת הבהרה 1 אינה מציינת אם הסכום כולל מע״מ."
+     },
+     "source": "D4",
+     "where": {
+      "en": "Clarification 1, §§1–2",
+      "he": "הודעת הבהרה 1, סעיפים 1–2"
+     }
+    },
+    {
+     "label": {
+      "en": "Target dates",
+      "he": "יעדי זמנים"
+     },
+     "value": {
+      "en": "System ready in June 2028 and grid synchronisation on 13 August 2028. These are targets in the tour record, not achieved dates.",
+      "he": "מערכת מוכנה ביוני 2028 וסנכרון לרשת ב־13 באוגוסט 2028. אלה יעדים מסיכום הסיור, לא מועדים שהושגו."
+     },
+     "source": "D5T",
+     "where": {
+      "en": "",
+      "he": ""
+     }
+    }
+   ],
+   "changes": [
+    {
+     "source": "D4",
+     "date": null,
+     "found": "2026-12-30",
+     "title": {
+      "en": "Clarification 1",
+      "he": "הודעת הבהרה 1"
+     },
+     "items": [
+      {
+       "en": "Bid guarantee: ₪3 million → cancelled",
+       "he": "ערבות הצעה: 3 מיליון ש״ח ← בוטלה"
+      },
+      {
+       "en": "Document fee: ₪15,000 including VAT → ₪1,000",
+       "he": "דמי רכישת המסמכים: 15,000 ש״ח כולל מע״מ ← 1,000 ש״ח"
+      },
+      {
+       "en": "Clarification questions: 24 December 2026, 14:00 → 30 December 2026, 14:00",
+       "he": "שאלות הבהרה: 24 בדצמבר 2026, 14:00 ← 30 בדצמבר 2026, 14:00"
+      }
+     ]
+    },
+    {
+     "source": "D5",
+     "date": null,
+     "found": "2026-12-30",
+     "title": {
+      "en": "Answers to clarification questions 01",
+      "he": "תשובות לשאלות הבהרה 01"
+     },
+     "items": [
+      {
+       "en": "Rows 1, 2 and 5 confirm the three changes above.",
+       "he": "שורות 1, 2 ו־5 מאשרות את שלושת השינויים שלמעלה."
+      },
+      {
+       "en": "Row 3: a request to count a subcontractor’s solar experience toward the entry conditions is rejected.",
+       "he": "שורה 3: הבקשה להסתמך על ניסיון של קבלן משנה לצורך תנאי הסף נדחתה."
+      },
+      {
+       "en": "Row 4: the survey of the storage compound will follow later; the safety drawing and the landscape restoration design are still being prepared.",
+       "he": "שורה 4: מדידת מתחם האגירה תועבר בהמשך; תשריט הבטיחות ותכנון השיקום הנופי עדיין בהכנה."
+      }
+     ]
+    }
+   ],
+   "award": {
+    "en": "No public award verified as of 30 December 2026. After envelopes open, check the issuer’s tender page for an opening or award notice; opening alone does not name a winner.",
+    "he": "נכון ל־30 בדצמבר 2026, לא אותרה הודעת זכייה פומבית מאומתת. לאחר פתיחת המעטפות כדאי לבדוק בדף המכרזים של החברה אם פורסמה הודעה על פתיחה או על זכייה; פתיחת המעטפות לבדה אינה קובעת זוכה."
+   },
+   "sources": [
+    {
+     "id": "D1",
+     "url": "https://www.dudaim.org.il/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D/%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D/",
+     "name": {
+      "en": "Issuer tenders page, Dudaim (Hebrew)",
+      "he": "דף המכרזים באתר דודאים"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "D2",
+     "url": "https://www.dudaim.org.il/wp-content/uploads/2026/12/%D7%9E%D7%9B%D7%A8%D7%96-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99-10.%D7%93.2026.pdf",
+     "name": {
+      "en": "Tender 2026.D.10, full document (Hebrew)",
+      "he": "מכרז 10/ד/2026, המסמך המלא"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "D3",
+     "url": "https://www.dudaim.org.il/wp-content/uploads/2026/12/%D7%9E%D7%A6%D7%92%D7%AA-%D7%9C%D7%9E%D7%A4%D7%92%D7%A9-%D7%9E%D7%A6%D7%99%D7%A2%D7%99%D7%9D-09122026.pdf",
+     "name": {
+      "en": "Bidders’ meeting slides, 9 December 2026 (Hebrew)",
+      "he": "מצגת מפגש המציעים, 9 בדצמבר 2026"
+     },
+     "checked": "2026-12-14"
+    },
+    {
+     "id": "D5T",
+     "url": "https://www.dudaim.org.il/wp-content/uploads/2026/12/%D7%A1%D7%99%D7%95%D7%A8-%D7%A7%D7%91%D7%9C%D7%A0%D7%99%D7%9D.pdf",
+     "name": {
+      "en": "Contractors’ site tour summary, 9 December 2026 (Hebrew)",
+      "he": "סיכום סיור הקבלנים, 9 בדצמבר 2026"
+     },
+     "checked": "2026-12-14"
+    },
+    {
+     "id": "D4",
+     "url": "https://www.dudaim.org.il/wp-content/uploads/2026/12/%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%94%D7%95%D7%93%D7%A2%D7%AA-%D7%94%D7%91%D7%94%D7%A8%D7%94-1.pdf",
+     "name": {
+      "en": "Clarification 1 (Hebrew, no printed issue date)",
+      "he": "הודעת הבהרה 1 (ללא תאריך הוצאה מודפס)"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "D5",
+     "url": "https://www.dudaim.org.il/wp-content/uploads/2026/12/%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%9C%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%94%D7%91%D7%94%D7%A8%D7%94-01.pdf",
+     "name": {
+      "en": "Answers to clarification questions 01 (Hebrew, no printed issue date)",
+      "he": "תשובות לשאלות הבהרה 01 (ללא תאריך הוצאה מודפס)"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
+  }
+ ]
+}

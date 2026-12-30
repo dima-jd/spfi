@@ -2,7 +2,8 @@
 // Article titles and dates come from the article index, so a hub never repeats a figure of its own.
 const L=(en,he)=>({en,he});
 const tool=(en,he,hrefEn,hrefHe)=>({label:L(en,he),href:L(hrefEn,hrefHe)});
-const MAP=tool('Open the AgriPV atlas','פתיחת אטלס האגרו־וולטאי','https://agripv.spfi.co.il/','https://agripv.spfi.co.il/?lang=he');
+const MAP=tool('Open the AgriPV atlas','פתיחת המפה האינטראקטיבית','https://agripv.spfi.co.il/','https://agripv.spfi.co.il/?lang=he');
+const ATLAS_HE=tool('','מפת אגרו־וולטאי בישראל — תוכניות, פרויקטים וניסויים','','https://agripv.spfi.co.il/he/');
 const PLANS=tool('Browse the planning records','עיון ברשומות התכנון','https://agripv.spfi.co.il/plans/','https://agripv.spfi.co.il/plans/he/');
 const FIELDS=tool('Check a field','בדיקת חלקה','https://agripv.spfi.co.il/fields/','https://agripv.spfi.co.il/fields/he/');
 const TRACKER=tool('Solar tracker','מעקב סולארי','/en/solar-tracker/','/he/solar-tracker/');
@@ -13,7 +14,7 @@ export const hubs={
  agripv:{
   h1:L('Agrivoltaics in Israel','אגרו־וולטאי בישראל'),
   intro:L('Follow AgriPV in Israel stage by stage: land and planning approval, construction, operation, and what farms have actually measured. Compare plans with built projects, open the atlas, and find the rules and pilot evidence behind each stage.','עקבו אחר אגרו־וולטאי בישראל שלב אחר שלב: קרקע ואישור תכנוני, הקמה, הפעלה ומה שנמדד בפועל בשדה. השוו בין תוכניות לפרויקטים שנבנו, פתחו את האטלס ומצאו את הכללים ואת ראיות הפיילוטים שמאחורי כל שלב.'),
-  tools:[MAP,PLANS,FIELDS,TRACKER,EVENTS],
+  tools:[ATLAS_HE,MAP,PLANS,FIELDS,TRACKER,EVENTS],
   groups:[
    {h2:L('The map and the planning records','המפה ורשומות התכנון'),ids:['agripv-largest-plans-map','counting-agripv-register-122-plans','agripv-announcements-by-stage','solar-approval-what-it-binds','tatl-233-agripv-nir-yitzhak-kerem-shalom','border-agripv-fields-plan-not-build']},
    {h2:L('Rules, permits and land','כללים, היתרים וקרקע'),ids:['agripv-optimal-cultivation-rules','ila-land-records-solar','agripv-legal-name-gsc-checklist','agripv-farm-changes-hands']},
@@ -59,7 +60,7 @@ const href=(s,lang)=>s?.href?.[lang]||`/${lang}/article-${s.id}/`;
 // stories: the article index entries. Missing ids are skipped, so a retired article never leaves a dead link.
 export function hubTools(key,lang){
  const h=hubs[key];if(!h?.tools?.length)return '';
- return `<nav class="hub-tools" aria-label="${lang==='he'?'כלים':'Tools'}">${h.tools.map(x=>`<a class="hub-tool" href="${esc(x.href[lang])}">${esc(x.label[lang])}</a>`).join('')}</nav>`;
+ return `<nav class="hub-tools" aria-label="${lang==='he'?'כלים':'Tools'}">${h.tools.filter(x=>x.href[lang]&&x.label[lang]).map(x=>`<a class="hub-tool" href="${esc(x.href[lang])}">${esc(x.label[lang])}</a>`).join('')}</nav>`;
 }
 export function hubGroups(key,stories,lang,{tag='h2'}={}){
  const h=hubs[key];if(!h)return '';
