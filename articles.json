@@ -3745,6 +3745,25 @@
       {
         "afterParagraph": 4,
         "url": {
+          "en": "/en/tenders/dudaim-10-2026/",
+          "he": "/he/tenders/dudaim-10-2026/"
+        },
+        "label": {
+          "en": "Dudaim solar and storage tender — clarifications and bid dates",
+          "he": "מכרז דודאים 10/ד/2026 — הבהרות ומועדי הגשה"
+        },
+        "before": {
+          "en": "The current dates, fees and every change for this tender are on SPFI's tender page: ",
+          "he": "המועדים, דמי הרכישה וכל השינויים במכרז מרוכזים בדף המכרז של SPFI: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      },
+      {
+        "afterParagraph": 4,
+        "url": {
           "en": "/en/tenders-deadlines/",
           "he": "/he/tenders-deadlines/"
         },
@@ -12741,6 +12760,25 @@
       {
         "afterParagraph": 1,
         "url": {
+          "en": "/en/tenders/rahat-14-2026/",
+          "he": "/he/tenders/rahat-14-2026/"
+        },
+        "label": {
+          "en": "Rahat tender 14/2026 — dates and documents",
+          "he": "מכרז רהט 14/2026 — מועדים ומסמכים"
+        },
+        "before": {
+          "en": "The current dates, fees and every change for this tender are on SPFI's tender page: ",
+          "he": "המועדים, דמי הרכישה וכל השינויים במכרז מרוכזים בדף המכרז של SPFI: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      },
+      {
+        "afterParagraph": 1,
+        "url": {
           "en": "/en/tenders-deadlines/",
           "he": "/he/tenders-deadlines/"
         },
@@ -13913,6 +13951,25 @@
       }
     ],
     "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/tenders/sderot-34-2026/",
+          "he": "/he/tenders/sderot-34-2026/"
+        },
+        "label": {
+          "en": "Sderot tender 34/2026 — documents and dates",
+          "he": "מכרז שדרות 34/2026 — מסמכים ומועדים"
+        },
+        "before": {
+          "en": "The current dates, fees and every change for this tender are on SPFI's tender page: ",
+          "he": "המועדים, דמי הרכישה וכל השינויים במכרז מרוכזים בדף המכרז של SPFI: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      },
       {
         "afterParagraph": 5,
         "url": {

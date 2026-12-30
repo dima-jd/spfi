@@ -14,6 +14,7 @@ for(const e of data.events){
  for(const key of ['event','issuer','scope','status'])assert.ok(e[key].en&&e[key].he);
  if(e.notes.en)assert.ok(e.notes.he);
  if(e.story)for(const lang of ['en','he'])assert.ok(existsSync(new URL('../'+lang+'/article-'+e.story.slug+'/index.html',import.meta.url)));
+ if(e.detail)for(const lang of ['en','he'])assert.ok(existsSync(new URL('../'+lang+'/tenders/'+e.detail+'/index.html',import.meta.url)));
 }
 assert.deepEqual(israelNow(at('2027-01-04T13:00:00Z')),{date:'2027-01-04',time:'15:00'});
 let state=partitionCalendar(data.events,at('2026-12-25T12:00:00Z'));

@@ -38,3 +38,27 @@
 .calendar-guides ul{padding-inline-start:22px}
 .calendar-guides li{margin-block:8px}
 @media(max-width:600px){.tender-page .header-row{padding-block:12px}.tender-page .hub-nav{gap:8px 12px}.calendar-hero{padding-block:24px 16px}.calendar-hero p{font-size:16px}.calendar-event{grid-template-columns:minmax(0,1fr);gap:9px;padding:18px 0}.calendar-when{flex-direction:row;flex-wrap:wrap;gap:5px 12px;align-items:baseline}.calendar-content h3{font-size:20px}.calendar-jumps{gap:7px}.calendar-sources{font-size:13px}}
+/* Tender detail pages (/en|he/tenders/<slug>/) */
+.tender-crumbs{font-size:13px;color:var(--muted);padding-top:18px}
+.tender-crumbs a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.tender-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:16px;font-weight:600;color:var(--ink)}
+.tender-status .calendar-badge{font-size:13px}
+.tender-ids{display:flex;flex-wrap:wrap;gap:8px 28px;margin:14px 0}
+.tender-ids dt{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.tender-ids dd{margin:2px 0 0;font-weight:700}
+.tender-actions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.calendar-hero .tender-actions a{min-height:44px;display:inline-flex;align-items:center}
+.calendar-hero .tender-actions a.tender-primary{background:var(--blue);color:#fff;text-decoration:none;border-radius:3px;padding:0 16px;font-weight:700}
+.tender-facts{margin:0}
+.tender-fact{display:grid;grid-template-columns:minmax(140px,1fr) minmax(0,3fr);gap:6px 18px;border-bottom:1px solid var(--line);padding:16px 0}
+.tender-fact dt{font-weight:700}
+.tender-fact dd{margin:0;overflow-wrap:anywhere}
+.tender-fact dd p{margin:0 0 4px}
+.tender-basis{display:inline-block;background:#ffedbc;color:#533d06;font-size:12px;font-weight:700;border-radius:3px;padding:2px 7px}
+.tender-changes{list-style:none;padding:0;margin:0}
+.tender-changes>li{border-bottom:1px solid var(--line);padding:16px 0}
+.tender-changes h3{font-size:20px;margin:0 0 4px}
+.tender-superseded h3,.tender-superseded time,.tender-superseded .calendar-clock{text-decoration:line-through;color:var(--muted)}
+.tender-superseded h3 .minor{text-decoration:none}
+.calendar-sources a{color:var(--blue);text-decoration:underline}
+@media(max-width:600px){.tender-fact{grid-template-columns:minmax(0,1fr)}}
