@@ -3,8 +3,8 @@
  "sourceCheckType": "new-source-recheck",
  "kind": "stack",
  "title": {
-  "en": "101 of 128 AgriPV site plans are in areas the grid map rates very low for new connections",
-  "he": "101 מתוך 128 תוכניות האתר האגרו־וולטאיות נמצאות באזורים שבהם הסבירות לחיבור חדש נמוכה מאוד"
+  "en": "In the 26 December 2026 check, 101 of 128 AgriPV site plans were in areas the grid map rates very low for new connections",
+  "he": "בבדיקה מ־26 בדצמבר 2026: 101 מתוך 128 תוכניות אתר אגרו־וולטאיות היו באזורים שבהם הסבירות לחיבור חדש נמוכה מאוד"
  },
  "subtitle": {
   "en": "Site plans in the AGRO register by the likelihood the Israel Electric Corporation map gives for connecting new daytime high-voltage generation in their area, by district",
@@ -205,8 +205,8 @@
   }
  ],
  "annotation": {
-  "en": "Approved plans are no exception: 35 of the 45 approved site plans are in very-low areas.",
-  "he": "גם התוכניות המאושרות אינן יוצאות דופן: 35 מתוך 45 תוכניות האתר המאושרות נמצאות באזורים בסבירות נמוכה מאוד."
+  "en": "Approved plans were no exception: 35 of the 45 approved site plans were in very-low areas on 26 December 2026.",
+  "he": "בתמונת המצב מ־26 בדצמבר 2026, 35 מתוך 45 תוכניות האתר המאושרות היו באזורים בסבירות נמוכה מאוד."
  },
  "note": {
   "en": "The map shows likelihood, not a freeze, a refusal or free capacity in MW. It rates the area of each transmission substation from Noga's transmission limits and is meant as a first estimate; each project still needs a formal answer from the distributor. Map updated 13 December 2026; register read 26 December 2026. SPFI matched each plan's outline to the map area it overlaps most. 28 plans straddle two areas, so the very-low count would be 96 to 106 under other rules. A plan is not a field, and its connection point may lie outside the outline. The national framework plan for AgriPV research covers several sites and is left out.",

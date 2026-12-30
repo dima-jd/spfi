@@ -3,12 +3,12 @@
  "sourceCheckType": "new-source-recheck",
  "kind": "bars",
  "title": {
-  "en": "83 of the 129 AgriPV plans are still in planning",
-  "he": "83 מתוך 129 התוכניות האגרו־וולטאיות עדיין בתכנון"
+  "en": "84 of 131 AGRO planning records are still in process (30 Dec 2026)",
+  "he": "84 מתוך 131 רשומות תכנון AGRO עדיין בהליך (30 בדצמבר 2026)"
  },
  "subtitle": {
-  "en": "Every plan in the Planning Administration AGRO register by its current stage, earliest first",
-  "he": "כל תוכנית במרשם AGRO של מינהל התכנון לפי השלב הנוכחי שלה, מהמוקדם למאוחר"
+  "en": "Planning Administration AGRO records by secondary status, read 30 Dec 2026; one national framework included.",
+  "he": "רשומות AGRO של מינהל התכנון לפי סטטוס משני, כפי שנקראו ב־30 בדצמבר 2026; כלולה מסגרת ארצית אחת."
  },
  "groups": [
   {
@@ -18,10 +18,10 @@
       "en": "Under planning review",
       "he": "בבדיקה תכנונית"
      },
-     "value": 24,
+     "value": 26,
      "display": {
-      "en": "24",
-      "he": "24"
+      "en": "26",
+      "he": "26"
      },
      "tone": "context"
     },
@@ -42,10 +42,10 @@
       "en": "Awaiting a decision",
       "he": "בהמתנה להכרעה"
      },
-     "value": 3,
+     "value": 5,
      "display": {
-      "en": "3",
-      "he": "3"
+      "en": "5",
+      "he": "5"
      },
      "tone": "context"
     },
@@ -54,10 +54,10 @@
       "en": "Deposited for objections",
       "he": "בהפקדה להתנגדויות"
      },
-     "value": 13,
+     "value": 11,
      "display": {
-      "en": "13",
-      "he": "13"
+      "en": "11",
+      "he": "11"
      },
      "tone": "context"
     },
@@ -66,10 +66,10 @@
       "en": "In the approval process",
       "he": "בהליך אישור"
      },
-     "value": 6,
+     "value": 5,
      "display": {
-      "en": "6",
-      "he": "6"
+      "en": "5",
+      "he": "5"
      },
      "tone": "context"
     },
@@ -78,10 +78,10 @@
       "en": "Approved, publication pending",
       "he": "אושרה, הפרסום ממתין"
      },
-     "value": 4,
+     "value": 5,
      "display": {
-      "en": "4",
-      "he": "4"
+      "en": "5",
+      "he": "5"
      },
      "tone": "accent"
     },
@@ -101,8 +101,8 @@
   }
  ],
  "note": {
-  "en": "Stages as the register names them, read 25 Dec 2026. Plans are counted, not hectares or megawatts.",
-  "he": "השלבים כפי שהמרשם קורא להם, נקרא ב־25 בדצמבר 2026. נספרות תוכניות, לא דונמים או מגה־ואטים."
+  "en": "Secondary status in the AGRO register, read 30 Dec 2026. Planning records are counted, including one national framework, not hectares or megawatts.",
+  "he": "סטטוס משני במרשם AGRO, נקרא ב־30 בדצמבר 2026. נספרות רשומות תכנון, כולל מסגרת ארצית אחת, לא דונמים או מגה־ואטים."
  },
  "sources": [
   {
@@ -114,8 +114,8 @@
   }
  ],
  "alt": {
-  "en": "AgriPV plans by stage: Under planning review 24, Meeting conditions before deposit 37, Awaiting a decision 3, Deposited for objections 13, In the approval process 6, Approved, publication pending 4, Approved and published 42.",
-  "he": "תוכניות אגרו־וולטאיות לפי שלב: בבדיקה תכנונית 24, במילוי תנאים להפקדה 37, בהמתנה להכרעה 3, בהפקדה להתנגדויות 13, בהליך אישור 6, אושרה, הפרסום ממתין 4, אושרה ופורסמה 42."
+  "en": "AgriPV planning records by secondary status, 30 Dec 2026: Under planning review 26, Meeting conditions before deposit 37, Awaiting a decision 5, Deposited for objections 11, In the approval process 5, Approved, publication pending 5, Approved and published 42.",
+  "he": "רשומות תכנון אגרו־וולטאי לפי סטטוס משני, 30 בדצמבר 2026: בבדיקה תכנונית 26, במילוי תנאים להפקדה 37, בהמתנה להכרעה 5, בהפקדה להתנגדויות 11, בהליך אישור 5, אושרה, הפרסום ממתין 5, אושרה ופורסמה 42."
  },
  "id": "solar-tracker-9",
  "dataPath": "/assets/chart-data/solar-tracker-9.json"
