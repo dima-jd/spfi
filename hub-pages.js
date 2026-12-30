@@ -7,12 +7,13 @@ const PLANS=tool('Browse the planning records','עיון ברשומות התכנ
 const FIELDS=tool('Check a field','בדיקת חלקה','https://agripv.spfi.co.il/fields/','https://agripv.spfi.co.il/fields/he/');
 const TRACKER=tool('Solar tracker','מעקב סולארי','/en/solar-tracker/','/he/solar-tracker/');
 const TENDERS=tool('Tenders and deadlines','מכרזים ומועדים','/en/tenders-deadlines/','/he/tenders-deadlines/');
+const EVENTS=tool('Solar events 2027','אירועי סולארי 2027','/en/solar-events/','/he/solar-events/');
 const PAYBACK=tool('Rooftop payback calculator','מחשבון החזר לגג סולארי','/en/rooftop-payback/','/he/rooftop-payback/');
 export const hubs={
  agripv:{
   h1:L('Agrivoltaics in Israel','אגרו־וולטאי בישראל'),
   intro:L('Follow AgriPV in Israel stage by stage: land and planning approval, construction, operation, and what farms have actually measured. Compare plans with built projects, open the atlas, and find the rules and pilot evidence behind each stage.','עקבו אחר אגרו־וולטאי בישראל שלב אחר שלב: קרקע ואישור תכנוני, הקמה, הפעלה ומה שנמדד בפועל בשדה. השוו בין תוכניות לפרויקטים שנבנו, פתחו את האטלס ומצאו את הכללים ואת ראיות הפיילוטים שמאחורי כל שלב.'),
-  tools:[MAP,PLANS,FIELDS,TRACKER],
+  tools:[MAP,PLANS,FIELDS,TRACKER,EVENTS],
   groups:[
    {h2:L('The map and the planning records','המפה ורשומות התכנון'),ids:['agripv-largest-plans-map','counting-agripv-register-122-plans','agripv-announcements-by-stage','solar-approval-what-it-binds','tatl-233-agripv-nir-yitzhak-kerem-shalom','border-agripv-fields-plan-not-build']},
    {h2:L('Rules, permits and land','כללים, היתרים וקרקע'),ids:['agripv-optimal-cultivation-rules','ila-land-records-solar','agripv-legal-name-gsc-checklist','agripv-farm-changes-hands']},
@@ -23,7 +24,7 @@ export const hubs={
  storage:{
   h1:L('Energy storage and electricity grids in Israel','אגירת אנרגיה ורשת החשמל בישראל'),
   intro:L('Where batteries fit in Israel’s power system, how they connect to the grid, and what an announced project actually delivers. Storage policy, grid limits, tenders and business models sit here beside technology examples from abroad, each with its dates, units and sources.','מה תפקידן של סוללות במשק החשמל בישראל, איך הן מתחברות לרשת, ומה פרויקט שהוכרז מספק בפועל. כאן מרוכזים מדיניות האגירה, מגבלות הרשת, מכרזים ומודלים עסקיים, לצד דוגמאות טכנולוגיות מהעולם, כל אחד עם התאריכים, היחידות והמקורות שלו.'),
-  tools:[TRACKER,TENDERS,MAP],
+  tools:[TRACKER,TENDERS,MAP,EVENTS],
   groups:[
    {h2:L('Storage in Israel: power, energy and policy','אגירה בישראל: הספק, אנרגיה ומדיניות'),ids:['energy-storage-israel-explained','home-solar-battery-guide','storage-policy-tama1-amendment','three-ways-to-pay-for-a-battery-israel-italy-romania','building-batteries-instead-of-diesel-generators','virtual-power-plants-home-batteries-israel-2026','hatzerim-kibbutz-battery-ngrid']},
    {h2:L('Grid limits and connection','צווארי בקבוק וחיבור לרשת'),ids:['electricity-authority-connection-rules-2026','feeder-last-kilowatt-allocation','solar-growth-grid-bottleneck','california-solar-curtailment-april-2026','us-grid-queue-agreement-not-plant']},
