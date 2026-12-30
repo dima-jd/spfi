@@ -2692,3 +2692,19 @@ Object.assign(assignments, {
   "solar-panel-price-comparison": null,
   "home-solar-battery-guide": null
 });
+
+// 30 December stories: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "agrivoltaics-urban-rural-divide": null,
+  "sirta-agrivoltaic-airflow-microclimate": null,
+  "cornell-sheep-density-solar-insects": null,
+  "agrivoltaics-financing-bordeaux-forum": null,
+  "china-battery-plan-2030-targets": null,
+  "panasonic-perovskite-glass-nagahama-2029": null,
+  "jinko-q3-2026-shipments-margin": null,
+  "rice-znbtca-soft-mof-electrolyte": null,
+  "gonghe-pv-csp-hybrid-qinghai": null,
+  "pig-farm-biogas-carbon-felt-study": null,
+  "world-energy-briefs-november-december-2026": null,
+  "germany-hybrid-ppa-eppingen-zimmerberg": null
+});

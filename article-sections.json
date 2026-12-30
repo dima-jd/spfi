@@ -62,6 +62,20 @@
       "secondary"
     ]
   },
+  "agrivoltaics-financing-bordeaux-forum": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "agrivoltaics-urban-rural-divide": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "alpacas-solar-grazing": {
     "section": null,
     "scope": "international",
@@ -181,6 +195,13 @@
       "secondary"
     ]
   },
+  "china-battery-plan-2030-targets": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "china-four-solar-plants-sea-mine-desert": {
     "section": null,
     "scope": "international",
@@ -214,6 +235,13 @@
     "scope": "international",
     "groups": [
       "opinion"
+    ]
+  },
+  "cornell-sheep-density-solar-insects": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
     ]
   },
   "counting-agripv-register-122-plans": {
@@ -314,6 +342,13 @@
       "secondary"
     ]
   },
+  "germany-hybrid-ppa-eppingen-zimmerberg": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "germany-italy-solar-auctions-december-2026": {
     "section": "solar-in-numbers",
     "scope": "international",
@@ -323,6 +358,13 @@
   },
   "germany-plug-in-solar-israel-route": {
     "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "gonghe-pv-csp-hybrid-qinghai": {
+    "section": "projects-places",
     "scope": "international",
     "groups": [
       "secondary"
@@ -531,6 +573,13 @@
       "secondary"
     ]
   },
+  "jinko-q3-2026-shipments-margin": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "ketura-solar-cleaning-service": {
     "section": "companies-services",
     "scope": "israel",
@@ -643,6 +692,13 @@
       "secondary"
     ]
   },
+  "panasonic-perovskite-glass-nagahama-2029": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "pears-under-solar-canopies": {
     "section": null,
     "scope": "international",
@@ -653,6 +709,13 @@
   "periphery-land-law-solar": {
     "section": "farmers-communities",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "pig-farm-biogas-carbon-felt-study": {
+    "section": "innovation-research",
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -702,6 +765,13 @@
   "reservoirs-government-roofs-birds": {
     "section": "projects-places",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "rice-znbtca-soft-mof-electrolyte": {
+    "section": "innovation-research",
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -765,6 +835,13 @@
   "shared-roofs-beer-sheva-karmiel": {
     "section": "farmers-communities",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "sirta-agrivoltaic-airflow-microclimate": {
+    "section": "innovation-research",
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -1010,6 +1087,13 @@
   "winter-sunlight-haifa-bet-dagan": {
     "section": null,
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "world-energy-briefs-november-december-2026": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]
