@@ -2878,3 +2878,8 @@ Object.assign(assignments, {
   "world-energy-briefs-november-december-2026": "r218-astonfield-jhansi",
   "germany-hybrid-ppa-eppingen-zimmerberg": "r218-fohren-battery-park"
 });
+
+// Year-end column, 30 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "a-year-of-solar-paper-trails": null
+});
