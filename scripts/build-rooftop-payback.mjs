@@ -20,7 +20,7 @@ const META = {
   desc: 'Estimate the payback of a home rooftop solar system in Israel under the 48, 46.02 and 44.04 agorot tariffs for requests filed in 2026 and in each half of 2027.',
   eyebrow: 'SPFI TOOLS · ISRAEL', skip: 'Skip to content', nav: 'Navigation',
   links: [['/en/', 'Home'], ['/en/solar-tracker/', 'Solar tracker'], ['/en/tenders-deadlines/', 'Tenders &amp; deadlines'], ['/en/search/', 'Search']],
-  other: ['/he/rooftop-payback/', 'he', 'עברית'],
+  other: ['/he/rooftop-payback/', 'he', 'HE', 'עברית'],
   meta: d => `Rates checked: <time datetime="${d}">${fmtDate(d, 'en')}</time>`, data: 'Tariff data (JSON)', private: 'Calculated in your browser. Nothing you enter is sent or stored.',
   related: 'Related reading', footer: 'Independent, source-based reporting. Each official source is the authority for its own figures.', about: ['/en/about/', 'About SPFI'], methods: ['/en/methods/', 'Data and methods'], corrections: ['/en/corrections/', 'Corrections'], locale: 'en_US', alt: 'he_IL'
  },
@@ -29,7 +29,7 @@ const META = {
   desc: 'הערכת זמן ההחזר של מערכת סולארית ביתית על הגג בישראל לפי התעריפים 48, 46.02 ו־44.04 אגורות לבקשות שהוגשו ב־2026 ובכל אחת ממחציות 2027.',
   eyebrow: 'SPFI · כלים · ישראל', skip: 'דילוג לתוכן', nav: 'ניווט',
   links: [['/he/', 'דף הבית'], ['/he/solar-tracker/', 'מעקב סולארי'], ['/he/tenders-deadlines/', 'מכרזים ומועדים'], ['/he/search/', 'חיפוש']],
-  other: ['/en/rooftop-payback/', 'en', 'EN'],
+  other: ['/en/rooftop-payback/', 'en', 'EN', 'English'],
   meta: d => `התעריפים נבדקו: <time datetime="${d}">${fmtDate(d, 'he')}</time>`, data: 'נתוני התעריפים (JSON)', private: 'החישוב נעשה בדפדפן שלכם. דבר ממה שתזינו אינו נשלח או נשמר.',
   related: 'קריאה נוספת', footer: 'דיווח עצמאי ומבוסס מקורות. כל מקור רשמי הוא הסמכות לנתונים שלו.', about: ['/he/about/', 'אודות SPFI'], methods: ['/he/methods/', 'נתונים ושיטות'], corrections: ['/he/corrections/', 'תיקונים'], locale: 'he_IL', alt: 'en_US'
  }
@@ -52,7 +52,7 @@ for (const lang of ['en', 'he']) {
 <script type="module">import {boot} from '/rooftop-payback.js?v=2';boot('${lang}');</script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script></head><body class="tender-page tracker-page rp-page">
 <a class="skip" href="#main">${m.skip}</a>
-<header><div class="wrap header-row"><a class="brand" href="/${lang}/" aria-label="SPFI"><img class="brand-logo" src="/assets/brand/spfi-logo.svg" alt="SPFI" width="128" height="36"><small>SOLAR PLATFORM<br>FOR ISRAEL</small></a><nav class="hub-nav" aria-label="${m.nav}">${m.links.map(([h, l]) => `<a href="${h}">${l}</a>`).join('')}<a href="${m.other[0]}" hreflang="${m.other[1]}" lang="${m.other[1]}">${m.other[2]}</a></nav></div></header>
+<header><div class="wrap header-row"><a class="brand" href="/${lang}/" aria-label="SPFI"><img class="brand-logo" src="/assets/brand/spfi-logo.svg" alt="SPFI" width="128" height="36"><small>SOLAR PLATFORM<br>FOR ISRAEL</small></a><nav class="hub-nav" aria-label="${m.nav}">${m.links.map(([h, l]) => `<a href="${h}">${l}</a>`).join('')}<a href="${m.other[0]}" hreflang="${m.other[1]}" lang="${m.other[1]}" aria-label="${m.other[3]}">${m.other[2]}</a></nav></div></header>
 <main id="main" class="wrap tender-main rp-main" tabindex="-1">
 <section class="calendar-hero tracker-hero"><span class="eyebrow">${m.eyebrow}</span><h1>${esc(t.title)}</h1><p>${esc(t.lead)}</p>
 <ul class="tracker-meta"><li>${m.meta(tariffs.checkedAt)}</li><li><a href="/data/rooftop-tariffs.json">${m.data}</a></li><li>${m.private}</li></ul></section>
