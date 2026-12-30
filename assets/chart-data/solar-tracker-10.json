@@ -76,17 +76,17 @@
     "en": "2026*",
     "he": "2026*"
    },
-   "value": 21,
+   "value": 25,
    "display": {
-    "en": "21",
-    "he": "21"
+    "en": "25",
+    "he": "25"
    },
    "tone": "accent"
   }
  ],
  "note": {
-  "en": "*To 30 Dec 2026, when SPFI read the register. Counted by the gazette publication date of each approval. 5 site-plan records classified approved have no publication date yet and are not counted, nor is the national framework plan for AgriPV research (September 2023). A plan is not a field: approval does not mean anything has been built.",
-  "he": "*עד 30 בדצמבר 2026, המועד שבו SPFI קראה את המרשם. כל אישור נספר לפי מועד פרסומו ברשומות. 5 תוכניות אתר המסווגות כמאושרות שעוד אין להן מועד פרסום אינן נספרות, וכך גם תוכנית המתאר הארצית למחקר אגרו־וולטאי (ספטמבר 2023). תוכנית אינה שדה: אישור אינו אומר שמשהו נבנה."
+  "en": "*To 30 Dec 2026, when SPFI read the register. Counted by the gazette publication date of each approval. 2 site-plan records classified approved have no publication date yet and are not counted, nor is the national framework plan for AgriPV research (September 2023). A plan is not a field: approval does not mean anything has been built.",
+  "he": "*עד 30 בדצמבר 2026, המועד שבו SPFI קראה את המרשם. כל אישור נספר לפי מועד פרסומו ברשומות. 2 תוכניות אתר המסווגות כמאושרות שעוד אין להן מועד פרסום אינן נספרות, וכך גם תוכנית המתאר הארצית למחקר אגרו־וולטאי (ספטמבר 2023). תוכנית אינה שדה: אישור אינו אומר שמשהו נבנה."
  },
  "sources": [
   {
@@ -98,8 +98,8 @@
   }
  ],
  "alt": {
-  "en": "AgriPV site plans approved by year: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 21.",
-  "he": "תוכניות אתר אגרו־וולטאיות שאושרו לפי שנה: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 21."
+  "en": "AgriPV site plans approved by year: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 25.",
+  "he": "תוכניות אתר אגרו־וולטאיות שאושרו לפי שנה: 2021 1, 2022 0, 2023 2, 2024 8, 2025 9, 2026 25."
  },
  "id": "solar-tracker-10",
  "dataPath": "/assets/chart-data/solar-tracker-10.json"

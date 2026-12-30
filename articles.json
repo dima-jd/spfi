@@ -483,8 +483,8 @@
       "he": "אגרו־וולטאי צריך שם בחוק"
     },
     "excerpt": {
-      "en": "The Global Solar Council wants governments to write agrivoltaics into law. Israel is further along than most countries: its national plan sets the farming tests, but the procedure for checking them is still a draft.",
-      "he": "מועצת השמש העולמית קוראת לממשלות להכיר באגרו־וולטאי בחוק. ישראל מתקדמת יותר מרוב המדינות: התוכנית הארצית שלה קובעת את מבחני החקלאות, אבל הנוהל לבדיקתם עדיין בטיוטה."
+      "en": "The Global Solar Council wants governments to write agrivoltaics into law. Israel's national plan already sets the farming tests, but the procedure for checking them is still a draft.",
+      "he": "מועצת השמש העולמית קוראת לממשלות להכיר באגרו־וולטאי בחוק. בישראל התוכנית הארצית כבר קובעת את מבחני החקלאות, אבל הנוהל לבדיקתם עדיין בטיוטה."
     },
     "body": {
       "en": [
@@ -554,7 +554,7 @@
         "For years, an Israeli AgriPV project had to promise that farming would continue under its panels. In September 2026, two regulators drafted what happens if it doesn’t. The Ministry of Agriculture published a draft procedure defining “[[optimal-agricultural-cultivation|optimal agricultural cultivation]]”. The Electricity Authority opened a complementary hearing that ties that definition to the tariff a project is paid.",
         "The draft sets measurable floors. A law-firm analysis published in Calcalist summarises them: yield or revenue of at least 75% of the regional norm for the same crop, the irrigation the crop needs, and at least 85% of the cultivated area kept in production. Projects that meet the floors are judged mainly on numbers. Projects that miss them move to a second track, where a ministry agronomist reviews how the crop is actually managed: irrigation, fertilisation, pruning, harvest.",
         "Reporting becomes a yearly duty. Developers would file agricultural and financial data, drawn from field records, water meters and sensors. Late or inaccurate reports can count as non-compliance in themselves. Projects above 300 dunams would also host a 15-dunam research plot, led by a principal investigator with a doctorate.",
-        "The consequences escalate over time. Under the proposal, a first year of failure brings a warning. Two consecutive years bring a [[tariff-reduction|tariff cut]] of 5–10%, and a third year a further 15–20%. After four years, the ministry may recommend that planning authorities dismantle the facility. Developers keep a right to a hearing and a reasoned objection.",
+        "The consequences escalate over time. Under the proposal, a first year of failure brings a warning. Two consecutive years bring a [[tariff-reduction|tariff cut]] of 5–10%, and a third year a cut of 15–20%; the proposal does not settle how the second cut is calculated against the first. After four years, the ministry may recommend that planning authorities dismantle the facility. Developers keep a right to a hearing and a reasoned objection.",
         "Clarification, 26 December 2026: the 75% yield and 85% farmed-area tests are not only in the draft procedure. They already sit in TAMA 1/24, the national plan the government approved on 15 February 2026 (Annex B'13), and the plan lets a site lapse after two consecutive failing years, following a hearing. What is still a draft is the ministry's checking procedure and the tariff cuts above. The comment period has closed, and SPFI found no final procedure or tariff decision published by 20 November 2026. Reported deadlines also differ between sources, which is another reason to wait for the final text before treating any figure as binding.",
         "The real story is a shift in who carries agricultural risk. A developer’s revenue would now depend on what grows under the array, not only on what the array generates. That makes the contract between landowner, farmer and developer the place to watch: who pays when a crop fails, and who decides what is planted?"
       ],
@@ -562,7 +562,7 @@
         "שנים רבות נדרש מפרויקט אגרו-וולטאי להבטיח שהחקלאות תמשיך מתחת לפאנלים. בספטמבר 2026 ניסחו שני רגולטורים מה קורה כשהיא לא ממשיכה. משרד החקלאות פרסם טיוטת נוהל המגדיר “[[optimal-agricultural-cultivation|עיבוד חקלאי מיטבי]]”, ורשות החשמל פתחה שימוע משלים שקושר את ההגדרה לתעריף שמקבל המתקן.",
         "הטיוטה קובעת רף מדיד. לפי סיכום של משרד עורכי דין שפורסם בכלכליסט: יבול או הכנסה של לפחות 75% מהנורמה האזורית לאותו גידול, השקיה שהגידול דורש, ועיבוד של לפחות 85% מהשטח. מתקן שעומד ברף ייבחן בעיקר לפי מספרים. מתקן שלא עומד בו עובר למסלול שני, שבו אגרונום מטעם המשרד בוחן את הממשק בפועל: השקיה, דישון, גיזום וקטיף.",
         "הדיווח הופך לחובה שנתית. היזמים יגישו נתונים חקלאיים וכספיים מרישום בשטח, ממדי מים וחיישנים. דיווח מאוחר או שגוי עלול להיחשב כאי-עמידה בפני עצמו. מתקנים מעל 300 דונם יקצו גם חלקת מחקר של 15 דונם בפיקוח חוקר ראשי בעל תואר שלישי.",
-        "הסנקציות מדורגות. לפי ההצעה, שנה ראשונה של כשל מביאה התראה. שתי שנים רצופות מביאות [[tariff-reduction|הפחתת תעריף]] של 5%–10%, ושנה שלישית — הפחתה נוספת של 15%–20%. אחרי ארבע שנים רשאי המשרד להמליץ למוסדות התכנון על פירוק המתקן. ליזם נשמרת זכות שימוע והשגה מנומקת.",
+        "הסנקציות מדורגות. לפי ההצעה, שנה ראשונה של כשל מביאה התראה. שתי שנים רצופות מביאות [[tariff-reduction|הפחתת תעריף]] של 5%–10%, ושנה שלישית — הפחתה של 15%–20%; ההצעה אינה קובעת איך ההפחתה השנייה מחושבת ביחס לראשונה. אחרי ארבע שנים רשאי המשרד להמליץ למוסדות התכנון על פירוק המתקן. ליזם נשמרת זכות שימוע והשגה מנומקת.",
         "הבהרה, 26 בדצמבר 2026: מבחני 75% היבול ו־85% השטח המעובד אינם רק בטיוטת הנוהל. הם כבר קבועים בתמ\"א 1/24, התוכנית הארצית שהממשלה אישרה ב־15 בפברואר 2026 (נספח ב׳13), והתוכנית מאפשרת לאתר לפקוע אחרי שנתיים רצופות של אי־עמידה, לאחר שימוע. מה שעדיין בטיוטה הוא נוהל הבדיקה של המשרד וקיצוצי התעריף שלמעלה. תקופת ההערות הסתיימה, ועד 20 בנובמבר 2026 לא מצא SPFI נוהל סופי או החלטת תעריף סופית. גם מועדי ההגשה שדווחו שונים ממקור למקור — סיבה נוספת להמתין לנוסח הסופי.",
         "הסיפור האמיתי הוא מי נושא בסיכון החקלאי. הכנסת היזם תלויה עכשיו במה שגדל מתחת למתקן, לא רק במה שהוא מייצר. לכן החוזה בין בעל הקרקע, החקלאי והיזם הוא המקום לעקוב אחריו: מי משלם כשהיבול נכשל, ומי מחליט מה נשתל?"
       ]
@@ -3531,7 +3531,7 @@
         "The forum’s February 2026 report, using data to 12 January, counted 54 plans in its core categories: 20 approved and 34 in process, on 23,761 dunam. The AGRO snapshot read on 13 December 2026 listed 122 planning records under a wider set of stages. The two counts are not the same measure, so the gap is not a growth rate.",
         "Abroad, the units were different again. On 7 December the Global Solar Council said agrivoltaics on about 1% of the world’s farmland could reach up to 33 TW. That is a potential. In late November Repower opened a 67 MW plant on 145 hectares at Ciminna in Sicily, where, Repower says, olives, almonds, saffron, more than 200 sheep and over 100 beehives share the site. That is an energized plant, with no yields reported yet. On 11 December the EU’s RENEWFM mechanism selected two agrivoltaic plants in Finland, of 99.9 MW and 65 MW. Those are grant awards.",
         "Potential, award, plan, switched-on plant: each is a real number, and each stops short of the question farmers and regulators ask, which is whether the farming survives under the panels. Only measured results answer that, and Israel’s register is not built to hold them.",
-        "Update, 26 December 2026: the same register listed 129 planning records, 46 classified approved. Seven plans joined on 25 December, all in the South district and all early in planning. Four plans moved to approved, though the register then showed no date of publication in the official gazette for them yet. Each plan had its own SPFI page at agripv.spfi.co.il/plans. Update, 30 December 2026: 131 planning records, 47 classified approved, including one national framework. For the latest records, see the AgriPV atlas.",
+        "Update, 26 December 2026: the same register listed 129 planning records, 46 classified approved. Seven plans joined on 25 December, all in the South district and all early in planning. Four plans moved to approved, though the register then showed no date of publication in the official gazette for them yet. Each plan had its own SPFI page at agripv.spfi.co.il/plans. Update, 30 December 2026, read at 15:33: 131 planning records, 48 classified approved, including one national framework, so 47 approved site plans. That afternoon the Amatzia plan (634-1412691) moved to approved, and four approved plans gained a gazette publication date of 29 December. For the latest records, see the AgriPV atlas.",
         "What SPFI does not know yet: which body maintains the plan layer, since its metadata names no publisher; how many approved plans have a building permit, a grid connection or panels in the ground; and the capacity of any plan, other than the few where a developer has disclosed one."
       ],
       "he": [
@@ -3542,7 +3542,7 @@
         "הדוח של הפורום מפברואר 2026, לפי נתונים עד 12 בינואר, ספר 54 תוכניות בקטגוריות המרכזיות שלו: 20 מאושרות ו־34 בהליך, על 23,761 דונם. בתמונת המצב של AGRO שנקראה ב־13 בדצמבר 2026 נמנו 122 רשומות תכנון לפי מגוון רחב יותר של שלבים. שתי הספירות אינן אותו מדד, ולכן הפער ביניהן אינו קצב צמיחה.",
         "בעולם נמדדו הדברים ביחידות אחרות. ב־7 בדצמבר אמרה מועצת השמש העולמית שאגרו־וולטאי על כ־1% משטחי החקלאות בעולם יכול להגיע עד 33 טרה־ואט. זה פוטנציאל. בסוף נובמבר חנכה Repower מתקן של 67 מגה־ואט על 145 הקטר בצ׳ימינה שבסיציליה, שבו, לפי Repower, זיתים, שקדים, זעפרן, יותר מ־200 כבשים ויותר מ־100 כוורות חולקים את האתר. זה מתקן מחושמל, ועדיין לא דווחו בו יבולים. ב־11 בדצמבר בחר מנגנון RENEWFM של האיחוד האירופי שני מתקנים אגרו־וולטאיים בפינלנד, של 99.9 ו־65 מגה־ואט. אלה מענקים.",
         "פוטנציאל, מענק, תוכנית, מתקן שהופעל: כל אחד מהם מספר אמיתי, וכל אחד נעצר לפני השאלה שחקלאים ורגולטורים שואלים, והיא אם החקלאות שורדת מתחת לפאנלים. רק תוצאות מדודות עונות עליה, והמרשם הישראלי לא נבנה כדי להכיל אותן.",
-        "עדכון, 26 בדצמבר 2026: באותו מועד מנה המרשם 129 רשומות תכנון, 46 מהן סווגו כמאושרות. שבע תוכניות נוספו ב־25 בדצמבר, כולן במחוז דרום וכולן בשלב מוקדם של התכנון. ארבע תוכניות עברו לסטטוס מאושרת, אבל המרשם עדיין לא הציג להן באותו מועד תאריך פרסום ברשומות. לכל תוכנית היה אז עמוד משלה ב־SPFI, בכתובת agripv.spfi.co.il/plans. עדכון 30 בדצמבר 2026: 131 רשומות תכנון, 47 מסווגות כמאושרות, ובהן מסגרת ארצית אחת. לרשומות העדכניות: אטלס האגרו־וולטאי.",
+        "עדכון, 26 בדצמבר 2026: באותו מועד מנה המרשם 129 רשומות תכנון, 46 מהן סווגו כמאושרות. שבע תוכניות נוספו ב־25 בדצמבר, כולן במחוז דרום וכולן בשלב מוקדם של התכנון. ארבע תוכניות עברו לסטטוס מאושרת, אבל המרשם עדיין לא הציג להן באותו מועד תאריך פרסום ברשומות. לכל תוכנית היה אז עמוד משלה ב־SPFI, בכתובת agripv.spfi.co.il/plans. עדכון 30 בדצמבר 2026, נבדק ב־15:33: ‏131 רשומות תכנון, 48 מסווגות כמאושרות, ובהן מסגרת ארצית אחת, כלומר 47 תוכניות אתר מאושרות. באותו אחר צהריים עברה תוכנית אמציה (634-1412691) לסטטוס מאושרת, וארבע תוכניות מאושרות קיבלו תאריך פרסום ברשומות מ־29 בדצמבר. לרשומות העדכניות: אטלס האגרו־וולטאי.",
         "מה SPFI עוד לא יודעת: איזה גוף מתחזק את שכבת התוכניות, שכן נתוני התיאור שלה אינם נוקבים בשם מפרסם; כמה מהתוכניות המאושרות קיבלו היתר בנייה, חיבור לרשת או פאנלים בשטח; ומה ההספק של כל תוכנית, מלבד המעטות שבהן יזם פרסם נתון."
       ]
     },
@@ -3633,8 +3633,8 @@
     "id": "dimona-edf-financial-close",
     "topic": "industry",
     "title": {
-      "en": "Dimona: Israel's cheapest solar tender, from award to power in 2028",
-      "he": "דימונה: מכרז הסולארי הזול בישראל, מהזכייה ועד חשמל ב-2028"
+      "en": "Dimona: Israel's cheapest solar tender and its road to power",
+      "he": "דימונה: מכרז הסולארי הזול בישראל והדרך להפעלה"
     },
     "excerpt": {
       "en": "EDF won the state's Dimona tender in August 2024 with a price below 6.5 agorot per kWh and closed financing at the end of April 2026. The 265 MW field on about 3,000 dunams is due to produce power in late 2028 or early 2029, without storage. SPFI sets it beside the other state solar tenders.",
@@ -3920,12 +3920,12 @@
       "ramat-beka-land-paid-not-built"
     ],
     "seoTitle": {
-      "en": "Dimona: Israel's cheapest solar tender, from award to power in 2028",
+      "en": "Dimona: Israel's cheapest solar tender and its road to power",
       "he": "דימונה: מכרז הסולארי של EDF והדרך להפעלה"
     },
     "seoDescription": {
-      "en": "EDF won the state's Dimona tender in August 2024 with a price below 6.5 agorot per kWh and closed financing at the end of April 2026. The 265 MW field on about 3,000 dunams is due to produce power in late 2028 or early 2029, without storage. SPFI sets it beside the other state solar tenders.",
-      "he": "EDF זכתה במכרז המדינה בדימונה באוגוסט 2024 במחיר של פחות מ-6.5 אגורות לקוט\"ש וסגרה מימון בסוף אפריל 2026."
+      "en": "EDF won the 265 MW Dimona solar tender in August 2024 at below 6.5 agorot per kWh and closed financing at the end of April 2026. Power is expected in late 2028 or early 2029.",
+      "he": "EDF זכתה במכרז המדינה בדימונה באוגוסט 2024 במחיר של פחות מ-6.5 אגורות לקוט\"ש וסגרה מימון בסוף אפריל 2026. החשמל צפוי בסוף 2028 או בתחילת 2029."
     }
   },
   {
@@ -4528,7 +4528,29 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r289-co2-tanks-bottling-plant.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Carbon dioxide tanks beside drink pallets at a bottling plant",
+          "he": "מכלי פחמן דו־חמצני לצד משטחי משקאות במפעל מילוי"
+        },
+        "caption": {
+          "en": "Carbon dioxide tanks at a drinks bottling plant on Cape Cod, Massachusetts, July 2011. Illustrative photo of industrial CO₂ storage: not an Energy Dome battery and not the Ottana site. SPFI found no photo of an Energy Dome plant that it may republish.",
+          "he": "מכלי פחמן דו־חמצני במפעל למילוי משקאות בקייפ קוד, מסצ'וסטס, יולי 2011. צילום להמחשה של אחסון CO₂ בתעשייה: לא סוללת Energy Dome ולא האתר באוטאנה. SPFI לא מצאה צילום של מתקן Energy Dome שמותר לפרסם מחדש."
+        },
+        "credit": "Kevin Rutherford (Ktr101) / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carbon_dioxide_tanks.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; author and licence read from the Commons metadata saved by SPFI's researcher on 30 Dec 2026; resized for the web, not cropped"
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      }
+    ],
     "charts": [
       {
         "dataPath": "/assets/chart-data/energy-dome-co2-battery-sardinia-ireland-native-1.json",
@@ -4878,8 +4900,9 @@
         "Water use needs the same care. In its preliminary figures for 2024, the Central Bureau of Statistics puts agriculture's water at 1,313 million cubic metres: 449 million of fresh water and 864 million of marginal water, which includes Shafdan water, other treated wastewater, brackish water and floodwater. A farm meter records the water applied. The UN's Food and Agriculture Organization warns that using less at the field does not always free the same amount for others, because part of the water would have flowed back to a river or an aquifer.",
         "Sustainability is broader than water. The FAO's method for the UN indicator on productive and sustainable agriculture, SDG 2.4.1, uses 11 sub-indicators, from farm output value per hectare and net income to soil degradation, water availability, fertiliser and pesticide use, biodiversity, wages, food insecurity and secure land tenure. Because farm data is scarce, an interim version uses seven of them from national statistics. A farm dashboard is not that indicator. As a starting point, SPFI suggests logging, for each field, saleable yield, water applied, pumping energy, soil moisture and salinity, income after costs and how each varies between years, with the date and the meter or sensor behind every number.",
         "Agrivoltaics makes this harder, because panels change the light, heat and water in the field. In a 2021 test inside an operating solar farm in the Negev, Evyatar Erell and colleagues found that partly shaded plots used 24% to 30% less irrigation water while plants were establishing and 7% to 11% less in midsummer. The plants under the panels produced about 60% of the biomass of those in full sun, and the plots' land equivalent ratio was 1.67. These were low ground-cover plants, not food crops, and shade does not always mean less water. In a May 2026 preprint, not yet peer reviewed, Dafna Eliyahou and Giora Rytwo measured higher daytime evapotranspiration under simulated panel shade than in full sun, in a plum orchard at Ayelet HaShahar and a nectarine orchard at Yiftah, along with higher CO₂ uptake. A potato study from Bar-Ilan University, published in October 2026, ran four experiments under panels between October 2023 and April 2026, but compared yields with an external benchmark of 0.9 kg per plant rather than with an open-field crop grown alongside.",
+        "Panels have a heat problem of their own. At Fraunhofer ISE's test site at Sde Boqer in the Negev, the average maximum power of one reference silicon module fell by 12.5 W, or 9.8%, during a heatwave from 14 to 22 May 2020, compared with the days before, according to a December 2025 report by the IEA's PV programme. That is one module in one event, not an annual or national loss. Other studies measure different things. A 2026 study of three monitored plants on the Iberian Peninsula found a largest daily loss of 17.59% during heatwaves, and a Los Angeles installer's data on 215 home systems shows 1.2% to 6.5% less output per unit of sunlight across ten heatwaves from 2022 to 2026. For an agrivoltaic trial, recording module temperature and output beside the crop measurements is the way to tell whether the shade helps the crop, the panels, or both.",
         "Two coming meetings will add evidence. The Volcani Institute's agricultural modelling seminar on 14 January 2027 lists a talk at 12:10 by Helena Vitoshkin on how spectrally splitting agrivoltaic collectors affect crop yield. The Technion's 15th Dahlia Greidinger International Symposium, in Haifa on 1 to 3 March 2027, covers climate-resilient and precision agriculture, digital tools and sustainability assessment; abstracts are due on 10 January. Both are scheduled events, not results.",
-        "What SPFI does not know yet: how the rest of the winter will compare with the 21 December forecast, which the Water Authority will review in January; whether shade under working panels saves or costs water in Israeli orchards; whether weekly zoning pays on Israeli farms beyond the one Gilat trial; how many Israeli farms already record yield, water and energy together for each field; and what the January and March meetings will report."
+        "What SPFI does not know yet: how the rest of the winter will compare with the 21 December forecast, which the Water Authority will review in January; whether shade under working panels saves or costs water in Israeli orchards; whether weekly zoning pays on Israeli farms beyond the one Gilat trial; how many Israeli farms already record yield, water and energy together for each field; how much heat costs a working agrivoltaic system in Israel over a whole year; and what the January and March meetings will report."
       ],
       "he": [
         "ב־21 בדצמבר פרסמה רשות המים את התחזית שלה לחורף 2026/27, והיא עלתה לאתר הרשות יומיים אחר כך. הגשם באזורים שמזינים את מערכת המים הארצית צפוי להגיע לכ־101% מהממוצע הרב־שנתי, אבל הרשות ממליצה להיערך למילוי חוזר של מקורות המים הטבעיים בשיעור של כ־80% עד 90% בלבד מהממוצע שלהם. העונה נפתחה בעוצמה: עד 15 בדצמבר ירדו באזורים האלה כ־159% מהממוצע לתקופה, ורובם בשנים־עשר ימי גשם בין 29 בנובמבר ל־10 בדצמבר. גשם ומילוי חוזר אינם אותו דבר: בעונה הקודמת, מציינת הרשות, הגשם היה קרוב לממוצע אבל המילוי החוזר הגיע לכ־70% בלבד. שני הנתונים החדשים הם תחזיות, ונמדדים מול שני ממוצעים שונים, והרשות מתכננת בחינה מלאה יותר בינואר.",
@@ -4890,8 +4913,9 @@
         "גם שימוש במים דורש את אותה זהירות. בנתונים המוקדמים ל־2024 מעריכה הלשכה המרכזית לסטטיסטיקה את המים בחקלאות ב־1,313 מיליון מ״ק: 449 מיליון מים שפירים ו־864 מיליון מים שוליים, ובהם מי שפד״ן, קולחים אחרים, מים מליחים ומי שיטפונות. מד המים במשק רושם את המים שהושקו. ארגון המזון והחקלאות של האו״ם (FAO) מזהיר ששימוש מופחת בשדה לא תמיד משחרר את אותה כמות לאחרים, כי חלק מהמים היו חוזרים לנחל או לאקוויפר.",
         "קיימות רחבה יותר ממים. השיטה של FAO למדד האו״ם לחקלאות יצרנית ובת־קיימא, SDG 2.4.1, משתמשת ב־11 מדדי משנה, מערך התוצרת לדונם והכנסה נטו ועד הידרדרות קרקע, זמינות מים, שימוש בדשנים ובחומרי הדברה, מגוון ביולוגי, שכר, אי־ביטחון תזונתי וזכויות בקרקע. מאחר שנתונים ממשקים מעטים, גרסת ביניים משתמשת בשבעה מהם מתוך סטטיסטיקה לאומית. לוח מחוונים של משק אינו המדד הזה. כנקודת פתיחה, SPFI מציעה לרשום לכל שדה יבול שיווקי, מים שהושקו, אנרגיה לשאיבה, לחות ומליחות קרקע, הכנסה אחרי עלויות ואת השונות של כל אחד מהם בין שנים, עם התאריך והמד או החיישן שמאחורי כל מספר.",
         "אגרו־וולטאי מקשה על כך, כי הפאנלים משנים את האור, החום והמים בשדה. בניסוי מ־2021 בתוך מתקן סולארי פעיל בנגב מצאו אביתר ארל ועמיתיו שחלקות מוצלות חלקית השתמשו ב־24% עד 30% פחות מי השקיה בזמן התבססות הצמחים, וב־7% עד 11% פחות באמצע הקיץ. הצמחים מתחת לפאנלים הניבו כ־60% מהביומסה של צמחים בשמש מלאה, ויחס שקילות הקרקע של החלקות היה 1.67. אלה היו צמחי כיסוי נמוכים, לא גידולי מזון, וצל אינו תמיד פחות מים. בטיוטת מאמר ממאי 2026, שעוד לא עברה ביקורת עמיתים, מדדו דפנה אליהו וגיורא ריטבו אידוי־דיות גבוה יותר בשעות היום בצל של פאנלים מדומים מאשר בשמש מלאה, במטע שזיפים באיילת השחר ובמטע נקטרינות ביפתח, לצד קליטת CO₂ גבוהה יותר. מחקר על תפוחי אדמה מאוניברסיטת בר־אילן, שפורסם באוקטובר 2026, כלל ארבעה ניסויים מתחת לפאנלים בין אוקטובר 2023 לאפריל 2026, אבל השווה את היבול לערך ייחוס חיצוני של 0.9 ק״ג לצמח ולא לגידול בשטח פתוח לצדו.",
+        "גם לפאנלים יש בעיית חום משלהם. באתר הניסויים של מכון פראונהופר ISE בשדה בוקר שבנגב, ההספק המרבי הממוצע של מודול סיליקון אחד ששימש לייחוס ירד ב־12.5 ואט, או 9.8%, במהלך גל החום של 14–22 במאי 2020, לעומת הימים שלפניו, לפי דוח מדצמבר 2025 של תוכנית ה־PV של סוכנות האנרגיה הבינלאומית. זו מדידה של מודול אחד באירוע אחד, לא הפסד שנתי או ארצי. מחקרים אחרים מודדים דברים אחרים. מחקר מ־2026 על שלושה מתקנים מנוטרים בחצי האי האיברי מצא שההפסד היומי הגדול ביותר בגלי חום היה 17.59%, ונתונים של מתקין מלוס אנג'לס על 215 מערכות ביתיות מראים תפוקה נמוכה ב־1.2% עד 6.5% ליחידת קרינת שמש בעשרה גלי חום בין 2022 ל־2026. בניסוי אגרו־וולטאי, רישום טמפרטורת המודולים והתפוקה שלהם לצד מדידות הגידול הוא הדרך לדעת אם הצל עוזר לגידול, לפאנלים, או לשניהם.",
         "שני כנסים קרובים יוסיפו ראיות. בסמינר המידול החקלאי של מכון וולקני ב־14 בינואר 2027 רשומה בשעה 12:10 הרצאה של הלנה ויטושקין על השפעת קולטים אגרו־וולטאיים מפצלי ספקטרום על יבול. הסימפוזיון הבינלאומי ה־15 ע״ש דליה גריידינגר בטכניון, בחיפה ב־1 עד 3 במרץ 2027, עוסק בחקלאות עמידה לאקלים ובחקלאות מדייקת, בכלים דיגיטליים ובהערכת קיימות; תקצירים יש להגיש עד 10 בינואר. שני האירועים מתוכננים, ואינם תוצאות.",
-        "מה SPFI עוד לא יודעת: איך יתפתח המשך החורף לעומת התחזית מ־21 בדצמבר, שרשות המים תבחן בינואר; אם צל של פאנלים פעילים חוסך מים או מוסיף צריכה במטעים בישראל; אם אזורי ניהול שבועיים משתלמים במשקים בישראל מעבר לניסוי האחד בגילת; כמה משקים בישראל כבר רושמים יבול, מים ואנרגיה יחד לכל שדה; ומה ידווחו הכנסים בינואר ובמרץ."
+        "מה SPFI עוד לא יודעת: איך יתפתח המשך החורף לעומת התחזית מ־21 בדצמבר, שרשות המים תבחן בינואר; אם צל של פאנלים פעילים חוסך מים או מוסיף צריכה במטעים בישראל; אם אזורי ניהול שבועיים משתלמים במשקים בישראל מעבר לניסוי האחד בגילת; כמה משקים בישראל כבר רושמים יבול, מים ואנרגיה יחד לכל שדה; כמה עולה החום למערכת אגרו־וולטאית פעילה בישראל לאורך שנה שלמה; ומה ידווחו הכנסים בינואר ובמרץ."
       ]
     },
     "type": {
@@ -4947,6 +4971,18 @@
       {
         "url": "https://www.preprints.org/manuscript/202605.1890",
         "name": "Eliyahou and Rytwo — evapotranspiration and CO₂ flux under simulated agrivoltaic shading in plum and nectarine orchards, Preprints.org, 27 May 2026 (not peer reviewed)"
+      },
+      {
+        "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-T13-33-2025-REPORT-Extreme-Weather-Impacts.pdf#page=48",
+        "name": "IEA PVPS Task 13 — Operational and Economic Impacts of Extreme Weather on PV Power Plants (T13-33:2025), Dec 2025, section 6.3 and Figure 28"
+      },
+      {
+        "url": "https://doi.org/10.1108/IJCCSM-09-2025-0305",
+        "name": "Pereira et al. — Analysis of photovoltaic power plant resilience under Iberian heatwaves, IJCCSM 18(1), 2026"
+      },
+      {
+        "url": "https://cali-energy.com/research/heat-wave-solar-output-los-angeles",
+        "name": "Cali Energy — heat waves and rooftop solar output in Los Angeles, updated 15 Oct 2026 (installer's own data)"
       },
       {
         "url": "https://www.agri.gov.il/wp-content/uploads/2026/10/Agriculture-Modeling-Seminar-3.pdf",
@@ -5036,11 +5072,21 @@
           "he": "שני שלישים ממי החקלאות הם כבר מים שוליים"
         },
         "kind": "stack"
+      },
+      {
+        "dataPath": "/assets/chart-data/farming-under-uncertainty-what-to-measure-native-4.json",
+        "id": "farming-under-uncertainty-what-to-measure-native-4",
+        "afterParagraph": 9,
+        "title": {
+          "en": "Heatwave losses: three different measures",
+          "he": "הפסדים בגלי חום: שלושה מדדים שונים"
+        },
+        "kind": "figures"
       }
     ],
     "toolLinks": [
       {
-        "afterParagraph": 9,
+        "afterParagraph": 10,
         "url": {
           "en": "/en/solar-events/",
           "he": "/he/solar-events/"
@@ -5058,7 +5104,11 @@
           "he": "."
         }
       }
-    ]
+    ],
+    "seoTitle": {
+      "en": "Farming under uncertainty: what an Israeli farm should measure",
+      "he": "חקלאות בתנאי אי־ודאות: מה משק בישראל צריך למדוד"
+    }
   },
   {
     "id": "feeder-last-kilowatt-allocation",
@@ -5751,12 +5801,12 @@
       "he": "תוכנית החשמל של גוגל במינסוטה כוללת סוללת ברזל־אוויר של 100 שעות. הרגולטור עוד לא אישר אותה"
     },
     "excerpt": {
-      "en": "For a new Google data centre in Pine Island, Minnesota, the utility Xcel Energy proposes 1,400 MW of wind, 200 MW of solar and a 300 MW iron-air battery that stores 30 GWh, about 100 hours at full output. The agreement behind it is still before the state regulator, and the state's attorney general has raised concerns about costs.",
-      "he": "בשביל מרכז נתונים חדש של גוגל בפיין איילנד, מינסוטה, חברת החשמל Xcel Energy מציעה 1,400 מגה־ואט של רוח, 200 מגה־ואט של סולארי וסוללת ברזל־אוויר של 300 מגה־ואט שאוגרת 30 ג׳יגה־ואט־שעה, כ־100 שעות בהספק מלא. ההסכם שמאחוריה עדיין מונח לפני הרגולטור של המדינה, והתובע הכללי של המדינה העלה חששות לגבי העלויות."
+      "en": "For a new Google data centre in Pine Island, Minnesota, the utility Xcel Energy proposes 1,400 MW of wind, 200 MW of solar and a 300 MW iron-air battery that stores 30 GWh, about 100 hours at rated output on paper. The agreement behind it is still before the state regulator, and the state's attorney general has raised concerns about costs.",
+      "he": "בשביל מרכז נתונים חדש של גוגל בפיין איילנד, מינסוטה, חברת החשמל Xcel Energy מציעה 1,400 מגה־ואט של רוח, 200 מגה־ואט של סולארי וסוללת ברזל־אוויר של 300 מגה־ואט שאוגרת 30 ג׳יגה־ואט־שעה, כ־100 שעות בהספק הנקוב, על הנייר. ההסכם שמאחוריה עדיין מונח לפני הרגולטור של המדינה, והתובע הכללי של המדינה העלה חששות לגבי העלויות."
     },
     "body": {
       "en": [
-        "In February 2026, Google and the utility Xcel Energy announced how a new Google data centre in Pine Island, Minnesota, would be supplied: 1,400 MW of new wind, 200 MW of solar and a 300 MW battery from Form Energy that stores 30 GWh, Energy-Storage.News reported. Divide 30 GWh by 300 MW and you get 100 hours at full output, from a full charge. Form Energy's chief executive called it the largest battery by energy capacity ever announced.",
+        "In February 2026, Google and the utility Xcel Energy announced how a new Google data centre in Pine Island, Minnesota, would be supplied: 1,400 MW of new wind, 200 MW of solar and a 300 MW battery from Form Energy that stores 30 GWh, Energy-Storage.News reported. Divide 30 GWh by 300 MW and you get 100 hours at rated output, from a full charge. That is the design ratio of a proposed battery, not a demonstrated 100-hour discharge. Form Energy's chief executive called it the largest battery by energy capacity ever announced.",
         "The battery does not run on rust the way an engine runs on fuel. When it discharges, iron reacts with oxygen and turns to iron oxide; charging reverses the reaction. Its purpose is to cover long gaps, several days of weak wind and sun, rather than a single evening peak. The trade-offs are lower efficiency than lithium-ion, the land it needs, how fast it can recharge after a long event, and the cost of standing idle between the events it was built for.",
         "This is a grid portfolio, not a battery that runs the campus by itself. Xcel would add the resources to its own system to serve Google's load. The batteries are to be made at Form Energy's factory in Weirton, West Virginia, according to the company.",
         "The deal is not final. The electric service agreement between Xcel and Echo Zone, the company behind the data centre, was filed with the Minnesota Public Utilities Commission on 14 April 2026 as docket 26-170, and public comments ran until 8 September, the commission's page shows. On 1 October the state's attorney general, Keith Ellison, told the commission that other customers could face costs in the billions and that it should not approve the agreement until those risks are better addressed. The commission has not published a decision.",
@@ -5764,7 +5814,7 @@
         "What SPFI does not know yet: when the commission will decide and on what terms; when the battery would come online; its cost and who pays it; and how efficient a full-size iron-air system is in practice."
       ],
       "he": [
-        "בפברואר 2026 הודיעו גוגל וחברת החשמל Xcel Energy איך יסופק החשמל למרכז נתונים חדש של גוגל בפיין איילנד, מינסוטה: 1,400 מגה־ואט של רוח חדשה, 200 מגה־ואט של סולארי וסוללה של 300 מגה־ואט מתוצרת Form Energy שאוגרת 30 ג׳יגה־ואט־שעה, כך דיווח Energy-Storage.News. מחלקים 30 ג׳יגה־ואט־שעה ב־300 מגה־ואט ומקבלים 100 שעות בהספק מלא, מטעינה מלאה. מנכ״ל Form Energy כינה אותה הסוללה הגדולה ביותר בקיבולת אנרגיה שהוכרזה אי פעם.",
+        "בפברואר 2026 הודיעו גוגל וחברת החשמל Xcel Energy איך יסופק החשמל למרכז נתונים חדש של גוגל בפיין איילנד, מינסוטה: 1,400 מגה־ואט של רוח חדשה, 200 מגה־ואט של סולארי וסוללה של 300 מגה־ואט מתוצרת Form Energy שאוגרת 30 ג׳יגה־ואט־שעה, כך דיווח Energy-Storage.News. מחלקים 30 ג׳יגה־ואט־שעה ב־300 מגה־ואט ומקבלים 100 שעות בהספק הנקוב, מטעינה מלאה. זה היחס התכנוני של סוללה מוצעת, לא פריקה מוכחת של 100 שעות. מנכ״ל Form Energy כינה אותה הסוללה הגדולה ביותר בקיבולת אנרגיה שהוכרזה אי פעם.",
         "הסוללה לא פועלת על חלודה כמו שמנוע פועל על דלק. כשהיא נפרקת, ברזל מגיב עם חמצן והופך לתחמוצת ברזל; הטעינה הופכת את התגובה. המטרה שלה היא לכסות פערים ארוכים, כמה ימים עם מעט רוח וקרינת שמש חלשה, ולא שיא ערב אחד. נקודות התורפה הן נצילות נמוכה מזו של ליתיום־יון, הקרקע שהיא צריכה, כמה מהר היא נטענת מחדש אחרי אירוע ארוך, ועלות העמידה בלי שימוש בין האירועים שבשבילם נבנתה.",
         "זה סל של משאבים ברשת, לא סוללה שמפעילה את הקמפוס לבד. ‏Xcel תוסיף את המשאבים למערכת שלה כדי לשרת את הצריכה של גוגל. לפי החברה, הסוללות ייוצרו במפעל של Form Energy בווירטון, מערב וירג׳יניה.",
         "העסקה לא סופית. הסכם אספקת החשמל בין Xcel לבין Echo Zone, החברה שמאחורי מרכז הנתונים, הוגש לוועדת השירותים הציבוריים של מינסוטה ב־14 באפריל 2026 בתיק 26-170, ותקופת ההערות לציבור נמשכה עד 8 בספטמבר, כך מראה דף הוועדה. ב־1 באוקטובר אמר התובע הכללי של המדינה, קית׳ אליסון, לוועדה שלקוחות אחרים עלולים לשאת בעלויות של מיליארדים, ושאין לאשר את ההסכם עד שהסיכונים האלה יטופלו טוב יותר. הוועדה עוד לא פרסמה החלטה.",
@@ -8518,7 +8568,7 @@
     },
     "body": {
       "en": [
-        "Israel's agrivoltaic rules lean on one number. TAMA 1/24 expects the crop under the panels to keep at least 75% of its yield, and the Agriculture Ministry's draft procedure from September 2026 would cut a project's tariff when it falls short. So what do Israeli crops actually do under Israeli panels? SPFI has now reported on seven Israeli field results and on the national pilot programme. The table sets them side by side: what was grown, where, against what comparison, what came out and how strong the evidence is.",
+        "Israel's agrivoltaic rules lean on one number. TAMA 1/24 expects the crop under the panels to keep at least 75% of its yield. The Agriculture Ministry proposed a procedure for checking that in September 2026, and a separate Electricity Authority consultation proposed tariff cuts for repeated failure; SPFI found no final decision on the cuts by 30 December. So what do Israeli crops actually do under Israeli panels? SPFI has now reported on seven Israeli field results and on the national pilot programme. The table sets them side by side: what was grown, where, against what comparison, what came out and how strong the evidence is.",
         "The one steady finding is that yield follows light. In Bar-Ilan University's [[processing-tomato|processing tomato]] trials of 2022 and 2023, rows in heavy shade under the panels yielded 42% and 57% less than the sunniest row in the same field, moderately shaded rows 13% and 20% less, and rows in near-full sun 0% and 6% less. That sunniest row, the trial's reference, got about 2% less light than the open field next to it; there was no separate open-field crop to compare against. Wheat in the 2025–26 season at Bar-Ilan's farm in Ramat Gan ran from an estimated 2.96 tonnes per hectare in the most shaded row to 6.04 in the brightest, and yield tracked measured light with a correlation of 0.862. In a Negev solar farm, lemon geranium gave biomass equal to 51 tonnes per hectare in the sunny strip, 38 in partial shade and 23 in deep shade. Inside a single field, the spread between rows was larger than any average.",
         "Shade can also help, mostly in heat. A Volcani Center and Ben-Gurion University tunnel covered by organic solar film beat bare plastic in the summer of 2018, with fruit of 101 grams against 81. In 2019, against a tunnel with a conventional 25% shade screen, it only matched it: 119 grams against 123. The geranium under panels needed 30% less water while establishing and 11.3% less once mature, and the panels above the planted plots produced about 1% more electricity and ran up to 3.5°C cooler than above bare ground. The lesson for growers who already shade their crops is that panels compete with a shade net, not with full sun.",
         "Timing matters as much as tonnage. In the Kmehin greenhouse trial in Ramat Negev, marketable tomato yield to the end of May was 16.2 tonnes per dunam without panels, 13.4 under 15% cover and 11.8 under 30% cover, about 17% and 27% less. The plot without panels was already picking in January, when neither panel treatment had fruit; by April and May the panel plots picked as much or slightly more. Part of the crop moved later, into months when prices may differ. None of the Israeli reports prices the harvest.",
@@ -8530,7 +8580,7 @@
         "What SPFI does not know yet: which 12 plots are active and when they were counted; whether any field crop has been measured under panels for more than two seasons in Israel; what the Ma'ale Gilboa vineyard yielded per dunam in 2026 against open vines; and whether the final procedure keeps a single 75% figure."
       ],
       "he": [
-        "הכללים לאגרו-וולטאיקה בישראל נשענים על מספר אחד. תמ\"א 1/24 מצפה שהגידול מתחת לפאנלים ישמור על 75% לפחות מהיבול, וטיוטת הנוהל שפרסם משרד החקלאות בספטמבר 2026 תקצץ בתעריף של פרויקט שלא עומד בכך. אז מה בפועל קורה לגידולים ישראליים מתחת לפאנלים ישראליים? SPFI דיווחה עד היום על שבע תוצאות שטח ישראליות ועל תוכנית הפיילוט הלאומית. הטבלה מציבה אותן זו לצד זו: מה גודל, איפה, מול איזו השוואה, מה יצא ועד כמה הראיה חזקה.",
+        "הכללים לאגרו-וולטאיקה בישראל נשענים על מספר אחד. תמ\"א 1/24 מצפה שהגידול מתחת לפאנלים ישמור על 75% לפחות מהיבול. משרד החקלאות פרסם בספטמבר 2026 טיוטת נוהל לבדיקת הדבר, ובשימוע נפרד הציעה רשות החשמל הפחתות תעריף על אי־עמידה חוזרת; עד 30 בדצמבר SPFI לא מצאה החלטה סופית על ההפחתות. אז מה בפועל קורה לגידולים ישראליים מתחת לפאנלים ישראליים? SPFI דיווחה עד היום על שבע תוצאות שטח ישראליות ועל תוכנית הפיילוט הלאומית. הטבלה מציבה אותן זו לצד זו: מה גודל, איפה, מול איזו השוואה, מה יצא ועד כמה הראיה חזקה.",
         "הממצא היציב היחיד הוא שהיבול הולך אחרי האור. בניסויי [[processing-tomato|עגבניות התעשייה]] של אוניברסיטת בר-אילן ב-2022 וב-2023, שורות בצל כבד מתחת לפאנלים הניבו 42% ו־57% פחות מהשורה המוארת ביותר באותה חלקה, שורות בצל בינוני 13% ו־20% פחות, ושורות בשמש כמעט מלאה 0% ו־6% פחות. השורה המוארת ביותר, שהייתה נקודת הייחוס של הניסוי, קיבלה כ־2% פחות אור מהשדה הפתוח הסמוך; לא היה גידול נפרד בשדה פתוח להשוואה. חיטה בעונת 2025–26 בחווה של בר-אילן ברמת גן נעה מיבול מוערך של 2.96 טון להקטר בשורה המוצלת ביותר עד 6.04 בשורה המוארת ביותר, והיבול עקב אחרי האור הנמדד במתאם של 0.862. בחווה סולארית בנגב נתן גרניום לימוני ביומסה בשיעור של 51 טון להקטר ברצועה השמשית, 38 בצל חלקי ו-23 בצל עמוק. בתוך שדה אחד, הפער בין השורות היה גדול מכל ממוצע.",
         "צל יכול גם לעזור, בעיקר בחום. מנהרה של מרכז וולקני ואוניברסיטת בן-גוריון שכוסתה בסרט סולארי אורגני גברה על פלסטיק חשוף בקיץ 2018, עם פרי של 101 גרם מול 81. ב-2019, מול מנהרה עם רשת הצללה רגילה של 25%, היא רק השתוותה אליה: 119 גרם מול 123. הגרניום מתחת לפאנלים דרש 30% פחות מים בזמן הביסוס ו-11.3% פחות בבגרות, והפאנלים מעל החלקות המעובדות ייצרו כ-1% יותר חשמל ופעלו בטמפרטורה נמוכה בעד 3.5 מעלות לעומת פאנלים מעל קרקע חשופה. המסקנה לחקלאים שכבר מצלים את הגידול: הפאנלים מתחרים ברשת הצללה, לא בשמש מלאה.",
         "התזמון חשוב כמו הטונאז'. בניסוי החממה בכמהין שברמת נגב, יבול העגבניות השיווקי עד סוף מאי היה 16.2 טון לדונם בלי פאנלים, 13.4 בכיסוי של 15% ו-11.8 בכיסוי של 30%, כ-17% ו-27% פחות. החלקה בלי הפאנלים כבר קטפה בינואר, כשבשתי חלקות הפאנלים לא היה פרי; באפריל ובמאי קטפו חלקות הפאנלים כמותה או מעט יותר. חלק מהיבול זז מאוחר יותר, לחודשים שבהם המחיר עשוי להיות שונה. אף אחד מהדיווחים הישראליים לא מתמחר את היבול.",
@@ -16540,8 +16590,8 @@
       "publish-the-megawatts"
     ],
     "seoDescription": {
-      "en": "On 17 December an Australian planning commission approved a 200 MW solar farm with a battery on grazing land. The headline said approved. The consent says much more: where woodland may be cleared, what must happen before the battery is built, what the farm must keep doing, and what the company must publish. SPFI reads it clause by clause and sets it next to what an approved record in Israel's AgriPV plan register can tell you.",
-      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה על אדמת מרעה. הכותרת אמרה אושר."
+      "en": "An Australian commission approved a 200 MW solar farm with a battery on 17 December. SPFI reads what the consent binds, clause by clause, beside Israel's AgriPV plan register.",
+      "he": "ב־17 בדצמבר אישרה ועדת תכנון אוסטרלית חוות שמש של 200 מגה־ואט עם סוללה. SPFI קוראת מה ההיתר מחייב, סעיף אחר סעיף, לצד מאגר תוכניות האגרו־וולטאיקה בישראל."
     }
   },
   {
@@ -20534,7 +20584,7 @@
       "en": [
         "Near Buttes station in the canton of Neuchâtel, trains on a local line run over a strip of solar panels laid between the rails. The Swiss start-up Sun-Ways and the regional rail operator transN switched the pilot on in April 2025. It has 48 panels of 380 watts each along about 100 metres of track, about 18 kWp in all, according to SNCF, which joined the project. The power goes into the local grid, not into the trains.",
         "The panels are made to come out. Rail lines need regular inspection and repair, and an array that blocks the track would be a poor railway asset however much power it makes. Swissinfo reported in June that a module can be removed in about ten minutes and that the air pushed by passing trains helps clear dust. The array was out of service for about a month in its first year.",
-        "After a year, Sun-Ways says the section has fed more than 16,000 kWh into the grid, the yearly use of three to four households according to SRF, while more than 11,000 trains passed over it. SRF also reported that transN has had no complaints of glare from train crews, often cited as the main risk. These are the company's and operator's figures, not an independent audit.",
+        "After a year, Sun-Ways says the section has fed more than 16,000 kWh into the grid, the yearly use of three to four households according to SRF, while more than 11,000 trains passed over it. SRF also reported that transN has had no complaints of glare from train crews, often cited as the main risk. These are the company's and operator's figures, not an independent audit. Sun-Ways' own site gives 16,000 kWh as the pilot's estimated yearly output, for 48 panels of 380 W, so the first-year report says little about whether output beat or missed the plan.",
         "Switzerland's Federal Office of Transport set the pilot at three years. SNCF signed an agreement with Sun-Ways in February 2026 and describes its own evaluation running until April 2028, including the effect on track maintenance. Swissinfo reported talks with Italy's rail network manager and a pilot in South Korea.",
         "Not everyone sees a quick route to scale. Julien Pouget of the University of Applied Sciences of Western Switzerland told 24 Heures, as quoted by SRF, that the current technology is not suited to sections longer than 500 metres, and that the main challenge is converting the power to high voltage so it can travel. Sun-Ways estimates that the Swiss network could produce up to 1 TWh a year, about 2% of Swiss use. That is the company's estimate, not a plan.",
         "For Israel, the comparison is not track against open field. Israel Railways also has roofs, depots and parking areas where panels never have to be lifted for a train crew. A fair test sets those options side by side: yearly energy, maintenance windows lost, time to remove and replace panels, cleaning, and behaviour on a busier line.",
@@ -20543,7 +20593,7 @@
       "he": [
         "ליד תחנת בוט בקנטון נשאטל עוברות רכבות של קו מקומי מעל רצועת פאנלים סולאריים שמונחת בין הפסים. חברת ההזנק השווייצרית Sun-Ways ומפעילת הרכבות האזורית transN הפעילו את הפיילוט באפריל 2025. יש בו 48 פאנלים של 380 ואט כל אחד לאורך כ־100 מטר של מסילה, כ־18 קילו־ואט־שיא בסך הכול, לפי SNCF, שהצטרפה לפרויקט. החשמל נכנס לרשת המקומית, לא לרכבות.",
         "הפאנלים בנויים כך שאפשר להוציא אותם. מסילות צריכות בדיקה ותיקון קבועים, ומערך שחוסם את המסילה יהיה נכס רכבתי גרוע, לא משנה כמה חשמל הוא מייצר. Swissinfo דיווח ביוני שאפשר להוציא פאנל תוך כעשר דקות, ושזרם האוויר שהרכבות דוחפות עוזר לנקות אבק. בשנה הראשונה המערך היה מושבת כחודש.",
-        "אחרי שנה, Sun-Ways אומרת שהקטע הזין לרשת יותר מ־16,000 קוט״ש, הצריכה השנתית של שלושה עד ארבעה משקי בית לפי SRF, ובזמן הזה עברו מעליו יותר מ־11,000 רכבות. SRF דיווח גם ש־transN לא קיבלה תלונות על סנוור מצוותי הרכבות, סיכון שמוזכר לעיתים קרובות כעיקרי. אלה נתונים של החברה ושל המפעילה, לא ביקורת עצמאית.",
+        "אחרי שנה, Sun-Ways אומרת שהקטע הזין לרשת יותר מ־16,000 קוט״ש, הצריכה השנתית של שלושה עד ארבעה משקי בית לפי SRF, ובזמן הזה עברו מעליו יותר מ־11,000 רכבות. SRF דיווח גם ש־transN לא קיבלה תלונות על סנוור מצוותי הרכבות, סיכון שמוזכר לעיתים קרובות כעיקרי. אלה נתונים של החברה ושל המפעילה, לא ביקורת עצמאית. באתר של Sun-Ways עצמה 16,000 קוט״ש הם התפוקה השנתית המוערכת של הפיילוט, עם 48 פאנלים של 380 ואט, ולכן הדיווח על השנה הראשונה אומר מעט על השאלה אם התפוקה עלתה על התוכנית או פיגרה אחריה.",
         "המשרד הפדרלי לתחבורה בשווייץ קבע לפיילוט שלוש שנים. SNCF חתמה על הסכם עם Sun-Ways בפברואר 2026 ומתארת הערכה משלה עד אפריל 2028, כולל ההשפעה על תחזוקת המסילה. Swissinfo דיווח על שיחות עם מנהלת רשת הרכבות של איטליה ועל פיילוט בדרום קוריאה.",
         "לא כולם רואים דרך מהירה להגדלה. ז׳וליאן פוז׳ה מהמכללה האוניברסיטאית למדעים יישומיים של מערב שווייץ אמר ל־24 Heures, כפי שציטט SRF, שהטכנולוגיה הנוכחית לא מתאימה לקטעים ארוכים מ־500 מטר, ושהאתגר העיקרי הוא להמיר את החשמל למתח גבוה כדי שיוכל לעבור מרחק. Sun-Ways מעריכה שרשת הרכבות השווייצרית יכולה לייצר עד 1 טרה־ואט־שעה בשנה, כ־2% מהצריכה בשווייץ. זו הערכה של החברה, לא תוכנית.",
         "בישראל, ההשוואה היא לא מסילה מול שדה פתוח. לרכבת ישראל יש גם גגות, מוסכים וחניונים שבהם אף פעם לא צריך להרים פאנל בשביל צוות רכבת. מבחן הוגן מעמיד את האפשרויות האלה זו לצד זו: אנרגיה שנתית, חלונות תחזוקה שאבדו, זמן הוצאה והחזרה של פאנלים, ניקוי, והתנהגות בקו עמוס יותר.",
@@ -20567,6 +20617,10 @@
       {
         "url": "https://www.srf.ch/news/dialog/schweizer-pionierprojekt-solarenergie-zwischen-bahngleisen-erste-positive-bilanz",
         "name": "SRF — Swiss pioneer project, solar energy between the rails: first positive results, 29 Jun 2026 (German)"
+      },
+      {
+        "url": "https://www.sun-ways.ch/en/direct",
+        "name": "Sun-Ways — Buttes pilot: 48 panels of 380 W, 18 kWp, estimated production 16,000 kWh a year"
       }
     ],
     "glossary": [],

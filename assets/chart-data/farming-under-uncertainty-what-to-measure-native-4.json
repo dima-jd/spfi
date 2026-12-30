@@ -1,0 +1,107 @@
+{
+  "afterParagraph": 9,
+  "kind": "figures",
+  "title": {
+    "en": "Heatwave losses: three different measures",
+    "he": "הפסדים בגלי חום: שלושה מדדים שונים"
+  },
+  "subtitle": {
+    "en": "Each figure measures something different; they are not comparable with each other",
+    "he": "כל נתון מודד דבר אחר; הנתונים אינם ברי השוואה זה לזה"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Negev, one reference module, 14–22 May 2020",
+        "he": "נגב, מודול ייחוס אחד, 14–22 במאי 2020"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "9.8%",
+            "he": "9.8%"
+          },
+          "label": {
+            "en": "Lower average maximum power than before the heatwave",
+            "he": "הספק מרבי ממוצע נמוך יותר מאשר לפני גל החום"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Iberian Peninsula, three monitored plants",
+        "he": "חצי האי האיברי, שלושה מתקנים מנוטרים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "17.59%",
+            "he": "17.59%"
+          },
+          "label": {
+            "en": "Largest daily loss in the heatwaves studied",
+            "he": "ההפסד היומי הגדול ביותר בגלי החום שנבדקו"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Los Angeles area, 215 home systems, 2022–2026",
+        "he": "אזור לוס אנג'לס, 215 מערכות ביתיות, 2022–2026"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "1.2–6.5%",
+            "he": "1.2%–6.5%"
+          },
+          "label": {
+            "en": "Less output per unit of sunlight, across ten heatwaves",
+            "he": "פחות תפוקה ליחידת קרינת שמש, בעשרה גלי חום"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "The Negev figure is one module in one event. The Los Angeles figures are an installer's own data. None of these is an annual loss or an Israeli average.",
+    "he": "הנתון מהנגב הוא מודול אחד באירוע אחד. הנתונים מלוס אנג'לס הם נתונים של המתקין עצמו. אף אחד מהם אינו הפסד שנתי או ממוצע ישראלי."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "IEA PVPS T13-33:2025, p. 48",
+        "he": "IEA PVPS T13-33:2025, עמ׳ 48"
+      },
+      "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-T13-33-2025-REPORT-Extreme-Weather-Impacts.pdf#page=48"
+    },
+    {
+      "label": {
+        "en": "Pereira et al., 2026",
+        "he": "Pereira ועמיתים, 2026"
+      },
+      "url": "https://doi.org/10.1108/IJCCSM-09-2025-0305"
+    },
+    {
+      "label": {
+        "en": "Cali Energy, Oct 2026",
+        "he": "Cali Energy, אוקטובר 2026"
+      },
+      "url": "https://cali-energy.com/research/heat-wave-solar-output-los-angeles"
+    }
+  ],
+  "id": "farming-under-uncertainty-what-to-measure-native-4",
+  "checkedDate": "2026-12-30",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the IEA report, the paper and the installer's page, 30 Dec 2026 (rounds 290 and 294)",
+  "originalAsset": null,
+  "alt": {
+    "en": "Heatwave losses: three different measures. Each figure measures something different; they are not comparable with each other",
+    "he": "הפסדים בגלי חום: שלושה מדדים שונים. כל נתון מודד דבר אחר; הנתונים אינם ברי השוואה זה לזה"
+  }
+}
