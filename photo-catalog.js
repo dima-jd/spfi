@@ -2969,3 +2969,29 @@ Object.assign(assignments, {
   "home-solar-installation-checklist": "r230-rooftop-installers",
   "solar-panel-price-comparison": "r230-tiled-roof-panels"
 });
+
+// Farming under uncertainty, 30 Dec 2026: licensed photo from SPFI researcher round 249, checked 30 Dec 2026
+Object.assign(photos, {
+  "r249-cotton-field-galilee": {
+    "src": "./assets/photos/r249-cotton-field-galilee.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_15088_Cotton_Field.jpg",
+    "credit": "Oren Peles / PikiWiki Israel, via Wikimedia Commons",
+    "alt": {
+      "en": "Rows of mature cotton plants, with bare earth, a pipe and trees beyond the field",
+      "he": "צמחי כותנה בוגרים בשדה, ומאחוריהם קרקע חשופה, צינור ועצים"
+    },
+    "note": {
+      "en": "Cotton field near Ka'abiyye and Alon HaGalil, October 2011. Illustrative: not the Gilat trial. Cropped by SPFI.",
+      "he": "שדה כותנה סמוך לכעביה ולאלון הגליל, אוקטובר 2011. צילום להמחשה: לא ניסוי גילת. נחתך על ידי SPFI."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY 2.5; File:PikiWiki Israel 15088 Cotton Field.jpg, PikiWiki Israel upload; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  }
+});
+Object.assign(assignments, {
+  "farming-under-uncertainty-what-to-measure": "r249-cotton-field-galilee"
+});
