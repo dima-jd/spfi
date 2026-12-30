@@ -1,0 +1,145 @@
+{
+  "afterParagraph": 6,
+  "kind": "stack",
+  "title": {
+    "en": "Two thirds of farm water is already marginal water",
+    "he": "שני שלישים ממי החקלאות הם כבר מים שוליים"
+  },
+  "subtitle": {
+    "en": "Water consumed in agriculture by type, million cubic metres",
+    "he": "צריכת מים בחקלאות לפי סוג, מיליוני מ״ק"
+  },
+  "max": 1313,
+  "rows": [
+    {
+      "label": {
+        "en": "2022",
+        "he": "2022"
+      },
+      "total": {
+        "en": "1,215 million m³, revised",
+        "he": "1,215 מיליון מ״ק, מתוקן"
+      },
+      "segments": [
+        {
+          "v": 436,
+          "display": {
+            "en": "436",
+            "he": "436"
+          },
+          "label": {
+            "en": "fresh",
+            "he": "שפירים"
+          },
+          "tone": "accent"
+        },
+        {
+          "v": 779,
+          "display": {
+            "en": "779",
+            "he": "779"
+          },
+          "label": {
+            "en": "marginal",
+            "he": "שוליים"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2023",
+        "he": "2023"
+      },
+      "total": {
+        "en": "1,262 million m³, revised",
+        "he": "1,262 מיליון מ״ק, מתוקן"
+      },
+      "segments": [
+        {
+          "v": 442,
+          "display": {
+            "en": "442",
+            "he": "442"
+          },
+          "label": {
+            "en": "fresh",
+            "he": "שפירים"
+          },
+          "tone": "accent"
+        },
+        {
+          "v": 819,
+          "display": {
+            "en": "819",
+            "he": "819"
+          },
+          "label": {
+            "en": "marginal",
+            "he": "שוליים"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2024",
+        "he": "2024"
+      },
+      "total": {
+        "en": "1,313 million m³, preliminary",
+        "he": "1,313 מיליון מ״ק, מוקדם"
+      },
+      "segments": [
+        {
+          "v": 449,
+          "display": {
+            "en": "449",
+            "he": "449"
+          },
+          "label": {
+            "en": "fresh",
+            "he": "שפירים"
+          },
+          "tone": "accent"
+        },
+        {
+          "v": 864,
+          "display": {
+            "en": "864",
+            "he": "864"
+          },
+          "label": {
+            "en": "marginal",
+            "he": "שוליים"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Marginal water covers Shafdan water, other treated wastewater, brackish water and floodwater. The bureau's 2023 parts add to 1,261 because of rounding.",
+    "he": "מים שוליים כוללים מי שפד״ן, קולחים אחרים, מים מליחים ומי שיטפונות. רכיבי 2023 של הלשכה מסתכמים ב־1,261 בגלל עיגול."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "CBS, Agriculture in Israel: The Industry Account 2023–2024, Table 13",
+        "he": "הלמ״ס, החקלאות בישראל: חשבון הענף 2023–2024, לוח 13"
+      },
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/1991/e_print.pdf#page=54"
+    }
+  ],
+  "id": "farming-under-uncertainty-what-to-measure-native-3",
+  "checkedDate": "2026-12-30",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents supplied by its researcher (round 249), 30 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Two thirds of farm water is already marginal water. Water consumed in agriculture by type, million cubic metres",
+    "he": "שני שלישים ממי החקלאות הם כבר מים שוליים. צריכת מים בחקלאות לפי סוג, מיליוני מ״ק"
+  }
+}

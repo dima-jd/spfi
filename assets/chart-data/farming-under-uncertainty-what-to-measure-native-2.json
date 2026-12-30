@@ -1,0 +1,85 @@
+{
+  "afterParagraph": 4,
+  "kind": "bars",
+  "title": {
+    "en": "More harvest per cubic metre, not more harvest",
+    "he": "יותר יבול לכל מ״ק, לא יותר יבול"
+  },
+  "subtitle": {
+    "en": "Irrigation water productivity at Gilat, uniform irrigation = 100, from the authors' reported changes",
+    "he": "פריון מי השקיה בגילת, השקיה אחידה = 100, לפי השינויים שדיווחו החוקרים"
+  },
+  "max": 120,
+  "groups": [
+    {
+      "label": {
+        "en": "Cotton, 12.5 ha centre pivot, 2020–2021",
+        "he": "כותנה, 125 דונם בציר מרכזי, 2020–2021"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Uniform, farm's best practice",
+            "he": "אחידה, הנוהג המיטבי של המשק"
+          },
+          "value": 100,
+          "display": {
+            "en": "100",
+            "he": "100"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Fixed management zones",
+            "he": "אזורי ניהול קבועים"
+          },
+          "value": 112,
+          "display": {
+            "en": "112 (+12%)",
+            "he": "112 (‎+12%)"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Zones redrawn weekly",
+            "he": "אזורים שמשורטטים מחדש כל שבוע"
+          },
+          "detail": {
+            "en": "tested in 2021 only",
+            "he": "נבדק ב־2021 בלבד"
+          },
+          "value": 119,
+          "display": {
+            "en": "119 (+19%)",
+            "he": "119 (‎+19%)"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Lint yield did not change significantly; the gain came from applying less water. The paper does not show the weekly method beating fixed zones by a significant margin.",
+    "he": "יבול הסיבים לא השתנה באופן מובהק; השיפור בא מהשקיה במים מעטים יותר. המאמר אינו מראה שהשיטה השבועית עדיפה באופן מובהק על אזורים קבועים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Ben-Gal et al., Precision Agriculture 26, 64 (2025)",
+        "he": "בן־גל ועמיתיו, Precision Agriculture 26, 64 (2025)"
+      },
+      "url": "https://doi.org/10.1007/s11119-025-10261-1"
+    }
+  ],
+  "id": "farming-under-uncertainty-what-to-measure-native-2",
+  "checkedDate": "2026-12-30",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents supplied by its researcher (round 249), 30 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "More harvest per cubic metre, not more harvest. Irrigation water productivity at Gilat, uniform irrigation = 100, from the authors' reported changes",
+    "he": "יותר יבול לכל מ״ק, לא יותר יבול. פריון מי השקיה בגילת, השקיה אחידה = 100, לפי השינויים שדיווחו החוקרים"
+  }
+}

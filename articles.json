@@ -4686,7 +4686,29 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r256-turner-flow-battery.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Containerised vanadium flow battery units in a fenced yard in Pullman, Washington",
+          "he": "יחידות של סוללת זרימה מבוססת ונדיום במכולות, בחצר מגודרת בפולמן, וושינגטון"
+        },
+        "caption": {
+          "en": "The Turner storage project in Pullman, Washington, May 2015: 1 MW of power and 4 MWh of energy, so about four hours at full power. Illustrative: not in Israel, and not lithium.",
+          "he": "פרויקט האגירה טרנר בפולמן, וושינגטון, מאי 2015: הספק של 1 מגה־ואט ואנרגיה של 4 מגה־ואט־שעה, כלומר כארבע שעות בהספק מלא. צילום להמחשה: לא בישראל, ולא ליתיום."
+        },
+        "credit": "UniEnergy Technologies / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_MW_4_MWh_Turner_Energy_Storage_Project_in_Pullman,_WA.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read from the file page and Commons metadata saved by SPFI's researcher on 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 788,
+        "w800": true
+      }
+    ],
     "seoTitle": {
       "en": "Energy storage in Israel: MW, MWh and the power grid",
       "he": "אגירת אנרגיה: מגה־ואט, קיבולת ורשת החשמל בישראל"
@@ -4834,6 +4856,205 @@
       "en": "A European Commission study finds room for 1.8 to 9.1 terawatts of solar panels over EU farmland. Every figure in it is a modelled potential. None of it is built, planned or applied for.",
       "he": "מחקר של הנציבות האירופית מוצא מקום ל־1.8 עד 9.1 טרה־ואט של פאנלים סולאריים מעל שטחי חקלאות באיחוד. כל המספרים בו הם פוטנציאל ממודל."
     }
+  },
+  {
+    "id": "farming-under-uncertainty-what-to-measure",
+    "topic": "agripv",
+    "title": {
+      "en": "Farming under uncertainty: what an Israeli farm should measure in a dry decade",
+      "he": "חקלאות בתנאי אי־ודאות: מה משק בישראל צריך למדוד בעשור יבש"
+    },
+    "excerpt": {
+      "en": "The Water Authority expects a normal rainy season but only 80% to 90% of normal recharge. Israeli field trials with drones, satellites and solar panels show what better measurement can do, and where its numbers stop.",
+      "he": "רשות המים צופה עונת גשמים רגילה, אבל מילוי חוזר של 80% עד 90% בלבד מהממוצע. ניסויי שדה בישראל עם רחפנים, לוויינים ופאנלים סולאריים מראים מה מדידה טובה יותר יכולה לתת, ואיפה המספרים שלה נעצרים."
+    },
+    "body": {
+      "en": [
+        "On 21 December Israel's Water Authority issued its forecast for the 2026/27 winter, posted on its website two days later. Rain over the areas that feed the national water system is expected to reach about 101% of the long-term average, yet the Authority advises planning for natural water sources to be replenished at only about 80% to 90% of their own average. The season started strongly: up to 15 December those areas had about 159% of the average for the period, much of it in twelve wet days between 29 November and 10 December. Rain and recharge are not the same: last season, the Authority notes, rain came close to average but recharge reached only about 70%. Both new figures are forecasts, measured against two different averages, and the Authority plans a fuller review in January.",
+        "For a farm, a national average hides most of what matters. In 2024/25 Israel's non-desert areas received about 55% of their normal rain, one of the driest seasons on record, according to the Meteorological Service. In 2025/26 the Water Authority's national weighted figure rose to 95%, but the Kinneret area had 91%, and the available water from the two seasons together, 208 million cubic metres, was the lowest for any two-year run in a century of measurement. These are different areas and different measures, so they do not form one series.",
+        "Measuring the field more closely can help, though not always in the way people expect. At the Volcani Institute's Gilat research centre in the northern Negev, A. Ben-Gal and colleagues irrigated a 12.5-hectare cotton field under a centre pivot in 2020 and 2021 from weekly drone images: a vegetation index for growth and a thermal crop water stress index for the plants' water status, checked against measurements on the ground. They compared the farm's best uniform practice with fixed management zones and, in 2021 only, with zones redrawn every week.",
+        "In the paper, published on 3 July 2025, the authors report irrigation water productivity, the crop harvested per cubic metre of water applied, 12% higher with fixed zones and 19% higher with weekly zones than with uniform irrigation. Lint yield did not change significantly; the gain came from applying less water. Each weekly cycle had to be finished within 48 hours, and the authors conclude that redrawing the zones every week did not justify the extra effort and cost under their conditions. A productivity gain on one field is not the same as water saved for the country.",
+        "A second Israeli study, by Omer Perach and colleagues and published on 1 December 2025, used Sentinel-2 satellite images and AgERA5 weather data to estimate chickpea yields on 68 commercial fields from 2021 to 2024, with a forecast about two months before harvest. On fields left out of training, the crop growth model missed by 0.90 tonnes per hectare on average (19.35%) and the statistical model by 0.83 tonnes (17.85%); they explained 43% and 37% of the differences between fields. That is a planning tool with a stated error, not a promise of a harvest figure. Clouds, stress hidden under the canopy or an unfamiliar soil can move it.",
+        "Water use needs the same care. In its preliminary figures for 2024, the Central Bureau of Statistics puts agriculture's water at 1,313 million cubic metres: 449 million of fresh water and 864 million of marginal water, which includes Shafdan water, other treated wastewater, brackish water and floodwater. A farm meter records the water applied. The UN's Food and Agriculture Organization warns that using less at the field does not always free the same amount for others, because part of the water would have flowed back to a river or an aquifer.",
+        "Sustainability is broader than water. The FAO's method for the UN indicator on productive and sustainable agriculture, SDG 2.4.1, uses 11 sub-indicators, from farm output value per hectare and net income to soil degradation, water availability, fertiliser and pesticide use, biodiversity, wages, food insecurity and secure land tenure. Because farm data is scarce, an interim version uses seven of them from national statistics. A farm dashboard is not that indicator. As a starting point, SPFI suggests logging, for each field, saleable yield, water applied, pumping energy, soil moisture and salinity, income after costs and how each varies between years, with the date and the meter or sensor behind every number.",
+        "Agrivoltaics makes this harder, because panels change the light, heat and water in the field. In a 2021 test inside an operating solar farm in the Negev, Evyatar Erell and colleagues found that partly shaded plots used 24% to 30% less irrigation water while plants were establishing and 7% to 11% less in midsummer. The plants under the panels produced about 60% of the biomass of those in full sun, and the plots' land equivalent ratio was 1.67. These were low ground-cover plants, not food crops. A potato study from Bar-Ilan University, published in October 2026, ran four experiments under panels between October 2023 and April 2026, but compared yields with an external benchmark of 0.9 kg per plant rather than with an open-field crop grown alongside.",
+        "Two coming meetings will add evidence. The Volcani Institute's agricultural modelling seminar on 14 January 2027 lists a talk at 12:10 by Helena Vitoshkin on how spectrally splitting agrivoltaic collectors affect crop yield. The Technion's 15th Dahlia Greidinger International Symposium, in Haifa on 1 to 3 March 2027, covers climate-resilient and precision agriculture, digital tools and sustainability assessment; abstracts are due on 10 January. Both are scheduled events, not results.",
+        "What SPFI does not know yet: how the rest of the winter will compare with the 21 December forecast, which the Water Authority will review in January; whether weekly zoning pays on Israeli farms beyond the one Gilat trial; how many Israeli farms already record yield, water and energy together for each field; and what the January and March meetings will report."
+      ],
+      "he": [
+        "ב־21 בדצמבר פרסמה רשות המים את התחזית שלה לחורף 2026/27, והיא עלתה לאתר הרשות יומיים אחר כך. הגשם באזורים שמזינים את מערכת המים הארצית צפוי להגיע לכ־101% מהממוצע הרב־שנתי, אבל הרשות ממליצה להיערך למילוי חוזר של מקורות המים הטבעיים בשיעור של כ־80% עד 90% בלבד מהממוצע שלהם. העונה נפתחה בעוצמה: עד 15 בדצמבר ירדו באזורים האלה כ־159% מהממוצע לתקופה, ורובם בשנים־עשר ימי גשם בין 29 בנובמבר ל־10 בדצמבר. גשם ומילוי חוזר אינם אותו דבר: בעונה הקודמת, מציינת הרשות, הגשם היה קרוב לממוצע אבל המילוי החוזר הגיע לכ־70% בלבד. שני הנתונים החדשים הם תחזיות, ונמדדים מול שני ממוצעים שונים, והרשות מתכננת בחינה מלאה יותר בינואר.",
+        "בשביל משק, ממוצע ארצי מסתיר את רוב מה שחשוב. ב־2024/25 ירדו באזורים הלא־מדבריים של ישראל כ־55% מהגשם הממוצע, אחת העונות היבשות מאז תחילת המדידות, לפי השירות המטאורולוגי. ב־2025/26 עלה הנתון הארצי המשוקלל של רשות המים ל־95%, אבל באזור הכנרת ירדו 91%, ונפח המים הזמינים משתי העונות יחד, 208 מיליון מ״ק, היה הנמוך ביותר לרצף של שנתיים במאה שנות מדידה. אלה אזורים שונים ומדדים שונים, ולכן הם אינם סדרה אחת.",
+        "מדידה צמודה יותר של השדה יכולה לעזור, אבל לא תמיד כמו שמצפים. במרכז המחקר גילת של מכון וולקני בצפון הנגב השקו א׳ בן־גל ועמיתיו שדה כותנה של 125 דונם תחת מערכת ציר מרכזי ב־2020 וב־2021 לפי צילומי רחפן שבועיים: מדד צמחייה לצמיחה ומדד תרמי של עקת מים למצב המים של הצמחים, שנבדקו מול מדידות בשטח. הם השוו את הנוהג האחיד המיטבי של המשק לאזורי ניהול קבועים, וב־2021 בלבד גם לאזורים ששורטטו מחדש בכל שבוע.",
+        "במאמר, שפורסם ב־3 ביולי 2025, מדווחים החוקרים על פריון מי השקיה, היבול לכל מ״ק מים שהושקה, גבוה ב־12% באזורים קבועים וב־19% באזורים שבועיים לעומת השקיה אחידה. יבול הסיבים לא השתנה באופן מובהק; השיפור בא מהשקיה במים מעטים יותר. כל מחזור שבועי היה צריך להסתיים בתוך 48 שעות, והחוקרים מסיקים ששרטוט האזורים מחדש בכל שבוע לא הצדיק את המאמץ והעלות הנוספים בתנאי הניסוי. שיפור בפריון בשדה אחד אינו מים שנחסכו למדינה.",
+        "מחקר ישראלי שני, של עומר פרח ועמיתיו שפורסם ב־1 בדצמבר 2025, השתמש בתמונות הלוויין Sentinel-2 ובנתוני מזג האוויר AgERA5 כדי להעריך את יבול החומוס ב־68 שדות מסחריים בשנים 2021 עד 2024, עם תחזית כחודשיים לפני הקציר. בשדות שלא שימשו לאימון, מודל הצמיחה החטיא בממוצע ב־0.90 טון להקטר (19.35%) והמודל הסטטיסטי ב־0.83 טון (17.85%); הם הסבירו 43% ו־37% מההבדלים בין השדות. זה כלי תכנון עם שגיאה מוצהרת, לא הבטחה למספר בקציר. עננים, עקה שמוסתרת מתחת לחופה או קרקע לא מוכרת יכולים להזיז אותו.",
+        "גם שימוש במים דורש את אותה זהירות. בנתונים המוקדמים ל־2024 מעריכה הלשכה המרכזית לסטטיסטיקה את המים בחקלאות ב־1,313 מיליון מ״ק: 449 מיליון מים שפירים ו־864 מיליון מים שוליים, ובהם מי שפד״ן, קולחים אחרים, מים מליחים ומי שיטפונות. מד המים במשק רושם את המים שהושקו. ארגון המזון והחקלאות של האו״ם (FAO) מזהיר ששימוש מופחת בשדה לא תמיד משחרר את אותה כמות לאחרים, כי חלק מהמים היו חוזרים לנחל או לאקוויפר.",
+        "קיימות רחבה יותר ממים. השיטה של FAO למדד האו״ם לחקלאות יצרנית ובת־קיימא, SDG 2.4.1, משתמשת ב־11 מדדי משנה, מערך התוצרת לדונם והכנסה נטו ועד הידרדרות קרקע, זמינות מים, שימוש בדשנים ובחומרי הדברה, מגוון ביולוגי, שכר, אי־ביטחון תזונתי וזכויות בקרקע. מאחר שנתונים ממשקים מעטים, גרסת ביניים משתמשת בשבעה מהם מתוך סטטיסטיקה לאומית. לוח מחוונים של משק אינו המדד הזה. כנקודת פתיחה, SPFI מציעה לרשום לכל שדה יבול שיווקי, מים שהושקו, אנרגיה לשאיבה, לחות ומליחות קרקע, הכנסה אחרי עלויות ואת השונות של כל אחד מהם בין שנים, עם התאריך והמד או החיישן שמאחורי כל מספר.",
+        "אגרו־וולטאי מקשה על כך, כי הפאנלים משנים את האור, החום והמים בשדה. בניסוי מ־2021 בתוך מתקן סולארי פעיל בנגב מצאו אביתר ארל ועמיתיו שחלקות מוצלות חלקית השתמשו ב־24% עד 30% פחות מי השקיה בזמן התבססות הצמחים, וב־7% עד 11% פחות באמצע הקיץ. הצמחים מתחת לפאנלים הניבו כ־60% מהביומסה של צמחים בשמש מלאה, ויחס שקילות הקרקע של החלקות היה 1.67. אלה היו צמחי כיסוי נמוכים, לא גידולי מזון. מחקר על תפוחי אדמה מאוניברסיטת בר־אילן, שפורסם באוקטובר 2026, כלל ארבעה ניסויים מתחת לפאנלים בין אוקטובר 2023 לאפריל 2026, אבל השווה את היבול לערך ייחוס חיצוני של 0.9 ק״ג לצמח ולא לגידול בשטח פתוח לצדו.",
+        "שני כנסים קרובים יוסיפו ראיות. בסמינר המידול החקלאי של מכון וולקני ב־14 בינואר 2027 רשומה בשעה 12:10 הרצאה של הלנה ויטושקין על השפעת קולטים אגרו־וולטאיים מפצלי ספקטרום על יבול. הסימפוזיון הבינלאומי ה־15 ע״ש דליה גריידינגר בטכניון, בחיפה ב־1 עד 3 במרץ 2027, עוסק בחקלאות עמידה לאקלים ובחקלאות מדייקת, בכלים דיגיטליים ובהערכת קיימות; תקצירים יש להגיש עד 10 בינואר. שני האירועים מתוכננים, ואינם תוצאות.",
+        "מה SPFI עוד לא יודעת: איך יתפתח המשך החורף לעומת התחזית מ־21 בדצמבר, שרשות המים תבחן בינואר; אם אזורי ניהול שבועיים משתלמים במשקים בישראל מעבר לניסוי האחד בגילת; כמה משקים בישראל כבר רושמים יבול, מים ואנרגיה יחד לכל שדה; ומה ידווחו הכנסים בינואר ובמרץ."
+      ]
+    },
+    "type": {
+      "en": "Analysis",
+      "he": "ניתוח"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.gov.il/he/pages/kana001",
+        "name": "Israel Water Authority, Hydrological Service — seasonal forecast update for winter 2026/27, 21 Dec 2026, posted 23 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://ims.gov.il/he/node/2764",
+        "name": "Israel Meteorological Service — summary of the 2024/25 rainy season (Hebrew)"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/report_water_2026_winter001",
+        "name": "Israel Water Authority — 2025/26 rainy season report: 95% national, Kinneret 91%, 208 million m³ over two seasons (Hebrew)"
+      },
+      {
+        "url": "https://doi.org/10.1007/s11119-025-10261-1",
+        "name": "Ben-Gal et al. — Dynamic approaches to precision irrigation of cotton, Precision Agriculture 26, 64 (2025)"
+      },
+      {
+        "url": "https://doi.org/10.1007/s11119-025-10291-9",
+        "name": "Perach et al. — Sentinel-2 and AgERA5 chickpea growth modelling and yield forecast, Precision Agriculture 26, 102 (2025)"
+      },
+      {
+        "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/1991/e_print.pdf#page=54",
+        "name": "Central Bureau of Statistics — Agriculture in Israel: The Industry Account, 2023–2024, Table 13, consumption of water in agriculture"
+      },
+      {
+        "url": "https://openknowledge.fao.org/3/cb3844en/cb3844en.pdf",
+        "name": "FAO — Guidance on realizing real water savings with crop water productivity interventions, Water Report 46 (2021)"
+      },
+      {
+        "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01.pdf",
+        "name": "UN / FAO — SDG indicator 2.4.1 metadata, updated 29 Jul 2024"
+      },
+      {
+        "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/indicator-241-proxy-progress-towards-productive-and-sustainable-agriculture/en",
+        "name": "FAO — SDG 2.4.1 interim proxy from national statistics"
+      },
+      {
+        "url": "https://sunnyside-apv.com/wp-content/uploads/2022/02/The-Effect-of-Surface-Cover-Vegetation-on-the-Microclimate-and-Power-Output-of-a-Solar-Photovoltaic-Farm-in-the-Desert-YUVAL-KAYE.pdf",
+        "name": "Erell et al. — vegetation under a desert solar farm in the Negev, ISES Solar World Congress 2021 paper"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jafr.2026.103241",
+        "name": "Cohen et al. — potato under a tracking agrivoltaic system at Bar-Ilan University, Journal of Agriculture and Food Research (2026), methods"
+      },
+      {
+        "url": "https://www.agri.gov.il/wp-content/uploads/2026/10/Agriculture-Modeling-Seminar-3.pdf",
+        "name": "Volcani Institute — agricultural modelling seminar programme, 14 Jan 2027"
+      },
+      {
+        "url": "https://dgsymp.net.technion.ac.il/the-15th-symposium-2027/",
+        "name": "Technion — 15th Dahlia Greidinger International Symposium, 1–3 Mar 2027"
+      },
+      {
+        "url": "https://dgsymp.net.technion.ac.il/abstract-submissions-2027/",
+        "name": "Technion — Greidinger Symposium 2027, abstract submissions"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r249-gilat-cotton-workflow.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Diagram of the weekly process, moving from drone imagery through crop stress mapping and zone delineation to variable irrigation",
+          "he": "תרשים של תהליך העבודה השבועי: צילום מרחפן, מיפוי עקת צמח, חלוקה לאזורי ניהול וקביעת מנות השקיה משתנות"
+        },
+        "caption": {
+          "en": "The weekly cycle in the 2021 Gilat trial, from drone images to irrigation maps, from the study (Fig. 4).",
+          "he": "המחזור השבועי בניסוי גילת ב־2021, מצילומי רחפן ועד מפות השקיה, מתוך המחקר (איור 4)."
+        },
+        "credit": "Ben-Gal et al., Precision Agriculture 26, 64 (2025), Fig. 4, CC BY 4.0",
+        "sourceUrl": "https://doi.org/10.1007/s11119-025-10261-1",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0, Fig. 4 of the open-access article (licence stated on PDF p21); converted to JPEG and resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 585,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r249-drip-rishpon.jpg",
+        "afterParagraph": 7,
+        "alt": {
+          "en": "Close-up of two brown irrigation tubes over sandy soil, with a small patch of water and dry leaves",
+          "he": "תקריב של שני צינורות השקיה חומים על אדמה חולית, עם כתם מים קטן ועלים יבשים"
+        },
+        "caption": {
+          "en": "Drip lines at Shefa Farm, Rishpon, August 2011. A meter on a line like this records the water applied, not the water lost to the system. Illustrative.",
+          "he": "קווי טפטוף במשק שפע ברשפון, אוגוסט 2011. מד על קו כזה רושם את המים שהושקו, לא את המים שאבדו למערכת. צילום להמחשה."
+        },
+        "credit": "Juandev / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rishpon,_Shefa_Farm,_water_dripping.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons (own work, 19 Aug 2011); licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/farming-under-uncertainty-what-to-measure-native-1.json",
+        "id": "farming-under-uncertainty-what-to-measure-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "A normal rainy season is forecast, but less water for the sources",
+          "he": "תחזית לעונת גשמים רגילה, אבל פחות מים למקורות"
+        },
+        "kind": "figures"
+      },
+      {
+        "dataPath": "/assets/chart-data/farming-under-uncertainty-what-to-measure-native-2.json",
+        "id": "farming-under-uncertainty-what-to-measure-native-2",
+        "afterParagraph": 4,
+        "title": {
+          "en": "More harvest per cubic metre, not more harvest",
+          "he": "יותר יבול לכל מ״ק, לא יותר יבול"
+        },
+        "kind": "bars"
+      },
+      {
+        "dataPath": "/assets/chart-data/farming-under-uncertainty-what-to-measure-native-3.json",
+        "id": "farming-under-uncertainty-what-to-measure-native-3",
+        "afterParagraph": 6,
+        "title": {
+          "en": "Two thirds of farm water is already marginal water",
+          "he": "שני שלישים ממי החקלאות הם כבר מים שוליים"
+        },
+        "kind": "stack"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 9,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
   },
   {
     "id": "feeder-last-kilowatt-allocation",
@@ -6261,7 +6482,29 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r256-home-batteries-indoor.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Two indoor home battery cabinets on a wall beside a disconnect box",
+          "he": "שני ארונות סוללה ביתית מותקנים על קיר בתוך בית, לצד תיבת ניתוק"
+        },
+        "caption": {
+          "en": "Two home battery units installed indoors, October 2024. Illustrative: not a recommendation of any product, and Israeli installation rules may differ.",
+          "he": "שתי יחידות סוללה ביתית שהותקנו בתוך בית, אוקטובר 2024. צילום להמחשה: לא המלצה על מוצר, וכללי ההתקנה בישראל עשויים להיות שונים."
+        },
+        "credit": "Rsparks3 / Wikimedia Commons, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Tesla_power_wall_3_devices_installed_inside_in_a_residential_home.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; licence and author read from the file page and Commons metadata saved by SPFI's researcher on 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 1421,
+        "w800": true
+      }
+    ],
     "seoTitle": {
       "en": "Home solar batteries in Israel: capacity, backup and cost",
       "he": "מצברים למערכת סולארית ביתית: קיבולת, גיבוי ועלות"
@@ -6400,7 +6643,29 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r256-installers-selm.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Workers installing solar modules on a pitched roof in Selm, Germany",
+          "he": "עובדים מתקינים מודולים סולאריים על גג משופע בסלם, גרמניה"
+        },
+        "caption": {
+          "en": "Installers fitting modules on a roof in Selm, Germany, November 2011. Illustrative: not Israeli safety or permit guidance.",
+          "he": "מתקינים מרכיבים מודולים על גג בסלם, גרמניה, נובמבר 2011. צילום להמחשה: לא הנחיות בטיחות או רישוי בישראל."
+        },
+        "credit": "Stefan Thiesen / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Installation_of_photovoltaic_modules_on_roof.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; licence and author read from the file page and Commons metadata saved by SPFI's researcher on 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      }
+    ],
     "seoTitle": {
       "en": "Home solar system in Israel: installation and connection guide",
       "he": "מערכת סולארית ביתית בישראל: מדריך התקנה וחיבור"
@@ -17702,7 +17967,29 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r256-module-edge.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Close-up of the edge of a solar module, with its aluminium frame, junction box and cables",
+          "he": "תקריב של קצה מודול סולארי, עם מסגרת אלומיניום, תיבת חיבורים וכבלים"
+        },
+        "caption": {
+          "en": "The edge of a solar module: frame, junction box and cables, August 2023. A quote should list these parts, along with the inverter and mounting. Illustrative.",
+          "he": "קצה של מודול סולארי: מסגרת, תיבת חיבורים וכבלים, אוגוסט 2023. הצעת מחיר צריכה לפרט את החלקים האלה, וגם את הממיר ואת מערכת ההרכבה. צילום להמחשה."
+        },
+        "credit": "César Domínguez / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edge_and_termination_of_a_PV_module.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read from the file page and Commons metadata saved by SPFI's researcher on 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1230,
+        "height": 803,
+        "w800": true
+      }
+    ],
     "seoTitle": {
       "en": "Solar panel prices in Israel: per panel against installed system",
       "he": "פאנלים סולאריים מחיר: עלות לפאנל מול מערכת מותקנת"

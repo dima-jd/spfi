@@ -662,7 +662,15 @@
     "en": "A small research meeting on perovskite tandem cells: materials, stability and the road to factories.",
     "he": "מפגש מחקר קטן על תאי טנדם מפרובסקיט: חומרים, יציבות והדרך לייצור תעשייתי."
    },
-   "deadlines": [],
+   "deadlines": [
+    {
+     "date": "2027-01-11",
+     "note": {
+      "en": "Abstracts for flash talks due",
+      "he": "מועד אחרון לתקצירים להרצאות בזק"
+     }
+    }
+   ],
    "checked": "2026-12-30"
   },
   {
@@ -1129,6 +1137,13 @@
      "note": {
       "en": "Early-bird rate ends",
       "he": "סיום מחיר ההרשמה המוקדמת"
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "note": {
+      "en": "Nominations for the PowerMark Prize due",
+      "he": "מועד אחרון להגשת מועמדות לפרס PowerMark"
      }
     },
     {
@@ -2490,8 +2505,8 @@
     {
      "date": "2027-01-15",
      "note": {
-      "en": "Abstracts due",
-      "he": "מועד אחרון להגשת תקצירים"
+      "en": "Abstracts due by 23:59 Pacific time (09:59 on 16 January, Israel time)",
+      "he": "מועד אחרון להגשת תקצירים, עד 23:59 שעון החוף המערבי (09:59 ב־16 בינואר, שעון ישראל)"
      }
     }
    ],
@@ -2608,6 +2623,13 @@
      "note": {
       "en": "Proposals for breakout sessions due",
       "he": "מועד אחרון להצעות למושבים"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "note": {
+      "en": "Applications for the EUSEW Awards due",
+      "he": "מועד אחרון להגשת מועמדות לפרסי EUSEW"
      }
     }
    ],

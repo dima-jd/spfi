@@ -1,0 +1,140 @@
+{
+  "afterParagraph": 2,
+  "kind": "figures",
+  "title": {
+    "en": "A normal rainy season is forecast, but less water for the sources",
+    "he": "תחזית לעונת גשמים רגילה, אבל פחות מים למקורות"
+  },
+  "subtitle": {
+    "en": "Percent of each measure's own long-term average; different areas and measures, not one series",
+    "he": "אחוז מהממוצע הרב־שנתי של כל מדד; אזורים ומדדים שונים, לא סדרה אחת"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Forecast for 2026/27, Water Authority, 21 Dec 2026",
+        "he": "תחזית ל־2026/27, רשות המים, 21 בדצמבר 2026"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "≈101%",
+            "he": "כ־101%"
+          },
+          "label": {
+            "en": "Rain over the areas that feed the national water system",
+            "he": "גשם באזורי ההזנה של מערכת המים הארצית"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "80–90%",
+            "he": "80%–90%"
+          },
+          "label": {
+            "en": "Recharge of natural water sources, planning range",
+            "he": "מילוי חוזר של מקורות המים הטבעיים, טווח להיערכות"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2025/26, Water Authority season report",
+        "he": "2025/26, דוח העונה של רשות המים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "95%",
+            "he": "95%"
+          },
+          "label": {
+            "en": "Rain, national weighted",
+            "he": "גשם, בשקלול ארצי"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "91%",
+            "he": "91%"
+          },
+          "label": {
+            "en": "Rain, Kinneret area",
+            "he": "גשם, אזור הכנרת"
+          },
+          "tone": "second"
+        },
+        {
+          "value": {
+            "en": "≈70%",
+            "he": "כ־70%"
+          },
+          "label": {
+            "en": "Recharge, as cited in the 21 Dec forecast",
+            "he": "מילוי חוזר, לפי התחזית מ־21 בדצמבר"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2024/25, Meteorological Service",
+        "he": "2024/25, השירות המטאורולוגי"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "≈55%",
+            "he": "כ־55%"
+          },
+          "label": {
+            "en": "Rain, non-desert areas",
+            "he": "גשם, אזורים לא־מדבריים"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Rain and recharge are measured against different averages. The 2026/27 figures are forecasts; the Authority plans a fuller review in January.",
+    "he": "גשם ומילוי חוזר נמדדים מול ממוצעים שונים. הנתונים ל־2026/27 הם תחזיות; הרשות מתכננת בחינה מלאה יותר בינואר."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Water Authority forecast, 21 Dec 2026",
+        "he": "תחזית רשות המים, 21 בדצמבר 2026"
+      },
+      "url": "https://www.gov.il/he/pages/kana001"
+    },
+    {
+      "label": {
+        "en": "Water Authority 2025/26 season report",
+        "he": "דוח עונת 2025/26 של רשות המים"
+      },
+      "url": "https://www.gov.il/he/pages/report_water_2026_winter001"
+    },
+    {
+      "label": {
+        "en": "Meteorological Service 2024/25 summary",
+        "he": "סיכום עונת 2024/25 של השירות המטאורולוגי"
+      },
+      "url": "https://ims.gov.il/he/node/2764"
+    }
+  ],
+  "id": "farming-under-uncertainty-what-to-measure-native-1",
+  "checkedDate": "2026-12-30",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents supplied by its researcher (round 249), 30 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "A normal rainy season is forecast, but less water for the sources. Percent of each measure's own long-term average; different areas and measures, not one series",
+    "he": "תחזית לעונת גשמים רגילה, אבל פחות מים למקורות. אחוז מהממוצע הרב־שנתי של כל מדד; אזורים ומדדים שונים, לא סדרה אחת"
+  }
+}
