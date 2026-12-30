@@ -194,8 +194,8 @@
       "date": "2026-12-31",
       "time": "15:00",
       "event": {
-        "en": "clarification cutoff — superseded",
-        "he": "מועד שאלות הבהרה — אינו בתוקף"
+        "en": "clarification cutoff in the cover notice",
+        "he": "מועד שאלות הבהרה לפי מודעת הפתיחה"
       },
       "issuer": {
         "en": "Economic Company for Development of Sderot",
@@ -208,14 +208,14 @@
       },
       "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=2",
       "sourceSection": "p2 cover notice vs Table A p3 and §2.1 p8",
-      "checkedDate": "2026-12-25",
+      "checkedDate": "2026-12-30",
       "status": {
-        "en": "Conflict—do not rely",
-        "he": "סתירה — אין להסתמך"
+        "en": "Conflict—earlier, safe date",
+        "he": "סתירה — מועד מוקדם ובטוח"
       },
       "notes": {
-        "en": "Binding schedule gives 4 Jan 2027 15:00; this is conflicting cover-text date, not operative cutoff.",
-        "he": "לפי לוח הזמנים המחייב, המועד הוא 4 בינואר 2027 בשעה 15:00; המועד הסותר בעמוד השער אינו המועד הקובע."
+        "en": "The binding timetable gives 4 Jan 2027 15:00. Sending questions by this earlier date avoids relying on that reading.",
+        "he": "לפי לוח הזמנים המחייב, המועד הוא 4 בינואר 2027 בשעה 15:00. שליחת שאלות עד המועד המוקדם הזה חוסכת את הצורך להסתמך על הפרשנות הזו."
       },
       "operative": false,
       "story": null
@@ -578,14 +578,14 @@
       },
       "sourceUrl": "https://www.hakal.org.il/uploads/n/1798127936.8429.pdf#page=3",
       "sourceSection": "Table A p3; §2.1 p8; p2 §8 priority",
-      "checkedDate": "2026-12-25",
+      "checkedDate": "2026-12-30",
       "status": {
         "en": "Conflict—controlling",
         "he": "סתירה — המועד הקובע"
       },
       "notes": {
-        "en": "31 Dec 15:00 on p2 conflicts. Table A and §2.1 prevail; use 4 Jan 15:00.",
-        "he": "31 בדצמבר בשעה 15:00 בעמ׳ 2 סותר את הטבלה. טבלה א׳ וסעיף 2.1 גוברים; יש להסתמך על 4 בינואר בשעה 15:00."
+        "en": "31 Dec 15:00 on p2 conflicts. Table A and §2.1 prevail, so 4 Jan 15:00 is the date in force; sending questions by 31 Dec avoids relying on that reading.",
+        "he": "31 בדצמבר בשעה 15:00 בעמ׳ 2 סותר את הטבלה. טבלה א׳ וסעיף 2.1 גוברים, ולכן 4 בינואר בשעה 15:00 הוא המועד בתוקף; שליחת שאלות עד 31 בדצמבר חוסכת את הצורך להסתמך על הפרשנות הזו."
       },
       "operative": true,
       "story": null,
