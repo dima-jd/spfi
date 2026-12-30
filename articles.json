@@ -748,6 +748,124 @@
     "images": []
   },
   {
+    "id": "agrivoltaics-financing-bordeaux-forum",
+    "topic": "agripv",
+    "title": {
+      "en": "Why agrivoltaics is harder to finance than a solar field",
+      "he": "למה קשה יותר לממן אגרו־וולטאי משדה סולארי רגיל"
+    },
+    "excerpt": {
+      "en": "A lender sees two businesses on one plot: electricity and a farm that must stay viable. A finance session at an October forum in Bordeaux and EU cost data show where the risk sits.",
+      "he": "בעיני מלווה יש בחלקה אחת שני עסקים: חשמל וחווה שחייבת להישאר בת־קיימא. מושב מימון בכנס באוקטובר בבורדו ונתוני עלויות מהאיחוד האירופי מראים איפה נמצא הסיכון."
+    },
+    "body": {
+      "en": [
+        "To a bank, an agrivoltaic project is not just a solar field with unusual mounting. It has to sell electricity and keep a farm working on the same land, and it usually has to show that the land is still farmed to keep its permit or its tariff. That gives the lender two sets of risk in one loan.",
+        "The AgriVoltaics Industry Forum Europe, held in Bordeaux on 13 and 14 October 2026, gave the subject its own session, \"Bankable agrivoltaics: finance, business models and investment perspectives\". Speakers included Laetitia Limongi of the bank Banque Populaire du Sud. The organiser has posted recordings; the written summaries beside them are automated, so SPFI does not quote individual speakers from them.",
+        "The farm side is under pressure. Eurostat's first estimates, published on 17 December 2026, put EU spending on agricultural inputs up 5% in 2026 on 2025, with energy and lubricants up 17% and fertilisers up 12%. When the farm margin shrinks, a lender worries more about whether the farming obligation will be kept for twenty years.",
+        "The electricity side has its own uncertainty: grid connection delays, hours when panels must curtail or prices fall below zero, and power prices that are hard to forecast. Higher interest rates make each of those risks cost more. These are general risks of solar in Europe; SPFI has not verified which of them the Bordeaux speakers stressed.",
+        "One proposed answer is more income streams, such as payment for carbon stored in soil, for biodiversity or for cleaner water. France, for example, has a method under its Label Bas-Carbone scheme for crediting carbon on farms. Such income needs measured results, clear verification and a buyer; a promised environmental benefit does not repay a loan by itself. Private debt funds may also sit beside bank loans, but they do not change the basic question of who pays, for what and for how long.",
+        "Israel is gathering a different kind of evidence first. The regulatory pilot call of the Israel Innovation Authority, with the Agriculture and Energy Ministries, funds trials on approved, active agrivoltaic plots and asks what happens to the farming. That is public pilot money, not a bank loan or a power purchase agreement, but it is the farm data a lender would later ask for.",
+        "What SPFI does not know yet: what the Bordeaux speakers proposed in detail, until their slides or transcripts are published; whether any European bank prices farm performance into agrivoltaic loans; and what financing terms Israeli agrivoltaic developers are getting."
+      ],
+      "he": [
+        "בעיני בנק, פרויקט אגרו־וולטאי אינו סתם שדה סולארי עם התקנה יוצאת דופן. הוא צריך למכור חשמל ולהחזיק חווה פעילה על אותה קרקע, ובדרך כלל גם להראות שהקרקע עדיין מעובדת כדי לשמור על ההיתר או על התעריף. כך המלווה מקבל שתי קבוצות סיכון בהלוואה אחת.",
+        "בכנס AgriVoltaics Industry Forum Europe, שהתקיים בבורדו ב־13 וב־14 באוקטובר 2026, הוקדש לנושא מושב משלו, ״אגרו־וולטאי בר־מימון: מימון, מודלים עסקיים ונקודות מבט של משקיעים״. בין הדוברים הייתה לטיסיה לימונג׳י מהבנק Banque Populaire du Sud. המארגנים פרסמו הקלטות; הסיכומים הכתובים שלצידן אוטומטיים, ולכן SPFI אינה מצטטת מהם דוברים.",
+        "הצד החקלאי נמצא בלחץ. לפי ההערכות הראשונות של יורוסטאט, שפורסמו ב־17 בדצמבר 2026, ההוצאה על תשומות חקלאיות באיחוד האירופי עלתה ב־2026 ב־5% לעומת 2025, אנרגיה וחומרי סיכה ב־17% ודשנים ב־12%. כשהמרווח של החווה מצטמק, המלווה דואג יותר לשאלה אם חובת החקלאות תקוים לאורך עשרים שנה.",
+        "גם לצד החשמלי יש אי־ודאות: עיכובים בחיבור לרשת, שעות שבהן צריך להגביל את הייצור או שהמחיר יורד מתחת לאפס, ומחירי חשמל שקשה לחזות. ריבית גבוהה מייקרת כל אחד מהסיכונים האלה. אלה סיכונים כלליים של סולארי באירופה; SPFI לא אימתה אילו מהם הדגישו הדוברים בבורדו.",
+        "תשובה אחת שמוצעת היא מקורות הכנסה נוספים, כמו תשלום על פחמן שנאגר בקרקע, על מגוון ביולוגי או על מים נקיים יותר. בצרפת, למשל, יש שיטה במסגרת Label Bas-Carbone לזיכוי פחמן בחוות. הכנסה כזו צריכה תוצאות מדודות, אימות ברור וקונה; הבטחה לתועלת סביבתית אינה מחזירה הלוואה לבדה. קרנות חוב פרטיות יכולות לעמוד לצד הלוואות בנקאיות, אבל הן לא משנות את השאלה הבסיסית: מי משלם, על מה ולכמה זמן.",
+        "בישראל אוספים קודם ראיות מסוג אחר. הקול הקורא לפיילוטים רגולטוריים של רשות החדשנות, יחד עם משרדי החקלאות והאנרגיה, מממן ניסויים בחלקות אגרו־וולטאיות מאושרות ופעילות ובודק מה קורה לחקלאות. זהו מימון ציבורי לפיילוט, לא הלוואה בנקאית או הסכם רכישת חשמל, אבל אלה בדיוק נתוני החווה שמלווה יבקש בהמשך.",
+        "מה SPFI עוד לא יודעת: מה בדיוק הציעו הדוברים בבורדו, עד שיפורסמו המצגות או התמלילים; אם בנק אירופי כלשהו מתמחר את ביצועי החווה בהלוואות לאגרו־וולטאי; ובאילו תנאי מימון זוכים יזמי אגרו־וולטאי בישראל."
+      ]
+    },
+    "type": {
+      "en": "Analysis",
+      "he": "ניתוח"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.agrivoltaics-ife.com/",
+        "name": "AgriVoltaics Industry Forum Europe — programme, Bordeaux, 13–14 Oct 2026"
+      },
+      {
+        "url": "https://www.thesmartere.com/talk/financing-advanced-agrivoltaics-projects",
+        "name": "The smarter E — recording: financing advanced agrivoltaics projects, Laetitia Limongi, Banque Populaire du Sud, 14 Oct 2026"
+      },
+      {
+        "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261217-1",
+        "name": "Eurostat — first estimates of 2026 agricultural input prices, 17 Dec 2026"
+      },
+      {
+        "url": "https://label-bas-carbone.ecologie.gouv.fr/la-methode-carbonagri",
+        "name": "French Ministry of Ecological Transition — Label Bas-Carbone, CarbonAgri method (French)"
+      },
+      {
+        "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "name": "Israel Innovation Authority — call for agrivoltaic regulatory pilots (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
+    "id": "agrivoltaics-urban-rural-divide",
+    "topic": "agripv",
+    "title": {
+      "en": "Can agrivoltaics ease the fight between city and countryside over solar?",
+      "he": "האם אגרו־וולטאי יכול לצנן את המאבק בין העיר לכפר על אנרגיה סולארית?"
+    },
+    "excerpt": {
+      "en": "Cities use the power and the countryside hosts the panels. A Danish survey, an American farm award and an Israeli tender show what agrivoltaics can change in that bargain, and what it cannot.",
+      "he": "העיר צורכת את החשמל והכפר מארח את הפאנלים. סקר מדנמרק, פרס לחווה אמריקאית ומכרז ישראלי מראים מה אגרו־וולטאי יכול לשנות בעסקה הזאת, ומה לא."
+    },
+    "body": {
+      "en": [
+        "Solar power has an awkward geography. Almost everyone uses the electricity, but large fields need open land, and open land is usually in the countryside. The people who live beside a new field see it every day and give up some of their landscape, while most of the demand sits in towns and cities.",
+        "A Danish survey published in 2026 puts a number on that gap. Matteo Zuch, Sergio Espina Carreño and Jacob Ladenburg asked 3,873 people about solar expansion. Living in a rural area was linked to significantly lower acceptance of panels on farmland. For panels on house roofs and industrial roofs, the authors found no such significant link. It is an association in a survey, not proof of why people answer as they do; the authors suggest that changes to the landscape and to land use are a plausible reason.",
+        "Agrivoltaics, which keeps farming under or between the panels, is often offered as the answer. In an essay in Sierra magazine on 1 October 2026, Ian Rose argues that it can help farmers earn more and may soften rural opposition, while local resistance and policy uncertainty remain. A survey he cites, by Michigan Technological University researchers in two US counties, found that 81.8% of respondents would be more likely to support community solar if farming were part of it.",
+        "Some projects share the benefit as well as the land. The 2026 North American Agrivoltaics Awards named Joe Czajkowski of Hadley, Massachusetts, solar farmer of the year. According to the organisers, half the output of his 445 kW system serves the farm and the other half goes, through power purchase agreements, to 17 low-income households; his partner Sunwealth says broccoli is still grown on the site. That is the arrangement as the award describes it, not metered delivery data.",
+        "The hard part is who earns what. If the developer takes the profit and the farmer gets a small rent and a field full of steel, it is hard to call it a gain for the countryside. If the farmer keeps farming, gets a second income and the neighbours see a real benefit, the conversation changes. Agrivoltaics does not end the conflict; it moves the question from \"panels or farm?\" to \"which panels, which farm, and on what terms?\".",
+        "Israel is already writing such terms into tenders. Tender 527/2026 of the Emek HaMaayanot economic company, published in December 2026, seeks a developer for a small agrivoltaic system with storage at Eden Farm. The farm keeps all farming on the site, including the choice of crops, and runs the research; the developer pays for building, operating and the experiment itself, and owes a minimum rent of ₪20,000 a year plus VAT. Bids are due on 25 January 2027. It is an open tender, not a chosen project, and it shares income with the farm, not electricity with neighbours.",
+        "What SPFI does not know yet: whether rural attitudes in Israel follow the Danish pattern, since no comparable Israeli survey was found; how the Massachusetts electricity is actually split; and who will bid at Eden Farm and on what rent."
+      ],
+      "he": [
+        "לאנרגיה סולארית יש גאוגרפיה לא נוחה. כמעט כולם צורכים את החשמל, אבל שדות גדולים צריכים שטח פתוח, ושטח פתוח נמצא בדרך כלל בכפר. מי שגר ליד שדה חדש רואה אותו כל יום ומוותר על חלק מהנוף, בעוד שרוב הביקוש נמצא בערים.",
+        "סקר מדנמרק שפורסם ב־2026 נותן לפער הזה מספר. מתאו צוך, סרחיו אספינה קרניו ויעקב לדנבורג שאלו 3,873 משיבים על הרחבת האנרגיה הסולארית. מגורים באזור כפרי היו קשורים לתמיכה נמוכה במידה מובהקת בפאנלים על קרקע חקלאית. בפאנלים על גגות בתים ועל גגות תעשייה לא נמצא קשר מובהק כזה. זהו מתאם בסקר ולא הוכחה לסיבה; לפי החוקרים, השינוי בנוף ובשימושי הקרקע הוא הסבר סביר.",
+        "אגרו־וולטאי, שבו החקלאות נמשכת מתחת לפאנלים או ביניהם, מוצג לא פעם כתשובה. במאמר במגזין Sierra מ־1 באוקטובר 2026 טוען איאן רוז שהוא יכול להגדיל את הכנסת החקלאים ואולי לרכך את ההתנגדות בכפר, אך ההתנגדות המקומית ואי־הוודאות במדיניות נשארות. בסקר שהוא מצטט, של חוקרים מהאוניברסיטה הטכנולוגית של מישיגן בשני מחוזות בארה״ב, 81.8% מהמשיבים אמרו שיתמכו יותר בסולארי קהילתי אם החקלאות תהיה חלק ממנו.",
+        "יש פרויקטים שחולקים גם את התועלת ולא רק את הקרקע. פרסי האגרו־וולטאי של צפון אמריקה ל־2026 בחרו בג׳ו צ׳ייקובסקי מהדלי שבמסצ׳וסטס לחקלאי הסולארי של השנה. לפי המארגנים, מחצית מהתפוקה של המערכת שלו, 445 קילוואט, משרתת את החווה, והמחצית השנייה עוברת בהסכמי רכישת חשמל ל־17 משקי בית מעוטי הכנסה; השותפה שלו Sunwealth מוסרת שבשטח עדיין מגדלים ברוקולי. כך מתארים את ההסדר מעניקי הפרס, ואין אלה נתוני מדידה של אספקת החשמל.",
+        "החלק הקשה הוא מי מרוויח מה. אם היזם לוקח את הרווח והחקלאי מקבל דמי שכירות קטנים ושדה מלא בפלדה, קשה לקרוא לזה הישג לכפר. אם החקלאי ממשיך לעבד, מקבל הכנסה שנייה והשכנים רואים תועלת אמיתית, השיחה משתנה. אגרו־וולטאי לא מבטל את הסכסוך; הוא מעביר את השאלה מ״פאנלים או חווה?״ ל״אילו פאנלים, איזו חווה ובאילו תנאים?״.",
+        "בישראל כבר כותבים תנאים כאלה במכרזים. מכרז 527/2026 של החברה הכלכלית עמק המעיינות, שפורסם בדצמבר 2026, מחפש יזם למערכת אגרו־וולטאית קטנה עם אגירה בחוות עדן. החווה שומרת לעצמה את כל הפעילות החקלאית בשטח, כולל בחירת הגידולים, ומנהלת את המחקר; היזם מממן את ההקמה, התפעול והניסוי עצמו, ומשלם דמי שכירות של 20,000 ש״ח לשנה לפחות בתוספת מע״מ. ההצעות מוגשות עד 25 בינואר 2027. זהו מכרז פתוח ולא פרויקט שנבחר, והוא חולק הכנסה עם החווה, לא חשמל עם השכנים.",
+        "מה SPFI עוד לא יודעת: אם עמדות בכפר בישראל דומות לדפוס הדני, כי לא נמצא סקר ישראלי דומה; איך מתחלק החשמל במסצ׳וסטס בפועל; ומי יגיש הצעה בחוות עדן ובאילו דמי שכירות."
+      ]
+    },
+    "type": {
+      "en": "Analysis",
+      "he": "ניתוח"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.sierraclub.org/sierra/2026-3-fall/stress-test/can-agrivoltaics-bridge-urban-rural-solar-divide",
+        "name": "Ian Rose, Sierra magazine — Can agrivoltaics bridge the urban-rural solar divide?, 1 Oct 2026"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.techsoc.2026.103262",
+        "name": "Zuch, Espina Carreño and Ladenburg — Technology in Society 86, 103262 (2026): Danish survey of 3,873 respondents, Table 2 and §4.3.1"
+      },
+      {
+        "url": "https://doi.org/10.1007/s44173-022-00007-x",
+        "name": "Pascaris et al. — survey of community solar and agriculture in two US counties, 2022"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Emek HaMaayanot economic company — tender 527/2026, agrivoltaic system with storage at Eden Farm, §§1.6, 4.6.2 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "alpacas-solar-grazing",
     "topic": "people",
     "title": {
@@ -2515,6 +2633,83 @@
     }
   },
   {
+    "id": "china-battery-plan-2030-targets",
+    "topic": "storage",
+    "title": {
+      "en": "China sets its battery targets for 2030: solid-state at scale, 15,000-cycle cells",
+      "he": "סין קובעת יעדי סוללות ל־2030: מצב מוצק בהיקף ראשון ותאים של 15,000 מחזורים"
+    },
+    "excerpt": {
+      "en": "Seven Chinese ministries published a 2026–2030 plan for the battery industry in September. Its headline numbers are targets for 2030, not products on sale today.",
+      "he": "שבעה משרדי ממשלה בסין פרסמו בספטמבר תוכנית לתעשיית הסוללות ל־2026–2030. המספרים הבולטים בה הם יעדים ל־2030, לא מוצרים שנמכרים היום."
+    },
+    "body": {
+      "en": [
+        "China's Ministry of Industry and Information Technology and six other agencies published a development plan for what they call the new-type battery industry on 28 September 2026. The notice is dated 14 September and covers the 15th five-year period, 2026 to 2030.",
+        "The plan aims for steady growth to 2030 and an industry it describes as safe, efficient, resilient, intelligent and low-carbon. It backs advanced lithium-ion and all-solid-state batteries, and the development of sodium-ion and flow batteries alongside them. It lists 19 priority tasks.",
+        "Three numbers stand out, and all are targets. All-solid-state batteries should reach initial use at scale by 2030. Long-life lithium batteries should reach 15,000 charge and discharge cycles. Leading manufacturers should bring defect rates down to the level of parts per billion. The plan does not give the test conditions behind the cycle target or say how the defect rate is counted.",
+        "The plan also asks battery makers to set up collection of used batteries in line with their sales, and encourages recycling capacity in major export markets where conditions allow. According to the ministry, the sector's output passed one trillion yuan during the previous five-year plan, 2021 to 2025.",
+        "China makes a large share of the batteries sold for grid storage, so its targets bear on what projects anywhere, Israel included, may be able to order later in the decade. The Energy Ministry's draft storage policy, published for public comment in November 2026, treats storage as a core source of flexibility for a grid with almost no links to its neighbours. Neither document says what battery an Israeli buyer can get today, at what price or with what lifetime.",
+        "What SPFI does not know yet: how cycle life and defect rates will be measured and reported; which Chinese makers will meet the targets and when; and whether Israeli storage tenders will ask for the same durability data."
+      ],
+      "he": [
+        "משרד התעשייה וטכנולוגיית המידע של סין ושש סוכנויות נוספות פרסמו ב־28 בספטמבר 2026 תוכנית פיתוח למה שהם מכנים תעשיית הסוללות מהסוג החדש. ההודעה נושאת את התאריך 14 בספטמבר ומכסה את תקופת התוכנית החומשית ה־15, 2026 עד 2030.",
+        "התוכנית מכוונת לצמיחה יציבה עד 2030 ולתעשייה שהיא מתארת כבטוחה, יעילה, עמידה, חכמה ודלת פחמן. היא תומכת בסוללות ליתיום־יון מתקדמות ובסוללות מצב מוצק מלא, ולצידן בפיתוח סוללות נתרן־יון וסוללות זרימה. היא מונה 19 משימות עדיפות.",
+        "שלושה מספרים בולטים, וכולם יעדים. סוללות מצב מוצק מלא אמורות להגיע לשימוש ראשון בהיקף עד 2030. סוללות ליתיום ארוכות חיים אמורות להגיע ל־15,000 מחזורי טעינה ופריקה. היצרנים המובילים אמורים להוריד את שיעור הפגמים לרמה של חלקים למיליארד. התוכנית אינה מפרטת את תנאי הבדיקה מאחורי יעד המחזורים ואינה אומרת איך נספרים הפגמים.",
+        "התוכנית מבקשת גם מיצרני הסוללות להקים מערך איסוף לסוללות משומשות בהתאם למכירות שלהם, ומעודדת הקמת כושר מיחזור בשווקי יצוא מרכזיים, היכן שהתנאים מאפשרים. לפי המשרד, התפוקה של הענף עברה טריליון יואן בתקופת התוכנית הקודמת, 2021 עד 2025.",
+        "חלק גדול מהסוללות שנמכרות לאגירה ברשת מיוצר בסין, ולכן היעדים שלה נוגעים למה שפרויקטים בכל מקום, גם בישראל, יוכלו להזמין בהמשך העשור. טיוטת מדיניות האגירה של משרד האנרגיה, שפורסמה להערות הציבור בנובמבר 2026, רואה באגירה מקור מרכזי לגמישות ברשת שכמעט אין לה חיבורים לשכנות. אף אחד מהמסמכים אינו אומר איזו סוללה קונה ישראלי יכול לקבל היום, באיזה מחיר ולכמה שנים.",
+        "מה SPFI עוד לא יודעת: איך יימדדו וידווחו אורך החיים במחזורים ושיעור הפגמים; אילו יצרנים סיניים יעמדו ביעדים ומתי; ואם מכרזי האגירה בישראל יבקשו את אותם נתוני עמידות."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_255ea93df118460fa105c46c2f546d9a.html",
+        "name": "MIIT and six agencies — notice on the new-type battery industry development plan, signed 14 Sep, published 28 Sep 2026 (Chinese)"
+      },
+      {
+        "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20269/3d2b1f1a32a2488bbe856ce7058538a5.pdf",
+        "name": "MIIT — new-type battery industry development plan 2026–2030, pp. 1–4 (Chinese, PDF)"
+      },
+      {
+        "url": "https://news.cgtn.com/news/2026-09-29/China-unveils-five-year-plan-for-new-type-battery-industry-1QPq3RMDxEA/p.html",
+        "name": "CGTN — China unveils five-year plan for new-type battery industry, 29 Sep 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "name": "Energy Ministry — energy storage policy in Israel, draft for public comment, Nov 2026, p. 2 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-battery-cell.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "A blue cylindrical lithium-ion battery pack with a printed label and wires",
+          "he": "מארז סוללת ליתיום־יון גלילית כחולה עם תווית מודפסת וחוטים"
+        },
+        "caption": {
+          "en": "A lithium-ion battery pack made in China, 2022. Illustrative: not a grid storage product in the plan.",
+          "he": "מארז סוללת ליתיום־יון מתוצרת סין, 2022. צילום להמחשה: לא מוצר אגירה לרשת שבתוכנית."
+        },
+        "credit": "Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philips_BT6000A-12_-_Lithium_Ion_Battery_ICR18650-9168.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; licence page read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 667,
+        "height": 1000,
+        "w800": true
+      }
+    ]
+  },
+  {
     "id": "china-four-solar-plants-sea-mine-desert",
     "topic": "industry",
     "title": {
@@ -2901,6 +3096,85 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": "cornell-sheep-density-solar-insects",
+    "topic": "agripv",
+    "title": {
+      "en": "Sheep under solar panels: a few help the bees, more control the grass",
+      "he": "כבשים מתחת לפאנלים: מעט כבשים עוזרות לדבורים, יותר כבשים שולטות בעשב"
+    },
+    "excerpt": {
+      "en": "A three-year Cornell trial at a New York solar farm found 83% more honey bees with two sheep per hectare than with mowing, and 45% fewer with eight. The density that helps insects is not the one that best manages vegetation.",
+      "he": "ניסוי של שלוש שנים של קורנל במתקן סולארי בניו יורק מצא 83% יותר דבורי דבש כשרעו שתי כבשים להקטר מאשר בכיסוח, ו־45% פחות כשרעו שמונה. הצפיפות שעוזרת לחרקים אינה הצפיפות שמנהלת את הצמחייה הכי טוב."
+    },
+    "body": {
+      "en": [
+        "Sheep are a common answer to the grass that grows under solar panels. A three-year trial by Cornell University researchers shows that the number of sheep matters as much as their presence, because what helps insects and what best keeps the grass down are not the same.",
+        "Leana Zoller and colleagues worked at Cascadilla Community Solar, an operating 18 MW farm in Dryden, New York, from 2020 to 2022. They compared plots grazed at 0, 2, 4, 6, 8 and 10 sheep per hectare, each grazed in four rotations a year, with plots that were mowed once a year. The results were published in Environmental Research Letters in October 2026.",
+        "At two sheep per hectare, beneficial insects, counting wild bees, honey bees and lady beetles together, were 38% more abundant than on the mowed plots, and honey bees alone 83% more. At four, the insect community could not be told apart statistically from the mowed control, though the grass was better managed. At eight sheep per hectare, honey bees were 45% fewer than on the mowed plots.",
+        "A companion paper from the same site, published in 2025, found that eight sheep per hectare gave the best mix of forage, flock health and vegetation control there; at ten, the grass was still controlled but the sheep lost condition. These are annual stocking rates under rotation, not the number of sheep standing on a hectare at any moment, and they describe one humid New York site.",
+        "The same Cornell team also built a spreadsheet-based planning model, with the company United Agrivoltaics, to help a shepherd decide flock size, purchases and sales and to help solar owners write grazing contracts. The model is described in a paper on flock management for solar grazing; SPFI has not seen it offered as a public calculator.",
+        "In Israel, grazing is not yet part of the definition. The Energy Ministry's draft renewable energy strategy for 2035, published for comment in May 2026, notes that abroad agrivoltaics often includes pasture and pollinator habitat, while the uses allowed in Israel are limited to field crops, orchards and vineyards. Any sheep numbers for Israeli fields would need local tests of animal welfare, vegetation and insects.",
+        "What SPFI does not know yet: whether the insect gains carry over to other climates and plant mixes; how many Israeli solar fields already use grazing informally; and whether Israel will widen its agrivoltaic definition to pasture."
+      ],
+      "he": [
+        "כבשים הן תשובה נפוצה לעשב שצומח מתחת לפאנלים סולאריים. ניסוי של שלוש שנים של חוקרים מאוניברסיטת קורנל מראה שמספר הכבשים חשוב לא פחות מעצם נוכחותן, כי מה שעוזר לחרקים ומה ששולט הכי טוב בעשב אינם אותו דבר.",
+        "לאנה זולר ועמיתיה עבדו במתקן Cascadilla Community Solar, שדה פעיל של 18 מגה־ואט בדריידן שבמדינת ניו יורק, בין 2020 ל־2022. הם השוו חלקות שבהן רעו 0, 2, 4, 6, 8 ו־10 כבשים להקטר, בארבעה מחזורי רעייה בשנה, לחלקות שכוסחו פעם בשנה. התוצאות פורסמו בכתב העת Environmental Research Letters באוקטובר 2026.",
+        "בשתי כבשים להקטר היו החרקים המועילים, דבורי בר, דבורי דבש ופרות משה רבנו יחד, נפוצים ב־38% יותר מאשר בחלקות המכוסחות, ודבורי הדבש לבדן ב־83% יותר. בארבע כבשים לא ניתן היה להבחין סטטיסטית בין קהילת החרקים לבין חלקת הביקורת, אבל העשב נוהל טוב יותר. בשמונה כבשים להקטר היו דבורי הדבש ב־45% פחות מאשר בחלקות המכוסחות.",
+        "מאמר נלווה מאותו אתר, שפורסם ב־2025, מצא ששמונה כבשים להקטר נתנו שם את השילוב הטוב ביותר של מרעה, בריאות העדר ושליטה בצמחייה; בעשר העשב עדיין נשלט, אבל מצב הכבשים הידרדר. אלה שיעורי רעייה שנתיים במחזורים, לא מספר הכבשים שעומדות על הקטר בכל רגע, והם מתארים אתר לח אחד בניו יורק.",
+        "אותו צוות בקורנל בנה גם מודל תכנון מבוסס גיליון אלקטרוני, יחד עם החברה United Agrivoltaics, שעוזר לרועה להחליט על גודל העדר, קניות ומכירות, ועוזר לבעלי מתקנים לנסח חוזי רעייה. המודל מתואר במאמר על ניהול עדרים ברעייה סולארית; SPFI לא ראתה אותו מוצע כמחשבון ציבורי.",
+        "בישראל הרעייה עדיין אינה חלק מההגדרה. טיוטת האסטרטגיה לאנרגיות מתחדשות ל־2035 של משרד האנרגיה, שפורסמה להערות הציבור במאי 2026, מציינת שבעולם אגרו־וולטאי כולל לעיתים קרובות שטחי מרעה ובתי גידול למאביקים, ואילו השימושים המותרים בישראל מוגבלים לגידולי שדה, מטעים וכרמים. כל מספר כבשים לשדות בישראל ידרוש בדיקה מקומית של רווחת בעלי החיים, של הצמחייה ושל החרקים.",
+        "מה SPFI עוד לא יודעת: אם התועלת לחרקים נשמרת באקלים אחר ובצמחייה אחרת; כמה שדות סולאריים בישראל כבר משתמשים ברעייה באופן לא רשמי; ואם ישראל תרחיב את הגדרת האגרו־וולטאי לשטחי מרעה."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1088/1748-9326/aeb145",
+        "name": "Zoller et al. — Low solar-grazing densities support beneficial insects in agrivoltaic systems, Environmental Research Letters 21, 204005 (2026): §§2–3"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.agsy.2025.104403",
+        "name": "Kochendoerfer et al. — Agricultural Systems 229, 104403 (2025): stocking rate, forage and flock health at the same site"
+      },
+      {
+        "url": "https://news.cornell.edu/stories/2026/10/sheep-grazing-solar-fields-offers-farmers-economic-ecological-gains",
+        "name": "Cornell Chronicle — Sheep grazing in solar fields offers farmers economic, ecological gains, 14 Oct 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026.pdf",
+        "name": "Energy Ministry — draft renewable energy strategy to 2035, for public comment, May 2026: agrivoltaic definitions (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-sheep-la-ola.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Sheep lying in long grass under tilted solar panels",
+          "he": "כבשים שוכבות בעשב גבוה מתחת לפאנלים סולאריים משופעים"
+        },
+        "caption": {
+          "en": "Sheep under the La Ola solar farm on Lanai, Hawaii, 2011. Illustrative: not the Cornell trial.",
+          "he": "כבשים מתחת לחוות השמש לה אולה בלנאי, הוואי, 2011. צילום להמחשה: לא ניסוי קורנל."
+        },
+        "credit": "Merrill Smith / U.S. Department of Energy, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_living_under_La_Ola_Solar_Farm_on_Lanai_Hawaii.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain (US government work) on Wikimedia Commons; licence page read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 1051,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "counting-agripv-register-122-plans",
@@ -4391,6 +4665,53 @@
     }
   },
   {
+    "id": "germany-hybrid-ppa-eppingen-zimmerberg",
+    "topic": "storage",
+    "title": {
+      "en": "One contract for solar and a battery: a hybrid PPA in Baden-Württemberg",
+      "he": "חוזה אחד לסולארי ולסוללה: הסכם רכישה היברידי בבאדן־וירטמברג"
+    },
+    "excerpt": {
+      "en": "hep global and Engelhart signed a ten-year power purchase agreement for 11.9 MWp of solar and a 5 MW/10 MWh battery that share one grid connection. The buyer takes everything the site delivers until the end of 2036.",
+      "he": "hep global ו־Engelhart חתמו על הסכם רכישת חשמל לעשר שנים ל־11.9 מגה־ואט־שיא סולארי ולסוללה של 5 מגה־ואט ו־10 מגה־ואט־שעה שחולקים חיבור אחד לרשת. הקונה לוקח את כל מה שהאתר מספק עד סוף 2036."
+    },
+    "body": {
+      "en": [
+        "A power purchase agreement, or PPA, is a long-term contract in which a buyer agrees to take electricity from a plant at agreed terms. Most PPAs cover a single source. On 3 November 2026 the developer hep global and the trader Engelhart Renewables announced a hybrid one, covering solar panels and a battery together.",
+        "The site is Eppingen-Zimmerberg in Baden-Württemberg, Germany. It combines 8.3 MWp of solar, a 5 MW, 10 MWh battery and another 3.6 MWp of solar, 11.9 MWp of panels in all, on one grid connection. The companies call it one of Germany's first full hybrid PPAs.",
+        "The contract runs ten years, to the end of 2036, and the buyer takes all the electricity delivered at the connection point. Running a battery beside panels means deciding, hour by hour, when to charge and when to sell. That job falls to Engelhart's virtual power plant, Gridfuse, software that optimises the solar and the battery across power markets. No price was disclosed.",
+        "The project was sold before construction to a regional family office, which gets contracted cash flows rather than exposure to day-to-day prices. The announcement scheduled commercial operation for November 2026; SPFI could not confirm in Germany's public registry that the site is now running.",
+        "Israel has a framework for this kind of deal but no published hybrid contract like it. The Electricity Authority's decision 71101 of May 2025 sets rules for bilateral trading by generators and storage connected to the transmission grid. It gives a route for such contracts, not a price.",
+        "What SPFI does not know yet: the contract price and how balancing costs are shared; whether the site met its November start; and whether any Israeli developer has signed a hybrid PPA for solar and storage."
+      ],
+      "he": [
+        "הסכם רכישת חשמל, PPA, הוא חוזה ארוך טווח שבו קונה מתחייב לקבל חשמל מתחנה בתנאים מוסכמים. רוב ההסכמים מכסים מקור אחד. ב־3 בנובמבר 2026 הודיעו היזמית hep global וחברת המסחר Engelhart Renewables על הסכם היברידי, שמכסה פאנלים סולאריים וסוללה יחד.",
+        "האתר הוא אפינגן־צימרברג שבבאדן־וירטמברג, גרמניה. הוא משלב 8.3 מגה־ואט־שיא סולארי, סוללה של 5 מגה־ואט ו־10 מגה־ואט־שעה ועוד 3.6 מגה־ואט־שיא סולארי, בסך הכול 11.9 מגה־ואט־שיא של פאנלים, על חיבור אחד לרשת. החברות מכנות אותו אחד מהסכמי ה־PPA ההיברידיים המלאים הראשונים בגרמניה.",
+        "החוזה נמשך עשר שנים, עד סוף 2036, והקונה לוקח את כל החשמל שמסופק בנקודת החיבור. הפעלת סוללה לצד פאנלים מחייבת להחליט, שעה אחר שעה, מתי לטעון ומתי למכור. המשימה הזאת מוטלת על תחנת הכוח הווירטואלית של Engelhart, ‏Gridfuse, תוכנה שמייעלת את הסולארי ואת הסוללה בשוקי החשמל. המחיר לא פורסם.",
+        "הפרויקט נמכר עוד לפני הבנייה למשרד משפחתי אזורי, שמקבל תזרים מזומנים חוזי במקום חשיפה למחירים היומיים. ההודעה קבעה הפעלה מסחרית לנובמבר 2026; SPFI לא הצליחה לאשר במרשם הציבורי בגרמניה שהאתר כבר פועל.",
+        "לישראל יש מסגרת לעסקאות כאלה, אבל לא פורסם בה חוזה היברידי דומה. החלטה 71101 של רשות החשמל ממאי 2025 קובעת כללים למסחר בילטרלי של יצרנים ומתקני אגירה המחוברים לרשת ההולכה. היא נותנת מסלול לחוזים כאלה, לא מחיר.",
+        "מה SPFI עוד לא יודעת: מה מחיר החוזה ואיך מתחלקות עלויות האיזון; אם האתר התחיל לפעול בנובמבר כמתוכנן; ואם יזם ישראלי כלשהו חתם על PPA היברידי לסולארי ולאגירה."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "פרויקט בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://hepsolar.com/en/hep-global-and-engelhart-sign-one-of-germanys-first-full-hybrid-ppas/",
+        "name": "hep global — hep global and Engelhart sign one of Germany's first full hybrid PPAs, 3 Nov 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/71101/he/Files_Hachlatot_71101.pdf",
+        "name": "Electricity Authority — decision 71101, bilateral market for transmission-connected generation and storage, 19 May 2025, p. 2 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": []
+  },
+  {
     "id": "germany-italy-solar-auctions-december-2026",
     "topic": "industry",
     "title": {
@@ -4554,6 +4875,93 @@
       "en": "Germany counts plug-in solar by the hundred thousand. Israel is still examining it",
       "he": "סולארי בתקע בגרמניה: מה ישראל בוחנת"
     }
+  },
+  {
+    "id": "gonghe-pv-csp-hybrid-qinghai",
+    "topic": "industry",
+    "title": {
+      "en": "In Qinghai, 900 MW of panels feed a solar tower that stores heat for the evening",
+      "he": "בצ׳ינגחאי, 900 מגה־ואט של פאנלים מזינים מגדל שמש שאוגר חום לערב"
+    },
+    "excerpt": {
+      "en": "A 1 GW project at Gonghe pairs a solar field with a 100 MW molten-salt tower and a 20 MW electric heater. It was connected to the grid on 1 October 2026; its yearly output is still a forecast.",
+      "he": "פרויקט של ג׳יגה־ואט בגונגחה משלב שדה סולארי עם מגדל של 100 מגה־ואט ומלח מותך ועם גוף חימום חשמלי של 20 מגה־ואט. הוא חובר לרשת ב־1 באוקטובר 2026; התפוקה השנתית שלו עדיין תחזית."
+    },
+    "body": {
+      "en": [
+        "On 1 October 2026 a 1 GW solar project at Gonghe County, in the Hainan Tibetan Autonomous Prefecture of Qinghai in north-west China, was connected to the grid at full capacity. PowerChina invested in it and operates it. It is part of China's second batch of large wind and solar bases.",
+        "The project has two parts. The larger is a 900 MW photovoltaic field of 1,897,980 modules. The other is a 100 MW concentrated solar power plant: 10,310 five-sided heliostats, mirrors that track the sun, reflect light onto a receiver at the top of a 219 m tower, where it heats molten salt. The mirror field covers about 500,000 square metres.",
+        "The salt is the point. Hot salt is stored and later used to make steam for a turbine, so the tower can generate after sunset, when demand is still high. The plant has eight hours of thermal storage, for the 100 MW unit, not for the whole gigawatt. A 20 MW electric heater lets the plant turn surplus electricity from the panels into stored heat instead of wasting it.",
+        "PowerChina forecasts about 2.2 billion kWh a year sent to the grid, saving about 690,000 tonnes of standard coal and 2.07 million tonnes of CO₂. These are forecasts, not measured output. The 1 GW is the sum of two nameplate ratings, not a promise of 1 GW day and night.",
+        "The site already had two towers. China's north-west energy regulator says the new tower stands beside a 50 MW solar thermal plant at Gonghe and the 100 MW second phase of another project, making a base with three towers. China still plans for more: a national policy decision of December 2025 aims for about 15 GW of concentrated solar power by 2030, a target, not a proof of cost.",
+        "Israel has its own molten-salt plant, of a different kind. At Ashalim in the Negev, Plot A uses parabolic troughs, not a tower, and stores heat in molten salt for about four and a half hours; its contracted capacity is 121 MW. In May 2025 the Accountant General published a plan to add about 105 MW of panels and about 420 MWh of batteries inside Plot A's site, with up to 80 MW sent to the grid; that is an intended purchase, not a working plant. That plan stores electricity in batteries, while Gonghe heats salt with surplus solar power.",
+        "What SPFI does not know yet: how much the Gonghe plant actually generates in its first year and at what hours; what its electricity costs; and how often the electric heater runs."
+      ],
+      "he": [
+        "ב־1 באוקטובר 2026 חובר לרשת בהספק מלא פרויקט סולארי של ג׳יגה־ואט במחוז גונגחה, במחוז האוטונומי הטיבטי חאינאן שבצ׳ינגחאי, בצפון־מערב סין. PowerChina השקיעה בו ומפעילה אותו. הוא חלק מהמנה השנייה של בסיסי הרוח והשמש הגדולים של סין.",
+        "לפרויקט שני חלקים. הגדול הוא שדה פוטו־וולטאי של 900 מגה־ואט עם 1,897,980 מודולים. השני הוא תחנת כוח סולארית מרוכזת של 100 מגה־ואט: 10,310 הליוסטטים מחומשים, מראות שעוקבות אחר השמש, מחזירים את האור אל קולט בראש מגדל בגובה 219 מטר, ושם הוא מחמם מלח מותך. שדה המראות משתרע על כ־500,000 מטר רבוע.",
+        "המלח הוא העיקר. המלח החם נאגר ומשמש אחר כך להפקת קיטור לטורבינה, כך שהמגדל יכול לייצר חשמל אחרי השקיעה, כשהביקוש עדיין גבוה. לתחנה יש שמונה שעות של אגירת חום, ליחידה של 100 מגה־ואט ולא לכל הג׳יגה־ואט. גוף חימום חשמלי של 20 מגה־ואט מאפשר להפוך עודפי חשמל מהפאנלים לחום אגור במקום לבזבז אותם.",
+        "PowerChina צופה כ־2.2 מיליארד קוט״ש בשנה שיוזרמו לרשת, חיסכון של כ־690,000 טון פחם תקני ו־2.07 מיליון טון CO₂. אלה תחזיות ולא תפוקה מדודה. הג׳יגה־ואט הוא סכום של שני הספקים נקובים, לא הבטחה לג׳יגה־ואט ביום ובלילה.",
+        "באתר כבר עמדו שני מגדלים. לפי רשות האנרגיה של צפון־מערב סין, המגדל החדש ניצב לצד תחנה תרמו־סולארית של 50 מגה־ואט בגונגחה ולצד השלב השני, של 100 מגה־ואט, של פרויקט אחר, וכך נוצר בסיס עם שלושה מגדלים. סין עוד מתכננת יותר: החלטת מדיניות לאומית מדצמבר 2025 מכוונת לכ־15 ג׳יגה־ואט של אנרגיה סולארית מרוכזת עד 2030, יעד ולא הוכחה לעלות.",
+        "גם לישראל יש תחנה עם מלח מותך, מסוג אחר. באשלים שבנגב, מגרש A משתמש בשקתות פרבוליות ולא במגדל, ואוגר חום במלח מותך לכארבע וחצי שעות; ההספק החוזי שלו 121 מגה־ואט. במאי 2025 פרסם החשב הכללי כוונה להוסיף בתוך אתר מגרש A כ־105 מגה־ואט של פאנלים וכ־420 מגה־ואט־שעה של סוללות, עם הזרמה של עד 80 מגה־ואט לרשת; זו כוונת רכש ולא מתקן פועל. התוכנית הזאת אוגרת חשמל בסוללות, ואילו בגונגחה מחממים מלח בעודפי חשמל סולארי.",
+        "מה SPFI עוד לא יודעת: כמה חשמל תייצר תחנת גונגחה בפועל בשנתה הראשונה ובאילו שעות; כמה עולה החשמל שלה; וכמה פעמים יפעל גוף החימום החשמלי."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "פרויקט בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://xbj.nea.gov.cn/dtyw/hyxx/202610/t20261014_310350.html",
+        "name": "National Energy Administration, north-west office — Gonghe 1 GW PV and solar thermal project connected, 14 Oct 2026 (Chinese)"
+      },
+      {
+        "url": "https://sdgw.powerchina.cn/col/col12245/art/2026/art_b72fec45fbb84a74b7fd995238f76b1d.html",
+        "name": "PowerChina New Energy — project design: 8 h thermal storage, 20 MW electric heater (Chinese)"
+      },
+      {
+        "url": "https://nwh.powerchina.cn/col/col10475/art/2026/art_975de39dc13e40a4b3602249e0cf8d0d.html",
+        "name": "PowerChina Northwest Engineering — EPC report on grid connection, 1 Oct 2026 (Chinese)"
+      },
+      {
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202512/t20251223_1402540_ext.html",
+        "name": "NDRC and NEA — decision 1645 on solar thermal power, 23 Dec 2025: about 15 GW by 2030 (Chinese)"
+      },
+      {
+        "url": "https://mr.gov.il/ilgstorefront/he/p/4000602869",
+        "name": "Accountant General — notice of intent, Ashalim Plot A solar and storage addition, 26 May 2025 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-ashalim-megalim-mirrors-to-steam/",
+        "name": "SPFI — Ashalim: Israel's mirror plants, the solar fields beside them and what comes next"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-ashalim-tower.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A tall solar tower with a glowing receiver between power line pylons",
+          "he": "מגדל סולארי גבוה עם קולט זוהר בין עמודי חשמל"
+        },
+        "caption": {
+          "en": "The solar tower at Ashalim (Plot B), July 2019. Plot A, the molten-salt plant, uses troughs and is not shown.",
+          "he": "מגדל השמש באשלים (מגרש B), יולי 2019. מגרש A, התחנה עם המלח המותך, משתמש בשקתות ואינו מופיע בתמונה."
+        },
+        "credit": "Mussi Katz / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashalim_Power_Station_close.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; licence page read 30 Dec 2026; resized by SPFI's researcher to 3600 px, then for the web"
+        },
+        "width": 1400,
+        "height": 933,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "google-minnesota-iron-air-battery-100-hours",
@@ -9755,6 +10163,83 @@
     ]
   },
   {
+    "id": "jinko-q3-2026-shipments-margin",
+    "topic": "industry",
+    "title": {
+      "en": "Jinko ships a quarter less, but earns more on each panel",
+      "he": "ג׳ינקו שולחת רבע פחות, אבל מרוויחה יותר על כל פאנל"
+    },
+    "excerpt": {
+      "en": "JinkoSolar shipped 15 GW of modules in the third quarter of 2026, 25% less than a year earlier, while its gross margin rose to 12.3%. Storage and premium panels did part of the work.",
+      "he": "JinkoSolar שלחה 15 ג׳יגה־ואט של מודולים ברבעון השלישי של 2026, 25% פחות משנה קודם, ובאותו זמן שיעור הרווח הגולמי שלה עלה ל־12.3%. האגירה והפאנלים היקרים עשו חלק מהעבודה."
+    },
+    "body": {
+      "en": [
+        "JinkoSolar, one of the world's largest panel makers, reported its third-quarter 2026 results on 30 October. It shipped 15,003 MW of modules, 6.0% less than in the second quarter and 25.0% less than in the third quarter of 2025. For the fourth quarter it expects 16 to 18 GW.",
+        "Its gross margin moved the other way: 12.3%, up from 4.2% in the second quarter and 7.3% a year earlier. The net loss attributable to shareholders narrowed to 170 million yuan. Management credited a better product mix and growing energy storage sales; the company recognised about 1.75 GWh of storage as revenue in the quarter and expects about 10 GWh of storage shipments for 2026. It did not say how much each factor added.",
+        "About 70% of module shipments went abroad and about 30% stayed in China. More than 5 GW were Tiger Neo 3.0 modules, which the company says sell at roughly one US cent per watt above ordinary modules. It did not say where those modules went.",
+        "Jinko also introduced Tiger Neo 5.0, an all-black module for homes built on what it calls TAC, a TOPCon cell with an amorphous silicon passivation layer. It quotes up to 510 W and up to 25.52% module efficiency, a company maximum rather than every version, and plans to ramp production gradually over two years.",
+        "One company's numbers show its own position, not the whole industry's balance of supply and demand. For an Israeli homeowner the practical point is narrower. From 1 January 2027 the Electricity Authority's decision 75705 sets lower rates for new small rooftop systems, which makes output per square metre matter more on a small roof. A higher-efficiency module can help there, but nothing in Jinko's report shows what these panels will cost or whether they will be sold in Israel.",
+        "What SPFI does not know yet: how much of the margin gain came from storage and how much from premium modules; whether the fourth-quarter guidance is met; and when Tiger Neo 5.0 modules reach Israeli installers."
+      ],
+      "he": [
+        "JinkoSolar, מיצרניות הפאנלים הגדולות בעולם, פרסמה ב־30 באוקטובר את תוצאות הרבעון השלישי של 2026. היא שלחה 15,003 מגה־ואט של מודולים, 6.0% פחות מברבעון השני ו־25.0% פחות מברבעון השלישי של 2025. לרבעון הרביעי היא צופה 16 עד 18 ג׳יגה־ואט.",
+        "שיעור הרווח הגולמי נע בכיוון ההפוך: 12.3%, לעומת 4.2% ברבעון השני ו־7.3% שנה קודם. ההפסד הנקי המיוחס לבעלי המניות הצטמק ל־170 מיליון יואן. ההנהלה ייחסה את השיפור לתמהיל מוצרים טוב יותר ולצמיחה במכירות האגירה; החברה הכירה ברבעון בהכנסה מכ־1.75 ג׳יגה־ואט־שעה של אגירה וצופה כ־10 ג׳יגה־ואט־שעה של משלוחי אגירה ב־2026. היא לא אמרה כמה תרם כל גורם.",
+        "כ־70% ממשלוחי המודולים יצאו לחו״ל וכ־30% נשארו בסין. יותר מ־5 ג׳יגה־ואט היו מודולים מדגם Tiger Neo 3.0, שלדברי החברה נמכרים בכסנט אמריקאי אחד לוואט יותר ממודולים רגילים. היא לא אמרה לאן נשלחו המודולים האלה.",
+        "ג׳ינקו הציגה גם את Tiger Neo 5.0, מודול שחור לבתים שמבוסס על מה שהיא מכנה TAC, תא TOPCon עם שכבת פסיבציה מסיליקון אמורפי. היא מציינת עד 510 ואט ונצילות מודול של עד 25.52%, מרבי של החברה ולא של כל גרסה, ומתכננת להגדיל את הייצור בהדרגה במשך שנתיים.",
+        "המספרים של חברה אחת מראים את מצבה שלה, לא את האיזון בין היצע לביקוש בכל הענף. לבעל בית בישראל הנקודה המעשית צרה יותר. מ־1 בינואר 2027 קובעת החלטה 75705 של רשות החשמל תעריפים נמוכים יותר למערכות גג קטנות חדשות, ולכן התפוקה לכל מטר רבוע חשובה יותר על גג קטן. מודול בנצילות גבוהה יותר יכול לעזור שם, אבל שום דבר בדוח של ג׳ינקו לא מראה כמה הפאנלים האלה יעלו או אם יימכרו בישראל.",
+        "מה SPFI עוד לא יודעת: כמה מהשיפור ברווח הגיע מהאגירה וכמה מהמודולים היקרים; אם תחזית הרבעון הרביעי תתממש; ומתי יגיעו מודולי Tiger Neo 5.0 למתקינים בישראל."
+      ]
+    },
+    "type": {
+      "en": "Data explainer",
+      "he": "הסבר נתונים"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://ir.jinkosolar.com/node/14306/pdf",
+        "name": "Jinko Holdings — third quarter 2026 financial results, 30 Oct 2026, p. 1"
+      },
+      {
+        "url": "https://ir.jinkosolar.com/static-files/153e2fc8-63a6-4e01-98e3-668a48028b15",
+        "name": "Jinko Holdings — third quarter 2026 earnings presentation, pp. 4–5, 9"
+      },
+      {
+        "url": "https://www.jinkosolar.com/en/site/newsdetail/3176",
+        "name": "JinkoSolar — Tiger Neo 5.0 and TAC technology announcement, 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
+        "name": "Electricity Authority — decision 75705, rates for requests filed from 1 Jan 2027 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-ae-solar-factory.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Aerial view of large blue-roofed factory buildings beside green fields",
+          "he": "מבט מהאוויר על מבני מפעל גדולים עם גגות כחולים לצד שדות ירוקים"
+        },
+        "caption": {
+          "en": "A solar module factory in China run by AE Solar, 2017. Illustrative: not a Jinko factory.",
+          "he": "מפעל מודולים סולאריים בסין של AE Solar, 2017. צילום להמחשה: לא מפעל של ג׳ינקו."
+        },
+        "credit": "AE Solar / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AE_Solar_Factory_in_China.png",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons (permission confirmed by the copyright holder by e-mail to Wikimedia); licence page read by SPFI's researcher on 30 Dec 2026; converted to JPEG for the web"
+        },
+        "width": 1000,
+        "height": 424,
+        "w800": true
+      }
+    ]
+  },
+  {
     "id": "ketura-solar-cleaning-service",
     "topic": "industry",
     "title": {
@@ -11644,6 +12129,87 @@
     }
   },
   {
+    "id": "panasonic-perovskite-glass-nagahama-2029",
+    "topic": "research",
+    "title": {
+      "en": "Panasonic brings its perovskite solar glass forward to 2029",
+      "he": "פנסוניק מקדימה את זכוכית הפרובסקיט הסולארית שלה ל־2029"
+    },
+    "excerpt": {
+      "en": "Panasonic plans full-scale production of glass-based perovskite cells at Nagahama from April 2029, a year earlier than planned. Pilot panels went on sale in September 2026.",
+      "he": "פנסוניק מתכננת ייצור בהיקף מלא של תאי פרובסקיט על זכוכית בנגהמה מאפריל 2029, שנה לפני המתוכנן. לוחות מייצור ניסיוני עלו למכירה בספטמבר 2026."
+    },
+    "body": {
+      "en": [
+        "Panasonic Holdings said on 20 October 2026 that it will start full-scale production of glass-based perovskite solar cells in April 2029, one year earlier than its original plan. Production will be at a site in Nagahama, Shiga Prefecture, which is still under construction. The English version of the announcement was posted on 24 November.",
+        "The product is building glass that makes electricity. Panasonic combines its own materials with inkjet coating and laser processing, which it says lets it vary size, transparency and design, and seals the cells so the glass can be used directly as architectural glass in windows and facades. Pilot products made at its development site in Moriguchi, Osaka, went on sale in September 2026.",
+        "The timing fits a national push. Japan's next-generation solar strategy, presented to a ministry council in November 2024, aims for gigawatt-scale perovskite production by 2030 and about 20 GW in use by 2040. In September 2025 Panasonic's project was selected for the Green Innovation Fund run by NEDO, the government's energy and industrial technology agency.",
+        "Efficiency is the open question for a buyer. In 2023 Panasonic reported 18.1% for an 804 cm² research module, a laboratory result rather than a certified product rating. The 2026 announcement gives no efficiency, output or lifetime figure in its text.",
+        "Israel has little experience with solar built into buildings. The Environmental Protection Ministry's guidance on green and resilient building discusses panels integrated into the building envelope and notes how limited that experience is here. Perovskite glass could become one more option for facades, subject to Israeli standards approval, proven durability in local heat and actual supply.",
+        "What SPFI does not know yet: what efficiency and lifetime Panasonic will guarantee for the Nagahama product; what it will cost per square metre; and whether it will be sold outside Japan."
+      ],
+      "he": [
+        "פנסוניק הולדינגס הודיעה ב־20 באוקטובר 2026 שתתחיל באפריל 2029 ייצור בהיקף מלא של תאים סולאריים מפרובסקיט על זכוכית, שנה לפני התוכנית המקורית. הייצור ייעשה באתר בנגהמה שבמחוז שיגה, שעדיין נמצא בבנייה. הנוסח האנגלי של ההודעה פורסם ב־24 בנובמבר.",
+        "המוצר הוא זכוכית בניין שמייצרת חשמל. פנסוניק משלבת חומרים משלה עם הדפסת הזרקת דיו ועיבוד בלייזר, שלדבריה מאפשרים לשנות גודל, שקיפות ועיצוב, ואוטמת את התאים כך שאפשר להשתמש בזכוכית ישירות כזכוכית אדריכלית בחלונות ובחזיתות. מוצרים מייצור ניסיוני באתר הפיתוח שלה במוריגוצ׳י שבאוסקה עלו למכירה בספטמבר 2026.",
+        "העיתוי מתאים למאמץ לאומי. אסטרטגיית התאים הסולאריים מהדור הבא של יפן, שהוצגה לוועדה של משרד הכלכלה בנובמבר 2024, מכוונת לייצור פרובסקיט בהיקף של ג׳יגה־ואט עד 2030 ולכ־20 ג׳יגה־ואט בשימוש עד 2040. בספטמבר 2025 נבחר הפרויקט של פנסוניק לקרן החדשנות הירוקה שמנהלת NEDO, הסוכנות הממשלתית לטכנולוגיית אנרגיה ותעשייה.",
+        "הנצילות היא השאלה הפתוחה מבחינת הקונה. ב־2023 דיווחה פנסוניק על 18.1% במודול מחקרי של 804 סמ״ר, תוצאת מעבדה ולא דירוג מאושר של מוצר. הודעת 2026 אינה מציינת בטקסט שלה נצילות, תפוקה או אורך חיים.",
+        "לישראל ניסיון מועט בסולארי שמשולב במבנים. ההנחיות של המשרד להגנת הסביבה לבנייה ירוקה וחסינה עוסקות בפאנלים המשולבים במעטפת הבניין ומציינות כמה מוגבל הניסיון כאן. זכוכית פרובסקיט עשויה להפוך לאפשרות נוספת לחזיתות, בכפוף לאישור תקינה ישראלי, לעמידות מוכחת בחום המקומי ולאספקה בפועל.",
+        "מה SPFI עוד לא יודעת: איזו נצילות ואורך חיים תבטיח פנסוניק למוצר מנגהמה; כמה הוא יעלה למטר רבוע; ואם יימכר מחוץ ליפן."
+      ]
+    },
+    "type": {
+      "en": "Technology explained",
+      "he": "טכנולוגיה בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://news.panasonic.com/global/press/en261124-3",
+        "name": "Panasonic Holdings — full-scale production of glass-based perovskite cells brought forward to April 2029 at Nagahama, dateline 20 Oct 2026"
+      },
+      {
+        "url": "https://news.panasonic.com/jp/press/jn261020-1",
+        "name": "Panasonic Holdings — Japanese announcement, 20 Oct 2026 (Japanese)"
+      },
+      {
+        "url": "https://news.panasonic.com/global/stories/15480",
+        "name": "Panasonic — 18.1% research module of 804 cm², 2023"
+      },
+      {
+        "url": "https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/009_00_03.pdf",
+        "name": "METI council — next-generation solar cell strategy, Nov 2024, p. 6 (Japanese)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/reports/green-building-and-resilience/en/green_building_green-and-resilience.pdf",
+        "name": "Environmental Protection Ministry — green and resilient building guidance, p. 7"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-perovskite-specific.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A gloved hand holding a small dark perovskite solar module in front of lab equipment",
+          "he": "יד בכפפה מחזיקה מודול סולארי פרובסקיט כהה וקטן מול ציוד מעבדה"
+        },
+        "caption": {
+          "en": "A research-scale perovskite module made at SPECIFIC in Wales. Illustrative: not a Panasonic product.",
+          "he": "מודול פרובסקיט בקנה מידה מחקרי שנוצר ב־SPECIFIC בוויילס. צילום להמחשה: לא מוצר של פנסוניק."
+        },
+        "credit": "Nejaby / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_Module_SPECIFIC.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read from the Commons page saved by SPFI's researcher on 30 Dec 2026; otherwise unchanged"
+        },
+        "width": 1000,
+        "height": 564,
+        "w800": true
+      }
+    ]
+  },
+  {
     "id": "pears-under-solar-canopies",
     "topic": "agripv",
     "title": {
@@ -11803,6 +12369,57 @@
       "en": "A new law lets Israel’s poorer peripheral towns ask for state land for solar without a land tender. Environmental groups warned about open space; the final text tries to balance both.",
       "he": "חוק חדש מאפשר לרשויות פריפריאליות חלשות לבקש קרקע מדינה לסולאר בלי מכרז קרקע."
     }
+  },
+  {
+    "id": "pig-farm-biogas-carbon-felt-study",
+    "topic": "environment",
+    "title": {
+      "en": "Pig farm wastewater makes more methane on carbon felt, a lab study finds",
+      "he": "שפכים של חוות חזירים מפיקים יותר מתאן על לבד פחמן, לפי מחקר מעבדה"
+    },
+    "excerpt": {
+      "en": "In laboratory biofilters fed with swine wastewater, carbon felt raised methane yield by 45.9% at the highest loading. It points to a way of helping microbes pass electrons, not yet to a farm result.",
+      "he": "במסנני מעבדה ביולוגיים שהוזנו בשפכי חזירים, לבד פחמן העלה את תפוקת המתאן ב־45.9% בעומס הגבוה ביותר. זה רמז לדרך לעזור לחיידקים להעביר אלקטרונים, עדיין לא תוצאה מחווה."
+    },
+    "body": {
+      "en": [
+        "Pig farms produce large amounts of manure and wastewater rich in organic matter. A common route is to separate the solids for compost and send the liquid to an anaerobic digester, where microbes break down the organic matter without oxygen and release biogas, a mix of methane and carbon dioxide that can be burned for heat and power. What is left, the digestate, can be used as fertiliser if it is handled and applied correctly.",
+        "The conversion takes more than one step. First, some microbes turn organic matter into volatile fatty acids. Then others turn those acids into methane and CO₂. How well the two groups work together, including how they pass electrons to each other, shapes how much methane comes out.",
+        "A study led by Zhuravleva, published in the Chemical Engineering Journal in October 2026, tested whether surfaces placed inside the reactor help. The team ran heated upflow biofilters fed with swine wastewater rich in fatty acids and filled them with different carrier materials on which microbes form a biofilm: carbon felt and stainless steel, which conduct electricity, and polyester felt and fibreglass, which do not.",
+        "Loads ranged from 4.74 to 18.97 grams of chemical oxygen demand per litre per day. At the highest load, carbon felt raised methane yield by 45.9% compared with the control. Genes linked to direct electron transfer between microbes made up 15.9% of the community. These are results from laboratory reactors, not from a working farm digester, and the paper's abstract gives no costs.",
+        "Israel has small trials on farm waste too. In February 2025 the Agriculture Ministry described a one-year pilot at Nir David that digests fish farm waste, designed for about 6,000 cubic metres of biogas a year. That is a design figure for a pilot, and it says nothing about conductive carriers.",
+        "What SPFI does not know yet: whether carbon felt keeps its effect over months in a full-size digester; what it costs per cubic metre of gas; and whether any Israeli livestock farm is testing it."
+      ],
+      "he": [
+        "חוות חזירים מייצרות כמויות גדולות של זבל ושפכים עשירים בחומר אורגני. דרך מקובלת היא להפריד את המוצקים לקומפוסט ולשלוח את הנוזל למעכל אנאירובי, שבו חיידקים מפרקים את החומר האורגני בלי חמצן ומשחררים ביוגז, תערובת של מתאן ופחמן דו־חמצני שאפשר לשרוף לחום ולחשמל. מה שנשאר, שארית התסיסה (דיגסטט), יכול לשמש דשן אם מטפלים בו ומיישמים אותו נכון.",
+        "ההמרה נעשית ביותר משלב אחד. קודם חיידקים אחדים הופכים את החומר האורגני לחומצות שומן נדיפות. אחר כך חיידקים אחרים הופכים את החומצות למתאן ול־CO₂. עד כמה שתי הקבוצות עובדות יחד, כולל איך הן מעבירות אלקטרונים זו לזו, קובע כמה מתאן יוצא.",
+        "מחקר בהובלת ז׳וראבלבה, שפורסם ב־Chemical Engineering Journal באוקטובר 2026, בדק אם משטחים שמוכנסים לכור עוזרים. הצוות הפעיל מסננים ביולוגיים מחוממים בזרימה כלפי מעלה, שהוזנו בשפכי חזירים עשירים בחומצות שומן, ומילא אותם בחומרי נשא שונים שעליהם החיידקים יוצרים ביופילם: לבד פחמן ופלדת אל־חלד, שמוליכים חשמל, ולבד פוליאסטר וסיבי זכוכית, שאינם מוליכים.",
+        "העומסים נעו בין 4.74 ל־18.97 גרם של צריכת חמצן כימית לליטר ליום. בעומס הגבוה ביותר העלה לבד הפחמן את תפוקת המתאן ב־45.9% לעומת הביקורת. גנים הקשורים להעברת אלקטרונים ישירה בין חיידקים היוו 15.9% מהקהילה. אלה תוצאות מכורי מעבדה, לא ממעכל פועל בחווה, ותקציר המאמר אינו מציין עלויות.",
+        "גם בישראל יש ניסויים קטנים בפסולת חקלאית. בפברואר 2025 תיאר משרד החקלאות פיילוט של שנה בניר דוד שמעכל פסולת מדגה, ומתוכנן לכ־6,000 מטר מעוקב של ביוגז בשנה. זהו נתון תכנון של פיילוט, והוא אינו אומר דבר על חומרי נשא מוליכים.",
+        "מה SPFI עוד לא יודעת: אם לבד הפחמן שומר על השפעתו לאורך חודשים במעכל בגודל מלא; כמה הוא עולה לכל מטר מעוקב של גז; ואם חווה ישראלית כלשהי בודקת אותו."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.cej.2026.180279",
+        "name": "Zhuravleva et al. — Chemical Engineering Journal 546, 180279 (15 Oct 2026): conductive carriers in thermophilic upflow biofilters, abstract"
+      },
+      {
+        "url": "https://www.epa.gov/agstar/how-does-anaerobic-digestion-work",
+        "name": "US EPA AgSTAR — How does anaerobic digestion work?"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/agricultural_waste_turns_into_energy",
+        "name": "Agriculture Ministry — farm waste into energy: Nir David pilot, 9 Feb 2025 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": []
   },
   {
     "id": "portugal-apples-under-panels-preliminary",
@@ -12328,6 +12945,79 @@
     "images": [],
     "relatedPins": [
       "masdar-malaysia-floating-solar-murum"
+    ]
+  },
+  {
+    "id": "rice-znbtca-soft-mof-electrolyte",
+    "topic": "storage",
+    "title": {
+      "en": "A softer solid electrolyte for lithium batteries, tested for 300 hours",
+      "he": "אלקטרוליט מוצק רך יותר לסוללות ליתיום, שנבדק 300 שעות"
+    },
+    "excerpt": {
+      "en": "Rice University chemists built a flexible zinc-based framework that carries lithium ions and kept a test cell stable for nearly 300 hours. It is a laboratory step, not a battery you can buy.",
+      "he": "כימאים מאוניברסיטת רייס בנו שלד גמיש מבוסס אבץ שמוליך יוני ליתיום ושמר על תא בדיקה יציב כמעט 300 שעות. זהו צעד מעבדתי, לא סוללה שאפשר לקנות."
+    },
+    "body": {
+      "en": [
+        "Most lithium-ion batteries, in phones, cars and home storage, carry ions through a flammable liquid electrolyte. A solid electrolyte could make cells safer and pack more energy, but solids bring their own problems: they conduct ions more slowly, they lose contact with the electrodes, and uneven lithium growth can still cause short circuits.",
+        "A team at Rice University in Houston tried to fix the contact problem by making the solid softer. Zina Deriche, Stavroula Alina Kampouri and Sibani Lisa Biswal used a metal-organic framework, a porous crystal of metal joined by organic molecules. Theirs, called ZnBTCA, joins zinc with a flexible chain-shaped linker, butanetetracarboxylic acid. The results appeared in Chemical Science in 2026.",
+        "After the team swapped the framework's sodium ions for lithium, about 95% of its mobile ions were lithium and the structure stayed intact. Lithium carried about 79% of the ionic current. Conductivity was 3.53×10⁻⁵ S/cm at 20 °C and 1.87×10⁻⁴ S/cm at 60 °C, and the material's stiffness, about 4.6 GPa, is low for this class of material.",
+        "In a test cell with lithium metal on both sides, a membrane of the material ran for nearly 300 hours, about twelve and a half days, while the current was stepped up from 0.2 to 1.0 mA/cm², with no short circuit. That is a standard laboratory test of an electrolyte, not the cycle life of a full battery.",
+        "Rice notes that zinc and the linker are relatively abundant or cheap. No cost, mass production or lifetime in a working battery has been shown. In Israel, the Energy Ministry's draft storage policy of November 2026 says advanced solid-state batteries are still prototypes, hard and costly to make, and that stationary use is a medium- to long-term prospect.",
+        "What SPFI does not know yet: how the material performs in a full cell over thousands of cycles; whether it can be made at scale; and when, if ever, it reaches a home or grid battery."
+      ],
+      "he": [
+        "רוב סוללות הליתיום־יון, בטלפונים, במכוניות ובאגירה ביתית, מעבירות יונים דרך אלקטרוליט נוזלי דליק. אלקטרוליט מוצק יכול להפוך את התאים לבטוחים יותר ולדחוס בהם יותר אנרגיה, אבל למוצקים יש בעיות משלהם: הם מוליכים יונים לאט יותר, מאבדים מגע עם האלקטרודות, וצמיחה לא אחידה של ליתיום עדיין יכולה לגרום לקצר.",
+        "צוות מאוניברסיטת רייס ביוסטון ניסה לפתור את בעיית המגע בכך שהפך את המוצק לרך יותר. זינה דריש, סטברולה אלינה קמפורי וסיבאני ליסה בישוואל השתמשו בשלד מתכתי־אורגני, גביש נקבובי של מתכת שמחוברת במולקולות אורגניות. השלד שלהם, ZnBTCA, מחבר אבץ עם מקשר גמיש דמוי שרשרת, חומצה בוטאנטטרה־קרבוקסילית. התוצאות פורסמו ב־Chemical Science ב־2026.",
+        "אחרי שהצוות החליף את יוני הנתרן בשלד ביוני ליתיום, כ־95% מהיונים הניידים בו היו ליתיום והמבנה נשאר שלם. הליתיום נשא כ־79% מהזרם היוני. ההולכה הייתה 3.53×10⁻⁵ סימנס לס״מ ב־20 מעלות ו־1.87×10⁻⁴ ב־60 מעלות, והקשיחות של החומר, כ־4.6 ג׳יגה־פסקל, נמוכה לחומרים מהסוג הזה.",
+        "בתא בדיקה עם ליתיום מתכתי משני הצדדים פעלה ממברנה מהחומר כמעט 300 שעות, כשתים־עשרה וחצי יממות, בזמן שהזרם הוגבר בהדרגה מ־0.2 ל־1.0 מיליאמפר לסמ״ר, בלי קצר. זו בדיקת מעבדה מקובלת לאלקטרוליט, לא אורך החיים של סוללה שלמה.",
+        "ברייס מציינים שהאבץ והמקשר זמינים או זולים יחסית. לא הוכחו עלות, ייצור המוני או אורך חיים בסוללה פועלת. בישראל, טיוטת מדיניות האגירה של משרד האנרגיה מנובמבר 2026 קובעת שסוללות מצב מוצק מתקדמות עדיין נמצאות בשלב אב־טיפוס, שייצורן מורכב ויקר, ושהשימוש בהן לאגירה נייחת הוא אפשרות לטווח בינוני עד ארוך.",
+        "מה SPFI עוד לא יודעת: איך החומר מתפקד בתא שלם לאורך אלפי מחזורים; אם אפשר לייצר אותו בהיקף; ומתי, אם בכלל, יגיע לסוללה ביתית או לסוללת רשת."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1039/d6sc06134f",
+        "name": "Deriche, Kampouri, Biswal et al. — Chemical Science 17, 19359–19363 (2026): ZnBTCA, a flexible anionic MOF electrolyte"
+      },
+      {
+        "url": "https://news.rice.edu/news/2026/softer-porous-material-could-help-improve-solid-state-batteries",
+        "name": "Rice University — A softer porous material could help improve solid-state batteries, 29 Sep 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "name": "Energy Ministry — energy storage policy in Israel, draft for public comment, Nov 2026, p. 13: solid-state batteries (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-ornl-coin-battery.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A researcher in purple gloves holds up a coin-sized battery next to a coin",
+          "he": "חוקר בכפפות סגולות מחזיק סוללה בגודל מטבע לצד מטבע"
+        },
+        "caption": {
+          "en": "A coin-sized all-solid lithium-sulfur battery at Oak Ridge National Laboratory, 2013. Illustrative: not the Rice zinc experiment.",
+          "he": "סוללת ליתיום־גופרית מוצקה בגודל מטבע במעבדה הלאומית אוק רידג׳, 2013. צילום להמחשה: לא ניסוי האבץ של רייס."
+        },
+        "credit": "Oak Ridge National Laboratory / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:All-solid_lithium-sulfur_battery_(8977837834).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; licence page read 30 Dec 2026; Commons-resized copy, otherwise unchanged"
+        },
+        "width": 960,
+        "height": 658,
+        "w800": true
+      }
     ]
   },
   {
@@ -13323,6 +14013,81 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": "sirta-agrivoltaic-airflow-microclimate",
+    "topic": "agripv",
+    "title": {
+      "en": "Under solar panels, the wind changes too: what a French test field measured",
+      "he": "מתחת לפאנלים גם הרוח משתנה: מה נמדד בשדה ניסוי בצרפת"
+    },
+    "excerpt": {
+      "en": "At the SIRTA test field near Paris, wind under the panels was up to 70% weaker than in open ground, while one mixing measure rose up to 300%. The study shows why shade alone does not describe the climate under an agrivoltaic array.",
+      "he": "בשדה הניסוי SIRTA ליד פריז הרוח מתחת לפאנלים הייתה חלשה עד 70% לעומת שטח פתוח, ואילו מדד אחד של ערבוב האוויר עלה עד 300%. המחקר מראה למה הצל לבדו לא מתאר את האקלים מתחת למערך אגרו־וולטאי."
+    },
+    "body": {
+      "en": [
+        "Most talk about crops under solar panels is about light: how much the panels take and how much reaches the plants. A study from France looks at something less visible. Panels also change how air moves, how fast water evaporates and how wet the soil stays, and these effects are linked.",
+        "Joseph Vernier and colleagues at EDF R&D and Université PSL measured the air at SIRTA, an agrivoltaic test field near Paris. Three sonic anemometers, which record wind in three directions ten times a second, stood at 1.55 m in an open control plot, at 1.55 m beneath the panels and at 3.5 m above them, from November 2024 to March 2025. Soil moisture was logged at 10 cm depth from January to June 2025, and computer flow models filled in the picture between the sensors. The paper appeared in Energy Nexus in February 2026.",
+        "Under the panels, wind speed ranged from 40% higher to 70% lower than in the control, depending on wind direction. Friction velocity, a measure of how strongly air mixes near the ground, ranged from 80% lower to 300% higher, and turbulent kinetic energy from 60% lower to 30% higher. These are different properties of the airflow, so weaker wind and more mixing can happen at the same time.",
+        "The soil told a related story. In April, moisture directly under the panel rows fell from about 40% to about 30% of field capacity, while between the rows it fell to 24%. In May the inter-row soil reached 18%, while under the panels it stayed above 26%; the open control was near 15%. The figures are shares of the soil's capacity to hold water, not water savings, and rain running off the panels briefly wets the inter-row sensor.",
+        "The authors argue that three habits in evaporation models do not hold under panels: that a field is uniform, that wind speed and turbulence move together, and that a sensor at standard height reflects what happens at the top of the crop. Under, between and at the edge of the rows, light, air and moisture differ, so one field holds several small climates. The study measured physics; it did not test irrigation savings or crop yields on a commercial farm.",
+        "Israel has its own, older evidence. A 2021 conference paper by researchers at Ben-Gurion University and the Ramat Negev desert agro-research centre grew low plants inside an operating solar farm in the Negev. Partly shaded plots used 24% to 30% less irrigation water while the plants were establishing, but only 7% to 11% less at midsummer, once they had matured. The figures come from one desert site and one season, not from the French field, which is why each climate and crop needs its own test.",
+        "What SPFI does not know yet: how these airflow patterns translate into water use and yield for a specific crop; whether they hold in Israel's hotter, drier conditions and on taller structures; and whether Israeli planning for agrivoltaics will ask applicants to measure microclimate at all."
+      ],
+      "he": [
+        "רוב השיחה על גידולים מתחת לפאנלים סולאריים עוסקת באור: כמה הפאנלים לוקחים וכמה מגיע לצמחים. מחקר מצרפת בודק משהו פחות גלוי. הפאנלים משנים גם את תנועת האוויר, את קצב ההתאדות ואת לחות הקרקע, והשינויים האלה קשורים זה בזה.",
+        "ג׳וזף ורנייה ועמיתיו מ־EDF R&D ומאוניברסיטת PSL מדדו את האוויר באתר SIRTA, שדה ניסוי אגרו־וולטאי ליד פריז. שלושה מדי רוח קוליים, שמודדים את הרוח בשלושה כיוונים עשר פעמים בשנייה, הוצבו בגובה 1.55 מטר בחלקת ביקורת פתוחה, בגובה 1.55 מטר מתחת לפאנלים ובגובה 3.5 מטר מעליהם, מנובמבר 2024 עד מרץ 2025. לחות הקרקע נמדדה בעומק 10 ס״מ מינואר עד יוני 2025, ומודלים ממוחשבים של זרימה השלימו את התמונה בין החיישנים. המאמר פורסם בכתב העת Energy Nexus בפברואר 2026.",
+        "מתחת לפאנלים מהירות הרוח נעה בין 40% יותר ל־70% פחות מאשר בחלקת הביקורת, לפי כיוון הרוח. מהירות החיכוך, מדד לעוצמת ערבוב האוויר ליד הקרקע, נעה בין 80% פחות ל־300% יותר, והאנרגיה הקינטית הטורבולנטית בין 60% פחות ל־30% יותר. אלה תכונות שונות של זרימת האוויר, ולכן רוח חלשה יותר וערבוב חזק יותר יכולים להתקיים יחד.",
+        "הקרקע סיפרה סיפור קרוב. באפריל ירדה הלחות ישירות מתחת לשורות הפאנלים מכ־40% לכ־30% מקיבול השדה, ובין השורות ירדה ל־24%. במאי הגיעה הקרקע שבין השורות ל־18%, ומתחת לפאנלים נשארה מעל 26%; בחלקת הביקורת הפתוחה היא הייתה קרוב ל־15%. אלה אחוזים מיכולת הקרקע להחזיק מים, לא חיסכון במים, וגשם שזורם מהפאנלים מרטיב לזמן קצר את החיישן שבין השורות.",
+        "החוקרים טוענים ששלוש הנחות במודלים של התאדות לא מתקיימות מתחת לפאנלים: שהשדה אחיד, שמהירות הרוח והטורבולנציה משתנות יחד, ושחיישן בגובה התקני משקף את מה שקורה בראש הגידול. מתחת לשורות, ביניהן ובשולי המערך האור, האוויר והלחות שונים, ולכן שדה אחד מחזיק כמה אקלימים קטנים. המחקר מדד פיזיקה; הוא לא בדק חיסכון בהשקיה או יבולים בחווה מסחרית.",
+        "לישראל יש ראיות משלה, ישנות יותר. במאמר כנס מ־2021 של חוקרים מאוניברסיטת בן־גוריון וממו״פ רמת הנגב נשתלו צמחים נמוכים בתוך מתקן סולארי פעיל בנגב. בחלקות שהוצלו חלקית נצרכו 24% עד 30% פחות מי השקיה בשלב ההתבססות, אבל רק 7% עד 11% פחות בשיא הקיץ, כשהצמחים כבר התבגרו. המספרים באים מאתר מדברי אחד ומעונה אחת, לא מהשדה הצרפתי, ולכן כל אקלים וכל גידול צריכים ניסוי משלהם.",
+        "מה SPFI עוד לא יודעת: איך דפוסי הזרימה האלה מתורגמים לצריכת מים וליבול בגידול מסוים; אם הם נכונים גם בתנאים החמים והיבשים יותר של ישראל ובמבנים גבוהים יותר; ואם התכנון של אגרו־וולטאי בישראל יבקש מהמגישים למדוד מיקרו־אקלים בכלל."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://doi.org/10.1016/j.nexus.2026.100680",
+        "name": "Vernier, Luo, Badosa, Dupont, Faucheux and Massin — Consequences on energy and water exchanges of airflow modifications in agrivoltaic systems, Energy Nexus 21, 100680 (2026): §§2.1, 3.1–3.2, Figs 6–7"
+      },
+      {
+        "url": "https://researchportal.ip-paris.fr/en/publications/consequences-on-energy-and-water-exchanges-of-airflow-modificatio/",
+        "name": "Institut Polytechnique de Paris research portal — record of the Energy Nexus paper"
+      },
+      {
+        "url": "https://sunnyside-apv.com/wp-content/uploads/2022/02/The-Effect-of-Surface-Cover-Vegetation-on-the-Microclimate-and-Power-Output-of-a-Solar-Photovoltaic-Farm-in-the-Desert-YUVAL-KAYE.pdf",
+        "name": "Erell et al. — vegetation under a desert solar farm in the Negev, ISES Solar World Congress 2021 paper"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-sirta-instruments.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Two photographs side by side of sonic anemometers, radiometers and soil moisture sensors under the panels and in the control plot",
+          "he": "שני תצלומים זה לצד זה של מדי רוח קוליים, מדי קרינה וחיישני לחות קרקע מתחת לפאנלים ובחלקת הביקורת"
+        },
+        "caption": {
+          "en": "Instruments at SIRTA under the panels (left) and in the open control plot (right), from the study (Fig. 3).",
+          "he": "מכשירי המדידה ב־SIRTA מתחת לפאנלים (משמאל) ובחלקת הביקורת הפתוחה (מימין), מתוך המחקר (איור 3)."
+        },
+        "credit": "Vernier et al., Energy Nexus (2026), Fig. 3, CC BY 4.0",
+        "sourceUrl": "https://doi.org/10.1016/j.nexus.2026.100680",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0, Fig. 3 of the open-access article; licence read from the saved article page 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 476,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "small-modular-reactors-reality-check-israel-2026",
@@ -19808,6 +20573,157 @@
     ],
     "relatedPins": [
       "israel-solar-potential-by-region"
+    ]
+  },
+  {
+    "id": "world-energy-briefs-november-december-2026",
+    "topic": "industry",
+    "title": {
+      "en": "Five energy deals and decisions from November, and where they stand now",
+      "he": "חמש עסקאות והחלטות אנרגיה מנובמבר, ואיפה הן עומדות עכשיו"
+    },
+    "excerpt": {
+      "en": "Solar financing in India, a draft law in China, waste-to-energy awards in the Philippines, a 4 GWh battery in Ningxia and a hydrogen power auction in Korea. Each is checked against its latest official update.",
+      "he": "מימון סולארי בהודו, הצעת חוק בסין, זכיות בהשבת אנרגיה מפסולת בפיליפינים, סוללה של 4 ג׳יגה־ואט־שעה בנינגשיה ומכרז חשמל ממימן בקוריאה. כל אחד נבדק מול העדכון הרשמי האחרון שלו."
+    },
+    "body": {
+      "en": [
+        "India. On 5 November Candi Solar and Pentagreen Capital announced a US$50 million financing partnership for about 400 MWp of solar installations with battery storage for businesses. The partners expect about 560 GWh a year and 227 commercial and industrial customers, 78% of them small and medium firms; these are forecasts, and no battery size was given. In Israel, the Electricity Authority's decision 70104 sets fast-track connection terms for solar and storage that serve a site without exporting, up to 8 MVA; financing is a separate commercial matter.",
+        "China. On 2 November the standing committee of the National People's Congress began a first reading of a revised Renewable Energy Law, a draft of 10 chapters and 76 articles covering planning, building, grid operation, trading and renewable consumption. The agenda for the committee's 28 to 31 December session does not list it for another reading, so it remains a draft. Israel's comparable commitment is a target, not a law: government decision 465 of 2020 set 30% renewable electricity by 2030.",
+        "The Philippines. On 3 November the Department of Energy named nine potential winners in its first special waste-to-energy auction, for 12 projects with 428 MW. On 22 December it confirmed that all nine had received certificates of award: 405 MW across ten projects on Luzon, 12 MW in Bacolod and 11 MW in Davao, with power due by December 2029. In Israel, a government tender committee chose the Shapir, Bluegen and Dekel group in February 2026 for a waste-to-energy plant at Ne'ot Hovav; both are awards, not working plants.",
+        "Ningxia, China. Wuhan Tianyuan disclosed on 4 November that its consortium had signed, on 2 November, a contract to supply and install a 1,000 MW, 4,000 MWh battery system in Lingwu for 3.64 billion yuan including tax, with work planned from November 2026 to April 2027. A replacement contract signed on 1 December kept the price and size and added a performance guarantee. Neither filing shows that construction has started. Four hours at full power is also the duration in Israel's 1,500 MW storage allocation under Electricity Authority procedure 70501.",
+        "South Korea. On 30 October the climate and energy ministry opened auctions for electricity made from hydrogen: 500 GWh a year from clean hydrogen over 15 years, and 930 GWh a year from general hydrogen over 20 years. The preferred bidders for the general auction were due to be named on 30 December at 18:00 Korean time, and for the clean auction in June 2027. Israel's 2023 hydrogen strategy proposes a staged roadmap but no comparable power auction.",
+        "What SPFI does not know yet: which of the India projects are built and when; whether China's law passes in 2027 and in what form; and who won Korea's general hydrogen auction, which was due after this was written."
+      ],
+      "he": [
+        "הודו. ב־5 בנובמבר הודיעו Candi Solar ו־Pentagreen Capital על שותפות מימון של 50 מיליון דולר לכ־400 מגה־ואט־שיא של מתקנים סולאריים עם אגירה בסוללות לעסקים. השותפות צופות כ־560 ג׳יגה־ואט־שעה בשנה ו־227 לקוחות מסחריים ותעשייתיים, 78% מהם עסקים קטנים ובינוניים; אלה תחזיות, ולא צוין גודל הסוללות. בישראל, החלטה 70104 של רשות החשמל קובעת תנאי חיבור מהיר לסולארי ולאגירה שמשרתים אתר בלי הזרמה לרשת, עד 8 מגה־וולט־אמפר; המימון הוא עניין מסחרי נפרד.",
+        "סין. ב־2 בנובמבר החלה הוועדה המתמדת של הקונגרס העממי הלאומי בקריאה ראשונה של חוק האנרגיה המתחדשת המתוקן, טיוטה של 10 פרקים ו־76 סעיפים שעוסקת בתכנון, בהקמה, בהפעלת הרשת, במסחר ובצריכת אנרגיה מתחדשת. סדר היום של מושב הוועדה בין 28 ל־31 בדצמבר אינו כולל קריאה נוספת שלו, ולכן הוא עדיין טיוטה. ההתחייבות המקבילה של ישראל היא יעד ולא חוק: החלטת ממשלה 465 מ־2020 קבעה 30% חשמל מאנרגיות מתחדשות עד 2030.",
+        "הפיליפינים. ב־3 בנובמבר הודיע משרד האנרגיה על תשעה זוכים אפשריים במכרז המיוחד הראשון להשבת אנרגיה מפסולת, ל־12 פרויקטים בהיקף 428 מגה־ואט. ב־22 בדצמבר אישר שכל התשעה קיבלו תעודות זכייה: 405 מגה־ואט בעשרה פרויקטים בלוזון, 12 מגה־ואט בבקולוד ו־11 מגה־ואט בדבאו, עם אספקת חשמל עד דצמבר 2029. בישראל בחרה ועדת מכרזים ממשלתית בפברואר 2026 בקבוצת שפיר, בלוג׳ן ודקל למתקן השבת אנרגיה מפסולת בנאות חובב; בשני המקרים מדובר בזכיות ולא במתקנים פועלים.",
+        "נינגשיה, סין. Wuhan Tianyuan דיווחה ב־4 בנובמבר שהקונסורציום שלה חתם ב־2 בנובמבר על חוזה לאספקה ולהתקנה של מערכת סוללות של 1,000 מגה־ואט ו־4,000 מגה־ואט־שעה בלינגוו, ב־3.64 מיליארד יואן כולל מס, עם עבודות מתוכננות מנובמבר 2026 עד אפריל 2027. חוזה חלופי שנחתם ב־1 בדצמבר שמר על המחיר ועל הגודל והוסיף ערבות ביצוע. אף אחד מהדיווחים אינו מראה שהבנייה החלה. ארבע שעות בהספק מלא הן גם משך הפריקה בהקצאת האגירה של 1,500 מגה־ואט בישראל, בהליך 70501 של רשות החשמל.",
+        "דרום קוריאה. ב־30 באוקטובר פתח משרד האקלים והאנרגיה מכרזים לחשמל שמופק ממימן: 500 ג׳יגה־ואט־שעה בשנה ממימן נקי ל־15 שנה, ו־930 ג׳יגה־ואט־שעה בשנה ממימן רגיל ל־20 שנה. המציעים המועדפים במכרז המימן הרגיל היו אמורים להיבחר ב־30 בדצמבר ב־18:00 שעון קוריאה, ובמכרז המימן הנקי ביוני 2027. אסטרטגיית המימן של ישראל מ־2023 מציעה מפת דרכים בשלבים, אבל לא מכרז חשמל דומה.",
+        "מה SPFI עוד לא יודעת: אילו מהפרויקטים בהודו ייבנו ומתי; אם החוק בסין יעבור ב־2027 ובאיזה נוסח; ומי זכה במכרז המימן הרגיל בקוריאה, שתוצאותיו היו אמורות להתפרסם אחרי כתיבת הדברים."
+      ]
+    },
+    "type": {
+      "en": "Briefs",
+      "he": "מבזקים"
+    },
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.candi.solar/our-news/pentagreen-capital-candi-solar-50-million-financing-partnership",
+        "name": "Candi Solar — Pentagreen Capital and Candi Solar US$50 million financing partnership, 5 Nov 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70104/he/Files_Hachlatot_70104.pdf",
+        "name": "Electricity Authority — decision 70104, p. 5 §§10–12 (Hebrew)"
+      },
+      {
+        "url": "https://www.enghunan.gov.cn/hneng/News/Text_News/202611/t20261103_34093592.html",
+        "name": "Hunan provincial government (Xinhua) — draft revision of the Renewable Energy Law submitted for first reading, 3 Nov 2026"
+      },
+      {
+        "url": "https://www.bjrd.gov.cn/xwzx/fzlt/202612/t20261228_5022666.html",
+        "name": "Beijing People's Congress (NPC release) — agenda of the 28 Dec 2026 standing committee session (Chinese)"
+      },
+      {
+        "url": "https://doe.gov.ph/doe-names-nine-potential-winning-bidders-in-special-waste-to-energy-auction",
+        "name": "Philippine Department of Energy — nine potential winning bidders in special waste-to-energy auction, 3 Nov 2026"
+      },
+      {
+        "url": "https://doe.gov.ph/doe-taps-local-resources-to-help-secure-reliable-electricity-for-filipino-households-and-communities",
+        "name": "Philippine Department of Energy — certificates of award, 22 Dec 2026"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/shapir_bluegen_dekel",
+        "name": "Environmental Protection Ministry — Ne'ot Hovav waste-to-energy tender award, 5 Feb 2026 (Hebrew)"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225657691.PDF",
+        "name": "Wuhan Tianyuan — exchange filing 2026-102, 4 Nov 2026, pp. 1–2, 5–6 (Chinese)"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225706873.PDF",
+        "name": "Wuhan Tianyuan — exchange filing 2026-122, 3 Dec 2026, pp. 1–3 (Chinese)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "name": "Energy Ministry — energy storage policy in Israel, draft for public comment, Nov 2026, p. 24 (Hebrew)"
+      },
+      {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156787389",
+        "name": "Korea Ministry of Climate, Energy and Environment — 2026 hydrogen power auctions, 30 Oct 2026 (Korean)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/news/news-150523-2/en/israel-hydrogen-strategy-english.pdf",
+        "name": "Energy Ministry — Israel hydrogen strategy, May 2023"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r218-dunhuang-pv.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A wide desert plain covered with solar panels under a pale sky, with a pylon on the right",
+          "he": "מישור מדברי רחב מכוסה פאנלים סולאריים תחת שמיים בהירים, ועמוד חשמל מימין"
+        },
+        "caption": {
+          "en": "A solar field at Dunhuang, Gansu, China, 2013. Illustrative: not linked to the draft law.",
+          "he": "שדה סולארי בדונהואנג, גאנסו, סין, 2013. צילום להמחשה: אין קשר להצעת החוק."
+        },
+        "credit": "Popolon / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunhuang.champs.de.panneaux.solaires.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; licence page read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 927,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r218-senoko-wte.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "An industrial waste-to-energy plant with tall chimneys across the water",
+          "he": "מתקן תעשייתי להשבת אנרגיה מפסולת עם ארובות גבוהות מעבר למים"
+        },
+        "caption": {
+          "en": "The Senoko waste-to-energy plant in Singapore, December 2025. Illustrative: not a Philippine project.",
+          "he": "מתקן השבת האנרגיה מפסולת בסנוקו, סינגפור, דצמבר 2025. צילום להמחשה: לא פרויקט בפיליפינים."
+        },
+        "credit": "MapStaringEnthusiast / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senoko.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; licence page read 30 Dec 2026; otherwise unchanged"
+        },
+        "width": 1222,
+        "height": 686,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r218-daesan-hydrogen.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A speaker at a podium at the opening ceremony of a hydrogen fuel cell power plant",
+          "he": "דובר על במה בטקס פתיחת תחנת כוח של תאי דלק מימניים"
+        },
+        "caption": {
+          "en": "The opening of the Daesan hydrogen fuel cell power plant, South Korea, July 2020. Illustrative: not the 2026 auction.",
+          "he": "פתיחת תחנת הכוח של תאי הדלק המימניים בדאסאן, דרום קוריאה, יולי 2020. צילום להמחשה: לא המכרז של 2026."
+        },
+        "credit": "Chungcheongnam-do Energy Division / Wikimedia Commons, KOGL Type 1",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daesan_Hydrogen_Fuel_Cell_Power_Plant_Completion_Ceremony_20200728_(03).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Korea Open Government Licence Type 1 (attribution, commercial reuse allowed) on Wikimedia Commons and on the Chungcheongnam-do government original; licence pages read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 955,
+        "w800": true
+      }
     ]
   },
   {
