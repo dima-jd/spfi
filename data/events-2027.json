@@ -1,0 +1,4259 @@
+{
+ "schemaVersion": 1,
+ "snapshotDate": "2026-12-30",
+ "year": 2027,
+ "timezone": "Asia/Jerusalem",
+ "events": [
+  {
+   "id": "ev-001",
+   "region": "israel",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Israel Climate Conference 2027",
+    "he": "כנס האקלים הישראלי 2027"
+   },
+   "city": {
+    "en": "Beer Sheva",
+    "he": "באר שבע"
+   },
+   "venue": {
+    "en": "Sonnenfeld Auditorium, Ben-Gurion University",
+    "he": "אולם זוננפלד, אוניברסיטת בן־גוריון"
+   },
+   "organiser": {
+    "en": "Haaretz; BGU; President's Climate Forum",
+    "he": "הארץ, אוניברסיטת בן־גוריון ופורום האקלים של הנשיא"
+   },
+   "url": "https://www.bgu.ac.il/events/climate-conference-2027/",
+   "topics": [
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "A one-day public conference on climate policy run with Haaretz, with solar energy among the solutions on the agenda.",
+    "he": "כנס ציבורי בן יום על מדיניות אקלים, בשיתוף הארץ, ואנרגיה סולארית בין הפתרונות שעל הפרק."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-002",
+   "region": "israel",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "International webinar on AgriPV research in arid desert conditions, session 2",
+    "he": "וובינר בינלאומי על מחקר אגרו־וולטאי בתנאי מדבר, מפגש 2"
+   },
+   "city": {
+    "en": "Online",
+    "he": "מקוון"
+   },
+   "venue": {
+    "en": "Online, 13:30",
+    "he": "מקוון, 13:30"
+   },
+   "organiser": {
+    "en": "Ardom Desert APV",
+    "he": "Ardom Desert APV"
+   },
+   "url": "https://ardomagro.com/en/events/",
+   "topics": [
+    "agripv",
+    "research"
+   ],
+   "summary": {
+    "en": "The second session of a free webinar series for people researching AgriPV in arid and very dry land, with the R&D director of Ramat HaNegev.",
+    "he": "המפגש השני בסדרת וובינרים חינמית לחוקרי אגרו־וולטאי באזורים צחיחים, בהשתתפות מנהל המו״פ של רמת הנגב."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-036",
+   "region": "europe",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar Energy Expo",
+    "he": "Solar Energy Expo"
+   },
+   "city": {
+    "en": "Warsaw area, Poland",
+    "he": "אזור ורשה, פולין"
+   },
+   "venue": {
+    "en": "Ptak Warsaw Expo, Nadarzyn",
+    "he": "Ptak Warsaw Expo, Nadarzyn"
+   },
+   "organiser": {
+    "en": "Ptak Warsaw Expo",
+    "he": "Ptak Warsaw Expo"
+   },
+   "url": "https://solarenergyexpo.com/en/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A Polish trade show for solar panels, batteries and energy systems, with technical talks alongside.",
+    "he": "תערוכה פולנית לפאנלים סולאריים, סוללות ומערכות אנרגיה, עם הרצאות טכניות במקביל."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-089",
+   "region": "global",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "World Future Energy Summit",
+    "he": "World Future Energy Summit"
+   },
+   "city": {
+    "en": "Abu Dhabi, UAE",
+    "he": "אבו דאבי, איחוד האמירויות"
+   },
+   "venue": {
+    "en": "ADNEC Centre",
+    "he": "ADNEC Centre"
+   },
+   "organiser": {
+    "en": "RX; hosted by Masdar",
+    "he": "RX; hosted by Masdar"
+   },
+   "url": "https://www.worldfutureenergysummit.com/en-gb.html",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A large energy-transition summit and trade fair hosted by Masdar, for the Middle East and beyond.",
+    "he": "כנס ותערוכה גדולים בנושא מעבר אנרגיה, בהובלת מסדר, למזרח התיכון ומעבר לו."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-037",
+   "region": "europe",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "IEA PVPS Task 15 BIPV workshops at BAU",
+    "he": "IEA PVPS Task 15 BIPV workshops at BAU"
+   },
+   "city": {
+    "en": "Munich, Germany",
+    "he": "מינכן, גרמניה"
+   },
+   "venue": {
+    "en": "BAU trade fair",
+    "he": "BAU trade fair"
+   },
+   "organiser": {
+    "en": "IEA PVPS Task 15",
+    "he": "IEA PVPS Task 15"
+   },
+   "url": "https://iea-pvps.org/events/from-building-products-to-bipv-products/",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "Two workshops by the IEA’s building-integrated PV group on turning facade and roof products into solar products, held at the BAU building fair.",
+    "he": "שתי סדנאות של קבוצת ה־IEA לפוטו־וולטאי משולב מבנה, על הפיכת מוצרי חזית וגג למוצרים סולאריים, בתערוכת הבנייה BAU."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-003",
+   "region": "israel",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Data, Modeling, and Prediction for Agriculture in a Changing Climate",
+    "he": "נתונים, מידול וחיזוי בחקלאות באקלים משתנה"
+   },
+   "city": {
+    "en": "Rishon LeZion",
+    "he": "ראשון לציון"
+   },
+   "venue": {
+    "en": "Cohen Auditorium, Volcani Institute",
+    "he": "אודיטוריום כהן, מכון וולקני"
+   },
+   "organiser": {
+    "en": "Research Center for Agriculture under Climate Change; Volcani Institute",
+    "he": "המרכז לחקר החקלאות בתנאי שינוי אקלים, מכון וולקני"
+   },
+   "url": "https://www.agri.gov.il/wp-content/uploads/2026/10/Agriculture-Modeling-Seminar-3.pdf",
+   "topics": [
+    "agripv",
+    "research"
+   ],
+   "summary": {
+    "en": "An English-language seminar on weather data and crop models, with a scheduled talk on crop yields under collectors that split sunlight between plants and power.",
+    "he": "סמינר באנגלית על נתוני מזג אוויר ומודלים חקלאיים, ובו הרצאה על יבולים מתחת לקולטים שמפצלים את אור השמש בין הצמחים לייצור חשמל."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-090",
+   "region": "global",
+   "start": "2027-01-18",
+   "end": "2027-01-20",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "IPEROP27 (Perovskite, Organic Photovoltaics and Optoelectronics)",
+    "he": "IPEROP27 (Perovskite, Organic Photovoltaics and Optoelectronics)"
+   },
+   "city": {
+    "en": "Fukuoka, Japan",
+    "he": "פוקואוקה, יפן"
+   },
+   "venue": {
+    "en": "Kyushu University",
+    "he": "Kyushu University"
+   },
+   "organiser": {
+    "en": "nanoGe; scientific organizing committee",
+    "he": "nanoGe; scientific organizing committee"
+   },
+   "url": "https://www.nanoge.org/IPEROP27/home",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "An academic meeting on perovskite and organic solar materials and devices.",
+    "he": "כנס אקדמי על חומרים והתקנים סולאריים מפרובסקיט ומחומרים אורגניים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-005",
+   "region": "israel",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Data Center conference",
+    "he": "כנס מרכזי נתונים"
+   },
+   "city": {
+    "en": "Airport City",
+    "he": "איירפורט סיטי"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Energety",
+    "he": "אנרג׳טי"
+   },
+   "url": "https://www.energety.co.il/",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "An industry day on the growth of data centres in Israel and what it means for electricity supply and investment.",
+    "he": "יום עיון לתעשייה על צמיחת מרכזי הנתונים בישראל ועל המשמעות לאספקת החשמל ולהשקעות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-006",
+   "region": "israel",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "month": null,
+   "status": "provisional",
+   "name": {
+    "en": "Israel's State of Climate Tech Report webinar",
+    "he": "השקת דוח מצב האקלים־טק בישראל"
+   },
+   "city": {
+    "en": "Online",
+    "he": "מקוון"
+   },
+   "venue": {
+    "en": "Online, 16:00",
+    "he": "מקוון, 16:00"
+   },
+   "organiser": {
+    "en": "PLANETech",
+    "he": "PLANETech"
+   },
+   "url": "https://www.planetech.org/events",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "An online launch of the yearly report on Israeli climate-tech startups and investment. Only a listing was found, not a full event page.",
+    "he": "השקה מקוונת של הדוח השנתי על חברות אקלים־טק והשקעות בישראל. נמצא רק פרסום ברשימת אירועים, לא עמוד אירוע מלא."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-038",
+   "region": "europe",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "EU Battery Storage Market Review 2026 launch",
+    "he": "EU Battery Storage Market Review 2026 launch"
+   },
+   "city": {
+    "en": "Online",
+    "he": "מקוון"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "SolarPower Europe",
+    "he": "SolarPower Europe"
+   },
+   "url": "https://www.solarpowereurope.org/events/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "SolarPower Europe presents its new review of the EU battery market, useful for checking installed storage figures.",
+    "he": "SolarPower Europe מציגה את סקירת שוק הסוללות החדשה שלה באיחוד האירופי, שימושית לבדיקת נתוני אגירה מותקנת."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-039",
+   "region": "europe",
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Tagung Zukünftige Stromnetze (Future Electricity Grids)",
+    "he": "Tagung Zukünftige Stromnetze (Future Electricity Grids)"
+   },
+   "city": {
+    "en": "Berlin, Germany",
+    "he": "ברלין, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A German conference on future power grids and how a lot more solar changes their planning.",
+    "he": "כנס גרמני על רשתות החשמל של העתיד ועל השינוי בתכנון שלהן כשיש הרבה יותר סולארי."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-009",
+   "region": "israel",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "ACLIMA exhibition",
+    "he": "תערוכת ACLIMA"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "venue": {
+    "en": "Expo Tel Aviv",
+    "he": "אקספו תל אביב"
+   },
+   "organiser": {
+    "en": "Stier Group",
+    "he": "קבוצת שטייר"
+   },
+   "url": "https://stier.co.il/aclima/en/",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A trade show for heating, cooling and building energy systems, held alongside the RAX electrical show.",
+    "he": "תערוכה מקצועית למיזוג אוויר, חימום ומערכות אנרגיה בבניינים, במקביל לתערוכת RAX."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-010",
+   "region": "israel",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Energy Storage and Regulation 2027",
+    "he": "אגירה ואסדרה 2027"
+   },
+   "city": {
+    "en": "Kfar Saba",
+    "he": "כפר סבא"
+   },
+   "venue": {
+    "en": "Atir Yeda 16, conference centre, 6th floor",
+    "he": "עתיר ידע 16, מרכז הכנסים, קומה 6"
+   },
+   "organiser": {
+    "en": "Advice Electronics",
+    "he": "אדוויס אלקטרוניקה"
+   },
+   "url": "https://advice.co.il/pages/energy-storage-and-regulation-conference-2027",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A half-day technical seminar on batteries under the new storage rules: energy management, inverters and fire safety. It is run by an equipment supplier.",
+    "he": "סמינר טכני של חצי יום על אגירה במסגרת הכללים החדשים: ניהול אנרגיה, ממירים ובטיחות אש. הכנס מאורגן בידי ספק ציוד."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-14",
+     "note": {
+      "en": "Early rate (₪150) ends",
+      "he": "סיום המחיר המוקדם (150 ₪)"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "note": {
+      "en": "Registration at the regular rate (₪250) ends",
+      "he": "סיום ההרשמה במחיר הרגיל (250 ₪)"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-011",
+   "region": "israel",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "RAX electrical engineering and energy exhibition",
+    "he": "תערוכת RAX להנדסת חשמל ואנרגיה"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "venue": {
+    "en": "Expo Tel Aviv",
+    "he": "אקספו תל אביב"
+   },
+   "organiser": {
+    "en": "Stier Group",
+    "he": "קבוצת שטייר"
+   },
+   "url": "https://stier.co.il/rax/en/",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "Israel’s trade show for electrical systems, automation and renewable energy, with professional talks for engineers.",
+    "he": "תערוכת המקצוע הישראלית למערכות חשמל, אוטומציה ואנרגיה מתחדשת, עם הרצאות מקצועיות למהנדסים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-040",
+   "region": "europe",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Finance Europe",
+    "he": "Solar & Storage Finance Europe"
+   },
+   "city": {
+    "en": "London, UK",
+    "he": "לונדון, בריטניה"
+   },
+   "venue": {
+    "en": "The Tower Hotel",
+    "he": "The Tower Hotel"
+   },
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A business forum on financing solar and battery projects, for investors, banks and developers.",
+    "he": "פורום עסקי על מימון פרויקטים של סולארי וסוללות, למשקיעים, לבנקים וליזמים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-041",
+   "region": "europe",
+   "start": "2027-02-03",
+   "end": "2027-02-05",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "FRUIT LOGISTICA",
+    "he": "FRUIT LOGISTICA"
+   },
+   "city": {
+    "en": "Berlin, Germany",
+    "he": "ברלין, גרמניה"
+   },
+   "venue": {
+    "en": "Messe Berlin",
+    "he": "Messe Berlin"
+   },
+   "organiser": {
+    "en": "Messe Berlin",
+    "he": "Messe Berlin"
+   },
+   "url": "https://www.fruitlogistica.com/en",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "The big international fresh-produce trade show, where growers meet buyers and production technology.",
+    "he": "תערוכת התוצרת הטרייה הבינלאומית הגדולה, שבה מגדלים פוגשים קונים וטכנולוגיות ייצור."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-013",
+   "region": "israel",
+   "start": "2027-02-09",
+   "end": "2027-02-10",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "CleanTech 2027 (25th exhibition)",
+    "he": "CleanTech 2027, התערוכה ה־25"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Mashov Group",
+    "he": "קבוצת משוב"
+   },
+   "url": "https://clean-tech.world/",
+   "topics": [
+    "agripv",
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "Israel’s yearly clean-tech show: solar, storage, water, efficiency and green building, aimed at councils, kibbutzim and suppliers. The organiser has not named the Jerusalem venue yet.",
+    "he": "תערוכת הקלינטק השנתית של ישראל: סולארי, אגירה, מים, התייעלות ובנייה ירוקה, לרשויות, לקיבוצים ולספקים. המארגן עוד לא פרסם את מקום האירוע בירושלים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-091",
+   "region": "global",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Intersolar & Energy Storage North America",
+    "he": "Intersolar & Energy Storage North America"
+   },
+   "city": {
+    "en": "San Diego, USA",
+    "he": "סן דייגו, ארצות הברית"
+   },
+   "venue": {
+    "en": "San Diego Convention Center",
+    "he": "San Diego Convention Center"
+   },
+   "organiser": {
+    "en": "Diversified Communications / IESNA",
+    "he": "Diversified Communications / IESNA"
+   },
+   "url": "https://www.iesna.com/media-press/intersolar-energy-storage-north-america-unveils-2027-flagship-event-program-tackling-feoc-interconnection-and-storage-financing/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The main US Intersolar show for home, business and utility solar and storage, with sessions on grid connection and finance.",
+    "he": "תערוכת Intersolar המרכזית בארצות הברית לסולארי ולאגירה בבתים, בעסקים ובהיקף רשת, עם מושבים על חיבור לרשת ומימון."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-042",
+   "region": "europe",
+   "start": "2027-02-14",
+   "end": "2027-02-17",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "STACK Winter Meeting 2027",
+    "he": "STACK Winter Meeting 2027"
+   },
+   "city": {
+    "en": "Cerdanya, Spain",
+    "he": "סרדניה, ספרד"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "nanoGe meeting platform",
+    "he": "nanoGe meeting platform"
+   },
+   "url": "https://www.nanoge.org/STACKWinterMeeting/home",
+   "topics": [
+    "pv"
+   ],
+   "summary": {
+    "en": "A small research meeting on perovskite tandem cells: materials, stability and the road to factories.",
+    "he": "מפגש מחקר קטן על תאי טנדם מפרובסקיט: חומרים, יציבות והדרך לייצור תעשייתי."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-092",
+   "region": "global",
+   "start": "2027-02-16",
+   "end": "2027-02-17",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Colorado Agrivoltaic Conference",
+    "he": "Colorado Agrivoltaic Conference"
+   },
+   "city": {
+    "en": "Denver, USA",
+    "he": "דנוור, ארצות הברית"
+   },
+   "venue": {
+    "en": "Denver Botanic Gardens",
+    "he": "Denver Botanic Gardens"
+   },
+   "organiser": {
+    "en": "Colorado Agrivoltaic Learning Center; The Nature Conservancy",
+    "he": "Colorado Agrivoltaic Learning Center; The Nature Conservancy"
+   },
+   "url": "https://www.coagrivoltaic.org/conference2027",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A small AgriPV conference with workshops for farmers, land managers and developers. Places are mainly for people working in the US Mountain West.",
+    "he": "כנס אגרו־וולטאי קטן עם סדנאות לחקלאים, למנהלי קרקע וליזמים. המקומות מיועדים בעיקר לעוסקים באזור הרי הרוקי בארצות הברית."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-15",
+     "note": {
+      "en": "Early-bird rate ends",
+      "he": "סיום מחיר ההרשמה המוקדמת"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-043",
+   "region": "europe",
+   "start": "2027-02-16",
+   "end": "2027-02-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "E-world energy & water",
+    "he": "E-world energy & water"
+   },
+   "city": {
+    "en": "Essen, Germany",
+    "he": "אסן, גרמניה"
+   },
+   "venue": {
+    "en": "Messe Essen",
+    "he": "Messe Essen"
+   },
+   "organiser": {
+    "en": "con energy and Messe Essen",
+    "he": "con energy and Messe Essen"
+   },
+   "url": "https://www.messe-essen.de/en/events-calendar/detail/e-world-energy-water",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "Europe’s utility-industry show on power markets, grids and energy trading. Trade visitors only.",
+    "he": "תערוכת חברות החשמל של אירופה על שוקי חשמל, רשתות ומסחר באנרגיה. לאנשי מקצוע בלבד."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-014",
+   "region": "israel",
+   "start": "2027-02-17",
+   "end": "2027-02-18",
+   "month": null,
+   "status": "provisional",
+   "name": {
+    "en": "33rd Arava Open Day",
+    "he": "יום פתוח בערבה ה־33"
+   },
+   "city": {
+    "en": "Central Arava",
+    "he": "ערבה תיכונה"
+   },
+   "venue": {
+    "en": "Yair Research Station near Hatzeva (2026 venue)",
+    "he": "תחנת המחקר יאיר ליד חצבה (מקום האירוע ב־2026)"
+   },
+   "organiser": {
+    "en": "Central and Northern Arava-Tamar R&D; Kenes Media",
+    "he": "מו״פ ערבה תיכונה וצפונית־תמר; כנס מדיה"
+   },
+   "url": "https://www.aravaopenday.co.il/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A field show where Arava growers meet farm technology suppliers. The 2027 date comes from industry partners, so check it with the organiser.",
+    "he": "תערוכת שטח שבה מגדלי הערבה פוגשים ספקי טכנולוגיה חקלאית. מועד 2027 פורסם בידי שותפים בענף, ולכן כדאי לאמת אותו מול המארגן."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-044",
+   "region": "europe",
+   "start": "2027-02-22",
+   "end": "2027-02-24",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Energy Storage Summit Europe",
+    "he": "Energy Storage Summit Europe"
+   },
+   "city": {
+    "en": "London, UK",
+    "he": "לונדון, בריטניה"
+   },
+   "venue": {
+    "en": "InterContinental London – The O2",
+    "he": "InterContinental London – The O2"
+   },
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://storagesummit.solarenergyevents.com/passes-prices/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A summit on large battery projects: financing, system design and markets. The main days are 23 and 24 Feb.",
+    "he": "כנס על פרויקטי סוללות גדולים: מימון, תכנון מערכות ושווקים. ימי הכנס המרכזיים הם 23 ו־24 בפברואר."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-093",
+   "region": "global",
+   "start": "2027-02-23",
+   "end": "2027-02-25",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "ACP Operations, Maintenance & Safety Conference",
+    "he": "ACP Operations, Maintenance & Safety Conference"
+   },
+   "city": {
+    "en": "Long Beach, USA",
+    "he": "לונג ביץ׳, ארצות הברית"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "American Clean Power Association",
+    "he": "American Clean Power Association"
+   },
+   "url": "https://cleanpower.org/events/",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A US conference on running and maintaining clean-power plants safely.",
+    "he": "כנס אמריקאי על הפעלה ותחזוקה בטוחה של מתקני אנרגיה נקייה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-045",
+   "region": "europe",
+   "start": "2027-02-23",
+   "end": "2027-02-24",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar Quality Summit Europe",
+    "he": "Solar Quality Summit Europe"
+   },
+   "city": {
+    "en": "Málaga, Spain",
+    "he": "מלגה, ספרד"
+   },
+   "venue": {
+    "en": "Barceló Málaga",
+    "he": "Barceló Málaga"
+   },
+   "organiser": {
+    "en": "SolarPower Europe; Conexio-PSE",
+    "he": "SolarPower Europe; Conexio-PSE"
+   },
+   "url": "https://www.solar-quality-summit.com/event/venue-hotel",
+   "topics": [
+    "pv",
+    "storage",
+    "research"
+   ],
+   "summary": {
+    "en": "Workshops on keeping solar and battery assets reliable: quality, risk and how plants actually perform.",
+    "he": "סדנאות על אמינות נכסי סולארי וסוללות: איכות, סיכונים והביצועים בפועל."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-046",
+   "region": "europe",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "IEA PVPS Task 13 Workshop: Finding Faults Faster",
+    "he": "IEA PVPS Task 13 Workshop: Finding Faults Faster"
+   },
+   "city": {
+    "en": "Málaga, Spain",
+    "he": "מלגה, ספרד"
+   },
+   "venue": {
+    "en": "Barceló Málaga",
+    "he": "Barceló Málaga"
+   },
+   "organiser": {
+    "en": "IEA PVPS Task 13",
+    "he": "IEA PVPS Task 13"
+   },
+   "url": "https://iea-pvps.org/events/tsk-13-workshop-finding-faults-faster/",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "A morning IEA workshop at the Solar Quality Summit on finding module faults faster, including inspection with AI.",
+    "he": "סדנת בוקר של ה־IEA במסגרת Solar Quality Summit על איתור מהיר של תקלות בפאנלים, כולל בדיקה בעזרת בינה מלאכותית."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-047",
+   "region": "europe",
+   "start": "2027-02-25",
+   "end": "2027-02-26",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "16th Climate-Neutral Municipalities Congress",
+    "he": "16th Climate-Neutral Municipalities Congress"
+   },
+   "city": {
+    "en": "Freiburg, Germany",
+    "he": "פרייבורג, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A German congress on how towns and cities cut emissions, including local solar and grids.",
+    "he": "כנס גרמני על הפחתת פליטות ברשויות מקומיות, כולל סולארי ורשתות מקומיות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-015",
+   "region": "israel",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Renewable Energy, Storage and AI conference",
+    "he": "אנרגיות מתחדשות, אגירה ובינה מלאכותית"
+   },
+   "city": {
+    "en": "Beer Sheva",
+    "he": "באר שבע"
+   },
+   "venue": {
+    "en": "Minkoff Auditorium",
+    "he": "אודיטוריום מינקוף"
+   },
+   "organiser": {
+    "en": "Association of Electrical and Electronics Engineers in Israel (SEEEI), Beer Sheva branch",
+    "he": "אגודת מהנדסי החשמל והאלקטרוניקה, סניף באר שבע"
+   },
+   "url": "https://www.b7event.com/copy-of-%D7%91%D7%99%D7%AA",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The Beer Sheva branch of Israel’s electrical engineers’ association on renewables, microgrids, storage and AI. The organiser’s page mixes 2026 and 2027, so check the date.",
+    "he": "סניף באר שבע של אגודת מהנדסי החשמל והאלקטרוניקה על אנרגיות מתחדשות, מיקרוגרידים, אגירה ובינה מלאכותית. בעמוד המארגן מופיעים 2026 ו־2027 יחד, ולכן כדאי לאמת את המועד."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-048",
+   "region": "europe",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Verde.Tec Environmental Technologies Exhibition",
+    "he": "Verde.Tec Environmental Technologies Exhibition"
+   },
+   "city": {
+    "en": "Athens area, Greece",
+    "he": "אזור אתונה, יוון"
+   },
+   "venue": {
+    "en": "Mediterranean Exhibition Center",
+    "he": "Mediterranean Exhibition Center"
+   },
+   "organiser": {
+    "en": "Verde.Tec",
+    "he": "Verde.Tec"
+   },
+   "url": "https://verde-tec.gr/en/",
+   "topics": [
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "A Greek environmental technology fair that includes solar, water and energy saving for councils.",
+    "he": "תערוכה יוונית לטכנולוגיות סביבה, כולל סולארי, מים וחיסכון באנרגיה לרשויות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-016",
+   "region": "israel",
+   "start": "2027-03-01",
+   "end": "2027-03-03",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "15th Dr. Dahlia Greidinger International Symposium",
+    "he": "הסימפוזיון הבינלאומי ה־15 על שם ד״ר דליה גרידינגר"
+   },
+   "city": {
+    "en": "Haifa",
+    "he": "חיפה"
+   },
+   "venue": {
+    "en": "Rabin Building, Technion",
+    "he": "בניין רבין, הטכניון"
+   },
+   "organiser": {
+    "en": "Technion; Dahlia Greidinger Memorial Fund",
+    "he": "הטכניון; הקרן לזכר דליה גרידינגר"
+   },
+   "url": "https://dgsymp.net.technion.ac.il/the-15th-symposium-2027/",
+   "topics": [
+    "agripv",
+    "research"
+   ],
+   "summary": {
+    "en": "A Technion symposium on farming under uncertainty: drought, precision agriculture, digital farms and how sustainability is measured.",
+    "he": "סימפוזיון בטכניון על חקלאות בתנאי אי־ודאות: בצורת, חקלאות מדייקת, חוות דיגיטליות ומדדי קיימות."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-10",
+     "note": {
+      "en": "Abstracts due",
+      "he": "מועד אחרון להגשת תקצירים"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-094",
+   "region": "global",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "DTECH (DISTRIBUTECH)",
+    "he": "DTECH (DISTRIBUTECH)"
+   },
+   "city": {
+    "en": "Atlanta, USA",
+    "he": "אטלנטה, ארצות הברית"
+   },
+   "venue": {
+    "en": "Georgia World Congress Center",
+    "he": "Georgia World Congress Center"
+   },
+   "organiser": {
+    "en": "Clarion Events / DTECH",
+    "he": "Clarion Events / DTECH"
+   },
+   "url": "https://www.distributech.com/faqs",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A large US utility show on grid upgrades, small producers on the grid and AI.",
+    "he": "תערוכת חברות חשמל גדולה בארצות הברית על שדרוג הרשת, יצרנים קטנים ברשת ובינה מלאכותית."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-095",
+   "region": "global",
+   "start": "2027-03-02",
+   "end": "2027-03-04",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Photovoltaic Reliability Workshop (PVRW)",
+    "he": "Photovoltaic Reliability Workshop (PVRW)"
+   },
+   "city": {
+    "en": "Golden, Colorado, USA",
+    "he": "גולדן, קולורדו, ארצות הברית"
+   },
+   "venue": {
+    "en": "Colorado School of Mines",
+    "he": "Colorado School of Mines"
+   },
+   "organiser": {
+    "en": "National Laboratory of the Rockies (NLR)",
+    "he": "National Laboratory of the Rockies (NLR)"
+   },
+   "url": "https://pvrw.nlr.gov/",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "A research workshop on how long modules and systems last, run by the US national renewable energy laboratory. You have to register in advance.",
+    "he": "סדנת מחקר על אורך החיים של פאנלים ומערכות, בהובלת המעבדה הלאומית האמריקאית לאנרגיה מתחדשת. נדרשת הרשמה מראש."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-08",
+     "note": {
+      "en": "Early-bird rate ends",
+      "he": "סיום מחיר ההרשמה המוקדמת"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "note": {
+      "en": "Registration closes, or earlier if full",
+      "he": "סגירת ההרשמה, או מוקדם יותר אם המקומות יתמלאו"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-096",
+   "region": "global",
+   "start": "2027-03-04",
+   "end": "2027-03-05",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Thailand",
+    "he": "Solar & Storage Live Thailand"
+   },
+   "city": {
+    "en": "Bangkok, Thailand",
+    "he": "בנגקוק, תאילנד"
+   },
+   "venue": {
+    "en": "BITEC",
+    "he": "BITEC"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A regional solar and battery trade show for Southeast Asia.",
+    "he": "תערוכה אזורית לסולארי ולסוללות בדרום־מזרח אסיה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-049",
+   "region": "europe",
+   "start": "2027-03-07",
+   "end": "2027-03-10",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "SolarFOREST seminar",
+    "he": "SolarFOREST seminar"
+   },
+   "city": {
+    "en": "Feldberg-Falkau, Germany",
+    "he": "פלדברג־פלקאו, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "A small solar research seminar. The 2027 programme has not been published yet.",
+    "he": "סמינר קטן למחקר סולארי. התוכנית ל־2027 עוד לא פורסמה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-050",
+   "region": "europe",
+   "start": "2027-03-09",
+   "end": "2027-03-11",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "42nd PV-Symposium",
+    "he": "42nd PV-Symposium"
+   },
+   "city": {
+    "en": "Bad Staffelstein, Germany",
+    "he": "באד שטפלשטיין, גרמניה"
+   },
+   "venue": {
+    "en": "Kloster Banz",
+    "he": "Kloster Banz"
+   },
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.pv-symposium.de/",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "Germany’s long-running applied PV conference, where researchers and industry meet on practical systems.",
+    "he": "הכנס הגרמני הוותיק לפוטו־וולטאי יישומי, שבו נפגשים חוקרים ותעשייה סביב מערכות מעשיות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-097",
+   "region": "global",
+   "start": "2027-03-09",
+   "end": "2027-03-10",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Energy Storage Summit Australia",
+    "he": "Energy Storage Summit Australia"
+   },
+   "city": {
+    "en": "Sydney, Australia",
+    "he": "סידני, אוסטרליה"
+   },
+   "venue": {
+    "en": "Sheraton Grand Sydney Hyde Park",
+    "he": "Sheraton Grand Sydney Hyde Park"
+   },
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "An Australian summit on battery project economics.",
+    "he": "כנס אוסטרלי על כלכלת פרויקטי סוללות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-098",
+   "region": "global",
+   "start": "2027-03-09",
+   "end": "2027-03-11",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "The smarter E India / Intersolar India",
+    "he": "The smarter E India / Intersolar India"
+   },
+   "city": {
+    "en": "Gandhinagar, India",
+    "he": "גנדהינגר, הודו"
+   },
+   "venue": {
+    "en": "Helipad Exhibition Centre",
+    "he": "Helipad Exhibition Centre"
+   },
+   "organiser": {
+    "en": "Solar Promotion; FWTM; Indian event partners",
+    "he": "Solar Promotion; FWTM; Indian event partners"
+   },
+   "url": "https://www.thesmartere.in/parallel-events",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "India’s Intersolar show for solar, batteries and electric transport, with a focus on local manufacturing.",
+    "he": "תערוכת Intersolar של הודו לסולארי, לסוללות ולתחבורה חשמלית, עם דגש על ייצור מקומי."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-099",
+   "region": "global",
+   "start": "2027-03-09",
+   "end": "2027-03-10",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "World Agri-Tech Innovation Summit San Francisco",
+    "he": "World Agri-Tech Innovation Summit San Francisco"
+   },
+   "city": {
+    "en": "San Francisco, USA",
+    "he": "סן פרנסיסקו, ארצות הברית"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Rethink Events / World Agri-Tech",
+    "he": "Rethink Events / World Agri-Tech"
+   },
+   "url": "https://worldagritechusa.com/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A farm-technology summit for agribusiness, startups and investors.",
+    "he": "כנס טכנולוגיה חקלאית לחברות חקלאות, לסטארט־אפים ולמשקיעים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-051",
+   "region": "europe",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "KEY – The Energy Transition Expo",
+    "he": "KEY – The Energy Transition Expo"
+   },
+   "city": {
+    "en": "Rimini, Italy",
+    "he": "רימיני, איטליה"
+   },
+   "venue": {
+    "en": "Rimini Expo Centre",
+    "he": "Rimini Expo Centre"
+   },
+   "organiser": {
+    "en": "Italian Exhibition Group",
+    "he": "Italian Exhibition Group"
+   },
+   "url": "https://www.key-expo.com/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "Italy’s energy-transition trade show: solar, storage, efficiency and electrical infrastructure.",
+    "he": "תערוכת מעבר האנרגיה של איטליה: סולארי, אגירה, התייעלות ותשתיות חשמל."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-100",
+   "region": "global",
+   "start": "2027-03-16",
+   "end": "2027-03-19",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "15th Energy Storage International Conference and Expo (ESIE)",
+    "he": "15th Energy Storage International Conference and Expo (ESIE)"
+   },
+   "city": {
+    "en": "Beijing, China",
+    "he": "בייג׳ינג, סין"
+   },
+   "venue": {
+    "en": "Capital International Exhibition and Convention Center",
+    "he": "Capital International Exhibition and Convention Center"
+   },
+   "organiser": {
+    "en": "China Energy Storage Alliance (CNESA)",
+    "he": "China Energy Storage Alliance (CNESA)"
+   },
+   "url": "https://www.esie.net/press-release/esie-2027-to-spotlight-ai-data-center-power-solutions-and-next-generation-energy-storage-in-beijing",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "China’s storage industry show, including long-duration storage and power for AI data centres.",
+    "he": "תערוכת תעשיית האגירה של סין, כולל אגירה ארוכת טווח ואספקת חשמל למרכזי נתונים של בינה מלאכותית."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-101",
+   "region": "global",
+   "start": "2027-03-16",
+   "end": "2027-03-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Africa",
+    "he": "Solar & Storage Live Africa"
+   },
+   "city": {
+    "en": "Johannesburg, South Africa",
+    "he": "יוהנסבורג, דרום אפריקה"
+   },
+   "venue": {
+    "en": "Gallagher Convention Centre",
+    "he": "Gallagher Convention Centre"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://www.terrapinn.com/exhibition/solar-storage-live-africa/FAQ.stm",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A solar and storage show for African markets. Entry is free with registration, for visitors aged 21 or older.",
+    "he": "תערוכה לסולארי ולאגירה בשווקי אפריקה. הכניסה חינם בהרשמה, לגילאי 21 ומעלה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-052",
+   "region": "europe",
+   "start": "2027-03-16",
+   "end": "2027-03-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Sustainable Solutions Amsterdam",
+    "he": "Sustainable Solutions Amsterdam"
+   },
+   "city": {
+    "en": "Vijfhuizen, Netherlands",
+    "he": "פייפהאוזן, הולנד"
+   },
+   "venue": {
+    "en": "Expo Greater Amsterdam",
+    "he": "Expo Greater Amsterdam"
+   },
+   "organiser": {
+    "en": "Sustainable Solutions Amsterdam",
+    "he": "Sustainable Solutions Amsterdam"
+   },
+   "url": "https://www.sustainablesolutionsamsterdam.com/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A Dutch trade show for renewable products, with practical seminars. It used to be a solar-only show.",
+    "he": "תערוכה הולנדית למוצרי אנרגיה מתחדשת, עם סמינרים מעשיים. בעבר הייתה תערוכה סולארית בלבד."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-019",
+   "region": "israel",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "month": null,
+   "status": "provisional",
+   "name": {
+    "en": "ENERGY 2050 – 19th Infrastructure Renewable Energy Conference",
+    "he": "ENERGY 2050, כנס התשתיות והאנרגיה המתחדשת ה־19"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "venue": {
+    "en": "Eretz Israel Museum (subject to confirmation)",
+    "he": "מוזיאון ארץ ישראל (בכפוף לאישור)"
+   },
+   "organiser": {
+    "en": "Tashtiyot",
+    "he": "תשתיות"
+   },
+   "url": "https://www.energy2050.co.il/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "An industry conference on power infrastructure, regulation and renewable markets. The organiser says the date and venue still need final approval.",
+    "he": "כנס לתעשייה על תשתיות חשמל, רגולציה ושוק האנרגיה המתחדשת. לפי המארגן, המועד והמקום כפופים לאישור סופי."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-102",
+   "region": "global",
+   "start": "2027-03-24",
+   "end": "2027-03-26",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Smart Energy Week Tokyo Spring / PV EXPO",
+    "he": "Smart Energy Week Tokyo Spring / PV EXPO"
+   },
+   "city": {
+    "en": "Tokyo, Japan",
+    "he": "טוקיו, יפן"
+   },
+   "venue": {
+    "en": "Tokyo Big Sight",
+    "he": "Tokyo Big Sight"
+   },
+   "organiser": {
+    "en": "RX Japan",
+    "he": "RX Japan"
+   },
+   "url": "https://www.wsew.jp/hub/en-gb.html",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "Japan’s spring energy week, with a large PV show alongside batteries and smart grids. Visitor entry is free until 23 Mar.",
+    "he": "שבוע האנרגיה האביבי של יפן, עם תערוכת פוטו־וולטאי גדולה לצד סוללות ורשתות חכמות. הכניסה למבקרים חינם עד 23 במרץ."
+   },
+   "deadlines": [
+    {
+     "date": "2027-03-23",
+     "note": {
+      "en": "Free visitor registration ends (Japan time)",
+      "he": "סיום ההרשמה החינמית למבקרים (שעון יפן)"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-020",
+   "region": "israel",
+   "start": "2027-03-29",
+   "end": "2027-03-31",
+   "month": null,
+   "status": "provisional",
+   "name": {
+    "en": "First Plants Council Growers Conference",
+    "he": "כנס המגדלים הראשון של מועצת הצמחים"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "venue": {
+    "en": "Dan Jerusalem Hotel",
+    "he": "מלון דן ירושלים"
+   },
+   "organiser": {
+    "en": "Plants Production and Marketing Board",
+    "he": "מועצת הצמחים"
+   },
+   "url": "https://falcha.co.il/events/plants-council-first-growers-conference-mar27/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A growers’ conference with an exhibition of farm technology and inputs. It covers many crops, not solar in particular.",
+    "he": "כנס מגדלים עם תערוכת טכנולוגיה ותשומות לחקלאות. הוא עוסק בגידולים רבים ולא בסולארי דווקא."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-021",
+   "region": "israel",
+   "start": "2027-03-30",
+   "end": "2027-03-30",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "National Energy Storage Conference",
+    "he": "כנס האגירה הלאומי"
+   },
+   "city": {
+    "en": "Israel, city not announced",
+    "he": "ישראל, העיר טרם פורסמה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Energety",
+    "he": "אנרג׳טי"
+   },
+   "url": "https://www.energety.co.il/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A national meeting on batteries in practice: grid connection, project economics and safety, for regulators, developers and kibbutzim.",
+    "he": "כנס ארצי על אגירה בפועל: חיבור לרשת, כלכלת פרויקטים ובטיחות, לרגולטורים, ליזמים ולקיבוצים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-053",
+   "region": "europe",
+   "start": "2027-03-31",
+   "end": "2027-04-02",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "BePOSITIVE",
+    "he": "BePOSITIVE"
+   },
+   "city": {
+    "en": "Lyon, France",
+    "he": "ליון, צרפת"
+   },
+   "venue": {
+    "en": "Eurexpo Lyon",
+    "he": "Eurexpo Lyon"
+   },
+   "organiser": {
+    "en": "BePOSITIVE / GL events",
+    "he": "BePOSITIVE / GL events"
+   },
+   "url": "https://www.bepositive-events.com/en",
+   "topics": [
+    "pv"
+   ],
+   "summary": {
+    "en": "A French show linking building technology with energy production, with technical workshops.",
+    "he": "תערוכה צרפתית שמחברת טכנולוגיות בנייה וייצור אנרגיה, עם סדנאות טכניות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-054",
+   "region": "europe",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "SilicoNPV & tandemPV Week (17th / 7th)",
+    "he": "SilicoNPV & tandemPV Week (17th / 7th)"
+   },
+   "city": {
+    "en": "Karlsruhe, Germany",
+    "he": "קרלסרוהה, גרמניה"
+   },
+   "venue": {
+    "en": "KIT Audimax",
+    "he": "KIT Audimax"
+   },
+   "organiser": {
+    "en": "SilicoNPV and tandemPV scientific committees; Conexio-PSE",
+    "he": "SilicoNPV and tandemPV scientific committees; Conexio-PSE"
+   },
+   "url": "https://www.siliconpv.com/event/chairpersons-invitation",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "A week of research on silicon and tandem solar cells, from device physics to manufacturing.",
+    "he": "שבוע של מחקר על תאים סולאריים מסיליקון ותאי טנדם, מפיזיקה של ההתקן ועד ייצור."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-055",
+   "region": "europe",
+   "start": "2027-04-06",
+   "end": "2027-04-07",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Battery Business & Development Forum",
+    "he": "Battery Business & Development Forum"
+   },
+   "city": {
+    "en": "Frankfurt, Germany",
+    "he": "פרנקפורט, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "A business forum on developing battery products and projects. The venue has not been confirmed.",
+    "he": "פורום עסקי על פיתוח מוצרי ופרויקטי סוללות. המקום עוד לא אושר."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-103",
+   "region": "global",
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "ACP Siting + Permitting Conference / ACP PEAK",
+    "he": "ACP Siting + Permitting Conference / ACP PEAK"
+   },
+   "city": {
+    "en": "New Orleans, USA",
+    "he": "ניו אורלינס, ארצות הברית"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "American Clean Power Association",
+    "he": "American Clean Power Association"
+   },
+   "url": "https://cleanpower.org/events/",
+   "topics": [
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "Two US conferences on the same dates: one on siting and permits for clean-power projects, one on modelling plant performance.",
+    "he": "שני כנסים אמריקאיים באותם ימים: אחד על איתור קרקע והיתרים לפרויקטים, ואחד על מידול ביצועי מתקנים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-056",
+   "region": "europe",
+   "start": "2027-04-14",
+   "end": "2027-04-15",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live London / Climatech Live",
+    "he": "Solar & Storage Live London / Climatech Live"
+   },
+   "city": {
+    "en": "London, UK",
+    "he": "לונדון, בריטניה"
+   },
+   "venue": {
+    "en": "ExCeL London",
+    "he": "ExCeL London"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://www.terrapinn.com/exhibition/solar-storage-live-london/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A UK show for home, business and utility-scale solar and batteries, held with a building decarbonisation event.",
+    "he": "תערוכה בריטית לסולארי ולסוללות בבתים, בעסקים ובהיקף רשת, לצד אירוע על הפחתת פליטות בבניינים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-104",
+   "region": "global",
+   "start": "2027-04-14",
+   "end": "2027-04-15",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Malaysia",
+    "he": "Solar & Storage Live Malaysia"
+   },
+   "city": {
+    "en": "Kuala Lumpur, Malaysia",
+    "he": "קואלה לומפור, מלזיה"
+   },
+   "venue": {
+    "en": "MITEC",
+    "he": "MITEC"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A Malaysian solar and storage trade show.",
+    "he": "תערוכה מלזית לסולארי ולאגירה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-105",
+   "region": "global",
+   "start": "2027-04-18",
+   "end": "2027-04-19",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Egypt",
+    "he": "Solar & Storage Live Egypt"
+   },
+   "city": {
+    "en": "New Cairo, Egypt",
+    "he": "קהיר החדשה, מצרים"
+   },
+   "venue": {
+    "en": "Egypt International Exhibition Center",
+    "he": "Egypt International Exhibition Center"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A solar and storage trade show for Egypt and nearby markets, useful for comparing desert projects.",
+    "he": "תערוכה לסולארי ולאגירה במצרים ובשווקים הסמוכים, שימושית להשוואה עם פרויקטים במדבר."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-106",
+   "region": "global",
+   "start": "2027-04-20",
+   "end": "2027-04-21",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Energy Storage Summit USA",
+    "he": "Energy Storage Summit USA"
+   },
+   "city": {
+    "en": "Plano, Texas, USA",
+    "he": "פלאנו, טקסס, ארצות הברית"
+   },
+   "venue": {
+    "en": "Renaissance Dallas at Plano Legacy West",
+    "he": "Renaissance Dallas at Plano Legacy West"
+   },
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A US forum on building and financing battery projects.",
+    "he": "פורום אמריקאי על הקמה ומימון של פרויקטי סוללות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-057",
+   "region": "europe",
+   "start": "2027-04-20",
+   "end": "2027-04-20",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "PV Recycling Summit",
+    "he": "PV Recycling Summit"
+   },
+   "city": {
+    "en": "Bonn, Germany",
+    "he": "בון, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "pv"
+   ],
+   "summary": {
+    "en": "A one-day summit on what happens to solar panels at the end of their life.",
+    "he": "כנס בן יום על מה שקורה לפאנלים סולאריים בסוף חייהם."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-058",
+   "region": "europe",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "CIGRE Symposium 2027 – One Grid",
+    "he": "CIGRE Symposium 2027 – One Grid"
+   },
+   "city": {
+    "en": "Heidelberg, Germany",
+    "he": "היידלברג, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "CIGRE German National Committee",
+    "he": "CIGRE German National Committee"
+   },
+   "url": "https://www.cigresymposium2027.de/",
+   "topics": [
+    "grid",
+    "research"
+   ],
+   "summary": {
+    "en": "A CIGRE symposium on running transmission, distribution and small producers as one power system.",
+    "he": "סימפוזיון של CIGRE על ניהול ההולכה, החלוקה והיצרנים הקטנים כמערכת חשמל אחת."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-107",
+   "region": "global",
+   "start": "2027-04-28",
+   "end": "2027-04-29",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Intersolar Summit Brasil Nordeste",
+    "he": "Intersolar Summit Brasil Nordeste"
+   },
+   "city": {
+    "en": "Fortaleza, Brazil",
+    "he": "פורטלזה, ברזיל"
+   },
+   "venue": {
+    "en": "Centro de Eventos do Ceará",
+    "he": "Centro de Eventos do Ceará"
+   },
+   "organiser": {
+    "en": "Intersolar / Solar Promotion; local partners",
+    "he": "Intersolar / Solar Promotion; local partners"
+   },
+   "url": "https://www.intersolar-brasil.com/nordeste/exhibit",
+   "topics": [
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "A regional Intersolar summit on solar in northeast Brazil.",
+    "he": "כנס Intersolar אזורי על סולארי בצפון־מזרח ברזיל."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-059",
+   "region": "europe",
+   "start": "2027-04-28",
+   "end": "2027-04-29",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "SolarPower Summit",
+    "he": "SolarPower Summit"
+   },
+   "city": {
+    "en": "Brussels, Belgium",
+    "he": "בריסל, בלגיה"
+   },
+   "venue": {
+    "en": "Théâtre National Wallonie-Bruxelles",
+    "he": "Théâtre National Wallonie-Bruxelles"
+   },
+   "organiser": {
+    "en": "SolarPower Europe",
+    "he": "SolarPower Europe"
+   },
+   "url": "https://solarpowersummit.org/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "SolarPower Europe’s policy summit on solar with storage providing clean power round the clock.",
+    "he": "כנס המדיניות של SolarPower Europe על סולארי עם אגירה שמספק חשמל נקי לאורך כל היממה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-108",
+   "region": "global",
+   "start": "2027-05-05",
+   "end": "2027-05-06",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Smart Energy 2027",
+    "he": "Smart Energy 2027"
+   },
+   "city": {
+    "en": "Sydney, Australia",
+    "he": "סידני, אוסטרליה"
+   },
+   "venue": {
+    "en": "International Convention Centre",
+    "he": "International Convention Centre"
+   },
+   "organiser": {
+    "en": "Smart Energy Council / Terrapinn event network",
+    "he": "Smart Energy Council / Terrapinn event network"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "Australia’s Smart Energy conference and show on solar, batteries and energy management.",
+    "he": "כנס ותערוכת Smart Energy של אוסטרליה על סולארי, סוללות וניהול אנרגיה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-060",
+   "region": "europe",
+   "start": "2027-05-06",
+   "end": "2027-05-07",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "17th SOPHIA PV Module Reliability Workshop",
+    "he": "17th SOPHIA PV Module Reliability Workshop"
+   },
+   "city": {
+    "en": "Ankara, Türkiye",
+    "he": "אנקרה, טורקיה"
+   },
+   "venue": {
+    "en": "ODTÜ-GÜNAM, METU",
+    "he": "ODTÜ-GÜNAM, METU"
+   },
+   "organiser": {
+    "en": "SOPHIA workshop organizers / GÜNAM",
+    "he": "SOPHIA workshop organizers / GÜNAM"
+   },
+   "url": "https://www.pv-reliability.com/announcement-2027/17th-sophia-workshop-2027",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "A research workshop on how solar modules hold up outdoors, with a focus on hot climates.",
+    "he": "סדנת מחקר על עמידות פאנלים סולאריים בשטח, עם דגש על אקלים חם."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-109",
+   "region": "global",
+   "start": "2027-05-11",
+   "end": "2027-05-13",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Middle East Energy / Intersolar Middle East / Energy Storage Middle East",
+    "he": "Middle East Energy / Intersolar Middle East / Energy Storage Middle East"
+   },
+   "city": {
+    "en": "Dubai, UAE",
+    "he": "דובאי, איחוד האמירויות"
+   },
+   "venue": {
+    "en": "Dubai Exhibition Centre, Expo City",
+    "he": "Dubai Exhibition Centre, Expo City"
+   },
+   "organiser": {
+    "en": "Informa Markets; Intersolar partners",
+    "he": "Informa Markets; Intersolar partners"
+   },
+   "url": "https://www.middleeast-energy.com/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The Middle East’s big power-sector show, with dedicated solar and storage halls. Free for qualifying professionals.",
+    "he": "תערוכת משק החשמל הגדולה במזרח התיכון, עם אולמות ייעודיים לסולארי ולאגירה. חינם לאנשי מקצוע שעומדים בתנאים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-061",
+   "region": "europe",
+   "start": "2027-05-12",
+   "end": "2027-05-13",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live España",
+    "he": "Solar & Storage Live España"
+   },
+   "city": {
+    "en": "Valencia, Spain",
+    "he": "ולנסיה, ספרד"
+   },
+   "venue": {
+    "en": "Feria Valencia",
+    "he": "Feria Valencia"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A Spanish solar and storage trade show with talks on the local market.",
+    "he": "תערוכה ספרדית לסולארי ולאגירה, עם הרצאות על השוק המקומי."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-110",
+   "region": "global",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "CLEANPOWER 2027",
+    "he": "CLEANPOWER 2027"
+   },
+   "city": {
+    "en": "Anaheim, USA",
+    "he": "אנהיים, ארצות הברית"
+   },
+   "venue": {
+    "en": "Anaheim Convention Center",
+    "he": "Anaheim Convention Center"
+   },
+   "organiser": {
+    "en": "American Clean Power Association",
+    "he": "American Clean Power Association"
+   },
+   "url": "https://expo.cleanpower.org/plan/faq",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The American Clean Power Association’s main yearly conference on solar, storage, wind and transmission.",
+    "he": "הכנס השנתי המרכזי של איגוד האנרגיה הנקייה האמריקאי על סולארי, אגירה, רוח והולכה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-111",
+   "region": "global",
+   "start": "2027-06-02",
+   "end": "2027-06-04",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "SNEC PV+ 2027 / International Energy Storage & Battery Expo",
+    "he": "SNEC PV+ 2027 / International Energy Storage & Battery Expo"
+   },
+   "city": {
+    "en": "Shanghai, China",
+    "he": "שנגחאי, סין"
+   },
+   "venue": {
+    "en": "National Exhibition and Convention Center",
+    "he": "National Exhibition and Convention Center"
+   },
+   "organiser": {
+    "en": "SNEC; APVIA, CRES, CREIA and partners",
+    "he": "SNEC; APVIA, CRES, CREIA and partners"
+   },
+   "url": "https://pv.snec.org.cn/channel/about_snec1?locale=en-US",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "China’s largest solar show, from materials and cells to modules and projects, with storage halls alongside.",
+    "he": "תערוכת הסולארי הגדולה בסין, מחומרים ותאים ועד פאנלים ופרויקטים, ולצידה אולמות אגירה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-062",
+   "region": "europe",
+   "start": "2027-06-07",
+   "end": "2027-06-08",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "The smarter E Conference",
+    "he": "The smarter E Conference"
+   },
+   "city": {
+    "en": "Munich, Germany",
+    "he": "מינכן, גרמניה"
+   },
+   "venue": {
+    "en": "ICM, Messe München",
+    "he": "ICM, Messe München"
+   },
+   "organiser": {
+    "en": "Solar Promotion; FWTM; Conexio-PSE",
+    "he": "Solar Promotion; FWTM; Conexio-PSE"
+   },
+   "url": "https://www.thesmartere.de/call-for-abstracts-2027",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The single conference that now replaces the separate Intersolar, ees and Power2Drive conferences, the day before the exhibitions open.",
+    "he": "הכנס המאוחד שמחליף היום את הכנסים הנפרדים של Intersolar, ees ו־Power2Drive, יום לפני פתיחת התערוכות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-063",
+   "region": "europe",
+   "start": "2027-06-08",
+   "end": "2027-06-10",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Battery Asset Management Summit Europe",
+    "he": "Battery Asset Management Summit Europe"
+   },
+   "city": {
+    "en": "Rome, Italy",
+    "he": "רומא, איטליה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "A business conference on running battery assets that are already built.",
+    "he": "כנס עסקי על הפעלת מערכות סוללות שכבר הוקמו."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-064",
+   "region": "europe",
+   "start": "2027-06-08",
+   "end": "2027-06-10",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "The smarter E Europe: Intersolar Europe, ees Europe, EM-Power Europe, Power2Drive",
+    "he": "The smarter E Europe: Intersolar Europe, ees Europe, EM-Power Europe, Power2Drive"
+   },
+   "city": {
+    "en": "Munich, Germany",
+    "he": "מינכן, גרמניה"
+   },
+   "venue": {
+    "en": "Messe München",
+    "he": "Messe München"
+   },
+   "organiser": {
+    "en": "Solar Promotion; Freiburg Wirtschaft Touristik und Messe (FWTM)",
+    "he": "Solar Promotion; Freiburg Wirtschaft Touristik und Messe (FWTM)"
+   },
+   "url": "https://www.thesmartere.de/upcoming-exhibition-dates",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "Europe’s biggest solar trade show, with storage, grid and EV charging shows in the same halls.",
+    "he": "תערוכת הסולארי הגדולה באירופה, ולצידה תערוכות אגירה, רשת וטעינת רכבים באותם אולמות."
+   },
+   "deadlines": [
+    {
+     "date": "2027-03-12",
+     "note": {
+      "en": "Applications for The smarter E AWARD due",
+      "he": "מועד אחרון להגשת מועמדות לפרס The smarter E"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-065",
+   "region": "europe",
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "CIRED 2027 electricity distribution conference",
+    "he": "CIRED 2027 electricity distribution conference"
+   },
+   "city": {
+    "en": "Stockholm, Sweden",
+    "he": "שטוקהולם, שוודיה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "CIRED International",
+    "he": "CIRED International"
+   },
+   "url": "https://2027.cired.net/",
+   "topics": [
+    "grid",
+    "research"
+   ],
+   "summary": {
+    "en": "The two-yearly research conference on electricity distribution and connecting small producers to the grid.",
+    "he": "הכנס הדו־שנתי למחקר על חלוקת חשמל ועל חיבור יצרנים קטנים לרשת."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-22",
+     "note": {
+      "en": "Full papers due for accepted abstracts",
+      "he": "מועד אחרון למאמרים מלאים לתקצירים שהתקבלו"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "note": {
+      "en": "Registration opens",
+      "he": "פתיחת ההרשמה"
+     }
+    },
+    {
+     "date": "2027-04-28",
+     "note": {
+      "en": "Early-bird rate ends",
+      "he": "סיום מחיר ההרשמה המוקדמת"
+     }
+    },
+    {
+     "date": "2027-05-10",
+     "note": {
+      "en": "Author registration due",
+      "he": "מועד אחרון להרשמת מחברים"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-066",
+   "region": "europe",
+   "start": "2027-06-15",
+   "end": "2027-06-17",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "GreenTech Amsterdam",
+    "he": "GreenTech Amsterdam"
+   },
+   "city": {
+    "en": "Amsterdam, Netherlands",
+    "he": "אמסטרדם, הולנד"
+   },
+   "venue": {
+    "en": "RAI Amsterdam",
+    "he": "RAI Amsterdam"
+   },
+   "organiser": {
+    "en": "RAI Amsterdam / GreenTech",
+    "he": "RAI Amsterdam / GreenTech"
+   },
+   "url": "https://www.greentech.nl/amsterdam",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A greenhouse technology show, relevant to greenhouse solar, sensors and water use.",
+    "he": "תערוכת טכנולוגיות חממה, רלוונטית לסולארי בחממות, לחיישנים ולשימוש במים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-112",
+   "region": "global",
+   "start": "2027-06-20",
+   "end": "2027-06-24",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "55th IEEE Photovoltaic Specialists Conference (PVSC)",
+    "he": "55th IEEE Photovoltaic Specialists Conference (PVSC)"
+   },
+   "city": {
+    "en": "Pasadena, USA",
+    "he": "פסדינה, ארצות הברית"
+   },
+   "venue": {
+    "en": "Pasadena Convention Center",
+    "he": "Pasadena Convention Center"
+   },
+   "organiser": {
+    "en": "IEEE PVSC",
+    "he": "IEEE PVSC"
+   },
+   "url": "https://ieee-pvsc.org/web/index.php",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "The leading US scientific PV conference, from materials and cells to how plants perform in the field.",
+    "he": "הכנס המדעי המוביל בארצות הברית לפוטו־וולטאי, מחומרים ותאים ועד ביצועי מתקנים בשטח."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-15",
+     "note": {
+      "en": "Abstracts due",
+      "he": "מועד אחרון להגשת תקצירים"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-067",
+   "region": "europe",
+   "start": "2027-06-22",
+   "end": "2027-06-24",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "The Battery Show Europe",
+    "he": "The Battery Show Europe"
+   },
+   "city": {
+    "en": "Stuttgart, Germany",
+    "he": "שטוטגרט, גרמניה"
+   },
+   "venue": {
+    "en": "Messe Stuttgart",
+    "he": "Messe Stuttgart"
+   },
+   "organiser": {
+    "en": "Informa Markets",
+    "he": "Informa Markets"
+   },
+   "url": "https://www.thebatteryshow.eu/",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "A battery manufacturing and supply-chain show, broader than stationary storage.",
+    "he": "תערוכה לייצור סוללות ולשרשרת האספקה שלהן, רחבה יותר מאגירה נייחת."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-068",
+   "region": "europe",
+   "start": "2027-06-23",
+   "end": "2027-06-25",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "8th AgriVoltaics World Conference",
+    "he": "8th AgriVoltaics World Conference"
+   },
+   "city": {
+    "en": "Montpellier, France, and online",
+    "he": "מונפלייה, צרפת, ומקוון"
+   },
+   "venue": {
+    "en": "Institut Agro Montpellier",
+    "he": "Institut Agro Montpellier"
+   },
+   "organiser": {
+    "en": "INRAE hosts/chairs; Conexio-PSE",
+    "he": "INRAE hosts/chairs; Conexio-PSE"
+   },
+   "url": "https://www.agrivoltaics-conference.org/",
+   "topics": [
+    "agripv",
+    "research"
+   ],
+   "summary": {
+    "en": "The world’s main AgriPV conference, where research on crops under panels meets field visits. You can join in person or online.",
+    "he": "הכנס המרכזי בעולם לאגרו־וולטאי, שבו מחקר על גידולים מתחת לפאנלים פוגש סיורי שטח. אפשר להשתתף באופן פיזי או מקוון."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-18",
+     "note": {
+      "en": "Abstracts due by 08:00 CET (09:00 in Israel)",
+      "he": "מועד אחרון להגשת תקצירים, עד 08:00 שעון מרכז אירופה (09:00 שעון ישראל)"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-069",
+   "region": "europe",
+   "start": "2027-06-23",
+   "end": "2027-06-25",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "European Sustainable Energy Week (EUSEW)",
+    "he": "European Sustainable Energy Week (EUSEW)"
+   },
+   "city": {
+    "en": "Brussels, Belgium, and online",
+    "he": "בריסל, בלגיה, ומקוון"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "European Commission / CINEA",
+    "he": "European Commission / CINEA"
+   },
+   "url": "https://cinea.ec.europa.eu/news-events/events/european-sustainable-energy-week-eusew-2027-2027-06-23_en",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "The European Commission’s clean-energy policy week, themed on energy resilience in 2027.",
+    "he": "שבוע מדיניות האנרגיה הנקייה של הנציבות האירופית, שעוסק ב־2027 בחוסן אנרגטי."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-21",
+     "note": {
+      "en": "Proposals for breakout sessions due",
+      "he": "מועד אחרון להצעות למושבים"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-070",
+   "region": "europe",
+   "start": "2027-06-29",
+   "end": "2027-06-30",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "7th Floating Solar PV Forum",
+    "he": "7th Floating Solar PV Forum"
+   },
+   "city": {
+    "en": "Amsterdam, Netherlands",
+    "he": "אמסטרדם, הולנד"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Leadvent Group",
+    "he": "Leadvent Group"
+   },
+   "url": "https://www.leadventgrp.com/energy-and-utilities",
+   "topics": [
+    "pv"
+   ],
+   "summary": {
+    "en": "A business forum on building floating solar plants on reservoirs and lakes.",
+    "he": "פורום עסקי על הקמת מתקנים סולאריים צפים במאגרים ובאגמים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-113",
+   "region": "global",
+   "start": "2027-07-01",
+   "end": "2027-07-03",
+   "month": null,
+   "status": "provisional",
+   "name": {
+    "en": "Energy Storage Summit Asia",
+    "he": "Energy Storage Summit Asia"
+   },
+   "city": {
+    "en": "Asia, city not announced",
+    "he": "אסיה, העיר טרם פורסמה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A regional storage market forum. The organiser gives the dates but not the city yet.",
+    "he": "פורום אזורי לשוק האגירה. המארגן פרסם את המועדים, אך עוד לא את העיר."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-023",
+   "region": "israel",
+   "start": "2027-07-06",
+   "end": "2027-07-06",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Annual Kibbutz Energy Conference",
+    "he": "כנס האנרגיה השנתי לקיבוצים"
+   },
+   "city": {
+    "en": "Israel, city not announced",
+    "he": "ישראל, העיר טרם פורסמה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Energety; Maagan Projects",
+    "he": "אנרג׳טי; מעגן פרויקטים"
+   },
+   "url": "https://www.energety.co.il/",
+   "topics": [
+    "agripv",
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "The yearly meeting for kibbutz energy managers, who now produce and store electricity as well as buy it.",
+    "he": "המפגש השנתי של מנהלי האנרגיה בקיבוצים, שהיום מייצרים ואוגרים חשמל ולא רק צורכים אותו."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-114",
+   "region": "global",
+   "start": "2027-08-16",
+   "end": "2027-08-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "ACP RECHARGE: Energy Storage Conference",
+    "he": "ACP RECHARGE: Energy Storage Conference"
+   },
+   "city": {
+    "en": "Austin, USA",
+    "he": "אוסטין, ארצות הברית"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "American Clean Power Association",
+    "he": "American Clean Power Association"
+   },
+   "url": "https://cleanpower.org/events/",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "The American Clean Power Association’s conference on energy storage.",
+    "he": "הכנס של איגוד האנרגיה הנקייה האמריקאי על אגירת אנרגיה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-115",
+   "region": "global",
+   "start": "2027-08-24",
+   "end": "2027-08-25",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Battery Asset Management Summit Australia",
+    "he": "Battery Asset Management Summit Australia"
+   },
+   "city": {
+    "en": "Sydney, Australia",
+    "he": "סידני, אוסטרליה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "A meeting for people running battery projects in Australia.",
+    "he": "מפגש למפעילי פרויקטי סוללות באוסטרליה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-116",
+   "region": "global",
+   "start": "2027-08-24",
+   "end": "2027-08-26",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Intersolar South America / ees / EM-Power",
+    "he": "Intersolar South America / ees / EM-Power"
+   },
+   "city": {
+    "en": "São Paulo, Brazil",
+    "he": "סאו פאולו, ברזיל"
+   },
+   "venue": {
+    "en": "Expo Center Norte",
+    "he": "Expo Center Norte"
+   },
+   "organiser": {
+    "en": "Solar Promotion; FWTM; local partners",
+    "he": "Solar Promotion; FWTM; local partners"
+   },
+   "url": "https://www.intersolar.net.br/exhibition-quick-facts",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "Latin America’s Intersolar show, with storage and energy management events alongside.",
+    "he": "תערוכת Intersolar של אמריקה הלטינית, ולצידה אירועי אגירה וניהול אנרגיה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-117",
+   "region": "global",
+   "start": "2027-09-07",
+   "end": "2027-09-09",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Intersolar Mexico / smarter E special exhibitions",
+    "he": "Intersolar Mexico / smarter E special exhibitions"
+   },
+   "city": {
+    "en": "Mexico City, Mexico",
+    "he": "מקסיקו סיטי, מקסיקו"
+   },
+   "venue": {
+    "en": "Centro Banamex",
+    "he": "Centro Banamex"
+   },
+   "organiser": {
+    "en": "Intersolar / Solar Promotion and partners",
+    "he": "Intersolar / Solar Promotion and partners"
+   },
+   "url": "https://www.intersolar.mx/exhibition-quick-facts",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "Mexico’s Intersolar show on solar, solar heat and storage.",
+    "he": "תערוכת Intersolar של מקסיקו על סולארי, חימום סולארי ואגירה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-118",
+   "region": "global",
+   "start": "2027-09-07",
+   "end": "2027-09-08",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Middle East (Dubai)",
+    "he": "Solar & Storage Live Middle East (Dubai)"
+   },
+   "city": {
+    "en": "Dubai, UAE",
+    "he": "דובאי, איחוד האמירויות"
+   },
+   "venue": {
+    "en": "Dubai World Trade Centre",
+    "he": "Dubai World Trade Centre"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://www.terrapinn.com/exhibition/solar-storage-live-dubai/frequently-asked-questions.stm",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A regional solar and storage show for professionals and invited guests aged 21 or older.",
+    "he": "תערוכה אזורית לסולארי ולאגירה, לאנשי מקצוע ולאורחים מוזמנים בני 21 ומעלה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-071",
+   "region": "europe",
+   "start": "2027-09-14",
+   "end": "2027-09-15",
+   "month": null,
+   "status": "provisional",
+   "name": {
+    "en": "Energy Storage Summit Germany",
+    "he": "Energy Storage Summit Germany"
+   },
+   "city": {
+    "en": "Berlin, Germany",
+    "he": "ברלין, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A German summit on building and earning from battery projects. Check the date, as the event site still shows an older edition.",
+    "he": "כנס גרמני על הקמת פרויקטי סוללות ועל ההכנסות מהם. כדאי לאמת את המועד, כי אתר האירוע עדיין מציג מהדורה קודמת."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-072",
+   "region": "europe",
+   "start": "2027-09-15",
+   "end": "2027-09-16",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Switzerland",
+    "he": "Solar & Storage Live Switzerland"
+   },
+   "city": {
+    "en": "Zurich, Switzerland",
+    "he": "ציריך, שווייץ"
+   },
+   "venue": {
+    "en": "Messe Zürich",
+    "he": "Messe Zürich"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A Swiss solar and storage show with a focus on the regional market.",
+    "he": "תערוכה שווייצרית לסולארי ולאגירה, עם דגש על השוק האזורי."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-119",
+   "region": "global",
+   "start": "2027-09-16",
+   "end": "2027-09-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Renewable Energy India Expo",
+    "he": "Renewable Energy India Expo"
+   },
+   "city": {
+    "en": "Greater Noida, India",
+    "he": "נוידה רבתי, הודו"
+   },
+   "venue": {
+    "en": "India Expo Mart",
+    "he": "India Expo Mart"
+   },
+   "organiser": {
+    "en": "Informa Markets",
+    "he": "Informa Markets"
+   },
+   "url": "https://www.renewableenergyindiaexpo.com/about-us",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "India’s large clean-energy show covering solar, storage, bioenergy and hydrogen.",
+    "he": "תערוכת האנרגיה הנקייה הגדולה של הודו: סולארי, אגירה, ביו־אנרגיה ומימן."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-073",
+   "region": "europe",
+   "start": "2027-09-20",
+   "end": "2027-09-24",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "EU PVSEC 2027",
+    "he": "EU PVSEC 2027"
+   },
+   "city": {
+    "en": "Freiburg, Germany",
+    "he": "פרייבורג, גרמניה"
+   },
+   "venue": {
+    "en": "Messe Freiburg",
+    "he": "Messe Freiburg"
+   },
+   "organiser": {
+    "en": "EU PVSEC / WIP",
+    "he": "EU PVSEC / WIP"
+   },
+   "url": "https://www.eupvsec.org/index.php/home/announcement-2027",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "Europe’s main scientific PV conference, from materials and cells to modules and whole systems. The exhibition runs 20 to 22 Sep.",
+    "he": "הכנס המדעי המרכזי של אירופה לפוטו־וולטאי, מחומרים ותאים ועד פאנלים ומערכות שלמות. התערוכה פתוחה בין 20 ל־22 בספטמבר."
+   },
+   "deadlines": [
+    {
+     "date": "2027-02-01",
+     "note": {
+      "en": "Abstracts due",
+      "he": "מועד אחרון להגשת תקצירים"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-120",
+   "region": "global",
+   "start": "2027-09-20",
+   "end": "2027-09-21",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Ethiopia",
+    "he": "Solar & Storage Live Ethiopia"
+   },
+   "city": {
+    "en": "Addis Ababa, Ethiopia",
+    "he": "אדיס אבבה, אתיופיה"
+   },
+   "venue": {
+    "en": "Addis International Convention Centre",
+    "he": "Addis International Convention Centre"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A solar and storage show for Ethiopia and nearby markets.",
+    "he": "תערוכה לסולארי ולאגירה באתיופיה ובשווקים הסמוכים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-074",
+   "region": "europe",
+   "start": "2027-09-21",
+   "end": "2027-09-23",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live UK / Grid Live",
+    "he": "Solar & Storage Live UK / Grid Live"
+   },
+   "city": {
+    "en": "Birmingham, UK",
+    "he": "ברמינגהם, בריטניה"
+   },
+   "venue": {
+    "en": "NEC",
+    "he": "NEC"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The UK’s big solar and storage show, held with a separate event on connecting to the grid.",
+    "he": "תערוכת הסולארי והאגירה הגדולה בבריטניה, לצד אירוע נפרד על חיבור לרשת."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-075",
+   "region": "europe",
+   "start": "2027-09-21",
+   "end": "2027-09-22",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "World Agri-Tech Innovation Summit London",
+    "he": "World Agri-Tech Innovation Summit London"
+   },
+   "city": {
+    "en": "London, UK",
+    "he": "לונדון, בריטניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Rethink Events / World Agri-Tech",
+    "he": "Rethink Events / World Agri-Tech"
+   },
+   "url": "https://www.worldagritechinnovation.com/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A farm-technology summit for food companies, growers and investors.",
+    "he": "כנס טכנולוגיה חקלאית לחברות מזון, למגדלים ולמשקיעים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-076",
+   "region": "europe",
+   "start": "2027-10-05",
+   "end": "2027-10-06",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "XIV Solar Forum (Foro Solar)",
+    "he": "XIV Solar Forum (Foro Solar)"
+   },
+   "city": {
+    "en": "Madrid, Spain",
+    "he": "מדריד, ספרד"
+   },
+   "venue": {
+    "en": "Gran Teatro CaixaBank Príncipe Pío",
+    "he": "Gran Teatro CaixaBank Príncipe Pío"
+   },
+   "organiser": {
+    "en": "UNEF Spanish PV association",
+    "he": "UNEF Spanish PV association"
+   },
+   "url": "https://www.unef.es/en/evento/xivforosolar",
+   "topics": [
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "The Spanish solar association’s yearly forum on the market and policy.",
+    "he": "הפורום השנתי של איגוד הסולארי הספרדי על השוק והמדיניות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-121",
+   "region": "global",
+   "start": "2027-10-06",
+   "end": "2027-10-08",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Smart Energy Week Tokyo Autumn / PV EXPO",
+    "he": "Smart Energy Week Tokyo Autumn / PV EXPO"
+   },
+   "city": {
+    "en": "Chiba, Japan",
+    "he": "צ׳יבה, יפן"
+   },
+   "venue": {
+    "en": "Makuhari Messe",
+    "he": "Makuhari Messe"
+   },
+   "organiser": {
+    "en": "RX Japan",
+    "he": "RX Japan"
+   },
+   "url": "https://www.wsew.jp/hub/en-gb.html",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The autumn edition of Japan’s energy week, with PV, storage and smart-grid shows.",
+    "he": "מהדורת הסתיו של שבוע האנרגיה היפני, עם תערוכות פוטו־וולטאי, אגירה ורשת חכמה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-077",
+   "region": "europe",
+   "start": "2027-10-12",
+   "end": "2027-10-13",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "AI Energy Summit",
+    "he": "AI Energy Summit"
+   },
+   "city": {
+    "en": "Berlin, Germany",
+    "he": "ברלין, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A conference on using AI to run energy systems. The programme has not been published yet.",
+    "he": "כנס על שימוש בבינה מלאכותית בניהול מערכות אנרגיה. התוכנית עוד לא פורסמה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-078",
+   "region": "europe",
+   "start": "2027-10-12",
+   "end": "2027-10-13",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Battery Asset Management Summit UK & Ireland",
+    "he": "Battery Asset Management Summit UK & Ireland"
+   },
+   "city": {
+    "en": "London, UK",
+    "he": "לונדון, בריטניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "A meeting for people running battery projects in Britain and Ireland.",
+    "he": "מפגש למפעילי פרויקטי סוללות בבריטניה ובאירלנד."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-122",
+   "region": "global",
+   "start": "2027-10-12",
+   "end": "2027-10-13",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Battery Asset Management Summit USA",
+    "he": "Battery Asset Management Summit USA"
+   },
+   "city": {
+    "en": "California, USA",
+    "he": "קליפורניה, ארצות הברית"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Media / Informa",
+    "he": "Solar Media / Informa"
+   },
+   "url": "https://www.solarmedia.co.uk/events/",
+   "topics": [
+    "storage"
+   ],
+   "summary": {
+    "en": "A meeting for people running battery projects in the US. The city has not been announced.",
+    "he": "מפגש למפעילי פרויקטי סוללות בארצות הברית. העיר עוד לא פורסמה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-079",
+   "region": "europe",
+   "start": "2027-10-13",
+   "end": "2027-10-14",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Italia",
+    "he": "Solar & Storage Live Italia"
+   },
+   "city": {
+    "en": "Verona, Italy",
+    "he": "ורונה, איטליה"
+   },
+   "venue": {
+    "en": "Veronafiere",
+    "he": "Veronafiere"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "An Italian solar and storage trade show.",
+    "he": "תערוכה איטלקית לסולארי ולאגירה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-080",
+   "region": "europe",
+   "start": "2027-10-13",
+   "end": "2027-10-14",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Paris",
+    "he": "Solar & Storage Live Paris"
+   },
+   "city": {
+    "en": "Paris, France",
+    "he": "פריז, צרפת"
+   },
+   "venue": {
+    "en": "Paris Le Bourget",
+    "he": "Paris Le Bourget"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A French solar and storage trade show.",
+    "he": "תערוכה צרפתית לסולארי ולאגירה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-123",
+   "region": "global",
+   "start": "2027-10-27",
+   "end": "2027-10-28",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "All Energy Australia",
+    "he": "All Energy Australia"
+   },
+   "city": {
+    "en": "Melbourne, Australia",
+    "he": "מלבורן, אוסטרליה"
+   },
+   "venue": {
+    "en": "Melbourne Convention and Exhibition Centre",
+    "he": "Melbourne Convention and Exhibition Centre"
+   },
+   "organiser": {
+    "en": "RX Australia",
+    "he": "RX Australia"
+   },
+   "url": "https://www.all-energy.com.au/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "Australia’s large clean-energy exhibition and conference, with grid and EV charging zones.",
+    "he": "תערוכה וכנס גדולים לאנרגיה נקייה באוסטרליה, עם אזורים לרשת ולטעינת רכבים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-081",
+   "region": "europe",
+   "start": "2027-11-04",
+   "end": "2027-11-05",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Quality of PV Systems and Battery Storage (Qualität von PV-Anlagen und Batteriespeichern)",
+    "he": "Quality of PV Systems and Battery Storage (Qualität von PV-Anlagen und Batteriespeichern)"
+   },
+   "city": {
+    "en": "Berlin, Germany",
+    "he": "ברלין, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A German technical conference on the build quality of solar systems and batteries.",
+    "he": "כנס טכני גרמני על איכות ההתקנה של מערכות סולאריות וסוללות."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-124",
+   "region": "global",
+   "start": "2027-11-07",
+   "end": "2027-11-09",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Solar & Storage Live Riyadh / Climatech Live",
+    "he": "Solar & Storage Live Riyadh / Climatech Live"
+   },
+   "city": {
+    "en": "Riyadh, Saudi Arabia",
+    "he": "ריאד, ערב הסעודית"
+   },
+   "venue": {
+    "en": "Riyadh Front Exhibition & Conference Centre",
+    "he": "Riyadh Front Exhibition & Conference Centre"
+   },
+   "organiser": {
+    "en": "Terrapinn",
+    "he": "Terrapinn"
+   },
+   "url": "https://solarandstoragelive.com/events/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A Saudi solar and storage show, useful for comparing desert projects and solar on buildings.",
+    "he": "תערוכה סעודית לסולארי ולאגירה, שימושית להשוואה עם פרויקטים במדבר וסולארי על מבנים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-125",
+   "region": "global",
+   "start": "2027-11-08",
+   "end": "2027-11-12",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "CIGRE International Symposium Bangkok",
+    "he": "CIGRE International Symposium Bangkok"
+   },
+   "city": {
+    "en": "Bangkok, Thailand",
+    "he": "בנגקוק, תאילנד"
+   },
+   "venue": {
+    "en": "Queen Sirikit National Convention Center",
+    "he": "Queen Sirikit National Convention Center"
+   },
+   "organiser": {
+    "en": "CIGRE; Thai National Committee",
+    "he": "CIGRE; Thai National Committee"
+   },
+   "url": "https://www.cigre.org/article/cigre-2027-international-symposium-in-bangkok-thailand-8-12-november-2027",
+   "topics": [
+    "storage",
+    "grid",
+    "research"
+   ],
+   "summary": {
+    "en": "A CIGRE technical symposium on grid stability, hybrid storage and batteries that help hold the grid steady.",
+    "he": "סימפוזיון טכני של CIGRE על יציבות הרשת, אגירה היברידית וסוללות שעוזרות לייצב את הרשת."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-082",
+   "region": "europe",
+   "start": "2027-11-14",
+   "end": "2027-11-20",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "AGRITECHNICA",
+    "he": "AGRITECHNICA"
+   },
+   "city": {
+    "en": "Hanover, Germany",
+    "he": "הנובר, גרמניה"
+   },
+   "venue": {
+    "en": "Hanover Exhibition Centre",
+    "he": "Hanover Exhibition Centre"
+   },
+   "organiser": {
+    "en": "DLG",
+    "he": "DLG"
+   },
+   "url": "https://agritechnica.com/en/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "The world’s largest farm machinery show, covering automation, precision farming and energy use on the farm.",
+    "he": "תערוכת המכונות החקלאיות הגדולה בעולם, כולל אוטומציה, חקלאות מדייקת וצריכת אנרגיה בחווה."
+   },
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "note": {
+      "en": "Exhibitor registration due (not for visitors)",
+      "he": "מועד אחרון להרשמת מציגים (לא למבקרים)"
+     }
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-126",
+   "region": "global",
+   "start": "2027-11-15",
+   "end": "2027-11-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "RE+ 27",
+    "he": "RE+ 27"
+   },
+   "city": {
+    "en": "Las Vegas, USA",
+    "he": "לאס וגאס, ארצות הברית"
+   },
+   "venue": {
+    "en": "Las Vegas Convention Center",
+    "he": "Las Vegas Convention Center"
+   },
+   "organiser": {
+    "en": "RE+ Events; SEIA and SEPA",
+    "he": "RE+ Events; SEIA and SEPA"
+   },
+   "url": "https://www.re-plus.com/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "North America’s biggest solar and storage show and conference.",
+    "he": "תערוכת וכנס הסולארי והאגירה הגדולים בצפון אמריקה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-083",
+   "region": "europe",
+   "start": "2027-11-16",
+   "end": "2027-11-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Enlit Europe",
+    "he": "Enlit Europe"
+   },
+   "city": {
+    "en": "Paris, France",
+    "he": "פריז, צרפת"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Enlit / Clarion Events",
+    "he": "Enlit / Clarion Events"
+   },
+   "url": "https://www.enlit.world/enlit-europe",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A power-sector summit and show on generation, networks and the digital tools that run them.",
+    "he": "כנס ותערוכה של משק החשמל על ייצור, רשתות והכלים הדיגיטליים שמנהלים אותן."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-084",
+   "region": "europe",
+   "start": "2027-11-16",
+   "end": "2027-11-18",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "GENERA",
+    "he": "GENERA"
+   },
+   "city": {
+    "en": "Madrid, Spain",
+    "he": "מדריד, ספרד"
+   },
+   "venue": {
+    "en": "IFEMA Madrid",
+    "he": "IFEMA Madrid"
+   },
+   "organiser": {
+    "en": "IFEMA Madrid; with IDAE support",
+    "he": "IFEMA Madrid; with IDAE support"
+   },
+   "url": "https://www.ifema.es/en/genera",
+   "topics": [
+    "pv"
+   ],
+   "summary": {
+    "en": "Spain’s energy and environment trade fair.",
+    "he": "תערוכת האנרגיה והסביבה של ספרד."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-085",
+   "region": "europe",
+   "start": "2027-11-24",
+   "end": "2027-11-25",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Forum Solar PLUS",
+    "he": "Forum Solar PLUS"
+   },
+   "city": {
+    "en": "Berlin, Germany",
+    "he": "ברלין, גרמניה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Conexio-PSE",
+    "he": "Conexio-PSE"
+   },
+   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A German solar industry conference on PV, storage and policy. The 2027 agenda is still pending.",
+    "he": "כנס של תעשיית הסולארי הגרמנית על פוטו־וולטאי, אגירה ומדיניות. התוכנית ל־2027 עוד לא פורסמה."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-127",
+   "region": "global",
+   "start": "2027-11-24",
+   "end": "2027-11-26",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Smart Energy Week Osaka",
+    "he": "Smart Energy Week Osaka"
+   },
+   "city": {
+    "en": "Osaka, Japan",
+    "he": "אוסקה, יפן"
+   },
+   "venue": {
+    "en": "INTEX Osaka",
+    "he": "INTEX Osaka"
+   },
+   "organiser": {
+    "en": "RX Japan",
+    "he": "RX Japan"
+   },
+   "url": "https://www.wsew.jp/hub/en-gb.html",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "The western Japan edition of the country’s renewable energy show.",
+    "he": "מהדורת מערב יפן של תערוכת האנרגיה המתחדשת היפנית."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-086",
+   "region": "europe",
+   "start": "2027-12-01",
+   "end": "2027-12-02",
+   "month": null,
+   "status": "confirmed",
+   "name": {
+    "en": "Sustainable Solutions Düsseldorf",
+    "he": "Sustainable Solutions Düsseldorf"
+   },
+   "city": {
+    "en": "Düsseldorf, Germany",
+    "he": "דיסלדורף, גרמניה"
+   },
+   "venue": {
+    "en": "Messe Düsseldorf",
+    "he": "Messe Düsseldorf"
+   },
+   "organiser": {
+    "en": "Sustainable Solutions Düsseldorf",
+    "he": "Sustainable Solutions Düsseldorf"
+   },
+   "url": "https://www.sustainablesolutionsduesseldorf.de/",
+   "topics": [
+    "pv",
+    "storage"
+   ],
+   "summary": {
+    "en": "A trade show for solar, home storage, EV charging and heat pumps, with practical seminars.",
+    "he": "תערוכה לסולארי, לאגירה ביתית, לטעינת רכבים ולמשאבות חום, עם סמינרים מעשיים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-022",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": "2027-05",
+   "status": "month",
+   "name": {
+    "en": "CIGRE International Conference / Symposium Jerusalem 2027",
+    "he": "כנס CIGRE ירושלים 2027"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "CIGRE Israel",
+    "he": "CIGRE ישראל"
+   },
+   "url": "https://en.cigre.org.il/the-main-conference/",
+   "topics": [
+    "grid",
+    "research"
+   ],
+   "summary": {
+    "en": "An international power-systems conference and exhibition hosted by CIGRE Israel. The organiser gives May 2027 but no exact days yet.",
+    "he": "כנס ותערוכה בינלאומיים על מערכות חשמל, בהובלת CIGRE ישראל. המארגן מציין מאי 2027, ללא ימים מדויקים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-024",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Agriculture and Climate conference",
+    "he": "כנס חקלאות ואקלים"
+   },
+   "city": {
+    "en": "Israel",
+    "he": "ישראל"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Research Center for Agriculture under Climate Change and partners",
+    "he": "המרכז לחקר החקלאות בתנאי שינוי אקלים ושותפים"
+   },
+   "url": "https://www.agri-climate.com/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D",
+   "topics": [
+    "agripv",
+    "research"
+   ],
+   "summary": {
+    "en": "A conference on how farming adapts to heat and drought. The last edition was in November 2026; no 2027 date yet.",
+    "he": "כנס על הסתגלות החקלאות לחום ולבצורת. המהדורה האחרונה נערכה בנובמבר 2026, ועדיין אין מועד ל־2027."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-025",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Agro Solar national conference",
+    "he": "כנס אגרו סולארי"
+   },
+   "city": {
+    "en": "Airport City (2026 venue)",
+    "he": "איירפורט סיטי (מקום הכנס ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Energety",
+    "he": "אנרג׳טי"
+   },
+   "url": "https://www.agropv.co.il/",
+   "topics": [
+    "agripv",
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "The national meeting on solar on farmland and farm roofs: licensing, storage and option deals. The last edition was on 23 Nov 2026.",
+    "he": "הכנס הארצי על סולארי בקרקע חקלאית ועל גגות חקלאיים: רישוי, אגירה וחוזי אופציה. המהדורה האחרונה נערכה ב־23 בנובמבר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-026",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Agro-Israel Avocado AgriPV day",
+    "he": "יום אבוקדו ואגרו־וולטאי של אגרו־ישראל"
+   },
+   "city": {
+    "en": "Kfar Vitkin (2026 venue)",
+    "he": "כפר ויתקין (מקום האירוע ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Agro-Israel",
+    "he": "אגרו־ישראל"
+   },
+   "url": "https://agro-israel.com/AvocadoConference",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A field day on avocado growing under solar structures. It ran on 16 Nov 2026; it is not yet known whether it will run again.",
+    "he": "יום שטח על גידול אבוקדו מתחת למבנים סולאריים. נערך ב־16 בנובמבר 2026, ועדיין לא ידוע אם יתקיים שוב."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-027",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Agro-Israel Yevul Si",
+    "he": "יבול שיא"
+   },
+   "city": {
+    "en": "Maayan Harod (2026 venue)",
+    "he": "מעיין חרוד (מקום האירוע ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Agro-Israel / Yevul Si",
+    "he": "אגרו־ישראל / יבול שיא"
+   },
+   "url": "https://agroisrael.co.il/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A field exhibition of practical farm technology. The last edition ran on 20 and 21 Oct 2026.",
+    "he": "תערוכת שטח של טכנולוגיות מעשיות לחקלאות. המהדורה האחרונה נערכה ב־20 וב־21 באוקטובר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-028",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "AgroMashov agricultural exhibition",
+    "he": "תערוכת אגרומשוב"
+   },
+   "city": {
+    "en": "Ofakim (2026 venue)",
+    "he": "אופקים (מקום התערוכה ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Mashov Group",
+    "he": "קבוצת משוב"
+   },
+   "url": "https://www.agromashovgroup.com/en/",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "Israel’s large farm-industry show, which had an agro-solar session in 2026. The last edition ran from 30 Nov to 1 Dec 2026.",
+    "he": "תערוכת החקלאות הגדולה בישראל, שכללה ב־2026 מושב על אגרו־סולארי. המהדורה האחרונה נערכה בין 30 בנובמבר ל־1 בדצמבר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-029",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "next2028",
+   "name": {
+    "en": "Eilat-Eilot International Renewable Energy Conference",
+    "he": "כנס אילת־אילות הבינלאומי לאנרגיה מתחדשת"
+   },
+   "city": {
+    "en": "Eilat",
+    "he": "אילת"
+   },
+   "venue": {
+    "en": "Dan Hotel",
+    "he": "מלון דן"
+   },
+   "organiser": {
+    "en": "Eilat-Eilot Renewable Energy",
+    "he": "כנס אילת־אילות לאנרגיה מתחדשת"
+   },
+   "url": "https://eilatenergy.org/",
+   "topics": [
+    "pv",
+    "grid"
+   ],
+   "summary": {
+    "en": "This conference is held every two years. The organiser lists the next one for 18 to 20 January 2028, so there is no 2027 edition.",
+    "he": "הכנס נערך אחת לשנתיים. לפי המארגן, הכנס הבא יתקיים בין 18 ל־20 בינואר 2028, ולכן אין מהדורה ב־2027."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-030",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Electricity & Energy annual conference",
+    "he": "כנס החשמל והאנרגיה השנתי"
+   },
+   "city": {
+    "en": "Eilat (2026 venue)",
+    "he": "אילת (מקום הכנס ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "SEEEI",
+    "he": "אגודת מהנדסי החשמל והאלקטרוניקה"
+   },
+   "url": "https://www.electricity2026.com/",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "The electrical engineers’ yearly conference and exhibition. The last edition ran from 10 to 14 Nov 2026.",
+    "he": "הכנס והתערוכה השנתיים של מהנדסי החשמל. המהדורה האחרונה נערכה בין 10 ל־14 בנובמבר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-031",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Energy & Business convention",
+    "he": "כנס אנרגיה ועסקים"
+   },
+   "city": {
+    "en": "Ramat Gan (2026 venue)",
+    "he": "רמת גן (מקום הכנס ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Eco Energy; Tachlit Conferences",
+    "he": "אקו אנרגיה; תכלית כנסים"
+   },
+   "url": "https://energy-convention.com/en/agenda/",
+   "topics": [
+    "pv",
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "A conference on power-sector reform, solar barriers, AgriPV pilots and storage. The last edition was on 14 Dec 2026.",
+    "he": "כנס על הרפורמה במשק החשמל, חסמים לסולארי, פיילוטים אגרו־וולטאיים ואגירה. המהדורה האחרונה נערכה ב־14 בדצמבר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-032",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Noga electricity sector conference",
+    "he": "כנס נגה למשק החשמל"
+   },
+   "city": {
+    "en": "Kfar Saba (2026 venue)",
+    "he": "כפר סבא (מקום הכנס ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Noga; Ortra",
+    "he": "נגה; אורטרה"
+   },
+   "url": "https://www.ortra.co.il/%D7%9C%D7%95%D7%97-%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
+   "topics": [
+    "storage",
+    "grid"
+   ],
+   "summary": {
+    "en": "The grid operator’s conference on connections, planning and storage. The first edition was on 22 Dec 2026.",
+    "he": "כנס מנהל המערכת על חיבורים, תכנון ואגירה. המהדורה הראשונה נערכה ב־22 בדצמבר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-033",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "PLANETech Week",
+    "he": "שבוע PLANETech"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "PLANETech",
+    "he": "PLANETech"
+   },
+   "url": "https://www.planetechweek.com/",
+   "topics": [
+    "grid"
+   ],
+   "summary": {
+    "en": "A climate-innovation week of meetings and workshops. The organiser says it returns in 2027 but has not given dates.",
+    "he": "שבוע של חדשנות אקלימית, עם פגישות וסדנאות. המארגן מודיע שיחזור ב־2027 אך עוד לא פרסם מועדים."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-034",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Regional AgriTech Summit (Western Negev)",
+    "he": "כנס האגריטק האזורי של מערב הנגב"
+   },
+   "city": {
+    "en": "Kibbutz Urim (2026 venue)",
+    "he": "קיבוץ אורים (מקום הכנס ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Hamitbah",
+    "he": "המטבח"
+   },
+   "url": "https://hamitbah.com/agritech-summit-2026",
+   "topics": [
+    "agripv"
+   ],
+   "summary": {
+    "en": "A regional meeting linking farm needs with technology and water. The last edition was on 24 Nov 2026.",
+    "he": "מפגש אזורי שמחבר בין צורכי החקלאים לטכנולוגיה ולמים. המהדורה האחרונה נערכה ב־24 בנובמבר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-035",
+   "region": "israel",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "Sde Boker Symposium on Solar Electricity Production",
+    "he": "סימפוזיון שדה בוקר לייצור חשמל סולארי"
+   },
+   "city": {
+    "en": "Sde Boker",
+    "he": "שדה בוקר"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Ben-Gurion National Solar Energy Center, BIDR",
+    "he": "המרכז הלאומי לאנרגיה סולארית ע״ש בן־גוריון, המכונים לחקר המדבר"
+   },
+   "url": "https://www.bgu.ac.il/en/u/sde-boker/bidr/institutes/sideer/departments/solar/25thsymposium/",
+   "topics": [
+    "agripv",
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "Ben-Gurion University’s solar research symposium, which covered agrophotovoltaics in 2026. The last edition ran from 17 to 19 Feb 2026.",
+    "he": "הסימפוזיון של אוניברסיטת בן־גוריון למחקר סולארי, שעסק ב־2026 גם באגרו־וולטאי. המהדורה האחרונה נערכה בין 17 ל־19 בפברואר 2026."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-087",
+   "region": "europe",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "6th Annual AgriVoltaics Europe",
+    "he": "6th Annual AgriVoltaics Europe"
+   },
+   "city": {
+    "en": "Europe, city not announced",
+    "he": "אירופה, העיר טרם פורסמה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Leadvent Group",
+    "he": "Leadvent Group"
+   },
+   "url": "https://www.leadventgrp.com/agriculture/agrivoltaics-europe",
+   "topics": [
+    "agripv",
+    "pv"
+   ],
+   "summary": {
+    "en": "A business forum on AgriPV policy, design and crop results. The 2026 edition ran in Stuttgart; 2027 dates are not out yet.",
+    "he": "פורום עסקי על מדיניות, תכנון ותוצאות יבול באגרו־וולטאי. מהדורת 2026 נערכה בשטוטגרט, ומועדי 2027 עוד לא פורסמו."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-088",
+   "region": "europe",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "bifiPV Workshop",
+    "he": "bifiPV Workshop"
+   },
+   "city": {
+    "en": "Ankara, Türkiye (2026 venue)",
+    "he": "אנקרה, טורקיה (מקום הסדנה ב־2026)"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "ISC Konstanz; Kalyon PV hosted 2026",
+    "he": "ISC Konstanz; Kalyon PV hosted 2026"
+   },
+   "url": "https://www.bifipv-workshop.com/welcomeankara26",
+   "topics": [
+    "pv",
+    "research"
+   ],
+   "summary": {
+    "en": "A research workshop on two-sided (bifacial) solar cells and modules. No 2027 dates yet.",
+    "he": "סדנת מחקר על תאים ופאנלים סולאריים דו־פניים. עדיין אין מועדים ל־2027."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ev-128",
+   "region": "global",
+   "start": null,
+   "end": null,
+   "month": null,
+   "status": "tba",
+   "name": {
+    "en": "National Solar Farm Summit (North America)",
+    "he": "National Solar Farm Summit (North America)"
+   },
+   "city": {
+    "en": "USA, city not announced",
+    "he": "ארצות הברית, העיר טרם פורסמה"
+   },
+   "venue": null,
+   "organiser": {
+    "en": "Solar Farm Summit",
+    "he": "Solar Farm Summit"
+   },
+   "url": "https://solarfarmsummit.com/about",
+   "topics": [
+    "agripv",
+    "pv"
+   ],
+   "summary": {
+    "en": "A US conference on AgriPV, land use and solar farms. The organiser says the next national edition is planned for 2027 or 2028.",
+    "he": "כנס אמריקאי על אגרו־וולטאי, שימושי קרקע וחוות סולאריות. לפי המארגן, המהדורה הארצית הבאה מתוכננת ל־2027 או ל־2028."
+   },
+   "deadlines": [],
+   "checked": "2026-12-30"
+  }
+ ]
+}

@@ -44,6 +44,17 @@ Edit **only `data/tender-calendar.json`** to update calendar dates. The initial 
 
 Regression tests: `node tests/tender-calendar.test.mjs` (Node 22+).
 
+## 2027 events calendar
+
+Routes: `/en/solar-events/` and `/he/solar-events/`. Solar, storage, grid and AgriPV conferences and exhibitions in Israel, Europe and worldwide, with region and topic filters (`?region=israel&topic=agripv`), a month-by-month chart and the next abstract and registration deadlines.
+
+Edit **only `data/events-2027.json`**. The seed is the Round 214 research file, with key dates checked against the organisers' pages on 30 December 2026. Each event needs a unique id, region (`israel`, `europe` or `global`), one or more topics (`agripv`, `pv`, `storage`, `grid`, `research`), bilingual name, city, organiser and summary written in SPFI's own words, the organiser's https page, and either `start`/`end` ISO dates or no dates with a status of `month`, `tba` or `next2028`. Use status `provisional` when the organiser has not confirmed a published date. Events move to "Already held" after their last day, Israel time. Update `snapshotDate` when the list is actually rechecked. Then rebuild the static pages and run the tests:
+
+```sh
+node scripts/build-events-calendar.mjs
+node tests/events-calendar.test.mjs
+```
+
 ## Home rooftop payback calculator
 
 Routes: `/en/rooftop-payback/` and `/he/rooftop-payback/`. Everything is calculated in the reader's browser; nothing typed is sent or stored.
