@@ -18,13 +18,13 @@ const W={
   award:'Award and next steps',sources:'Sources and method',noTime:'Time not stated',israel:'Israel time',superseded:'Superseded',replacedBy:'replaced by the date below',
   src:'Source',checked:'checked',notPrinted:'Date not printed; first seen',warn:'Always check the issuer’s latest notice before submitting.',issuer:'Issuer',ref:'Tender number',
   method:'SPFI reads each date and figure in the issuer’s own documents and gives the page or section. “Checked” is the day SPFI last read the source; it is not the day the document was issued. SPFI does not take bids, registrations or questions for the issuer.',
-  calendar:'All dates in the tenders calendar',lang:'עברית',other:'he',footer:'Independent, source-based reporting. The issuer is the authority on every date.',about:'About SPFI',methods:'Data and methods',skip:'Skip to content'},
+  calendar:'All dates in the tenders calendar',lang:'HE',langName:'עברית',other:'he',footer:'Independent, source-based reporting. The issuer is the authority on every date.',about:'About SPFI',methods:'Data and methods',skip:'Skip to content'},
  he:{home:'דף הבית',cal:'מכרזים ומועדים',caption:'מעקב מכרזים של SPFI — אינו אתר המפרסם',open:'פתוח להגשת הצעות',passed:'המועד המתוכנן חלף; לא אומתה זכייה',
   bidsDue:'הגשת הצעות עד',official:'המכרז והעדכונים באתר המפרסם',docs:'מסמכי המכרז הרשמיים',dates:'מועדים חשובים',bought:'מה נרכש במכרז',changes:'שינויים במכרז',
   award:'תוצאות המכרז והשלבים הבאים',sources:'מקורות ושיטת בדיקה',noTime:'שעה לא צוינה',israel:'שעון ישראל',superseded:'הוחלף',replacedBy:'הוחלף במועד שלהלן',
   src:'מקור',checked:'נבדק',notPrinted:'תאריך לא צוין; אותר ב־',warn:'לפני הגשה, יש לבדוק את ההודעה העדכנית באתר המפרסם.',issuer:'המפרסם',ref:'מספר המכרז',
   method:'SPFI קוראת כל מועד ונתון במסמכי המפרסם עצמו ומציינת את העמוד או הסעיף. ״נבדק״ הוא היום שבו SPFI קראה את המקור לאחרונה, ולא יום הוצאת המסמך. SPFI אינה מקבלת הצעות, הרשמות או שאלות עבור המפרסם.',
-  calendar:'כל המועדים בלוח המכרזים',lang:'English',other:'en',footer:'דיווח עצמאי ומבוסס מקורות. המפרסם הוא הסמכות הקובעת בכל הנוגע למועד.',about:'אודות SPFI',methods:'נתונים ושיטת עבודה',skip:'דילוג לתוכן'}};
+  calendar:'כל המועדים בלוח המכרזים',lang:'EN',langName:'English',other:'en',footer:'דיווח עצמאי ומבוסס מקורות. המפרסם הוא הסמכות הקובעת בכל הנוגע למועד.',about:'אודות SPFI',methods:'נתונים ושיטת עבודה',skip:'דילוג לתוכן'}};
 const srcLink=(t,id,lang)=>{const s=t.sources.find(x=>x.id===id);return s?`<a href="${esc(s.url)}" rel="noopener">${esc(s.name[lang])}</a>`:'';};
 function when(m,lang){const w=W[lang];const c=clock(m.datetime);
  return `<time datetime="${esc(m.datetime)}">${esc(day(m.datetime,lang))}</time>${c?`<span class="calendar-clock" dir="ltr">${c}</span>`:`<span class="calendar-unknown">${w.noTime}</span>`}`;}
@@ -64,7 +64,7 @@ function page(t,lang){
 <a class="skip" href="#main">${w.skip}</a>
 <header><div class="wrap header-row">
 <a class="brand" href="/${lang}/" aria-label="SPFI"><img class="brand-logo" src="/assets/brand/spfi-logo.svg" alt="SPFI" width="128" height="36"><small>SOLAR PLATFORM<br>FOR ISRAEL</small></a>
-<nav class="hub-nav" aria-label="${w.home}"><a href="/${lang}/">${w.home}</a><a href="/${lang}/tenders-deadlines/">${w.cal}</a><a href="/${o}/tenders/${t.slug}/" hreflang="${o}" lang="${o}">${w.lang}</a></nav></div></header>
+<nav class="hub-nav" aria-label="${w.home}"><a href="/${lang}/">${w.home}</a><a href="/${lang}/tenders-deadlines/">${w.cal}</a><a href="/${o}/tenders/${t.slug}/" hreflang="${o}" lang="${o}" aria-label="${w.langName}">${w.lang}</a></nav></div></header>
 <main id="main" class="wrap tender-main" tabindex="-1">
 <nav class="tender-crumbs" aria-label="${lang==='he'?'פירורי לחם':'Breadcrumb'}"><a href="/${lang}/">${w.home}</a> › <a href="/${lang}/tenders-deadlines/">${w.cal}</a> › <span aria-current="page">${esc(t.issuer[lang])} <bdi>${esc(num)}</bdi></span></nav>
 <section class="calendar-hero" aria-labelledby="tender-title"><span class="eyebrow">${w.caption}</span><h1 id="tender-title">${esc(title)}</h1>

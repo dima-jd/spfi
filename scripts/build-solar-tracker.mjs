@@ -183,7 +183,7 @@ const T={
   methodsH:'Method and sources',
   methods:[['Solar connections','Sum of all photovoltaic rows in the Electricity Authority register by recorded date of commercial operation. Size bands set by SPFI.','register'],['Storage','National total from the Authority\'s sector report; the 1,500 MW award from decision 70501; solar combined with storage from the register, shown as a stand-in; the battery floor from owners\' and installers\' pages for 28 named sites, a sample checked by SPFI; the end-2025 battery estimate from the Authority\'s June 2026 charts.','report'],['Tender awards','Awards that fix an amount of power, checked against the documents listed in SPFI\'s Dimona story and decision 70501.','dimona'],['AgriPV approvals','Approved site plans in the AGRO layer, by gazette publication date of the approval.','agro'],['Grid likelihood','Each AgriPV site plan outline matched to the area of the Israel Electric Corporation daytime high-voltage map it overlaps most; counts by district. Likelihood only, not capacity.','iecmap']],
   how:'When a new register edition is published, SPFI re-reads it and rebuilds the page. Later editions can change past months.',
-  related:'Related reading',nav:['Home','Solar in numbers','Tenders & deadlines','Search'],other:'עברית',
+  related:'Related reading',nav:['Home','Solar in numbers','Tenders & deadlines','Search'],other:'HE',otherName:'עברית',
   foot:'Independent, source-based reporting. Each official source is the authority for its own figures.'},
  he:{title:'מעקב הסולארי של ישראל',desc:'חיבורי סולארי חודשיים, אגירה, זכיות במכרזי המדינה ואישורי תוכניות אגרו־וולטאיות בישראל, מתוך הרשומות הרשמיות, עם המקור והתאריך של כל נתון.',
   eyebrow:'SPFI נתונים · ישראל',
@@ -201,7 +201,7 @@ const T={
   methodsH:'שיטה ומקורות',
   methods:[['חיבורי סולארי','סכום כל שורות הפוטו־וולטאי במרשם רשות החשמל לפי מועד ההפעלה המסחרית הרשום. טווחי הגודל נקבעו ב־SPFI.','register'],['אגירה','הסך הארצי מתוך דוח מצב המשק של הרשות; זכיית 1,500 המגה־ואט מתוך החלטה 70501; סולארי משולב אגירה מתוך המרשם, כמדד עקיף; רצפת הסוללות מדפי הבעלים והמתקינים ל־28 אתרים מזוהים, שמדגם מהם נבדק ב־SPFI; אומדן הסוללות לסוף 2025 מתוך הלוחות של הרשות מיוני 2026.','report'],['זכיות במכרזים','זכיות שקובעות כמות הספק, שנבדקו מול המסמכים שבכתבת דימונה של SPFI ומול החלטה 70501.','dimona'],['אישורי אגרו־וולטאיקה','תוכניות אתר מאושרות בשכבת AGRO, לפי מועד פרסום האישור ברשומות.','agro'],['סבירות לחיבור','גבולות כל תוכנית אתר אגרו־וולטאית הותאמו לאזור במפת חברת החשמל למתח גבוה בשעות היום שהיא חופפת לו יותר מכול; ספירה לפי מחוז. סבירות בלבד, לא קיבולת.','iecmap']],
   how:'כשמתפרסמת מהדורה חדשה של המרשם, SPFI קוראת אותה מחדש ובונה את העמוד מחדש. מהדורות מאוחרות יכולות לשנות חודשים קודמים.',
-  related:'לקריאה נוספת',nav:['דף הבית','סולארי במספרים','מכרזים ומועדים','חיפוש'],other:'EN',
+  related:'לקריאה נוספת',nav:['דף הבית','סולארי במספרים','מכרזים ומועדים','חיפוש'],other:'EN',otherName:'English',
   foot:'דיווח עצמאי מבוסס מקורות. כל מקור רשמי הוא הסמכות לנתונים שלו.'}};
 for(const lang of ['en','he']){
  const t=T[lang],o=lang==='en'?'he':'en',url=`https://spfi.co.il/${lang}/solar-tracker/`;
@@ -220,7 +220,7 @@ for(const lang of ['en','he']){
 <script type="application/ld+json" id="tracker-ld">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 </head><body class="tender-page tracker-page">
 <a class="skip" href="#main">${lang==='he'?'דילוג לתוכן':'Skip to content'}</a>
-<header><div class="wrap header-row"><a class="brand" href="/${lang}/" aria-label="SPFI"><img class="brand-logo" src="/assets/brand/spfi-logo.svg" alt="SPFI" width="128" height="36"><small>SOLAR PLATFORM<br>FOR ISRAEL</small></a><nav class="hub-nav" aria-label="${lang==='he'?'ניווט':'Navigation'}">${t.nav.map((n,i)=>`<a href="${navHref[i]}">${esc(n)}</a>`).join('')}<a href="/${o}/solar-tracker/" hreflang="${o}" lang="${o}">${t.other}</a></nav></div></header>
+<header><div class="wrap header-row"><a class="brand" href="/${lang}/" aria-label="SPFI"><img class="brand-logo" src="/assets/brand/spfi-logo.svg" alt="SPFI" width="128" height="36"><small>SOLAR PLATFORM<br>FOR ISRAEL</small></a><nav class="hub-nav" aria-label="${lang==='he'?'ניווט':'Navigation'}">${t.nav.map((n,i)=>`<a href="${navHref[i]}">${esc(n)}</a>`).join('')}<a href="/${o}/solar-tracker/" hreflang="${o}" lang="${o}" aria-label="${t.otherName}">${t.other}</a></nav></div></header>
 <main id="main" class="wrap tender-main tracker-main" tabindex="-1">
 <section class="calendar-hero tracker-hero"><span class="eyebrow">${esc(t.eyebrow)}</span><h1>${esc(t.title)}</h1><p>${esc(t.lede)}</p>
 <ul class="tracker-meta"><li>${esc(t.updated)}: <time datetime="${src.checkedDate}">${esc(lang==='he'?heDate(src.checkedDate):enDate(src.checkedDate))}</time></li><li>${esc(t.edition)}</li><li><a href="/data/solar-tracker.json">${esc(t.data)}</a></li><li><a href="${lang==='he'?'https://agripv.spfi.co.il/he/':'https://agripv.spfi.co.il/plans/'}">${lang==='he'?'אטלס האגרו־וולטאי — רשומות תכנון לפי יישוב ומחוז':'AgriPV atlas: planning records by place and district'}</a></li></ul></section>
