@@ -2693,18 +2693,188 @@ Object.assign(assignments, {
   "home-solar-battery-guide": null
 });
 
-// 30 December stories: text-only until licensed photos are supplied
+// 30 December stories: licensed photos from SPFI researcher round 216, checked 30 Dec 2026; captions say which are illustrative
+Object.assign(photos, {
+  "r218-urban-rural-heggelbach": {
+    "src": "./assets/photos/r218-urban-rural-heggelbach.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_1.jpg",
+    "credit": "Tobi Kellner",
+    "alt": {
+      "en": "Raised solar panel rows over farmland at the Heggelbach agrivoltaic pilot, Germany",
+      "he": "שורות פאנלים סולאריים מוגבהות מעל שטח חקלאי במתקן הניסוי האגרו־וולטאי בהגלבך, גרמניה"
+    },
+    "note": {
+      "en": "Heggelbach agrivoltaic pilot, Germany, 2020. Illustrative: not the Massachusetts farm in the story.",
+      "he": "מתקן הניסוי האגרו־וולטאי בהגלבך, גרמניה, 2020. צילום להמחשה: לא החווה במסצ׳וסטס שבכתבה."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 4.0; File:Agrivoltaics pilot plant at Heggelbach Farm in Germany 1.jpg, own work 23 Jul 2020; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-sirta-agrivoltaic-site": {
+    "src": "./assets/photos/r218-sirta-agrivoltaic-site.jpg",
+    "w800": true,
+    "sourceUrl": "https://doi.org/10.1016/j.nexus.2026.100680",
+    "credit": "Vernier et al., Energy Nexus (2026), Fig. 2",
+    "alt": {
+      "en": "Aerial view of the SIRTA agrivoltaic plot, with four rows of panels beside an open control plot and measuring points marked in red",
+      "he": "מבט מהאוויר על חלקת הניסוי האגרו־וולטאית ב־SIRTA, עם ארבע שורות פאנלים לצד חלקת ביקורת פתוחה ונקודות מדידה מסומנות באדום"
+    },
+    "note": {
+      "en": "The SIRTA trial plot near Paris, from the study (Fig. 2): the panel zone and the control zone, with measuring points in red. Cropped by SPFI.",
+      "he": "חלקת הניסוי ב־SIRTA ליד פריז, מתוך המחקר (איור 2): אזור הפאנלים ואזור הביקורת, ונקודות המדידה באדום. נחתך על ידי SPFI."
+    },
+    "platform": "Energy Nexus (Elsevier), open access",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY 4.0; Fig. 2 of the open-access article, CC BY 4.0; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-sheep-rossleben": {
+    "src": "./assets/photos/r218-sheep-rossleben.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_under_solar_panels_1.jpg",
+    "credit": "Aschroet",
+    "alt": {
+      "en": "Sheep grazing among rows of solar panels on grassland",
+      "he": "כבשים רועות בין שורות פאנלים סולאריים בשטח עשב"
+    },
+    "note": {
+      "en": "Sheep at a solar plant in Rossleben, Germany, November 2025. Illustrative: not the Cornell trial sites.",
+      "he": "כבשים במתקן סולארי ברוסלבן, גרמניה, נובמבר 2025. צילום להמחשה: לא אתרי הניסוי של קורנל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC0 1.0; File:Sheep under solar panels 1.jpg, own work 30 Nov 2025; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-kressbronn-orchard": {
+    "src": "./assets/photos/r218-kressbronn-orchard.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agri-PV-Anlage_Kressbronn.jpg",
+    "credit": "Lisamiri",
+    "alt": {
+      "en": "Apple trees in rows under raised solar panels near Kressbronn, Germany",
+      "he": "עצי תפוח בשורות מתחת לפאנלים סולאריים מוגבהים ליד קרסברון, גרמניה"
+    },
+    "note": {
+      "en": "Solar panels over an orchard near Kressbronn, Germany, 2022. Illustrative: not a project discussed at the Bordeaux forum.",
+      "he": "פאנלים סולאריים מעל מטע ליד קרסברון, גרמניה, 2022. צילום להמחשה: לא פרויקט שנדון בפורום בבורדו."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 4.0; File:Agri-PV-Anlage Kressbronn.jpg, own work 13 Aug 2022; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-tesvolt-rheineck": {
+    "src": "./assets/photos/r218-tesvolt-rheineck.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesvolt_battery_energy_storage_system_Rheineck.jpg",
+    "credit": "Kecko",
+    "alt": {
+      "en": "White battery storage containers on a gravel site with a green hill behind",
+      "he": "מכולות לבנות של אגירת סוללות באתר חצץ ומאחוריהן גבעה ירוקה"
+    },
+    "note": {
+      "en": "A 5 MW, 6.24 MWh battery at Rheineck, Switzerland, June 2024. Illustrative: not a Chinese project.",
+      "he": "סוללה של 5 מגה־ואט ו־6.24 מגה־ואט־שעה בריינק, שווייץ, יוני 2024. צילום להמחשה: לא פרויקט סיני."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY 2.0; File:Tesvolt battery energy storage system Rheineck.jpg, Flickr upload reviewed on Commons; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-ashalim-complex": {
+    "src": "./assets/photos/r218-ashalim-complex.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashalim_Power_Station.jpg",
+    "credit": "Mussi Katz",
+    "alt": {
+      "en": "A solar tower glowing above mirror fields in the desert near Ashalim, Israel",
+      "he": "מגדל סולארי זוהר מעל שדות מראות במדבר ליד אשלים, ישראל"
+    },
+    "note": {
+      "en": "The solar tower at Ashalim in the Negev, Israel, September 2022. Israeli comparison: not the Gonghe plant in Qinghai, and not Plot A, the trough plant with molten salt.",
+      "he": "מגדל השמש באשלים בנגב, ישראל, ספטמבר 2022. השוואה ישראלית: לא תחנת גונגחה בצ׳ינגחאי, וגם לא מגרש A, תחנת השקתות עם המלח המותך."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC0 1.0; File:Ashalim Power Station.jpg, Flickr upload reviewed on Commons 16 Dec 2022; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-farm-biogas-reactors": {
+    "src": "./assets/photos/r218-farm-biogas-reactors.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farm-scale_biogas_reactors_(3092936939).jpg",
+    "credit": "SuSanA Secretariat",
+    "alt": {
+      "en": "A covered farm biogas digester inside a barn",
+      "he": "מעכל ביוגז מכוסה בתוך מבנה חווה"
+    },
+    "note": {
+      "en": "Farm-scale biogas digesters in Bavaria, Germany, 2008. Illustrative: not the laboratory reactors in the study.",
+      "he": "מעכלי ביוגז בקנה מידה של חווה בבוואריה, גרמניה, 2008. צילום להמחשה: לא כורי המעבדה שבמחקר."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY 2.0; File:Farm-scale biogas reactors (3092936939).jpg, Flickr upload reviewed on Commons 1 Nov 2014; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-astonfield-jhansi": {
+    "src": "./assets/photos/r218-astonfield-jhansi.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astonfield-UttarPradesh-2MW-SolarPlant.jpg",
+    "credit": "Citizenmj",
+    "alt": {
+      "en": "Rows of solar panels at dusk at a plant in Jhansi, India",
+      "he": "שורות פאנלים סולאריים בשעת דמדומים בתחנה בג׳אנסי, הודו"
+    },
+    "note": {
+      "en": "A 2 MW solar plant at Jhansi, Uttar Pradesh, India, 2013. Illustrative: not part of the portfolio in the first brief.",
+      "he": "תחנה סולארית של 2 מגה־ואט בג׳אנסי, אוטר פרדש, הודו, 2013. צילום להמחשה: לא חלק מהפרויקטים במבזק הראשון."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 3.0; File:Astonfield-UttarPradesh-2MW-SolarPlant.jpg, own work 28 Jan 2013; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  },
+  "r218-fohren-battery-park": {
+    "src": "./assets/photos/r218-fohren-battery-park.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batteriespeicher-Park_F%C3%B6hren_20251010.jpg",
+    "credit": "P170",
+    "alt": {
+      "en": "Aerial view of battery storage units and site cabins at a park under construction beside a road",
+      "he": "מבט מהאוויר על יחידות אגירת סוללות ומבני אתר בפארק בבנייה לצד כביש"
+    },
+    "note": {
+      "en": "A battery storage park at Föhren, Germany, October 2025. Illustrative: not the Eppingen-Zimmerberg site. Cropped by SPFI.",
+      "he": "פארק אגירת סוללות בפורן, גרמניה, אוקטובר 2025. צילום להמחשה: לא האתר באפינגן־צימרברג. נחתך על ידי SPFI."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 4.0; File:Batteriespeicher-Park Föhren 20251010.jpg, own work 10 Oct 2025; licence page read 30 Dec 2026 from the copy saved by SPFI's researcher; cropped to 16:9 and resized for the web."
+  }
+});
 Object.assign(assignments, {
-  "agrivoltaics-urban-rural-divide": null,
-  "sirta-agrivoltaic-airflow-microclimate": null,
-  "cornell-sheep-density-solar-insects": null,
-  "agrivoltaics-financing-bordeaux-forum": null,
-  "china-battery-plan-2030-targets": null,
-  "panasonic-perovskite-glass-nagahama-2029": null,
-  "jinko-q3-2026-shipments-margin": null,
-  "rice-znbtca-soft-mof-electrolyte": null,
-  "gonghe-pv-csp-hybrid-qinghai": null,
-  "pig-farm-biogas-carbon-felt-study": null,
-  "world-energy-briefs-november-december-2026": null,
-  "germany-hybrid-ppa-eppingen-zimmerberg": null
+  "agrivoltaics-urban-rural-divide": "r218-urban-rural-heggelbach",
+  "sirta-agrivoltaic-airflow-microclimate": "r218-sirta-agrivoltaic-site",
+  "cornell-sheep-density-solar-insects": "r218-sheep-rossleben",
+  "agrivoltaics-financing-bordeaux-forum": "r218-kressbronn-orchard",
+  "china-battery-plan-2030-targets": "r218-tesvolt-rheineck",
+  "gonghe-pv-csp-hybrid-qinghai": "r218-ashalim-complex",
+  "pig-farm-biogas-carbon-felt-study": "r218-farm-biogas-reactors",
+  "world-energy-briefs-november-december-2026": "r218-astonfield-jhansi",
+  "germany-hybrid-ppa-eppingen-zimmerberg": "r218-fohren-battery-park"
 });

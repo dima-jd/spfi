@@ -2685,7 +2685,29 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-battery-cell.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "A blue cylindrical lithium-ion battery pack with a printed label and wires",
+          "he": "מארז סוללת ליתיום־יון גלילית כחולה עם תווית מודפסת וחוטים"
+        },
+        "caption": {
+          "en": "A lithium-ion battery pack made in China, 2022. Illustrative: not a grid storage product in the plan.",
+          "he": "מארז סוללת ליתיום־יון מתוצרת סין, 2022. צילום להמחשה: לא מוצר אגירה לרשת שבתוכנית."
+        },
+        "credit": "Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philips_BT6000A-12_-_Lithium_Ion_Battery_ICR18650-9168.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; licence page read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 667,
+        "height": 1000,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "china-four-solar-plants-sea-mine-desert",
@@ -3130,7 +3152,29 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-sheep-la-ola.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Sheep lying in long grass under tilted solar panels",
+          "he": "כבשים שוכבות בעשב גבוה מתחת לפאנלים סולאריים משופעים"
+        },
+        "caption": {
+          "en": "Sheep under the La Ola solar farm on Lanai, Hawaii, 2011. Illustrative: not the Cornell trial.",
+          "he": "כבשים מתחת לחוות השמש לה אולה בלנאי, הוואי, 2011. צילום להמחשה: לא ניסוי קורנל."
+        },
+        "credit": "Merrill Smith / U.S. Department of Energy, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_living_under_La_Ola_Solar_Farm_on_Lanai_Hawaii.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain (US government work) on Wikimedia Commons; licence page read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 1051,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "counting-agripv-register-122-plans",
@@ -4850,7 +4894,7 @@
         "The salt is the point. Hot salt is stored and later used to make steam for a turbine, so the tower can generate after sunset, when demand is still high. The plant has eight hours of thermal storage, for the 100 MW unit, not for the whole gigawatt. A 20 MW electric heater lets the plant turn surplus electricity from the panels into stored heat instead of wasting it.",
         "PowerChina forecasts about 2.2 billion kWh a year sent to the grid, saving about 690,000 tonnes of standard coal and 2.07 million tonnes of CO₂. These are forecasts, not measured output. The 1 GW is the sum of two nameplate ratings, not a promise of 1 GW day and night.",
         "The site already had two towers. China's north-west energy regulator says the new tower stands beside a 50 MW solar thermal plant at Gonghe and the 100 MW second phase of another project, making a base with three towers. China still plans for more: a national policy decision of December 2025 aims for about 15 GW of concentrated solar power by 2030, a target, not a proof of cost.",
-        "Israel has its own molten-salt plant, of a different kind. At Ashalim in the Negev, Plot A uses parabolic troughs, not a tower, and stores heat in molten salt for about four and a half hours; its contracted capacity is 121 MW. A new solar and battery plant is being built inside the Ashalim site, which the Electricity Authority's licence table lists at 80 MW with 462.8 MWh of storage. That plant stores electricity in batteries, while Gonghe heats salt with surplus solar power.",
+        "Israel has its own molten-salt plant, of a different kind. At Ashalim in the Negev, Plot A uses parabolic troughs, not a tower, and stores heat in molten salt for about four and a half hours; its contracted capacity is 121 MW. In May 2025 the Accountant General published a plan to add about 105 MW of panels and about 420 MWh of batteries inside Plot A's site, with up to 80 MW sent to the grid; that is an intended purchase, not a working plant. That plan stores electricity in batteries, while Gonghe heats salt with surplus solar power.",
         "What SPFI does not know yet: how much the Gonghe plant actually generates in its first year and at what hours; what its electricity costs; and how often the electric heater runs."
       ],
       "he": [
@@ -4859,7 +4903,7 @@
         "המלח הוא העיקר. המלח החם נאגר ומשמש אחר כך להפקת קיטור לטורבינה, כך שהמגדל יכול לייצר חשמל אחרי השקיעה, כשהביקוש עדיין גבוה. לתחנה יש שמונה שעות של אגירת חום, ליחידה של 100 מגה־ואט ולא לכל הג׳יגה־ואט. גוף חימום חשמלי של 20 מגה־ואט מאפשר להפוך עודפי חשמל מהפאנלים לחום אגור במקום לבזבז אותם.",
         "PowerChina צופה כ־2.2 מיליארד קוט״ש בשנה שיוזרמו לרשת, חיסכון של כ־690,000 טון פחם תקני ו־2.07 מיליון טון CO₂. אלה תחזיות ולא תפוקה מדודה. הג׳יגה־ואט הוא סכום של שני הספקים נקובים, לא הבטחה לג׳יגה־ואט ביום ובלילה.",
         "באתר כבר עמדו שני מגדלים. לפי רשות האנרגיה של צפון־מערב סין, המגדל החדש ניצב לצד תחנה תרמו־סולארית של 50 מגה־ואט בגונגחה ולצד השלב השני, של 100 מגה־ואט, של פרויקט אחר, וכך נוצר בסיס עם שלושה מגדלים. סין עוד מתכננת יותר: החלטת מדיניות לאומית מדצמבר 2025 מכוונת לכ־15 ג׳יגה־ואט של אנרגיה סולארית מרוכזת עד 2030, יעד ולא הוכחה לעלות.",
-        "גם לישראל יש תחנה עם מלח מותך, מסוג אחר. באשלים שבנגב, מגרש A משתמש בשקתות פרבוליות ולא במגדל, ואוגר חום במלח מותך לכארבע וחצי שעות; ההספק החוזי שלו 121 מגה־ואט. בתוך אתר אשלים נבנה מתקן סולארי חדש עם סוללות, שטבלת הרישיונות של רשות החשמל מציינת ב־80 מגה־ואט ו־462.8 מגה־ואט־שעה של אגירה. המתקן הזה אוגר חשמל בסוללות, ואילו בגונגחה מחממים מלח בעודפי חשמל סולארי.",
+        "גם לישראל יש תחנה עם מלח מותך, מסוג אחר. באשלים שבנגב, מגרש A משתמש בשקתות פרבוליות ולא במגדל, ואוגר חום במלח מותך לכארבע וחצי שעות; ההספק החוזי שלו 121 מגה־ואט. במאי 2025 פרסם החשב הכללי כוונה להוסיף בתוך אתר מגרש A כ־105 מגה־ואט של פאנלים וכ־420 מגה־ואט־שעה של סוללות, עם הזרמה של עד 80 מגה־ואט לרשת; זו כוונת רכש ולא מתקן פועל. התוכנית הזאת אוגרת חשמל בסוללות, ואילו בגונגחה מחממים מלח בעודפי חשמל סולארי.",
         "מה SPFI עוד לא יודעת: כמה חשמל תייצר תחנת גונגחה בפועל בשנתה הראשונה ובאילו שעות; כמה עולה החשמל שלה; וכמה פעמים יפעל גוף החימום החשמלי."
       ]
     },
@@ -4886,12 +4930,38 @@
         "name": "NDRC and NEA — decision 1645 on solar thermal power, 23 Dec 2025: about 15 GW by 2030 (Chinese)"
       },
       {
+        "url": "https://mr.gov.il/ilgstorefront/he/p/4000602869",
+        "name": "Accountant General — notice of intent, Ashalim Plot A solar and storage addition, 26 May 2025 (Hebrew)"
+      },
+      {
         "url": "https://spfi.co.il/en/article-ashalim-megalim-mirrors-to-steam/",
         "name": "SPFI — Ashalim: Israel's mirror plants, the solar fields beside them and what comes next"
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-ashalim-tower.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A tall solar tower with a glowing receiver between power line pylons",
+          "he": "מגדל סולארי גבוה עם קולט זוהר בין עמודי חשמל"
+        },
+        "caption": {
+          "en": "The solar tower at Ashalim (Plot B), July 2019. Plot A, the molten-salt plant, uses troughs and is not shown.",
+          "he": "מגדל השמש באשלים (מגרש B), יולי 2019. מגרש A, התחנה עם המלח המותך, משתמש בשקתות ואינו מופיע בתמונה."
+        },
+        "credit": "Mussi Katz / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashalim_Power_Station_close.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; licence page read 30 Dec 2026; resized by SPFI's researcher to 3600 px, then for the web"
+        },
+        "width": 1400,
+        "height": 933,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "google-minnesota-iron-air-battery-100-hours",
@@ -10145,7 +10215,29 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-ae-solar-factory.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Aerial view of large blue-roofed factory buildings beside green fields",
+          "he": "מבט מהאוויר על מבני מפעל גדולים עם גגות כחולים לצד שדות ירוקים"
+        },
+        "caption": {
+          "en": "A solar module factory in China run by AE Solar, 2017. Illustrative: not a Jinko factory.",
+          "he": "מפעל מודולים סולאריים בסין של AE Solar, 2017. צילום להמחשה: לא מפעל של ג׳ינקו."
+        },
+        "credit": "AE Solar / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AE_Solar_Factory_in_China.png",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons (permission confirmed by the copyright holder by e-mail to Wikimedia); licence page read by SPFI's researcher on 30 Dec 2026; converted to JPEG for the web"
+        },
+        "width": 1000,
+        "height": 424,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "ketura-solar-cleaning-service",
@@ -12093,7 +12185,29 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-perovskite-specific.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A gloved hand holding a small dark perovskite solar module in front of lab equipment",
+          "he": "יד בכפפה מחזיקה מודול סולארי פרובסקיט כהה וקטן מול ציוד מעבדה"
+        },
+        "caption": {
+          "en": "A research-scale perovskite module made at SPECIFIC in Wales. Illustrative: not a Panasonic product.",
+          "he": "מודול פרובסקיט בקנה מידה מחקרי שנוצר ב־SPECIFIC בוויילס. צילום להמחשה: לא מוצר של פנסוניק."
+        },
+        "credit": "Nejaby / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_Module_SPECIFIC.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read from the Commons page saved by SPFI's researcher on 30 Dec 2026; otherwise unchanged"
+        },
+        "width": 1000,
+        "height": 564,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "pears-under-solar-canopies",
@@ -12882,7 +12996,29 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-ornl-coin-battery.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A researcher in purple gloves holds up a coin-sized battery next to a coin",
+          "he": "חוקר בכפפות סגולות מחזיק סוללה בגודל מטבע לצד מטבע"
+        },
+        "caption": {
+          "en": "A coin-sized all-solid lithium-sulfur battery at Oak Ridge National Laboratory, 2013. Illustrative: not the Rice zinc experiment.",
+          "he": "סוללת ליתיום־גופרית מוצקה בגודל מטבע במעבדה הלאומית אוק רידג׳, 2013. צילום להמחשה: לא ניסוי האבץ של רייס."
+        },
+        "credit": "Oak Ridge National Laboratory / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:All-solid_lithium-sulfur_battery_(8977837834).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; licence page read 30 Dec 2026; Commons-resized copy, otherwise unchanged"
+        },
+        "width": 960,
+        "height": 658,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "rooftop-rates-germany-israel-2027",
@@ -13929,7 +14065,29 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-sirta-instruments.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Two photographs side by side of sonic anemometers, radiometers and soil moisture sensors under the panels and in the control plot",
+          "he": "שני תצלומים זה לצד זה של מדי רוח קוליים, מדי קרינה וחיישני לחות קרקע מתחת לפאנלים ובחלקת הביקורת"
+        },
+        "caption": {
+          "en": "Instruments at SIRTA under the panels (left) and in the open control plot (right), from the study (Fig. 3).",
+          "he": "מכשירי המדידה ב־SIRTA מתחת לפאנלים (משמאל) ובחלקת הביקורת הפתוחה (מימין), מתוך המחקר (איור 3)."
+        },
+        "credit": "Vernier et al., Energy Nexus (2026), Fig. 3, CC BY 4.0",
+        "sourceUrl": "https://doi.org/10.1016/j.nexus.2026.100680",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0, Fig. 3 of the open-access article; licence read from the saved article page 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 476,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "small-modular-reactors-reality-check-israel-2026",
@@ -20502,7 +20660,71 @@
       }
     ],
     "glossary": [],
-    "images": []
+    "images": [
+      {
+        "src": "/assets/photos/r218-dunhuang-pv.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A wide desert plain covered with solar panels under a pale sky, with a pylon on the right",
+          "he": "מישור מדברי רחב מכוסה פאנלים סולאריים תחת שמיים בהירים, ועמוד חשמל מימין"
+        },
+        "caption": {
+          "en": "A solar field at Dunhuang, Gansu, China, 2013. Illustrative: not linked to the draft law.",
+          "he": "שדה סולארי בדונהואנג, גאנסו, סין, 2013. צילום להמחשה: אין קשר להצעת החוק."
+        },
+        "credit": "Popolon / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunhuang.champs.de.panneaux.solaires.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; licence page read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 927,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r218-senoko-wte.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "An industrial waste-to-energy plant with tall chimneys across the water",
+          "he": "מתקן תעשייתי להשבת אנרגיה מפסולת עם ארובות גבוהות מעבר למים"
+        },
+        "caption": {
+          "en": "The Senoko waste-to-energy plant in Singapore, December 2025. Illustrative: not a Philippine project.",
+          "he": "מתקן השבת האנרגיה מפסולת בסנוקו, סינגפור, דצמבר 2025. צילום להמחשה: לא פרויקט בפיליפינים."
+        },
+        "credit": "MapStaringEnthusiast / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senoko.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; licence page read 30 Dec 2026; otherwise unchanged"
+        },
+        "width": 1222,
+        "height": 686,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r218-daesan-hydrogen.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A speaker at a podium at the opening ceremony of a hydrogen fuel cell power plant",
+          "he": "דובר על במה בטקס פתיחת תחנת כוח של תאי דלק מימניים"
+        },
+        "caption": {
+          "en": "The opening of the Daesan hydrogen fuel cell power plant, South Korea, July 2020. Illustrative: not the 2026 auction.",
+          "he": "פתיחת תחנת הכוח של תאי הדלק המימניים בדאסאן, דרום קוריאה, יולי 2020. צילום להמחשה: לא המכרז של 2026."
+        },
+        "credit": "Chungcheongnam-do Energy Division / Wikimedia Commons, KOGL Type 1",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daesan_Hydrogen_Fuel_Cell_Power_Plant_Completion_Ceremony_20200728_(03).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Korea Open Government Licence Type 1 (attribution, commercial reuse allowed) on Wikimedia Commons and on the Chungcheongnam-do government original; licence pages read 30 Dec 2026; resized for the web, otherwise unchanged"
+        },
+        "width": 1400,
+        "height": 955,
+        "w800": true
+      }
+    ]
   },
   {
     "id": "wuhan-library-longi-curved-roof",
