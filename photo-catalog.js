@@ -17,8 +17,8 @@ export const photos={
     "sourceUrl": "https://unsplash.com/photos/a-man-on-a-roof-Q8V1EEvnJgk",
     "credit": "Raze Solar",
     "alt": {
-      "en": "A worker on a rooftop",
-      "he": "עובד על גג"
+      "en": "A worker in high-visibility clothing installs solar panels on a sloping house roof",
+      "he": "עובד בלבוש בולט מתקין פאנלים סולאריים על גג בית משופע"
     },
     "license": "https://unsplash.com/license",
     "checkedAt": "2026-09-21",
@@ -53,8 +53,8 @@ export const photos={
     "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-solar-panel-on-a-building-2SfssudtyIA",
     "credit": "Benjamin Jopen",
     "alt": {
-      "en": "A close view of solar panels",
-      "he": "מבט מקרוב על לוחות סולאריים"
+      "en": "A close-up of dark photovoltaic panels reflecting light and sky",
+      "he": "תקריב של פאנלים פוטו־וולטאיים כהים המשקפים אור ושמיים"
     },
     "license": "https://unsplash.com/license",
     "checkedAt": "2026-09-21",
@@ -65,8 +65,8 @@ export const photos={
     "sourceUrl": "https://unsplash.com/photos/black-solar-panels-on-green-grass-field-during-daytime-IwY-27ceRCA",
     "credit": "Raphael Cruz",
     "alt": {
-      "en": "Solar panels above grass",
-      "he": "לוחות סולאריים מעל דשא"
+      "en": "Aerial view of a large ground-mounted solar array surrounded by green fields",
+      "he": "מבט מהאוויר על מערך סולארי קרקעי גדול המוקף בשדות ירוקים"
     },
     "license": "https://unsplash.com/license",
     "checkedAt": "2026-09-21",
@@ -149,8 +149,8 @@ export const photos={
     "sourceUrl": "https://unsplash.com/photos/red-tomato-on-gray-concrete-surface-OlXUUQedQyM",
     "credit": "Avin CP",
     "alt": {
-      "en": "Red tomatoes",
-      "he": "עגבניות אדומות"
+      "en": "One ripe red tomato with a green stem on a grey surface",
+      "he": "עגבנייה אדומה בשלה עם גבעול ירוק על משטח אפור"
     },
     "license": "https://unsplash.com/license",
     "checkedAt": "2026-09-21",
@@ -537,8 +537,8 @@ Object.assign(photos, {
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels,_wheat_sheaves_and_an_expanse_of_country_side_-_geograph.org.uk_-_8102467.jpg",
     "credit": "Roger A Smith",
     "alt": {
-      "en": "Wheat sheaves in a field next to solar panels",
-      "he": "אלומות חיטה בשדה לצד פאנלים סולאריים"
+      "en": "Green fields with rows of solar panels visible in the middle distance",
+      "he": "שדות ירוקים ושורות פאנלים סולאריים הנראות במרחק בינוני"
     },
     "platform": "Wikimedia Commons",
     "license": "CC BY-SA 2.0",
@@ -2882,4 +2882,90 @@ Object.assign(assignments, {
 // Year-end column, 30 Dec 2026: text-only until licensed photos are supplied
 Object.assign(assignments, {
   "a-year-of-solar-paper-trails": null
+});
+
+// Hebrew-first guides, 30 Dec 2026: licensed photos from SPFI researcher round 230; illustrative
+Object.assign(photos, {
+  "r230-storage-tesvolt-containers": {
+    "src": "./assets/photos/r230-storage-tesvolt-containers.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesvolt_Batteriespeicher_in_Container.jpg",
+    "credit": "Tomás Freres",
+    "alt": {
+      "en": "Two white battery storage containers on a paved yard",
+      "he": "שתי מכולות לבנות של אגירת סוללות בחצר סלולה"
+    },
+    "note": {
+      "en": "A 2 MWh battery in two containers in Germany, 2021. Illustrative: not an Israeli storage project. Cropped by SPFI.",
+      "he": "סוללה של 2 מגה־ואט־שעה בשתי מכולות בגרמניה, 2021. צילום להמחשה: לא פרויקט אגירה בישראל. נחתך על ידי SPFI."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read from the Commons file record saved by SPFI's researcher (round 230), 30 Dec 2026; cropped to 16:9 and resized for the web."
+  },
+  "r230-home-battery-wall": {
+    "src": "./assets/photos/r230-home-battery-wall.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnstone_000178_172617_517894_4578_(36736411886).jpg",
+    "credit": "Greg Johnstone / U.S. Department of Energy",
+    "alt": {
+      "en": "A white home battery cabinet mounted on a wall",
+      "he": "ארון סוללה ביתית לבן מותקן על קיר"
+    },
+    "note": {
+      "en": "A home battery in New York State, USA, 2017. Illustrative: not a product SPFI recommends. Cropped by SPFI.",
+      "he": "סוללה ביתית במדינת ניו יורק, ארה״ב, 2017. צילום להמחשה: לא מוצר ש־SPFI ממליצה עליו. נחתך על ידי SPFI."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain (US government work)",
+    "licenseUrl": "https://www.usa.gov/government-copyright",
+    "checkedAt": "2026-12-30",
+    "rights": "Public domain (US government work) on Wikimedia Commons; licence and author read from the Commons file record saved by SPFI's researcher (round 230), 30 Dec 2026; cropped to 16:9 and resized for the web."
+  },
+  "r230-rooftop-installers": {
+    "src": "./assets/photos/r230-rooftop-installers.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roof_top_installation_3.jpg",
+    "credit": "Cocreatr",
+    "alt": {
+      "en": "Two installers in hard hats fit solar panels on a pitched roof beside scaffolding",
+      "he": "שני מתקינים בקסדות מרכיבים פאנלים סולאריים על גג משופע לצד פיגום"
+    },
+    "note": {
+      "en": "Installers fitting rooftop panels, 2011. Illustrative: not an Israeli installation or safety procedure.",
+      "he": "מתקינים מרכיבים פאנלים על גג, 2011. צילום להמחשה: לא התקנה או נוהל בטיחות בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 2.0 on Wikimedia Commons; licence and author read from the Commons file record saved by SPFI's researcher (round 230), 30 Dec 2026; cropped to 16:9 and resized for the web."
+  },
+  "r230-tiled-roof-panels": {
+    "src": "./assets/photos/r230-tiled-roof-panels.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rooftop_solar_photovoltaic_installation.jpg",
+    "credit": "Marta Victoria",
+    "alt": {
+      "en": "Blue solar panels mounted over a tiled house roof",
+      "he": "פאנלים סולאריים כחולים מותקנים מעל גג רעפים"
+    },
+    "note": {
+      "en": "A rooftop system on a tiled roof, 2022. Illustrative: it says nothing about panel prices in Israel. Cropped by SPFI.",
+      "he": "מערכת על גג רעפים, 2022. צילום להמחשה: אינו מלמד דבר על מחירי פאנלים בישראל. נחתך על ידי SPFI."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-30",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; licence and author read from the Commons file record saved by SPFI's researcher (round 230), 30 Dec 2026; cropped to 16:9 and resized for the web."
+  }
+});
+Object.assign(assignments, {
+  "energy-storage-israel-explained": "r230-storage-tesvolt-containers",
+  "home-solar-battery-guide": "r230-home-battery-wall",
+  "home-solar-installation-checklist": "r230-rooftop-installers",
+  "solar-panel-price-comparison": "r230-tiled-roof-panels"
 });

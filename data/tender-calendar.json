@@ -789,7 +789,7 @@
     {
       "id": "r145-01",
       "date": "2027-01-11",
-      "time": "10:00",
+      "time": "12:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -805,14 +805,14 @@
       },
       "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20250196",
       "sourceSection": "ILA tender page, deadline field",
-      "checkedDate": "2026-12-26",
+      "checkedDate": "2026-12-30",
       "status": {
         "en": "Booklet not yet published",
         "he": "החוברת טרם פורסמה"
       },
       "notes": {
-        "en": "In Judea and Samaria, not inside Israel's pre-1967 lines. Bidding has not opened on the ILA page. Recheck before bidding.",
-        "he": "ביהודה ושומרון, מחוץ לקווי 1967. ההגשה עוד לא נפתחה בדף המכרז של רמ״י. יש לבדוק שוב לפני הגשה."
+        "en": "In Judea and Samaria, not inside Israel's pre-1967 lines. Bidding has not opened on the ILA page. Recheck before bidding. The ILA page shows the time in the viewer's own time zone; 12:00 is Israel time.",
+        "he": "ביהודה ושומרון, מחוץ לקווי 1967. ההגשה עוד לא נפתחה בדף המכרז של רמ״י. יש לבדוק שוב לפני הגשה. דף רמ״י מציג את השעה לפי אזור הזמן של הצופה; 12:00 היא שעון ישראל."
       },
       "operative": true,
       "story": null
@@ -1082,7 +1082,7 @@
     {
       "id": "r145-03",
       "date": "2027-01-25",
-      "time": "10:00",
+      "time": "12:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -1098,14 +1098,14 @@
       },
       "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20230223",
       "sourceSection": "ILA tender page, deadline field",
-      "checkedDate": "2026-12-26",
+      "checkedDate": "2026-12-30",
       "status": {
         "en": "Booklet not yet published",
         "he": "החוברת טרם פורסמה"
       },
       "notes": {
-        "en": "Bidding has not opened on the ILA page. Recheck before bidding.",
-        "he": "ההגשה עוד לא נפתחה בדף המכרז של רמ״י. יש לבדוק שוב לפני הגשה."
+        "en": "Bidding has not opened on the ILA page. Recheck before bidding. The ILA page shows the time in the viewer's own time zone; 12:00 is Israel time.",
+        "he": "ההגשה עוד לא נפתחה בדף המכרז של רמ״י. יש לבדוק שוב לפני הגשה. דף רמ״י מציג את השעה לפי אזור הזמן של הצופה; 12:00 היא שעון ישראל."
       },
       "operative": true,
       "story": {
@@ -1151,7 +1151,7 @@
     {
       "id": "r97-30",
       "date": "2027-02-15",
-      "time": "10:00",
+      "time": "12:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -1167,14 +1167,14 @@
       },
       "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260123",
       "sourceSection": "ILA tender page, deadline field",
-      "checkedDate": "2026-12-26",
+      "checkedDate": "2026-12-30",
       "status": {
         "en": "Amended",
         "he": "מועד מעודכן"
       },
       "notes": {
-        "en": "The ILA tender page lists 10:00; SPFI's earlier listing gave 12:00. Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
-        "he": "דף המכרז באתר רמ״י מציין 10:00; ברשימה הקודמת של SPFI הופיעה השעה 12:00. חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
+        "en": "The ILA tender page shows the deadline in the viewer's own time zone; in Israel time it is 12:00. Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
+        "he": "דף המכרז באתר רמ״י מציג את המועד לפי אזור הזמן של הצופה; בשעון ישראל המועד הוא 12:00. חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
       },
       "operative": true,
       "story": {
@@ -1189,7 +1189,7 @@
     {
       "id": "r97-31",
       "date": "2027-02-15",
-      "time": "10:00",
+      "time": "12:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -1205,14 +1205,14 @@
       },
       "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260126",
       "sourceSection": "ILA tender page, deadline field",
-      "checkedDate": "2026-12-26",
+      "checkedDate": "2026-12-30",
       "status": {
         "en": "Amended",
         "he": "מועד מעודכן"
       },
       "notes": {
-        "en": "The ILA tender page lists 10:00; SPFI's earlier listing gave 12:00. Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
-        "he": "דף המכרז באתר רמ״י מציין 10:00; ברשימה הקודמת של SPFI הופיעה השעה 12:00. חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
+        "en": "The ILA tender page shows the deadline in the viewer's own time zone; in Israel time it is 12:00. Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
+        "he": "דף המכרז באתר רמ״י מציג את המועד לפי אזור הזמן של הצופה; בשעון ישראל המועד הוא 12:00. חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
       },
       "operative": true,
       "story": {
@@ -1227,7 +1227,7 @@
     {
       "id": "r145-04",
       "date": "2027-02-15",
-      "time": "10:00",
+      "time": "12:00",
       "event": {
         "en": "bid deadline",
         "he": "מועד אחרון להגשת הצעות"
@@ -1243,14 +1243,14 @@
       },
       "sourceUrl": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260125",
       "sourceSection": "ILA tender page, deadline field",
-      "checkedDate": "2026-12-26",
+      "checkedDate": "2026-12-30",
       "status": {
         "en": "Booklet not yet published",
         "he": "החוברת טרם פורסמה"
       },
       "notes": {
-        "en": "Bid booklet not yet published, so bidding has not opened. Recheck before bidding.",
-        "he": "חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה."
+        "en": "Bid booklet not yet published, so bidding has not opened. Recheck before bidding. The ILA page shows the time in the viewer's own time zone; 12:00 is Israel time.",
+        "he": "חוברת המכרז טרם פורסמה, ולכן ההגשה עוד לא נפתחה. יש לבדוק שוב לפני הגשה. דף רמ״י מציג את השעה לפי אזור הזמן של הצופה; 12:00 היא שעון ישראל."
       },
       "operative": true,
       "story": {
