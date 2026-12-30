@@ -57,7 +57,7 @@ export function renderArticleBody(article,lang='en'){
  }).join('');
  const glossary=terms.size?`<details class="article-glossary"><summary>${lang==='he'?'מונחים בכתבה':'Words in this story'} (${terms.size})</summary><dl>${[...terms.values()].map(x=>`<dt>${escape(local(x.term,lang))}</dt><dd>${escape(local(x.definition,lang))}</dd>`).join('')}</dl></details>`:'';
  const tables=after=>(article.charts||[]).filter(x=>x.afterParagraph===after).map(x=>articleChart(x,lang)).join('')+(article.tables||[]).filter(x=>x.afterParagraph===after).map(x=>articleTable(x,lang)).join('');
- return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${tables(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${toolLinks(i+1)}${figures(i+1)}${tables(i+1)}`).join('')}${mapLinks(article,lang)}${glossary}`;
+ return `${terms.size?`<p class="glossary-hint">${lang==='he'?'לחצו על מונח מסומן בקו להסבר קצר.':'Select an underlined term for a short explanation.'}</p>`:''}${figures(0)}${tables(0)}${paragraphs.map((p,i)=>`<p>${paragraph(p)}</p>${toolLinks(i+1)}${figures(i+1)}${tables(i+1)}`).join('')}${mapLinks(article,lang)}${(article.faq||[]).length?`<section class="article-faq" aria-labelledby="faq-${escape(article.id)}"><h2 id="faq-${escape(article.id)}">${lang==='he'?'שאלות נפוצות':'Frequently asked questions'}</h2>${article.faq.filter(x=>local(x.q,lang)&&local(x.a,lang)).map(x=>`<details><summary>${escape(local(x.q,lang))}</summary><p>${escape(local(x.a,lang))}</p></details>`).join('')}</section>`:''}${glossary}`;
 }
 export function bindArticleInteractions(root, article, language){
  bindArticleCharts(root,language);
