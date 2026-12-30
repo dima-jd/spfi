@@ -3,8 +3,8 @@
  "sourceCheckType": "new-source-recheck",
  "kind": "bars",
  "title": {
-  "en": "84 of 131 AGRO planning records are still in process (30 Dec 2026)",
-  "he": "84 מתוך 131 רשומות תכנון AGRO עדיין בהליך (30 בדצמבר 2026)"
+  "en": "83 of 131 AGRO planning records are still in process (30 Dec 2026)",
+  "he": "83 מתוך 131 רשומות תכנון AGRO עדיין בהליך (30 בדצמבר 2026)"
  },
  "subtitle": {
   "en": "Planning Administration AGRO records by secondary status, read 30 Dec 2026; one national framework included.",
@@ -42,10 +42,10 @@
       "en": "Awaiting a decision",
       "he": "בהמתנה להכרעה"
      },
-     "value": 5,
+     "value": 6,
      "display": {
-      "en": "5",
-      "he": "5"
+      "en": "6",
+      "he": "6"
      },
      "tone": "context"
     },
@@ -54,10 +54,10 @@
       "en": "Deposited for objections",
       "he": "בהפקדה להתנגדויות"
      },
-     "value": 11,
+     "value": 10,
      "display": {
-      "en": "11",
-      "he": "11"
+      "en": "10",
+      "he": "10"
      },
      "tone": "context"
     },
@@ -66,10 +66,10 @@
       "en": "In the approval process",
       "he": "בהליך אישור"
      },
-     "value": 5,
+     "value": 4,
      "display": {
-      "en": "5",
-      "he": "5"
+      "en": "4",
+      "he": "4"
      },
      "tone": "context"
     },
@@ -78,10 +78,10 @@
       "en": "Approved, publication pending",
       "he": "אושרה, הפרסום ממתין"
      },
-     "value": 5,
+     "value": 2,
      "display": {
-      "en": "5",
-      "he": "5"
+      "en": "2",
+      "he": "2"
      },
      "tone": "accent"
     },
@@ -90,10 +90,10 @@
       "en": "Approved and published",
       "he": "אושרה ופורסמה"
      },
-     "value": 42,
+     "value": 46,
      "display": {
-      "en": "42",
-      "he": "42"
+      "en": "46",
+      "he": "46"
      },
      "tone": "accent"
     }
@@ -114,8 +114,8 @@
   }
  ],
  "alt": {
-  "en": "AgriPV planning records by secondary status, 30 Dec 2026: Under planning review 26, Meeting conditions before deposit 37, Awaiting a decision 5, Deposited for objections 11, In the approval process 5, Approved, publication pending 5, Approved and published 42.",
-  "he": "רשומות תכנון אגרו־וולטאי לפי סטטוס משני, 30 בדצמבר 2026: בבדיקה תכנונית 26, במילוי תנאים להפקדה 37, בהמתנה להכרעה 5, בהפקדה להתנגדויות 11, בהליך אישור 5, אושרה, הפרסום ממתין 5, אושרה ופורסמה 42."
+  "en": "AgriPV planning records by secondary status, 30 Dec 2026: Under planning review 26, Meeting conditions before deposit 37, Awaiting a decision 6, Deposited for objections 10, In the approval process 4, Approved, publication pending 2, Approved and published 46.",
+  "he": "רשומות תכנון אגרו־וולטאי לפי סטטוס משני, 30 בדצמבר 2026: בבדיקה תכנונית 26, במילוי תנאים להפקדה 37, בהמתנה להכרעה 6, בהפקדה להתנגדויות 10, בהליך אישור 4, אושרה, הפרסום ממתין 2, אושרה ופורסמה 46."
  },
  "id": "solar-tracker-9",
  "dataPath": "/assets/chart-data/solar-tracker-9.json"
