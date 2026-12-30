@@ -2683,3 +2683,12 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "rooftop-solar-31-december-request-2026-rate": "r170-rooftop-tariff-decision-2027"
 });
+
+// Hebrew-first guides, round 192, 29 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "solar-panels-how-to-choose": "pexels-kelly-11815854",
+  "energy-storage-israel-explained": null,
+  "home-solar-installation-checklist": null,
+  "solar-panel-price-comparison": null,
+  "home-solar-battery-guide": null
+});

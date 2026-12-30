@@ -279,6 +279,13 @@
       "secondary"
     ]
   },
+  "energy-storage-israel-explained": {
+    "section": "learn",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "eu-agrivoltaics-potential-ceiling": {
     "section": null,
     "scope": "international",
@@ -359,6 +366,20 @@
   "heliatek-helianova-bonded-facade": {
     "section": null,
     "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "home-solar-battery-guide": {
+    "section": "learn",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "home-solar-installation-checklist": {
+    "section": "learn",
+    "scope": "israel",
     "groups": [
       "secondary"
     ]
@@ -825,9 +846,23 @@
       "secondary"
     ]
   },
+  "solar-panel-price-comparison": {
+    "section": "learn",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "solar-panels-cold-vs-heat-research": {
     "section": "innovation-research",
     "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "solar-panels-how-to-choose": {
+    "section": "learn",
+    "scope": "israel",
     "groups": [
       "secondary"
     ]
