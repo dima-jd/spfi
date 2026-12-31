@@ -221,44 +221,6 @@
       "story": null
     },
     {
-      "id": "r97-07",
-      "date": "2026-12-31",
-      "time": null,
-      "event": {
-        "en": "public comments close",
-        "he": "סיום הגשת הערות הציבור"
-      },
-      "issuer": {
-        "en": "Ministry of Energy and Infrastructure",
-        "he": "משרד האנרגיה והתשתיות"
-      },
-      "reference": "heat-pump-policy-091226",
-      "scope": {
-        "en": "Draft policy to replace electric water heating with heat pumps",
-        "he": "טיוטת מדיניות להחלפת חימום מים חשמלי במשאבות חום"
-      },
-      "sourceUrl": "https://www.gov.il/he/pages/heat-pump-policy-091226",
-      "sourceSection": "issuer consultation notice",
-      "checkedDate": "2026-12-25",
-      "status": {
-        "en": "Current",
-        "he": "בתוקף לפי הבדיקה"
-      },
-      "notes": {
-        "en": "Hour unstated; consultation, not an open grant.",
-        "he": "השעה לא צוינה; מדובר בהתייעצות ולא במענק שנפתח להגשה."
-      },
-      "operative": true,
-      "story": {
-        "slug": "heat-pump-grant-proposal-consultation",
-        "title": {
-          "en": "A NIS 1,200 heat-pump grant is proposed, not yet open",
-          "he": "מוצע מענק של 1,200 ש\"ח למשאבת חום, אבל עוד אי אפשר להגיש"
-        },
-        "relation": "coverage"
-      }
-    },
-    {
       "id": "r97-08",
       "date": "2026-12-31",
       "time": null,
@@ -1037,6 +999,44 @@
         "title": {
           "en": "When a city buys solar, what is it actually buying?",
           "he": "כשעירייה קונה סולאר, מה היא בעצם קונה?"
+        },
+        "relation": "coverage"
+      }
+    },
+    {
+      "id": "r97-07",
+      "date": "2027-01-21",
+      "time": null,
+      "event": {
+        "en": "public comments close",
+        "he": "סיום הגשת הערות הציבור"
+      },
+      "issuer": {
+        "en": "Ministry of Energy and Infrastructure",
+        "he": "משרד האנרגיה והתשתיות"
+      },
+      "reference": "heat-pump-policy-091226",
+      "scope": {
+        "en": "Draft policy to replace electric water heating with heat pumps",
+        "he": "טיוטת מדיניות להחלפת חימום מים חשמלי במשאבות חום"
+      },
+      "sourceUrl": "https://www.gov.il/he/pages/heat-pump-policy-091226",
+      "sourceSection": "issuer consultation notice",
+      "checkedDate": "2026-12-31",
+      "status": {
+        "en": "Current",
+        "he": "בתוקף לפי הבדיקה"
+      },
+      "notes": {
+        "en": "Extended on 30 Dec from 31 Dec 2026. Hour unstated; consultation, not an open grant.",
+        "he": "הוארך ב-30 בדצמבר מ-31 בדצמבר 2026. השעה לא צוינה; מדובר בהתייעצות ולא במענק שנפתח להגשה."
+      },
+      "operative": true,
+      "story": {
+        "slug": "heat-pump-grant-proposal-consultation",
+        "title": {
+          "en": "A NIS 1,200 heat-pump grant is proposed, not yet open",
+          "he": "מוצע מענק של 1,200 ש\"ח למשאבת חום, אבל עוד אי אפשר להגיש"
         },
         "relation": "coverage"
       }
