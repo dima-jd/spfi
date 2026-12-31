@@ -3260,3 +3260,89 @@ Object.assign(assignments, {
   "spain-red-electrica-adequacy-2028-2030": null,
   "palermo-tomato-agripv-crop-responsive-tracking": null
 });
+
+// Four stories from the 31 Dec brief: licensed photos from SPFI researcher round 333, checked 2026-12-31
+Object.assign(photos, {
+  "r333-heggelbach-grain": {
+    "src": "./assets/photos/r333-heggelbach-grain.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_5.jpg",
+    "credit": "Tobi Kellner",
+    "alt": {
+      "en": "Solar panels on a high steel frame above a field of ripe grain",
+      "he": "פאנלים סולאריים על מסגרת פלדה גבוהה מעל שדה תבואה בשל"
+    },
+    "note": {
+      "en": "The raised Fraunhofer pilot array at Heggelbach farm, Germany, July 2020. Illustrative: not Eden farm.",
+      "he": "מערך הפיילוט המוגבה של פראונהופר בחוות הגלבך, גרמניה, יולי 2020. להמחשה: לא חוות עדן."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Agrivoltaics pilot plant at Heggelbach Farm in Germany 5.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r333-omkareshwar-landsat": {
+    "src": "./assets/photos/r333-omkareshwar-landsat.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_Solar_in_Madhya_Pradesh_(154067_-_50130_lrg).jpg",
+    "credit": "NASA Earth Observatory (Lauren Dauphin), Landsat data from the U.S. Geological Survey",
+    "alt": {
+      "en": "Satellite view of a branching reservoir with blue rectangles of floating solar panels",
+      "he": "תצלום לוויין של מאגר מסתעף ועליו מלבנים כחולים של פאנלים סולאריים צפים"
+    },
+    "note": {
+      "en": "Floating solar arrays on the reservoir east of Omkareshwar Dam, Madhya Pradesh, India, seen by Landsat 9 on 30 January 2025.",
+      "he": "מערכים סולאריים צפים במאגר ממזרח לסכר אומקארשוואר, מאדיה פראדש, הודו, בצילום Landsat 9 מ־30 בינואר 2025."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Floating_Solar_in_Madhya_Pradesh_(154067_-_50130_lrg).jpg",
+    "checkedAt": "2026-12-31",
+    "rights": "Public domain on Wikimedia Commons; File:Floating Solar in Madhya Pradesh (154067 - 50130 lrg).jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r333-nijar-solar": {
+    "src": "./assets/photos/r333-nijar-solar.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_farm_north_of_Nijar,_Andalucia_(6394532153).jpg",
+    "credit": "Roy Luck",
+    "alt": {
+      "en": "Curved rows of solar panels on a dry hillside",
+      "he": "שורות מעוקלות של פאנלים סולאריים על מדרון יבש"
+    },
+    "note": {
+      "en": "A solar farm north of Níjar, Andalusia, November 2011.",
+      "he": "חווה סולארית מצפון לניחאר, אנדלוסיה, נובמבר 2011."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY 2.0 on Wikimedia Commons; File:Solar farm north of Nijar, Andalucia (6394532153).jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r333-corleone-fields": {
+    "src": "./assets/photos/r333-corleone-fields.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_verde_della_natura.jpg",
+    "credit": "HelenaCr73",
+    "alt": {
+      "en": "Green fields and rolling hills in the Sicilian countryside",
+      "he": "שדות ירוקים וגבעות מתגלגלות בכפר בסיציליה"
+    },
+    "note": {
+      "en": "Countryside near Corleone, in the Palermo metropolitan area, April 2024.",
+      "he": "נוף כפרי ליד קורלאונה, במטרופולין פלרמו, אפריל 2024."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC0 1.0 on Wikimedia Commons; File:Il verde della natura.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); cropped to 16:9 and resized for the web, otherwise unchanged."
+  }
+});
+Object.assign(assignments, {
+  "eden-farm-agripv-pilot-tender-527-2026": "r333-heggelbach-grain",
+  "india-2026-solar-review-floating-reservoirs": "r333-omkareshwar-landsat",
+  "spain-red-electrica-adequacy-2028-2030": "r333-nijar-solar",
+  "palermo-tomato-agripv-crop-responsive-tracking": "r333-corleone-fields"
+});

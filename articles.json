@@ -4106,7 +4106,71 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r333-beit-shean-valley.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Fields and orchards spread across a wide valley under a hazy sky",
+          "he": "שדות ומטעים פרושים לאורך עמק רחב תחת שמיים מעורפלים"
+        },
+        "caption": {
+          "en": "Fields and orchards in the Beit She'an Valley, December 2010. The same region as Eden farm, not the tender plot.",
+          "he": "שדות ומטעים בעמק בית שאן, דצמבר 2010. אותו אזור כמו חוות עדן, לא החלקה שבמכרז."
+        },
+        "credit": "David Hadar / Lehava Beit Shean, PikiWiki Israel / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_11044_Beit_Shean_Valley.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:PikiWiki Israel 11044 Beit Shean Valley.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 850,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-agripv-monitoring.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Measuring devices fixed to the steel support of a solar array above a vineyard",
+          "he": "מכשירי מדידה שמחוברים לעמוד פלדה של מערך סולארי מעל כרם"
+        },
+        "caption": {
+          "en": "Monitoring devices on an agrivoltaic vineyard structure at Laterza, Italy. Illustrative of field data, not Eden farm.",
+          "he": "מכשירי ניטור על מבנה אגרו־וולטאי בכרם בלטרצה, איטליה. להמחשת איסוף נתונים בשדה, לא חוות עדן."
+        },
+        "credit": "Emilio Roggero / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dispositivi_monitoraggio_in_vigneto_agrovoltaico.jpeg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; File:Dispositivi monitoraggio in vigneto agrovoltaico.jpeg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1050,
+        "height": 1400,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-grid-inverter.jpg",
+        "afterParagraph": 6,
+        "alt": {
+          "en": "A grey inverter box fixed to the frame behind a row of solar panels",
+          "he": "קופסת ממיר אפורה שמחוברת למסגרת מאחורי שורת פאנלים סולאריים"
+        },
+        "caption": {
+          "en": "A grid-connected inverter at a solar farm in England, August 2017. Equipment of the kind a small farm connection needs.",
+          "he": "ממיר מחובר לרשת בחווה סולארית באנגליה, אוגוסט 2017. ציוד מהסוג שחיבור חקלאי קטן צריך."
+        },
+        "credit": "Andrew Tatlow / Wikimedia Commons, CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grid_Connected_Inverter_at_Asfordby_B_Solar_Farm_-_geograph.org.uk_-_5925147.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 2.0 on Wikimedia Commons; File:Grid Connected Inverter at Asfordby B Solar Farm - geograph.org.uk - 5925147.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 904,
+        "w800": true
+      }
+    ],
     "charts": [
       {
         "dataPath": "/assets/chart-data/eden-farm-agripv-pilot-tender-527-2026-native-1.json",
@@ -9899,7 +9963,71 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r333-kerala-rooftop.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Two rows of solar panels on a flat concrete roof, with buildings and power lines behind",
+          "he": "שתי שורות פאנלים סולאריים על גג בטון שטוח, עם מבנים וקווי חשמל ברקע"
+        },
+        "caption": {
+          "en": "A 3 kW system on a house roof in Kerala, India, January 2026.",
+          "he": "מערכת של 3 קילוואט על גג בית בקרלה, הודו, ינואר 2026."
+        },
+        "credit": "Dr. Chinchu C. / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels_3KW.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Rooftop Solar Panels 3KW.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-hefer-floating.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Rows of floating solar panels with a blue walkway on an irrigation reservoir",
+          "he": "שורות פאנלים סולאריים צפים עם שביל כחול על מאגר השקיה"
+        },
+        "caption": {
+          "en": "A 234 kW floating array on the Hefer irrigation reservoir, Israel, from a 2022 case study. Not Habonim or Bahan.",
+          "he": "מערך צף של 234 קילוואט על מאגר ההשקיה חפר, ישראל, ממחקר מקרה מ־2022. לא הבונים ולא בחן."
+        },
+        "credit": "Vaschetti, Bacchelli and Tronel, E3S Web of Conferences 346, 02001 (2022), fig. 5, CC BY 4.0",
+        "sourceUrl": "https://doi.org/10.1051/e3sconf/202234602001",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on E3S Web of Conferences; https://doi.org/10.1051/e3sconf/202234602001; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1080,
+        "height": 607,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-hula-cormorants.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Great cormorants resting on bare branches above still water",
+          "he": "קורמורנים גדולים נחים על ענפים חשופים מעל מים שקטים"
+        },
+        "caption": {
+          "en": "Wintering great cormorants at Agmon HaHula, November 2026. Waterbirds of the kind the reservoir study counted, not at a solar site.",
+          "he": "קורמורנים גדולים חורפים באגמון החולה, נובמבר 2026. עופות מים מהסוג שנספר במחקר על המאגרים, לא באתר סולארי."
+        },
+        "credit": "Roded Shlomo Pikiwiki Israel / Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:152217_agmon_hula-little_heron_PikiWiki_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:152217 agmon hula-little heron PikiWiki Israel.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
     "charts": [
       {
         "dataPath": "/assets/chart-data/india-2026-solar-review-floating-reservoirs-native-1.json",
@@ -15939,7 +16067,71 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r333-tolve-tomatoes.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Rows of tomato plants on bare soil in an open field",
+          "he": "שורות צמחי עגבנייה על אדמה חשופה בשדה פתוח"
+        },
+        "caption": {
+          "en": "Open-field tomato rows near Tolve, Basilicata, August 2019. Mainland Italy, not Sicily.",
+          "he": "שורות עגבניות בשדה פתוח ליד טולבה, בזיליקטה, אוגוסט 2019. איטליה היבשתית, לא סיציליה."
+        },
+        "credit": "Luigi Catalani / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campo_di_pomodori_(Tolve)_01.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Campo di pomodori (Tolve) 01.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 640,
+        "height": 480,
+        "w800": false
+      },
+      {
+        "src": "/assets/photos/r333-single-axis-tracker.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Low rows of solar panels on single-axis tracking supports over bare ground",
+          "he": "שורות נמוכות של פאנלים סולאריים על עוקבים חד־ציריים מעל קרקע חשופה"
+        },
+        "caption": {
+          "en": "Single-axis trackers near Winters, California, May 2010: the kind of tracker the study modelled.",
+          "he": "עוקבים חד־ציריים ליד וינטרס, קליפורניה, מאי 2010: סוג המעקב שהמחקר מידל."
+        },
+        "credit": "Msrt10 / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RayTracker_Utility_Scale_Solar_Tracker_Installation.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:RayTracker Utility Scale Solar Tracker Installation.JPG; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-laterza-pergola.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Vegetable rows growing under a raised solar pergola",
+          "he": "שורות ירקות שגדלות מתחת לפרגולה סולארית מוגבהת"
+        },
+        "caption": {
+          "en": "Vegetables under a photovoltaic pergola at Laterza, southern Italy, around 2013.",
+          "he": "ירקות מתחת לפרגולה פוטו־וולטאית בלטרצה, דרום איטליה, בסביבות 2013."
+        },
+        "credit": "Emilio Roggero / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaico_pergola_agricola_ombreggiante_fotovoltaica_orticultura_Laterza.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Agrivoltaico pergola agricola ombreggiante fotovoltaica orticultura Laterza.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 640,
+        "height": 425,
+        "w800": false
+      }
+    ],
     "charts": [
       {
         "dataPath": "/assets/chart-data/palermo-tomato-agripv-crop-responsive-tracking-native-1.json",
@@ -22425,7 +22617,71 @@
       }
     ],
     "glossary": [],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r333-madrid-pylons.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "High-voltage pylons and lines crossing green fields",
+          "he": "עמודי מתח עליון וקווים שחוצים שדות ירוקים"
+        },
+        "caption": {
+          "en": "High-voltage lines in San Sebastián de los Reyes, Madrid region, January 2026.",
+          "he": "קווי מתח עליון בסן סבסטיאן דה לוס ריאס, אזור מדריד, ינואר 2026."
+        },
+        "credit": "MaGrc / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torres_de_alta_tensi%C3%B3n_en_San_Sebasti%C3%A1n_de_los_Reyes_(Madrid).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Torres de alta tensión en San Sebastián de los Reyes (Madrid).jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 898,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-almaraz.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "The domed reactor buildings of a nuclear power station on a plain",
+          "he": "מבני הכור עם הכיפות של תחנת כוח גרעינית במישור"
+        },
+        "caption": {
+          "en": "The Almaraz nuclear power station, Cáceres province, 2010.",
+          "he": "תחנת הכוח הגרעינית אלמרס, מחוז קאסרס, 2010."
+        },
+        "credit": "Frobles / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centranuclearalmaraz2.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Centranuclearalmaraz2.JPG; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 655,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r333-algeciras-ccgt.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A gas power plant with two striped stacks seen across the water",
+          "he": "תחנת כוח בגז עם שתי ארובות מפוספסות, במבט מעבר למים"
+        },
+        "caption": {
+          "en": "The Bahía de Algeciras combined-cycle gas plant, Cádiz, November 2010.",
+          "he": "תחנת המחזור המשולב בגז בהיה דה אלחסירס, קדיס, נובמבר 2010."
+        },
+        "credit": "HrAd / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Bah%C3%ADa_de_Algeciras.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Central Bahía de Algeciras.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 333); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 857,
+        "w800": true
+      }
+    ],
     "charts": [
       {
         "dataPath": "/assets/chart-data/spain-red-electrica-adequacy-2028-2030-native-1.json",
