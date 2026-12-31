@@ -1,0 +1,113 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "The crop design carries 60 of 100 points",
+    "he": "התכנון החקלאי מקבל 60 מתוך 100 נקודות"
+  },
+  "subtitle": {
+    "en": "Scoring in tender 527-2026, Eden farm, section 4.2",
+    "he": "הניקוד במכרז 527-2026, חוות עדן, סעיף 4.2"
+  },
+  "max": 60,
+  "groups": [
+    {
+      "label": {
+        "en": "Quality, 80 points (under 40 is out)",
+        "he": "איכות, 80 נקודות (פחות מ־40 נפסל)"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "AgriPV design",
+            "he": "הפתרון האגרו־וולטאי"
+          },
+          "detail": {
+            "en": "light, movement, effect on farm work",
+            "he": "מעבר אור, הזזה, השפעה על העבודה החקלאית"
+          },
+          "value": 60,
+          "display": {
+            "en": "60",
+            "he": "60"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Developer's stability",
+            "he": "יציבות היזם"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 10,
+          "display": {
+            "en": "10",
+            "he": "10"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Working prototype",
+            "he": "אבטיפוס פועל"
+          },
+          "detail": {
+            "en": "must already make electricity",
+            "he": "חייב כבר לייצר חשמל"
+          },
+          "value": 10,
+          "display": {
+            "en": "10",
+            "he": "10"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Price",
+        "he": "מחיר"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Annual rent",
+            "he": "דמי שכירות שנתיים"
+          },
+          "detail": {
+            "en": "at least NIS 20,000 plus VAT",
+            "he": "לפחות 20,000 ש״ח בתוספת מע״מ"
+          },
+          "value": 20,
+          "display": {
+            "en": "20",
+            "he": "20"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Tender 527-2026, sections 4.2 and 4.6",
+        "he": "מכרז 527-2026, סעיפים 4.2 ו־4.6"
+      },
+      "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "eden-farm-agripv-pilot-tender-527-2026-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "The crop design carries 60 of 100 points. Scoring in tender 527-2026, Eden farm, section 4.2",
+    "he": "התכנון החקלאי מקבל 60 מתוך 100 נקודות. הניקוד במכרז 527-2026, חוות עדן, סעיף 4.2"
+  }
+}

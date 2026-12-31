@@ -1,0 +1,129 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Solar is most of India's 309.70 GW of renewables",
+    "he": "הסולאר הוא רוב 309.70 הג׳יגה־ואט המתחדשים של הודו"
+  },
+  "subtitle": {
+    "en": "Installed capacity, GW, November 2026, as reported by the Government of India",
+    "he": "הספק מותקן, ג׳יגה־ואט, נובמבר 2026, לפי ממשלת הודו"
+  },
+  "max": 200,
+  "groups": [
+    {
+      "label": {
+        "en": "Installed, November 2026",
+        "he": "מותקן, נובמבר 2026"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Solar",
+            "he": "סולארי"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 180.54,
+          "display": {
+            "en": "180.54 GW",
+            "he": "180.54 ג׳יגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Wind",
+            "he": "רוח"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 59.77,
+          "display": {
+            "en": "59.77 GW",
+            "he": "59.77 ג׳יגה־ואט"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Small hydro",
+            "he": "הידרו קטן"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 5.19,
+          "display": {
+            "en": "5.19 GW",
+            "he": "5.19 ג׳יגה־ואט"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Rest of the total",
+            "he": "יתרת הסך"
+          },
+          "detail": {
+            "en": "not split in the review",
+            "he": "לא מפורט בסיכום"
+          },
+          "value": 64.2,
+          "display": {
+            "en": "64.20 GW",
+            "he": "64.20 ג׳יגה־ואט"
+          },
+          "tone": "context"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Planned, not built",
+        "he": "מתוכנן, לא נבנה"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Floating solar scheme",
+            "he": "תוכנית הסולאר הצף"
+          },
+          "detail": {
+            "en": "with at least 2 hours of storage",
+            "he": "עם אגירה של שעתיים לפחות"
+          },
+          "value": 5,
+          "display": {
+            "en": "5 GW target",
+            "he": "יעד 5 ג׳יגה־ואט"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "PIB, India's energy security review, 29 Dec 2026",
+        "he": "PIB, סיכום ביטחון האנרגיה של הודו, 29 בדצמבר 2026"
+      },
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161216&id=161216&lang=1&reg=5"
+    }
+  ],
+  "afterParagraph": 1,
+  "id": "india-2026-solar-review-floating-reservoirs-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Solar is most of India's 309.70 GW of renewables. Installed capacity, GW, November 2026, as reported by the Government of India",
+    "he": "הסולאר הוא רוב 309.70 הג׳יגה־ואט המתחדשים של הודו. הספק מותקן, ג׳יגה־ואט, נובמבר 2026, לפי ממשלת הודו"
+  }
+}

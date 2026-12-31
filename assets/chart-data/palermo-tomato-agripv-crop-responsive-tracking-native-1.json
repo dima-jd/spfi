@@ -1,0 +1,69 @@
+{
+  "kind": "columns",
+  "title": {
+    "en": "The tracker's light gain fades as rows spread",
+    "he": "תועלת האור של המעקב דועכת כשהשורות מתרחקות"
+  },
+  "subtitle": {
+    "en": "Share of the light deficit recovered by the crop-responsive tracker, %, by row spacing (simulation)",
+    "he": "החלק מגירעון האור שהמעקב המתחשב בגידול מחזיר, %, לפי רווח בין שורות (סימולציה)"
+  },
+  "max": 15,
+  "points": [
+    {
+      "label": {
+        "en": "3 m",
+        "he": "3 מ׳"
+      },
+      "value": 11.8,
+      "tone": "accent"
+    },
+    {
+      "label": {
+        "en": "4 m",
+        "he": "4 מ׳"
+      },
+      "value": 6.8,
+      "tone": "second"
+    },
+    {
+      "label": {
+        "en": "6 m",
+        "he": "6 מ׳"
+      },
+      "value": 2.5,
+      "tone": "second"
+    },
+    {
+      "label": {
+        "en": "10 m",
+        "he": "10 מ׳"
+      },
+      "value": 1.3,
+      "tone": "context"
+    }
+  ],
+  "annotation": {
+    "en": "Modelled light for open-field tomatoes near Palermo, one typical weather year, first light model. Energy loss at 3 m: 0.55%. Yield was not modelled.",
+    "he": "אור ממודל לעגבניות בשדה פתוח ליד פלרמו, שנת מזג אוויר טיפוסית אחת, מודל האור הראשון. אובדן האנרגיה ברווח 3 מטר: 0.55%. היבול לא מודל."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Önen et al., Energies 20(1):117, 2026",
+        "he": "אונן ועמיתיו, Energies 20(1):117, 2026"
+      },
+      "url": "https://www.mdpi.com/1996-1073/20/1/117"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "palermo-tomato-agripv-crop-responsive-tracking-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "The tracker's light gain fades as rows spread. Share of the light deficit recovered by the crop-responsive tracker, %, by row spacing (simulation)",
+    "he": "תועלת האור של המעקב דועכת כשהשורות מתרחקות. החלק מגירעון האור שהמעקב המתחשב בגידול מחזיר, %, לפי רווח בין שורות (סימולציה)"
+  }
+}

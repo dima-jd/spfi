@@ -1,0 +1,165 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Every year modelled is above Spain's 1.5-hour standard",
+    "he": "כל שנה שמודלה נמצאת מעל תקן 1.5 השעות של ספרד"
+  },
+  "subtitle": {
+    "en": "Loss-of-load expectation, hours a year; the standard is 1.5",
+    "he": "תוחלת אובדן עומס, שעות בשנה; התקן הוא 1.5"
+  },
+  "max": 12,
+  "groups": [
+    {
+      "label": {
+        "en": "2028",
+        "he": "2028"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Red Eléctrica central scenario",
+            "he": "התרחיש המרכזי של Red Eléctrica"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 3.5,
+          "display": {
+            "en": "3.5 h",
+            "he": "3.5 שעות"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "European assessment (ERAA 2025)",
+            "he": "ההערכה האירופית (ERAA 2025)"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 6.4,
+          "display": {
+            "en": "6.4 h",
+            "he": "6.4 שעות"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2030",
+        "he": "2030"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Red Eléctrica central scenario",
+            "he": "התרחיש המרכזי של Red Eléctrica"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 7.4,
+          "display": {
+            "en": "7.4 h",
+            "he": "7.4 שעות"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "European assessment (ERAA 2025)",
+            "he": "ההערכה האירופית (ERAA 2025)"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 11.1,
+          "display": {
+            "en": "11.1 h",
+            "he": "11.1 שעות"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2033",
+        "he": "2033"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "European assessment (ERAA 2025)",
+            "he": "ההערכה האירופית (ERAA 2025)"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 6.4,
+          "display": {
+            "en": "6.4 h",
+            "he": "6.4 שעות"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "2035",
+        "he": "2035"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "European assessment (ERAA 2025)",
+            "he": "ההערכה האירופית (ERAA 2025)"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 9.1,
+          "display": {
+            "en": "9.1 h",
+            "he": "9.1 שעות"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Model results under each scenario's assumptions, not forecasts of outages.",
+    "he": "תוצאות מודל לפי ההנחות של כל תרחיש, לא תחזיות להפסקות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Red Eléctrica NRAA, Dec 2026, table 1, p5",
+        "he": "Red Eléctrica, NRAA, דצמבר 2026, טבלה 1, עמ׳ 5"
+      },
+      "url": "https://www.ree.es/sites/default/files/14_OPERACION/Documentos/SpanishPeninsularPowerSystem_NRAA_2026.pdf"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "spain-red-electrica-adequacy-2028-2030-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Every year modelled is above Spain's 1.5-hour standard. Loss-of-load expectation, hours a year; the standard is 1.5",
+    "he": "כל שנה שמודלה נמצאת מעל תקן 1.5 השעות של ספרד. תוחלת אובדן עומס, שעות בשנה; התקן הוא 1.5"
+  }
+}

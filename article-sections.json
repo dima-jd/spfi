@@ -272,6 +272,13 @@
       "secondary"
     ]
   },
+  "eden-farm-agripv-pilot-tender-527-2026": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "egypt-desert-solar-water-pilot": {
     "section": null,
     "scope": "international",
@@ -566,6 +573,13 @@
       "secondary"
     ]
   },
+  "india-2026-solar-review-floating-reservoirs": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "innovation-authority-agripv-pilot-call": {
     "section": "innovation-research",
     "scope": "israel",
@@ -792,6 +806,13 @@
   },
   "pakistan-solar-boom-behind-the-meter": {
     "section": "solar-in-numbers",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "palermo-tomato-agripv-crop-responsive-tracking": {
+    "section": "innovation-research",
     "scope": "international",
     "groups": [
       "secondary"
@@ -1075,6 +1096,13 @@
     "scope": "international",
     "groups": [
       "press"
+    ]
+  },
+  "spain-red-electrica-adequacy-2028-2030": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
     ]
   },
   "star-catcher-laser-power-beaming-kennedy-protostar": {
