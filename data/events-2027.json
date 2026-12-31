@@ -755,7 +755,7 @@
    "start": "2027-02-17",
    "end": "2027-02-18",
    "month": null,
-   "status": "provisional",
+   "status": "confirmed",
    "name": {
     "en": "33rd Arava Open Day",
     "he": "יום פתוח בערבה ה־33"
@@ -765,23 +765,23 @@
     "he": "ערבה תיכונה"
    },
    "venue": {
-    "en": "Yair Research Station near Hatzeva (2026 venue)",
-    "he": "תחנת המחקר יאיר ליד חצבה (מקום האירוע ב־2026)"
+    "en": "Yair Research Station near Hatzeva",
+    "he": "תחנת המחקר יאיר ליד חצבה"
    },
    "organiser": {
     "en": "Central and Northern Arava-Tamar R&D; Kenes Media",
     "he": "מו״פ ערבה תיכונה וצפונית־תמר; כנס מדיה"
    },
-   "url": "https://www.aravaopenday.co.il/",
+   "url": "https://www.arava.co.il/events/2481/",
    "topics": [
     "agripv"
    ],
    "summary": {
-    "en": "A field show where Arava growers meet farm technology suppliers. The 2027 date comes from industry partners, so check it with the organiser.",
-    "he": "תערוכת שטח שבה מגדלי הערבה פוגשים ספקי טכנולוגיה חקלאית. מועד 2027 פורסם בידי שותפים בענף, ולכן כדאי לאמת אותו מול המארגן."
+    "en": "A field show where Arava growers meet farm technology suppliers. The Central Arava Regional Council lists the 2027 open day and exhibition at Yair Station on 17 and 18 February.",
+    "he": "תערוכת שטח שבה מגדלי הערבה פוגשים ספקי טכנולוגיה חקלאית. המועצה האזורית ערבה תיכונה מפרסמת את היום הפתוח והתערוכה של 2027 בתחנת יאיר ב־17 וב־18 בפברואר."
    },
    "deadlines": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "id": "ev-044",
@@ -1585,7 +1585,7 @@
    "start": "2027-03-29",
    "end": "2027-03-31",
    "month": null,
-   "status": "provisional",
+   "status": "confirmed",
    "name": {
     "en": "First Plants Council Growers Conference",
     "he": "כנס המגדלים הראשון של מועצת הצמחים"
@@ -1611,7 +1611,7 @@
     "he": "כנס מגדלים עם תערוכת טכנולוגיה ותשומות לחקלאות. הוא עוסק בגידולים רבים ולא בסולארי דווקא."
    },
    "deadlines": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "id": "ev-021",
