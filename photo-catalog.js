@@ -3113,7 +3113,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-al-maktoum.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Maktoum_Solar_Park.jpg",
-    "credit": "Anoop S / Wikimedia Commons",
+    "credit": "Anoop S",
     "alt": {
       "en": "Rows of solar panels stretching across flat desert sand",
       "he": "שורות פאנלים סולאריים לאורך חול מדברי שטוח"
@@ -3132,7 +3132,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-carinena.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paneles_solares_en_Cariñena,_España,_2015-01-08,_DD_02.JPG",
-    "credit": "Diego Delso / Wikimedia Commons",
+    "credit": "Diego Delso",
     "alt": {
       "en": "Long rows of solar panels across a dry plain in morning light",
       "he": "שורות ארוכות של פאנלים סולאריים במישור יבש באור בוקר"
@@ -3151,7 +3151,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-dornbirn-cleaning.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornbirn-mechanical_cleaning_solar_cell_panels-01ASD.jpg",
-    "credit": "Asurnipal / Wikimedia Commons",
+    "credit": "Asurnipal",
     "alt": {
       "en": "A worker uses a long rotating brush to clean a row of solar panels on a roof",
       "he": "עובד מנקה שורת פאנלים סולאריים על גג במברשת מסתובבת ארוכה"
@@ -3170,7 +3170,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-google-dc.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google_data_center.jpg",
-    "credit": "Lambtron / Wikimedia Commons",
+    "credit": "Lambtron",
     "alt": {
       "en": "Large low industrial buildings of a data centre beside a river, with hills behind",
       "he": "מבני תעשייה נמוכים וגדולים של חוות שרתים לצד נהר, וגבעות מאחור"
@@ -3189,7 +3189,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-intersolar.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intersolar_Europe_Exhibition_8.jpg",
-    "credit": "Solar Promotion International GmbH / Wikimedia Commons",
+    "credit": "Solar Promotion International GmbH",
     "alt": {
       "en": "A busy exhibition hall with visitors walking between solar company stands",
       "he": "אולם תערוכה הומה עם מבקרים שעוברים בין דוכנים של חברות סולאר"
@@ -3208,7 +3208,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-perovskite-module.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_Module_SPECIFIC.jpg",
-    "credit": "Nejaby / Wikimedia Commons",
+    "credit": "Nejaby",
     "alt": {
       "en": "A small square perovskite solar module with dark striped cells held up to the light",
       "he": "מודול סולארי פרובסקיט ריבועי קטן עם תאים כהים ופסים, מוחזק מול האור"
@@ -3227,7 +3227,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e21-silbersee.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Solaranlage_--_2022_--_0874.jpg",
-    "credit": "Dietmar Rabich / Wikimedia Commons",
+    "credit": "Dietmar Rabich",
     "alt": {
       "en": "Rows of floating solar panels on a lake, with trees along the shore",
       "he": "שורות פאנלים סולאריים צפים על אגם, ועצים לאורך החוף"
