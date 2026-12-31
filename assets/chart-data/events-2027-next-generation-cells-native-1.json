@@ -1,0 +1,100 @@
+{
+  "afterParagraph": 2,
+  "kind": "bars",
+  "title": {
+    "en": "Full-size perovskite-silicon tandem modules from Fraunhofer ISE and Oxford PV",
+    "he": "מודולים טנדם פרובסקיט־סיליקון בגודל מלא של פראונהופר ISE ו־Oxford PV"
+  },
+  "subtitle": {
+    "en": "Reported module efficiency, %",
+    "he": "יעילות מודול מדווחת, באחוזים"
+  },
+  "max": 30,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "2024 module, 421 W",
+            "he": "מודול 2024, 421 ואט"
+          },
+          "value": 25.0,
+          "display": {
+            "en": "25.0% (illuminated area)",
+            "he": "25.0% (שטח מואר)"
+          },
+          "tone": "context",
+          "detail": {
+            "en": "1.68 m²",
+            "he": "1.68 מ\"ר"
+          }
+        },
+        {
+          "name": {
+            "en": "2026 rooftop module, 491 W",
+            "he": "מודול גג 2026, 491 ואט"
+          },
+          "value": 25.6,
+          "display": {
+            "en": "25.6% (whole module)",
+            "he": "25.6% (כל המודול)"
+          },
+          "tone": "accent",
+          "detail": {
+            "en": "1.92 m²",
+            "he": "1.92 מ\"ר"
+          }
+        },
+        {
+          "name": {
+            "en": "2026 bifacial ground module, 546 W",
+            "he": "מודול קרקעי דו־פני 2026, 546 ואט"
+          },
+          "value": 25.6,
+          "display": {
+            "en": "25.6% (whole module)",
+            "he": "25.6% (כל המודול)"
+          },
+          "tone": "accent",
+          "detail": {
+            "en": "2.13 m²",
+            "he": "2.13 מ\"ר"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "The 2024 figure is measured on the illuminated area, the 2026 figures on the whole module, so they are not a like-for-like gain.",
+    "he": "נתון 2024 נמדד על השטח המואר ונתוני 2026 על כל המודול, ולכן אין זו השוואה ישירה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Fraunhofer ISE press release, 31 Jan 2024",
+        "he": "Fraunhofer ISE press release, 31 Jan 2024"
+      },
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2024/oxford-pv-and-fraunhofer-ise-develop-full-sized-tandem-pv-module-with-record-efficiency-of-25-percent.html"
+    },
+    {
+      "label": {
+        "en": "Fraunhofer ISE press release, 18 Jun 2026",
+        "he": "Fraunhofer ISE press release, 18 Jun 2026"
+      },
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/perovskite-silicon-solar-cells-meet-matrix-shingled-interconnection.html"
+    }
+  ],
+  "id": "events-2027-next-generation-cells-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Full-size perovskite-silicon tandem modules from Fraunhofer ISE and Oxford PV. Reported module efficiency, %",
+    "he": "מודולים טנדם פרובסקיט־סיליקון בגודל מלא של פראונהופר ISE ו־Oxford PV. יעילות מודול מדווחת, באחוזים"
+  }
+}
