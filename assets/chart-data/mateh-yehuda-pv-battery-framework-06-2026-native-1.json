@@ -1,0 +1,117 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Price decides three quarters of the score",
+    "he": "המחיר קובע שלושה רבעים מהציון"
+  },
+  "subtitle": {
+    "en": "Points out of 100 in tender 06/2026",
+    "he": "נקודות מתוך 100 במכרז 06/2026"
+  },
+  "max": 75,
+  "groups": [
+    {
+      "label": {
+        "en": "Price",
+        "he": "מחיר"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Price offer",
+            "he": "הצעת מחיר"
+          },
+          "detail": {
+            "en": "opened only for bids that pass quality",
+            "he": "נפתחת רק להצעות שעברו את שלב האיכות"
+          },
+          "value": 75,
+          "display": {
+            "en": "75 points",
+            "he": "75 נקודות"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Quality, 25 points",
+        "he": "איכות, 25 נקודות"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Customer references",
+            "he": "המלצות לקוחות"
+          },
+          "detail": {
+            "en": "at least three referees",
+            "he": "לפחות שלושה ממליצים"
+          },
+          "value": 10,
+          "display": {
+            "en": "10 points",
+            "he": "10 נקודות"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Battery experience",
+            "he": "ניסיון בסוללות"
+          },
+          "detail": {
+            "en": "1 point per 250 kWh beyond 500 kWh",
+            "he": "נקודה לכל 250 קוט״ש מעל 500 קוט״ש"
+          },
+          "value": 8,
+          "display": {
+            "en": "8 points",
+            "he": "8 נקודות"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Solar experience",
+            "he": "ניסיון בסולאר"
+          },
+          "detail": {
+            "en": "1 point per 1,000 kW beyond 3,000 kW",
+            "he": "נקודה לכל 1,000 קילוואט מעל 3,000 קילוואט"
+          },
+          "value": 7,
+          "display": {
+            "en": "7 points",
+            "he": "7 נקודות"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Bids must first pass the threshold conditions; quality is scored before prices are opened.",
+    "he": "ההצעות צריכות לעבור קודם את תנאי הסף; האיכות נבדקת לפני פתיחת המחירים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Tender 06/2026 booklet, p. 8 §A12",
+        "he": "חוברת מכרז 06/2026, עמ׳ 8 סעיף א.12"
+      },
+      "url": "https://www.m-yehuda.org.il/uploads/n/1798612656.2890.pdf#page=8"
+    }
+  ],
+  "afterParagraph": 5,
+  "id": "mateh-yehuda-pv-battery-framework-06-2026-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Price decides three quarters of the score. Points out of 100 in tender 06/2026",
+    "he": "המחיר קובע שלושה רבעים מהציון. נקודות מתוך 100 במכרז 06/2026"
+  }
+}

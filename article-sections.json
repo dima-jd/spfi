@@ -769,6 +769,13 @@
       "secondary"
     ]
   },
+  "mateh-yehuda-pv-battery-framework-06-2026": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "michigan-solar-grazing-economics": {
     "section": null,
     "scope": "international",
@@ -1261,6 +1268,13 @@
   },
   "wuhan-library-longi-curved-roof": {
     "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "yunnan-terrain-shading-agripv-site-screening": {
+    "section": "innovation-research",
     "scope": "international",
     "groups": [
       "secondary"

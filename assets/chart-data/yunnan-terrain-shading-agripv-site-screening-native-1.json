@@ -1,0 +1,117 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "The diffuse-light assumption moved the result most",
+    "he": "ההנחה על האור המפוזר הזיזה את התוצאה הכי הרבה"
+  },
+  "subtitle": {
+    "en": "Change in simulated irradiation from each modelling choice, and the model's error against ground sensors, %",
+    "he": "השינוי בקרינה המדומה מכל בחירת מידול, והשגיאה של המודל מול חיישני קרקע, %"
+  },
+  "max": 20,
+  "groups": [
+    {
+      "label": {
+        "en": "Modelling choices",
+        "he": "בחירות מידול"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Diffuse fraction 0.37 to 0.20",
+            "he": "חלק האור המפוזר מ־0.37 ל־0.20"
+          },
+          "detail": {
+            "en": "lower simulated light",
+            "he": "פחות אור מדומה"
+          },
+          "value": 18.4,
+          "display": {
+            "en": "−18.4%",
+            "he": "‎−18.4%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Half-hour time step",
+            "he": "צעד זמן של חצי שעה"
+          },
+          "detail": {
+            "en": "against a quarter-hour reference",
+            "he": "מול ייחוס של רבע שעה"
+          },
+          "value": 3.56,
+          "display": {
+            "en": "−3.56%",
+            "he": "‎−3.56%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "20 cm surface model",
+            "he": "מודל פני שטח של 20 ס״מ"
+          },
+          "detail": {
+            "en": "against a 6 cm reference",
+            "he": "מול ייחוס של 6 ס״מ"
+          },
+          "value": 0.17,
+          "display": {
+            "en": "−0.17%",
+            "he": "‎−0.17%"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Check on the ground",
+        "he": "בדיקה בשטח"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Error against 3 pyranometers",
+            "he": "שגיאה מול 3 פירנומטרים"
+          },
+          "detail": {
+            "en": "daily totals, 7 days",
+            "he": "סכומים יומיים, 7 ימים"
+          },
+          "value": 4.28,
+          "display": {
+            "en": "4.28%",
+            "he": "4.28%"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Light, not crops: the study measured no yield.",
+    "he": "אור, לא גידולים: המחקר לא מדד יבול."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Jin et al., Eng 8(1):21, 30 Dec 2026",
+        "he": "Jin ועמיתים, Eng 8(1):21, ‏30 בדצמבר 2026"
+      },
+      "url": "https://www.mdpi.com/2673-4117/8/1/21"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "yunnan-terrain-shading-agripv-site-screening-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "The diffuse-light assumption moved the result most. Change in simulated irradiation from each modelling choice, and the model's error against ground sensors, %",
+    "he": "ההנחה על האור המפוזר הזיזה את התוצאה הכי הרבה. השינוי בקרינה המדומה מכל בחירת מידול, והשגיאה של המודל מול חיישני קרקע, %"
+  }
+}
