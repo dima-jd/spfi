@@ -1194,7 +1194,7 @@
   {
    "id": "ev-049",
    "region": "europe",
-   "start": "2027-03-07",
+   "start": "2027-03-08",
    "end": "2027-03-10",
    "month": null,
    "status": "confirmed",
@@ -1206,22 +1206,25 @@
     "en": "Feldberg-Falkau, Germany",
     "he": "פלדברג־פלקאו, גרמניה"
    },
-   "venue": null,
+   "venue": {
+    "en": "Haus Feldberg-Falkau",
+    "he": "בית פלדברג־פלקאו"
+   },
    "organiser": {
     "en": "Conexio-PSE",
     "he": "Conexio-PSE"
    },
-   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "url": "https://www.solar-forest.de/",
    "topics": [
     "pv",
     "research"
    ],
    "summary": {
-    "en": "A small solar research seminar. The 2027 programme has not been published yet.",
-    "he": "סמינר קטן למחקר סולארי. התוכנית ל־2027 עוד לא פורסמה."
+    "en": "The 20th SolarFOREST workshop on solar cells and technologies. The workshop runs from 8 to 10 March; participants arrive on Sunday 7 March, with pick-ups from Altglashütten-Falkau station from 16:00 to 18:00.",
+    "he": "סדנת SolarFOREST ה־20 על תאים וטכנולוגיות סולאריות. הסדנה נמשכת 8 עד 10 במרץ; המשתתפים מגיעים ביום ראשון 7 במרץ, עם איסוף מתחנת אלטגלסהיטן־פלקאו בין 16:00 ל־18:00."
    },
    "deadlines": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "id": "ev-050",
@@ -1932,21 +1935,24 @@
     "en": "Bonn, Germany",
     "he": "בון, גרמניה"
    },
-   "venue": null,
+   "venue": {
+    "en": "Hosted by bvse in Bonn",
+    "he": "בארגון bvse בבון"
+   },
    "organiser": {
     "en": "Conexio-PSE",
     "he": "Conexio-PSE"
    },
-   "url": "https://www.conexio-pse.de/en/events/event-calendar",
+   "url": "https://www.pv-recycling-summit.de/",
    "topics": [
     "pv"
    ],
    "summary": {
-    "en": "A one-day summit on what happens to solar panels at the end of their life.",
-    "he": "כנס בן יום על מה שקורה לפאנלים סולאריים בסוף חייהם."
+    "en": "A one-day summit in German on what happens to solar panels at the end of their life. The summit's site lists 20 April 2027 in Bonn.",
+    "he": "כנס בן יום בגרמנית על מה שקורה לפאנלים סולאריים בסוף חייהם. אתר הכנס מציין 20 באפריל 2027 בבון."
    },
    "deadlines": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "id": "ev-058",
@@ -3285,7 +3291,7 @@
    "start": "2027-10-12",
    "end": "2027-10-13",
    "month": null,
-   "status": "confirmed",
+   "status": "provisional",
    "name": {
     "en": "Battery Asset Management Summit USA",
     "he": "Battery Asset Management Summit USA"
@@ -3299,16 +3305,16 @@
     "en": "Solar Media / Informa",
     "he": "Solar Media / Informa"
    },
-   "url": "https://www.solarmedia.co.uk/events/",
+   "url": "https://batterysummit.solarenergyevents.com/",
    "topics": [
     "storage"
    ],
    "summary": {
-    "en": "A meeting for people running battery projects in the US. The city has not been announced.",
-    "he": "מפגש למפעילי פרויקטי סוללות בארצות הברית. העיר עוד לא פורסמה."
+    "en": "A meeting for people running battery projects in the US. The organiser's events list gives 12 and 13 October 2027, but the summit's own site says September 2027 with no exact dates. The city has not been announced.",
+    "he": "מפגש למפעילי פרויקטי סוללות בארצות הברית. רשימת האירועים של המארגן מציינת 12 ו־13 באוקטובר 2027, אבל האתר של הכנס עצמו מציין ספטמבר 2027 בלי תאריכים מדויקים. העיר עוד לא פורסמה."
    },
    "deadlines": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "id": "ev-079",
