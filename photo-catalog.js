@@ -3007,7 +3007,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e20-bess-rens.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BESS_Rens.jpg",
-    "credit": "Nicolasrodel / Wikimedia Commons",
+    "credit": "Nicolasrodel",
     "alt": {
       "en": "A white battery storage container with cooling units, standing on a gravel pad",
       "he": "מכולת אגירת סוללות לבנה עם יחידות קירור, על משטח חצץ"
@@ -3026,7 +3026,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e20-heggelbach-aerial.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_1.jpg",
-    "credit": "Tobi Kellner / Wikimedia Commons",
+    "credit": "Tobi Kellner",
     "alt": {
       "en": "Rows of solar panels on tall steel posts above a crop field, with farmland and trees around it",
       "he": "שורות פאנלים סולאריים על עמודי פלדה גבוהים מעל שדה, ומסביב שטחים חקלאיים ועצים"
@@ -3045,7 +3045,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e20-ketura.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:APC.Ketura.jpg",
-    "credit": "Arava Power Company / Wikimedia Commons",
+    "credit": "Arava Power Company",
     "alt": {
       "en": "Rows of ground-mounted solar panels beside a kibbutz in the desert",
       "he": "שורות פאנלים סולאריים על הקרקע לצד קיבוץ במדבר"
@@ -3064,7 +3064,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e20-sosa-solar-sharing.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics-case-sosa-japan.jpg",
-    "credit": "Afnfan / Wikimedia Commons",
+    "credit": "Afnfan",
     "alt": {
       "en": "Narrow solar panels on a tall metal frame casting stripes of shade on a grassy field",
       "he": "פאנלים סולאריים צרים על מסגרת מתכת גבוהה מטילים פסי צל על שדה עשב"
@@ -3083,7 +3083,7 @@ Object.assign(photos, {
     "src": "./assets/photos/e20-tzafit-substation.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel-Tsafit-2-50003.jpg",
-    "credit": "Bukvoed / Wikimedia Commons",
+    "credit": "Bukvoed",
     "alt": {
       "en": "A high-voltage substation with towers and lines seen from a hill above farmland",
       "he": "תחנת משנה במתח עליון עם עמודים וקווים, במבט מגבעה מעל שטחים חקלאיים"
