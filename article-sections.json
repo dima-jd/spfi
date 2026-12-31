@@ -524,6 +524,13 @@
       "secondary"
     ]
   },
+  "home-batteries-after-1-january-2027": {
+    "section": null,
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "home-solar-battery-guide": {
     "section": "learn",
     "scope": "israel",
@@ -641,6 +648,13 @@
     "scope": "israel",
     "groups": [
       "breaking"
+    ]
+  },
+  "israel-rooftop-solar-index-2026-councils": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
     ]
   },
   "israel-solar-capacity-2025": {
@@ -868,6 +882,13 @@
     ]
   },
   "rahat-pvt-solar-heat-power-tender": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "ramat-beka-battery-contract-electra-opc": {
     "section": "projects-places",
     "scope": "israel",
     "groups": [
@@ -1178,6 +1199,13 @@
   "tomato-tunnel-organic-pv-two-summers": {
     "section": "innovation-research",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "tuetzpatz-agripv-farming-lags-panels": {
+    "section": "projects-places",
+    "scope": "international",
     "groups": [
       "secondary"
     ]

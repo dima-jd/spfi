@@ -1,0 +1,61 @@
+{
+  "kind": "columns",
+  "title": {
+    "en": "China's battery export rebate, from 9% to nothing",
+    "he": "החזר היצוא של סין על סוללות, מ־9% לאפס"
+  },
+  "subtitle": {
+    "en": "VAT rebate on battery exports, %, by period",
+    "he": "החזר מע״מ על יצוא סוללות, %, לפי תקופה"
+  },
+  "max": 10,
+  "points": [
+    {
+      "label": {
+        "en": "Until Mar 2026",
+        "he": "עד מרץ 2026"
+      },
+      "value": 9,
+      "tone": "context"
+    },
+    {
+      "label": {
+        "en": "Apr–Dec 2026",
+        "he": "אפר׳–דצמ׳ 2026"
+      },
+      "value": 6,
+      "tone": "second"
+    },
+    {
+      "label": {
+        "en": "From 1 Jan 2027",
+        "he": "מ־1 בינו׳ 2027"
+      },
+      "value": 0,
+      "tone": "warm"
+    }
+  ],
+  "annotation": {
+    "en": "Announced by China's Ministry of Finance and State Taxation Administration on 9 January 2026. The rebate on solar products ended on 1 April 2026.",
+    "he": "הודעת משרד האוצר ורשות המסים של סין מ־9 בינואר 2026. ההחזר על מוצרים סולאריים בוטל ב־1 באפריל 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Henan provincial government / Xinhua, 10 Jan 2026",
+        "he": "ממשלת מחוז חנאן / שינחואה, 10 בינואר 2026"
+      },
+      "url": "https://english.henan.gov.cn/2026/01-10/3308135.html"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "home-batteries-after-1-january-2027-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "China's battery export rebate, from 9% to nothing. VAT rebate on battery exports, %, by period",
+    "he": "החזר היצוא של סין על סוללות, מ־9% לאפס. החזר מע״מ על יצוא סוללות, %, לפי תקופה"
+  }
+}

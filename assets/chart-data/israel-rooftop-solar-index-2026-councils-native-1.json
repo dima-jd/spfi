@@ -1,0 +1,133 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Big roofs are used; small ones and city roofs are not",
+    "he": "הגגות הגדולים מנוצלים; הקטנים וגגות הערים לא"
+  },
+  "subtitle": {
+    "en": "Share of dual-use solar potential already built, 2026 index",
+    "he": "החלק מהפוטנציאל הסולארי בדו־שימוש שכבר נבנה, מדד 2026"
+  },
+  "max": 50,
+  "groups": [
+    {
+      "label": {
+        "en": "By roof size",
+        "he": "לפי גודל הגג"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Over 100 kW",
+            "he": "מעל 100 קילוואט"
+          },
+          "detail": {
+            "en": "shopping centres, large farm buildings",
+            "he": "מרכזים מסחריים, מבני משק גדולים"
+          },
+          "value": 30,
+          "display": {
+            "en": "over 30%",
+            "he": "מעל 30%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "18 to 100 kW",
+            "he": "18 עד 100 קילוואט"
+          },
+          "detail": {
+            "en": "schools, community centres",
+            "he": "בתי ספר, מרכזים קהילתיים"
+          },
+          "value": 11,
+          "display": {
+            "en": "11%",
+            "he": "11%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Up to 18 kW",
+            "he": "עד 18 קילוואט"
+          },
+          "detail": {
+            "en": "homes, about a third of the potential",
+            "he": "בתים, כשליש מהפוטנציאל"
+          },
+          "value": 10,
+          "display": {
+            "en": "about 10%",
+            "he": "כ־10%"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "By type of authority",
+        "he": "לפי סוג הרשות"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Regional councils",
+            "he": "מועצות אזוריות"
+          },
+          "detail": {
+            "en": "66% of installed capacity",
+            "he": "66% מההספק המותקן"
+          },
+          "value": 39,
+          "display": {
+            "en": "39%",
+            "he": "39%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Cities and local councils",
+            "he": "עיריות ומועצות מקומיות"
+          },
+          "detail": {
+            "en": "68% of the potential",
+            "he": "68% מהפוטנציאל"
+          },
+          "value": 12,
+          "display": {
+            "en": "12%",
+            "he": "12%"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Built capacity is counted; the potential is the ministry's model from its national roof mapping.",
+    "he": "ההספק הבנוי נספר; הפוטנציאל הוא מודל של המשרד מתוך המיפוי הארצי של הגגות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Energy Ministry, local authority index, 29 Dec 2026",
+        "he": "משרד האנרגיה, מדד הרשויות המקומיות, 29 בדצמבר 2026"
+      },
+      "url": "https://www.gov.il/he/pages/news-291226"
+    }
+  ],
+  "afterParagraph": 4,
+  "id": "israel-rooftop-solar-index-2026-councils-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Big roofs are used; small ones and city roofs are not. Share of dual-use solar potential already built, 2026 index",
+    "he": "הגגות הגדולים מנוצלים; הקטנים וגגות הערים לא. החלק מהפוטנציאל הסולארי בדו־שימוש שכבר נבנה, מדד 2026"
+  }
+}
