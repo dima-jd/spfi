@@ -377,6 +377,13 @@
       "secondary"
     ]
   },
+  "gold-standard-g-reset-battery-emissions-credits": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "gonghe-pv-csp-hybrid-qinghai": {
     "section": "projects-places",
     "scope": "international",

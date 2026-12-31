@@ -2995,3 +2995,8 @@ Object.assign(photos, {
 Object.assign(assignments, {
   "farming-under-uncertainty-what-to-measure": "r249-cotton-field-galilee"
 });
+
+// Battery emissions credits feature, 31 Dec 2026: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "gold-standard-g-reset-battery-emissions-credits": null
+});
