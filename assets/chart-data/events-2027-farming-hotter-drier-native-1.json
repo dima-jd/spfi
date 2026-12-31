@@ -1,0 +1,101 @@
+{
+  "afterParagraph": 1,
+  "kind": "bars",
+  "title": {
+    "en": "Under simulated shade, both orchards lost more water in daytime",
+    "he": "תחת צל מדומה, שני המטעים איבדו יותר מים בשעות היום"
+  },
+  "subtitle": {
+    "en": "Mean daytime evapotranspiration, millimetres per hour",
+    "he": "אידוי־דיות ממוצע בשעות היום, מילימטרים לשעה"
+  },
+  "max": 0.3,
+  "groups": [
+    {
+      "label": {
+        "en": "Plum, Ayelet HaShahar",
+        "he": "שזיף, איילת השחר"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Sunlit trees",
+            "he": "עצים בשמש"
+          },
+          "value": 0.1144,
+          "display": {
+            "en": "0.114",
+            "he": "0.114"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Shaded trees",
+            "he": "עצים בצל"
+          },
+          "value": 0.1433,
+          "display": {
+            "en": "0.143 (+25%)",
+            "he": "0.143 (‎+25%)"
+          },
+          "tone": "warm"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Nectarine, Yiftah",
+        "he": "נקטרינה, יפתח"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Sunlit trees",
+            "he": "עצים בשמש"
+          },
+          "value": 0.2549,
+          "display": {
+            "en": "0.255",
+            "he": "0.255"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Shaded trees",
+            "he": "עצים בצל"
+          },
+          "value": 0.2677,
+          "display": {
+            "en": "0.268 (+5%)",
+            "he": "0.268 (‎+5%)"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Preprint, not peer reviewed; simulated shade, not working panels. Water given off, not irrigation applied.",
+    "he": "טרום־פרסום שלא עבר ביקורת עמיתים; צל מדומה ולא פאנלים פעילים. מים שהעצים איבדו, לא מים שהושקו."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Eliyahou and Rytwo, Preprints.org 202605.1890, 27 May 2026, Tables 3 and 5",
+        "he": "Eliyahou and Rytwo, Preprints.org 202605.1890, 27 May 2026, Tables 3 and 5"
+      },
+      "url": "https://www.preprints.org/manuscript/202605.1890"
+    }
+  ],
+  "id": "events-2027-farming-hotter-drier-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-329), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Under simulated shade, both orchards lost more water in daytime. Mean daytime evapotranspiration, millimetres per hour",
+    "he": "תחת צל מדומה, שני המטעים איבדו יותר מים בשעות היום. אידוי־דיות ממוצע בשעות היום, מילימטרים לשעה"
+  }
+}

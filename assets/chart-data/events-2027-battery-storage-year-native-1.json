@@ -1,0 +1,89 @@
+{
+  "afterParagraph": 1,
+  "kind": "bars",
+  "title": {
+    "en": "Israel's first high-voltage storage auction: 1,500 MW in three regions",
+    "he": "מכרז האגירה הראשון במתח עליון: 1,500 מגה־וואט בשלושה אזורים"
+  },
+  "subtitle": {
+    "en": "MW awarded on 13 Feb 2025, each plant at least four hours. Awarded, not yet connected",
+    "he": "מגה־וואט שהוקצו ב־13 בפברואר 2025, כל מתקן לפחות ארבע שעות. הוקצו, עוד לא חוברו"
+  },
+  "max": 600,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Western Negev (Hevel Tekuma)",
+            "he": "נגב מערבי (חבל תקומה)"
+          },
+          "value": 560,
+          "display": {
+            "en": "560 MW",
+            "he": "560 מגה־וואט"
+          },
+          "tone": "accent",
+          "detail": {
+            "en": "4 plants",
+            "he": "4 מתקנים"
+          }
+        },
+        {
+          "name": {
+            "en": "North",
+            "he": "צפון"
+          },
+          "value": 520,
+          "display": {
+            "en": "520 MW",
+            "he": "520 מגה־וואט"
+          },
+          "tone": "second",
+          "detail": {
+            "en": "4 plants",
+            "he": "4 מתקנים"
+          }
+        },
+        {
+          "name": {
+            "en": "Arava",
+            "he": "ערבה"
+          },
+          "value": 420,
+          "display": {
+            "en": "420 MW",
+            "he": "420 מגה־וואט"
+          },
+          "tone": "second",
+          "detail": {
+            "en": "3 plants",
+            "he": "3 מתקנים"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, auction winners announcement, 13 Feb 2025",
+        "he": "Electricity Authority, auction winners announcement, 13 Feb 2025"
+      },
+      "url": "https://www.gov.il/BlobFolder/news/press_auction_winner_13022025/he/Files_Doveret_press_press_zoche_13022025.pdf"
+    }
+  ],
+  "id": "events-2027-battery-storage-year-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-329), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Israel's first high-voltage storage auction: 1,500 MW in three regions. MW awarded on 13 Feb 2025, each plant at least four hours. Awarded, not yet connected",
+    "he": "מכרז האגירה הראשון במתח עליון: 1,500 מגה־וואט בשלושה אזורים. מגה־וואט שהוקצו ב־13 בפברואר 2025, כל מתקן לפחות ארבע שעות. הוקצו, עוד לא חוברו"
+  }
+}

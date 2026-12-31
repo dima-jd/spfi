@@ -1,0 +1,88 @@
+{
+  "afterParagraph": 2,
+  "kind": "bars",
+  "title": {
+    "en": "Renewables needed for 2030 against what is connected",
+    "he": "מתחדשות שנדרשות ל־2030 מול מה שחובר"
+  },
+  "subtitle": {
+    "en": "MW",
+    "he": "מגה־וואט"
+  },
+  "max": 17000,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Needed for the 2030 target",
+            "he": "נדרש ליעד 2030"
+          },
+          "value": 17000,
+          "display": {
+            "en": "17,000 MW",
+            "he": "17,000 מגה־וואט"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Connected so far",
+            "he": "חובר עד כה"
+          },
+          "value": 7000,
+          "display": {
+            "en": "about 7,000 MW",
+            "he": "כ־7,000 מגה־וואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Second high-voltage quota, decision 75104",
+            "he": "מכסת מתח עליון שנייה, החלטה 75104"
+          },
+          "value": 2000,
+          "display": {
+            "en": "2,000 MW",
+            "he": "2,000 מגה־וואט"
+          },
+          "tone": "second",
+          "detail": {
+            "en": "solar with storage, to June 2028",
+            "he": "סולאר עם אגירה, עד יוני 2028"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "INSS, Securing Israel's Electricity System, 28 Dec 2025",
+        "he": "INSS, Securing Israel's Electricity System, 28 Dec 2025"
+      },
+      "url": "https://www.inss.org.il/publication/electricity-system/"
+    },
+    {
+      "label": {
+        "en": "Electricity Authority, Decision 75104, 18 Oct 2026",
+        "he": "Electricity Authority, Decision 75104, 18 Oct 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf"
+    }
+  ],
+  "id": "events-2027-grids-for-more-solar-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-329), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Renewables needed for 2030 against what is connected. MW",
+    "he": "מתחדשות שנדרשות ל־2030 מול מה שחובר. מגה־וואט"
+  }
+}
