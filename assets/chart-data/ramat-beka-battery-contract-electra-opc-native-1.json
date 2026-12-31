@@ -1,0 +1,131 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Ramat Beka's signed money, step by step",
+    "he": "הכסף שנחתם ברמת בקע, צעד אחר צעד"
+  },
+  "subtitle": {
+    "en": "Payments and construction contracts reported by OPC and Kenon, million US dollars",
+    "he": "תשלומים והסכמי הקמה שדיווחו או.פי.סי וקנון, מיליוני דולרים"
+  },
+  "max": 400,
+  "groups": [
+    {
+      "label": {
+        "en": "Paid",
+        "he": "שולם"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Land, remaining payment",
+            "he": "קרקע, יתרת התשלום"
+          },
+          "detail": {
+            "en": "Dec 2026, OPC share $285m",
+            "he": "דצמבר 2026, חלק או.פי.סי 285 מיליון"
+          },
+          "value": 357,
+          "display": {
+            "en": "$357m",
+            "he": "357 מיליון דולר"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Contracts signed",
+        "he": "הסכמים שנחתמו"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Substation and switching station",
+            "he": "תחנת משנה ותחנת מיתוג"
+          },
+          "detail": {
+            "en": "grid connection works",
+            "he": "עבודות חיבור לרשת"
+          },
+          "value": 98,
+          "display": {
+            "en": "about $98m",
+            "he": "כ־98 מיליון דולר"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Solar plant",
+            "he": "המתקן הסולארי"
+          },
+          "detail": {
+            "en": "Apr 2026, up to about 600 MW",
+            "he": "אפריל 2026, עד כ־600 מגה־ואט"
+          },
+          "value": 158,
+          "display": {
+            "en": "about $158m",
+            "he": "כ־158 מיליון דולר"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Battery",
+            "he": "הסוללה"
+          },
+          "detail": {
+            "en": "27 Dec 2026, 3,800–4,200 MWh, not yet in force",
+            "he": "27 בדצמבר 2026, 3,800–4,200 מגה־ואט־שעה, עוד לא בתוקף"
+          },
+          "value": 340,
+          "display": {
+            "en": "$320–360m",
+            "he": "320–360 מיליון דולר"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Contract values are the companies' estimates; none of this is financial close.",
+    "he": "שווי ההסכמים הוא הערכת החברות; אף אחד מאלה אינו סגירה פיננסית."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "OPC immediate report, 28 Dec 2026",
+        "he": "דיווח מיידי של או.פי.סי, 28 בדצמבר 2026"
+      },
+      "url": "https://mayafiles.tase.co.il/rpdf/1791001-1792000/P1791586-00.pdf"
+    },
+    {
+      "label": {
+        "en": "OPC Q3 2026 report, pp. 62–65 (earlier contracts)",
+        "he": "הדוח הרבעוני של או.פי.סי, רבעון 3 2026, עמ׳ 62–65 (הסכמים קודמים)"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326005100/exhibit_99-1.htm"
+    },
+    {
+      "label": {
+        "en": "Kenon 6-K, 7 Dec 2026 (land payment)",
+        "he": "קנון, דיווח 6-K, ‏7 בדצמבר 2026 (תשלום הקרקע)"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326005540/exhibit_99-1.htm"
+    }
+  ],
+  "afterParagraph": 4,
+  "id": "ramat-beka-battery-contract-electra-opc-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Ramat Beka's signed money, step by step. Payments and construction contracts reported by OPC and Kenon, million US dollars",
+    "he": "הכסף שנחתם ברמת בקע, צעד אחר צעד. תשלומים והסכמי הקמה שדיווחו או.פי.סי וקנון, מיליוני דולרים"
+  }
+}

@@ -3346,3 +3346,97 @@ Object.assign(assignments, {
   "spain-red-electrica-adequacy-2028-2030": "r333-nijar-solar",
   "palermo-tomato-agripv-crop-responsive-tracking": "r333-corleone-fields"
 });
+
+// Radar stories, 31 Dec: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "israel-rooftop-solar-index-2026-councils": null,
+  "ramat-beka-battery-contract-electra-opc": null,
+  "tuetzpatz-agripv-farming-lags-panels": null,
+  "home-batteries-after-1-january-2027": null
+});
+
+// Four radar stories, 31 Dec: licensed photos from SPFI researcher rounds 334–337, checked 2026-12-31
+Object.assign(photos, {
+  "r334-gezer-cowshed-roof": {
+    "src": "./assets/photos/r334-gezer-cowshed-roof.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_cell_panel_in_Israel02.jpg",
+    "credit": "Юкатан",
+    "alt": {
+      "en": "Solar panels on the sloping roof of an open-sided cowshed",
+      "he": "פאנלים סולאריים על הגג המשופע של רפת פתוחה"
+    },
+    "note": {
+      "en": "Solar panels on a cowshed roof at Kibbutz Gezer, 2012: the kind of farm roof where regional councils lead.",
+      "he": "פאנלים סולאריים על גג רפת בקיבוץ גזר, 2012: גג חקלאי מהסוג שבו המועצות האזוריות מובילות."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; File:Solar cell panel in Israel02.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 334–337); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r334-nirazuka-battery": {
+    "src": "./assets/photos/r334-nirazuka-battery.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nirazuka_Battery_Storage_Power_Station_2.jpg",
+    "credit": "Qurren",
+    "alt": {
+      "en": "Battery enclosures behind a fence under a clear sky",
+      "he": "ארונות אגירת חשמל מאחורי גדר תחת שמיים בהירים"
+    },
+    "note": {
+      "en": "Nirazuka battery storage station, Isesaki, Japan, 2025. Illustrative: not Ramat Beka.",
+      "he": "תחנת אגירת החשמל ניראזוקה באיססקי, יפן, 2025. להמחשה: לא רמת בקע."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Nirazuka Battery Storage Power Station 2.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 334–337); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r334-aasen-agripv-lanes": {
+    "src": "./assets/photos/r334-aasen-agripv-lanes.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_3.jpg",
+    "credit": "Tobi Kellner",
+    "alt": {
+      "en": "Rows of upright solar panels with wide grass lanes between them",
+      "he": "שורות פאנלים סולאריים זקופים עם מעברי דשא רחבים ביניהם"
+    },
+    "note": {
+      "en": "Farm lanes between vertical solar rows near Aasen, Germany, July 2020. Illustrative: not Tützpatz.",
+      "he": "מעברים חקלאיים בין שורות סולאריות אנכיות ליד אאזן, גרמניה, יולי 2020. להמחשה: לא טוצפאץ."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Aasen agrivoltaics solar plant with walls of vertical bifacial modules near Donaueschingen Germany 3.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 334–337); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r334-sonnen-home-battery": {
+    "src": "./assets/photos/r334-sonnen-home-battery.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SonnenBatterie_R_E.jpg",
+    "credit": "E. R. via sonnen GmbH",
+    "alt": {
+      "en": "A tall grey home battery standing beside a window",
+      "he": "ארון סוללה ביתית אפור וגבוה לצד חלון"
+    },
+    "note": {
+      "en": "A home battery in a private house, 2017. Illustrative: not an Israeli home.",
+      "he": "סוללה ביתית בבית פרטי, 2017. להמחשה: לא בית בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:SonnenBatterie R E.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 334–337); cropped to 16:9 and resized for the web, otherwise unchanged."
+  }
+});
+Object.assign(assignments, {
+  "israel-rooftop-solar-index-2026-councils": "r334-gezer-cowshed-roof",
+  "ramat-beka-battery-contract-electra-opc": "r334-nirazuka-battery",
+  "tuetzpatz-agripv-farming-lags-panels": "r334-aasen-agripv-lanes",
+  "home-batteries-after-1-january-2027": "r334-sonnen-home-battery"
+});

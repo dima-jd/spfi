@@ -1,0 +1,76 @@
+{
+  "kind": "columns",
+  "title": {
+    "en": "Measured yields under German AgriPV cleared Israel's 75% line",
+    "he": "יבולים מדודים במתקן אגרו־וולטאי בגרמניה עברו את סף 75% הישראלי"
+  },
+  "subtitle": {
+    "en": "Heggelbach, Germany: yield under the panels as % of the open reference plot",
+    "he": "הגלבך, גרמניה: היבול מתחת לפאנלים כאחוז מחלקת הייחוס הפתוחה"
+  },
+  "max": 120,
+  "points": [
+    {
+      "label": {
+        "en": "Wheat 2017",
+        "he": "חיטה 2017"
+      },
+      "value": 81.3,
+      "tone": "warm"
+    },
+    {
+      "label": {
+        "en": "Wheat 2018",
+        "he": "חיטה 2018"
+      },
+      "value": 102.7,
+      "tone": "accent"
+    },
+    {
+      "label": {
+        "en": "Potato 2017",
+        "he": "תפוח אדמה 2017"
+      },
+      "value": 81.8,
+      "tone": "warm"
+    },
+    {
+      "label": {
+        "en": "Potato 2018",
+        "he": "תפוח אדמה 2018"
+      },
+      "value": 111,
+      "tone": "accent"
+    }
+  ],
+  "annotation": {
+    "en": "Israel's approved TAMA 1/24 sets the floor at 75% of the regional norm for the crop. 2018 was hot and dry. These are plot results from one research site, not Tützpatz.",
+    "he": "תמ״א 1/24 המאושרת קובעת סף של 75% מהנורמה האזורית לגידול. 2018 הייתה שנה חמה ויבשה. אלה תוצאות חלקות מאתר מחקר אחד, לא מטוצפאץ."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Weselek et al., Agronomy for Sustainable Development, 2021",
+        "he": "Weselek ועמיתים, Agronomy for Sustainable Development, ‏2021"
+      },
+      "url": "https://link.springer.com/content/pdf/10.1007/s13593-021-00714-y.pdf"
+    },
+    {
+      "label": {
+        "en": "TAMA 1 consolidated text, p. 237",
+        "he": "תמ״א 1, נוסח משולב, עמ׳ 237"
+      },
+      "url": "https://www.gov.il/BlobFolder/generalpage/tama1-about/he/horaot_tama1_072026.pdf#page=237"
+    }
+  ],
+  "afterParagraph": 4,
+  "id": "tuetzpatz-agripv-farming-lags-panels-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the primary source, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "Measured yields under German AgriPV cleared Israel's 75% line. Heggelbach, Germany: yield under the panels as % of the open reference plot",
+    "he": "יבולים מדודים במתקן אגרו־וולטאי בגרמניה עברו את סף 75% הישראלי. הגלבך, גרמניה: היבול מתחת לפאנלים כאחוז מחלקת הייחוס הפתוחה"
+  }
+}
