@@ -3440,3 +3440,55 @@ Object.assign(assignments, {
   "tuetzpatz-agripv-farming-lags-panels": "r334-aasen-agripv-lanes",
   "home-batteries-after-1-january-2027": "r334-sonnen-home-battery"
 });
+
+// Evening radar, 31 Dec: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "mateh-yehuda-pv-battery-framework-06-2026": null,
+  "yunnan-terrain-shading-agripv-site-screening": null
+});
+
+// Evening radar stories, 31 Dec: licensed photos from SPFI researcher round 338, checked 2026-12-31
+Object.assign(photos, {
+  "r338-yehud-rooftop-pv": {
+    "src": "./assets/photos/r338-yehud-rooftop-pv.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_Yehud_04.jpg",
+    "credit": "Chenspec",
+    "alt": {
+      "en": "Rows of solar panels on several flat rooftops between trees",
+      "he": "שורות פאנלים סולאריים על כמה גגות שטוחים בין עצים"
+    },
+    "note": {
+      "en": "Rooftop solar arrays in Yehud, January 2024. Illustrative: not a Mateh Yehuda site, and the buildings are not known to be public.",
+      "he": "מערכים סולאריים על גגות ביהוד, ינואר 2024. להמחשה: לא אתר במטה יהודה, ולא ידוע שהמבנים ציבוריים."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Solar panels in Yehud 04.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 338); cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r338-hillside-pv-turkey": {
+    "src": "./assets/photos/r338-hillside-pv-turkey.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panel_array_on_mountain_slopes_in_Turkey.jpg",
+    "credit": "Flyttblock",
+    "alt": {
+      "en": "Blocks of solar panels spread across a rocky mountain slope",
+      "he": "גושים של פאנלים סולאריים פרושים על מדרון הר סלעי"
+    },
+    "note": {
+      "en": "Solar panels on a mountain slope in Turkey, October 2024. Illustrative: not the Qiubei study site.",
+      "he": "פאנלים סולאריים על מדרון הר בטורקיה, אוקטובר 2024. להמחשה: לא אתר המחקר בצ׳יובאי."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Solar panel array on mountain slopes in Turkey.jpg; licence read 31 Dec 2026 from the copy saved by SPFI's researcher (round 338); cropped to 16:9 and resized for the web, otherwise unchanged."
+  }
+});
+Object.assign(assignments, {
+  "mateh-yehuda-pv-battery-framework-06-2026": "r338-yehud-rooftop-pv",
+  "yunnan-terrain-shading-agripv-site-screening": "r338-hillside-pv-turkey"
+});
