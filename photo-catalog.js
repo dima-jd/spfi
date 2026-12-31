@@ -1992,7 +1992,7 @@ Object.assign(photos, {
     },
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sodium_ion_2.5_Ah_cells.jpg",
-    "credit": "Brihaspati / Wikimedia Commons",
+    "credit": "Brihaspati",
     "alt": {
       "en": "Four red cylindrical battery cells held together by black plastic end caps on a lab bench, two labelled with handwritten numbers",
       "he": "ארבעה תאי סוללה גליליים אדומים מוחזקים יחד בכיסויי קצה שחורים על שולחן מעבדה, שניים מסומנים במספרים בכתב יד"
@@ -2011,7 +2011,7 @@ Object.assign(photos, {
     },
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NKT_Victoria_(35708558461).jpg",
-    "credit": "Alan Jamieson / Wikimedia Commons",
+    "credit": "Alan Jamieson",
     "alt": {
       "en": "A blue and white cable-laying ship with a large crane and a tall mast in a harbour, with city buildings behind under a grey sky",
       "he": "ספינת הנחת כבלים כחולה ולבנה עם מנוף גדול ותורן גבוה בנמל, עם בנייני עיר מאחור תחת שמיים אפורים"
@@ -2049,7 +2049,7 @@ Object.assign(photos, {
     },
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TeslaPowerwall2.jpg",
-    "credit": "Raysonho @ Open Grid Scheduler / Grid Engine / Wikimedia Commons",
+    "credit": "Raysonho @ Open Grid Scheduler / Grid Engine",
     "alt": {
       "en": "A white wall-mounted home battery with the Tesla name, on a black display panel that reads Powerwall",
       "he": "סוללה ביתית לבנה תלויה על הקיר עם השם Tesla, על לוח תצוגה שחור שכתוב עליו Powerwall"
@@ -2517,7 +2517,7 @@ Object.assign(photos, {
       "he": "מערכת על גג בית ב־2013. להמחשה: לא מערכת בתעריף החדש."
     },
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SolarHouse5253.JPG",
-    "credit": "יעקב (Wikimedia Commons user)",
+    "credit": "יעקב",
     "alt": {
       "en": "A house with solar panels on its roof among trees",
       "he": "בית עם פאנלים סולאריים על הגג בין עצים"
@@ -2976,7 +2976,7 @@ Object.assign(photos, {
     "src": "./assets/photos/r249-cotton-field-galilee.jpg",
     "w800": true,
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_15088_Cotton_Field.jpg",
-    "credit": "Oren Peles / PikiWiki Israel, via Wikimedia Commons",
+    "credit": "Oren Peles / PikiWiki Israel",
     "alt": {
       "en": "Rows of mature cotton plants, with bare earth, a pipe and trees beyond the field",
       "he": "צמחי כותנה בוגרים בשדה, ומאחוריהם קרקע חשופה, צינור ועצים"
