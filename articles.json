@@ -4054,6 +4054,94 @@
     }
   },
   {
+    "id": "eden-farm-agripv-pilot-tender-527-2026",
+    "topic": "agripv",
+    "title": {
+      "en": "Eden farm's AgriPV tender gives the crop a veto",
+      "he": "המכרז האגרו־וולטאי בחוות עדן נותן לגידול זכות וטו"
+    },
+    "excerpt": {
+      "en": "The Springs Valley council's company wants a developer to build AgriPV on 1 to 5 dunam of its research farm, pay for the trial and fail the contract if the crop falls short. Bids close on 25 January 2027.",
+      "he": "החברה הכלכלית של עמק המעיינות מחפשת יזם שיקים מערכת אגרו־וולטאית על 1 עד 5 דונם בחוות המחקר שלה, יממן את הניסוי וייכשל בחוזה אם הגידול לא יעמוד ביעד. ההצעות נסגרות ב־25 בינואר 2027."
+    },
+    "body": {
+      "en": [
+        "On 28 December the economic company of the Springs Valley regional council (Emek HaMaayanot) published tender 527-2026: build, run and maintain an agrivoltaic system on 1 to 5 dunam of Eden farm, the council's research farm. The winner may use a 150 kVA grid allocation the farm already holds and sell the power, owns the system for 24 years and 11 months, and pays rent of at least NIS 20,000 a year plus VAT.",
+        "The unusual part is who carries the risk. \"The full cost of the trial and the research, including the comparison with control plots, will be funded by the winning developer, and the trial will be carried out by Eden farm,\" the tender says (SPFI's translation). At least 85% of the plot must stay under crops at all times. Yield or income must reach at least 75% of the normal level for that crop; missing it in any season counts as a failure of the solution, and lost yield is paid for.",
+        "The scoring puts the crop first. Of 100 points, the agrivoltaic design gets up to 60, rent 20, the developer's stability 10 and its working prototype 10, and a bid with under 40 of the 80 quality points is out. Fixed, mobile and tracking structures are all allowed; light transmission and the system's effect on farm work are scored as quality, \"not as a comparative threshold\".",
+        "The farm also gets the data. The developer must log solar output, battery state, faults, PAR light and global radiation at least every 15 minutes, give the farm CSV or API access, keep a year of records and sign a yield-measurement protocol before building.",
+        "The 75% and 85% figures match the thresholds in Israel's national plan TAMA 1/24. So far they have lived mostly on paper: the AGRO register lists 131 AgriPV planning records, 48 approved, and no yields. A small plot with a signed protocol is how those numbers start to be tested in a field.",
+        "The site tour is on 4 January at 10:00 and is optional. Questions close on 11 January at 14:00 and bids on 25 January at noon, with a NIS 12,500 bank guarantee.",
+        "What SPFI concludes: Eden's tender is small, but it writes the harvest into the contract and makes the developer pay to prove it. That is the evidence Israeli AgriPV has lacked.",
+        "What SPFI does not know yet: which crops the farm will choose and how their normal yield will be set, how many companies will bid, and whether the results will be published."
+      ],
+      "he": [
+        "ב־28 בדצמבר פרסמה החברה הכלכלית של המועצה האזורית עמק המעיינות את מכרז 527-2026: הקמה, הפעלה ותחזוקה של מערכת אגרו־וולטאית על 1 עד 5 דונם בחוות עדן, חוות המחקר של המועצה. הזוכה יוכל להשתמש בהקצאת חיבור של 150 kVA שכבר ניתנה לחווה ולמכור את החשמל, המערכת תהיה בבעלותו ל־24 שנים ו־11 חודשים, והוא ישלם דמי שכירות של לפחות 20,000 ש״ח בשנה בתוספת מע״מ.",
+        "החידוש הוא מי נושא בסיכון. \"מלוא עלות הניסוי והמחקר, לרבות ההשוואה לחלקות ביקורת, תמומן על ידי היזם הזוכה, והניסוי יבוצע על ידי חוות עדן\", נכתב במכרז. לפחות 85% מהחלקה צריכים להישאר מעובדים בכל עת. היבול או ההכנסה חייבים להגיע לפחות ל־75% מההיקף הנורמטיבי לאותו גידול; אי־עמידה בכך בעונה כלשהי נחשבת לכישלון הפתרון, ואובדן יבול מפוצה.",
+        "הניקוד שם את הגידול במקום הראשון. מתוך 100 נקודות, הפתרון האגרו־וולטאי מקבל עד 60, דמי השכירות 20, יציבות היזם 10 והאבטיפוס הפועל שלו 10, והצעה שמקבלת פחות מ־40 מתוך 80 נקודות האיכות נפסלת. מותר להציע מבנה קבוע, נייד או עוקב; מעבר האור והשפעת המערכת על העבודה החקלאית \"ייבחנו באמות המידה לאיכות, ולא כתנאי סף השוואתי\".",
+        "החווה גם מקבלת את הנתונים. היזם חייב לתעד ייצור סולארי, מצב טעינה, תקלות, אור PAR וקרינה גלובלית לפחות כל 15 דקות, לתת לחווה גישה בקובץ CSV או ב־API, לשמור שנה של נתונים ולחתום על פרוטוקול מדידת יבול לפני ההקמה.",
+        "הספים של 75% ו־85% תואמים את הספים בתמ״א 1/24. עד עכשיו הם היו בעיקר על הנייר: מרשם AGRO מונה 131 רשומות תכנון אגרו־וולטאיות, 48 מהן מאושרות, ואף נתון יבול. חלקה קטנה עם פרוטוקול חתום היא הדרך להתחיל לבדוק את המספרים האלה בשדה.",
+        "סיור המציעים יתקיים ב־4 בינואר בשעה 10:00, וההשתתפות בו אינה חובה. השאלות נסגרות ב־11 בינואר בשעה 14:00 וההצעות ב־25 בינואר בשעה 12:00, עם ערבות בנקאית של 12,500 ש״ח.",
+        "המסקנה של SPFI: המכרז בעדן קטן, אבל הוא כותב את היבול לתוך החוזה ומחייב את היזם לממן את ההוכחה. אלה בדיוק הראיות שחסרות לאגרו־וולטאי בישראל.",
+        "מה SPFI עוד לא יודעת: אילו גידולים תבחר החווה ואיך ייקבע היבול הנורמטיבי שלהם, כמה חברות יגישו הצעות, והאם התוצאות יפורסמו."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://emek-maianot-region.muni.il/bids/?id=199",
+        "name": "Springs Valley Economic Company — tender 527-2026 listing: dates and documents, published 28 Dec 2026 (Hebrew)"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Springs Valley Economic Company — tender 527-2026, AgriPV at Eden farm: sections 1.3–1.8, 4.2, 7, 8.1–8.5, 9, 17–18 (Hebrew PDF, read 31 Dec 2026)"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration — AGRO register of agrivoltaic plans (131 records, 48 approved, read 30 Dec 2026)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/eden-farm-agripv-pilot-tender-527-2026-native-1.json",
+        "id": "eden-farm-agripv-pilot-tender-527-2026-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "The crop design carries 60 of 100 points",
+          "he": "התכנון החקלאי מקבל 60 מתוך 100 נקודות"
+        },
+        "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/article-events-2027-agripv-research-year/",
+          "he": "/he/article-events-2027-agripv-research-year/"
+        },
+        "label": {
+          "en": "Where AgriPV began, and what Israel still has to prove",
+          "he": "המקום שבו האגרו־וולטאי התחיל, ומה ישראל עוד צריכה להוכיח"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "egypt-desert-solar-water-pilot",
     "topic": "agripv",
     "title": {
@@ -9749,6 +9837,100 @@
           "he": "שלוש הודעות מכסות כמעט את כל הקרקע והערך"
         },
         "kind": "bars"
+      }
+    ]
+  },
+  {
+    "id": "india-2026-solar-review-floating-reservoirs",
+    "topic": "industry",
+    "title": {
+      "en": "India's 2026: 180 GW of solar, and a plan to float panels on reservoirs",
+      "he": "2026 של הודו: 180 ג׳יגה־ואט סולארי, ותוכנית לפאנלים צפים על מאגרים"
+    },
+    "excerpt": {
+      "en": "India's year-end review counts 180.54 GW of solar by November 2026 and a new scheme for 5 GW of floating solar with storage. Israel's own reservoirs show why the floating part is the harder one.",
+      "he": "הסיכום השנתי של ממשלת הודו מונה 180.54 ג׳יגה־ואט סולארי עד נובמבר 2026 ותוכנית חדשה ל־5 ג׳יגה־ואט סולארי צף עם אגירה. המאגרים של ישראל מראים למה החלק הצף הוא הקשה יותר."
+    },
+    "body": {
+      "en": [
+        "India's government published its year-end energy review on 29 December. By November 2026, it says, India had 309.70 GW of renewable capacity, against 253.96 GW a year earlier: 180.54 GW of it solar, 59.77 GW wind and 5.19 GW small hydro. It added 51.69 GW of renewables from January to November, against 44.58 GW in the same months of 2025. That 51.69 GW covers all renewables, not solar alone.",
+        "Rooftops moved fastest by count. Under the PM Surya Ghar scheme, \"nearly 40.48 lakh rooftop solar systems were installed\" between 1 January and 10 December, the review says: about four million systems in a year.",
+        "The newest item is on water. The PM Surya Sarovar scheme, approved on 31 July with ₹5,070 crore, aims at 5,000 MW of floating solar \"with co-located storage of at least two hours, equivalent to 10,000 MWh\". It pays ₹1 crore per MW only after a plant is commissioned. It is a programme, not installed capacity.",
+        "Israel has tried the idea at a far smaller scale. Shikun & Binui opened a 23 MW floating plant on the Habonim reservoir in 2021, and Doral runs one at Bahan in Emek Hefer. The Energy Ministry's draft renewables plan of May 2026 lists water infrastructure, about 1.3 GW, among segments with significant potential but only partial use, and in July 2026 Mekorot invited developers to build up to ten solar plants with batteries on its reservoirs.",
+        "The limit is not only surface area. The Nature and Parks Authority links panels on reservoirs with a decline of up to 40% in observed duck and diving-bird species, and recommends keeping key reservoirs free and capping how much of each is covered.",
+        "What SPFI concludes: India pays for floating solar only once it runs, and only with storage attached. For Israel the lesson is that condition, not the size: count a floating plant when it produces, and decide first which reservoirs stay open water.",
+        "What SPFI does not know yet: how much of India's floating target has been tendered or built; how many Israeli reservoirs Mekorot's call will cover; and what share of each water surface Israel's regulators will allow."
+      ],
+      "he": [
+        "ממשלת הודו פרסמה ב־29 בדצמבר את הסיכום השנתי שלה לאנרגיה. לפיו, עד נובמבר 2026 היו להודו 309.70 ג׳יגה־ואט של אנרגיה מתחדשת, לעומת 253.96 ג׳יגה־ואט שנה קודם: 180.54 ג׳יגה־ואט מהם סולאריים, 59.77 ג׳יגה־ואט רוח ו־5.19 ג׳יגה־ואט הידרו קטן. בינואר–נובמבר נוספו 51.69 ג׳יגה־ואט של מתחדשות, לעומת 44.58 ג׳יגה־ואט באותם חודשים ב־2025. 51.69 הג׳יגה־ואט כוללים את כל המתחדשות, לא רק סולאר.",
+        "הגגות התקדמו הכי מהר במספר המערכות. במסגרת תוכנית PM Surya Ghar הותקנו \"כמעט 40.48 לאך מערכות סולאריות על גגות\" בין 1 בינואר ל־10 בדצמבר, לפי הסיכום: כארבעה מיליון מערכות בשנה אחת.",
+        "החידוש הגדול הוא על המים. תוכנית PM Surya Sarovar, שאושרה ב־31 ביולי עם תקציב של 5,070 קרור רופי, מכוונת ל־5,000 מגה־ואט סולארי צף \"עם אגירה צמודה של שעתיים לפחות, השווה ל־10,000 מגה־ואט־שעה\". היא משלמת קרור רופי אחד למגה־ואט רק אחרי שהמתקן הופעל. זו תוכנית, לא הספק מותקן.",
+        "ישראל ניסתה את הרעיון בקנה מידה קטן בהרבה. שיכון ובינוי חנכה ב־2021 מתקן צף של 23 מגה־ואט במאגר הבונים, ודוראל מפעילה מתקן במאגר בחן בעמק חפר. טיוטת התוכנית האסטרטגית של משרד האנרגיה ממאי 2026 מונה את תשתיות המים, כ־1.3 ג׳יגה־ואט, בין המקטעים עם פוטנציאל משמעותי אך מימוש חלקי, וביולי 2026 הזמינה מקורות יזמים להקים עד עשרה מתקנים סולאריים עם סוללות על המאגרים שלה.",
+        "המגבלה אינה רק שטח הפנים. רשות הטבע והגנים קושרת פאנלים על מאגרים לירידה של עד 40% במיני הברווזים והעופות הצוללים שנצפו, וממליצה להשאיר מאגרים מרכזיים פנויים ולהגביל את החלק המכוסה בכל מאגר.",
+        "המסקנה של SPFI: הודו משלמת על סולאר צף רק אחרי שהוא פועל, ורק עם אגירה צמודה. לישראל הלקח הוא התנאי, לא הגודל: לספור מתקן צף כשהוא מייצר, ולהחליט קודם אילו מאגרים נשארים מים פתוחים.",
+        "מה SPFI עוד לא יודעת: איזה חלק מיעד הסולאר הצף של הודו כבר יצא למכרז או נבנה; כמה מאגרים ישראליים ייכללו בקריאה של מקורות; ואיזה חלק מכל משטח מים יתירו הרגולטורים בישראל."
+      ]
+    },
+    "type": {
+      "en": "Analysis",
+      "he": "ניתוח"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161216&id=161216&lang=1&reg=5",
+        "name": "Government of India, PIB — Strengthening India's Energy Security through Infrastructure and Innovation, 29 Dec 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/re-2035-200526/he/re-2035-may-2026-access.pdf#page=38",
+        "name": "Energy Ministry — draft national renewables plan for 2035, May 2026, dual-use segments p38 (Hebrew)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-reservoirs-government-roofs-birds/",
+        "name": "SPFI — Reservoirs, government roofs and birds (Mekorot call; Nature and Parks Authority study)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-bahan-reservoir-two-working-systems/",
+        "name": "SPFI — Bahan reservoir: two working systems"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-solar-potential-by-region/",
+        "name": "SPFI — Israel's solar potential by region (Habonim floating plant)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/india-2026-solar-review-floating-reservoirs-native-1.json",
+        "id": "india-2026-solar-review-floating-reservoirs-native-1",
+        "afterParagraph": 1,
+        "title": {
+          "en": "Solar is most of India's 309.70 GW of renewables",
+          "he": "הסולאר הוא רוב 309.70 הג׳יגה־ואט המתחדשים של הודו"
+        },
+        "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/article-reservoirs-government-roofs-birds/",
+          "he": "/he/article-reservoirs-government-roofs-birds/"
+        },
+        "label": {
+          "en": "Reservoirs, government roofs and birds",
+          "he": "מאגרים, גגות ממשלתיים וציפורים"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
       }
     ]
   },
@@ -15709,6 +15891,88 @@
       "en": "Panels on homes, shops and farms supplied an estimated 28% of Pakistan's electricity in the year to June 2025. The figure is modelled, not metered.",
       "he": "לפי הערכה, פאנלים על בתים, חנויות וחוות סיפקו 28% מהחשמל בפקיסטן בשנה עד יוני 2025. הנתון מבוסס על מודל, לא על מונים."
     }
+  },
+  {
+    "id": "palermo-tomato-agripv-crop-responsive-tracking",
+    "topic": "agripv",
+    "title": {
+      "en": "Can a solar tracker share light with tomatoes? A Palermo model says a little",
+      "he": "האם מעקב סולארי יכול לחלוק אור עם עגבניות? מודל מפלרמו: קצת"
+    },
+    "excerpt": {
+      "en": "A new simulation for open-field tomatoes near Palermo finds a crop-aware tracker wins back 11.8% of the light it takes at 3 m row spacing, for 0.55% less energy. It modelled light, not tomatoes.",
+      "he": "סימולציה חדשה לעגבניות בשדה פתוח ליד פלרמו מצאה שמעקב שמתחשב בגידול מחזיר 11.8% מהאור שהוא לוקח ברווח של 3 מטר בין שורות, תמורת 0.55% פחות אנרגיה. היא מידלה אור, לא עגבניות."
+    },
+    "body": {
+      "en": [
+        "A study published on 27 December in the journal Energies asks a practical AgriPV question: if a single-axis tracker turns its panels aside when the crop is short of light, how much light does the crop win back, and how much power is lost? Ecem Önen of the University of Salerno, Vincenzo Di Dio of the University of Palermo and Talat Özden of ODTÜ-GÜNAM in Ankara modelled open-field tomatoes near Palermo from April to September.",
+        "It is a simulation, built in the open pvlib software on one typical weather year. The team ran 90 layouts, 15 row spacings from 3 to 10 m and six mounting heights from 2.5 to 5 m, comparing fixed panels, standard tracking and a controller that tilts away only when the crop's light for the day falls behind its target.",
+        "\"At 3 m pitch, the controller recovered 11.8% of the standard-tracking light deficit at an energy loss of 0.55%,\" the authors write. With a second way of modelling light it was 22.6% for 1.21%. The gain shrinks fast as rows spread: 6.8% at 4 m, 2.5% at 6 m and 1.3% at 10 m. Wider rows give the crop more light anyway, but energy per hectare falls from 1,746 to 569 MWh a year.",
+        "The authors are plain about the limits: \"Panel-induced microclimate effects, soil moisture, and crop growth or yield were not modeled.\" The light model was not checked against field sensors, and the controller has not been tried on a real farm.",
+        "For Israel the deciding test is the harvest, not the light model. TAMA 1/24 and the new Eden farm tender judge AgriPV by yield, at least 75% of the normal crop. A controller like this could be one tool for meeting that line, but only a field season will show whether more light at tight spacing means more tomatoes in a Negev summer, where some shade may help.",
+        "What SPFI concludes: smart tracking matters mainly when rows are tight, and geometry caps its gain. Read the numbers as a design guide, not a yield result.",
+        "What SPFI does not know yet: whether the controller works on a real tracker; what it does to tomato yield, fruit quality and water use; and how the result changes in Israel's hotter, brighter climate."
+      ],
+      "he": [
+        "מחקר שפורסם ב־27 בדצמבר בכתב העת Energies שואל שאלה מעשית באגרו־וולטאי: אם מעקב חד־צירי מסובב את הפאנלים הצידה כשחסר לגידול אור, כמה אור הגידול מקבל בחזרה, וכמה חשמל הולך לאיבוד? אצ׳ם אונן מאוניברסיטת סלרנו, וינצ׳נצו די דיו מאוניברסיטת פלרמו וטלאת אוזדן מ־ODTÜ-GÜNAM באנקרה מידלו עגבניות בשדה פתוח ליד פלרמו מאפריל עד ספטמבר.",
+        "זו סימולציה, שנבנתה בתוכנה הפתוחה pvlib על שנת מזג אוויר טיפוסית אחת. הצוות הריץ 90 תצורות, 15 רווחים בין שורות מ־3 עד 10 מטר ושישה גובהי התקנה מ־2.5 עד 5 מטר, והשווה בין פאנלים קבועים, מעקב רגיל ובקר שמטה את הפאנלים רק כשהאור היומי של הגידול מפגר אחרי היעד.",
+        "\"ברווח של 3 מטר, הבקר החזיר 11.8% מגירעון האור של המעקב הרגיל, תמורת אובדן אנרגיה של 0.55%\", כותבים החוקרים (בתרגום SPFI). בדרך אחרת למידול האור התקבלו 22.6% תמורת 1.21%. התועלת יורדת מהר כשהשורות מתרחקות: 6.8% ב־4 מטר, 2.5% ב־6 מטר ו־1.3% ב־10 מטר. שורות רחבות נותנות לגידול יותר אור בכל מקרה, אבל האנרגיה להקטאר יורדת מ־1,746 ל־569 מגה־ואט־שעה בשנה.",
+        "החוקרים כנים לגבי המגבלות: \"השפעות המיקרו־אקלים של הפאנלים, לחות הקרקע וצמיחת הגידול או היבול לא מודלו.\" מודל האור לא נבדק מול חיישנים בשדה, והבקר לא נוסה בחווה אמיתית.",
+        "בישראל המבחן המכריע הוא היבול, לא מודל האור. תמ״א 1/24 והמכרז החדש בחוות עדן שופטים אגרו־וולטאי לפי יבול, לפחות 75% מהגידול הנורמטיבי. בקר כזה יכול להיות כלי אחד לעמידה בסף הזה, אבל רק עונת גידול בשדה תראה אם יותר אור ברווח צפוף פירושו יותר עגבניות בקיץ בנגב, שבו מעט צל עשוי לעזור.",
+        "המסקנה של SPFI: מעקב חכם חשוב בעיקר כשהשורות צפופות, והגיאומטריה מגבילה את התועלת שלו. כדאי לקרוא את המספרים כמדריך תכנון, לא כתוצאת יבול.",
+        "מה SPFI עוד לא יודעת: אם הבקר עובד על מעקב אמיתי; מה הוא עושה ליבול העגבניות, לאיכות הפרי ולצריכת המים; ואיך התוצאה משתנה באקלים החם והבהיר יותר של ישראל."
+      ]
+    },
+    "type": {
+      "en": "Research explained",
+      "he": "מחקר בהסבר"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.mdpi.com/1996-1073/20/1/117",
+        "name": "Önen, Di Dio and Özden — Row Spacing, Mounting Height, and Crop-Responsive Tracking in Tomato Agrivoltaics, Energies 20(1):117, 27 Dec 2026 (abstract, sections 3–4)"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Springs Valley Economic Company — tender 527-2026, AgriPV at Eden farm: yield test, section 17 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/palermo-tomato-agripv-crop-responsive-tracking-native-1.json",
+        "id": "palermo-tomato-agripv-crop-responsive-tracking-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "The tracker's light gain fades as rows spread",
+          "he": "תועלת האור של המעקב דועכת כשהשורות מתרחקות"
+        },
+        "kind": "columns"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/article-eden-farm-agripv-pilot-tender-527-2026/",
+          "he": "/he/article-eden-farm-agripv-pilot-tender-527-2026/"
+        },
+        "label": {
+          "en": "Eden farm's AgriPV tender gives the crop a veto",
+          "he": "המכרז האגרו־וולטאי בחוות עדן נותן לגידול זכות וטו"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
   },
   {
     "id": "panasonic-perovskite-glass-nagahama-2029",
@@ -22113,6 +22377,88 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": "spain-red-electrica-adequacy-2028-2030",
+    "topic": "industry",
+    "title": {
+      "en": "Spain's grid operator: the market alone won't secure supply in 2028–2030",
+      "he": "מנהלת הרשת בספרד: השוק לבדו לא יבטיח אספקה ב־2028–2030"
+    },
+    "excerpt": {
+      "en": "Red Eléctrica's new adequacy study puts Spain above its reliability standard in 2028 and 2030 unless extra incentives bring in firm capacity. It measures risk; it does not forecast blackouts.",
+      "he": "סקר ההלימה החדש של Red Eléctrica מציב את ספרד מעל תקן האמינות שלה ב־2028 וב־2030, אלא אם תמריצים נוספים יביאו הספק זמין. הוא מודד סיכון; הוא לא חוזה הפסקות חשמל."
+    },
+    "body": {
+      "en": [
+        "Red Eléctrica, Spain's grid operator, published its national resource adequacy assessment in December. Its conclusion is direct: \"market-based investments are not enough to ensure resource adequacy in the Spanish system if additional incentives are not put in place.\"",
+        "Adequacy asks whether there will be enough generation, storage and imports to meet demand in every hour. Spain's reliability standard allows an expected 1.5 hours a year of unserved demand. In Red Eléctrica's central scenario the expectation is 3.5 hours in 2028 and 7.4 hours in 2030; the European assessment it builds on gives 6.4 and 11.1 hours, and stays above the standard in 2033 and 2035.",
+        "The new assumptions pull both ways. Keeping the Almaraz nuclear plant to mid-2030 and adding batteries built for the market, from 620 MW in 2030, lower the risk. Renewable build in line with recent trends and an 11% outage rate for gas plants raise it. Spain's climate plan, run with its 2030 targets, shows no risk; the gap is between the plan and what the market builds.",
+        "The report says \"the energy market itself will not be enough to achieve sufficient system adequacy in Spain\". The European Commission has already approved a Spanish capacity mechanism, which pays for firm capacity to stand ready.",
+        "Israel's grid is smaller and almost an island, with no neighbour to lean on in a tight hour. Its storage auctions, 1,500 MW in the first extra-high-voltage round (Decision 70501), answer the question Spain is now asking: who pays for capacity that waits for the few hours that matter.",
+        "What SPFI concludes: one of Europe's biggest solar markets expects to pay for firm capacity on top of the energy market. That is a comparison of methods, not a forecast for Israel.",
+        "What SPFI does not know yet: what an hour-by-hour adequacy study for Israel would show and whether Noga publishes one; and how much capacity Spain's mechanism will buy, at what price."
+      ],
+      "he": [
+        "Red Eléctrica, מנהלת הרשת של ספרד, פרסמה בדצמבר את סקר הלימת המשאבים הלאומי שלה. המסקנה ישירה: \"השקעות מונעות שוק אינן מספיקות כדי להבטיח הלימת משאבים במערכת הספרדית אם לא יינתנו תמריצים נוספים\" (בתרגום SPFI).",
+        "הלימה בודקת אם יהיו מספיק ייצור, אגירה ויבוא כדי לענות על הביקוש בכל שעה. תקן האמינות של ספרד מתיר תוחלת של 1.5 שעות בשנה של ביקוש שלא סופק. בתרחיש המרכזי של Red Eléctrica התוחלת היא 3.5 שעות ב־2028 ו־7.4 שעות ב־2030; ההערכה האירופית שעליה היא נשענת נותנת 6.4 ו־11.1 שעות, ונשארת מעל התקן גם ב־2033 וב־2035.",
+        "ההנחות החדשות מושכות לשני הכיוונים. הארכת תחנת הגרעין אלמרס עד אמצע 2030 והוספת סוללות שנבנות לפי השוק, מ־620 מגה־ואט ב־2030, מקטינות את הסיכון. קצב בנייה של מתחדשות לפי המגמה האחרונה ושיעור תקלות של 11% בתחנות גז מגדילים אותו. תוכנית האקלים של ספרד, עם יעדי 2030 שלה, אינה מראה סיכון; הפער הוא בין התוכנית לבין מה שהשוק בונה.",
+        "לפי הדוח, \"שוק האנרגיה עצמו לא יספיק כדי להשיג הלימת מערכת מספקת בספרד\". הנציבות האירופית כבר אישרה לספרד מנגנון קיבולת, שמשלם על הספק זמין שעומד מוכן.",
+        "הרשת של ישראל קטנה יותר וכמעט אי, בלי שכן שאפשר להישען עליו בשעה לחוצה. מכרזי האגירה שלה, 1,500 מגה־ואט בהליך הראשון במתח עליון (החלטה 70501), עונים על השאלה שספרד שואלת עכשיו: מי משלם על הספק שמחכה לשעות המעטות שבהן הוא נחוץ.",
+        "המסקנה של SPFI: אחד משוקי הסולאר הגדולים באירופה מצפה לשלם על הספק זמין מעבר לשוק האנרגיה. זו השוואה של שיטות, לא תחזית לישראל.",
+        "מה SPFI עוד לא יודעת: מה היה מראה סקר הלימה שעתי לישראל והאם נגה מפרסמת סקר כזה; וכמה הספק יקנה המנגנון הספרדי, ובאיזה מחיר."
+      ]
+    },
+    "type": {
+      "en": "Analysis",
+      "he": "ניתוח"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.ree.es/sites/default/files/14_OPERACION/Documentos/SpanishPeninsularPowerSystem_NRAA_2026.pdf",
+        "name": "Red Eléctrica — Spanish peninsular power system National Resource Adequacy Assessment, Dec 2026: executive summary pp4–5, table 1 (read 31 Dec 2026)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/70501/he/Files_Hachlatot_70501_Dec.pdf#page=2",
+        "name": "Israel Electricity Authority — Decision 70501, results of the first extra-high-voltage storage auction, 12 Feb 2025 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/spain-red-electrica-adequacy-2028-2030-native-1.json",
+        "id": "spain-red-electrica-adequacy-2028-2030-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "Every year modelled is above Spain's 1.5-hour standard",
+          "he": "כל שנה שמודלה נמצאת מעל תקן 1.5 השעות של ספרד"
+        },
+        "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/article-energy-storage-israel-explained/",
+          "he": "/he/article-energy-storage-israel-explained/"
+        },
+        "label": {
+          "en": "SPFI's guide to energy storage in Israel",
+          "he": "המדריך של SPFI לאגירת אנרגיה בישראל"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
   },
   {
     "id": "star-catcher-laser-power-beaming-kennedy-protostar",

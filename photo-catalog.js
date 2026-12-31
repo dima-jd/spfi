@@ -3252,3 +3252,11 @@ Object.assign(assignments, {
   "events-2027-trade-shows-prices": "e21-intersolar",
   "events-2027-desert-markets": "e21-al-maktoum"
 });
+
+// Four stories, 31 Dec: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "eden-farm-agripv-pilot-tender-527-2026": null,
+  "india-2026-solar-review-floating-reservoirs": null,
+  "spain-red-electrica-adequacy-2028-2030": null,
+  "palermo-tomato-agripv-crop-responsive-tracking": null
+});
