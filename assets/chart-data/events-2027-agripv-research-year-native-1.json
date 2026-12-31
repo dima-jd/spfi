@@ -1,0 +1,133 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "Same structure, different seasons: crop yield under panels at Heggelbach",
+    "he": "אותו מבנה, עונות שונות: יבול מתחת לפאנלים בהגלבך"
+  },
+  "subtitle": {
+    "en": "Change in harvest versus the open field next to it, %. Bar length shows the size of the change; colour shows the direction",
+    "he": "שינוי ביבול לעומת השדה הפתוח הסמוך, באחוזים. אורך העמודה מראה את גודל השינוי, והצבע את הכיוון"
+  },
+  "max": 20,
+  "groups": [
+    {
+      "label": {
+        "en": "Winter wheat, grain",
+        "he": "חיטת חורף, גרעינים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "2017",
+            "he": "2017"
+          },
+          "value": 18.7,
+          "display": {
+            "en": "−18.7%",
+            "he": "‎−18.7%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "2018, hot and dry",
+            "he": "2018, חמה ויבשה"
+          },
+          "value": 2.7,
+          "display": {
+            "en": "+2.7% (not significant)",
+            "he": "‎+2.7% (לא מובהק)"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Potato, tubers",
+        "he": "תפוחי אדמה, פקעות"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "2017",
+            "he": "2017"
+          },
+          "value": 18.2,
+          "display": {
+            "en": "−18.2%",
+            "he": "‎−18.2%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "2018, hot and dry",
+            "he": "2018, חמה ויבשה"
+          },
+          "value": 11,
+          "display": {
+            "en": "+11.0%",
+            "he": "‎+11.0%"
+          },
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Grass-clover, four cuts",
+        "he": "תלתן־עשב, ארבעה קצירים"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "2017",
+            "he": "2017"
+          },
+          "value": 5.3,
+          "display": {
+            "en": "−5.3% (not significant)",
+            "he": "‎−5.3% (לא מובהק)"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "2018, hot and dry",
+            "he": "2018, חמה ויבשה"
+          },
+          "value": 7.8,
+          "display": {
+            "en": "−7.8% (not significant)",
+            "he": "‎−7.8% (לא מובהק)"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Plot yields only; land under the supports is not counted.",
+    "he": "יבול בחלקות בלבד, בלי השטח שמתחת לעמודים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Weselek et al., Agronomy for Sustainable Development 41:59 (2021)",
+        "he": "Weselek et al., Agronomy for Sustainable Development 41:59 (2021)"
+      },
+      "url": "https://link.springer.com/content/pdf/10.1007/s13593-021-00714-y.pdf#page=10"
+    }
+  ],
+  "id": "events-2027-agripv-research-year-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-329), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Same structure, different seasons: crop yield under panels at Heggelbach. Change in harvest versus the open field next to it, %. Bar length shows the size of the change; colour shows the direction",
+    "he": "אותו מבנה, עונות שונות: יבול מתחת לפאנלים בהגלבך. שינוי ביבול לעומת השדה הפתוח הסמוך, באחוזים. אורך העמודה מראה את גודל השינוי, והצבע את הכיוון"
+  }
+}

@@ -4880,6 +4880,997 @@
     }
   },
   {
+    "id": "events-2027-agripv-research-year",
+    "topic": "agripv",
+    "title": {
+      "en": "Where AgriPV began, and what Israel still has to prove",
+      "he": "המקום שבו האגרו־וולטאי התחיל, ומה ישראל עוד צריכה להוכיח"
+    },
+    "excerpt": {
+      "en": "Montpellier, where agrivoltaics began, hosts the field's world conference in June 2027. A new Israeli tender shows what proof the country will start to ask of crops under panels.",
+      "he": "מונפלייה, שבה התחיל האגרו־וולטאי, מארחת ביוני 2027 את הכנס העולמי של התחום. מכרז ישראלי חדש מראה איזו הוכחה המדינה תתחיל לדרוש מגידולים מתחת לפאנלים."
+    },
+    "body": {
+      "en": [
+        "In 2009 the researcher Christian Dupraz put up the world's first agrivoltaic prototype at Lavalette, on the edge of Montpellier. The argument was simple. \"When we analyze the light conditions on a farm plot, we find that crops use only one-third of the solar radiation,\" Dupraz told the University of Montpellier. The other two-thirds can make electricity.",
+        "On 23 to 25 June 2027 the AgriVoltaics World Conference returns to Montpellier, co-hosted by Dupraz and Catherine Picon-Cochard of INRAE. Abstracts close on 18 January. SPFI will follow it for one question: what happens in dry, hot fields like the Negev and the Arava.",
+        "The best long trial so far gives a warning. At Heggelbach, a research farm near Lake Constance, the same solar structure cut wheat yield by 18.7% in 2017 and changed it by +2.7% in the hot, dry 2018; potatoes went from −18.2% to +11%. Axel Weselek of the University of Hohenheim stressed \"the necessity to carry out further trials in other climate regions and with other types of crops.\"",
+        "Israel is now writing that test into contracts. On 28 December the Springs Valley regional council published tender 527-2026 for an AgriPV demonstration on 1 to 5 dunam at its Eden research farm. The crop's yield or income must reach at least 75% of the regional norm, at least 85% of the area must stay cultivated, and the developer pays for the measurements. Bids close on 25 January at noon.",
+        "The national picture is still mostly paper: 131 AgriPV records in the AGRO register, 48 approved, and in the Israeli Agrivoltaic Forum's 2026 report, 140 research plots planned and \"12 active plots only\". \"You have to analyse each case and each location,\" Pilar Flores of Murcia's IMIDA institute told Euronews in October 2026.",
+        "The Israeli calendar starts on 12 January, when an online AgriPV webinar for arid land hears Yuval Kay of Ramat Negev R&D on balancing light and shade. The Innovation Authority's pilot call closes on 17 February.",
+        "What SPFI concludes: AgriPV has to answer to the harvest, not only the electricity meter. Eden's tender is the first Israeli contract we have seen that says so in numbers. We will track whether its yield protocol, and the plots reported in Montpellier, publish marketable yield, water and power for a full season."
+      ],
+      "he": [
+        "ב־2009 הוקם בלבלט שבשולי מונפלייה אב הטיפוס האגרו־וולטאי הראשון בעולם, ביוזמת כריסטיאן דופרז ממכון INRAE. הטיעון היה פשוט. לדברי דופרז בראיון לאוניברסיטת מונפלייה, \"כשאנחנו מנתחים את תנאי האור בחלקה חקלאית, אנחנו מגלים שהגידולים מנצלים רק שליש מקרינת השמש.\" את שני השלישים האחרים אפשר להפוך לחשמל.",
+        "ב־23 עד 25 ביוני 2027 חוזר כנס האגרו־וולטאי העולמי למונפלייה, בהובלת דופרז וקתרין פיקון־קושאר מ־INRAE. הגשת התקצירים נסגרת ב־18 בינואר. SPFI תעקוב אחריו בשאלה אחת: מה קורה בשדות יבשים וחמים כמו בנגב ובערבה.",
+        "הניסוי הארוך הטוב ביותר עד היום מזהיר. בהגלבך, חוות מחקר ליד אגם קונסטנץ, אותו מבנה סולארי הוריד את יבול החיטה ב־18.7% ב־2017, ושינה אותו ב־2.7%+ בשנת 2018 החמה והיבשה. בתפוחי האדמה התוצאה עברה מ־18.2%- ל־11%+. אקסל וזלק מאוניברסיטת הוהנהיים הדגיש את \"הצורך לערוך ניסויים נוספים באזורי אקלים אחרים ועם גידולים מסוג אחר.\"",
+        "ישראל מתחילה לכתוב את המבחן הזה לתוך חוזים. ב־28 בדצמבר פרסמה המועצה האזורית עמק המעיינות את מכרז 527-2026 להדגמה אגרו־וולטאית על 1 עד 5 דונם בחוות עדן. היבול או ההכנסה מהגידול צריכים להגיע ל־75% לפחות מהנורמה האזורית, 85% לפחות מהשטח צריכים להישאר מעובדים, והיזם משלם על המדידות. ההגשה נסגרת ב־25 בינואר בצהריים.",
+        "התמונה הארצית עדיין בעיקר על הנייר: 131 רשומות אגרו־וולטאיות במאגר AGRO, 48 מהן מאושרות, ובדוח 2026 של הפורום הישראלי לאגרו־וולטאי, 140 חלקות מחקר מתוכננות ו\"12 חלקות פעילות בלבד\". \"צריך לנתח כל מקרה וכל מיקום,\" לדברי פילאר פלורס ממכון IMIDA במורסיה, בראיון ליורוניוז באוקטובר 2026.",
+        "לוח השנה הישראלי מתחיל ב־12 בינואר, בוובינר מקוון על אגרו־וולטאי באזורים צחיחים עם ד\"ר יובל קי ממו\"פ רמת נגב, על האיזון בין אור לצל. הקול הקורא של רשות החדשנות לפיילוט נסגר ב־17 בפברואר.",
+        "המסקנה של SPFI: אגרו־וולטאי צריך לתת דין וחשבון ליבול, לא רק למונה החשמל. המכרז של עדן הוא החוזה הישראלי הראשון שראינו שאומר את זה במספרים. נעקוב אם פרוטוקול היבול שלו, והחלקות שיוצגו במונפלייה, יפרסמו יבול משווק, מים וחשמל לעונה מלאה."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.umontpellier.fr/en/articles/a-lombre-des-panneaux-solaires/",
+        "name": "University of Montpellier — In the Shadow of the Solar Panels (Dupraz interview), 28 Jun 2023"
+      },
+      {
+        "url": "https://www.agrivoltaics-conference.org/",
+        "name": "AgriVoltaics World Conference 2027, Montpellier, 23–25 Jun 2027"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s13593-021-00714-y.pdf#page=10",
+        "name": "Weselek et al. — Agrivoltaic system impacts on microclimate and yield, Agronomy for Sustainable Development 41:59 (2021)"
+      },
+      {
+        "url": "https://www.ise.fraunhofer.de/content/dam/ise/en/documents/press-releases/2019/1019_ISE_e_PR_Agrophotovoltaics.pdf#page=2",
+        "name": "Fraunhofer ISE — Agrophotovoltaics press release, 12 Apr 2019"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Springs Valley Regional Council — Tender 527-2026, AgriPV demonstration at Eden farm (Hebrew), 28 Dec 2026"
+      },
+      {
+        "url": "https://heschel.org.il/wp-content/uploads/2026/03/Agrivoltaics-in-Israel-Current-Status-2026.pdf",
+        "name": "Israeli Agrivoltaic Forum and Heschel Center — Agrivoltaics in Israel: Current Status 2026"
+      },
+      {
+        "url": "https://services2.arcgis.com/9xNzs4HrnCQY9yx4/arcgis/rest/services/AGRO/FeatureServer/1",
+        "name": "Planning Administration — AGRO register of agrivoltaic plans"
+      },
+      {
+        "url": "https://www.euronews.com/2026/10/11/farming-and-solar-power-are-competing-for-land-can-agrivoltaics-solve-the-problem",
+        "name": "Euronews — Farming and solar power are competing for land, 11 Oct 2026"
+      },
+      {
+        "url": "https://ardomagro.com/en/events/vvbynr-pvrvm-chvkrym-agryvvltay-mpgsh-2/",
+        "name": "Ardom — AgriPV research webinar, session 2, 12 Jan 2027"
+      },
+      {
+        "url": "https://innovationisrael.org.il/kol_kore/agrivoltaic-pilot/",
+        "name": "Israel Innovation Authority — Agrivoltaic pilot call (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e20-uc-davis-research.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A researcher stands among crops growing beside and under a row of solar panels",
+          "he": "חוקר עומד בין גידולים הצומחים לצד שורת פאנלים סולאריים ומתחתיה"
+        },
+        "caption": {
+          "en": "Agrivoltaic research at UC Davis, California, August 2021.",
+          "he": "מחקר אגרו־וולטאי באוניברסיטת קליפורניה בדייוויס, אוגוסט 2021."
+        },
+        "credit": "Nikita Mistry / UC Davis College of Engineering, via Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Agrivoltaics.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 933,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-bar-ilan-field.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Young plants growing in rows under raised solar panels in an Israeli research field",
+          "he": "צמחים צעירים בשורות מתחת לפאנלים סולאריים מוגבהים בשדה מחקר בישראל"
+        },
+        "caption": {
+          "en": "An agrivoltaic research field at Bar-Ilan University, September 2022. Illustrative: not the Eden farm site.",
+          "he": "שדה מחקר אגרו־וולטאי באוניברסיטת בר־אילן, ספטמבר 2022. צילום להמחשה: לא חוות עדן."
+        },
+        "credit": "Chanani Ladell (Kinglir2026) / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_field_in_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Agrivoltaic field in Israel.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 933,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-heggelbach-harvest.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A combine harvester working in a field beneath a high solar panel structure",
+          "he": "קומביין קוצר בשדה מתחת למבנה גבוה של פאנלים סולאריים"
+        },
+        "caption": {
+          "en": "Harvest under the Heggelbach structure, August 2017, the first season of the trial.",
+          "he": "קציר מתחת למבנה בהגלבך, אוגוסט 2017, העונה הראשונה של הניסוי."
+        },
+        "credit": "Max Trommsdorff / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernte_Agrophotovoltaikanlage.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Ernte Agrophotovoltaikanlage.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-aasen-vertical.jpg",
+        "afterParagraph": 6,
+        "alt": {
+          "en": "Long walls of upright solar panels standing in rows across a green field, with wide lanes between them",
+          "he": "קירות ארוכים של פאנלים סולאריים זקופים בשורות לאורך שדה ירוק, ומעברים רחבים ביניהם"
+        },
+        "caption": {
+          "en": "Vertical two-sided panels with farm lanes between them near Aasen, Germany, July 2020. A different layout from overhead structures.",
+          "he": "פאנלים אנכיים דו־צדדיים עם מעברים חקלאיים ביניהם ליד אאזן שבגרמניה, יולי 2020. תצורה שונה ממבנה עילי."
+        },
+        "credit": "Tobi Kellner / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_9.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Aasen agrivoltaics solar plant with walls of vertical bifacial modules near Donaueschingen Germany 9.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 788,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-agripv-research-year-native-1.json",
+        "id": "events-2027-agripv-research-year-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Same structure, different seasons: crop yield under panels at Heggelbach",
+          "he": "אותו מבנה, עונות שונות: יבול מתחת לפאנלים בהגלבך"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "AgriPV in 2027: Montpellier, Heggelbach and Israel's Eden tender",
+      "he": "אגרו־וולטאי ב־2027: מונפלייה, הגלבך ומכרז עדן"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 6,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-battery-storage-year",
+    "topic": "storage",
+    "title": {
+      "en": "Israel's batteries arrive before its storage target does",
+      "he": "הסוללות של ישראל מגיעות לפני יעד האגירה שלה"
+    },
+    "excerpt": {
+      "en": "Israel's first 1,500 MW of auctioned batteries are due from 2027, before the country has a national storage target. What the year's storage meetings will test.",
+      "he": "1,500 המגה־וואט הראשונים של סוללות מהמכרז אמורים לפעול החל מ־2027, לפני שלישראל יש יעד אגירה לאומי. מה יבחנו מפגשי האגירה של השנה."
+    },
+    "body": {
+      "en": [
+        "In the western Negev, in the Hevel Tekuma area, four battery plants with 560 MW between them are meant to start working from 2027. They won Israel's first high-voltage storage auction on 13 February 2025, alongside four plants in the north and three in the Arava: 1,500 MW in all, each able to deliver its full power for at least four hours. Their job is to soak up midday solar where the grid is already crowded. Winning an auction is not the same as being connected, and in 2027 the first of them should start to show the difference.",
+        "The Electricity Authority's chair, Amir Shavit, set a high bar when the winners were named. The tender, he said, was \"a significant milestone in our plan to make the State of Israel, in the coming years, the most 'stored' country in the world\" (SPFI translation from Hebrew).",
+        "The rest of the world is moving fast. Europe added 36 GWh of batteries in 2025 and its fleet passed 100 GWh, SolarPower Europe reported in June 2026. \"Europe's battery market is moving in the right direction, but we are not yet where we need to be,\" its chief executive, Walburga Hemetsberger, said. In the US, John Hensley of American Clean Power said in September 2026 that \"storage can be deployed quickly, strengthens reliability, and helps the grid make better use of both existing and new generation.\"",
+        "Israel's own plan still lacks a single number. The Energy Ministry's draft storage policy of November 2026, still a consultation, notes that Israel has no national storage target. For farms the link is direct: decision 75104 opens a second 2,000 MW connection quota for renewables with storage, and a battery is often what makes an AgriPV field worth connecting.",
+        "The Israeli meetings come early. A seminar in Kfar Saba on 2 February covers inverters, energy management and fire rules for storage. The National Energy Storage Conference follows on 30 March, aimed at regulators, grid operators, developers, kibbutzim and moshavim. Abroad, London in February, ESIE in Beijing in March and Plano, Texas, in April show where designs and prices are going.",
+        "What SPFI concludes: 2027 should be judged on delivery, not nameplates. We will track which of the 11 auction plants reach commercial operation, how many hours they actually discharge, and whether the national conference ends with one storage target that the Ministry, the Authority and the grid operator all use."
+      ],
+      "he": [
+        "בנגב המערבי, באזור חבל תקומה, ארבעה מתקני סוללות בהספק כולל של 560 מגה־וואט אמורים להתחיל לפעול החל מ־2027. הם זכו במכרז האגירה הראשון של ישראל במתח עליון ב־13 בפברואר 2025, לצד ארבעה מתקנים בצפון ושלושה בערבה: 1,500 מגה־וואט בסך הכול, וכל אחד מהם מסוגל לספק את מלוא ההספק שלו לפחות ארבע שעות. תפקידם לקלוט חשמל סולארי של צהריים באזורים שבהם הרשת כבר עמוסה. זכייה במכרז אינה חיבור לרשת, וב־2027 הראשונים שבהם אמורים להראות את ההבדל.",
+        "יו\"ר רשות החשמל, אמיר שביט, הציב רף גבוה כשהזוכים הוכרזו: \"מכרז זה הוא אבן דרך משמעותית בתוכניתנו להפוך את מדינת ישראל בשנים הקרובות למדינה 'המאוגרת' ביותר בעולם.\"",
+        "העולם זז מהר. אירופה הוסיפה 36 GWh של סוללות ב־2025, והצי שלה עבר את רף ה־100 GWh, לפי SolarPower Europe ביוני 2026. \"שוק הסוללות באירופה נע בכיוון הנכון, אבל אנחנו עדיין לא איפה שצריך,\" לדברי וולבורגה המטסברגר, בראש הארגון. בארצות הברית, לדברי ג'ון הנסלי מ־American Clean Power בספטמבר 2026, \"אפשר לפרוס אגירה במהירות, היא מחזקת את האמינות ועוזרת לרשת לנצל טוב יותר ייצור קיים וחדש.\"",
+        "לתוכנית של ישראל עדיין אין מספר אחד. טיוטת מדיניות האגירה של משרד האנרגיה מנובמבר 2026, שעדיין פתוחה להערות, מציינת שאין לישראל יעד אגירה לאומי. לחקלאים הקשר ישיר: החלטה 75104 פותחת מכסת חיבור שנייה של 2,000 מגה־וואט למתחדשות עם אגירה, ולא פעם הסוללה היא מה שהופך שדה אגרו־וולטאי לכדאי לחיבור.",
+        "המפגשים בישראל באים מוקדם. סמינר בכפר סבא ב־2 בפברואר יעסוק בממירים, ניהול אנרגיה וכללי בטיחות אש לאגירה. הכנס הארצי לאגירת אנרגיה ייערך ב־30 במרץ, ופונה לרגולטורים, למנהלי הרשת, ליזמים, לקיבוצים ולמושבים. בחו\"ל, לונדון בפברואר, ESIE בבייג'ינג במרץ ופלאנו שבטקסס באפריל יראו לאן הולכים התכנונים והמחירים.",
+        "המסקנה של SPFI: את 2027 צריך לשפוט לפי ביצוע, לא לפי הספק על הנייר. נעקוב אילו מ־11 מתקני המכרז מגיעים להפעלה מסחרית, כמה שעות הם פורקים בפועל, ואם הכנס הארצי יסתיים ביעד אגירה אחד שהמשרד, הרשות ומנהל הרשת משתמשים בו."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.gov.il/BlobFolder/news/press_auction_winner_13022025/he/Files_Doveret_press_press_zoche_13022025.pdf",
+        "name": "Electricity Authority — winners of the first high-voltage storage tender (Hebrew), 13 Feb 2025"
+      },
+      {
+        "url": "https://www.solarpowereurope.org/press-releases/new-report-european-battery-storage-surges-in-2025-as-utility-scale-drives-next-growth-phase",
+        "name": "SolarPower Europe — European Battery Market Outlook 2026–2030 release, 23 Jun 2026"
+      },
+      {
+        "url": "https://cleanpower.org/news/usesm-q3-2026/",
+        "name": "American Clean Power — US Energy Storage Monitor Q3 2026, 22 Sep 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+        "name": "Ministry of Energy — draft national storage policy for consultation (Hebrew), Nov 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
+        "name": "Electricity Authority — Decision 75104 (Hebrew), 18 Oct 2026"
+      },
+      {
+        "url": "https://advice.co.il/pages/energy-storage-and-regulation-conference-2027",
+        "name": "Advice — Energy Storage and Regulation 2027, Kfar Saba, 2 Feb 2027 (Hebrew)"
+      },
+      {
+        "url": "https://www.energety.co.il/",
+        "name": "Energety — National Energy Storage Conference, 30 Mar 2027 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e20-tekuma-roof.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Solar panels on the roof of a house in a moshav",
+          "he": "פאנלים סולאריים על גג בית במושב"
+        },
+        "caption": {
+          "en": "Rooftop solar at Moshav Tekuma in the western Negev, February 2013, the region where four of the auction batteries are planned.",
+          "he": "סולאר על גג במושב תקומה בנגב המערבי, פברואר 2013, האזור שבו מתוכננות ארבע מסוללות המכרז."
+        },
+        "credit": "יעקב / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SolarHouse5253.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:SolarHouse5253.JPG; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-turner-flow.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Rows of containerised flow battery units inside a fenced yard",
+          "he": "שורות של יחידות סוללת זרימה במכולות בתוך מתחם מגודר"
+        },
+        "caption": {
+          "en": "A 1 MW, 4 MWh flow battery in Pullman, Washington, May 2015: four hours at full power, the same duration Israel's auction asked for.",
+          "he": "סוללת זרימה של 1 מגה־וואט ו־4 מגה־וואט־שעה בפולמן שבוושינגטון, מאי 2015: ארבע שעות בהספק מלא, המינימום שדרש המכרז בישראל."
+        },
+        "credit": "UniEnergy Technologies / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_MW_4_MWh_Turner_Energy_Storage_Project_in_Pullman,_WA.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:1 MW 4 MWh Turner Energy Storage Project in Pullman, WA.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 788,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-home-batteries.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Two home battery cabinets mounted on a wall beside a disconnect box",
+          "he": "שני ארונות סוללה ביתיים על קיר, לצד מפסק"
+        },
+        "caption": {
+          "en": "Home batteries behind the meter, October 2024. They work under different rules from grid-scale plants.",
+          "he": "סוללות ביתיות מאחורי המונה, אוקטובר 2024. הן פועלות לפי כללים שונים ממתקנים בקנה מידה של רשת."
+        },
+        "credit": "Rsparks3 / Wikimedia Commons, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Tesla_power_wall_3_devices_installed_inside_in_a_residential_home.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 on Wikimedia Commons; File:Two Tesla power wall 3 devices installed inside in a residential home.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 1421,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-powerwall-display.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A home battery unit on display in a showroom",
+          "he": "יחידת סוללה ביתית בתצוגה"
+        },
+        "caption": {
+          "en": "A home battery on display, May 2020.",
+          "he": "סוללה ביתית בתצוגה, מאי 2020."
+        },
+        "credit": "Kenneth Lund / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batterie_Powerwall_de_Tesla.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Batterie Powerwall de Tesla.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 759,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-battery-storage-year-native-1.json",
+        "id": "events-2027-battery-storage-year-native-1",
+        "afterParagraph": 1,
+        "title": {
+          "en": "Israel's first high-voltage storage auction: 1,500 MW in three regions",
+          "he": "מכרז האגירה הראשון במתח עליון: 1,500 מגה־וואט בשלושה אזורים"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Israel's battery auction plants and the 2027 storage meetings",
+      "he": "מתקני מכרז האגירה ומפגשי האגירה של 2027"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-farming-hotter-drier",
+    "topic": "agripv",
+    "title": {
+      "en": "Shade, water and a second income: farming's 2027 test",
+      "he": "צל, מים והכנסה שנייה: המבחן של החקלאות ב־2027"
+    },
+    "excerpt": {
+      "en": "Two northern Israeli orchards lost more water under simulated panel shade, not less. The 2027 farm meetings will test what shade really does for crops in a dry country.",
+      "he": "שני מטעים בצפון איבדו יותר מים תחת צל מדומה של פאנלים, לא פחות. מפגשי החקלאות של 2027 יבחנו מה הצל באמת עושה לגידולים במדינה יבשה."
+    },
+    "body": {
+      "en": [
+        "In two orchards in the north, at Ayelet HaShahar and Yiftah, the researchers Eliyahou and Rytwo hung shade over plum and nectarine trees to mimic solar panels and measured how much water the trees gave off. The result runs against the usual pitch. In daytime, the shaded trees lost more water, not less: about 25% more in the plums and 5% more in the nectarines. Their preprint, posted in May 2026, has not been peer reviewed and used simulated shade, not working panels.",
+        "The pitch is not baseless. \"That means the shade from agrivoltaics keeps the water in the soil longer to do the work that we want it to do,\" Greg Barron-Gafford of the University of Arizona said in 2023. In Murcia, peppers short of water grew better under panels than well-watered ones. The Israeli numbers say the answer depends on the crop and the site.",
+        "Water is why it matters here. On 21 December the Water Authority forecast rain at about 101% of average this winter, but told planners to expect natural sources to refill at only 80% to 90%. In 2024/25 Israel's non-desert areas got about 55% of their normal rain.",
+        "The 2027 farm calendar puts these questions in front of growers early. On 14 January the Volcani Institute's seminar on data and crop models hears Helena Vitoshkin on crop yields under spectral-splitting panels. The Arava Open Day runs on 17 and 18 February at Yair Station. The Technion's Greidinger symposium on 1 to 3 March is titled \"Agricultural Innovation Under Global Uncertainty\". One of its speakers, Patricio Grassini of the University of Nebraska, has said research must become \"something that will have an impact on the pocket of the farmer\".",
+        "That is also the farmer's case for solar. Danielle Biton of Kibbutz Karmia wrote in October 2026 that solar income \"is not tied to tomato prices or poultry production, nor is it exposed to the same health and sanitation risks.\"",
+        "What SPFI concludes: in a dry country, water is the strongest argument for AgriPV and the least proven one. We will ask every Israeli trial shown at these meetings for the same numbers: water applied, saleable yield and electricity produced, per dunam and per season."
+      ],
+      "he": [
+        "בשני מטעים בצפון, באיילת השחר וביפתח, תלו החוקרים אליהו וריטבו רשת צל מעל עצי שזיף ונקטרינה כדי לחקות פאנלים סולאריים, ומדדו כמה מים העצים מאבדים. התוצאה הפוכה מההבטחה המוכרת. בשעות היום העצים המוצלים איבדו יותר מים, לא פחות: כ־25% יותר בשזיף וכ־5% יותר בנקטרינה. המאמר, שפורסם כטרום־פרסום במאי 2026, לא עבר ביקורת עמיתים, והצל בו היה מדומה ולא פאנלים פעילים.",
+        "ההבטחה אינה מופרכת. \"המשמעות היא שהצל של האגרו־וולטאי שומר את המים בקרקע זמן רב יותר, כדי שיעשו את העבודה שאנחנו רוצים,\" לדברי גרג בארון־גפורד מאוניברסיטת אריזונה ב־2023. במורסיה, פלפלים שקיבלו פחות מים גדלו מתחת לפאנלים טוב יותר מפלפלים שהושקו כרגיל. המספרים הישראליים אומרים שהתשובה תלויה בגידול ובאתר.",
+        "המים הם הסיבה שזה חשוב כאן. ב־21 בדצמבר צפתה רשות המים גשם של כ־101% מהממוצע בחורף הזה, אבל המליצה לתכנן מילוי של המקורות הטבעיים ב־80% עד 90% בלבד. ב־2024/25 ירדו באזורים שאינם מדבריים כ־55% מהגשם הרגיל.",
+        "לוח החקלאות של 2027 מציב את השאלות האלה מול המגדלים מוקדם. ב־14 בינואר יוצג בסמינר מכון וולקני על נתונים ומודלים של גידולים מחקר של הלנה ויטושקין על יבולים מתחת לפאנלים מפצלי ספקטרום. יום הערבה הפתוח ייערך ב־17 וב־18 בפברואר בתחנת יאיר. כנס גריידינגר בטכניון, ב־1 עד 3 במרץ, נקרא \"חדשנות חקלאית בעידן של אי־ודאות עולמית\". לדברי אחד הדוברים, פטריסיו גרסיני מאוניברסיטת נברסקה, מחקר צריך להפוך ל\"משהו שישפיע על הכיס של החקלאי\".",
+        "זה גם הטיעון של החקלאי בעד סולאר. במאמר דעה של דניאל ביטון מקיבוץ כרמיה, מאוקטובר 2026, נכתב שהכנסה מסולאר \"אינה תלויה במחירי העגבניות או בייצור העופות, ואינה חשופה לאותם סיכוני בריאות ותברואה.\"",
+        "המסקנה של SPFI: במדינה יבשה, המים הם הטיעון החזק ביותר בעד אגרו־וולטאי, וגם הפחות מוכח. מכל ניסוי ישראלי שיוצג במפגשים האלה נבקש את אותם מספרים: מים שהושקו, יבול משווק וחשמל שיוצר, לדונם ולעונה."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.preprints.org/manuscript/202605.1890",
+        "name": "Eliyahou & Rytwo — orchard evapotranspiration under simulated agrivoltaic shade, Preprints.org, 27 May 2026 (not peer reviewed)"
+      },
+      {
+        "url": "https://news.arizona.edu/news/uarizona-researchers-awarded-12m-explore-farming-existing-solar-power-sites",
+        "name": "University of Arizona — Barron-Gafford on shade and soil water, 15 Feb 2023"
+      },
+      {
+        "url": "https://www.euronews.com/2026/10/11/farming-and-solar-power-are-competing-for-land-can-agrivoltaics-solve-the-problem",
+        "name": "Euronews — Murcia peppers under panels, 11 Oct 2026"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/kana001",
+        "name": "Water Authority — winter 2026/27 forecast (Hebrew), 21 Dec 2026"
+      },
+      {
+        "url": "https://ims.gov.il/he/node/2764",
+        "name": "Israel Meteorological Service — 2024/25 rainy season summary (Hebrew)"
+      },
+      {
+        "url": "https://www.agri.gov.il/wp-content/uploads/2026/10/Agriculture-Modeling-Seminar-3.pdf",
+        "name": "Volcani Institute — Data, Modeling and Prediction for Agriculture seminar programme, 14 Jan 2027"
+      },
+      {
+        "url": "https://www.arava.co.il/events/2481/",
+        "name": "Central Arava Regional Council — 33rd Arava Open Day, 17–18 Feb 2027 (Hebrew)"
+      },
+      {
+        "url": "https://dgsymp.net.technion.ac.il/the-15th-symposium-2027/",
+        "name": "Technion — 15th Dahlia Greidinger International Symposium, 1–3 Mar 2027"
+      },
+      {
+        "url": "https://agronomy.unl.edu/news/grassini-named-2025-asa-fellow-work-driven-passion/",
+        "name": "University of Nebraska–Lincoln — Grassini interview, 22 Apr 2026"
+      },
+      {
+        "url": "https://www.ynetnews.com/business/article/rjnvignszl",
+        "name": "Ynetnews — Danielle Biton, Can solar power help bring Israel's border farms back to life?, 8 Oct 2026"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e20-drip-rishpon.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Close-up of drip irrigation tubes over sandy soil with a small wet patch",
+          "he": "תקריב של צינורות טפטוף על אדמה חולית עם כתם רטוב קטן"
+        },
+        "caption": {
+          "en": "Drip lines at Shefa Farm, Rishpon, August 2011. Water applied is not the same as water a tree gives off.",
+          "he": "קווי טפטוף במשק שפע ברשפון, אוגוסט 2011. מים שהושקו אינם המים שהעץ מאבד."
+        },
+        "credit": "Juandev / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rishpon,_Shefa_Farm,_water_dripping.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Rishpon, Shefa Farm, water dripping.JPG; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 1050,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-tabor-pivot.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Aerial view of round green fields watered by centre-pivot irrigation",
+          "he": "מבט מהאוויר על שדות ירוקים עגולים המושקים בהשקיה מעגלית"
+        },
+        "caption": {
+          "en": "Centre-pivot fields south of Mount Tabor seen from the air, September 2013.",
+          "he": "שדות בהשקיה מעגלית מדרום להר תבור, מהאוויר, ספטמבר 2013."
+        },
+        "credit": "Asaf Sagi / WikiAir, via Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WikiAir_Flight_IL-13-09_055_Irrigation_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:WikiAir Flight IL-13-09 055 Irrigation Israel.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1000,
+        "height": 664,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-tirat-zvi-irrigation.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A long sprinkler irrigation span standing over a field",
+          "he": "זרוע השקיה ארוכה עם ממטרות מעל שדה"
+        },
+        "caption": {
+          "en": "A sprinkler irrigation span in the fields of Tirat Zvi.",
+          "he": "זרוע השקיה בשדות טירת צבי."
+        },
+        "credit": "Shlomo Roded / PikiWiki Israel, via Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:152419_tirat_zvi_fields_-_irrigation_facility_PikiWiki_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:152419 tirat zvi fields - irrigation facility PikiWiki Israel.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1000,
+        "height": 750,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-cotton-galilee.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Rows of mature cotton plants with trees beyond the field",
+          "he": "שורות של צמחי כותנה בוגרים ועצים מעבר לשדה"
+        },
+        "caption": {
+          "en": "A cotton field near Ka'abiyye and Alon HaGalil, October 2011. Illustrative.",
+          "he": "שדה כותנה סמוך לכעביה ולאלון הגליל, אוקטובר 2011. צילום להמחשה."
+        },
+        "credit": "Oren Peles / PikiWiki Israel, via Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_15088_Cotton_Field.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:PikiWiki Israel 15088 Cotton Field.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 931,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-farming-hotter-drier-native-1.json",
+        "id": "events-2027-farming-hotter-drier-native-1",
+        "afterParagraph": 1,
+        "title": {
+          "en": "Under simulated shade, both orchards lost more water in daytime",
+          "he": "תחת צל מדומה, שני המטעים איבדו יותר מים בשעות היום"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Shade, water and farm income: what 2027 will test for AgriPV in Israel",
+      "he": "צל, מים והכנסה: מה 2027 תבחן באגרו־וולטאי בישראל"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-grids-for-more-solar",
+    "topic": "storage",
+    "title": {
+      "en": "The grid, not the panel, sets Israel's solar pace",
+      "he": "הרשת, לא הפאנל, קובעת את קצב הסולאר בישראל"
+    },
+    "excerpt": {
+      "en": "Israel needs about 17,000 MW of renewables for its 2030 target and has connected about 7,000. Ahead of CIGRE's conference in Jerusalem, why the grid answer decides AgriPV.",
+      "he": "ישראל צריכה כ־17,000 מגה־וואט של מתחדשות ליעד 2030, וחיברה כ־7,000. לקראת כנס CIGRE בירושלים: למה תשובת הרשת מכריעה את האגרו־וולטאי."
+    },
+    "body": {
+      "en": [
+        "At Ma'ale Gilboa, Israel's most advanced AgriPV site, the plan approved in 2021 speaks of 12 MW. The Electricity Authority's register of connected plants lists 10 MW, in commercial operation since 17 February 2026. The two numbers describe different stages, not a refusal. But they show the step that decides most Israeli solar projects: the day a plan becomes a plant the grid will take.",
+        "In May 2027 CIGRE, the international council of power-system engineers, holds a conference in Jerusalem hosted by CIGRE Israel. It meets in a country where that step is slow. A December 2025 study by Israel's Institute for National Security Studies puts the renewable capacity needed for the 2030 target at 17,000 MW, against about 7,000 MW connected so far. The transmission plan costs about NIS 22 billion, about NIS 12 billion of it for renewables, and a 2024 Electricity Authority oversight report expected only about a third of projects to finish on time. \"Israel is an energy island, not connected to regional electricity grids,\" the study's editors, Galit Cohen, Nurit Gal and Gal Shani, write.",
+        "The rules are adapting. Decision 75104 of 18 October 2026 opens a second 2,000 MW connection quota for solar with storage, but lets the grid limit what a plant exports until a planned line is finished, with no payment for the lost output. A megawatt of connection no longer guarantees a megawatt of income. For AgriPV fields near the Gaza border or in the Golan Heights, far from demand, that clause matters as much as the yield rule.",
+        "The problem is global. \"We must invest in grids today or face gridlock tomorrow,\" the IEA's executive director, Fatih Birol, said in October 2023. In the US, Berkeley Lab counted 773 GW of solar and 749 GW of storage waiting in connection queues at the end of 2025.",
+        "The 2027 calendar follows it around the world: Berlin's future-grids conference in January, DTECH in Atlanta in March, CIGRE's \"One Grid\" symposium in Heidelberg in April and CIRED in Stockholm in June. In Israel, the grid operator Noga held its first sector conference on 22 December 2026 and has not set the next one.",
+        "What SPFI concludes: for most AgriPV plans in the register, the decisive date is not the planning approval but the grid answer. In 2027 we will publish, for each approved site, whether it has a dated connection, a constraint period or nothing yet."
+      ],
+      "he": [
+        "במעלה גלבוע, האתר האגרו־וולטאי המתקדם בישראל, התוכנית שאושרה ב־2021 מדברת על 12 מגה־וואט. במרשם המתקנים המחוברים של רשות החשמל רשומים 10 מגה־וואט, בהפעלה מסחרית מ־17 בפברואר 2026. שני המספרים מתארים שלבים שונים, לא סירוב. אבל הם מראים את השלב שמכריע את רוב פרויקטי הסולאר בישראל: היום שבו תוכנית הופכת למתקן שהרשת מקבלת.",
+        "במאי 2027 מקיימת CIGRE, המועצה הבין־לאומית של מהנדסי מערכות החשמל, כנס בירושלים בארגון CIGRE ישראל. הכנס נפגש במדינה שבה השלב הזה איטי. מחקר של המכון למחקרי ביטחון לאומי מדצמבר 2025 מעריך שליעד 2030 נדרשים 17,000 מגה־וואט של מתחדשות, לעומת כ־7,000 שחוברו עד כה. תוכנית ההולכה עולה כ־22 מיליארד ש\"ח, מתוכם כ־12 מיליארד למתחדשות, ודוח פיקוח של רשות החשמל מ־2024 צפה שרק כשליש מהפרויקטים יסתיימו בזמן. \"ישראל היא אי אנרגטי, שאינו מחובר לרשתות חשמל אזוריות,\" כך נכתב בתקציר המחקר, בעריכת גלית כהן, נורית גל וגל שני.",
+        "הכללים מסתגלים. החלטה 75104 מ־18 באוקטובר 2026 פותחת מכסת חיבור שנייה של 2,000 מגה־וואט לסולאר עם אגירה, אבל מאפשרת לרשת להגביל את מה שמתקן מזרים עד שקו מתוכנן יושלם, בלי תשלום על הייצור שאבד. מגה־וואט של חיבור כבר לא מבטיח מגה־וואט של הכנסה. לשדות אגרו־וולטאיים ליד גבול עזה או ברמת הגולן, רחוק ממרכזי הצריכה, הסעיף הזה חשוב כמו כלל היבול.",
+        "הבעיה עולמית. \"עלינו להשקיע ברשתות היום, או לעמוד מול פקק מחר,\" לדברי פאתח בירול, בראש סוכנות האנרגיה הבין־לאומית, באוקטובר 2023. בארצות הברית מנתה מעבדת ברקלי בסוף 2025 כ־773 ג'יגה־וואט של סולאר ו־749 ג'יגה־וואט של אגירה בתורי החיבור.",
+        "לוח 2027 עוקב אחריה מסביב לעולם: כנס רשתות העתיד בברלין בינואר, DTECH באטלנטה במרץ, כנס \"One Grid\" של CIGRE בהיידלברג באפריל ו־CIRED בשטוקהולם ביוני. בישראל, מנהל המערכת נגה קיים את כנס משק החשמל הראשון שלו ב־22 בדצמבר 2026, ועוד לא קבע את הבא.",
+        "המסקנה של SPFI: לרוב התוכניות האגרו־וולטאיות במאגר, התאריך המכריע אינו אישור התכנון אלא תשובת הרשת. ב־2027 נפרסם, לכל אתר מאושר, אם יש לו תאריך חיבור, תקופת מגבלה או עדיין כלום."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.gov.il/BlobFolder/generalpage/bipua2024/he/Files_Netunei_hashmal_my_mehubarim.csv",
+        "name": "Electricity Authority — register of connected plants, October 2026 update (Hebrew)"
+      },
+      {
+        "url": "https://en.cigre.org.il/the-main-conference/",
+        "name": "CIGRE Israel — international conference, Jerusalem, May 2027"
+      },
+      {
+        "url": "https://www.inss.org.il/publication/electricity-system/",
+        "name": "INSS — Securing Israel's Electricity System, 28 Dec 2025"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75104/he/Files_Hachlatot_75104.pdf",
+        "name": "Electricity Authority — Decision 75104 (Hebrew), 18 Oct 2026"
+      },
+      {
+        "url": "https://www.iea.org/news/lack-of-ambition-and-attention-risks-making-electricity-grids-the-weak-link-in-clean-energy-transitions",
+        "name": "IEA — grids report press release, 17 Oct 2023"
+      },
+      {
+        "url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+        "name": "Berkeley Lab — Queued Up 2026, 1 Jul 2026"
+      },
+      {
+        "url": "https://www.zukunftsnetz.net/programm/programmuebersicht",
+        "name": "Zukünftige Stromnetze, Berlin, 26–27 Jan 2027 — programme"
+      },
+      {
+        "url": "https://www.cigresymposium2027.de/",
+        "name": "CIGRE Symposium 2027 — One Grid, Heidelberg, 27–30 Apr 2027"
+      },
+      {
+        "url": "https://2027.cired.net/call-for-papers/",
+        "name": "CIRED 2027, Stockholm, 14–17 Jun 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e20-besor-poles.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A tall electricity pylon with lines against the sky",
+          "he": "עמוד חשמל גבוה עם קווים על רקע השמיים"
+        },
+        "caption": {
+          "en": "Transmission lines near Nahal HaBesor in the western Negev.",
+          "he": "קווי הולכה ליד נחל הבשור בנגב המערבי."
+        },
+        "credit": "Oren Peles / PikiWiki Israel, via Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_5117_Electric_pole.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:PikiWiki Israel 5117 Electric pole.JPG; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 997,
+        "height": 1500,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-shoham-poles.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "A line of electricity poles crossing an open landscape",
+          "he": "שורת עמודי חשמל החוצה שטח פתוח"
+        },
+        "caption": {
+          "en": "Electricity poles near Shoham Forest, October 2019.",
+          "he": "עמודי חשמל ליד יער שוהם, אוקטובר 2019."
+        },
+        "credit": "Davidi Vardi / PikiWiki Israel, via Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_76569_electricity_poles.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:PikiWiki Israel 76569 electricity poles.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-ashalim.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A solar tower glowing above a desert plain, seen from a road junction",
+          "he": "מגדל סולארי זוהר מעל מישור מדברי, במבט מצומת דרכים"
+        },
+        "caption": {
+          "en": "The Ashalim solar station seen from Tlalim junction, July 2018.",
+          "he": "תחנת הכוח הסולארית באשלים במבט מצומת טללים, יולי 2018."
+        },
+        "credit": "Hexafluoride / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashalim_Power_Station_01.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Ashalim Power Station 01.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-nsec-arrays.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Rows of solar panels in a dry, rocky landscape",
+          "he": "שורות פאנלים סולאריים בנוף יבש וסלעי"
+        },
+        "caption": {
+          "en": "Test arrays at the National Solar Energy Center at Sde Boker, March 2009.",
+          "he": "מערכי ניסוי במרכז הלאומי לאנרגיית שמש בשדה בוקר, מרץ 2009."
+        },
+        "credit": "David Shankbone / Wikimedia Commons, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 3.0 on Wikimedia Commons; File:Photovoltaic arrays at the Israeli National Solar Energy Center.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-grids-for-more-solar-native-1.json",
+        "id": "events-2027-grids-for-more-solar-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "Renewables needed for 2030 against what is connected",
+          "he": "מתחדשות שנדרשות ל־2030 מול מה שחובר"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "The grid, not the panel: Israel's solar connection gap in 2027",
+      "he": "הרשת, לא הפאנל: פער החיבור של הסולאר בישראל ב־2027"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-local-energy-kibbutzim",
+    "topic": "industry",
+    "title": {
+      "en": "Councils with roofs, kibbutzim with batteries: local energy's 2027 test",
+      "he": "רשויות עם גגות, קיבוצים עם סוללות: המבחן של האנרגיה המקומית ב־2027"
+    },
+    "excerpt": {
+      "en": "Regional councils have used 39% of their solar potential on existing roofs and land, cities 12%. Tenders, cheap loans and kibbutz batteries make 2027 a test for local energy.",
+      "he": "המועצות האזוריות מימשו 39% מהפוטנציאל הסולארי שלהן על גגות ושטחים בנויים, הערים 12%. מכרזים, הלוואות זולות וסוללות בקיבוצים הופכים את 2027 למבחן לאנרגיה המקומית."
+    },
+    "body": {
+      "en": [
+        "On 29 December the Energy Ministry ranked every Israeli local authority by how much of its solar potential on existing roofs and built land it has used. The gap is wide. Regional councils, the rural authorities that hold most of Israel's farmland, have used 39%. Cities and local councils, which hold 68% of the potential, have used 12%. Nationally the figure is about 22%: some 4.6 GW built and about 17 GW still unused.",
+        "\"Local authorities hold enormous potential to generate renewable energy,\" the ministry's director-general, Yossi Dayan, said in August 2026, when the ministry and Mifal HaPayis launched NIS 380 million in cheap loans for councils, at prime minus 1.25% for up to ten years (SPFI translation from Hebrew). The money is for solar roofs, storage and shaded sports courts.",
+        "Some councils are already buying. Sderot's tender for municipal solar takes bids on 14 January. The Springs Valley council's tender for an AgriPV demonstration at its Eden farm, which demands at least 75% of the normal crop yield or income under the panels, closes on 25 January.",
+        "Kibbutzim go further. Dovi Miller, who heads energy at Ma'ale Gilboa, home to Israel's most advanced AgriPV plant, told Reuters in July 2024: \"We will disconnect and become an energy island.\" Kibbutz Hatzerim signed 20-year agreements in December 2026 for a battery of more than 60 MWh inside its own grid. Danielle Biton of Kibbutz Karmia wrote in October 2026 that \"a standard grid-connected solar system does not guarantee an electricity supply during a power outage.\" That takes storage and equipment that lets a site run on its own.",
+        "The 2027 meetings for this crowd are set. CleanTech in Jerusalem on 9 and 10 February targets councils and kibbutzim. German towns meet in Freiburg on 25 and 26 February. The Annual Kibbutz Energy Conference on 6 July is for energy managers who now produce and store power as well as buy it.",
+        "What SPFI concludes: local energy is moving from slogans to tenders and loans, but cities lag far behind the countryside. In 2027 we will track which councils draw on the loan fund, which tenders get a winner and a connection date, and which kibbutzim can show their power stayed on in a real outage."
+      ],
+      "he": [
+        "ב־29 בדצמבר דירג משרד האנרגיה את כל הרשויות המקומיות לפי החלק שמימשו מהפוטנציאל הסולארי שלהן בדו־שימוש, על גגות ושטחים בנויים. הפער גדול. המועצות האזוריות, הרשויות הכפריות שבהן נמצאת רוב הקרקע החקלאית, מימשו 39%. העיריות והמועצות המקומיות, שמחזיקות 68% מהפוטנציאל, מימשו 12%. ברמה הארצית המספר עומד על כ־22%: כ־4.6 ג'יגה־וואט שנבנו ועוד כ־17 ג'יגה־וואט שלא מומשו.",
+        "\"הרשויות המקומיות מחזיקות בפוטנציאל אדיר לייצור אנרגיה מתחדשת,\" לדברי מנכ\"ל משרד האנרגיה, יוסי דיין, באוגוסט 2026, כשהמשרד ומפעל הפיס השיקו מסלול הלוואות של 380 מיליון ש\"ח לרשויות, בריבית פריים פחות 1.25% ולתקופה של עד עשר שנים. הכסף מיועד לגגות סולאריים, לאגירה ולקירוי מגרשי ספורט.",
+        "יש רשויות שכבר קונות. המכרז של שדרות לסולאר עירוני מקבל הצעות ב־14 בינואר. המכרז של המועצה האזורית עמק המעיינות להדגמה אגרו־וולטאית בחוות עדן, שדורש לפחות 75% מהיבול או מההכנסה הרגילים מתחת לפאנלים, נסגר ב־25 בינואר.",
+        "קיבוצים הולכים רחוק יותר. לדברי דובי מילר, בראש תחום האנרגיה במעלה גלבוע, שבו פועל המתקן האגרו־וולטאי המתקדם בישראל, בראיון לרויטרס ביולי 2024: \"אנחנו נתנתק ונהפוך לאי אנרגטי.\" קיבוץ חצרים חתם בדצמבר 2026 על הסכמים ל־20 שנה לסוללה של יותר מ־60 מגה־וואט־שעה בתוך רשת החשמל שלו. במאמר דעה של דניאל ביטון מקיבוץ כרמיה מאוקטובר 2026 נכתב ש\"מערכת סולארית רגילה המחוברת לרשת אינה מבטיחה אספקת חשמל בזמן הפסקה.\" לשם כך נדרשות אגירה וציוד שמאפשר לאתר לפעול בכוחות עצמו.",
+        "המפגשים של 2027 לקהל הזה כבר נקבעו. CleanTech בירושלים, ב־9 וב־10 בפברואר, פונה לרשויות ולקיבוצים. ערים גרמניות נפגשות בפרייבורג ב־25 וב־26 בפברואר. כנס האנרגיה השנתי של הקיבוצים, ב־6 ביולי, מיועד למנהלי אנרגיה שכבר מייצרים ואוגרים חשמל, ולא רק קונים אותו.",
+        "המסקנה של SPFI: האנרגיה המקומית עוברת מסיסמאות למכרזים ולהלוואות, אבל הערים מפגרות הרבה אחרי הכפר. ב־2027 נעקוב אילו רשויות לוקחות מקרן ההלוואות, אילו מכרזים מגיעים לזוכה ולתאריך חיבור, ואילו קיבוצים יכולים להראות שהחשמל נשאר דולק בהפסקה אמיתית."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.gov.il/he/pages/news-291226",
+        "name": "Ministry of Energy — local-authority dual-use solar index 2026 (Hebrew), 29 Dec 2026"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/news-290726_2",
+        "name": "Ministry of Energy and Mifal HaPayis — NIS 380 million energy loan track for local authorities (Hebrew), 2 Aug 2026"
+      },
+      {
+        "url": "https://www.hakal.org.il/bids/44/",
+        "name": "Sderot municipality — solar tender 34/2026 (Hebrew)"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Springs Valley Regional Council — Tender 527-2026, Eden farm (Hebrew), 28 Dec 2026"
+      },
+      {
+        "url": "https://www.timesofisrael.com/groundbreaking-energy-islands-aim-to-keep-israel-wired-if-war-overwhelms-power-grid/",
+        "name": "Times of Israel / Reuters — energy islands, 18 Jul 2024"
+      },
+      {
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566860",
+        "name": "Globes — Hatzerim battery agreements (Hebrew), 9 Dec 2026"
+      },
+      {
+        "url": "https://www.ynetnews.com/business/article/rjnvignszl",
+        "name": "Ynetnews — Danielle Biton, 8 Oct 2026"
+      },
+      {
+        "url": "https://clean-tech.world/",
+        "name": "CleanTech 2027, Jerusalem, 9–10 Feb 2027"
+      },
+      {
+        "url": "https://www.klimaneutrale-kommunen.de/",
+        "name": "Climate-Neutral Municipalities Congress, Freiburg, 25–26 Feb 2027"
+      },
+      {
+        "url": "https://www.energety.co.il/",
+        "name": "Energety — Annual Kibbutz Energy Conference, 6 Jul 2027 (Hebrew)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e20-tel-aviv-roofs.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "City rooftops with a few solar panels among water heaters and antennas",
+          "he": "גגות עיר עם מעט פאנלים סולאריים בין דודי שמש ואנטנות"
+        },
+        "caption": {
+          "en": "Rooftops in Tel Aviv-Yafo, November 2018. The city has used about 5% of its rooftop solar potential, by the ministry's 2026 index.",
+          "he": "גגות בתל אביב־יפו, נובמבר 2018. העיר מימשה כ־5% מהפוטנציאל הסולארי שלה, לפי מדד המשרד ל־2026."
+        },
+        "credit": "Beko / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_roofs.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Tel Aviv roofs.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 833,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-cowshed-roof.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Solar panels covering the long roof of a cowshed",
+          "he": "פאנלים סולאריים על גג ארוך של רפת"
+        },
+        "caption": {
+          "en": "Solar panels on a cowshed roof in Israel, September 2012.",
+          "he": "פאנלים סולאריים על גג רפת בישראל, ספטמבר 2012."
+        },
+        "credit": "Юкатан / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_cell_panel_in_Israel01.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Solar cell panel in Israel01.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-samar-tower.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A solar power tower surrounded by mirrors in the desert",
+          "he": "מגדל כוח סולארי מוקף מראות במדבר"
+        },
+        "caption": {
+          "en": "A solar power tower at Kibbutz Samar in the Arava, August 2014.",
+          "he": "מגדל כוח סולארי בקיבוץ סמר בערבה, אוגוסט 2014."
+        },
+        "credit": "Avi1111 dr. avishai teicher / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_power_tower_in_Kibbutz_Samar.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Solar power tower in Kibbutz Samar.JPG; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-vauban.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Terraced houses with solar roofs in a green neighbourhood",
+          "he": "בתים טוריים עם גגות סולאריים בשכונה ירוקה"
+        },
+        "caption": {
+          "en": "The Solar Settlement in Vauban, Freiburg, July 2013. Freiburg hosts the climate-neutral towns congress in February.",
+          "he": "שכונת הסולאר בוובאן שבפרייבורג, יולי 2013. פרייבורג מארחת בפברואר את כנס הערים הנייטרליות לאקלים."
+        },
+        "credit": "Andreas Schwarzkopf / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solarsiedlung_Vauban.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Solarsiedlung Vauban.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-local-energy-kibbutzim-native-1.json",
+        "id": "events-2027-local-energy-kibbutzim-native-1",
+        "afterParagraph": 1,
+        "title": {
+          "en": "The countryside is ahead of the cities on solar",
+          "he": "הכפר מקדים את העיר בסולאר"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Councils, kibbutzim and local solar: Israel's 2027 test",
+      "he": "רשויות, קיבוצים וסולאר מקומי: המבחן של 2027"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "farming-under-uncertainty-what-to-measure",
     "topic": "agripv",
     "title": {

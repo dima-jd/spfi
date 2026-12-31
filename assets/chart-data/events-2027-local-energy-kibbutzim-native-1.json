@@ -1,0 +1,85 @@
+{
+  "afterParagraph": 1,
+  "kind": "bars",
+  "title": {
+    "en": "The countryside is ahead of the cities on solar",
+    "he": "הכפר מקדים את העיר בסולאר"
+  },
+  "subtitle": {
+    "en": "Share of dual-use solar potential (existing roofs and built land) already used, 2026, %",
+    "he": "שיעור הפוטנציאל הסולארי בדו־שימוש (גגות ושטחים בנויים) שכבר מומש, 2026, באחוזים"
+  },
+  "max": 40,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Regional councils",
+            "he": "מועצות אזוריות"
+          },
+          "value": 39,
+          "display": {
+            "en": "39%",
+            "he": "39%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "National average",
+            "he": "ממוצע ארצי"
+          },
+          "value": 22,
+          "display": {
+            "en": "22%",
+            "he": "22%"
+          },
+          "tone": "context",
+          "detail": {
+            "en": "4.6 GW built, about 17 GW unused",
+            "he": "4.6 ג'יגה־וואט נבנו, כ־17 ג'יגה־וואט לא מומשו"
+          }
+        },
+        {
+          "name": {
+            "en": "Cities and local councils",
+            "he": "עיריות ומועצות מקומיות"
+          },
+          "value": 12,
+          "display": {
+            "en": "12%",
+            "he": "12%"
+          },
+          "tone": "warm",
+          "detail": {
+            "en": "hold 68% of the potential",
+            "he": "מחזיקות 68% מהפוטנציאל"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": {
+        "en": "Ministry of Energy, local-authority renewable energy index, 29 Dec 2026",
+        "he": "Ministry of Energy, local-authority renewable energy index, 29 Dec 2026"
+      },
+      "url": "https://www.gov.il/he/pages/news-291226"
+    }
+  ],
+  "id": "events-2027-local-energy-kibbutzim-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-329), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "The countryside is ahead of the cities on solar. Share of dual-use solar potential (existing roofs and built land) already used, 2026, %",
+    "he": "הכפר מקדים את העיר בסולאר. שיעור הפוטנציאל הסולארי בדו־שימוש (גגות ושטחים בנויים) שכבר מומש, 2026, באחוזים"
+  }
+}

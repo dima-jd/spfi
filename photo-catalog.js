@@ -3000,3 +3000,109 @@ Object.assign(assignments, {
 Object.assign(assignments, {
   "gold-standard-g-reset-battery-emissions-credits": null
 });
+
+// Events-theme features batch 1, 31 Dec 2026: licensed photos from SPFI researcher rounds 320-329, checked 2026-12-31
+Object.assign(photos, {
+  "e20-bess-rens": {
+    "src": "./assets/photos/e20-bess-rens.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BESS_Rens.jpg",
+    "credit": "Nicolasrodel / Wikimedia Commons",
+    "alt": {
+      "en": "A white battery storage container with cooling units, standing on a gravel pad",
+      "he": "מכולת אגירת סוללות לבנה עם יחידות קירור, על משטח חצץ"
+    },
+    "note": {
+      "en": "A grid battery container at Rens, May 2021. Illustrative: not one of the Israeli auction plants.",
+      "he": "מכולת סוללות לרשת ברנס, מאי 2021. צילום להמחשה: לא אחד ממתקני המכרז בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:BESS Rens.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); cropped to 16:9 and resized for the web."
+  },
+  "e20-heggelbach-aerial": {
+    "src": "./assets/photos/e20-heggelbach-aerial.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics_pilot_plant_at_Heggelbach_Farm_in_Germany_1.jpg",
+    "credit": "Tobi Kellner / Wikimedia Commons",
+    "alt": {
+      "en": "Rows of solar panels on tall steel posts above a crop field, with farmland and trees around it",
+      "he": "שורות פאנלים סולאריים על עמודי פלדה גבוהים מעל שדה, ומסביב שטחים חקלאיים ועצים"
+    },
+    "note": {
+      "en": "The agrivoltaic pilot plant at the Heggelbach research farm in southern Germany, July 2020.",
+      "he": "מתקן הפיילוט האגרו־וולטאי בחוות המחקר הגלבך בדרום גרמניה, יולי 2020."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Agrivoltaics pilot plant at Heggelbach Farm in Germany 1.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); cropped to 16:9 and resized for the web."
+  },
+  "e20-ketura": {
+    "src": "./assets/photos/e20-ketura.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:APC.Ketura.jpg",
+    "credit": "Arava Power Company / Wikimedia Commons",
+    "alt": {
+      "en": "Rows of ground-mounted solar panels beside a kibbutz in the desert",
+      "he": "שורות פאנלים סולאריים על הקרקע לצד קיבוץ במדבר"
+    },
+    "note": {
+      "en": "The solar field at Kibbutz Ketura in the Arava, 2012, an early kibbutz power plant.",
+      "he": "השדה הסולארי בקיבוץ קטורה בערבה, 2012, מתחנות הכוח הקיבוציות הראשונות."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY 3.0 on Wikimedia Commons; File:APC.Ketura.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); cropped to 16:9 and resized for the web."
+  },
+  "e20-sosa-solar-sharing": {
+    "src": "./assets/photos/e20-sosa-solar-sharing.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaics-case-sosa-japan.jpg",
+    "credit": "Afnfan / Wikimedia Commons",
+    "alt": {
+      "en": "Narrow solar panels on a tall metal frame casting stripes of shade on a grassy field",
+      "he": "פאנלים סולאריים צרים על מסגרת מתכת גבוהה מטילים פסי צל על שדה עשב"
+    },
+    "note": {
+      "en": "Solar sharing at Sosa, Japan, May 2024: narrow panels on a tall frame leave stripes of sun and shade on the field below. Illustrative: not one of the Israeli orchards.",
+      "he": "שיתוף שמש בסוסה שביפן, מאי 2024: פאנלים צרים על מסגרת גבוהה משאירים פסים של שמש וצל בשדה שמתחת. צילום להמחשה: לא אחד המטעים בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Agrivoltaics-case-sosa-japan.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); cropped to 16:9 and resized for the web."
+  },
+  "e20-tzafit-substation": {
+    "src": "./assets/photos/e20-tzafit-substation.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel-Tsafit-2-50003.jpg",
+    "credit": "Bukvoed / Wikimedia Commons",
+    "alt": {
+      "en": "A high-voltage substation with towers and lines seen from a hill above farmland",
+      "he": "תחנת משנה במתח עליון עם עמודים וקווים, במבט מגבעה מעל שטחים חקלאיים"
+    },
+    "note": {
+      "en": "The Tzafit substation seen from Tel Tsafit, March 2016.",
+      "he": "תחנת המשנה צפית במבט מתל צפית, מרץ 2016."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY 4.0 on Wikimedia Commons; File:Tel-Tsafit-2-50003.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-329); cropped to 16:9 and resized for the web."
+  }
+});
+Object.assign(assignments, {
+  "events-2027-agripv-research-year": "e20-heggelbach-aerial",
+  "events-2027-farming-hotter-drier": "e20-sosa-solar-sharing",
+  "events-2027-battery-storage-year": "e20-bess-rens",
+  "events-2027-grids-for-more-solar": "e20-tzafit-substation",
+  "events-2027-local-energy-kibbutzim": "e20-ketura"
+});
