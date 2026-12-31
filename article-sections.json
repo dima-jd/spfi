@@ -342,6 +342,27 @@
       "secondary"
     ]
   },
+  "events-2027-buildings-and-water": {
+    "section": "projects-places",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "events-2027-data-centres-demand": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "events-2027-desert-markets": {
+    "section": "projects-places",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "events-2027-farming-hotter-drier": {
     "section": "farmers-communities",
     "scope": "israel",
@@ -356,9 +377,37 @@
       "secondary"
     ]
   },
+  "events-2027-keeping-plants-working": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "events-2027-local-energy-kibbutzim": {
     "section": "farmers-communities",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "events-2027-money-and-policy": {
+    "section": "solar-in-numbers",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "events-2027-next-generation-cells": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "events-2027-trade-shows-prices": {
+    "section": "companies-services",
+    "scope": "international",
     "groups": [
       "secondary"
     ]

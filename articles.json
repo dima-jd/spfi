@@ -5272,6 +5272,581 @@
     ]
   },
   {
+    "id": "events-2027-buildings-and-water",
+    "topic": "industry",
+    "title": {
+      "en": "Solar on roofs and water: the first job comes first",
+      "he": "סולאר על גגות ועל מים: התפקיד הראשון קודם"
+    },
+    "excerpt": {
+      "en": "A Golan Heights reservoir now carries floating solar and storage. From roofs in Beit Shean to reservoirs in Singapore, the test is whether the first job keeps working.",
+      "he": "מאגר ברמת הגולן נושא היום סולאר צף ואגירה. מגגות בבית שאן ועד מאגרים בסינגפור, המבחן הוא אם התפקיד הראשון ממשיך לעבוד."
+    },
+    "body": {
+      "en": [
+        "Near Moshav Keshet in the Golan Heights, a reservoir built by KKL-JNF and opened in November 2022 now carries floating solar panels. Enlight, which runs the Hoshen project, lists 10 MW of solar and 42 MWh of storage, in commercial operation since 2024, and calls it the first project in Israel to combine floating solar with storage. The reservoir still has its first job: holding water for the farms around it.",
+        "That rule, first job first, runs through all solar on buildings and water. \"Floating PV installations open up new opportunities for solar, especially in countries with high population density and competing uses for available land,\" said Ingo Alphéus, chief executive of BELECTRIC, in January 2022, when the company announced a 16.8 MWp floating plant at Kibbutz Ma'ayan Tzvi.",
+        "Singapore went further. Its Tengeh reservoir carries 60 MWp on 122,000 panels across 45 hectares, enough for about 7% of the water agency PUB's yearly energy needs, the operators said when it opened in July 2021. \"Solar energy is plentiful, clean and green, and is key to reducing PUB's and also Singapore's carbon footprint,\" said Ng Joo Hee, PUB's chief executive at the time.",
+        "On land, Israel's roofs are where the gap is widest. The Energy Ministry's index of 29 December 2026 shows that cities use very different shares of their roof and dual-use potential: Beit Shean 35%, Sderot 28%, Eilat 27% and Beer Sheva 21%, but Tel Aviv-Yafo 5% and Givatayim 2%. Nationally about 22% is used, some 4.6 GW, with about 17 GW still unused.",
+        "The 2027 calendar covers both surfaces: the IEA's building-integrated PV workshops at BAU in Munich on 13 January, ACLIMA in Tel Aviv on 2 and 3 February, Sustainable Solutions Amsterdam in March, BePOSITIVE in Lyon from 31 March to 2 April, and the Floating Solar PV Forum in Amsterdam on 29 and 30 June, with water quality and anchoring on its list of topics.",
+        "What SPFI concludes: a reservoir with panels is not AgriPV, and a roof is not a field. But the test is the same. The first function has to keep working, and someone has to measure it: water quality and storage for a reservoir, crop yield for a farm. SPFI will keep reservoir and fish-pond projects as a separate category in its data, so they are never counted as farmland."
+      ],
+      "he": [
+        "ליד מושב קשת ברמת הגולן, מאגר מים שבנתה קק\"ל ונחנך בנובמבר 2022 נושא היום פאנלים סולאריים צפים. אנלייט, שמפעילה את פרויקט חושן, מציינת 10 מגה־וואט סולאר ו־42 מגה־וואט־שעה אגירה, בהפעלה מסחרית מאז 2024, ומגדירה אותו כפרויקט הראשון בישראל שמשלב סולאר צף עם אגירה. למאגר עדיין יש תפקיד ראשון: לאגור מים לחקלאות שסביבו.",
+        "הכלל הזה, התפקיד הראשון קודם, עובר דרך כל הסולאר על מבנים ועל מים. \"מתקנים פוטו־וולטאיים צפים פותחים הזדמנויות חדשות לסולאר, במיוחד במדינות עם צפיפות אוכלוסין גבוהה ושימושים מתחרים בקרקע הזמינה,\" לדברי אינגו אלפאוס, בראש חברת BELECTRIC, בינואר 2022, כשהחברה הודיעה על מתקן צף של 16.8 מגה־וואט בקיבוץ מעיין צבי.",
+        "סינגפור הלכה רחוק יותר. מאגר טנגה נושא 60 מגה־וואט על 122,000 פאנלים בשטח של 45 הקטאר, כ־7% מצריכת האנרגיה השנתית של רשות המים PUB, לפי המפעילים בחנוכה ביולי 2021. \"אנרגיה סולארית היא שופעת, נקייה וירוקה, והיא מפתח לצמצום טביעת הפחמן של PUB וגם של סינגפור,\" לדברי נג ג'ו הי, אז בראש PUB.",
+        "ביבשה, הפער הגדול ביותר בישראל הוא על הגגות. מדד משרד האנרגיה מ־29 בדצמבר 2026 מראה שערים מנצלות חלקים שונים מאוד מהפוטנציאל הסולארי בדו־שימוש: בית שאן 35%, שדרות 28%, אילת 27% ובאר שבע 21%, אבל תל אביב־יפו 5% וגבעתיים 2%. ברמה הארצית מנוצלים כ־22%, כ־4.6 ג'יגה־וואט, וכ־17 ג'יגה־וואט עדיין פנויים.",
+        "לוח 2027 מכסה את שני המשטחים: סדנאות IEA על סולאר משולב מבנים בתערוכת BAU במינכן ב־13 בינואר, תערוכת ACLIMA בתל אביב ב־2 וב־3 בפברואר, Sustainable Solutions באמסטרדם במרץ, BePOSITIVE בליון 31 במרץ עד 2 באפריל, ופורום הסולאר הצף באמסטרדם ב־29 וב־30 ביוני, עם איכות מים ועיגון ברשימת הנושאים.",
+        "המסקנה של SPFI: מאגר עם פאנלים אינו אגרו־וולטאי, וגג אינו שדה. אבל המבחן זהה. התפקיד הראשון צריך להמשיך לעבוד, ומישהו צריך למדוד אותו: איכות מים ואגירה במאגר, יבול בחווה. SPFI תשמור את פרויקטי המאגרים והבריכות כקטגוריה נפרדת בנתונים, כך שלעולם לא ייספרו כשטח חקלאי."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://enlightenergy.com/project/hoshen/",
+        "name": "Enlight — Hoshen project page (checked 31 Dec 2026)"
+      },
+      {
+        "url": "https://belectric.com/wp-content/uploads/2024/09/BEL_PR_2022-01-31_BELECTRIC-builds-another-large-scale-floating-PV-plant-in-Israel.pdf",
+        "name": "BELECTRIC — Floating PV plant in Israel (Alphéus), 31 Jan 2022"
+      },
+      {
+        "url": "https://www.sembcorp.com/media/drtdjung/sembcorp-and-pub-officially-open-the-sembcorp-tengeh-floating-solar-farm.pdf",
+        "name": "Sembcorp and PUB — Tengeh floating solar farm opens (Ng Joo Hee), 14 Jul 2021"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/news-291226",
+        "name": "Ministry of Energy and Infrastructure — Local authority dual-use solar index (Hebrew), 29 Dec 2026"
+      },
+      {
+        "url": "https://iea-pvps.org/events/from-building-products-to-bipv-products/",
+        "name": "IEA PVPS Task 15 — BIPV workshops at BAU, Munich, 13 Jan 2027"
+      },
+      {
+        "url": "https://stier.co.il/aclima/en/",
+        "name": "ACLIMA exhibition, Tel Aviv, 2–3 Feb 2027"
+      },
+      {
+        "url": "https://www.bepositive-events.com/en/sessions",
+        "name": "BePOSITIVE, Lyon, 31 Mar–2 Apr 2027"
+      },
+      {
+        "url": "https://www.leadventgrp.com/energy-and-utilities/floating-solar-pv-forum",
+        "name": "7th Floating Solar PV Forum, Amsterdam, 29–30 Jun 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e21-lac-des-toules.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Floating solar panels on a mountain reservoir surrounded by alpine slopes",
+          "he": "פאנלים סולאריים צפים על מאגר הררי מוקף מדרונות אלפיניים"
+        },
+        "caption": {
+          "en": "Floating solar on the Lac des Toules reservoir in the Swiss Alps, October 2021.",
+          "he": "סולאר צף על מאגר לאק דה טול באלפים השווייצריים, אוקטובר 2021."
+        },
+        "credit": "Christian David / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_des_Toules_-_Centrale_photovoltaïque.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Lac des Toules - Centrale photovoltaïque.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 720,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-tekuma-roof.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Solar panels covering the roof of a house in an Israeli village",
+          "he": "פאנלים סולאריים מכסים גג של בית ביישוב בישראל"
+        },
+        "caption": {
+          "en": "Rooftop solar on a home in Tekuma, in the south of Israel, February 2013.",
+          "he": "סולאר על גג בית בתקומה, בדרום הארץ, פברואר 2013."
+        },
+        "credit": "יעקב (Yaakov) / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solarhouse5254.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Solarhouse5254.JPG; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-bedok.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Floating solar panels on a calm reservoir with apartment towers on the far shore",
+          "he": "פאנלים סולאריים צפים על מאגר שקט ומגדלי מגורים בחוף הרחוק"
+        },
+        "caption": {
+          "en": "Floating solar on Singapore's Bedok Reservoir, October 2021. Not the Tengeh plant described in the text.",
+          "he": "סולאר צף על מאגר בדוק בסינגפור, אוקטובר 2021. לא מתקן טנגה המתואר בטקסט."
+        },
+        "credit": "Wzhkevin / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_floating_on_the_surface_of_Bedok_Reservoir.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Solar panels floating on the surface of Bedok Reservoir.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-csem-facade.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A building façade covered with coloured solar panels in a pattern",
+          "he": "חזית בניין מכוסה בפאנלים סולאריים צבעוניים בדוגמה"
+        },
+        "caption": {
+          "en": "A solar façade at CSEM in Switzerland, designed by Laurent Geninasca, October 2022.",
+          "he": "חזית סולארית ב־CSEM בשווייץ, בתכנון לורן ז׳נינסקה, אוקטובר 2022."
+        },
+        "credit": "Manuel Schmalstieg / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SCEM_photovoltaic_facade.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:SCEM photovoltaic facade.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-buildings-and-water-native-1.json",
+        "id": "events-2027-buildings-and-water-native-1",
+        "afterParagraph": 4,
+        "title": {
+          "en": "Some cities use a third of their solar potential, others almost none",
+          "he": "יש ערים שמנצלות שליש מהפוטנציאל הסולארי, ויש כמעט כלום"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Floating and rooftop solar in Israel: Hoshen reservoir and the city index",
+      "he": "סולאר צף ועל גגות בישראל: מאגר חושן ומדד הערים"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-data-centres-demand",
+    "topic": "storage",
+    "title": {
+      "en": "AI has a geography: where will Israel find the power?",
+      "he": "לבינה המלאכותית יש גאוגרפיה: מאיפה ישראל תביא את החשמל?"
+    },
+    "excerpt": {
+      "en": "Data-centre requests on Israel's grid jumped from about 8 GW to about 27 GW in a month. What AI demand means for solar and AgriPV waiting for a grid answer.",
+      "he": "בקשות החיבור של חוות שרתים לרשת בישראל קפצו מכ־8 לכ־27 ג'יגה־וואט בתוך חודש. מה ביקוש הבינה המלאכותית אומר לסולאר ולאגרו־וולטאי שמחכים לתשובת רשת."
+    },
+    "body": {
+      "en": [
+        "In mid-June 2026, data-centre developers had asked Israel's grid for about 8 GW of new connections. A month after the Electricity Authority published a hearing on the subject, the requests stood at about 27 GW, against about 2 GW already approved, according to the minutes of the authority's meeting 745. The authority then stopped answering new data-centre requests of 8 megavolt-amperes or more for 140 days, until 7 December 2026. Requests are not demand: nobody knows how many of these halls will be built.",
+        "The government wants them built. When the cabinet took up a decision to remove planning barriers for data centres on 22 February 2026, Energy and Infrastructure Minister Eli Cohen said that data centres totalling one gigawatt had started planning in the previous three months alone, and promised to double the number of power stations under construction.",
+        "The rest of the world is having the same argument. \"The IEA was early in recognising that there is no AI without energy,\" the agency's executive director, Fatih Birol, said on 16 April 2026, adding that \"countries that provide secure, affordable and rapid access to electricity will be one step ahead\". The IEA says data-centre electricity use grew 17% in 2025 and is set to double by 2030.",
+        "The hard part is where and when. A server hall runs day and night at a steady load, while solar peaks at noon. A large load in the centre of the country needs the same transmission lines that solar and AgriPV fields in the Negev, the Galilee and the Golan Heights need to send their power north and west. Without storage and new lines, the two compete.",
+        "The 2027 calendar puts the question on stage early: Energety's data-centre conference at Airport City on 19 January, the Beer Sheva branch of Israel's electrical engineers' association on renewables, storage and AI on 25 February, and the AI Energy Summit in Berlin on 12 and 13 October.",
+        "What SPFI concludes: AI demand is a reason to connect more solar, not proof that any farm field can power a server hall. A power contract, a grid answer and hour-by-hour matching with storage are three separate steps. In 2027 we will track whether data-centre connection rules hold back capacity, or add conditions, for AgriPV sites still waiting for a grid answer."
+      ],
+      "he": [
+        "באמצע יוני 2026 ביקשו יזמי חוות שרתים מרשת החשמל כ־8 ג'יגה־וואט של חיבורים חדשים. חודש אחרי שרשות החשמל פרסמה שימוע בנושא, עמדו הבקשות על כ־27 ג'יגה־וואט, לעומת כ־2 ג'יגה־וואט שכבר אושרו, לפי פרוטוקול ישיבה 745 של הרשות. הרשות הורתה אז להשהות את הטיפול בבקשות חדשות של חוות שרתים בהספק של 8 מגה־וולט־אמפר ומעלה למשך 140 יום, עד 7 בדצמבר 2026. בקשות אינן ביקוש: איש אינו יודע כמה מהחוות האלה ייבנו.",
+        "הממשלה רוצה שייבנו. \"היום אנחנו מביאים הצעת החלטה שתסיר חסמים ותאיץ תהליכים לבניית מרכזי נתונים,\" לדברי אלי כהן, בראש משרד האנרגיה והתשתיות, בישיבת הממשלה ב־22 בפברואר 2026. באותה הודעה נאמר גם שרק בשלושת החודשים הקודמים החלו הליכי תכנון של מרכזי נתונים בהיקף של ג'יגה־וואט אחד, והממשלה תכפיל את מספר תחנות הכוח שבבנייה.",
+        "גם שאר העולם מתווכח על אותה שאלה. \"סוכנות האנרגיה הבין־לאומית זיהתה מוקדם שאין בינה מלאכותית בלי אנרגיה,\" לדברי פאתח בירול, בראש הסוכנות, ב־16 באפריל 2026. באותה הודעה נאמר שמדינות שיספקו גישה בטוחה, זולה ומהירה לחשמל יקדימו את האחרות. לפי הסוכנות, צריכת החשמל של חוות השרתים גדלה ב־17% ב־2025 וצפויה להכפיל את עצמה עד 2030.",
+        "החלק הקשה הוא איפה ומתי. חוות שרתים פועלת יום ולילה בעומס קבוע, והסולאר מגיע לשיא בצהריים. עומס גדול במרכז הארץ צריך את אותם קווי הולכה ששדות סולאריים ואגרו־וולטאיים בנגב, בגליל וברמת הגולן צריכים כדי להעביר את החשמל שלהם. בלי אגירה וקווים חדשים, השניים מתחרים.",
+        "לוח 2027 מעלה את השאלה לבמה מוקדם: כנס חוות השרתים של אנרג'טי באיירפורט סיטי ב־19 בינואר, כנס סניף באר שבע של אגודת מהנדסי החשמל והאלקטרוניקה על מתחדשות, אגירה ובינה מלאכותית ב־25 בפברואר, וכנס AI Energy Summit בברלין ב־12 וב־13 באוקטובר.",
+        "המסקנה של SPFI: הביקוש של הבינה המלאכותית הוא סיבה לחבר עוד סולאר, לא הוכחה שכל שדה חקלאי יכול להזין חוות שרתים. חוזה לאספקת חשמל, תשובת רשת והתאמה שעה־שעה עם אגירה הם שלושה שלבים נפרדים. ב־2027 נעקוב אם כללי החיבור לחוות שרתים מעכבים קיבולת, או מוסיפים תנאים, לאתרים אגרו־וולטאיים שעדיין מחכים לתשובת רשת."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.gov.il/BlobFolder/generalpage/maagar_sederyom_prot_5/he/Files_protokol_sederyom_prot_745.pdf#page=5",
+        "name": "Electricity Authority — Minutes of meeting 745, temporary order on data-centre connection requests (Hebrew), 2026"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/spoke-ai220226",
+        "name": "Prime Minister's Office — Cabinet meeting on speeding up AI data centres (Hebrew), 22 Feb 2026"
+      },
+      {
+        "url": "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions",
+        "name": "IEA — Data centre electricity use surged in 2025, 16 Apr 2026"
+      },
+      {
+        "url": "https://www.energety.co.il/",
+        "name": "Energety — Data Center conference, Airport City, 19 Jan 2027 (Hebrew)"
+      },
+      {
+        "url": "https://www.b7event.com/copy-of-%D7%91%D7%99%D7%AA",
+        "name": "SEEEI Beer Sheva branch — Renewable Energy, Storage and AI conference, 25 Feb 2027 (Hebrew)"
+      },
+      {
+        "url": "https://www.conexio-pse.de/en/events/event-calendar",
+        "name": "Conexio-PSE — AI Energy Summit, Berlin, 12–13 Oct 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e21-dc-roof.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Rows of cooling units and backup generators on the roof of a data centre",
+          "he": "שורות יחידות קירור וגנרטורים לגיבוי על גג של חוות שרתים"
+        },
+        "caption": {
+          "en": "Cooling units and standby generators on a data-centre roof, November 2025. Cooling is a large part of a data centre’s power use.",
+          "he": "יחידות קירור וגנרטורים לגיבוי על גג חוות שרתים, נובמבר 2025. הקירור הוא חלק גדול מצריכת החשמל של חוות שרתים."
+        },
+        "credit": "Rsparks3 / Wikimedia Commons, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 on Wikimedia Commons; File:Data center roof.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-server-racks.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "A long aisle between rows of server racks with blinking lights",
+          "he": "מעבר ארוך בין שורות של ארונות שרתים עם נורות מהבהבות"
+        },
+        "caption": {
+          "en": "Server racks in a data centre, November 2015.",
+          "he": "ארונות שרתים בחוות שרתים, נובמבר 2015."
+        },
+        "credit": "Carl Lender / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Datacenter Server Racks (22370909788).jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-reno-solar.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Rows of solar panels in desert scrubland with low hills behind",
+          "he": "שורות פאנלים סולאריים בשטח מדברי עם גבעות נמוכות מאחור"
+        },
+        "caption": {
+          "en": "Solar panels at Reno Technology Park, Nevada, a business park with data centres, April 2021.",
+          "he": "פאנלים סולאריים בפארק הטכנולוגיה רינו, נבדה, פארק עסקים עם חוות שרתים, אפריל 2021."
+        },
+        "credit": "Ken Lund / Wikimedia Commons, CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turqoise_Solar_Project,_Reno_Technology_Park,_Between_Sparks_and_Fernley,_Nevada_(51126817747).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 2.0 on Wikimedia Commons; File:Turqoise Solar Project, Reno Technology Park, Between Sparks and Fernley, Nevada (51126817747).jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-edge-dc.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A small modular data centre lit up at night next to an electrical substation",
+          "he": "חוות שרתים מודולרית קטנה מוארת בלילה ליד תחנת משנה"
+        },
+        "caption": {
+          "en": "A modular data centre placed at an electricity substation, before 2016. Location not recorded.",
+          "he": "חוות שרתים מודולרית שהוצבה בתחנת משנה של חשמל, לפני 2016. המיקום לא תועד."
+        },
+        "credit": "Samirshah23 / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edge_Night_02.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Edge Night 02.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 719,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-data-centres-demand-native-1.json",
+        "id": "events-2027-data-centres-demand-native-1",
+        "afterParagraph": 1,
+        "title": {
+          "en": "Data-centre connection requests in Israel more than tripled in a month",
+          "he": "בקשות החיבור של חוות שרתים בישראל יותר משולשו בתוך חודש"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "AI data centres and Israel's grid: 27 GW of requests and what it means for solar",
+      "he": "חוות שרתים ורשת החשמל: 27 ג'יגה־וואט של בקשות ומה זה אומר לסולאר"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-desert-markets",
+    "topic": "agripv",
+    "title": {
+      "en": "Desert markets next door: the Gulf and Africa test farming with solar",
+      "he": "שווקי המדבר השכנים: המפרץ ואפריקה בוחנים חקלאות עם סולאר"
+    },
+    "excerpt": {
+      "en": "An AgriPV greenhouse pilot in Al Ain and a solar deal for Saudi farms open a year in which the Gulf and Africa test farming with solar. How Israel compares.",
+      "he": "פיילוט אגרו־וולטאי בחממות באל־עין ועסקת סולאר לחוות בסעודיה פותחים שנה שבה המפרץ ואפריקה בוחנים חקלאות עם סולאר. איך ישראל משתווה."
+    },
+    "body": {
+      "en": [
+        "At Al Foah Farm in Al Ain, Masdar and Elite Agro announced a greenhouse AgriPV pilot on 15 January 2026. It is meant to measure water efficiency, crop performance, land use and energy resilience. \"We are demonstrating that food security and energy transition are not parallel ambitions, but interconnected solutions,\" said Maurizio Terazzi, chief executive of Elite Agro Holding. No measured results have been published yet.",
+        "In Saudi Arabia, on 28 December 2026, the farming company Al Watania Agri signed a 25-year deal with Emerge, a joint venture of Masdar and EDF power solutions, for a 17.25 MWp solar plant to supply its organic farms in Al Jouf, irrigation included. \"Solar energy has an important role to play in reducing emissions from agricultural operations by providing reliable, affordable clean power,\" said Michel Abi Saab, Emerge's general manager. That is solar power for a farm, not necessarily panels above crops.",
+        "The region is building fast, from very different starting points. IRENA's statistics for 2025 put installed solar at about 11,900 MW in Saudi Arabia and 10,700 MW in South Africa, both estimates, and 7,121 MW in Israel, an official figure. Israel has more than Egypt and Jordan combined, while Ethiopia has about 22 MW.",
+        "The 2027 calendar starts in the Gulf. At the World Future Energy Summit in Abu Dhabi, a panel on 14 January organised by Greenpeace MENA will discuss the trade-offs of agrivoltaics in a food-insecure region, with speakers including the FAO's representative to the UAE and Mauro Pravettoni of the Technology Innovation Institute. Then come Solar and Storage Live in Johannesburg in March and New Cairo in April, Intersolar Middle East in Dubai from 11 to 13 May, a first show in Addis Ababa in September and Riyadh in November.",
+        "Israel's own test is small and precise. The Eden farm tender in the Springs Valley, with bids due on 25 January, asks for a trial on 1 to 5 dunams that keeps at least 75% of normal yield or income.",
+        "What SPFI concludes: the region will soon have AgriPV pilots worth comparing, and the test should be the same everywhere: permission, power and measured crop results, made public. SPFI will apply its atlas's evidence steps to Gulf and African projects as their data appears."
+      ],
+      "he": [
+        "בחוות אל־פואה שבאל־עין הודיעו מצדר ו־Elite Agro ב־15 בינואר 2026 על פיילוט אגרו־וולטאי בחממות. הוא נועד למדוד יעילות מים, ביצועי גידולים, שימוש בקרקע וחוסן אנרגטי. \"אנחנו מראים שביטחון תזונתי ומעבר אנרגטי אינם שאיפות מקבילות, אלא פתרונות שקשורים זה בזה,\" לדברי מאוריציו טרצי, בראש Elite Agro Holding. תוצאות מדודות עוד לא פורסמו.",
+        "בסעודיה, ב־28 בדצמבר 2026, חתמה חברת החקלאות Al Watania Agri על עסקה ל־25 שנה עם Emerge, מיזם משותף של מצדר ו־EDF power solutions, למתקן סולארי של 17.25 מגה־וואט שיספק חשמל לחוות האורגניות שלה באל־ג'וף, כולל ההשקיה. \"לאנרגיה סולארית יש תפקיד חשוב בצמצום פליטות מפעילות חקלאית, באמצעות אספקת חשמל נקי, אמין וזול,\" לדברי מישל אבי סעב, בראש Emerge. זה חשמל סולארי לחווה, לא בהכרח פאנלים מעל גידולים.",
+        "האזור בונה מהר, מנקודות מוצא שונות מאוד. לפי הסטטיסטיקה של IRENA ל־2025, הסולאר המותקן עומד על כ־11,900 מגה־וואט בסעודיה ו־10,700 בדרום אפריקה, שניהם הערכות, ו־7,121 מגה־וואט בישראל, נתון רשמי. בישראל יש יותר מבמצרים ובירדן יחד, ובאתיופיה כ־22 מגה־וואט בלבד.",
+        "לוח 2027 נפתח במפרץ. בפסגת האנרגיה העתידית העולמית באבו דאבי, פאנל ב־14 בינואר בארגון גרינפיס MENA ידון ביתרונות ובמחירים של אגרו־וולטאי באזור שחסר בו ביטחון תזונתי, ובין הדוברים אחמד מוכתאר מארגון המזון והחקלאות של האו\"ם ומאורו פרבטוני ממכון TII. אחר כך מגיעים Solar and Storage Live ביוהנסבורג במרץ ובקהיר החדשה באפריל, Intersolar Middle East בדובאי 11 עד 13 במאי, תערוכה ראשונה באדיס אבבה בספטמבר וריאד בנובמבר.",
+        "המבחן של ישראל קטן ומדויק. מכרז חוות עדן בעמק המעיינות, שההצעות בו מוגשות עד 25 בינואר, מבקש ניסוי על 1 עד 5 דונם ששומר על לפחות 75% מהיבול או מההכנסה הרגילים.",
+        "המסקנה של SPFI: באזור יהיו בקרוב פיילוטים אגרו־וולטאיים ששווה להשוות, והמבחן צריך להיות זהה בכל מקום: היתר, חשמל ותוצאות גידול מדודות, גלויות לציבור. SPFI תחיל את שלבי הראיות של האטלס על פרויקטים במפרץ ובאפריקה כשהנתונים שלהם יתפרסמו."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://masdar.ae/en/news/newsroom/masdar-partners-with-elite-agro-holding",
+        "name": "Masdar — AgriPV pilot with Elite Agro at Al Foah Farm (Terazzi), 15 Jan 2026"
+      },
+      {
+        "url": "https://masdar.ae/en/news/newsroom/al-watania-agri-and-emerge-sign-25-year-solar-power-agreement-for-al-jouf-operations",
+        "name": "Masdar — Al Watania Agri and Emerge 25-year solar agreement (Abi Saab), 28 Dec 2026"
+      },
+      {
+        "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_DAT_RE_Statistics_2026.pdf#page=61",
+        "name": "IRENA — Renewable Energy Statistics 2026, solar PV capacity tables, Jul 2026"
+      },
+      {
+        "url": "https://www.worldfutureenergysummit.com/en-gb/show-programme/sessions-details.4703.257015.panel-land-light-and-livelihood-the-opportunities-and-trade_offs-of-agrivoltaics-in-a-food_insecure-mena.html",
+        "name": "World Future Energy Summit — Panel: Land, Light, and Livelihood, agrivoltaics in MENA, 14 Jan 2027"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Springs Valley Regional Council — Tender 527-2026, AgriPV demonstration at Eden farm (Hebrew), 28 Dec 2026"
+      },
+      {
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-africa/Conference-agenda.stm",
+        "name": "Solar & Storage Live Africa, Johannesburg, 16–18 Mar 2027"
+      },
+      {
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-egypt/Conference.stm",
+        "name": "Solar & Storage Live Egypt, New Cairo, 18–19 Apr 2027"
+      },
+      {
+        "url": "https://www.middleeast-energy.com/intersolar-middle-east/",
+        "name": "Intersolar Middle East, Dubai, 11–13 May 2027"
+      },
+      {
+        "url": "https://www.terrapinn.com/exhibition/solar-storage-live-ethiopia/Conference.stm",
+        "name": "Solar & Storage Live Ethiopia, Addis Ababa, 20–21 Sep 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e21-benban.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A view from orbit of a large grid of solar fields in the Egyptian desert",
+          "he": "מבט מהחלל על רשת גדולה של שדות סולאריים במדבר המצרי"
+        },
+        "caption": {
+          "en": "Egypt's Benban solar park photographed from the International Space Station, June 2019.",
+          "he": "פארק הסולאר בנבאן במצרים, מצולם מתחנת החלל הבין־לאומית, יוני 2019."
+        },
+        "credit": "NASA Johnson Space Center / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS059-E-114028_-_View_of_Egypt.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:ISS059-E-114028 - View of Egypt.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-al-jawf-olives.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Rows of olive trees in a farm in the Saudi desert",
+          "he": "שורות עצי זית בחווה במדבר הסעודי"
+        },
+        "caption": {
+          "en": "Olive farms in Al Jawf, Saudi Arabia, June 2024. Not confirmed as Al Watania Agri's farms.",
+          "he": "חוות זיתים באל־ג'וף, סעודיה, יוני 2024. לא אושר שאלה החוות של Al Watania Agri."
+        },
+        "credit": "Saudi Press Agency / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:مزارع_الزيتون_في_الجوف.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:مزارع الزيتون في الجوف.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-touwsrivier.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Tracking solar units arranged in rows on dry hillsides",
+          "he": "יחידות סולאריות עוקבות בשורות על גבעות יבשות"
+        },
+        "caption": {
+          "en": "The Touwsrivier solar plant in the Western Cape, South Africa, November 2019.",
+          "he": "המתקן הסולארי טאוסריוויר במערב הכף, דרום אפריקה, נובמבר 2019."
+        },
+        "credit": "Bikesrcool / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Touwsrivier_Solar_Layout.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Touwsrivier Solar Layout.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 1033,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-israel-orchard.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Solar panels on high frames above rows of young fruit trees",
+          "he": "פאנלים סולאריים על מסגרות גבוהות מעל שורות עצי פרי צעירים"
+        },
+        "caption": {
+          "en": "Solar panels above an orchard in Israel, April 2021. The exact site is not recorded.",
+          "he": "פאנלים סולאריים מעל מטע בישראל, אפריל 2021. המיקום המדויק לא תועד."
+        },
+        "credit": "Chanani Ladell (Kinglir2026) / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_Orchard_Israel_2021.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Agrivoltaic Orchard Israel 2021.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-desert-markets-native-1.json",
+        "id": "events-2027-desert-markets-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Installed solar in Israel and nearby desert markets, 2025",
+          "he": "סולאר מותקן בישראל ובשווקי המדבר הסמוכים, 2025"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "AgriPV in the Gulf, Egypt and Africa: 2027 pilots and how Israel compares",
+      "he": "אגרו־וולטאי במפרץ, במצרים ובאפריקה: פיילוטים ב־2027 והשוואה לישראל"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "events-2027-farming-hotter-drier",
     "topic": "agripv",
     "title": {
@@ -5670,6 +6245,207 @@
     ]
   },
   {
+    "id": "events-2027-keeping-plants-working",
+    "topic": "research",
+    "title": {
+      "en": "The next solar megawatt is the one we keep working",
+      "he": "המגה־וואט הסולארי הבא הוא זה שממשיך לעבוד"
+    },
+    "excerpt": {
+      "en": "A Negev heatwave cut a test module's power by almost a tenth. Israeli councils now write cleaning and output checks into solar contracts, and 2027's reliability meetings ask what farms need.",
+      "he": "גל חום בנגב קיצץ כמעט עשירית מהספק של מודול ניסוי. רשויות בישראל כותבות היום שטיפות ובדיקות תפוקה לתוך חוזי הסולאר, ומפגשי האמינות של 2027 שואלים מה חוות צריכות."
+    },
+    "body": {
+      "en": [
+        "In May 2020 a heatwave sat over the Negev for nine days. At Sde Boqer, where Fraunhofer ISE has monitored a reference silicon module since 2011, temperatures reached 40 to 43°C. While the heat lasted, the module's average maximum power fell by 12.5 W, or 9.8%, against the days before. The loss is temporary, but heatwaves like it hit the site every two to four years, an IEA PVPS report noted in December 2025.",
+        "Heat is only one way a plant gives back less than it should. Dust, cracked glass, failed connectors and slow repairs take the rest. \"We identified common failure mechanisms and provide insights to improve long-term reliability and efficiency,\" said Marc Köntges, a lead author of the IEA PVPS report on new module technologies, in February 2025. A US study of 834 modules from seven makers found a median power decline of 0.58% a year in their early years in the field.",
+        "Israeli councils have started to write upkeep into contracts. Sderot's solar tender 34/2026, published on 24 December, asks the contractor to wash the panels six times a year where there is no automatic system, to report any day when output falls 15% below the expected level within one business day, and to pay for lost output when a year's total falls below 98% without an accepted reason.",
+        "Batteries add another layer. \"PV + BESS performance in the field is driven by far more than battery chemistry alone,\" said Ulrike Jahn, manager of the IEA PVPS reliability task, in July 2026. Lifetime matters too. \"Longer module lifetimes make it easier to achieve our PV deployment goals for decarbonization,\" said Teresa Barnes of the US national renewable energy laboratory in 2022.",
+        "The 2027 calendar comes back to the subject all year: the Solar Quality Summit in Málaga on 23 and 24 February, with an IEA workshop on finding faults faster on the 24th; the reliability workshop in Golden, Colorado, from 2 to 4 March; the PV Recycling Summit in Bonn on 20 April; SOPHIA in Ankara in May; and battery asset management summits in Rome, Sydney, London and California.",
+        "What SPFI concludes: on a farm, upkeep is harder than on an empty field. Crews must wash, inspect and repair without blocking tractors, irrigation or the harvest, and wash water counts. In 2027 we will ask each operating AgriPV site in the register who maintains it, how often it is cleaned and what share of its expected output it delivered."
+      ],
+      "he": [
+        "במאי 2020 ישב גל חום על הנגב תשעה ימים. בשדה בוקר, שבה מכון פראונהופר ISE מנטר מאז 2011 מודול סיליקון לייחוס, הגיעה הטמפרטורה ל־40 עד 43 מעלות. בזמן החום ירד ההספק המרבי הממוצע של המודול ב־12.5 ואט, 9.8%, לעומת הימים שלפני. ההפסד זמני, אבל גלי חום כאלה פוקדים את האתר כל שנתיים עד ארבע, לפי דוח של IEA PVPS מדצמבר 2025.",
+        "חום הוא רק דרך אחת שבה מתקן מחזיר פחות ממה שהוא אמור. אבק, זכוכית סדוקה, מחברים תקולים ותיקונים איטיים לוקחים את השאר. \"זיהינו מנגנוני כשל נפוצים ואנו מספקים תובנות לשיפור האמינות והיעילות לטווח ארוך,\" לדברי מרק קנטגס, מכותבי הדוח של IEA PVPS על טכנולוגיות מודולים חדשות, בפברואר 2025. מחקר אמריקאי על 834 מודולים משבעה יצרנים מצא ירידת הספק חציונית של 0.58% בשנה בשנותיהם הראשונות בשטח.",
+        "רשויות בישראל מתחילות לכתוב את התחזוקה לתוך החוזים. מכרז הסולאר 34/2026 של שדרות, שפורסם ב־24 בדצמבר, מחייב את הקבלן לשטוף את הפאנלים שש פעמים בשנה כשאין מערכת שטיפה אוטומטית, לדווח תוך יום עסקים על כל יום שבו הייצור נמוך ב־15% מהצפוי, ולשלם על ייצור שאבד כשסך השנה יורד מתחת ל־98% בלי הסבר מקובל.",
+        "סוללות מוסיפות שכבה נוספת. \"ביצועי PV עם אגירה בשטח נקבעים על ידי הרבה יותר מכימיית הסוללה בלבד,\" לדברי אולריקה יאן, בראש משימת האמינות של IEA PVPS, ביולי 2026. גם אורך החיים חשוב. \"אורך חיים ארוך יותר של מודולים מקל על השגת יעדי הפריסה שלנו לצמצום פליטות,\" לדברי תרזה בארנס מהמעבדה הלאומית לאנרגיה מתחדשת בארה\"ב, ב־2022.",
+        "לוח 2027 חוזר לנושא כל השנה: פסגת איכות הסולאר במלגה ב־23 וב־24 בפברואר, עם סדנת IEA לאיתור תקלות מהיר ב־24 בחודש; סדנת האמינות בגולדן, קולורדו, 2 עד 4 במרץ; פסגת מיחזור הפאנלים בבון ב־20 באפריל; SOPHIA באנקרה במאי; ופסגות לניהול נכסי אגירה ברומא, בסידני, בלונדון ובקליפורניה.",
+        "המסקנה של SPFI: בחווה התחזוקה קשה יותר מאשר בשטח ריק. הצוותים צריכים לשטוף, לבדוק ולתקן בלי לחסום טרקטורים, השקיה או קציר, ומי השטיפה נספרים. ב־2027 נשאל כל אתר אגרו־וולטאי פעיל במאגר מי מתחזק אותו, כמה פעמים הוא נשטף ואיזה חלק מהייצור הצפוי הוא סיפק."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-T13-33-2025-REPORT-Extreme-Weather-Impacts.pdf#page=48",
+        "name": "IEA PVPS — Extreme weather impacts on PV plants, T13-33:2025, section 6.3 (Negev heatwave), Dec 2025"
+      },
+      {
+        "url": "https://iea-pvps.org/key-topics/degradation-failure-modes-new-cell-module-technologies/",
+        "name": "IEA PVPS — Degradation and failure modes in new cell and module technologies (Köntges), Feb 2025"
+      },
+      {
+        "url": "https://iea-pvps.org/key-topics/assessing-reliability-battery-systems-plants-2026/",
+        "name": "IEA PVPS — Assessing the reliability of battery systems in PV plants (Jahn), Jul 2026"
+      },
+      {
+        "url": "https://www.nlr.gov/news/detail/program/2022/long-lived-highly-recyclable-priorities-for-solar-panels-in-a-circular-economy",
+        "name": "NREL — Long-lived, highly recyclable: priorities for solar panels in a circular economy (Barnes), 28 Oct 2022"
+      },
+      {
+        "url": "https://www.sandia.gov/research/publications/details/onymous-early-life-performance-degradation-analysis-of-recent-photovoltaic-2023-02-01/",
+        "name": "Theristis et al. — Early-life degradation of recent PV module technologies, Progress in Photovoltaics 31(2), 2023"
+      },
+      {
+        "url": "https://www.hakal.org.il/bids/44/",
+        "name": "Sderot Economic Development Company — Tender 34/2026, solar EPC and maintenance (Hebrew), 24 Dec 2026"
+      },
+      {
+        "url": "https://iea-pvps.org/events/tsk-13-workshop-finding-faults-faster/",
+        "name": "IEA PVPS Task 13 workshop: Finding Faults Faster, Málaga, 24 Feb 2027"
+      },
+      {
+        "url": "https://www.solar-quality-summit.com/programme/programme-overview",
+        "name": "Solar Quality Summit Europe, Málaga, 23–24 Feb 2027"
+      },
+      {
+        "url": "https://pvrw.nlr.gov/",
+        "name": "Photovoltaic Reliability Workshop, Golden, Colorado, 2–4 Mar 2027"
+      },
+      {
+        "url": "https://www.pv-recycling-summit.de/",
+        "name": "PV Recycling Summit, Bonn, 20 Apr 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e20-nsec-arrays.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Rows of solar panels in a dry, rocky landscape",
+          "he": "שורות פאנלים סולאריים בנוף יבש וסלעי"
+        },
+        "caption": {
+          "en": "Test arrays at the National Solar Energy Center at Sde Boker, March 2009.",
+          "he": "מערכי ניסוי במרכז הלאומי לאנרגיית שמש בשדה בוקר, מרץ 2009."
+        },
+        "credit": "David Shankbone / Wikimedia Commons, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_arrays_at_the_Israeli_National_Solar_Energy_Center.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 3.0 on Wikimedia Commons; File:Photovoltaic arrays at the Israeli National Solar Energy Center.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-damaged-panel.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Close view of a thin-film solar panel with cracked and damaged glass",
+          "he": "מבט קרוב על פאנל סולארי דק־שכבה עם זכוכית סדוקה ופגועה"
+        },
+        "caption": {
+          "en": "A damaged thin-film panel in Dornbirn, Austria, May 2012. The cause of the damage is not recorded.",
+          "he": "פאנל דק־שכבה פגוע בדורנבירן, אוסטריה, מאי 2012. סיבת הנזק לא תועדה."
+        },
+        "credit": "Asurnipal / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornbirn-damaged_First_Solar_FS_2_panel-01ASD.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Dornbirn-damaged First Solar FS 2 panel-01ASD.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-palmyra-cleaning.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A man wipes the surface of solar panels mounted on a building",
+          "he": "אדם מנגב את פני הפאנלים הסולאריים המותקנים על מבנה"
+        },
+        "caption": {
+          "en": "Wiping solar panels at a business in Palmyra, Pennsylvania, April 2011.",
+          "he": "ניגוב פאנלים סולאריים בעסק בפלמירה, פנסילבניה, אפריל 2011."
+        },
+        "credit": "Lance Cheung, US Department of Agriculture / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleaning_solar_panels,_Palmyra,_Pennsylvania.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:Cleaning solar panels, Palmyra, Pennsylvania.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 848,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-tanzania-cleaning.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Workers clean ground-mounted solar panels at a mine site in Tanzania",
+          "he": "עובדים מנקים פאנלים סולאריים קרקעיים באתר כרייה בטנזניה"
+        },
+        "caption": {
+          "en": "Cleaning solar panels at a gold mine in Tanzania, August 2017.",
+          "he": "ניקוי פאנלים סולאריים במכרה זהב בטנזניה, אוגוסט 2017."
+        },
+        "credit": "Deo photographer / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleaning_solar_panel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Cleaning solar panel.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-keeping-plants-working-native-1.json",
+        "id": "events-2027-keeping-plants-working-native-1",
+        "afterParagraph": 1,
+        "title": {
+          "en": "Nine hot days in the Negev: what the heat took from one module",
+          "he": "תשעה ימים חמים בנגב: מה החום לקח ממודול אחד"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Solar reliability in 2027: heat, cleaning and upkeep for AgriPV",
+      "he": "אמינות סולארית ב־2027: חום, שטיפה ותחזוקה באגרו־וולטאי"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "events-2027-local-energy-kibbutzim",
     "topic": "industry",
     "title": {
@@ -5847,6 +6623,593 @@
     "seoTitle": {
       "en": "Councils, kibbutzim and local solar: Israel's 2027 test",
       "he": "רשויות, קיבוצים וסולאר מקומי: המבחן של 2027"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-money-and-policy",
+    "topic": "industry",
+    "title": {
+      "en": "Money and policy: a solar contract is worth its delivery date",
+      "he": "כסף ומדיניות: חוזה סולארי שווה כמו מועד האספקה שלו"
+    },
+    "excerpt": {
+      "en": "Spain's new hybrid deals price solar with storage. Israel set falling rooftop tariffs to 2031, but AgriPV runs on its own rule. Where solar money goes in 2027.",
+      "he": "העסקאות ההיברידיות החדשות בספרד מתמחרות סולאר עם אגירה. ישראל קבעה תעריפי גגות יורדים עד 2031, אבל לאגרו־וולטאי כלל משלו. לאן הולך הכסף הסולארי ב־2027."
+    },
+    "body": {
+      "en": [
+        "On 30 December 2026, the Spanish developer Zelestra and the energy trader Axpo announced three hybrid supply deals in Spain: 291 MW of solar with about 1,000 MWh of batteries, all due to operate by the first quarter of 2029. No price was disclosed. \"Combining solar generation and storage allows us to move towards a more flexible and dispatchable renewable supply,\" said Ignacio Soneira, chief executive of Axpo Iberia.",
+        "The deal shows where solar money is going: buyers pay for power at the hours they need it, so storage is part of the price. IRENA's cost report of July 2026 puts the global average cost of power from new utility-scale solar at USD 44 per MWh in 2025. Four-hour batteries got almost 30% cheaper in a year, to about USD 140 per kWh, and the best hybrid sites now deliver round-the-clock power below USD 85 per MWh. \"In many markets, the binding constraint is now the cost of capital rather than technology,\" IRENA's director-general, Francesco La Camera, wrote in the foreword.",
+        "Israel set its own five-year path this month. Electricity Authority decision 75705, published on 20 December, gives rooftop and dual-use tariffs that fall each year. For a 15 kW system, the authority's illustration starts at 46.02 agorot per kWh in early 2027 and falls to 38.99 in 2031. The binding numbers come from a formula updated every October.",
+        "Those are not AgriPV prices. Israel's AgriPV pilot track runs under a separate rule, decision 73005, for up to 100 MW of pilot plants. It covers plants that received a grid answer by 31 December 2026, a date the authority has already extended twice.",
+        "The 2027 calendar follows the money: Solar and Storage Finance Europe in London on 2 and 3 February, ENERGY 2050 in Tel Aviv on 17 March, the SolarPower Summit in Brussels on 28 and 29 April, EU Sustainable Energy Week in June, the Foro Solar in Madrid in October and Forum Solar PLUS in Berlin in November.",
+        "What SPFI concludes: big pipeline numbers impress, but money follows the contract, the unit, the tariff date and proof that a plant runs. For AgriPV, add a measured farm baseline and a signed land agreement. SPFI's atlas separates plan approval, grid answer and operation for the same reason a lender does."
+      ],
+      "he": [
+        "ב־30 בדצמבר 2026 הודיעו היזמית הספרדית Zelestra וסוחרת האנרגיה Axpo על שלוש עסקאות אספקה היברידיות בספרד: 291 מגה־וואט סולאר עם כ־1,000 מגה־וואט־שעה סוללות, שכולם אמורים לפעול עד הרבעון הראשון של 2029. המחיר לא פורסם. \"שילוב של ייצור סולארי ואגירה מאפשר לנו להתקדם לאספקה מתחדשת גמישה יותר וניתנת לשליטה,\" לדברי איגנסיו סונירה, בראש Axpo איבריה.",
+        "העסקה מראה לאן הולך הכסף הסולארי: קונים משלמים על חשמל בשעות שהם צריכים אותו, ולכן האגירה היא חלק מהמחיר. לפי דוח העלויות של IRENA מיולי 2026, העלות הממוצעת העולמית של חשמל מסולאר חדש בקנה מידה גדול הייתה 44 דולר למגה־וואט־שעה ב־2025. סוללות של ארבע שעות הוזלו בכמעט 30% בשנה, לכ־140 דולר לקילוואט־שעה, והאתרים ההיברידיים הטובים מספקים חשמל מסביב לשעון בפחות מ־85 דולר למגה־וואט־שעה. \"בשווקים רבים, המגבלה המכרעת היא כעת עלות ההון ולא הטכנולוגיה,\" לדברי פרנצ'סקו לה קמרה, בראש IRENA, בהקדמה לדוח.",
+        "ישראל קבעה החודש מסלול חמש־שנתי משלה. החלטה 75705 של רשות החשמל, שפורסמה ב־20 בדצמבר, קובעת תעריפים לגגות ולדו־שימוש שיורדים כל שנה. למתקן של 15 קילוואט, ההמחשה של הרשות מתחילה ב־46.02 אגורות לקילוואט־שעה בתחילת 2027 ויורדת ל־38.99 ב־2031. המספרים המחייבים נגזרים מנוסחה שמתעדכנת בכל אוקטובר.",
+        "אלה אינם מחירים לאגרו־וולטאי. מסלול מתקני החלוץ האגרו־וולטאיים פועל לפי כלל נפרד, החלטה 73005, עד 100 מגה־וואט. הוא חל על מתקנים שקיבלו תשובת מחלק עד 31 בדצמבר 2026, מועד שהרשות כבר האריכה פעמיים.",
+        "לוח 2027 עוקב אחרי הכסף: Solar and Storage Finance Europe בלונדון ב־2 וב־3 בפברואר, ENERGY 2050 בתל אביב ב־17 במרץ, SolarPower Summit בבריסל ב־28 וב־29 באפריל, שבוע האנרגיה המקיימת של האיחוד האירופי ביוני, Foro Solar במדריד באוקטובר ו־Forum Solar PLUS בברלין בנובמבר.",
+        "המסקנה של SPFI: מספרי צנרת גדולים מרשימים, אבל הכסף הולך אחרי החוזה, היחידה, מועד התעריף וההוכחה שהמתקן פועל. באגרו־וולטאי צריך גם בסיס חקלאי מדוד והסכם קרקע חתום. האטלס של SPFI מפריד בין אישור תוכנית, תשובת רשת והפעלה מאותה סיבה שמממן עושה זאת."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://zelestra.energy/en/news/zelestra-axpo-three-hybrid-agreements-spain",
+        "name": "Zelestra — Three hybrid agreements with Axpo in Spain (Soneira), 30 Dec 2026"
+      },
+      {
+        "url": "https://www.irena.org/-/media/files/irena/agency/publication/2026/jul/irena_tec_rpgc_in_2025_2026.pdf",
+        "name": "IRENA — Renewable Power Generation Costs in 2025, foreword (La Camera), Jul 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
+        "name": "Electricity Authority — Decision 75705, rooftop and dual-use tariffs 2027–2031 (Hebrew), 16 Dec 2026"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/policy/73005/he/Files_Hachlatot_73005.pdf",
+        "name": "Electricity Authority — Decision 73005, AgriPV pilot plants extended (Hebrew), 31 Dec 2025"
+      },
+      {
+        "url": "https://www.gov.il/he/pages/news-291226",
+        "name": "Ministry of Energy and Infrastructure — Dual-use solar index (Hebrew), 29 Dec 2026"
+      },
+      {
+        "url": "https://www.solarmedia.co.uk/events/",
+        "name": "Solar Media — Solar & Storage Finance Europe, London, 2–3 Feb 2027"
+      },
+      {
+        "url": "https://www.energy2050.co.il/",
+        "name": "ENERGY 2050, Tel Aviv, 17 Mar 2027 (provisional, Hebrew)"
+      },
+      {
+        "url": "https://solarpowersummit.org/",
+        "name": "SolarPower Summit, Brussels, 28–29 Apr 2027"
+      },
+      {
+        "url": "https://cinea.ec.europa.eu/news-events/events/european-sustainable-energy-week-eusew-2027-2027-06-23_en",
+        "name": "EU Sustainable Energy Week, 23–25 Jun 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e21-francisco-pizarro.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A large solar plant stretching across open countryside",
+          "he": "מתקן סולארי גדול המשתרע על פני שטח פתוח"
+        },
+        "caption": {
+          "en": "The Francisco Pizarro solar plant in Extremadura, Spain, March 2024.",
+          "he": "המתקן הסולארי פרנסיסקו פיסארו באקסטרמדורה, ספרד, מרץ 2024."
+        },
+        "credit": "Sheldon Cooper 02 / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Placas_solares_de_la_planta_Francisco_Pizarro_(Torrecillas_de_la_Tiesa).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Placas solares de la planta Francisco Pizarro (Torrecillas de la Tiesa).jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 716,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-knesset.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "The Knesset building in Jerusalem seen across a lawn",
+          "he": "בניין הכנסת בירושלים מבעד למדשאה"
+        },
+        "caption": {
+          "en": "The Knesset in Jerusalem, May 2007. Tariffs are set by the Electricity Authority, not the Knesset.",
+          "he": "הכנסת בירושלים, מאי 2007. את התעריפים קובעת רשות החשמל, לא הכנסת."
+        },
+        "credit": "James Emery / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knesset.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Knesset.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 537,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-nsec-panel.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A single tilted solar panel on a frame in the Negev desert",
+          "he": "פאנל סולארי בודד מוטה על מסגרת במדבר הנגב"
+        },
+        "caption": {
+          "en": "A test panel at Israel's National Solar Energy Center in the Negev, March 2009.",
+          "he": "פאנל ניסוי במרכז הלאומי לאנרגיה סולארית בנגב, מרץ 2009."
+        },
+        "credit": "David Shankbone / Wikimedia Commons, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photovoltaic_panel_at_the_National_Solar_Energy_Center_in_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 3.0 on Wikimedia Commons; File:Photovoltaic panel at the National Solar Energy Center in Israel.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 1707,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-ep-brussels.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "The glass front of the European Parliament building in Brussels",
+          "he": "חזית הזכוכית של בניין הפרלמנט האירופי בבריסל"
+        },
+        "caption": {
+          "en": "The European Parliament in Brussels, December 2017, where EU energy rules are made.",
+          "he": "הפרלמנט האירופי בבריסל, דצמבר 2017, שבו נקבעים כללי האנרגיה של האיחוד."
+        },
+        "credit": "Steven Lek / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Parliament_building_Brussels_1.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:European Parliament building Brussels 1.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 848,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-money-and-policy-native-1.json",
+        "id": "events-2027-money-and-policy-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Israel's rooftop tariff falls each year to 2031",
+          "he": "תעריף הגגות בישראל יורד כל שנה עד 2031"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Solar finance in 2027: hybrid contracts, IRENA costs and Israel's tariff path",
+      "he": "מימון סולארי ב־2027: חוזים היברידיים, עלויות IRENA ומסלול התעריפים בישראל"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-next-generation-cells",
+    "topic": "research",
+    "title": {
+      "en": "Next-generation cells face their real test outdoors",
+      "he": "התאים מהדור הבא עומדים במבחן האמיתי בחוץ"
+    },
+    "excerpt": {
+      "en": "Tandem modules now pass 25% across the whole panel. A Ben-Gurion University study shows why the Negev heat, not the lab record, decides when new cells are ready for farms.",
+      "he": "מודולים טנדם עוברים היום 25% על פני כל הפאנל. מחקר של אוניברסיטת בן־גוריון מראה למה חום הנגב, ולא שיא המעבדה, קובע מתי תאים חדשים מוכנים לחקלאות."
+    },
+    "body": {
+      "en": [
+        "Perovskite cells shine in the lab. The Negev asks how long they last in the sun. A Ben-Gurion University team tested perovskite cells outdoors through the seasons and published the results in Advanced Energy Materials in February 2025. Their lifetimes depended on the climate, and temperature did more damage than sunlight: hot days drove the long-term decline, while cold nights shaped the early, partly reversible losses.",
+        "Labs are moving fast. In June 2026 Fraunhofer ISE and Oxford PV showed perovskite-on-silicon tandem modules with 25.6% efficiency across the whole module area: 491 W from 1.92 m² for rooftops, and 546 W from 2.13 m² for bifacial ground use. Two years earlier the partners had reported 25% for a 421 W module, measured on the illuminated area only. \"We are delighted to be able to combine two high-tech approaches from Europe in this PV module,\" said Stefan Glunz, head of photovoltaics at Fraunhofer ISE.",
+        "Other tandems aim higher still. \"Tandem photovoltaics is one of the fastest-growing research fields in solar research today,\" said Jonas De Rose, leader of Fraunhofer's Mod30plus project, in February 2026, when the institute reported 31.3% for a small module that stacks III-V cells on silicon. It is a different design from the perovskite tandems.",
+        "Bifacial modules are a separate idea. They collect light on both sides, including light reflected from the ground, which is why vertical rows of them are used on AgriPV farms such as Aarhus University's test site at Foulum in Denmark and the Aasen plant in Germany.",
+        "The 2027 calendar follows the race from lab to field: IPEROP27 in Fukuoka from 18 to 20 January; the STACK meeting on tandem cells in Spain from 14 to 17 February; the PV-Symposium at Kloster Banz from 9 to 11 March, with tandem cells, degradation and AgriPV on its list; SiliconPV and tandemPV in Karlsruhe in April; IEEE PVSC in Pasadena in June; and EU PVSEC in Freiburg from 20 to 24 September. Its general chair, Andreas Bett, has invited researchers to \"bring your results and let us discuss how new materials, tandem cells and advanced modules push efficiency and cost to the next level.\"",
+        "What SPFI concludes: a record on a lab bench is where the story starts. Under crops, modules face heat, dust, irrigation moisture and moving shade. For AgriPV, a new cell is ready when a field shows that it holds its output for years and the crop below still meets the yield rule. We will report field results from Israeli sites as they appear."
+      ],
+      "he": [
+        "תאי פרובסקיט יכולים לנצח את הסיליקון במעבדה. הנגב שואל שאלה אחרת: כמה זמן הם מחזיקים בשמש? צוות מאוניברסיטת בן־גוריון בחן תאי פרובסקיט בחוץ לאורך העונות ופרסם את התוצאות בכתב העת Advanced Energy Materials בפברואר 2025. אורך החיים שלהם היה תלוי באקלים, והטמפרטורה הזיקה יותר מהקרינה: ימים חמים הניעו את הדעיכה לטווח ארוך, ולילות קרים השפיעו על ההפסדים המוקדמים, שחלקם הפיכים.",
+        "המעבדות מתקדמות מהר. ביוני 2026 הציגו מכון פראונהופר ISE ו־Oxford PV מודולים טנדם של פרובסקיט על סיליקון ביעילות של 25.6% על פני כל שטח המודול: 491 ואט מ־1.92 מ\"ר לגגות, ו־546 ואט מ־2.13 מ\"ר להתקנה דו־פנית על הקרקע. שנתיים קודם לכן דיווחו השותפים על 25% במודול של 421 ואט, שנמדדו רק על השטח המואר. \"אנו שמחים שאנו יכולים לשלב שתי גישות טכנולוגיות מתקדמות מאירופה במודול הזה,\" לדברי שטפן גלונץ, בראש תחום הפוטו־וולטאי בפראונהופר ISE.",
+        "טנדמים אחרים מכוונים גבוה עוד יותר. \"פוטו־וולטאי טנדם הוא אחד מתחומי המחקר הצומחים ביותר במחקר הסולארי כיום,\" לדברי יונס דה רוזה, בראש פרויקט Mod30plus של פראונהופר, בפברואר 2026, כשהמכון דיווח על 31.3% במודול קטן שמערים תאי III-V על סיליקון. זה תכנון שונה מטנדמי הפרובסקיט.",
+        "מודולים דו־פניים הם רעיון נפרד. הם קולטים אור משני הצדדים, כולל אור שמוחזר מהקרקע, ולכן שורות אנכיות שלהם משמשות בחוות אגרו־וולטאיות כמו אתר הניסוי של אוניברסיטת ארהוס בפולום שבדנמרק ומתקן אאסן בגרמניה.",
+        "לוח 2027 עוקב אחרי המרוץ מהמעבדה לשדה: IPEROP27 בפוקואוקה 18 עד 20 בינואר; מפגש STACK על תאי טנדם בספרד 14 עד 17 בפברואר; סימפוזיון ה־PV במנזר באנץ 9 עד 11 במרץ, עם תאי טנדם, דעיכה ואגרו־וולטאי ברשימת הנושאים; SiliconPV ו־tandemPV בקרלסרוהה באפריל; IEEE PVSC בפסדינה ביוני; ו־EU PVSEC בפרייבורג 20 עד 24 בספטמבר.",
+        "המסקנה של SPFI: שיא על שולחן המעבדה הוא רק תחילת הסיפור. מתחת לגידולים המודולים פוגשים חום, אבק, לחות מהשקיה וצל נע. באגרו־וולטאי, תא חדש מוכן כששדה מראה שהוא שומר על התפוקה שלו שנים, והגידול שמתחת עדיין עומד בכלל היבול. נדווח על תוצאות שדה מאתרים בישראל כשיפורסמו."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://cris.bgu.ac.il/en/publications/seasonal-effects-on-outdoor-stability-of-perovskite-solar-cells-2/",
+        "name": "Ben-Gurion University — Seasonal Effects on Outdoor Stability of Perovskite Solar Cells, Advanced Energy Materials 15(8), Feb 2025"
+      },
+      {
+        "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/perovskite-silicon-solar-cells-meet-matrix-shingled-interconnection.html",
+        "name": "Fraunhofer ISE — Perovskite-silicon cells meet matrix shingled interconnection, 18 Jun 2026"
+      },
+      {
+        "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2024/oxford-pv-and-fraunhofer-ise-develop-full-sized-tandem-pv-module-with-record-efficiency-of-25-percent.html",
+        "name": "Fraunhofer ISE — Oxford PV and Fraunhofer ISE full-sized tandem module, 31 Jan 2024"
+      },
+      {
+        "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/fraunhoferise-achieves-record-efficiencies-for-tandem-photovoltaic-modules.html",
+        "name": "Fraunhofer ISE — Record efficiencies for tandem PV modules, 17 Feb 2026"
+      },
+      {
+        "url": "https://www.eupvsec.org/images/2027/news-pr/eupvsec2027_NewsNo1/EUPVSEC2027-NewsNo1.htm",
+        "name": "EU PVSEC 2027 newsletter no. 1, 10 Dec 2026"
+      },
+      {
+        "url": "https://www.nanoge.org/IPEROP27/home",
+        "name": "IPEROP27, Fukuoka, 18–20 Jan 2027"
+      },
+      {
+        "url": "https://www.nanoge.org/STACKWinterMeeting/home",
+        "name": "STACK Winter Meeting, Cerdanya, 14–17 Feb 2027"
+      },
+      {
+        "url": "https://www.pv-symposium.de/",
+        "name": "42nd PV-Symposium, Bad Staffelstein, 9–11 Mar 2027"
+      },
+      {
+        "url": "https://ieee-pvsc.org/web/index.php",
+        "name": "IEEE PVSC, Pasadena, 20–24 Jun 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e21-tin-perovskite.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A small glass slide with a dark tin-based perovskite solar cell",
+          "he": "לוחית זכוכית קטנה עם תא סולארי פרובסקיט כהה על בסיס בדיל"
+        },
+        "caption": {
+          "en": "An early tin-based perovskite cell from the University of Oxford, April 2014.",
+          "he": "תא פרובסקיט מוקדם על בסיס בדיל מאוניברסיטת אוקספורד, אפריל 2014."
+        },
+        "credit": "University of Oxford Press Office / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_tin_solar_cell_(13893069777).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Perovskite tin solar cell (13893069777).jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-lab-cells.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Gloved hands hold small solar cell samples in a laboratory",
+          "he": "ידיים בכפפות מחזיקות דגימות קטנות של תאים סולאריים במעבדה"
+        },
+        "caption": {
+          "en": "Handling solar cell samples in a laboratory, April 2024.",
+          "he": "טיפול בדגימות של תאים סולאריים במעבדה, אפריל 2024."
+        },
+        "credit": "Niftyfiftycat / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_cells_I.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Solar cells I.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 720,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-foulum.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Vertical rows of two-sided solar panels standing in a grass field",
+          "he": "שורות אנכיות של פאנלים סולאריים דו־פניים בשדה עשב"
+        },
+        "caption": {
+          "en": "Vertical bifacial panels at Aarhus University's AgriPV test site in Foulum, Denmark, June 2023.",
+          "he": "פאנלים דו־פניים אנכיים באתר הניסוי האגרו־וולטאי של אוניברסיטת ארהוס בפולום, דנמרק, יוני 2023."
+        },
+        "credit": "Marta Victoria / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_installation_Foulum.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Agrivoltaic installation Foulum.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 751,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-aasen-wall.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Long walls of vertical solar panels run across farmland under a cloudy sky",
+          "he": "קירות ארוכים של פאנלים סולאריים אנכיים חוצים שטח חקלאי תחת שמיים מעוננים"
+        },
+        "caption": {
+          "en": "The Aasen agrivoltaic plant near Donaueschingen, Germany, with walls of vertical bifacial modules, July 2020.",
+          "he": "המתקן האגרו־וולטאי באאסן ליד דונאואשינגן, גרמניה, עם קירות של מודולים דו־פניים אנכיים, יולי 2020."
+        },
+        "credit": "Tobi Kellner / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aasen_agrivoltaics_solar_plant_with_walls_of_vertical_bifacial_modules_near_Donaueschingen_Germany_7.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Aasen agrivoltaics solar plant with walls of vertical bifacial modules near Donaueschingen Germany 7.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 720,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-next-generation-cells-native-1.json",
+        "id": "events-2027-next-generation-cells-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "Full-size perovskite-silicon tandem modules from Fraunhofer ISE and Oxford PV",
+          "he": "מודולים טנדם פרובסקיט־סיליקון בגודל מלא של פראונהופר ISE ו־Oxford PV"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Perovskite and tandem solar cells in 2027: lab records and the outdoor test",
+      "he": "תאי פרובסקיט וטנדם ב־2027: שיאי מעבדה ומבחן השטח"
+    },
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/solar-events/",
+          "he": "/he/solar-events/"
+        },
+        "label": {
+          "en": "SPFI's 2027 solar events calendar",
+          "he": "לוח אירועי הסולארי של SPFI ל־2027"
+        },
+        "before": {
+          "en": "All dates: ",
+          "he": "כל המועדים: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "events-2027-trade-shows-prices",
+    "topic": "industry",
+    "title": {
+      "en": "Trade shows sell panels; projects have to buy results",
+      "he": "התערוכות מוכרות פאנלים; הפרויקטים צריכים לקנות תוצאות"
+    },
+    "excerpt": {
+      "en": "Factories can make twice the modules the world installs, and the 2027 trade shows will feel it. What a reader can actually cite, and why AgriPV buys results, not panels.",
+      "he": "המפעלים יכולים לייצר פי שניים מודולים ממה שהעולם מתקין, ותערוכות 2027 ירגישו את זה. מה אפשר באמת לצטט, ולמה אגרו־וולטאי קונה תוצאות ולא פאנלים."
+    },
+    "body": {
+      "en": [
+        "Every June, Intersolar fills the Munich fairgrounds with modules, inverters and batteries, and SolarPower Europe launches its global market outlook there. In June 2026 it counted a record 664 GW of new solar worldwide in 2025. \"Scaling solar is no longer just about deploying more capacity but about how well it can be integrated into the system,\" said Walburga Hemetsberger, the association's chief executive.",
+        "The numbers behind the stands explain the low prices. The world's factories can make about 1,531 GW of modules a year, but produced 722 GW in 2025, and around 690 GW was installed, according to IEA PVPS figures from October 2026. Production used less than half of capacity. That pressure is what visitors meet on the show floor.",
+        "In the US, the mood has shifted from signing deals to building. \"Over the next 14 months, U.S. solar and storage will focus more on execution than dealmaking,\" said Sylvia Leyva Martinez, head of US analysis at Pexapark, in Intersolar North America's programme note of November 2026. The San Diego show on 9 to 11 February has 13 sessions, two workshops and three roundtables.",
+        "What can a reader actually cite? SPFI checked the 27 shows in the 2027 calendar and found none that publishes a list of deal prices. The citable numbers come from reports launched at shows, such as SolarPower Europe's outlook at Intersolar Europe. A price on a booth is a quote for one buyer on one day, not a market price.",
+        "The 2027 calendar runs from January to November: Solar Energy Expo near Warsaw from 12 to 14 January, Intersolar North America in February, KEY in Rimini and PV EXPO in Tokyo in March, SNEC in Shanghai from 2 to 4 June, The smarter E Europe in Munich from 8 to 10 June, and RE+ in Las Vegas from 15 to 18 November.",
+        "What SPFI concludes: a cheaper, better panel is one line in the bill. For AgriPV the structure, the shading pattern, room for machinery and the crop result count as much. Israel's Eden farm tender asks for at least 75% of the normal yield or income, not for a module brand. We will follow products from the show floor to measured results on Israeli sites."
+      ],
+      "he": [
+        "בכל יוני ממלאת Intersolar את מתחם הירידים של מינכן במודולים, ממירים וסוללות, ו־SolarPower Europe משיקה שם את תחזית השוק העולמית שלה. ביוני 2026 היא מנתה שיא של 664 ג'יגה־וואט סולאר חדש בעולם ב־2025. \"הגדלת הסולאר כבר אינה רק עניין של פריסת קיבולת נוספת, אלא של כמה טוב אפשר לשלב אותה במערכת,\" לדברי ולבורגה המטסברגר, בראש האיגוד.",
+        "המספרים שמאחורי הדוכנים מסבירים את המחירים הנמוכים. המפעלים בעולם יכולים לייצר כ־1,531 ג'יגה־וואט מודולים בשנה, אבל ייצרו 722 ג'יגה־וואט ב־2025, וכ־690 ג'יגה־וואט הותקנו, לפי נתוני IEA PVPS מאוקטובר 2026. הייצור ניצל פחות ממחצית מהכושר. זה הלחץ שהמבקרים פוגשים ברצפת התערוכה.",
+        "בארצות הברית, מצב הרוח עבר מחתימה על עסקאות לבנייה. \"ב־14 החודשים הקרובים, הסולאר והאגירה בארה\"ב יתמקדו יותר בביצוע מאשר בעסקאות,\" לדברי סילביה לייבה מרטינס, בראש תחום הניתוח האמריקאי ב־Pexapark, בהודעת התוכנית של Intersolar North America מנובמבר 2026. בתערוכה בסן דייגו, 9 עד 11 בפברואר, יש 13 מושבים, שתי סדנאות ושלושה שולחנות עגולים.",
+        "מה אפשר באמת לצטט? SPFI בדקה את 27 התערוכות שבלוח 2027 ולא מצאה אף אחת שמפרסמת רשימת מחירי עסקאות. המספרים שאפשר לצטט מגיעים מדוחות שמושקים בתערוכות, כמו התחזית של SolarPower Europe ב־Intersolar Europe. מחיר בדוכן הוא הצעה לקונה אחד ביום אחד, לא מחיר שוק.",
+        "לוח 2027 נמשך מינואר עד נובמבר: Solar Energy Expo ליד ורשה 12 עד 14 בינואר, Intersolar North America בפברואר, KEY ברימיני ו־PV EXPO בטוקיו במרץ, SNEC בשנגחאי 2 עד 4 ביוני, The smarter E Europe במינכן 8 עד 10 ביוני, ו־RE+ בלאס וגאס 15 עד 18 בנובמבר.",
+        "המסקנה של SPFI: פאנל זול וטוב יותר הוא שורה אחת בחשבון. באגרו־וולטאי המבנה, דפוס ההצללה, המקום למכונות ותוצאת הגידול חשובים לא פחות. מכרז חוות עדן דורש לפחות 75% מהיבול או מההכנסה הרגילים, לא מותג של מודול. נעקוב אחרי מוצרים מרצפת התערוכה ועד תוצאות מדודות באתרים בישראל."
+      ]
+    },
+    "type": {
+      "en": "Feature",
+      "he": "כתבת עומק"
+    },
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.solarpowereurope.org/press-releases/new-report-global-solar-market-hits-new-record-of-664-gw-installation-in-2025-as-global-solar-fleet-passes-3-tw",
+        "name": "SolarPower Europe — Global solar market hits 664 GW in 2025 (Hemetsberger), 22 Jun 2026"
+      },
+      {
+        "url": "https://iea-pvps.org/wp-content/uploads/2026/10/FS-Trends-In-PV-Applications-2026.pdf",
+        "name": "IEA PVPS — Trends in Photovoltaic Applications 2026, fact sheet, Oct 2026"
+      },
+      {
+        "url": "https://www.iesna.com/media-press/intersolar-energy-storage-north-america-unveils-2027-flagship-event-program-tackling-feoc-interconnection-and-storage-financing/",
+        "name": "Intersolar & Energy Storage North America — 2027 programme (Leyva Martinez), 9 Nov 2026"
+      },
+      {
+        "url": "https://emek-maianot-region.muni.il/uploads/n/1798470817.8581.pdf",
+        "name": "Springs Valley Regional Council — Tender 527-2026, AgriPV demonstration at Eden farm (Hebrew), 28 Dec 2026"
+      },
+      {
+        "url": "https://solarenergyexpo.com/en/",
+        "name": "Solar Energy Expo, Warsaw area, 12–14 Jan 2027"
+      },
+      {
+        "url": "https://pv.snec.org.cn/channel/about_snec1?locale=en-US",
+        "name": "SNEC PV+, Shanghai, 2–4 Jun 2027"
+      },
+      {
+        "url": "https://www.thesmartere.de/upcoming-exhibition-dates",
+        "name": "The smarter E Europe, Munich, 8–10 Jun 2027"
+      },
+      {
+        "url": "https://www.re-plus.com/news/re-26-attracts-36000-attendees-in-move-to-the-las-vegas-convention-center/",
+        "name": "RE+ 27, Las Vegas, 15–18 Nov 2027"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/e21-solarworld.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Inside a solar factory, with machines and conveyor lines",
+          "he": "בתוך מפעל סולארי, עם מכונות וקווי מסוע"
+        },
+        "caption": {
+          "en": "Inside the SolarWorld factory in Hillsboro, Oregon, February 2009.",
+          "he": "בתוך מפעל SolarWorld בהילסבורו, אורגון, פברואר 2009."
+        },
+        "credit": "Oregon Department of Transportation / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_World_(3347740246).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Solar World (3347740246).jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 857,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-qcells-dalton.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "A production line in a large solar module factory",
+          "he": "קו ייצור במפעל גדול למודולים סולאריים"
+        },
+        "caption": {
+          "en": "Q CELLS's module factory in Dalton, Georgia, March 2019.",
+          "he": "מפעל המודולים של Q CELLS בדלטון, ג'ורג'יה, מרץ 2019."
+        },
+        "credit": "Q CELLS / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanwha_Q_CELLS_Dalton_J_015.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Hanwha Q CELLS Dalton J 015.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e21-perrysburg.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Factory workers pack solar submodules at the end of a production line",
+          "he": "עובדי מפעל אורזים תת־מודולים סולאריים בסוף קו ייצור"
+        },
+        "caption": {
+          "en": "Packing solar submodules at a First Solar factory in Perrysburg, Ohio, August 2017.",
+          "he": "אריזת תת־מודולים סולאריים במפעל של First Solar בפריסבורג, אוהיו, אוגוסט 2017."
+        },
+        "credit": "Dennis Schroeder, US Department of Energy / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panel_submodule_packout,_Perrysburg,_Ohio,_August_2017.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:Solar panel submodule packout, Perrysburg, Ohio, August 2017.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 2134,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/e20-bar-ilan-field.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Young plants growing in rows under raised solar panels in an Israeli research field",
+          "he": "צמחים צעירים בשורות מתחת לפאנלים סולאריים מוגבהים בשדה מחקר בישראל"
+        },
+        "caption": {
+          "en": "An agrivoltaic research field at Bar-Ilan University, September 2022. Illustrative: not the Eden farm site.",
+          "he": "שדה מחקר אגרו־וולטאי באוניברסיטת בר־אילן, ספטמבר 2022. צילום להמחשה: לא חוות עדן."
+        },
+        "credit": "Chanani Ladell (Kinglir2026) / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agrivoltaic_field_in_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Agrivoltaic field in Israel.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 933,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/events-2027-trade-shows-prices-native-1.json",
+        "id": "events-2027-trade-shows-prices-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "The world can make far more solar modules than it installs",
+          "he": "העולם יכול לייצר הרבה יותר מודולים סולאריים ממה שהוא מתקין"
+        },
+        "kind": "bars"
+      }
+    ],
+    "seoTitle": {
+      "en": "Solar trade shows 2027: module overcapacity and what prices you can cite",
+      "he": "תערוכות סולאר 2027: עודף ייצור מודולים ואילו מחירים אפשר לצטט"
     },
     "toolLinks": [
       {

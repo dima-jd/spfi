@@ -1,0 +1,81 @@
+{
+  "afterParagraph": 1,
+  "kind": "bars",
+  "title": {
+    "en": "Data-centre connection requests in Israel more than tripled in a month",
+    "he": "בקשות החיבור של חוות שרתים בישראל יותר משולשו בתוך חודש"
+  },
+  "subtitle": {
+    "en": "Gigawatts, Electricity Authority figures",
+    "he": "ג'יגה־וואט, נתוני רשות החשמל"
+  },
+  "max": 27,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Approved earlier",
+            "he": "אושרו קודם"
+          },
+          "value": 2,
+          "display": {
+            "en": "about 2 GW",
+            "he": "כ־2 ג'יגה־וואט"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Requested by mid-June 2026",
+            "he": "בקשות עד אמצע יוני 2026"
+          },
+          "value": 8,
+          "display": {
+            "en": "about 8 GW",
+            "he": "כ־8 ג'יגה־וואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Requested a month later",
+            "he": "בקשות חודש לאחר מכן"
+          },
+          "value": 27,
+          "display": {
+            "en": "about 27 GW",
+            "he": "כ־27 ג'יגה־וואט"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Connection requests, not demand or capacity that will be built.",
+    "he": "בקשות חיבור, לא ביקוש ולא קיבולת שתיבנה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, minutes of meeting 745, item 6 (Hebrew)",
+        "he": "Electricity Authority, minutes of meeting 745, item 6 (Hebrew)"
+      },
+      "url": "https://www.gov.il/BlobFolder/generalpage/maagar_sederyom_prot_5/he/Files_protokol_sederyom_prot_745.pdf#page=5"
+    }
+  ],
+  "id": "events-2027-data-centres-demand-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Data-centre connection requests in Israel more than tripled in a month. Gigawatts, Electricity Authority figures",
+    "he": "בקשות החיבור של חוות שרתים בישראל יותר משולשו בתוך חודש. ג'יגה־וואט, נתוני רשות החשמל"
+  }
+}

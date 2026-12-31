@@ -3106,3 +3106,149 @@ Object.assign(assignments, {
   "events-2027-grids-for-more-solar": "e20-tzafit-substation",
   "events-2027-local-energy-kibbutzim": "e20-ketura"
 });
+
+// Events-theme features batch 2, 31 Dec 2026: licensed photos from SPFI researcher rounds 320-331, checked 2026-12-31
+Object.assign(photos, {
+  "e21-al-maktoum": {
+    "src": "./assets/photos/e21-al-maktoum.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Maktoum_Solar_Park.jpg",
+    "credit": "Anoop S / Wikimedia Commons",
+    "alt": {
+      "en": "Rows of solar panels stretching across flat desert sand",
+      "he": "שורות פאנלים סולאריים לאורך חול מדברי שטוח"
+    },
+    "note": {
+      "en": "The Mohammed bin Rashid Al Maktoum Solar Park in Dubai, December 2018.",
+      "he": "פארק הסולאר מוחמד בן ראשד אל מכתום בדובאי, דצמבר 2018."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY 2.0 on Wikimedia Commons; File:Al Maktoum Solar Park.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  },
+  "e21-carinena": {
+    "src": "./assets/photos/e21-carinena.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paneles_solares_en_Cariñena,_España,_2015-01-08,_DD_02.JPG",
+    "credit": "Diego Delso / Wikimedia Commons",
+    "alt": {
+      "en": "Long rows of solar panels across a dry plain in morning light",
+      "he": "שורות ארוכות של פאנלים סולאריים במישור יבש באור בוקר"
+    },
+    "note": {
+      "en": "Solar arrays at Cariñena, Spain, January 2015. Illustrative: not one of the Zelestra projects.",
+      "he": "מערכים סולאריים בקרינייה, ספרד, ינואר 2015. להמחשה: לא אחד מפרויקטי Zelestra."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Paneles solares en Cariñena, España, 2015-01-08, DD 02.JPG; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  },
+  "e21-dornbirn-cleaning": {
+    "src": "./assets/photos/e21-dornbirn-cleaning.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dornbirn-mechanical_cleaning_solar_cell_panels-01ASD.jpg",
+    "credit": "Asurnipal / Wikimedia Commons",
+    "alt": {
+      "en": "A worker uses a long rotating brush to clean a row of solar panels on a roof",
+      "he": "עובד מנקה שורת פאנלים סולאריים על גג במברשת מסתובבת ארוכה"
+    },
+    "note": {
+      "en": "Mechanical cleaning of solar panels in Dornbirn, Austria, 29 June 2024.",
+      "he": "ניקוי מכני של פאנלים סולאריים בדורנבירן, אוסטריה, 29 ביוני 2024."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Dornbirn-mechanical cleaning solar cell panels-01ASD.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  },
+  "e21-google-dc": {
+    "src": "./assets/photos/e21-google-dc.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google_data_center.jpg",
+    "credit": "Lambtron / Wikimedia Commons",
+    "alt": {
+      "en": "Large low industrial buildings of a data centre beside a river, with hills behind",
+      "he": "מבני תעשייה נמוכים וגדולים של חוות שרתים לצד נהר, וגבעות מאחור"
+    },
+    "note": {
+      "en": "Google's data centre in The Dalles, Oregon, June 2020. Illustrative: not an Israeli site.",
+      "he": "חוות השרתים של גוגל בדאלס, אורגון, יוני 2020. להמחשה: לא אתר בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Google data center.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  },
+  "e21-intersolar": {
+    "src": "./assets/photos/e21-intersolar.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intersolar_Europe_Exhibition_8.jpg",
+    "credit": "Solar Promotion International GmbH / Wikimedia Commons",
+    "alt": {
+      "en": "A busy exhibition hall with visitors walking between solar company stands",
+      "he": "אולם תערוכה הומה עם מבקרים שעוברים בין דוכנים של חברות סולאר"
+    },
+    "note": {
+      "en": "Intersolar Europe in Munich, June 2013.",
+      "he": "תערוכת Intersolar Europe במינכן, יוני 2013."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 3.0 on Wikimedia Commons; File:Intersolar Europe Exhibition 8.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  },
+  "e21-perovskite-module": {
+    "src": "./assets/photos/e21-perovskite-module.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perovskite_Module_SPECIFIC.jpg",
+    "credit": "Nejaby / Wikimedia Commons",
+    "alt": {
+      "en": "A small square perovskite solar module with dark striped cells held up to the light",
+      "he": "מודול סולארי פרובסקיט ריבועי קטן עם תאים כהים ופסים, מוחזק מול האור"
+    },
+    "note": {
+      "en": "A 10 × 10 cm perovskite module made at the SPECIFIC centre in Wales, August 2018.",
+      "he": "מודול פרובסקיט בגודל 10 על 10 ס\"מ שנעשה במרכז SPECIFIC בוויילס, אוגוסט 2018."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Perovskite Module SPECIFIC.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  },
+  "e21-silbersee": {
+    "src": "./assets/photos/e21-silbersee.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Solaranlage_--_2022_--_0874.jpg",
+    "credit": "Dietmar Rabich / Wikimedia Commons",
+    "alt": {
+      "en": "Rows of floating solar panels on a lake, with trees along the shore",
+      "he": "שורות פאנלים סולאריים צפים על אגם, ועצים לאורך החוף"
+    },
+    "note": {
+      "en": "Floating solar on Silbersee III lake near Haltern am See, Germany, April 2022. Illustrative: not the Hoshen reservoir.",
+      "he": "סולאר צף על אגם זילברזה III ליד האלטרן אם זה, גרמניה, אפריל 2022. להמחשה: לא מאגר חושן."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2026-12-31",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Haltern am See, Silbersee III, Solaranlage -- 2022 -- 0874.jpg; licence page read 31 Dec 2026 from the copy saved by SPFI's researcher (rounds 320-331); cropped to 16:9 and resized for the web."
+  }
+});
+Object.assign(assignments, {
+  "events-2027-keeping-plants-working": "e21-dornbirn-cleaning",
+  "events-2027-data-centres-demand": "e21-google-dc",
+  "events-2027-next-generation-cells": "e21-perovskite-module",
+  "events-2027-buildings-and-water": "e21-silbersee",
+  "events-2027-money-and-policy": "e21-carinena",
+  "events-2027-trade-shows-prices": "e21-intersolar",
+  "events-2027-desert-markets": "e21-al-maktoum"
+});

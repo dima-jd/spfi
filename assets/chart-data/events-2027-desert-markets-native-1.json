@@ -1,0 +1,129 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "Installed solar in Israel and nearby desert markets, 2025",
+    "he": "סולאר מותקן בישראל ובשווקי המדבר הסמוכים, 2025"
+  },
+  "subtitle": {
+    "en": "Megawatts, IRENA statistics",
+    "he": "מגה־וואט, סטטיסטיקה של IRENA"
+  },
+  "max": 12000,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Saudi Arabia",
+            "he": "סעודיה"
+          },
+          "value": 11882,
+          "display": {
+            "en": "11,882 (estimate)",
+            "he": "11,882 (הערכה)"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "South Africa",
+            "he": "דרום אפריקה"
+          },
+          "value": 10655,
+          "display": {
+            "en": "10,655 (estimate)",
+            "he": "10,655 (הערכה)"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Israel",
+            "he": "ישראל"
+          },
+          "value": 7121,
+          "display": {
+            "en": "7,121 (official)",
+            "he": "7,121 (רשמי)"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "UAE",
+            "he": "איחוד האמירויות"
+          },
+          "value": 6828,
+          "display": {
+            "en": "6,828 (estimate)",
+            "he": "6,828 (הערכה)"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Egypt",
+            "he": "מצרים"
+          },
+          "value": 3247,
+          "display": {
+            "en": "3,247 (official)",
+            "he": "3,247 (רשמי)"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Jordan",
+            "he": "ירדן"
+          },
+          "value": 2195,
+          "display": {
+            "en": "2,195 (unofficial)",
+            "he": "2,195 (לא רשמי)"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Ethiopia",
+            "he": "אתיופיה"
+          },
+          "value": 22,
+          "display": {
+            "en": "22 (unofficial)",
+            "he": "22 (לא רשמי)"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Installed capacity at the end of 2025, as IRENA records it. Not generation, and not AgriPV.",
+    "he": "קיבולת מותקנת בסוף 2025, כפי ש־IRENA רושמת אותה. לא ייצור, ולא אגרו־וולטאי."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "IRENA, Renewable Energy Statistics 2026, pp. 48–50",
+        "he": "IRENA, Renewable Energy Statistics 2026, pp. 48–50"
+      },
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_DAT_RE_Statistics_2026.pdf#page=61"
+    }
+  ],
+  "id": "events-2027-desert-markets-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Installed solar in Israel and nearby desert markets, 2025. Megawatts, IRENA statistics",
+    "he": "סולאר מותקן בישראל ובשווקי המדבר הסמוכים, 2025. מגה־וואט, סטטיסטיקה של IRENA"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "afterParagraph": 1,
+  "kind": "bars",
+  "title": {
+    "en": "Nine hot days in the Negev: what the heat took from one module",
+    "he": "תשעה ימים חמים בנגב: מה החום לקח ממודול אחד"
+  },
+  "subtitle": {
+    "en": "Average change during the heatwave of 14–22 May 2020 against the days before, %",
+    "he": "שינוי ממוצע בזמן גל החום של 14–22 במאי 2020 לעומת הימים שלפני, באחוזים"
+  },
+  "max": 10,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Maximum power",
+            "he": "הספק מרבי"
+          },
+          "value": 9.8,
+          "display": {
+            "en": "−9.8% (−12.5 W)",
+            "he": "‎−9.8% (‎−12.5 ואט)"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Short-circuit current",
+            "he": "זרם קצר"
+          },
+          "value": 5.7,
+          "display": {
+            "en": "−5.7% (−0.3 A)",
+            "he": "‎−5.7% (‎−0.3 אמפר)"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Open-circuit voltage",
+            "he": "מתח מעגל פתוח"
+          },
+          "value": 3.2,
+          "display": {
+            "en": "−3.2% (−1.1 V)",
+            "he": "‎−3.2% (‎−1.1 וולט)"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Fraunhofer ISE reference silicon module at Sde Boqer, in the field since 2011. A temporary loss while hot, not permanent damage.",
+    "he": "מודול סיליקון לייחוס של פראונהופר ISE בשדה בוקר, בשטח מאז 2011. הפסד זמני בזמן החום, לא נזק קבוע."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "IEA PVPS, Operational and Economic Impacts of Extreme Weather on PV Power Plants, T13-33:2025, p. 48",
+        "he": "IEA PVPS, Operational and Economic Impacts of Extreme Weather on PV Power Plants, T13-33:2025, p. 48"
+      },
+      "url": "https://iea-pvps.org/wp-content/uploads/2025/12/IEA-PVPS-T13-33-2025-REPORT-Extreme-Weather-Impacts.pdf#page=48"
+    }
+  ],
+  "id": "events-2027-keeping-plants-working-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Nine hot days in the Negev: what the heat took from one module. Average change during the heatwave of 14–22 May 2020 against the days before, %",
+    "he": "תשעה ימים חמים בנגב: מה החום לקח ממודול אחד. שינוי ממוצע בזמן גל החום של 14–22 במאי 2020 לעומת הימים שלפני, באחוזים"
+  }
+}

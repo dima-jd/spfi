@@ -1,0 +1,117 @@
+{
+  "afterParagraph": 4,
+  "kind": "bars",
+  "title": {
+    "en": "Some cities use a third of their solar potential, others almost none",
+    "he": "יש ערים שמנצלות שליש מהפוטנציאל הסולארי, ויש כמעט כלום"
+  },
+  "subtitle": {
+    "en": "Share of dual-use solar potential realised, selected cities, %",
+    "he": "שיעור מימוש הפוטנציאל הסולארי בדו־שימוש, ערים נבחרות, באחוזים"
+  },
+  "max": 40,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Beit Shean",
+            "he": "בית שאן"
+          },
+          "value": 35,
+          "display": {
+            "en": "35%",
+            "he": "35%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Sderot",
+            "he": "שדרות"
+          },
+          "value": 28,
+          "display": {
+            "en": "28%",
+            "he": "28%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Eilat",
+            "he": "אילת"
+          },
+          "value": 27,
+          "display": {
+            "en": "27%",
+            "he": "27%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Beer Sheva",
+            "he": "באר שבע"
+          },
+          "value": 21,
+          "display": {
+            "en": "21%",
+            "he": "21%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Tel Aviv-Yafo",
+            "he": "תל אביב־יפו"
+          },
+          "value": 5,
+          "display": {
+            "en": "5%",
+            "he": "5%"
+          },
+          "tone": "warm"
+        },
+        {
+          "name": {
+            "en": "Givatayim",
+            "he": "גבעתיים"
+          },
+          "value": 2,
+          "display": {
+            "en": "2%",
+            "he": "2%"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "From the ministry's tables of leading and lowest cities. National average about 22%.",
+    "he": "מטבלאות הערים המובילות והנמוכות של המשרד. הממוצע הארצי כ־22%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Ministry of Energy and Infrastructure, local authority solar index (Hebrew), 29 Dec 2026",
+        "he": "Ministry of Energy and Infrastructure, local authority solar index (Hebrew), 29 Dec 2026"
+      },
+      "url": "https://www.gov.il/he/pages/news-291226"
+    }
+  ],
+  "id": "events-2027-buildings-and-water-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Some cities use a third of their solar potential, others almost none. Share of dual-use solar potential realised, selected cities, %",
+    "he": "יש ערים שמנצלות שליש מהפוטנציאל הסולארי, ויש כמעט כלום. שיעור מימוש הפוטנציאל הסולארי בדו־שימוש, ערים נבחרות, באחוזים"
+  }
+}

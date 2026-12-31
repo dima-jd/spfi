@@ -1,0 +1,117 @@
+{
+  "afterParagraph": 3,
+  "kind": "bars",
+  "title": {
+    "en": "Israel's rooftop tariff falls each year to 2031",
+    "he": "תעריף הגגות בישראל יורד כל שנה עד 2031"
+  },
+  "subtitle": {
+    "en": "Illustrative tariff for a 15 kW system, agorot per kWh",
+    "he": "תעריף להמחשה למתקן של 15 קילוואט, אגורות לקילוואט־שעה"
+  },
+  "max": 50,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "2027, first half",
+            "he": "2027, מחצית ראשונה"
+          },
+          "value": 46.02,
+          "display": {
+            "en": "46.02",
+            "he": "46.02"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "2027, second half",
+            "he": "2027, מחצית שנייה"
+          },
+          "value": 44.04,
+          "display": {
+            "en": "44.04",
+            "he": "44.04"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "2028",
+            "he": "2028"
+          },
+          "value": 42.72,
+          "display": {
+            "en": "42.72",
+            "he": "42.72"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "2029",
+            "he": "2029"
+          },
+          "value": 41.44,
+          "display": {
+            "en": "41.44",
+            "he": "41.44"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "2030",
+            "he": "2030"
+          },
+          "value": 40.2,
+          "display": {
+            "en": "40.20",
+            "he": "40.20"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "2031",
+            "he": "2031"
+          },
+          "value": 38.99,
+          "display": {
+            "en": "38.99",
+            "he": "38.99"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "The authority's own illustration. Binding tariffs come from the formula in the decision, updated each 1 October. Not an AgriPV tariff.",
+    "he": "ההמחשה של הרשות עצמה. התעריפים המחייבים נגזרים מהנוסחה שבהחלטה ומתעדכנים בכל 1 באוקטובר. לא תעריף לאגרו־וולטאי."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Electricity Authority, decision 75705, section 7 (Hebrew), 16 Dec 2026",
+        "he": "Electricity Authority, decision 75705, section 7 (Hebrew), 16 Dec 2026"
+      },
+      "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf#page=4"
+    }
+  ],
+  "id": "events-2027-money-and-policy-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "Israel's rooftop tariff falls each year to 2031. Illustrative tariff for a 15 kW system, agorot per kWh",
+    "he": "תעריף הגגות בישראל יורד כל שנה עד 2031. תעריף להמחשה למתקן של 15 קילוואט, אגורות לקילוואט־שעה"
+  }
+}

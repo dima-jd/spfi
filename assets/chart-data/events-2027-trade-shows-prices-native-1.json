@@ -1,0 +1,81 @@
+{
+  "afterParagraph": 2,
+  "kind": "bars",
+  "title": {
+    "en": "The world can make far more solar modules than it installs",
+    "he": "העולם יכול לייצר הרבה יותר מודולים סולאריים ממה שהוא מתקין"
+  },
+  "subtitle": {
+    "en": "Gigawatts, 2025, IEA PVPS figures",
+    "he": "ג'יגה־וואט, 2025, נתוני IEA PVPS"
+  },
+  "max": 1600,
+  "groups": [
+    {
+      "label": {
+        "en": "",
+        "he": ""
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Module manufacturing capacity",
+            "he": "כושר ייצור מודולים"
+          },
+          "value": 1531,
+          "display": {
+            "en": "1,531 GW a year",
+            "he": "1,531 ג'יגה־וואט בשנה"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Modules produced",
+            "he": "מודולים שיוצרו"
+          },
+          "value": 722,
+          "display": {
+            "en": "722 GW",
+            "he": "722 ג'יגה־וואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Solar installed",
+            "he": "סולאר שהותקן"
+          },
+          "value": 690,
+          "display": {
+            "en": "about 690 GW (DC)",
+            "he": "כ־690 ג'יגה־וואט (DC)"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Capacity is a yearly nameplate rate; production and installation are 2025 totals. Not shipment or price data.",
+    "he": "הכושר הוא קצב שנתי נומינלי; הייצור וההתקנה הם סיכומי 2025. לא נתוני משלוחים או מחירים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "IEA PVPS, Trends in Photovoltaic Applications 2026, fact sheet, Oct 2026",
+        "he": "IEA PVPS, Trends in Photovoltaic Applications 2026, fact sheet, Oct 2026"
+      },
+      "url": "https://iea-pvps.org/wp-content/uploads/2026/10/FS-Trends-In-PV-Applications-2026.pdf"
+    }
+  ],
+  "id": "events-2027-trade-shows-prices-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the original documents, with its researcher's source pack (rounds 320-331), 2026-12-31",
+  "originalAsset": null,
+  "alt": {
+    "en": "The world can make far more solar modules than it installs. Gigawatts, 2025, IEA PVPS figures",
+    "he": "העולם יכול לייצר הרבה יותר מודולים סולאריים ממה שהוא מתקין. ג'יגה־וואט, 2025, נתוני IEA PVPS"
+  }
+}
