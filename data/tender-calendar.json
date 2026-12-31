@@ -210,12 +210,12 @@
       "sourceSection": "p2 cover notice vs Table A p3 and §2.1 p8",
       "checkedDate": "2026-12-30",
       "status": {
-        "en": "Conflict—earlier, safe date",
-        "he": "סתירה — מועד מוקדם ובטוח"
+        "en": "Conflict—not binding",
+        "he": "סתירה — אינו המועד המחייב"
       },
       "notes": {
-        "en": "The binding timetable gives 4 Jan 2027 15:00. Sending questions by this earlier date avoids relying on that reading.",
-        "he": "לפי לוח הזמנים המחייב, המועד הוא 4 בינואר 2027 בשעה 15:00. שליחת שאלות עד המועד המוקדם הזה חוסכת את הצורך להסתמך על הפרשנות הזו."
+        "en": "The binding timetable gives 4 Jan 2027 15:00; this cover-notice date does not govern. See the 4 January entry for the safe way to send questions.",
+        "he": "לפי לוח הזמנים המחייב, המועד הוא 4 בינואר 2027 בשעה 15:00; המועד שבמודעת הפתיחה אינו המועד הקובע. ראו את הרשומה של 4 בינואר לגבי הדרך הבטוחה לשלוח שאלות."
       },
       "operative": false,
       "story": null
