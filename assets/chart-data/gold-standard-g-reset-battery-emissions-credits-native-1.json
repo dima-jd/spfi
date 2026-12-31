@@ -1,0 +1,115 @@
+{
+  "afterParagraph": 5,
+  "kind": "figures",
+  "title": {
+    "en": "How G-RESET counts a battery",
+    "he": "איך G-RESET סופרת סוללה"
+  },
+  "subtitle": {
+    "en": "Key rules for the storage module in version 1.1, 11 December 2026",
+    "he": "כללי מפתח במודול האגירה בגרסה 1.1, 11 בדצמבר 2026"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Emission factors",
+        "he": "מקדמי פליטה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "Tier 2",
+            "he": "רובד 2"
+          },
+          "label": {
+            "en": "Hourly marginal figures, where the system operator has them",
+            "he": "נתונים שוליים לפי שעה, כשמנהל המערכת מחזיק בהם"
+          },
+          "tone": "accent"
+        },
+        {
+          "value": {
+            "en": "Tier 1",
+            "he": "רובד 1"
+          },
+          "label": {
+            "en": "Time-of-use blocks, with a conservativeness discount",
+            "he": "גושי שעות צריכה, עם הפחתה לשם שמרנות"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Evidence",
+        "he": "ראיות"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "0",
+            "he": "0"
+          },
+          "label": {
+            "en": "Manual meter readings allowed for storage",
+            "he": "קריאות מונה ידניות שמותרות באגירה"
+          },
+          "tone": "warm"
+        },
+        {
+          "value": {
+            "en": ">5 MWh",
+            "he": ">5 מגה־ואט־שעה"
+          },
+          "label": {
+            "en": "Metering points that need revenue-grade meters",
+            "he": "נקודות מדידה שמחייבות מונים ברמת חיוב"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Crediting",
+        "he": "תקופת זיכוי"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "5 + 5 + 5",
+            "he": "5 + 5 + 5"
+          },
+          "label": {
+            "en": "Years: five, renewable twice, 15 at most",
+            "he": "שנים: חמש, עם שני חידושים, 15 לכל היותר"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Round-trip losses count against the battery: charging is counted as imported electricity and discharging as exported electricity.",
+    "he": "הפסדי ההלוך־חזור נזקפים לחובת הסוללה: הטעינה נספרת כחשמל שנקלט והפריקה כחשמל שיצא."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Gold Standard, G-RESET v1.1, sections 1, 2.1.3, 3.4",
+        "he": "Gold Standard, G-RESET גרסה 1.1, סעיפים 1, 2.1.3, 3.4"
+      },
+      "url": "https://globalgoals.goldstandard.org/standards/469_V1.1_PAA-M400-14_Grid-connected-renewables-storage-energy-transition-G-RESET.pdf"
+    }
+  ],
+  "id": "gold-standard-g-reset-battery-emissions-credits-native-1",
+  "checkedDate": "2026-12-31",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "rules checked by SPFI against the methodology document, 31 Dec 2026",
+  "originalAsset": null,
+  "alt": {
+    "en": "How G-RESET counts a battery. Key rules for the storage module in version 1.1, 11 December 2026",
+    "he": "איך G-RESET סופרת סוללה. כללי מפתח במודול האגירה בגרסה 1.1, 11 בדצמבר 2026"
+  }
+}
