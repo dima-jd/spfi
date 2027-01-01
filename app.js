@@ -33,7 +33,7 @@ const mapURL=()=>location.hostname==='spfi.co.il'?(lang==='he'?'https://agripv.s
 // AgriPV counts and dates come from the map's own data files: provenance.json for counts, planning retrieval and
 // candidate screening dates, projects.json for when each project record was last checked. Each count keeps its own date.
 // The saved copy is shown only when those files cannot be read, and it says that it is a saved copy.
-const agripvSaved={plans:131,projects:19,candidates:500,savedAt:'2026-12-30',dates:{plans:{kind:'retrieved',date:'2026-12-29'},projects:{kind:'checked',from:'2026-08-30',date:'2026-12-14'},candidates:{kind:'screened',date:'2026-12-13'}}};
+const agripvSaved={plans:134,projects:19,candidates:500,savedAt:'2027-01-01',dates:{plans:{kind:'retrieved',date:'2027-01-01'},projects:{kind:'checked',from:'2026-08-30',date:'2026-12-14'},candidates:{kind:'screened',date:'2026-12-13'}}};
 let agripvInfo={state:'loading'};
 const agripvNum=n=>Number(n).toLocaleString(lang==='he'?'he-IL':'en-GB');
 const agripvDay=v=>{const d=new Date(String(v).slice(0,10)+'T12:00:00Z');return Number.isNaN(d.getTime())?String(v):d.toLocaleDateString(lang==='he'?'he-IL':'en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});};

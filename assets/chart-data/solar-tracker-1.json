@@ -53,8 +53,8 @@
     },
     {
      "value": {
-      "en": "48/131",
-      "he": "48/131"
+      "en": "48/134",
+      "he": "48/134"
      },
      "label": {
       "en": "AGRO planning records classified approved (including one national framework)",
@@ -62,8 +62,8 @@
      },
      "tone": "accent",
      "note": {
-      "en": "25 site-plan records have a 2026 Gazette approval-publication date; checked 30 Dec.",
-      "he": "ל־25 רשומות אתר תאריך פרסום אישור ברשומות ב־2026; נבדק ב־30 בדצמבר."
+      "en": "25 site-plan records have a 2026 Gazette approval-publication date; checked 1 Jan.",
+      "he": "ל־25 רשומות אתר תאריך פרסום אישור ברשומות ב־2026; נבדק ב־1 בינואר."
      }
     },
     {
@@ -112,8 +112,8 @@
   }
  ],
  "alt": {
-  "en": "681 MW of solar entered commercial operation from January to October 2026, 34% less than in the same months of 2025; 1,287 MW in 2025; 48 of 131 AGRO planning records classified approved, including one national framework, checked 30 Dec 2026; 557 MW of storage at the end of 2024.",
-  "he": "681 מגה־ואט סולארי נכנסו להפעלה מסחרית בינואר עד אוקטובר 2026, 34% פחות מאותם חודשים ב־2025; 1,287 מגה־ואט ב־2025; 48 מתוך 131 רשומות תכנון סווגו כמאושרות, כולל מסגרת ארצית אחת (נבדק ב־30 בדצמבר 2026); 557 מגה־ואט אגירה בסוף 2024."
+  "en": "681 MW of solar entered commercial operation from January to October 2026, 34% less than in the same months of 2025; 1,287 MW in 2025; 48 of 134 AGRO planning records classified approved, including one national framework, checked 1 Jan 2027; 557 MW of storage at the end of 2024.",
+  "he": "681 מגה־ואט סולארי נכנסו להפעלה מסחרית בינואר עד אוקטובר 2026, 34% פחות מאותם חודשים ב־2025; 1,287 מגה־ואט ב־2025; 48 מתוך 134 רשומות תכנון סווגו כמאושרות, כולל מסגרת ארצית אחת (נבדק ב־1 בינואר 2027); 557 מגה־ואט אגירה בסוף 2024."
  },
  "id": "solar-tracker-1",
  "dataPath": "/assets/chart-data/solar-tracker-1.json"

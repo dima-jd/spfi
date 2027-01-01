@@ -12,8 +12,8 @@
   "items": [
     {
       "group": {
-        "en": "Rules in force",
-        "he": "כללים בתוקף"
+        "en": "Rules in force on 22 Dec 2026",
+        "he": "כללים בתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Utah",
@@ -32,8 +32,8 @@
     },
     {
       "group": {
-        "en": "Rules in force",
-        "he": "כללים בתוקף"
+        "en": "Rules in force on 22 Dec 2026",
+        "he": "כללים בתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Maryland",
@@ -52,8 +52,8 @@
     },
     {
       "group": {
-        "en": "Rules in force",
-        "he": "כללים בתוקף"
+        "en": "Rules in force on 22 Dec 2026",
+        "he": "כללים בתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Vermont",
@@ -72,8 +72,8 @@
     },
     {
       "group": {
-        "en": "Rules in force",
-        "he": "כללים בתוקף"
+        "en": "Rules in force on 22 Dec 2026",
+        "he": "כללים בתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Maine",
@@ -92,8 +92,8 @@
     },
     {
       "group": {
-        "en": "Rules in force",
-        "he": "כללים בתוקף"
+        "en": "Rules in force on 22 Dec 2026",
+        "he": "כללים בתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Colorado",
@@ -116,8 +116,8 @@
     },
     {
       "group": {
-        "en": "Rules in force",
-        "he": "כללים בתוקף"
+        "en": "Rules in force on 22 Dec 2026",
+        "he": "כללים בתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Connecticut",
@@ -136,8 +136,8 @@
     },
     {
       "group": {
-        "en": "Law signed, not in force yet",
-        "he": "חוק נחתם, עוד לא בתוקף"
+        "en": "Law signed, not yet in force on 22 Dec 2026",
+        "he": "חוק נחתם, טרם נכנס לתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "California",
@@ -156,20 +156,20 @@
     },
     {
       "group": {
-        "en": "Law signed, not in force yet",
-        "he": "חוק נחתם, עוד לא בתוקף"
+        "en": "Law signed, not yet in force on 22 Dec 2026",
+        "he": "חוק נחתם, טרם נכנס לתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "New Hampshire",
         "he": "ניו המפשייר"
       },
       "date": {
-        "en": "1 Jan 2027",
-        "he": "1 בינואר 2027"
+        "en": "Conditional on certification; date not verified",
+        "he": "מותנה באישור תקן; המועד טרם אומת"
       },
       "status": {
-        "en": "Starts in 2027",
-        "he": "מתחיל ב־2027"
+        "en": "Waits for certification",
+        "he": "ממתין לאישור תקן"
       },
       "tone": "context",
       "facts": [],
@@ -180,8 +180,8 @@
     },
     {
       "group": {
-        "en": "Law signed, not in force yet",
-        "he": "חוק נחתם, עוד לא בתוקף"
+        "en": "Law signed, not yet in force on 22 Dec 2026",
+        "he": "חוק נחתם, טרם נכנס לתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "Virginia",
@@ -204,8 +204,8 @@
     },
     {
       "group": {
-        "en": "Law signed, not in force yet",
-        "he": "חוק נחתם, עוד לא בתוקף"
+        "en": "Law signed, not yet in force on 22 Dec 2026",
+        "he": "חוק נחתם, טרם נכנס לתוקף ב־22 בדצמבר 2026"
       },
       "name": {
         "en": "New Jersey",

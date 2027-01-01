@@ -3,12 +3,12 @@
  "sourceCheckType": "new-source-recheck",
  "kind": "bars",
  "title": {
-  "en": "83 of 131 AGRO planning records are still in process (30 Dec 2026)",
-  "he": "83 מתוך 131 רשומות תכנון AGRO עדיין בהליך (30 בדצמבר 2026)"
+  "en": "86 of 134 AGRO planning records are still in process (1 Jan 2027)",
+  "he": "86 מתוך 134 רשומות תכנון AGRO עדיין בהליך (1 בינואר 2027)"
  },
  "subtitle": {
-  "en": "Planning Administration AGRO records by secondary status, read 30 Dec 2026; one national framework included.",
-  "he": "רשומות AGRO של מינהל התכנון לפי סטטוס משני, כפי שנקראו ב־30 בדצמבר 2026; כלולה מסגרת ארצית אחת."
+  "en": "Planning Administration AGRO records by secondary status, read 1 Jan 2027; one national framework included.",
+  "he": "רשומות AGRO של מינהל התכנון לפי סטטוס משני, כפי שנקראו ב־1 בינואר 2027; כלולה מסגרת ארצית אחת."
  },
  "groups": [
   {
@@ -18,10 +18,10 @@
       "en": "Under planning review",
       "he": "בבדיקה תכנונית"
      },
-     "value": 26,
+     "value": 29,
      "display": {
-      "en": "26",
-      "he": "26"
+      "en": "29",
+      "he": "29"
      },
      "tone": "context"
     },
@@ -30,10 +30,10 @@
       "en": "Meeting conditions before deposit",
       "he": "במילוי תנאים להפקדה"
      },
-     "value": 37,
+     "value": 36,
      "display": {
-      "en": "37",
-      "he": "37"
+      "en": "36",
+      "he": "36"
      },
      "tone": "context"
     },
@@ -42,10 +42,10 @@
       "en": "Awaiting a decision",
       "he": "בהמתנה להכרעה"
      },
-     "value": 6,
+     "value": 7,
      "display": {
-      "en": "6",
-      "he": "6"
+      "en": "7",
+      "he": "7"
      },
      "tone": "context"
     },
@@ -101,8 +101,8 @@
   }
  ],
  "note": {
-  "en": "Secondary status in the AGRO register, read 30 Dec 2026. Planning records are counted, including one national framework, not hectares or megawatts.",
-  "he": "סטטוס משני במרשם AGRO, נקרא ב־30 בדצמבר 2026. נספרות רשומות תכנון, כולל מסגרת ארצית אחת, לא דונמים או מגה־ואטים."
+  "en": "Secondary status in the AGRO register, read 1 Jan 2027. Planning records are counted, including one national framework, not hectares or megawatts.",
+  "he": "סטטוס משני במרשם AGRO, נקרא ב־1 בינואר 2027. נספרות רשומות תכנון, כולל מסגרת ארצית אחת, לא דונמים או מגה־ואטים."
  },
  "sources": [
   {
@@ -114,8 +114,8 @@
   }
  ],
  "alt": {
-  "en": "AgriPV planning records by secondary status, 30 Dec 2026: Under planning review 26, Meeting conditions before deposit 37, Awaiting a decision 6, Deposited for objections 10, In the approval process 4, Approved, publication pending 2, Approved and published 46.",
-  "he": "רשומות תכנון אגרו־וולטאי לפי סטטוס משני, 30 בדצמבר 2026: בבדיקה תכנונית 26, במילוי תנאים להפקדה 37, בהמתנה להכרעה 6, בהפקדה להתנגדויות 10, בהליך אישור 4, אושרה, הפרסום ממתין 2, אושרה ופורסמה 46."
+  "en": "AgriPV planning records by secondary status, 1 Jan 2027: Under planning review 29, Meeting conditions before deposit 36, Awaiting a decision 7, Deposited for objections 10, In the approval process 4, Approved, publication pending 2, Approved and published 46.",
+  "he": "רשומות תכנון אגרו־וולטאי לפי סטטוס משני, 1 בינואר 2027: בבדיקה תכנונית 29, במילוי תנאים להפקדה 36, בהמתנה להכרעה 7, בהפקדה להתנגדויות 10, בהליך אישור 4, אושרה, הפרסום ממתין 2, אושרה ופורסמה 46."
  },
  "id": "solar-tracker-9",
  "dataPath": "/assets/chart-data/solar-tracker-9.json"

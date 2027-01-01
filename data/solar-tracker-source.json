@@ -463,15 +463,15 @@
   }
  ],
  "agro": {
-  "plans": 131,
+  "plans": 134,
   "approved": 48,
   "approvedSitePlans": 47,
   "nationalPlans": 1,
   "undated": 2,
   "latestDated": "2026-12-29",
   "readDateText": {
-   "en": "30 Dec 2026",
-   "he": "30 בדצמבר 2026"
+   "en": "1 Jan 2027",
+   "he": "1 בינואר 2027"
   },
   "byMonth": {
    "2021-08": 1,
@@ -504,10 +504,10 @@
   "countedBy": "date the approval was published in the official gazette (תאריך פרסום אישור ברשומות), Israel time",
   "stages": {
    "פורסם לאישור": 46,
-   "בבדיקה תכנונית": 26,
-   "במילוי תנאים להפקדה": 37,
+   "בבדיקה תכנונית": 29,
+   "במילוי תנאים להפקדה": 36,
    "בהליך אישור": 4,
-   "בהמתנה להכרעה": 6,
+   "בהמתנה להכרעה": 7,
    "בהפקדה": 10,
    "הופק נוסח אישור": 2
   },
