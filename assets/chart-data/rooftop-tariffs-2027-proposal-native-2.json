@@ -2,8 +2,8 @@
   "afterParagraph": 3,
   "kind": "dots",
   "title": {
-    "en": "The draft starts below today's 48 agorot and keeps falling to 2030",
-    "he": "הטיוטה מתחילה מתחת ל-48 האגורות של היום וממשיכה לרדת עד 2030"
+    "en": "The draft starts below the 2026 rate of 48 agorot and keeps falling to 2030",
+    "he": "הטיוטה מתחילה מתחת ל-48 האגורות של 2026 וממשיכה לרדת עד 2030"
   },
   "subtitle": {
     "en": "Rate examples in agorot per kWh. The 2027 points are for the first half.",
@@ -164,8 +164,8 @@
     }
   ],
   "note": {
-    "en": "A 300 kW roof is paid today in bands of 48, 37.31 and 34.37 agorot, not one rate.",
-    "he": "גג של 300 קילו-וואט מקבל היום תשלום במדרגות של 48, 37.31 ו-34.37 אגורות, לא תעריף אחד."
+    "en": "A 300 kW roof filed in 2026 is paid in bands of 48, 37.31 and 34.37 agorot, not one rate.",
+    "he": "גג של 300 קילו-וואט שהגיש בקשה ב-2026 מקבל תשלום במדרגות של 48, 37.31 ו-34.37 אגורות, לא תעריף אחד."
   },
   "sources": [
     {

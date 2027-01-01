@@ -2,8 +2,8 @@
   "afterParagraph": 0,
   "kind": "figures",
   "title": {
-    "en": "Requests filed by 31 December 2026 keep today's tariff",
-    "he": "בקשות שיוגשו עד 31 בדצמבר 2026 ישמרו על התעריף של היום"
+    "en": "Requests filed by 31 December 2026 keep the 2026 tariff",
+    "he": "בקשות שהוגשו עד 31 בדצמבר 2026 שומרות על תעריף 2026"
   },
   "subtitle": {
     "en": "The filing date decides which payment rules a home roof gets",
@@ -18,8 +18,8 @@
             "he": "31.12.2026"
           },
           "label": {
-            "en": "Last day to file under the current tariff",
-            "he": "היום האחרון להגשה לפי התעריף הנוכחי"
+            "en": "Last day to file under the 2026 tariff",
+            "he": "היום האחרון להגשה לפי תעריף 2026"
           },
           "tone": "second"
         },
@@ -29,8 +29,8 @@
             "he": "26 שנה"
           },
           "label": {
-            "en": "Paid from the distributor's response, in force today",
-            "he": "תשלום ממועד תשובת המחלק, בתוקף היום"
+            "en": "Paid from the distributor's response, for 2026 requests",
+            "he": "תשלום ממועד תשובת המחלק, לבקשות 2026"
           },
           "note": {
             "en": "Fixed rate, not linked to the price index",

@@ -6,8 +6,8 @@
     "he": "לפי החלטה 75705, שני גדלי הגג ירוויחו כ-19% פחות עד 2031"
   },
   "subtitle": {
-    "en": "Average rate in agorot per kWh. Today is for requests filed by 31 Dec 2026; later years are the decision's illustrative table.",
-    "he": "תעריף ממוצע באגורות לקוט\"ש. \"היום\" הוא לבקשות שיוגשו עד 31 בדצמבר 2026; השנים הבאות לפי הטבלה להמחשה בהחלטה."
+    "en": "Average rate in agorot per kWh. 2026 means requests filed by 31 Dec 2026; later years are the decision's illustrative table.",
+    "he": "תעריף ממוצע באגורות לקוט\"ש. \"2026\" הוא בקשות שהוגשו עד 31 בדצמבר 2026; השנים הבאות לפי הטבלה להמחשה בהחלטה."
   },
   "xmin": 0,
   "xmax": 2,
@@ -15,8 +15,8 @@
     {
       "x": 0,
       "label": {
-        "en": "Today",
-        "he": "היום"
+        "en": "2026",
+        "he": "2026"
       }
     },
     {
@@ -132,8 +132,8 @@
     {
       "tone": "accent",
       "label": {
-        "en": "Tariff in force",
-        "he": "התעריף בתוקף"
+        "en": "2026 tariff",
+        "he": "תעריף 2026"
       }
     },
     {

@@ -11,7 +11,7 @@ const TONES = {'2026': 'accent', '2027h1': 'second', '2027h2': 'warm'};
 export const TEXT = {
  en: {
   title: 'Home rooftop solar payback calculator',
-  lead: 'Compare the standard tariff for applications filed by 31 December 2026, January–June 2027 and July–December 2027.',
+  lead: 'Compare the standard tariff for requests filed by 31 December 2026 (that window is now closed), January–June 2027 and July–December 2027.',
   formTitle: 'Your system',
   request: 'Application date',
   compare: 'Not filed yet / comparing dates',
@@ -74,6 +74,7 @@ export const TEXT = {
   agUnit: 'ag/kWh',
   kwh: 'kWh',
   inForce: 'In force',
+  closed: 'Requests filed in 2026',
   illustrative: 'Illustration',
   payFrom: 'Paid from ',
   cashTitle: 'Cumulative cash, from installation to tariff end',
@@ -124,7 +125,7 @@ export const TEXT = {
  },
  he: {
   title: 'מחשבון החזר השקעה למערכת סולארית ביתית',
-  lead: 'השוו בין התעריף הרגיל לבקשות שהוגשו עד 31 בדצמבר 2026, בינואר–יוני 2027 וביולי–דצמבר 2027.',
+  lead: 'השוו בין התעריף הרגיל לבקשות שהוגשו עד 31 בדצמבר 2026 (חלון זה כבר נסגר), בינואר–יוני 2027 וביולי–דצמבר 2027.',
   formTitle: 'המערכת שלכם',
   request: 'מועד הגשת בקשת החיבור',
   compare: 'טרם הוגשה / השוואת מועדים',
@@ -187,6 +188,7 @@ export const TEXT = {
   agUnit: 'אג׳ לקוט״ש',
   kwh: 'קוט״ש',
   inForce: 'בתוקף',
+  closed: 'לבקשות שהוגשו ב־2026',
   illustrative: 'להמחשה',
   payFrom: 'תשלום מ־',
   cashTitle: 'מזומן מצטבר, מההתקנה ועד סוף התעריף',
@@ -303,7 +305,7 @@ function figuresChart(calc, lang) {
   const c = r.cohort, tn = TONES[c.id] || 'context', end = r.flow.end;
   const netNote = surplus ? `${t.receipts}: ${fmtMoney(r.receipts1, lang)} · ${t.savings}: ${fmtMoney(r.savings1, lang)}` : `${t.receipts}: ${fmtMoney(r.receipts1, lang)}`;
   groups.push({label: L(c.label, lang), items: [
-   {value: agorot(c, lang), unit: t.agUnit, label: t.tariff, tone: tn, note: `${c.status === 'in-force' ? t.inForce : t.illustrative} · ${t.payFrom}${fmtDate(r.flow.start, lang)}`},
+   {value: agorot(c, lang), unit: t.agUnit, label: t.tariff, tone: tn, note: `${c.status === 'in-force' ? t.inForce : c.status === 'closed' ? t.closed : t.illustrative} · ${t.payFrom}${fmtDate(r.flow.start, lang)}`},
    {value: fmtMoney(r.net1, lang), label: t.net, tone: tn, note: netNote},
    {value: fmtYears(r.simplePayback, lang), label: t.simple, tone: tn, note: t.simpleNote},
    {value: fmtYears(r.payback, lang), label: t.cumulative, tone: tn, note: t.cumulativeNote},

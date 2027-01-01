@@ -259,6 +259,36 @@
       }
     },
     {
+      "id": "r173-01",
+      "date": "2026-12-31",
+      "time": null,
+      "event": {
+        "en": "last date for a distributor's answer for pilot agrivoltaic plants",
+        "he": "מועד אחרון לקבלת תשובת מחלק למתקני חלוץ אגרו־וולטאיים"
+      },
+      "issuer": {
+        "en": "Electricity Authority",
+        "he": "רשות החשמל"
+      },
+      "reference": "73005",
+      "scope": {
+        "en": "Pilot agrivoltaic plants approved by the joint committee of the energy and agriculture chief scientists, up to 100 MW in total",
+        "he": "מתקני חלוץ אגרו־וולטאיים שאישרה הוועדה המשותפת של המדענים הראשיים במשרדי האנרגיה והחקלאות, עד 100 מגה־ואט במצטבר"
+      },
+      "sourceUrl": "https://www.gov.il/BlobFolder/policy/73005/he/Files_Hachlatot_73005.pdf",
+      "sourceSection": "operative clause 2",
+      "checkedDate": "2026-12-29",
+      "status": {
+        "en": "Regulatory milestone",
+        "he": "אבן דרך רגולטורית"
+      },
+      "notes": {
+        "en": "Hour not specified. SPFI found no extension by 29 December; confirm with the distributor.",
+        "he": "השעה לא צוינה. עד 29 בדצמבר SPFI לא מצאה הארכה; יש לאמת מול המחלק."
+      },
+      "operative": true
+    },
+    {
       "id": "r97-09",
       "date": "2027-01-01",
       "time": null,
