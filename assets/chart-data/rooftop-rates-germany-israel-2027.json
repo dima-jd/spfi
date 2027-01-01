@@ -6,12 +6,12 @@
     "he": "כמה מקבל קילוואט־שעה מהגג: גרמניה וישראל"
   },
   "subtitle": {
-    "en": "Euro cents per kWh. Israeli rates converted at €1 = ₪3.6033 (ECB, 17 Dec 2026). Israel's 2027 and 2030 figures are from the illustrative table in decision 75705.",
-    "he": "סנט אירו לקילוואט־שעה. התעריפים הישראליים הומרו לפי אירו = 3.6033 ש\"ח (הבנק המרכזי האירופי, 17 בדצמבר 2026). הנתונים הישראליים ל־2027 ול־2030 לקוחים מהטבלה להמחשה בהחלטה 75705."
+    "en": "Euro cents per kWh. Israeli rates converted at €1 = ₪3.6033 (ECB, 17 Dec 2026). Israel's 2027 and 2030 figures are from the illustrative table in decision 75705. Germany's figures are the statutory amounts; payment awaits EU state-aid approval.",
+    "he": "סנט אירו לקילוואט־שעה. התעריפים הישראליים הומרו לפי אירו = 3.6033 ש\"ח (הבנק המרכזי האירופי, 17 בדצמבר 2026). הנתונים הישראליים ל־2027 ול־2030 לקוחים מהטבלה להמחשה בהחלטה 75705. הנתונים הגרמניים הם הסכומים הקבועים בחוק; התשלום ממתין לאישור הסיוע הממשלתי של האיחוד האירופי."
   },
   "note": {
     "en": "Germany pays 20 years from start-up; Israel pays 26 years for 2026 requests, and until the end of 2048 for requests from 2027. Germany's 2030 rate is before its 1% half-yearly cuts. Israeli 100 kW figures are averages across tariff steps. Germany pays only for power fed into the grid. Converted at €1 = ₪3.6033 (ECB reference rate, 17 Dec 2026). Germany's new rates still need EU state-aid approval, and from August 2027 fall 1% every six months for new systems.",
-    "he": "גרמניה משלמת 20 שנה מההפעלה; ישראל משלמת 26 שנה לבקשות 2026, ועד סוף 2048 לבקשות מ־2027. התעריף הגרמני ל־2030 הוא לפני ההפחתות של 1% כל חצי שנה. הנתונים הישראליים לגג 100 קילוואט הם ממוצע של מדרגות התעריף. גרמניה משלמת רק על חשמל שמוזן לרשת."
+    "he": "גרמניה משלמת 20 שנה מההפעלה; ישראל משלמת 26 שנה לבקשות 2026, ועד סוף 2048 לבקשות מ־2027. התעריף הגרמני ל־2030 הוא לפני ההפחתות של 1% כל חצי שנה. הנתונים הישראליים לגג 100 קילוואט הם ממוצע של מדרגות התעריף. גרמניה משלמת רק על חשמל שמוזן לרשת. המרה לפי אירו = 3.6033 ש\"ח (השער היציג של הבנק המרכזי האירופי, 17 בדצמבר 2026). התעריפים החדשים בגרמניה עדיין טעונים אישור סיוע ממשלתי של האיחוד האירופי, ומאוגוסט 2027 הם יורדים ב־1% כל חצי שנה למערכות חדשות."
   },
   "caption": {
     "en": "What a rooftop kilowatt-hour earns in Germany and in Israel, in euro cents. Israel's figures from 2027 are from the illustrative table in decision 75705.",
@@ -19,7 +19,7 @@
   },
   "alt": {
     "en": "Bar chart in euro cents per kWh: Germany up to 10 kW until 31 Dec 2026 7.7; Germany under 20 kW 7.0 in 2027 and 6.0 in 2030; Israel up to 15 kW, 2026 requests 13.3; Israel decision 75705 15 kW roof 12.8 in early 2027 and 11.2 in 2030; Israel 100 kW roof, 2026 requests 10.8; Israel decision 75705 100 kW roof 10.4 in early 2027 and 9.0 in 2030.",
-    "he": "תרשים עמודות בסנט אירו לקילוואט־שעה: גרמניה עד 10 קילוואט עד 31 בדצמבר 2026 7.7; גרמניה עד 20 קילוואט 7.0 ב־2027 ו־6.0 ב־2030; ישראל עד 15 קילוואט, בקשות 2026 13.3; ישראל החלטה 75705 גג 15 קילוואט 12.8 בתחילת 2027 ו־11.2 ב־2030; ישראל גג 100 קילוואט, בקשות 2026 10.8; ישראל החלטה 75705 גג 100 קילוואט 10.4 בתחילת 2027 ו־9.0 ב־2030."
+    "he": "תרשים עמודות בסנט אירו לקילוואט־שעה: גרמניה עד 10 קילוואט עד 31 בדצמבר 2026 7.7; גרמניה פחות מ־20 קילוואט 7.0 ב־2027 ו־6.0 ב־2030; ישראל עד 15 קילוואט, בקשות 2026 13.3; ישראל החלטה 75705 גג 15 קילוואט 12.8 בתחילת 2027 ו־11.2 ב־2030; ישראל גג 100 קילוואט, בקשות 2026 10.8; ישראל החלטה 75705 גג 100 קילוואט 10.4 בתחילת 2027 ו־9.0 ב־2030."
   },
   "sources": [
     {
@@ -61,21 +61,21 @@
           "7.0",
           "25.2",
           "20 years",
-          "adopted"
+          "Enacted; payment subject to EU approval"
         ],
         [
           "Germany, under 20 kW, 2029",
           "6.5",
           "23.4",
           "20 years",
-          "adopted"
+          "Enacted; payment subject to EU approval"
         ],
         [
           "Germany, under 20 kW, 2030",
           "6.0",
           "21.6",
           "20 years",
-          "adopted"
+          "Enacted; payment subject to EU approval"
         ],
         [
           "Israel, up to 15 kW, 2026 requests",
@@ -129,25 +129,25 @@
           "עד 31 בדצמבר 2026"
         ],
         [
-          "גרמניה, עד 20 קילוואט, 2027-28",
+          "גרמניה, פחות מ־20 קילוואט, 2027-28",
           "7.0",
           "25.2",
           "20 שנה",
-          "אושר"
+          "נחקק; התשלום כפוף לאישור האיחוד האירופי"
         ],
         [
-          "גרמניה, עד 20 קילוואט, 2029",
+          "גרמניה, פחות מ־20 קילוואט, 2029",
           "6.5",
           "23.4",
           "20 שנה",
-          "אושר"
+          "נחקק; התשלום כפוף לאישור האיחוד האירופי"
         ],
         [
-          "גרמניה, עד 20 קילוואט, 2030",
+          "גרמניה, פחות מ־20 קילוואט, 2030",
           "6.0",
           "21.6",
           "20 שנה",
-          "אושר"
+          "נחקק; התשלום כפוף לאישור האיחוד האירופי"
         ],
         [
           "ישראל, עד 15 קילוואט, בקשות 2026",
