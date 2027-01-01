@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.1",
+ "version": "2027-01-01.1",
  "checkedAt": "2026-12-29",
  "timezone": "Asia/Jerusalem",
  "unit": "agorot/kWh",
@@ -11,24 +11,39 @@
  "cohorts": [
   {
    "id": "2026",
-   "label": {"en": "Filed by 31 Dec 2026", "he": "הוגשה עד 31 בדצמבר 2026"},
+   "label": {
+    "en": "Filed by 31 Dec 2026",
+    "he": "הוגשה עד 31 בדצמבר 2026"
+   },
    "requestFrom": "2025-02-01",
    "requestTo": "2026-12-31",
    "baseAgorot": 48,
    "multiplier": 1,
    "agorot": 48,
-   "status": "in-force",
-   "statusNote": {"en": "Rate in force under decision 70103.", "he": "התעריף שבתוקף לפי החלטה 70103."},
-   "end": {"rule": "years-from-distributor-answer", "years": 26},
+   "status": "closed",
+   "statusNote": {
+    "en": "Rate under decision 70103 for requests filed by 31 December 2026. The window is closed; shown for requests already filed and for comparison.",
+    "he": "התעריף לפי החלטה 70103 לבקשות שהוגשו עד 31 בדצמבר 2026. החלון נסגר; מוצג לבקשות שכבר הוגשו ולהשוואה."
+   },
+   "end": {
+    "rule": "years-from-distributor-answer",
+    "years": 26
+   },
    "citation": {
     "url": "https://www.gov.il/BlobFolder/policy/70103/he/Files_Hachlatot_70103.pdf",
-    "name": {"en": "Electricity Authority, decision 70103 (13 Jan 2025): tariff table and annex (48 agorot up to 15 kW); note 8 (26 years from the distributor's answer)", "he": "רשות החשמל, החלטה 70103 (13 בינואר 2025): טבלת התעריפים והנספח (48 אגורות עד 15 קילוואט); ביאור 8 (26 שנים מקבלת תשובת המחלק)"}
+    "name": {
+     "en": "Electricity Authority, decision 70103 (13 Jan 2025): tariff table and annex (48 agorot up to 15 kW); note 8 (26 years from the distributor's answer)",
+     "he": "רשות החשמל, החלטה 70103 (13 בינואר 2025): טבלת התעריפים והנספח (48 אגורות עד 15 קילוואט); ביאור 8 (26 שנים מקבלת תשובת המחלק)"
+    }
    },
    "checkedAt": "2026-12-29"
   },
   {
    "id": "2027h1",
-   "label": {"en": "Filed Jan–Jun 2027", "he": "הוגשה בינואר–יוני 2027"},
+   "label": {
+    "en": "Filed Jan–Jun 2027",
+    "he": "הוגשה בינואר–יוני 2027"
+   },
    "requestFrom": "2027-01-01",
    "requestTo": "2027-06-30",
    "baseAgorot": 48,
@@ -36,17 +51,29 @@
    "agorot": 46.0224,
    "displayAgorot": "46.02",
    "status": "illustrative",
-   "statusNote": {"en": "The decision's own table calls this rate illustrative. The binding rate comes from its formula and the distributor's answer.", "he": "הטבלה שבהחלטה מגדירה תעריף זה כהמחשה. התעריף המחייב נקבע לפי הנוסחה שבהחלטה ותשובת המחלק."},
-   "end": {"rule": "fixed-date", "date": "2048-12-31"},
+   "statusNote": {
+    "en": "The decision's own table calls this rate illustrative. The binding rate comes from its formula and the distributor's answer.",
+    "he": "הטבלה שבהחלטה מגדירה תעריף זה כהמחשה. התעריף המחייב נקבע לפי הנוסחה שבהחלטה ותשובת המחלק."
+   },
+   "end": {
+    "rule": "fixed-date",
+    "date": "2048-12-31"
+   },
    "citation": {
     "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
-    "name": {"en": "Electricity Authority, decision 75705 (16 Dec 2026): paras 4 and 7 (requests from 1 Jan 2027, illustrative table), para 9 (paid to the end of 2048), para 10 (first-quarter answers corrected by 1 Apr 2027), schedule 5-6.7 (base 48, factor 0.9588)", "he": "רשות החשמל, החלטה 75705 (16 בדצמבר 2026): סעיפים 4 ו־7 (בקשות מ־1 בינואר 2027, טבלה להמחשה), סעיף 9 (תשלום עד סוף 2048), סעיף 10 (תשובות ברבעון הראשון יתוקנו עד 1 באפריל 2027), נספח 5-6.7 (בסיס 48, מקדם 0.9588)"}
+    "name": {
+     "en": "Electricity Authority, decision 75705 (16 Dec 2026): paras 4 and 7 (requests from 1 Jan 2027, illustrative table), para 9 (paid to the end of 2048), para 10 (first-quarter answers corrected by 1 Apr 2027), schedule 5-6.7 (base 48, factor 0.9588)",
+     "he": "רשות החשמל, החלטה 75705 (16 בדצמבר 2026): סעיפים 4 ו־7 (בקשות מ־1 בינואר 2027, טבלה להמחשה), סעיף 9 (תשלום עד סוף 2048), סעיף 10 (תשובות ברבעון הראשון יתוקנו עד 1 באפריל 2027), נספח 5-6.7 (בסיס 48, מקדם 0.9588)"
+    }
    },
    "checkedAt": "2026-12-29"
   },
   {
    "id": "2027h2",
-   "label": {"en": "Filed Jul–Dec 2027", "he": "הוגשה ביולי–דצמבר 2027"},
+   "label": {
+    "en": "Filed Jul–Dec 2027",
+    "he": "הוגשה ביולי–דצמבר 2027"
+   },
    "requestFrom": "2027-07-01",
    "requestTo": "2027-12-31",
    "baseAgorot": 48,
@@ -54,17 +81,32 @@
    "agorot": 44.0448,
    "displayAgorot": "44.04",
    "status": "illustrative",
-   "statusNote": {"en": "The decision's own table calls this rate illustrative. The binding rate comes from its formula and the distributor's answer.", "he": "הטבלה שבהחלטה מגדירה תעריף זה כהמחשה. התעריף המחייב נקבע לפי הנוסחה שבהחלטה ותשובת המחלק."},
-   "end": {"rule": "fixed-date", "date": "2048-12-31"},
+   "statusNote": {
+    "en": "The decision's own table calls this rate illustrative. The binding rate comes from its formula and the distributor's answer.",
+    "he": "הטבלה שבהחלטה מגדירה תעריף זה כהמחשה. התעריף המחייב נקבע לפי הנוסחה שבהחלטה ותשובת המחלק."
+   },
+   "end": {
+    "rule": "fixed-date",
+    "date": "2048-12-31"
+   },
    "citation": {
     "url": "https://www.gov.il/BlobFolder/policy/75705/he/Files_Hachlatot_75705.pdf",
-    "name": {"en": "Electricity Authority, decision 75705 (16 Dec 2026): paras 4, 7 and 9, schedule 5-6.7 (base 48, factor 0.9176)", "he": "רשות החשמל, החלטה 75705 (16 בדצמבר 2026): סעיפים 4, 7 ו־9, נספח 5-6.7 (בסיס 48, מקדם 0.9176)"}
+    "name": {
+     "en": "Electricity Authority, decision 75705 (16 Dec 2026): paras 4, 7 and 9, schedule 5-6.7 (base 48, factor 0.9176)",
+     "he": "רשות החשמל, החלטה 75705 (16 בדצמבר 2026): סעיפים 4, 7 ו־9, נספח 5-6.7 (בסיס 48, מקדם 0.9176)"
+    }
    },
    "checkedAt": "2026-12-29"
   }
  ],
  "notes": [
-  {"en": "Rates are fixed for each plant once awarded. The 3% yearly cut and the dollar and euro link in decision 75705 change the rate for later filing periods, not for a plant already paid.", "he": "התעריף קבוע לכל מתקן מרגע שנקבע לו. הקיצוץ של 3% בשנה וההצמדה לדולר וליורו שבהחלטה 75705 משנים את התעריף לתקופות הגשה מאוחרות יותר, ולא למתקן שכבר מקבל תשלום."},
-  {"en": "Decision 75705 says some distributor answers in the first quarter of 2027 may show the old rates and will be corrected by 1 April 2027.", "he": "לפי החלטה 75705, חלק מתשובות המחלק ברבעון הראשון של 2027 עשויות להציג את התעריפים הישנים, והן יתוקנו עד 1 באפריל 2027."}
+  {
+   "en": "Rates are fixed for each plant once awarded. The 3% yearly cut and the dollar and euro link in decision 75705 change the rate for later filing periods, not for a plant already paid.",
+   "he": "התעריף קבוע לכל מתקן מרגע שנקבע לו. הקיצוץ של 3% בשנה וההצמדה לדולר וליורו שבהחלטה 75705 משנים את התעריף לתקופות הגשה מאוחרות יותר, ולא למתקן שכבר מקבל תשלום."
+  },
+  {
+   "en": "Decision 75705 says some distributor answers in the first quarter of 2027 may show the old rates and will be corrected by 1 April 2027.",
+   "he": "לפי החלטה 75705, חלק מתשובות המחלק ברבעון הראשון של 2027 עשויות להציג את התעריפים הישנים, והן יתוקנו עד 1 באפריל 2027."
+  }
  ]
 }
