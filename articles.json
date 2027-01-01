@@ -9113,7 +9113,7 @@
         "Battery prices were already rising. BloombergNEF's survey of 1 December put the average battery pack at $117 per kWh in 2026, up 5% in real terms, and the average stationary storage rack at $89 per kWh, up 23%. It named China's lower export rebates among the causes, alongside tight cell supply and dearer raw materials. \"The global average price no longer tells the full story,\" said Evelina Stoikou, who leads BNEF's solar and battery supply chain team. BNEF expects a fall in 2027.",
         "For an Israeli household the change touches the business case, not backup. Backup in an outage has a value of its own whatever the tariff; what goes is the extra income. The government's undated guide put a home backup system of 8 to 12 kWh at NIS 27,000 to 42,000 installed.",
         "Israel's exposure is large. By UN Comtrade data, China supplied 71% of the value of Israel's lithium-ion battery imports in 2025, $245 million of $345 million, down from 81% in 2024. That code covers batteries for every use, not only homes. How much of the lost 6% reaches an Israeli buyer depends on the importer, the exchange rate and competition; SPFI found no Israeli price series that would show it.",
-        "What SPFI concludes: from 1 January a new home battery in Israel has to pay its way on self-use and backup alone, and it may cost more. Ask for a separate battery quote and check your registration date with the distributor.",
+        "What SPFI concludes: from 1 January 2027 a new home battery in Israel no longer gets the supplementary tariff for power fed to the grid at peak hours, so it has to pay its way on self-use, backup and any other payment route that applies to it, and it may cost more. Ask for a separate battery quote and check your registration date with the distributor.",
         "What SPFI does not know yet: what share of home batteries sold in Israel come from China; how importers will price after 1 January; and how much the storage payment was worth to a typical home system."
       ],
       "he": [
@@ -9122,7 +9122,7 @@
         "מחירי הסוללות כבר עלו. הסקר של BloombergNEF מ־1 בדצמבר העמיד את מחיר מארז הסוללות הממוצע על 117 דולר לקוט״ש ב־2026, עלייה ריאלית של 5%, ואת מחיר מסד האגירה הנייחת הממוצע על 89 דולר לקוט״ש, עלייה של 23%. הסקר מונה את הקיצוץ בהחזרי היצוא של סין בין הגורמים, לצד היצע הדוק של תאים וחומרי גלם יקרים יותר. \"המחיר הממוצע העולמי כבר לא מספר את כל הסיפור\", אמרה אוולינה סטויקו, שמובילה את צוות שרשרת האספקה הסולארית והסוללות ב־BNEF (בתרגום SPFI). BNEF צופה ירידה ב־2027.",
         "למשק בית בישראל השינוי נוגע לכדאיות, לא לגיבוי. לגיבוי בהפסקת חשמל יש ערך משלו בלי קשר לתעריף; מה שנעלם הוא ההכנסה הנוספת. המדריך הממשלתי, שאין בו תאריך, העריך מערכת גיבוי ביתית של 8 עד 12 קוט״ש ב־27,000 עד 42,000 ש״ח כולל התקנה.",
         "החשיפה של ישראל גדולה. לפי נתוני UN Comtrade, סין סיפקה ב־2025 כ־71% מערך יבוא סוללות הליתיום־יון לישראל, 245 מיליון דולר מתוך 345 מיליון, לעומת 81% ב־2024. הקוד הזה כולל סוללות לכל שימוש, לא רק לבתים. כמה מה־6% שסין הפסיקה להחזיר יגיעו לקונה ישראלי תלוי ביבואן, בשער החליפין ובתחרות; SPFI לא מצאה סדרת מחירים ישראלית שתראה זאת.",
-        "המסקנה של SPFI: מ־1 בינואר סוללה ביתית חדשה בישראל צריכה להצדיק את עצמה בצריכה עצמית ובגיבוי בלבד, וייתכן שתעלה יותר. כדאי לבקש הצעת מחיר נפרדת לסוללה ולברר עם המחלק מה מועד הרישום שלכם.",
+        "המסקנה של SPFI: מ־1 בינואר 2027 סוללה ביתית חדשה בישראל כבר לא מקבלת את התעריף המשלים על חשמל שמוזרם לרשת בשעות הפסגה, ולכן היא צריכה להצדיק את עצמה בצריכה עצמית, בגיבוי ובכל מסלול תשלום אחר שחל עליה, וייתכן שתעלה יותר. כדאי לבקש הצעת מחיר נפרדת לסוללה ולברר עם המחלק מה מועד הרישום שלכם.",
         "מה SPFI עוד לא יודעת: איזה חלק מהסוללות הביתיות שנמכרות בישראל מגיע מסין; איך יתמחרו היבואנים אחרי 1 בינואר; וכמה היה שווה התשלום על אגירה למערכת ביתית טיפוסית."
       ]
     },
@@ -12276,7 +12276,7 @@
       },
       {
         "url": "https://spfi.co.il/en/article-rooftop-rates-germany-israel-2027/",
-        "name": "SPFI — Germany fixes 7 cents for small roofs; Israel pays about twice that, for now, 19 Dec 2026"
+        "name": "SPFI — 2027 rooftop tariffs: comparing Germany and Israel, 19 Dec 2026"
       }
     ],
     "glossary": [
@@ -17833,8 +17833,8 @@
     "id": "rooftop-rates-germany-israel-2027",
     "topic": "industry",
     "title": {
-      "en": "Germany fixes 7 cents for small roofs; Israel pays about twice that, for now",
-      "he": "גרמניה קבעה 7 סנט לגגות קטנים; ישראל משלמת בערך פי שניים, בינתיים"
+      "en": "2027 rooftop tariffs: comparing Germany and Israel",
+      "he": "תעריפי הגגות ל־2027: השוואה בין גרמניה לישראל"
     },
     "excerpt": {
       "en": "Germany's new EEG sets 7 euro cents per kWh for small rooftop systems in 2027, falling to 6 cents in 2030, once the EU approves its new payments. The illustrative table in Israel's final decision gives a 15 kW home roof 46.02 agorot, about 12.8 cents, for requests in the first half of 2027 and 40.20 agorot, about 11.2 cents, in 2030; the binding rates come from a formula. SPFI compared the two like for like.",
@@ -17940,7 +17940,7 @@
       }
     ],
     "seoTitle": {
-      "en": "Germany fixes 7 cents for small roofs; Israel pays about twice that, for now",
+      "en": "2027 rooftop tariffs: comparing Germany and Israel",
       "he": "תעריפי גגות סולאריים בגרמניה ובישראל ב־2027"
     }
   },
@@ -17948,8 +17948,8 @@
     "id": "rooftop-solar-31-december-request-2026-rate",
     "topic": "industry",
     "title": {
-      "en": "Rooftop solar in Israel: why the 31 December filing date matters",
-      "he": "סולארי על הגג בישראל: למה חשוב מועד ההגשה של 31 בדצמבר"
+      "en": "Rooftop solar in Israel: what the 31 December 2026 filing date decides",
+      "he": "סולארי על הגג בישראל: מה נקבע לפי מועד ההגשה של 31 בדצמבר 2026"
     },
     "excerpt": {
       "en": "The new rooftop rules apply only to connection requests filed from 1 January 2027. A request filed by 31 December 2026 keeps the 2026 rate, 48 agorot per kWh for a home roof, against about 46 in early 2027. A quote from an installer is not a filed request.",
@@ -17957,18 +17957,18 @@
     },
     "body": {
       "en": [
-        "For solar on a roof in Israel, 31 December 2026 was the date in the new rules that mattered. The Electricity Authority's decision 75705, adopted on 16 December, changes what new low-voltage solar systems are paid, and it says the changes apply only to connection requests filed after 1 January 2027. A request filed by 31 December 2026 stays under the 2026 rules.",
+        "For solar on a roof in Israel, 31 December 2026 was the date in the new rules that mattered. The Electricity Authority's decision 75705, adopted on 16 December, changes what new low-voltage solar systems are paid. It sets 1 January 2027 as its start date and applies to connection requests filed after that day, while its explanatory notes say registration under the new rules opens on 1 January. A request filed by 31 December 2026 stays under the 2026 rules. For a request filed on 1 January itself, ask the distributor which rules apply; SPFI has not seen the decision's text in the official Gazette.",
         "For a home roof the difference is a few agorot. Under decision 70103, systems up to 15 kW whose connection request was filed in 2026 are paid 48 agorot per kWh. The new decision's own table, which it calls illustrative, gives a 15 kW roof 46.02 agorot for requests in the first half of 2027 and 44.04 in the second half, about 4% and 8% less. The binding new rates come from a formula, so the final 2027 numbers may differ a little.",
-        "For a battery the date matters more. The decision says new low-voltage systems with storage that register with the distributor from 1 January 2027 no longer get the extra payment for storage, and that systems registered earlier keep it. Here the decision speaks of registration with the distributor, not of a filed request, so anyone adding a battery should ask the distributor which date counts for them.",
-        "Some things do not end on 31 December. The urban premium for roofs in cities stays open to connection requests filed from 2027 to the end of 2031, under a separate decision, 75704. And the contest for scarce room on the local line starts only on 1 January 2028.",
+        "For a battery the date matters more. The decision does not extend the supplementary tariff, the extra payment for power that solar-plus-storage systems feed into the grid at peak hours, to new low-voltage systems that register with the distributor from 1 January 2027; systems registered earlier keep it for their whole tariff period. Here the decision speaks of registration with the distributor, not of a filed request, so anyone adding a battery should ask the distributor which date counts for them.",
+        "Some things did not end on 31 December. Under a separate decision, 75704, the urban premium for roofs in cities stays open to requests for solar, including solar with storage, filed from 2027 to the end of 2031, and is paid until the end of 2037 at the latest; new standalone batteries are not included. And the contest for scarce room on the local line starts only on 1 January 2028.",
         "In SPFI's reading, the date refers to a connection request actually filed with the electricity distributor, not to an installer's quote or a signed contract. The decision also warns that some distributor replies in the first quarter of 2027 may still show the old rates because of changes to their systems, and that these will be corrected by 1 April 2027. A reply that shows 48 agorot to a request filed in January is not a promise of the old rate.",
         "What SPFI does not know yet: whether a request filed by 31 December 2026 but completed in January keeps the 2026 rate, how long a 2026 request stays valid if the system is not built, and how many requests were filed before the deadline."
       ],
       "he": [
-        "לסולארי על גג בישראל, 31 בדצמבר 2026 היה המועד החשוב בכללים החדשים. החלטה 75705 של רשות החשמל, שהתקבלה ב־16 בדצמבר, משנה את התשלום למערכות סולאריות חדשות במתח נמוך, ולפיה השינויים חלים רק על בקשות חיבור שיוגשו לאחר 1 בינואר 2027. בקשה שהוגשה עד 31 בדצמבר 2026 נשארת בכללי 2026.",
+        "לסולארי על גג בישראל, 31 בדצמבר 2026 היה המועד החשוב בכללים החדשים. החלטה 75705 של רשות החשמל, שהתקבלה ב־16 בדצמבר, משנה את התשלום למערכות סולאריות חדשות במתח נמוך. היא קובעת את 1 בינואר 2027 כיום התחילה וחלה על בקשות חיבור שיוגשו לאחר יום זה, ובדברי ההסבר שלה נכתב שהרישום לכללים החדשים נפתח ב־1 בינואר. בקשה שהוגשה עד 31 בדצמבר 2026 נשארת בכללי 2026. על בקשה שהוגשה ב־1 בינואר עצמו כדאי לברר עם המחלק אילו כללים חלים; SPFI לא ראתה את נוסח ההחלטה ברשומות.",
         "לגג ביתי ההפרש הוא כמה אגורות. לפי החלטה 70103, מערכות עד 15 קילו־ואט שבקשת החיבור שלהן הוגשה ב־2026 מקבלות 48 אגורות לקוט\"ש. הטבלה של ההחלטה החדשה, שהיא מגדירה כהמחשה, נותנת לגג של 15 קילו־ואט 46.02 אגורות לבקשות במחצית הראשונה של 2027 ו־44.04 במחצית השנייה, כ־4% ו־8% פחות. התעריפים המחייבים נקבעים לפי נוסחה, ולכן המספרים הסופיים ל־2027 עשויים להיות שונים מעט.",
-        "לסוללה המועד חשוב יותר. לפי ההחלטה, מערכות חדשות במתח נמוך עם אגירה שיירשמו אצל המחלק מ־1 בינואר 2027 לא יקבלו עוד את התשלום הנוסף על אגירה, ומערכות שנרשמו קודם שומרות עליו. כאן ההחלטה מדברת על רישום אצל המחלק ולא על בקשה שהוגשה, ולכן מי שמוסיף סוללה צריך לברר עם המחלק איזה מועד קובע לגביו.",
-        "חלק מהדברים לא נגמרים ב־31 בדצמבר. הפרמיה האורבנית לגגות בערים נשארת פתוחה לבקשות חיבור שיוגשו מ־2027 ועד סוף 2031, לפי החלטה נפרדת, 75704. והתחרות על מקום פנוי בקו המקומי מתחילה רק ב־1 בינואר 2028.",
+        "לסוללה המועד חשוב יותר. ההחלטה לא מאריכה את התעריף המשלים, התשלום הנוסף על חשמל שמערכות סולאריות עם אגירה מזרימות לרשת בשעות הפסגה, למערכות חדשות במתח נמוך שיירשמו אצל המחלק מ־1 בינואר 2027; מערכות שנרשמו קודם שומרות עליו לכל תקופת התעריף. כאן ההחלטה מדברת על רישום אצל המחלק ולא על בקשה שהוגשה, ולכן מי שמוסיף סוללה צריך לברר עם המחלק איזה מועד קובע לגביו.",
+        "חלק מהדברים לא נגמרו ב־31 בדצמבר. לפי החלטה נפרדת, 75704, הפרמיה האורבנית לגגות בערים נשארת פתוחה לבקשות למתקנים סולאריים, כולל סולארי עם אגירה, שיוגשו מ־2027 ועד סוף 2031, ומשולמת עד סוף 2037 לכל המאוחר; מתקני אגירה עצמאיים חדשים אינם כלולים. והתחרות על מקום פנוי בקו המקומי מתחילה רק ב־1 בינואר 2028.",
         "בקריאה של SPFI, המועד מתייחס לבקשת חיבור שהוגשה בפועל למחלק החשמל, ולא להצעת מחיר של מתקין או לחוזה חתום. ההחלטה גם מזהירה שחלק מתשובות המחלק ברבעון הראשון של 2027 עלולות עדיין להציג את התעריפים הישנים בגלל שינויים במערכות, ושהן יתוקנו עד 1 באפריל 2027. תשובה שמציגה 48 אגורות לבקשה שהוגשה בינואר אינה הבטחה לתעריף הישן.",
         "מה SPFI עוד לא יודעת: האם בקשה שהוגשה עד 31 בדצמבר 2026 אבל הושלמה בינואר שומרת על תעריף 2026, כמה זמן בקשה מ־2026 נשארת בתוקף אם המערכת לא נבנית, וכמה בקשות הוגשו לפני המועד."
       ]
@@ -18167,7 +18167,7 @@
         "The proposal changes five things. It cuts the [[tariff|tariff]] by about 5% a year from 2027, in two steps during 2027. It links 40% of the rate to exchange rates, 20% to the dollar and 20% to the euro, because panels and inverters are imported. It shrinks the largest system that can take the tariff from 630 kW in 2027 to 520 in 2028, 410 in 2029 and 300 in 2030; larger systems would sell in the market. It ends payments for every new plant at the end of 2047, instead of after a fixed number of years. And from 1 January 2028 it replaces the queue for scarce room on a local line with a contest in which projects above 15 kW offer a discount on their tariff.",
         "The Authority's examples, which it marks as illustrations, show the direction. A 15 kW home roof would average 45.44 agorot per kWh for requests in the first half of 2027 and 36.77 in 2030. A 300 kW system would go from 33.97 to 27.49. The binding rates would come from a formula reset each year. Under decision 70103, which covers requests filed in 2026, the first 15 kW of a roof earns 48 agorot for 26 years.",
         "The year-end date mattered for three reasons. Connection requests filed by 31 December 2026 keep the 2026 tariff. Under the proposals, plants that get a distributor's answer before 1 January 2027 would keep the extra payment for storage attached to solar for their whole tariff period, and plants that join the urban premium by the end of 2026 would keep it until 2042, against 2037 for new entrants. The final decisions, 75705 and 75704, kept both protections, with the storage payment tied to registration with the distributor before 1 January 2027.",
-        "Readers who want more depth have three places to go. \"Who gets the last kilowatt on a crowded feeder?\" explains the contest from 2028. \"Germany fixes 7 cents for small roofs; Israel pays about twice that, for now\" compares the rates with Germany's new law. \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" is the practical guide for home owners.",
+        "Readers who want more depth have three places to go. \"Who gets the last kilowatt on a crowded feeder?\" explains the contest from 2028. \"2027 rooftop tariffs: comparing Germany and Israel\" compares the rates with Germany's new law. \"Solar on your roof in Israel: what applies in 2026 and what changes in 2027\" is the practical guide for home owners.",
         "What SPFI does not know yet: whether the Energy Minister acts on the request of six environmental groups, reported on 17 December, to suspend the cut; and how many requests were filed before the deadline."
       ],
       "he": [
@@ -18223,7 +18223,7 @@
       },
       {
         "url": "https://spfi.co.il/en/article-rooftop-rates-germany-israel-2027/",
-        "name": "SPFI — Germany fixes 7 cents for small roofs; Israel pays about twice that, for now, 19 Dec 2026"
+        "name": "SPFI — 2027 rooftop tariffs: comparing Germany and Israel, 19 Dec 2026"
       },
       {
         "url": "https://spfi.co.il/en/article-israel-rooftop-solar-government-help/",
@@ -25541,17 +25541,17 @@
     "id": "us-plug-in-solar-ten-states-new-york-veto",
     "topic": "industry",
     "title": {
-      "en": "US plug-in solar: ten states have laws, six are in force, and New York said no",
-      "he": "סולארי בתקע בארה״ב: לעשר מדינות יש חוק, בשש הוא כבר בתוקף, וניו יורק אמרה לא"
+      "en": "US plug-in solar: ten states have laws, start dates differ, and New York said no",
+      "he": "סולארי בתקע בארה״ב: לעשר מדינות יש חוק, מועדי התחילה שונים, וניו יורק אמרה לא"
     },
     "excerpt": {
-      "en": "Small solar kits that feed a home through a wall socket are becoming a legal category in the US. Ten states have passed laws, but only six are in force, and New York's governor vetoed the state's bill on 19 December.",
-      "he": "ערכות סולאריות קטנות שמזינות את הבית דרך שקע בקיר הופכות בארה״ב לקטגוריה חוקית. עשר מדינות חוקקו חוק, אבל רק בשש הוא בתוקף, ומושלת ניו יורק הטילה וטו על הצעת החוק של המדינה ב־19 בדצמבר."
+      "en": "Small solar kits that feed a home through a wall socket are becoming a legal category in the US. Ten states have passed laws. Six were in force in December, Virginia and California started on 1 January 2027, and New York's governor vetoed the state's bill on 19 December.",
+      "he": "ערכות סולאריות קטנות שמזינות את הבית דרך שקע בקיר הופכות בארה״ב לקטגוריה חוקית. עשר מדינות חוקקו חוק. בשש הוא היה בתוקף בדצמבר, וירג׳יניה וקליפורניה התחילו ב־1 בינואר 2027, ומושלת ניו יורק הטילה וטו על הצעת החוק של המדינה ב־19 בדצמבר."
     },
     "body": {
       "en": [
         "Plug-in solar, a kit of one or two panels that feeds a home through an ordinary wall socket, is turning into a legal category in the United States. Electrek counted ten states with laws on the books on 21 December, two days after New York's governor, Kathy Hochul, vetoed the state's SUNNY Act. Both chambers passed the bill in May. It would have allowed systems of up to 1,200 watts that are certified as a complete system. Hochul cited older building wiring and safety, Electrek and solar.com reported.",
-        "A bill that passed, a law that was signed and a law that is in force are three different things. Going by the state tracker of Bright Saver, a group that campaigns for these laws, and the state records SPFI could open, six states already have rules in force: Utah since 7 May 2025, Maryland and Vermont since 1 July 2026, Maine since 15 July 2026, Colorado since 12 August 2026 and Connecticut since 1 October 2026. Four more start in 2027: California, New Hampshire and Virginia were due to start on 1 January 2027, and New Jersey follows on 1 March. Washington, D.C. also has a law but is not a state, which is why some counts say ten and others eleven.",
+        "A bill that passed, a law that was signed and a law that is in force are three different things. Going by the state tracker of Bright Saver, a group that campaigns for these laws, and the state records SPFI could open, six states already have rules in force: Utah since 7 May 2025, Maryland and Vermont since 1 July 2026, Maine since 15 July 2026, Colorado since 12 August 2026 and Connecticut since 1 October 2026. Four more start in 2027: Virginia and California on 1 January 2027, Virginia with notice to the utility first; New Hampshire, reported to start on 1 January too, though SPFI could not confirm from the final law text whether part of it waits for a safety-standard certification; and New Jersey on 1 March. Washington, D.C. also has a law but is not a state, which is why some counts say ten and others eleven.",
         "Sources do not always agree on dates. Bright Saver gives 12 August 2026 for Colorado, and another tracker, SolarRoost, gives the same date for the main rules and 1 January 2027 for the parts on home-owner covenants and sales. A third, solcountry, lists Colorado as starting on 1 January 2027. SPFI uses the earlier date with that caveat.",
         "Starting does not always mean a household can plug in on that day. In New Hampshire, the City of Dover warned in September that use is not legal until the state's Department of Energy certifies a nationally recognised safety standard, after which the building code is amended. In Virginia, the law that starts on 1 January caps output at 1,200 watts per customer, requires a device certified by a recognised testing laboratory, and asks the customer to send the utility a notice before installing it. The utility has 15 days to answer.",
         "Update, 31 December 2026: Virginia's law takes effect on 1 January. A second section of it covers renters: a tenant may install a qualifying device on the outside of their home if the landlord owns more than four rental units in the state. The tenant has to give the landlord at least seven days' notice, with proof that the device meets the law and where it will go, and the landlord may set reasonable limits on size, place and manner. On 30 December PowerStead, a seller of plug-in kits, announced that it plans to sell in Virginia under the new law; that is a company's plan, not kits delivered.",
@@ -25561,7 +25561,7 @@
       ],
       "he": [
         "סולארי בתקע, ערכה של פאנל אחד או שניים שמזינה את הבית דרך שקע רגיל בקיר, הופך בארה״ב לקטגוריה חוקית. Electrek מנה ב־21 בדצמבר עשר מדינות שיש בהן חוק, יומיים אחרי שמושלת ניו יורק, קתי הוקול, הטילה וטו על הצעת חוק SUNNY של המדינה. שני בתי המחוקקים העבירו את הצעת החוק במאי. היא הייתה מתירה מערכות של עד 1,200 ואט שקיבלו אישור כמערכת שלמה. הוקול נימקה את הוטו בחיווט ישן בבניינים ובבטיחות, כך דיווחו Electrek ו־solar.com.",
-        "הצעת חוק שעברה, חוק שנחתם וחוק שנכנס לתוקף הם שלושה דברים שונים. לפי מעקב המדינות של Bright Saver, ארגון שפועל לקידום החוקים האלה, והרשומות של המדינות ש־SPFI הצליחה לפתוח, בשש מדינות הכללים כבר בתוקף: יוטה מאז 7 במאי 2025, מרילנד וורמונט מאז 1 ביולי 2026, מיין מאז 15 ביולי 2026, קולורדו מאז 12 באוגוסט 2026 וקונטיקט מאז 1 באוקטובר 2026. ארבע נוספות מתחילות ב־2027: בקליפורניה, בניו המפשייר ובווירג׳יניה נקבעה התחילה ל־1 בינואר 2027, ובניו ג׳רזי ל־1 במרץ. גם לוושינגטון הבירה יש חוק, אבל היא לא מדינה, ולכן יש ספירות שמגיעות לעשר ויש שמגיעות לאחת עשרה.",
+        "הצעת חוק שעברה, חוק שנחתם וחוק שנכנס לתוקף הם שלושה דברים שונים. לפי מעקב המדינות של Bright Saver, ארגון שפועל לקידום החוקים האלה, והרשומות של המדינות ש־SPFI הצליחה לפתוח, בשש מדינות הכללים כבר בתוקף: יוטה מאז 7 במאי 2025, מרילנד וורמונט מאז 1 ביולי 2026, מיין מאז 15 ביולי 2026, קולורדו מאז 12 באוגוסט 2026 וקונטיקט מאז 1 באוקטובר 2026. ארבע נוספות מתחילות ב־2027: וירג׳יניה וקליפורניה ב־1 בינואר 2027, בווירג׳יניה עם הודעה מוקדמת לחברת החשמל; ניו המפשייר, שעל פי הדיווחים מתחילה גם היא ב־1 בינואר, אבל SPFI לא הצליחה לאשר מנוסח החוק הסופי אם חלק ממנו ממתין לאישור של תקן בטיחות; וניו ג׳רזי ב־1 במרץ. גם לוושינגטון הבירה יש חוק, אבל היא לא מדינה, ולכן יש ספירות שמגיעות לעשר ויש שמגיעות לאחת עשרה.",
         "המקורות לא תמיד מסכימים על התאריכים. Bright Saver נותן לקולורדו את 12 באוגוסט 2026, ומעקב אחר, SolarRoost, נותן את אותו תאריך לכללים העיקריים ואת 1 בינואר 2027 לחלקים שעוסקים בהגבלות חוזיות החלות על בעלי בתים ובמכירה. מעקב שלישי, solcountry, מציין שקולורדו מתחילה ב־1 בינואר 2027. SPFI משתמשת בתאריך המוקדם, עם ההסתייגות הזו.",
         "כניסה לתוקף לא תמיד אומרת שמשק בית יכול לחבר ערכה באותו יום. בניו המפשייר הזהירה העיר דובר בספטמבר שהשימוש לא חוקי עד שמשרד האנרגיה של המדינה יאשר תקן בטיחות מוכר ברמה הלאומית, ורק אחר כך יתוקן חוק הבנייה. בווירג׳יניה, החוק שנכנס לתוקף ב־1 בינואר מגביל את ההספק ל־1,200 ואט לצרכן, דורש מכשיר שאושר במעבדת בדיקה מוכרת, ומחייב את הצרכן לשלוח לחברת החשמל הודעה לפני ההתקנה. לחברת החשמל יש 15 ימים להשיב.",
         "עדכון, 31 בדצמבר 2026: החוק בווירג׳יניה נכנס לתוקף ב־1 בינואר. סעיף נוסף בו עוסק בשוכרים: שוכר רשאי להתקין מכשיר שעומד בדרישות על החלק החיצוני של דירתו, אם בעל הדירה מחזיק ביותר מארבע יחידות להשכרה במדינה. השוכר צריך למסור לבעל הדירה הודעה לפחות שבעה ימים מראש, עם הוכחה שהמכשיר עומד בחוק ועם מיקום ההתקנה, ובעל הדירה רשאי לקבוע מגבלות סבירות על הגודל, המיקום ואופן ההצבה. ב־30 בדצמבר הודיעה PowerStead, שמוכרת ערכות בתקע, שהיא מתכננת למכור בווירג׳יניה לפי החוק החדש; זו תוכנית של חברה, לא ערכות שסופקו.",
@@ -25617,19 +25617,19 @@
         "id": "us-plug-in-solar-ten-states-new-york-veto-native-1",
         "afterParagraph": 2,
         "title": {
-          "en": "Ten states have plug-in solar laws; six are in force",
-          "he": "לעשר מדינות יש חוק לסולארי בתקע; בשש הוא בתוקף"
+          "en": "Ten states have plug-in solar laws; six were in force in December 2026",
+          "he": "לעשר מדינות יש חוק לסולארי בתקע; בשש הוא היה בתוקף בדצמבר 2026"
         },
         "kind": "status"
       }
     ],
     "seoTitle": {
-      "en": "US plug-in solar: ten state laws, six in force",
-      "he": "סולארי בתקע בארה״ב: עשרה חוקים, שישה בתוקף"
+      "en": "US plug-in solar: ten state laws, start dates differ",
+      "he": "סולארי בתקע בארה״ב: עשרה חוקים, מועדי תחילה שונים"
     },
     "seoDescription": {
-      "en": "Ten US states have passed plug-in solar laws, but only six are in force, and New York's governor vetoed the state's bill on 19 December.",
-      "he": "עשר מדינות בארה״ב חוקקו חוק לסולארי בתקע, אבל רק בשש הוא בתוקף, ומושלת ניו יורק הטילה וטו על הצעת החוק ב־19 בדצמבר."
+      "en": "Ten US states have passed plug-in solar laws. Six were in force in December, Virginia and California started on 1 January 2027, and New York's governor vetoed its bill on 19 December.",
+      "he": "עשר מדינות בארה״ב חוקקו חוק לסולארי בתקע. בשש הוא היה בתוקף בדצמבר, וירג׳יניה וקליפורניה התחילו ב־1 בינואר 2027, ומושלת ניו יורק הטילה וטו על הצעת החוק ב־19 בדצמבר."
     },
     "relatedPins": [
       "germany-plug-in-solar-israel-route"
