@@ -1460,6 +1460,160 @@
     ]
   },
   {
+    "id": "arava-solar-greenhouse-dryland-trackers",
+    "topic": "agripv",
+    "title": {
+      "en": "Two Arava experiments to watch: a solar greenhouse and trackers tested with Arizona",
+      "he": "שני ניסויים בערבה שכדאי לעקוב אחריהם: חממה סולארית ועוקבים שנבחנים עם אריזונה"
+    },
+    "excerpt": {
+      "en": "Central Arava R&D compares fully covered, 30% covered and open greenhouses. Southern Arava R&D and the University of Arizona test two tracking schedules from semi-arid to hyper-arid land. Both started in January 2026; neither has published results.",
+      "he": "מו״פ ערבה תיכונה משווה בין חממות מכוסות לגמרי, מכוסות ב־30% ופתוחות. מו״פ ערבה דרומית ואוניברסיטת אריזונה בוחנים שני משטרי מעקב, מאזור צחיח למחצה ועד צחיח קיצוני. שני הפרויקטים התחילו בינואר 2026; אף אחד מהם לא פרסם תוצאות."
+    },
+    "body": {
+      "en": [
+        "Two agrivoltaic projects that began in the Arava in January 2026 test questions the open-field debate leaves out. Both are listed by the Kasser Joint Institute, which publishes their aims but no results yet.",
+        "The Solar Greenhouse project, run at Central Arava R&D, compares three kinds of greenhouse: one fully covered with panels, one covered over 30% of its area and a control with no panels. The electricity can run the greenhouse's own irrigation, cooling, heating and ventilation. The project names the difficulty plainly: \"both crops and panels compete for sunlight and space.\" Its aim is to \"increase energy and agricultural yield per unit area\", generating most in the sunniest months, mid-April to October, without cutting the crop.",
+        "The Large Scale Agrivoltaics project joins Southern Arava R&D and the University of Arizona. Field trials in the Southern Arava and in Arizona, from semi-arid to hyper-arid conditions, test several crops under two tracking schedules: one that favours electricity and one that favours the crop. They measure microclimate, building and running costs, energy and crop performance.",
+        "Both build on an earlier Arava and Arizona project that ran from 2020 to 2024, with Greg Barron-Gafford of the University of Arizona and Tali Zohar of the Arava. The institute says it found that shade reduced evaporation and helped yields in heat, and that the crops cooled the panels. Its page gives no figures.",
+        "The comparison fills a gap. SPFI's story on REGACE greenhouses found solar measured inside greenhouses at Kafr Qara, in Greece and at Zemer, but not full, partial and no cover side by side in the desert. The tracker trial asks the question Israel's rules will face: who decides, hour by hour, whether a field serves the grid or the crop.",
+        "What SPFI concludes: these are designs, not results. The two settings to watch are the 30% cover and the crop-first tracking schedule, because both are levers that Israel's agrivoltaic rules could set.",
+        "What SPFI does not know yet: which crops are grown; the size of each greenhouse and field; who funds the work; when the first results will be published; and whether the data will be open."
+      ],
+      "he": [
+        "שני פרויקטים אגרו־וולטאיים שהתחילו בערבה בינואר 2026 בודקים שאלות שהדיון על שדות פתוחים משאיר בחוץ. שניהם מופיעים באתר מכון קאסר המשותף, שמפרסם את מטרותיהם אך עדיין לא תוצאות.",
+        "פרויקט החממה הסולארית, שמתנהל במו״פ ערבה תיכונה, משווה בין שלושה סוגי חממות: חממה מכוסה כולה בפאנלים, חממה מכוסה ב־30% משטחה וחממת ביקורת בלי פאנלים. החשמל יכול להפעיל את ההשקיה, הקירור, החימום והאוורור של החממה עצמה. הפרויקט מגדיר את הקושי בפשטות: \"הגידולים והפאנלים מתחרים על אור השמש ועל המקום\" (תרגום SPFI). המטרה היא \"להגדיל את תפוקת האנרגיה והחקלאות ליחידת שטח\", עם ייצור מרבי בחודשים השמשיים, מאמצע אפריל עד אוקטובר, בלי לפגוע ביבול.",
+        "פרויקט האגרו־וולטאיקה בקנה מידה גדול מחבר את מו״פ ערבה דרומית ואוניברסיטת אריזונה. ניסויי שדה בערבה הדרומית ובאריזונה, מאזור צחיח למחצה ועד צחיח קיצוני, בוחנים כמה גידולים תחת שני משטרי מעקב: אחד שמעדיף חשמל ואחד שמעדיף את הגידול. הם מודדים מיקרו־אקלים, עלויות הקמה והפעלה, אנרגיה וביצועי הגידול.",
+        "שניהם נשענים על פרויקט קודם של הערבה ואריזונה שנמשך מ־2020 עד 2024, עם גרג בארון־גפורד מאוניברסיטת אריזונה וטלי זהר מהערבה. לדברי המכון, נמצא שהצל הפחית אידוי ועזר ליבול בחום, ושהגידולים קיררו את הפאנלים. הדף אינו מביא מספרים.",
+        "ההשוואה משלימה פער. הכתבה של SPFI על חממות REGACE מצאה מדידות של סולאר בתוך חממות בכפר קרע, ביוון ובזמר, אבל לא כיסוי מלא, חלקי ובלי כיסוי זה לצד זה במדבר. ניסוי העוקבים שואל את השאלה שהכללים בישראל יצטרכו לענות עליה: מי מחליט, שעה אחרי שעה, אם השדה משרת את הרשת או את הגידול.",
+        "המסקנה של SPFI: אלה תכנונים, לא תוצאות. שתי ההגדרות שכדאי לעקוב אחריהן הן כיסוי של 30% ומשטר מעקב שמעדיף את הגידול, כי שתיהן מנופים שהכללים האגרו־וולטאיים בישראל יכולים לקבוע.",
+        "מה SPFI עוד לא יודעת: אילו גידולים מגדלים; מה גודל כל חממה ושדה; מי מממן את העבודה; מתי יפורסמו התוצאות הראשונות; והאם הנתונים יהיו פתוחים."
+      ]
+    },
+    "type": {
+      "en": "Research brief",
+      "he": "תקציר מחקר"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://jointinstitute.jnf.org/solar-greenhouse",
+        "name": "Kasser Joint Institute — Solar Greenhouse project page (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://jointinstitute.jnf.org/large-scale-agrivoltaics",
+        "name": "Kasser Joint Institute — Large Scale Agrivoltaics project page (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://jointinstitute.jnf.org/agrivoltaics",
+        "name": "Kasser Joint Institute — Small Scale Agrivoltaics, 2020 to 2024 (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-regace-greenhouses/",
+        "name": "SPFI — REGACE greenhouses"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r340-ein-yahav-desert-floor.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Greenhouses on sandy desert ground with dry shrubs in front",
+          "he": "חממות על קרקע מדברית חולית עם שיחים יבשים בחזית"
+        },
+        "caption": {
+          "en": "Greenhouses on the desert floor at Ein Yahav, December 2011.",
+          "he": "חממות על קרקעית המדבר בעין יהב, דצמבר 2011."
+        },
+        "credit": "Eddau / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenhouse_Israel_IMG_3174.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Greenhouse Israel IMG 3174.JPG; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 480,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-yair-station.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A long building with a curved white roof and panels of produce photos on its wall",
+          "he": "מבנה ארוך עם גג לבן מקומר ולוחות של תמונות תוצרת על הקיר"
+        },
+        "caption": {
+          "en": "The visitor centre at the Yair research station near Hatzeva, Arava, February 2015.",
+          "he": "מרכז המבקרים בתחנת המחקר יאיר ליד חצבה, ערבה, פברואר 2015."
+        },
+        "credit": "Avishai Teicher / PikiWiki Israel / Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_41837_Yair_experimental_station_in_Arava_valley.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:PikiWiki Israel 41837 Yair experimental station in Arava valley.JPG; licence read 2027-01-01 on the Commons file page; cropped to leave out people, resized for the web, otherwise unchanged."
+        },
+        "width": 557,
+        "height": 720,
+        "w800": false
+      },
+      {
+        "src": "/assets/photos/r340-sogod-solar-hydroponics.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Solar panels on a low frame beside a mesh greenhouse",
+          "he": "פאנלים סולאריים על מסגרת נמוכה ליד חממת רשת"
+        },
+        "caption": {
+          "en": "Solar panels beside a hydroponic greenhouse in Sogod, Southern Leyte, Philippines, October 2025. Illustrative: not the Arava.",
+          "he": "פאנלים סולאריים ליד חממה הידרופונית בסוגוד, דרום לייטה, הפיליפינים, אוקטובר 2025. להמחשה: לא הערבה."
+        },
+        "credit": "AndieART / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar-powered_Hydroponic_System.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; File:Solar-powered Hydroponic System.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/arava-solar-greenhouse-dryland-trackers-native-1.json",
+        "id": "arava-solar-greenhouse-dryland-trackers-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "What the two Arava trials compare",
+          "he": "מה משווים שני הניסויים בערבה"
+        },
+        "kind": "figures"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 5,
+        "url": {
+          "en": "/en/article-regace-greenhouses/",
+          "he": "/he/article-regace-greenhouses/"
+        },
+        "label": {
+          "en": "REGACE greenhouses",
+          "he": "חממות REGACE"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "ashalim-megalim-mirrors-to-steam",
     "topic": "industry",
     "title": {
@@ -2083,6 +2237,156 @@
         "label": {
           "en": "how air and moisture vary across a French agrivoltaic field",
           "he": "כיצד אוויר ולחות משתנים בשדה אגרו־וולטאי בצרפת"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "battery-limits-beside-solar-fields-2026",
+    "topic": "storage",
+    "title": {
+      "en": "Batteries beside solar fields: a new cap of four times the panels",
+      "he": "סוללות לצד שדות סולאריים: תקרה חדשה של פי ארבעה מהפאנלים"
+    },
+    "excerpt": {
+      "en": "A document from the Israel Electric Corporation, based on guidance from Noga, caps battery energy at four times a solar field's power and its grid output at the field's own rating, Calcalist reported. About 1,295 MW of Israel's 8,200 MW of solar is already hybrid.",
+      "he": "מסמך של חברת החשמל, שמבוסס על הנחיות נגה, מגביל את אנרגיית הסוללה לפי ארבעה מהספק השדה הסולארי ואת ההזרמה לרשת להספק של השדה עצמו, כך דיווח כלכליסט. כ־1,295 מגה־ואט מתוך 8,200 מגה־ואט סולאריים בישראל כבר משולבים עם אגירה."
+    },
+    "body": {
+      "en": [
+        "On 16 December Calcalist reported a new document from the Israel Electric Corporation, based on guidelines from Noga, the system operator. It changes how large a battery beside a solar field may be. Battery energy is capped at four times the solar facility's power, down from six times or more, the paper wrote. And the power the combined site sends to the grid may not exceed the rating of the solar facility itself.",
+        "In plain numbers: a 10 MW solar field could add at most 40 MWh of storage, enough to keep delivering its full panel output for about four hours after sunset, and it could never send more than 10 MW to the grid at once, even with panels and battery running together.",
+        "The scale is large. About 1,295 MW of Israel's roughly 8,200 MW of solar already sits in hybrid sites with batteries, and approved connection requests would add about 2,400 MW more, according to the report. Projects that already hold approval and are built within two years will not be affected, it says.",
+        "An unnamed renewable-energy executive told Calcalist the change is a \"heist\" that hurts business plans and returns. An unnamed grid source argued that batteries compete with consumers and solar plants for grid capacity at the evening peak. Both spoke anonymously, and SPFI has not seen the document.",
+        "For farm solar the link is direct. Decision 75104 opened a second 2,000 MW connection quota for renewables with storage in October, and a battery is often what makes a field worth connecting. The Energy Ministry's November storage policy, still a draft, talks of national targets; this document sets limits site by site.",
+        "What SPFI concludes: the cap trims the evening value of new hybrid fields, not of those already approved and built on time. Until the document is published, developers and farmers should treat the four-times rule as reported, not confirmed.",
+        "What SPFI does not know yet: the document's date and exact wording; whether it covers every voltage level; which approvals count for the two-year exemption; and whether the Electricity Authority will adopt or change it."
+      ],
+      "he": [
+        "ב־16 בדצמבר דיווח כלכליסט על מסמך חדש של חברת החשמל, שמבוסס על הנחיות נגה, מנהל המערכת. המסמך משנה את הגודל המותר לסוללה לצד שדה סולארי. לפי הדיווח, אנרגיית הסוללה מוגבלת לפי ארבעה מהספק המתקן הסולארי, לעומת פי שישה ויותר בעבר. וההספק שהאתר המשולב מזרים לרשת לא יעלה על ההספק של המתקן הסולארי עצמו.",
+        "במספרים פשוטים: שדה סולארי של 10 מגה־ואט יוכל להוסיף לכל היותר 40 מגה־ואט־שעה של אגירה, מספיק כדי להמשיך לספק את מלוא הספק הפאנלים כארבע שעות אחרי השקיעה, ולעולם לא יזרים לרשת יותר מ־10 מגה־ואט בבת אחת, גם כשהפאנלים והסוללה פועלים יחד.",
+        "ההיקף גדול. כ־1,295 מגה־ואט מתוך כ־8,200 מגה־ואט סולאריים בישראל כבר נמצאים באתרים משולבים עם סוללות, ובקשות חיבור שאושרו יוסיפו עוד כ־2,400 מגה־ואט, לפי הדיווח. פרויקטים שכבר קיבלו אישור ויוקמו בתוך שנתיים לא ייפגעו, נכתב שם.",
+        "בכיר בחברת אנרגיה מתחדשת, שלא נקרא בשמו, אמר לכלכליסט שהשינוי הוא \"מחטף\" שפוגע בתוכניות העסקיות ובתשואות. גורם בתחום הרשת, שגם הוא לא נקרא בשמו, טען שסוללות מתחרות בצרכנים ובמתקנים הסולאריים על קיבולת הרשת בשיא הערב. שניהם דיברו בעילום שם, ו־SPFI לא ראתה את המסמך.",
+        "לסולאר החקלאי הקשר ישיר. החלטה 75104 פתחה באוקטובר מכסת חיבור שנייה של 2,000 מגה־ואט למתחדשות עם אגירה, ולעתים קרובות הסוללה היא מה שהופך שדה לכדאי לחיבור. מדיניות האגירה של משרד האנרגיה מנובמבר, שעדיין טיוטה, מדברת על יעדים לאומיים; המסמך הזה קובע מגבלות ברמת האתר.",
+        "המסקנה של SPFI: התקרה מקטינה את ערך הערב של שדות משולבים חדשים, לא של אלה שכבר אושרו ויוקמו בזמן. עד שהמסמך יפורסם, כדאי ליזמים ולחקלאים להתייחס לכלל של פי ארבעה כדיווח, לא כעובדה מאושרת.",
+        "מה SPFI עוד לא יודעת: תאריך המסמך ונוסחו המדויק; האם הוא חל על כל רמות המתח; אילו אישורים נחשבים לצורך הפטור של שנתיים; והאם רשות החשמל תאמץ אותו או תשנה אותו."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://www.calcalist.co.il/local_news/article/sjczvm1117g",
+        "name": "Calcalist, Daniel Shmil — new limits on batteries beside solar facilities, 16 Dec 2026 (Hebrew, read 1 Jan 2027)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-electricity-authority-connection-rules-2026/",
+        "name": "SPFI — Electricity Authority connection rules 2026, decision 75104"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-storage-policy-tama1-amendment/",
+        "name": "SPFI — Israel's batteries: from about 1 GW today to a planned 9 GW by 2030"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r339-eccles-battery-containers.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Green battery containers with cooling units on a gravel pad",
+          "he": "מכולות סוללות ירוקות עם יחידות קירור על משטח חצץ"
+        },
+        "caption": {
+          "en": "Battery containers at Eccles Solar Field, Aylesford, Kent, England, February 2022. Illustrative: not an Israeli site.",
+          "he": "מכולות סוללות בשדה הסולארי אקלס, איילספורד, קנט, אנגליה, פברואר 2022. להמחשה: לא אתר בישראל."
+        },
+        "credit": "Ian Capper / Wikimedia Commons, CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battery_bank,_Eccles_Solar_Field_-_geograph.org.uk_-_7103840.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 2.0 on Wikimedia Commons; File:Battery bank, Eccles Solar Field - geograph.org.uk - 7103840.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 640,
+        "height": 427,
+        "w800": false
+      },
+      {
+        "src": "/assets/photos/r339-blythe-solar-rows.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Long rows of solar panels on bare desert ground below mountains",
+          "he": "שורות ארוכות של פאנלים סולאריים על קרקע מדברית חשופה מתחת להרים"
+        },
+        "caption": {
+          "en": "Solar rows at the Blythe Solar Project, Riverside County, California, February 2020. Illustrative: not an Israeli site.",
+          "he": "שורות פאנלים בפרויקט הסולארי בלייט׳, מחוז ריברסייד, קליפורניה, פברואר 2020. להמחשה: לא אתר בישראל."
+        },
+        "credit": "Bureau of Land Management California / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blythe_Solar_Project_(52357952013).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:Blythe Solar Project (52357952013).jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-oberon-solar-rows.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Tilted solar panel rows behind a fence in desert scrub",
+          "he": "שורות פאנלים סולאריים מוטים מאחורי גדר בצמחייה מדברית"
+        },
+        "caption": {
+          "en": "Solar rows at the Oberon Solar Project, Riverside County, California, August 2023. Illustrative: not an Israeli site.",
+          "he": "שורות פאנלים בפרויקט הסולארי אוברון, מחוז ריברסייד, קליפורניה, אוגוסט 2023. להמחשה: לא אתר בישראל."
+        },
+        "credit": "Bureau of Land Management California / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oberon_Solar_Project_in_Riverside_County_(53329948116).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:Oberon Solar Project in Riverside County (53329948116).jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/battery-limits-beside-solar-fields-2026-native-1.json",
+        "id": "battery-limits-beside-solar-fields-2026-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "About a sixth of Israel's solar already has a battery beside it",
+          "he": "כשישית מהסולאר בישראל כבר משולבת עם סוללה"
+        },
+        "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/article-storage-policy-tama1-amendment/",
+          "he": "/he/article-storage-policy-tama1-amendment/"
+        },
+        "label": {
+          "en": "Israel's batteries: from about 1 GW today to a planned 9 GW by 2030",
+          "he": "הסוללות של ישראל: מכ־1 ג׳יגה־ואט היום ל־9 ג׳יגה־ואט מתוכננים עד 2030"
         },
         "before": {
           "en": "Related: ",
@@ -3634,6 +3938,131 @@
     }
   },
   {
+    "id": "cranberries-under-panels-shade-threshold",
+    "topic": "agripv",
+    "title": {
+      "en": "Cranberries under panels: 30% shade eases stress, 37% costs more",
+      "he": "חמוציות מתחת לפאנלים: 30% צל מקלים על העקה, 37% עולים יותר"
+    },
+    "excerpt": {
+      "en": "A UMass study over a commercial bog found that 30% to 35% shade reduced plant stress but also cut photosynthesis and carbon storage, and that the losses grew at 37%. Yield is not yet published. Row spacing decides the shade.",
+      "he": "מחקר של אוניברסיטת מסצ׳וסטס מעל ביצת חמוציות מסחרית מצא ש־30% עד 35% צל הפחיתו עקה בצמחים אבל גם צמצמו פוטוסינתזה ואגירת פחמן, ושההפסדים גדלו ב־37%. היבול עוד לא פורסם. המרווח בין השורות קובע את הצל."
+    },
+    "body": {
+      "en": [
+        "Cranberries grow low in flat bogs, in full sun. Researchers at the University of Massachusetts Cranberry Station set out to measure what shade from solar panels does to the vines, in a first-year study over a working bog.",
+        "Panels stood on steel poles about three metres above a commercial bog of the 'Howes' variety, in rows running north to south. By changing the spacing between rows they made three shade levels, 30%, 35% and 37%, beside an unshaded control.",
+        "The result was a trade-off. \"Moderate shading at 30% and 35% reduces environmental stress,\" the team wrote in the station's June 2026 newsletter: leaves kept more water and lost fewer electrolytes. But the same shade cut photosynthesis, carbon storage and the production of protective compounds and antioxidants. \"At 37% shading, these negative effects become even more pronounced.\"",
+        "Their advice is practical: \"Optimizing row spacing is essential to minimize these trade-offs and preserve cranberry physiological health.\" Yield and fruit quality, the numbers a grower needs, were still being processed for publication. The physiology results appear in a paper in Frontiers in Horticulture that the newsletter cites.",
+        "Cranberries are not an Israeli crop, but the question is the same for the vines and orchards tested under panels here, as at Ma'ale Gilboa. The lesson carries: a few percentage points of shade can move a crop from relief to loss, and the row spacing that sets it is decided at the design stage, before anything is planted.",
+        "What SPFI concludes: this is one bog in one year, measured in plant physiology rather than in kilograms. It supports crop-by-crop shade limits in agrivoltaic rules rather than one figure for all crops.",
+        "What SPFI does not know yet: the yield and fruit quality under each shade level; whether a second year changes the picture; and how the 30% threshold compares with Israeli crops."
+      ],
+      "he": [
+        "חמוציות גדלות נמוך, בביצות שטוחות ובשמש מלאה. חוקרים בתחנת החמוציות של אוניברסיטת מסצ׳וסטס יצאו למדוד מה הצל של פאנלים סולאריים עושה לשיחים, במחקר שנה ראשונה מעל ביצה מסחרית.",
+        "הפאנלים הוצבו על עמודי פלדה כשלושה מטרים מעל ביצה מסחרית מהזן 'Howes', בשורות בכיוון צפון־דרום. בשינוי המרווח בין השורות יצרו שלוש רמות צל, 30%, 35% ו־37%, לצד חלקת ביקורת ללא צל.",
+        "התוצאה הייתה פשרה. \"הצללה מתונה של 30% ו־35% מפחיתה עקה סביבתית\", כתב הצוות בעלון התחנה מיוני 2026 (תרגום SPFI): העלים שמרו יותר מים ואיבדו פחות אלקטרוליטים. אבל אותו צל צמצם פוטוסינתזה, אגירת פחמן וייצור של חומרים מגינים ונוגדי חמצון. \"ב־37% הצללה, ההשפעות השליליות האלה חריפות עוד יותר.\"",
+        "העצה שלהם מעשית: \"אופטימיזציה של המרווח בין השורות חיונית כדי לצמצם את הפשרות האלה ולשמור על הבריאות הפיזיולוגית של החמוציות.\" היבול ואיכות הפרי, המספרים שהמגדל צריך, עדיין עובדו לפרסום. תוצאות הפיזיולוגיה מופיעות במאמר בכתב העת Frontiers in Horticulture שהעלון מפנה אליו.",
+        "חמוציות אינן גידול ישראלי, אבל השאלה זהה לגבי הכרמים והמטעים שנבחנים כאן מתחת לפאנלים, כמו במעלה גלבוע. הלקח עובר: כמה אחוזי צל יכולים להעביר גידול מהקלה להפסד, והמרווח בין השורות שקובע אותם נקבע בשלב התכנון, לפני שנשתל דבר.",
+        "המסקנה של SPFI: זו ביצה אחת בשנה אחת, שנמדדה בפיזיולוגיה של הצמח ולא בקילוגרמים. היא תומכת בגבולות צל לכל גידול בנפרד בכללים האגרו־וולטאיים, ולא במספר אחד לכל הגידולים.",
+        "מה SPFI עוד לא יודעת: היבול ואיכות הפרי בכל רמת צל; האם שנה שנייה משנה את התמונה; ואיך סף ה־30% משתווה לגידולים בישראל."
+      ]
+    },
+    "type": {
+      "en": "Research brief",
+      "he": "תקציר מחקר"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://www.umass.edu/agriculture-food-environment/cranberry/newsletters/cranberry-station-newsletter/cranberry-station-newsletter-2026-vol-274",
+        "name": "UMass Cranberry Station Newsletter, vol. 27:4, Agrivoltaics research update, part 1, 12 Jun 2026 (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://doi.org/10.3389/fhort.2025.1695943",
+        "name": "Frontiers in Horticulture — cranberry agrivoltaics study cited by the newsletter"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r339-flooded-cranberry-bog.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A flooded bog covered in floating red cranberries",
+          "he": "ביצה מוצפת מכוסה בחמוציות אדומות צפות"
+        },
+        "caption": {
+          "en": "A flooded cranberry bog before the wet harvest, Massachusetts, October 2012.",
+          "he": "ביצת חמוציות מוצפת לפני הקטיף הרטוב, מסצ׳וסטס, אוקטובר 2012."
+        },
+        "credit": "HalBrown / Wikimedia Commons, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cranberry_Harvest_in_Massachusetts.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 3.0 on Wikimedia Commons; File:Cranberry Harvest in Massachusetts.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 1280,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-south-carver-waterline.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Half-underwater view of floating berries above green vines in a flooded bog",
+          "he": "מבט חצי מתחת למים על פירות צפים מעל שריגים ירוקים בביצה מוצפת"
+        },
+        "caption": {
+          "en": "Berries float above the vines in a flooded bog at South Carver, Massachusetts, October 2019.",
+          "he": "פירות צפים מעל השריגים בביצה מוצפת בסאות׳ קארבר, מסצ׳וסטס, אוקטובר 2019."
+        },
+        "credit": "Lance Cheung / USDA / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvest_(20191019-NRCS-LSC-2477).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:Harvest (20191019-NRCS-LSC-2477).jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-cranberries-close-up.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Close-up of red and pale cranberries among green vines",
+          "he": "תקריב של חמוציות אדומות ובהירות בין שריגים ירוקים"
+        },
+        "caption": {
+          "en": "Cranberries ripening on the vine in a Massachusetts bog.",
+          "he": "חמוציות מבשילות על השריג בביצה במסצ׳וסטס."
+        },
+        "credit": "Superraptor123 / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cranberries_in_a_cranberry_bog_in_Massachusetts.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Cranberries in a cranberry bog in Massachusetts.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/cranberries-under-panels-shade-threshold-native-1.json",
+        "id": "cranberries-under-panels-shade-threshold-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "More shade eased stress but cost the plant more",
+          "he": "יותר צל הקל על העקה אבל עלה לצמח יותר"
+        },
+        "kind": "bars"
+      }
+    ]
+  },
+  {
     "id": "dimona-edf-financial-close",
     "topic": "industry",
     "title": {
@@ -4056,6 +4485,131 @@
       "en": "Bids for a solar field on the Dudaim landfill, with a separate battery compound, close on 14 January 2027. The design figures are 16 MW of panels and 82 MWh of storage; there is no building permit or financing yet.",
       "he": "ההצעות לשדה סולארי על מטמנת דודאים, עם מתחם סוללות נפרד, ייסגרו ב־14 בינואר 2027."
     }
+  },
+  {
+    "id": "dutch-solar-parks-25-percent-open-space",
+    "topic": "environment",
+    "title": {
+      "en": "The Dutch rule: subsidised solar parks must leave a quarter open",
+      "he": "הכלל ההולנדי: פארקים סולאריים מסובסדים חייבים להשאיר רבע פתוח"
+    },
+    "excerpt": {
+      "en": "From 2026 a ground-mounted solar park gets Dutch SDE++ support only if at least 25% of it, seen from above, is open space between the rows, with a baseline survey and monitoring of soil, water and wildlife, or a certification mark.",
+      "he": "מ־2026 פארק סולארי קרקעי מקבל תמיכה מתוכנית SDE++ ההולנדית רק אם לפחות 25% ממנו, במבט מלמעלה, הם שטח פתוח בין השורות, עם סקר בסיס ומעקב אחרי קרקע, מים וטבע, או עם תו הסמכה."
+    },
+    "body": {
+      "en": [
+        "SDE++ is a Dutch subsidy for renewable energy, run by the Netherlands Enterprise Agency, RVO. From 2026 a solar park on the ground must be \"nature-inclusive\" to qualify. The central rule is simple: \"Seen from above, there must be at least 25% open space between the rows of solar panels.\"",
+        "The details are strict. Only the gaps between the panel tables count, and a pond or ditch cannot make up for narrower gaps elsewhere. The local authority must write the conditions into the park's environmental permit: layout and management plans that prevent soil, water and ecological quality from declining during the subsidy period, monitoring with extra measures if harm appears, and a survey of the land's condition before building.",
+        "There is a second route. A park can instead carry a certification mark, such as EcoCertified, showing that it has no negative effect on plants, animals or biodiversity, leaves enough space for light to reach the ground and for soil and water quality to be kept, and fits the landscape.",
+        "Israel's rules test something else. Under TAMA 1/24, approved in February 2026, an agrivoltaic field must keep at least 85% of its area farmed, and the crop must reach at least 75% of the local norm. Those thresholds measure farming, not soil, water or wildlife under the panels, and they apply to agrivoltaic fields, not ordinary solar fields.",
+        "The Dutch condition turns \"nature\" from a picture in a planning file into numbers an inspector can check: a share of open ground, a baseline, and a record over time.",
+        "What SPFI concludes: public money can buy landscape performance as well as megawatts. Israel could borrow the method, a measured open share plus monitoring, without copying the 25% figure, which was set for Dutch soils and rain.",
+        "What SPFI does not know yet: how strictly Dutch councils enforce the rule; how many parks have used the certification route; and how much the open space adds to the cost per megawatt."
+      ],
+      "he": [
+        "SDE++ הוא סבסוד הולנדי לאנרגיה מתחדשת, שמפעילה סוכנות הארגונים ההולנדית, RVO. מ־2026 פארק סולארי על הקרקע חייב להיות \"מכיל טבע\" כדי להיות זכאי. הכלל המרכזי פשוט: \"במבט מלמעלה, חייב להיות לפחות 25% שטח פתוח בין שורות הפאנלים הסולאריים\" (תרגום SPFI).",
+        "הפרטים מחמירים. רק הרווחים בין שולחנות הפאנלים נספרים, ובריכה או תעלה לא יכולות לפצות על רווחים צרים יותר במקום אחר. הרשות המקומית חייבת לכתוב את התנאים לתוך היתר הסביבה של הפארק: תוכניות פריסה וניהול שמונעות ירידה באיכות הקרקע, המים והמערכת האקולוגית בתקופת הסבסוד, מעקב עם צעדים נוספים אם מופיע נזק, וסקר של מצב הקרקע לפני הבנייה.",
+        "יש מסלול שני. פארק יכול לשאת במקום זאת תו הסמכה, כמו EcoCertified, שמראה שאין לו השפעה שלילית על צמחים, בעלי חיים או מגוון ביולוגי, שהוא משאיר מספיק מקום כדי שאור יגיע לקרקע ואיכות הקרקע והמים תישמר, ושהוא משתלב בנוף.",
+        "הכללים בישראל בודקים משהו אחר. לפי תמ״א 1/24, שאושרה בפברואר 2026, שדה אגרו־וולטאי חייב להשאיר לפחות 85% משטחו מעובד, והיבול חייב להגיע לפחות ל־75% מהנורמה המקומית. הספים האלה מודדים חקלאות, לא קרקע, מים או טבע מתחת לפאנלים, והם חלים על שדות אגרו־וולטאיים, לא על שדות סולאריים רגילים.",
+        "התנאי ההולנדי הופך \"טבע\" מתמונה בתיק תכנון למספרים שמפקח יכול לבדוק: חלק של קרקע פתוחה, מצב בסיס ותיעוד לאורך זמן.",
+        "המסקנה של SPFI: כסף ציבורי יכול לקנות ביצועים נופיים ולא רק מגה־ואטים. ישראל יכולה לאמץ את השיטה, חלק פתוח מדוד ועוד מעקב, בלי להעתיק את המספר 25%, שנקבע לקרקעות ולגשמים של הולנד.",
+        "מה SPFI עוד לא יודעת: עד כמה רשויות בהולנד אוכפות את הכלל; כמה פארקים בחרו במסלול ההסמכה; וכמה השטח הפתוח מוסיף לעלות למגה־ואט."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://english.rvo.nl/subsidies-financing/sde/aanvragen/renewable-electricity",
+        "name": "Netherlands Enterprise Agency (RVO) — SDE++ rules for renewable electricity, nature-inclusive ground-mounted solar (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-tuetzpatz-agripv-farming-lags-panels/",
+        "name": "SPFI — Tützpatz: the farming lags the panels (TAMA 1/24 thresholds)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r340-tweede-exloermond-lanes.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Aerial view of blocks of solar panels with grass lanes between them beside farmland",
+          "he": "מבט מהאוויר על גושי פאנלים עם מעברי עשב ביניהם ליד שטחים חקלאיים"
+        },
+        "caption": {
+          "en": "Zonnepark Tweede Exloërmond, Drenthe, October 2018, with lanes between the blocks of panels.",
+          "he": "הפארק הסולארי טוודה אקסלוארמונד, דרנטה, אוקטובר 2018, עם מעברים בין גושי הפאנלים."
+        },
+        "credit": "IvanStoter / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:181011-pic-elmo-ZPD_AIR_9.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:181011-pic-elmo-ZPD AIR 9.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-tweede-exloermond-ditch.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Rows of panels running to the horizon beside a drainage ditch",
+          "he": "שורות פאנלים המשתרעות עד האופק לצד תעלת ניקוז"
+        },
+        "caption": {
+          "en": "Panel rows and a drainage ditch at Zonnepark Tweede Exloërmond, October 2018.",
+          "he": "שורות פאנלים ותעלת ניקוז בפארק הסולארי טוודה אקסלוארמונד, אוקטובר 2018."
+        },
+        "credit": "IvanStoter / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:181011-pic-elmo-ZPD_Triple_5.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:181011-pic-elmo-ZPD Triple 5.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-buinerveen-dense-park.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Aerial view of a solar park with tightly packed rows among fields",
+          "he": "מבט מהאוויר על פארק סולארי עם שורות צפופות בין שדות"
+        },
+        "caption": {
+          "en": "The solar park at Buinerveen, Drenthe, November 2020, with its rows packed close together.",
+          "he": "הפארק הסולארי בבוינרפן, דרנטה, נובמבר 2020, עם שורות צפופות."
+        },
+        "credit": "IvanStoter / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:201104-pic-ae-BRV_(30).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:201104-pic-ae-BRV (30).jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 540,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/dutch-solar-parks-25-percent-open-space-native-1.json",
+        "id": "dutch-solar-parks-25-percent-open-space-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "Two ways to qualify as a nature-inclusive solar park",
+          "he": "שתי דרכים להיחשב פארק סולארי מכיל טבע"
+        },
+        "kind": "figures"
+      }
+    ]
   },
   {
     "id": "eden-farm-agripv-pilot-tender-527-2026",
@@ -16357,6 +16911,150 @@
     ]
   },
   {
+    "id": "new-york-sun-and-soil-agripv-fund",
+    "topic": "agripv",
+    "title": {
+      "en": "New York pays farmers to plan agrivoltaics, not only to build it",
+      "he": "ניו יורק משלמת לחקלאים כדי לתכנן אגרו־וולטאיקה, לא רק כדי לבנות"
+    },
+    "excerpt": {
+      "en": "NYSERDA's $10 million Sun and Soil programme offers up to $200,000 to plan and $350,000 to build agrivoltaic projects, and funds farmers' capacity and barrier studies. Round 1 closed on 10 December; round 2 closes on 20 April 2027.",
+      "he": "תוכנית Sun and Soil של NYSERDA, בהיקף 10 מיליון דולר, מציעה עד 200,000 דולר לתכנון ועד 350,000 דולר להקמה של פרויקטים אגרו־וולטאיים, ומממנת גם יכולות של חקלאים ומחקר על חסמים. הסבב הראשון נסגר ב־10 בדצמבר; השני נסגר ב־20 באפריל 2027."
+    },
+    "body": {
+      "en": [
+        "On 15 September 2026 NYSERDA, New York State's energy research and development authority, launched Sun and Soil, a multi-year, $10 million programme paid for from the Regional Greenhouse Gas Initiative. It funds four kinds of work: projects on the ground, studies of barriers, capacity and support for farmers and communities, and wider access to agrivoltaic opportunities.",
+        "The money is split by stage. Planning proposals can get up to $200,000 and implementation proposals up to $350,000; cost-sharing is encouraged but not required. Farmers, solar developers and other organisations may apply. Eligible projects include power used on the farm, solar sold to the grid, solar with batteries for farm energy, and retrofitting existing solar fields for farming. Round 1 closed on 10 December 2026; round 2 closes on 20 April 2027 at 3 pm Eastern time.",
+        "State Agriculture Commissioner Richard A. Ball said the programme helps \"balance the State's renewable energy agenda alongside our efforts to protect farmland\". State Senator Kevin Parker, who chairs the Senate energy committee, put it shortest: \"we do not have to choose between protecting our farmland and building a clean energy future.\"",
+        "Israel's nearest tool is the Innovation Authority's agrivoltaic pilot call, which closes its first round on 17 February 2027 and funds demonstration plots. New York pays separately for the steps before the steel: a farmer's planning, advice and studies of what blocks projects, and the conversion of fields that already have panels.",
+        "What SPFI concludes: the planning grant is the part worth copying. A kibbutz or moshav that wants an agrivoltaic field needs agronomy, legal and grid advice before it can negotiate with a developer, and that is where a small public grant goes furthest.",
+        "What SPFI does not know yet: who won round 1 and how many farmers applied; what monitoring winners must publish; and whether the programme requires crop yields to be measured."
+      ],
+      "he": [
+        "ב־15 בספטמבר 2026 השיקה NYSERDA, רשות המחקר והפיתוח לאנרגיה של מדינת ניו יורק, את Sun and Soil, תוכנית רב־שנתית של 10 מיליון דולר במימון היוזמה האזורית לגזי חממה (RGGI). היא מממנת ארבעה סוגי עבודה: פרויקטים בשטח, מחקר על חסמים, יכולות ותמיכה לחקלאים ולקהילות, והרחבת הגישה להזדמנויות אגרו־וולטאיות.",
+        "הכסף מחולק לפי שלבים. הצעות תכנון יכולות לקבל עד 200,000 דולר והצעות הקמה עד 350,000 דולר; השתתפות עצמית מומלצת אך אינה חובה. חקלאים, יזמי סולאר וארגונים אחרים רשאים להגיש. פרויקטים זכאים כוללים חשמל לשימוש החווה, סולאר שנמכר לרשת, סולאר עם סוללות לאנרגיה של החווה, והתאמה של שדות סולאריים קיימים לחקלאות. הסבב הראשון נסגר ב־10 בדצמבר 2026; השני נסגר ב־20 באפריל 2027 בשעה 15:00 לפי שעון החוף המזרחי.",
+        "נציב החקלאות של המדינה, ריצ׳רד בול, אמר שהתוכנית עוזרת \"לאזן בין סדר היום של המדינה באנרגיה מתחדשת לבין המאמצים שלנו להגן על קרקע חקלאית\". הסנטור קווין פרקר, יו״ר ועדת האנרגיה של הסנאט, אמר זאת בקצרה: \"אנחנו לא צריכים לבחור בין הגנה על הקרקע החקלאית שלנו לבין בניית עתיד של אנרגיה נקייה.\"",
+        "הכלי הקרוב ביותר בישראל הוא הקול הקורא לפיילוט אגרו־וולטאי של רשות החדשנות, שהסבב הראשון שלו נסגר ב־17 בפברואר 2027 ושמממן חלקות הדגמה. ניו יורק משלמת בנפרד על השלבים שלפני הפלדה: תכנון של החקלאי, ייעוץ ומחקר על מה שחוסם פרויקטים, והסבה של שדות שכבר יש בהם פאנלים.",
+        "המסקנה של SPFI: מענק התכנון הוא החלק ששווה להעתיק. קיבוץ או מושב שרוצים שדה אגרו־וולטאי צריכים ייעוץ אגרונומי, משפטי ורשתי לפני שהם יכולים לנהל משא ומתן עם יזם, ושם מענק ציבורי קטן עושה את ההבדל הגדול ביותר.",
+        "מה SPFI עוד לא יודעת: מי זכה בסבב הראשון וכמה חקלאים הגישו; איזה מעקב הזוכים חייבים לפרסם; והאם התוכנית דורשת למדוד יבולים."
+      ]
+    },
+    "type": {
+      "en": "Policy explainer",
+      "he": "הסבר מדיניות"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://www.nyserda.ny.gov/About/Newsroom/2026-Announcements/2026-09-15-NYSERDA-Announces-Launch-Of-10-Million-Sun-And-Soil-Program",
+        "name": "NYSERDA — launch of the $10 million Sun and Soil Program, 15 Sep 2026 (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-innovation-authority-agripv-pilot-call/",
+        "name": "SPFI — the Innovation Authority agrivoltaic pilot call"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r340-new-york-farmland.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "A red farm building beyond a meadow at sunset, with hills behind",
+          "he": "מבנה חווה אדום מעבר לאחו בשקיעה, וגבעות מאחור"
+        },
+        "caption": {
+          "en": "Farmland in New York State, with no panels.",
+          "he": "שטח חקלאי במדינת ניו יורק, בלי פאנלים."
+        },
+        "credit": "Justine Allyn / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farm_in_the_field.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; File:Farm in the field.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 1280,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-seldom-rest-farm-panels.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Tilted solar panels on posts above a grass pasture",
+          "he": "פאנלים סולאריים מוטים על עמודים מעל מרעה עשב"
+        },
+        "caption": {
+          "en": "Panels over pasture at Seldom Rest Farms near Myerstown, Pennsylvania, April 2011. Illustrative: not New York.",
+          "he": "פאנלים מעל מרעה בחוות סלדום רסט ליד מאיירסטאון, פנסילבניה, אפריל 2011. להמחשה: לא ניו יורק."
+        },
+        "credit": "Lance Cheung / USDA / Wikimedia Commons, Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20110420-RD-LSC-0880_-_Flickr_-_USDAgov.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "Public domain on Wikimedia Commons; File:20110420-RD-LSC-0880 - Flickr - USDAgov.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 848,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-minnesota-field-edge.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Two short rows of solar panels on grass at the edge of a harvested field",
+          "he": "שתי שורות קצרות של פאנלים סולאריים על עשב בשולי שדה קצור"
+        },
+        "caption": {
+          "en": "Solar rows at the edge of a crop field in Minnesota. Illustrative: not New York.",
+          "he": "שורות פאנלים בשולי שדה גידולים במינסוטה. להמחשה: לא ניו יורק."
+        },
+        "credit": "Wikideas1 / Wikimedia Commons, CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_on_the_edge_of_farm.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC0 1.0 on Wikimedia Commons; File:Solar panels on the edge of farm.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/new-york-sun-and-soil-agripv-fund-native-1.json",
+        "id": "new-york-sun-and-soil-agripv-fund-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "Sun and Soil pays for planning as well as building",
+          "he": "Sun and Soil משלמת על תכנון ולא רק על הקמה"
+        },
+        "kind": "figures"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 4,
+        "url": {
+          "en": "/en/article-innovation-authority-agripv-pilot-call/",
+          "he": "/he/article-innovation-authority-agripv-pilot-call/"
+        },
+        "label": {
+          "en": "The Innovation Authority's agrivoltaic pilot call",
+          "he": "הקול הקורא לפיילוט אגרו־וולטאי של רשות החדשנות"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "one-roof-many-users-wheeling",
     "topic": "industry",
     "title": {
@@ -16769,6 +17467,158 @@
         "label": {
           "en": "the gap between laboratory tandem records and factories",
           "he": "הפער בין שיאי תאי טנדם במעבדה לייצור במפעל"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
+    "id": "parking-lots-power-plants-kippenheim-new-york",
+    "topic": "industry",
+    "title": {
+      "en": "Car parks as power plants: a 24 MWp roof in Germany, a garage canopy in New York",
+      "he": "חניונים כתחנות כוח: גג של 24 מגה־ואט שיא בגרמניה, קירוי חניון בניו יורק"
+    },
+    "excerpt": {
+      "en": "Mosolf and Axpo are roofing 109,000 m² of vehicle parking in Kippenheim with up to 24 MWp of panels. New York's first city garage canopy is 784 kW and charges cars. Both show what Israel's urban premium is meant to pay for.",
+      "he": "מוסולף ואקספו מקרות 109,000 מ״ר של חניית רכבים בקיפנהיים עם עד 24 מגה־ואט שיא של פאנלים. קירוי החניון העירוני הראשון בניו יורק הוא 784 קילוואט וטוען רכבים. שניהם מראים בשביל מה נועדה הפרמיה העירונית בישראל."
+    },
+    "body": {
+      "en": [
+        "At Kippenheim in south-west Germany, the vehicle logistics company Mosolf and the energy firm Axpo are building one of Europe's largest solar car-park roofs. It covers about 109,000 square metres, roughly 15 football pitches, with more than 54,000 modules and up to 24 MWp. Axpo expects more than 26,700 MWh a year and commissioning by the end of 2026. Over 85% of the power goes to the grid; a 3 MWp section serves Mosolf's own site.",
+        "\"Photovoltaic solutions such as this make a tangible contribution to reducing CO₂ emissions,\" said Gregor Tjaden, head of renewable energies at the Mosolf Group. The roof will also shelter thousands of vehicles on the site, according to Axpo.",
+        "New York's version is smaller and closer to a city street. On 24 September the New York Power Authority announced the city's first solar canopy on a municipal garage, on the top deck of the Court Square garage in Queens: 784 kW DC, about 1,235,000 kWh a year, with four new dual-port chargers for electric cars and operation expected by the end of 2026. \"Distributed generation across city facilities means a more reliable, adaptable grid for New Yorkers,\" said Brian Chang, the city's chief decarbonization officer.",
+        "Israel has the same surfaces: logistics yards, port parking, malls and municipal garages. The Electricity Authority's urban premium, open to requests filed to the end of 2031, pays extra for solar in built areas, and the Energy Ministry's roof index counts public car parks in the country's dual-use potential.",
+        "What SPFI concludes: a car-park roof is a building project as much as an energy one, and the two examples show both ends: an industrial yard that exports almost everything, and a city garage that uses its own power. Israeli councils can choose which model they tender.",
+        "What SPFI does not know yet: whether Kippenheim and Court Square were switched on by 31 December 2026; what either cost per kW; and how many Israeli car parks have applied for the urban premium."
+      ],
+      "he": [
+        "בקיפנהיים שבדרום־מערב גרמניה בונות חברת הלוגיסטיקה לרכב מוסולף וחברת האנרגיה אקספו את אחד מגגות החניה הסולאריים הגדולים באירופה. הוא מכסה כ־109,000 מ״ר, בערך 15 מגרשי כדורגל, עם יותר מ־54,000 מודולים ועד 24 מגה־ואט שיא. אקספו צופה יותר מ־26,700 מגה־ואט־שעה בשנה והפעלה עד סוף 2026. יותר מ־85% מהחשמל יוזרם לרשת; קטע של 3 מגה־ואט שיא ישמש את האתר של מוסולף עצמה.",
+        "\"פתרונות פוטו־וולטאיים כמו זה תורמים תרומה מוחשית להפחתת פליטות CO₂\", אמר גרגור טיאדן, ראש תחום האנרגיות המתחדשות בקבוצת מוסולף (תרגום SPFI). לפי אקספו, הגג גם יגן על אלפי רכבים באתר.",
+        "הגרסה של ניו יורק קטנה יותר וקרובה יותר לרחוב העירוני. ב־24 בספטמבר הודיעה רשות החשמל של מדינת ניו יורק על קירוי סולארי ראשון בחניון עירוני, בקומה העליונה של חניון קורט סקוור בקווינס: 784 קילוואט DC, כ־1,235,000 קוט״ש בשנה, ארבע עמדות טעינה כפולות חדשות לרכבים חשמליים והפעלה צפויה עד סוף 2026. \"ייצור מבוזר במתקני העירייה פירושו רשת אמינה וגמישה יותר לתושבי ניו יורק\", אמר בריאן צ׳אנג, האחראי על הפחתת הפחמן בעירייה (תרגום SPFI).",
+        "לישראל יש אותם משטחים: חצרות לוגיסטיות, חניות בנמלים, קניונים וחניונים עירוניים. הפרמיה העירונית של רשות החשמל, הפתוחה לבקשות שיוגשו עד סוף 2031, משלמת תוספת על סולאר בשטח בנוי, ומדד הגגות של משרד האנרגיה סופר חניונים ציבוריים בפוטנציאל הדו־שימושי של המדינה.",
+        "המסקנה של SPFI: גג חניה הוא פרויקט בנייה לא פחות מפרויקט אנרגיה, ושתי הדוגמאות מראות את שני הקצוות: חצר תעשייתית שמייצאת כמעט הכול, וחניון עירוני שמשתמש בחשמל שלו. רשויות בישראל יכולות לבחור איזה מודל להכניס למכרז.",
+        "מה SPFI עוד לא יודעת: האם קיפנהיים וקורט סקוור הופעלו עד 31 בדצמבר 2026; כמה עלה כל אחד לקילוואט; וכמה חניונים בישראל הגישו בקשה לפרמיה העירונית."
+      ]
+    },
+    "type": {
+      "en": "Project explainer",
+      "he": "הסבר על פרויקט"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://www.axpo.com/de/en/newsroom/media-releases/2025/axpo-und-mosolf-bauen-eine-der-groessten-pv-parkplatzueberdachun.html",
+        "name": "Axpo — Axpo and Mosolf build one of the largest PV car-park canopies (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://www.nypa.gov/News/Press-Releases/2026/20260924-solar",
+        "name": "New York Power Authority — NYC's first solar canopy on a municipal parking garage, 24 Sep 2026 (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://www.wiwo.de/technologie/wirtschaft-von-oben/parkplatz-mit-solaranlage-satellitenbilder-zeigen-neuen-energie-trend/100265599.html",
+        "name": "WirtschaftsWoche — solar power plants over parking lots, satellite images, 1 Nov 2026 (German)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-index-2026-councils/",
+        "name": "SPFI — Israel's roof index: 22% used, and the gap is in the cities"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r339-asu-parking-canopy.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Looking up at rows of solar panels on a steel frame above parked cars",
+          "he": "מבט כלפי מעלה על שורות פאנלים סולאריים על מסגרת פלדה מעל מכוניות חונות"
+        },
+        "caption": {
+          "en": "Solar panels over a car park at Arizona State University, USA, February 2009. Illustrative: not Kippenheim or Queens.",
+          "he": "פאנלים סולאריים מעל חניון באוניברסיטת אריזונה, ארה״ב, פברואר 2009. להמחשה: לא קיפנהיים ולא קווינס."
+        },
+        "credit": "Kevin Dooley / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_on_car_parking.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Solar panels on car parking.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1400,
+        "height": 1048,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-new-haven-carports.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Aerial view of three rows of solar carports beside a highway",
+          "he": "מבט מהאוויר על שלוש שורות של חניות מקורות בפאנלים ליד כביש מהיר"
+        },
+        "caption": {
+          "en": "Solar carports at the Hotel Marcel car park, New Haven, Connecticut, USA, May 2023. Illustrative: not Kippenheim or Queens.",
+          "he": "חניות מקורות בפאנלים בחניון מלון מרסל, ניו הייבן, קונטיקט, ארה״ב, מאי 2023. להמחשה: לא קיפנהיים ולא קווינס."
+        },
+        "credit": "pedrik / Wikimedia Commons, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parking_under_Solar_Canopy_(52937580768).jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.0 on Wikimedia Commons; File:Parking under Solar Canopy (52937580768).jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 590,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-apu-carports.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Solar carports behind trees at the edge of a car park",
+          "he": "חניות מקורות בפאנלים מאחורי עצים בשולי חניון"
+        },
+        "caption": {
+          "en": "Solar carports at American Public University, USA, August 2022. Illustrative: not Kippenheim or Queens.",
+          "he": "חניות מקורות בפאנלים באוניברסיטת American Public University, ארה״ב, אוגוסט 2022. להמחשה: לא קיפנהיים ולא קווינס."
+        },
+        "credit": "G. Edward Johnson / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Public_University_solar_carport_2022-08-07_13-40-16.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:American Public University solar carport 2022-08-07 13-40-16.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 540,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/parking-lots-power-plants-kippenheim-new-york-native-1.json",
+        "id": "parking-lots-power-plants-kippenheim-new-york-native-1",
+        "afterParagraph": 2,
+        "title": {
+          "en": "Two car-park roofs, two models",
+          "he": "שני גגות חניה, שני מודלים"
+        },
+        "kind": "figures"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 3,
+        "url": {
+          "en": "/en/article-israel-rooftop-solar-index-2026-councils/",
+          "he": "/he/article-israel-rooftop-solar-index-2026-councils/"
+        },
+        "label": {
+          "en": "Israel's roof index: 22% used, and the gap is in the cities",
+          "he": "מדד הגגות של ישראל: 22% מנוצלים, והפער בערים"
         },
         "before": {
           "en": "Related: ",
@@ -18047,6 +18897,152 @@
     }
   },
   {
+    "id": "rooftop-solar-capacity-from-aerial-images",
+    "topic": "research",
+    "title": {
+      "en": "Counting rooftop solar from the air, with fewer errors",
+      "he": "לספור סולאר על גגות מהאוויר, עם פחות טעויות"
+    },
+    "excerpt": {
+      "en": "A November 2026 preprint estimates the capacity of rooftop systems directly from aerial images of 7,590 French installations, with 8.7% to 12.5% lower error than a model that multiplies area by density. SPFI's map faces the same gap.",
+      "he": "מאמר טרום־פרסום מנובמבר 2026 מעריך את ההספק של מערכות על גגות ישירות מתצלומי אוויר של 7,590 מתקנים בצרפת, עם שגיאה נמוכה ב־8.7% עד 12.5% ממודל שמכפיל שטח בצפיפות. המפה של SPFI מתמודדת עם אותו פער."
+    },
+    "body": {
+      "en": [
+        "Israel counts rooftop solar through connection records, and the Energy Ministry's new roof index uses AI to map free roof area. What is harder is knowing how many kilowatts already sit on a given roof when records are incomplete or late. A preprint posted on arXiv on 18 November 2026 takes on that question.",
+        "Guibin Chen, Emma Fan and Yuzhang Lin worked with aerial images of 7,590 rooftop installations in France. The usual method finds the panels, measures their area and multiplies it by an assumed power per square metre. Their \"Direct Head\" keeps the panel-finding step but estimates capacity straight from the panel region, \"directly regressing nonnegative capacity from PV-region features and area descriptors\".",
+        "Against a matched model that multiplies area by density, it cut the mean absolute error by 8.7% on the original test split and by 12.5% when whole French départements were held out, and a percentage error measure by 14.0% and 20.7%. \"Segmentation provides useful spatial evidence without requiring capacity to be determined by an area-density product,\" the authors write.",
+        "The limits are clear. It is a preprint, not yet peer reviewed, and the abstract reports only relative gains, not absolute errors. It was tested on French roofs only; no Israeli images were part of the test.",
+        "For SPFI the value is a check on the registers: an independent estimate of what is already on the roofs, region by region, that can be set against connection data and the ministry's potential map.",
+        "What SPFI concludes: worth testing, not adopting. SPFI would need labelled Israeli samples, and would publish the error range with every estimate it made this way.",
+        "What SPFI does not know yet: the absolute size of the errors; how the model performs on Israeli images; whether the code and data are open; and whether a peer-reviewed version will follow."
+      ],
+      "he": [
+        "ישראל סופרת סולאר על גגות דרך רשומות החיבור, ומדד הגגות החדש של משרד האנרגיה משתמש בבינה מלאכותית כדי למפות שטח גג פנוי. קשה יותר לדעת כמה קילוואט כבר מותקנים על גג מסוים כשהרשומות חסרות או מאחרות. מאמר טרום־פרסום שהועלה ל־arXiv ב־18 בנובמבר 2026 עוסק בשאלה הזאת.",
+        "גוויבין צ׳ן, אמה פן ויוז׳אנג לין עבדו עם תצלומי אוויר של 7,590 מתקנים על גגות בצרפת. השיטה המקובלת מזהה את הפאנלים, מודדת את שטחם ומכפילה אותו בהספק משוער למטר רבוע. ה־Direct Head שלהם שומר על שלב זיהוי הפאנלים אבל מעריך את ההספק ישירות מאזור הפאנלים, \"ברגרסיה ישירה של הספק לא־שלילי ממאפייני אזור ה־PV וממתארי שטח\" (תרגום SPFI).",
+        "מול מודל מותאם שמכפיל שטח בצפיפות, הוא הפחית את השגיאה המוחלטת הממוצעת ב־8.7% בחלוקת הבדיקה המקורית וב־12.5% כשמחוזות שלמים בצרפת הוצאו מהאימון, ומדד שגיאה באחוזים ב־14.0% וב־20.7%. \"הפילוח מספק ראיה מרחבית שימושית בלי לחייב שההספק ייקבע כמכפלה של שטח בצפיפות\", כותבים המחברים (תרגום SPFI).",
+        "המגבלות ברורות. זה מאמר טרום־פרסום שעוד לא עבר ביקורת עמיתים, והתקציר מדווח רק על שיפור יחסי, לא על גודל השגיאה עצמה. הוא נבדק על גגות בצרפת בלבד; תצלומים מישראל לא היו חלק מהבדיקה.",
+        "בשביל SPFI הערך הוא בדיקה של המרשמים: הערכה עצמאית של מה שכבר מותקן על הגגות, אזור אחרי אזור, שאפשר להעמיד מול נתוני החיבור ומפת הפוטנציאל של המשרד.",
+        "המסקנה של SPFI: שווה בדיקה, לא אימוץ. SPFI תצטרך דוגמאות מתויגות מישראל, ותפרסם את טווח השגיאה עם כל הערכה שתיעשה בדרך הזאת.",
+        "מה SPFI עוד לא יודעת: מה גודל השגיאות עצמן; איך המודל מתפקד על תצלומים מישראל; האם הקוד והנתונים פתוחים; והאם תצא גרסה שעברה ביקורת עמיתים."
+      ]
+    },
+    "type": {
+      "en": "Research brief",
+      "he": "תקציר מחקר"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.22076",
+        "name": "Chen, Fan and Lin — Segmentation-Guided Direct Capacity Estimation of Rooftop Photovoltaics from Aerial Imagery, arXiv 2611.22076, 18 Nov 2026 (read 1 Jan 2027)"
+      },
+      {
+        "url": "https://spfi.co.il/en/article-israel-rooftop-solar-index-2026-councils/",
+        "name": "SPFI — Israel's roof index: 22% used, and the gap is in the cities"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r340-bacolod-rooftops.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Aerial view of a city centre with a shopping complex, some roofs carrying solar panels",
+          "he": "מבט מהאוויר על מרכז עיר עם מתחם קניות, וחלק מהגגות עם פאנלים סולאריים"
+        },
+        "caption": {
+          "en": "Rooftops in central Bacolod, Philippines, from the air, May 2026.",
+          "he": "גגות במרכז בקולוד, הפיליפינים, מבט מהאוויר, מאי 2026."
+        },
+        "credit": "Jcninoo / Wikimedia Commons, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_SM_City_Bacolod_and_Bacolod_Public_Plaza_2026-05-03.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 4.0 on Wikimedia Commons; File:Aerial view of SM City Bacolod and Bacolod Public Plaza 2026-05-03.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 640,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-brooklyn-solar-roof.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "A flat roof covered with solar panels, with a city skyline behind",
+          "he": "גג שטוח מכוסה בפאנלים סולאריים, וקו רקיע של עיר מאחור"
+        },
+        "caption": {
+          "en": "A solar roof in Brooklyn, New York, USA, September 2018.",
+          "he": "גג סולארי בברוקלין, ניו יורק, ארה״ב, ספטמבר 2018."
+        },
+        "credit": "EY418 / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Rooftop Solar Panels.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-delhi-campus-from-above.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "Straight-down view of lawns, trees and buildings with panels on their roofs",
+          "he": "מבט ישר מלמעלה על מדשאות, עצים ומבנים עם פאנלים על הגגות"
+        },
+        "caption": {
+          "en": "Rooftop panels on the Jamia Millia Islamia campus, New Delhi, India, seen from straight above.",
+          "he": "פאנלים על גגות קמפוס ג׳אמיה מיליה איסלמיה, ניו דלהי, הודו, מבט ישר מלמעלה."
+        },
+        "credit": "Timfuzail / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top-down_aerial_view_of_Jamia_Millia_Islamia_campus_lawns.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Top-down aerial view of Jamia Millia Islamia campus lawns.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 720,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/rooftop-solar-capacity-from-aerial-images-native-1.json",
+        "id": "rooftop-solar-capacity-from-aerial-images-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Direct estimates cut the error most on unseen regions",
+          "he": "הערכה ישירה הפחיתה את השגיאה הכי הרבה באזורים שלא נראו"
+        },
+        "kind": "bars"
+      }
+    ],
+    "toolLinks": [
+      {
+        "afterParagraph": 1,
+        "url": {
+          "en": "/en/article-israel-rooftop-solar-index-2026-councils/",
+          "he": "/he/article-israel-rooftop-solar-index-2026-councils/"
+        },
+        "label": {
+          "en": "Israel's roof index: 22% used, and the gap is in the cities",
+          "he": "מדד הגגות של ישראל: 22% מנוצלים, והפער בערים"
+        },
+        "before": {
+          "en": "Related: ",
+          "he": "לקריאה נוספת: "
+        },
+        "after": {
+          "en": ".",
+          "he": "."
+        }
+      }
+    ]
+  },
+  {
     "id": "rooftop-tariff-decision-2027",
     "topic": "industry",
     "title": {
@@ -18678,6 +19674,127 @@
       "en": "Two municipal tenders published in late December show opposite ways for an Israeli city to get value from solar. Sderot's economic company wants up to three contractors per chapter to build solar, batteries and canopies it would pay for and own. Tel Aviv–Yafo's economic development authority wants a private supplier to sell the city power at a discount, with an option, which the city does not promise to use, to build on city property.",
       "he": "שני מכרזים עירוניים שפורסמו בסוף דצמבר מראים שתי דרכים הפוכות שבהן עיר בישראל יכולה להפיק ערך ממערכות סולאריות."
     }
+  },
+  {
+    "id": "selait-solar-plan-deposit-judea-samaria",
+    "topic": "industry",
+    "title": {
+      "en": "Sela'it solar plan filed for objections in Judea and Samaria",
+      "he": "תוכנית סולארית בסלעית הופקדה להתנגדויות ביהודה ושומרון"
+    },
+    "excerpt": {
+      "en": "On 19 November the Civil Administration's planning council filed plan 112/1/2/6 for a photovoltaic facility south of Sela'it. It rezones agricultural land for farming and engineering installations; the notice lists the land as lands of the villages Kafr Sur and Kafr Jammal.",
+      "he": "ב־19 בנובמבר הפקידה מועצת התכנון של המנהל האזרחי את תוכנית 112/1/2/6 למתקן פוטו־וולטאי מדרום לסלעית. התוכנית משנה ייעוד של קרקע חקלאית לקרקע חקלאית ולמתקנים הנדסיים; ההודעה מציינת שהקרקע היא אדמות הכפרים כפר צור וכפר ג׳מאל."
+    },
+    "body": {
+      "en": [
+        "On 19 November the Civil Administration for Judea and Samaria published a notice that detailed plan 112/1/2/6, \"for a photovoltaic facility, Sela'it\", has been deposited. The notice comes from the Higher Planning Council's sub-committee for environmental quality and was published in Hebrew and Arabic.",
+        "The plan lies \"south of the farm-buildings area of the Sela'it settlement\", in the Shomron Regional Council, according to the notice. Its stated aims are to change the land's designation from agricultural land, open public space and a path to agricultural land and engineering installations, and to set building rules and stages of work. It amends plan 112/1/2 and regional plan S-15.",
+        "The notice also lists the land. Under \"blocks and parcels\" it names \"lands of the village Kafr Sur\" and \"lands of the village Kafr Jammal\", with parts of fiscal blocks 2 and 5 and the local place names of each.",
+        "Deposit opens the public stage of planning. Anyone with an interest in land, a building or another planning matter who sees themselves harmed may object within 60 days of the later of the notice's newspaper publications, by post to the planning bureau in Beit El or by email. The copy SPFI read leaves the newspaper date blank.",
+        "The notice gives no capacity, developer, cost or grid route, and does not say whether the land will be farmed under the panels. SPFI's agrivoltaic map has no record of this plan number.",
+        "What SPFI concludes: this is a deposited plan, not an approval or a permit. What is known comes only from the notice: its place, its aims and whose land it lists. Anything more depends on the plan's own documents and any objections.",
+        "What SPFI does not know yet: the capacity and the developer; the objection deadline; whether the land will be farmed under the panels; and how the planning council will rule on any objections."
+      ],
+      "he": [
+        "ב־19 בנובמבר פרסם המנהל האזרחי לאזור יהודה ושומרון הודעה על הפקדת תוכנית מפורטת 112/1/2/6 \"למתקן פוטו־וולטאי סלעית\". ההודעה היא של ועדת המשנה לאיכות הסביבה של מועצת התכנון העליונה, והיא פורסמה בעברית ובערבית.",
+        "מקום התוכנית הוא \"דרומית לאזור מבני משק של היישוב סלעית\", במועצה האזורית שומרון, לפי ההודעה. מטרותיה הן שינוי ייעוד קרקע מקרקע חקלאית, שצ״פ ושביל לקרקע חקלאית ומתקנים הנדסיים, וקביעת הוראות בנייה ושלבי ביצוע. היא משנה את תוכנית 112/1/2 ואת תוכנית המתאר האזורית S-15.",
+        "ההודעה מפרטת גם את הקרקע. תחת \"גושים וחלקות\" היא מציינת \"אדמות הכפר צור\" ו\"אדמות הכפר ג׳מאל\", עם חלקים מגושים פיסקליים 2 ו־5 ושמות המקומות של כל אחד.",
+        "ההפקדה פותחת את השלב הציבורי של התכנון. כל מי שיש לו עניין בקרקע, בבניין או בכל פרט תכנוני אחר ורואה את עצמו נפגע רשאי להגיש התנגדות בתוך 60 יום מהמאוחר מבין מועדי פרסום ההודעה בעיתונים, בדואר ללשכת התכנון בבית אל או בדוא״ל. בעותק ש־SPFI קראה מועד הפרסום בעיתון נשאר ריק.",
+        "ההודעה אינה מציינת הספק, יזם, עלות או תוואי חיבור לרשת, ואינה אומרת אם תהיה חקלאות מתחת לפאנלים. במפה האגרו־וולטאית של SPFI אין רשומה עם מספר התוכנית הזה.",
+        "המסקנה של SPFI: זו תוכנית שהופקדה, לא אישור ולא היתר. מה שידוע מגיע רק מההודעה: המקום, המטרות ואדמות מי היא מציינת. כל השאר תלוי במסמכי התוכנית עצמם ובהתנגדויות, אם יוגשו.",
+        "מה SPFI עוד לא יודעת: ההספק והיזם; המועד האחרון להתנגדויות; האם תהיה חקלאות מתחת לפאנלים; ואיך תכריע מועצת התכנון בהתנגדויות, אם יוגשו."
+      ]
+    },
+    "type": {
+      "en": "Planning brief",
+      "he": "תקציר תכנוני"
+    },
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://www.gov.il/he/pages/112126",
+        "name": "Civil Administration (COGAT) — notice of deposit, detailed plan 112/1/2/6, photovoltaic facility Sela'it, 19 Nov 2026 (Hebrew; Hebrew and Arabic notice files; read 1 Jan 2027)"
+      }
+    ],
+    "glossary": [],
+    "images": [
+      {
+        "src": "/assets/photos/r339-selait-hillside.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "Houses on a wooded hillside under a hazy sky",
+          "he": "בתים על צלע גבעה מיוערת תחת שמיים מעוננים"
+        },
+        "caption": {
+          "en": "Houses of Sela'it on the hillside, seen from Tzofim, March 2016.",
+          "he": "בתי סלעית על צלע הגבעה, מבט מצופים, מרץ 2016."
+        },
+        "credit": "עדירל / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salit1739.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Salit1739.JPG; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 640,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-selait-kafr-sur.jpg",
+        "afterParagraph": 4,
+        "alt": {
+          "en": "Hills with a road and buildings of two communities in the distance",
+          "he": "גבעות עם כביש ומבנים של שני יישובים במרחק"
+        },
+        "caption": {
+          "en": "The area of Sela'it and Kafr Sur, seen from Tzofim, March 2016.",
+          "he": "אזור סלעית וכפר צור, מבט מצופים, מרץ 2016."
+        },
+        "credit": "עדירל / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salit1744.JPG",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Salit1744.JPG; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 640,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r339-tayibe-from-selait.jpg",
+        "afterParagraph": 5,
+        "alt": {
+          "en": "A town spread across the plain below, seen over trees from a hill",
+          "he": "עיר הפרושה במישור למטה, מבט מעל עצים מראש גבעה"
+        },
+        "caption": {
+          "en": "Tayibe, seen from Sela'it, around 2010.",
+          "he": "טייבה, מבט מסלעית, בסביבות 2010."
+        },
+        "credit": "Qais Jabareh / PikiWiki Israel / Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_16080_A_view_of_Taybee_from_Saleet_Settlement.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:PikiWiki Israel 16080 A view of Taybee from Saleet Settlement.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 960,
+        "height": 643,
+        "w800": true
+      }
+    ],
+    "charts": [
+      {
+        "dataPath": "/assets/chart-data/selait-solar-plan-deposit-judea-samaria-native-1.json",
+        "id": "selait-solar-plan-deposit-judea-samaria-native-1",
+        "afterParagraph": 3,
+        "title": {
+          "en": "Sela'it's plan is at the objection stage",
+          "he": "התוכנית בסלעית נמצאת בשלב ההתנגדויות"
+        },
+        "kind": "status"
+      }
+    ]
   },
   {
     "id": "shade-crops-weather",
@@ -20176,14 +21293,14 @@
     "body": {
       "en": [
         "An open asphalt court in July is close to unusable at midday. In July 2025 the government approved a national programme to put [[solar-canopy|solar canopies]] over public sports fields, with NIS 34 million for 2025 and an estimated 3,500 fields nationwide. The pitch combines four things: shade, rain cover, longer playing hours and electricity that earns the council money.",
-        "In July 2026 the Energy Ministry named 42 local authorities for the next round of grants. Reported figures are NIS 15 million in total, NIS 300,000–450,000 per authority depending on its [[socio-economic-cluster|socio-economic cluster]], more than 25,000 m² of canopy and over 3 MW of panels. Or Yehuda, for example, received NIS 375,000. A grant is a commitment, not a court: councils still need a site, a design, a building permit, a contractor and a grid connection.",
+        "In July 2026 the Energy Ministry named 42 local authorities for the next round of grants. Reported figures are NIS 15 million in total, NIS 300,000–450,000 per authority depending on its [[socio-economic-cluster|socio-economic cluster]], more than 25,000 m² of canopy and over 3 MW of panels. Or Yehuda, for example, received NIS 375,000. A grant is a commitment, not a court: councils still need a site, a design, a building permit, a contractor and a grid connection. Update, 1 January 2027: the call those grants came from, the Energy Ministry's call 29/2026 for solar roofing in public space, sets minimums in its technical appendix. Each canopy must have at least 80 kW DC and 600 m² of roof, and at least 6 metres of clear height from the floor to the lowest part of the roof, \"so as to ensure free use of the field\". It connects to the national grid and may carry the field's lighting, which must be LED, with remote monitoring of output. The field must stay open to the public without conditions; at a school, after school hours. The appendix recommends a 30-year output warranty on panels and 12 years on panels and inverters.",
         "Tel Aviv offers the clearest built example. In August 2025 the city’s Economic Development Authority and Apollo Power hung lightweight, flexible solar film on a tensioned cable net over the court at Hatzri school in Tel Baruch. The city judged it on safety, appearance, cost, output and full shade. On 21 October 2026 Apollo’s subsidiary SolarPaint reported an order worth about NIS 3.8 million to roof more Tel Aviv courts, for completion in 2027 subject to permits and grid approval. A ministry event report in November said about 60 municipal staff toured the pilot.",
         "Financing is getting easier too. Israel’s Knesset has exempted PV structures that cover an area or a building from certain drainage, road and sidewalk levies until the end of 2030.",
         "What is still missing is evidence about the space under the panels. None of the public sources SPFI checked report the pilot’s capacity, its output or how much cooler the court is. A canopy can be a generic steel shed or a piece of civic architecture with good light, drainage, acoustics and night lighting. Councils choose which one they get when they write the tender."
       ],
       "he": [
         "מגרש אספלט פתוח ביולי כמעט לא שמיש בצהריים. ביולי 2025 אישרה הממשלה תוכנית לאומית ל[[solar-canopy|קירוי סולארי]] של מגרשי ספורט ציבוריים, עם 34 מיליון ש\"ח ל-2025 והערכה של כ-3,500 מגרשים ברחבי הארץ. ההבטחה משלבת ארבעה דברים: צל, מחסה מגשם, שעות פעילות ארוכות יותר וחשמל שמכניס כסף לרשות.",
-        "ביולי 2026 בחר משרד האנרגיה 42 רשויות מקומיות לסבב המענקים הבא. לפי הדיווחים: 15 מיליון ש\"ח בסך הכול, 300–450 אלף ש\"ח לרשות לפי ה[[socio-economic-cluster|אשכול החברתי-כלכלי]], יותר מ-25 אלף מ\"ר קירוי ויותר מ-3 מגה-וואט. אור יהודה, למשל, קיבלה 375 אלף ש\"ח. מענק הוא התחייבות, לא מגרש: הרשות עדיין צריכה אתר, תכנון, היתר בנייה, קבלן וחיבור לרשת.",
+        "ביולי 2026 בחר משרד האנרגיה 42 רשויות מקומיות לסבב המענקים הבא. לפי הדיווחים: 15 מיליון ש\"ח בסך הכול, 300–450 אלף ש\"ח לרשות לפי ה[[socio-economic-cluster|אשכול החברתי-כלכלי]], יותר מ-25 אלף מ\"ר קירוי ויותר מ-3 מגה-וואט. אור יהודה, למשל, קיבלה 375 אלף ש\"ח. מענק הוא התחייבות, לא מגרש: הרשות עדיין צריכה אתר, תכנון, היתר בנייה, קבלן וחיבור לרשת. עדכון, 1 בינואר 2027: הקול הקורא שממנו הגיעו המענקים, קול קורא 29/2026 של משרד האנרגיה לקירוי סולארי במרחב הציבורי, קובע דרישות מינימום בנספח המקצועי שלו. כל קירוי חייב להיות בהספק של לפחות 80 קילוואט DC ובשטח של לפחות 600 מ״ר, ובגובה נטו של לפחות 6 מטרים מהרצפה ועד החלק התחתון של הקירוי, \"באופן המבטיח שימוש חופשי במגרש\". המערכת מתחברת לרשת החשמל הארצית ויכולה לכלול את תאורת המגרש, שתהיה בגופי LED, עם ניטור מרחוק של הייצור. המגרש חייב להיות פתוח לשימוש הציבור ללא תנאי; במוסד חינוך, אחרי שעות הלימודים. הנספח ממליץ על אחריות של 30 שנה לתפוקת הפאנלים ושל 12 שנה על פאנלים וממירים.",
         "תל אביב מציעה את הדוגמה הבנויה הברורה ביותר. באוגוסט 2025 תלו הרשות לפיתוח כלכלי של העירייה ואפולו פאוור יריעות סולאריות גמישות וקלות על רשת כבלים מתוחה מעל מגרש בית הספר חצרי בתל ברוך. העירייה בחנה את הפיילוט לפי בטיחות, נראות, מחיר, תפוקה והצללה מלאה. ב-21 באוקטובר 2026 דיווחה סולארפיינט, בת של אפולו, על הזמנה של כ-3.8 מיליון ש\"ח לקירוי מגרשים נוספים בעיר, להשלמה ב-2027 בכפוף להיתרים ולאישור חיבור. לפי דיווח משרד האנרגיה מנובמבר, כ-60 נציגי רשויות סיירו בפיילוט.",
         "גם המימון מתקל. הכנסת פטרה מתקנים פוטו-וולטאיים המקרים שטח או מבנה מחלק מהיטלי הניקוז, הכביש והמדרכה עד סוף 2030.",
         "מה שעדיין חסר הוא מידע על המרחב שמתחת לפאנלים. אף אחד מהמקורות שבדק SPFI אינו מדווח על ההספק של הפיילוט, על התפוקה שלו או על כמה המגרש נעשה קריר יותר. קירוי יכול להיות סכיית פלדה גנרית, או פריט של אדריכלות ציבורית עם אור טוב, ניקוז, אקוסטיקה ותאורת לילה. הרשויות בוחרות ביניהן כבר בשלב כתיבת המכרז."
@@ -20210,6 +21327,10 @@
       {
         "url": "https://www.srugim.co.il/1153166-%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94-%D7%90%D7%99%D7%A9%D7%A8%D7%94-%D7%9E%D7%92%D7%A8%D7%A9%D7%99-%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%99%D7%A4%D7%99%D7%A7",
         "name": "Srugim — government approves national sports-field solar programme (Jul 2025)"
+      },
+      {
+        "url": "https://www.gov.il/BlobFolder/rfp/tender-29-2026/he/tender-29-2026-changes.pdf#page=23",
+        "name": "Energy Ministry — call 29/2026, solar roofing in public space in local authorities, updated June 2026, appendix 7 technical specification (Hebrew, read 1 Jan 2027)"
       }
     ],
     "glossary": [
@@ -20236,7 +21357,71 @@
         }
       }
     ],
-    "images": [],
+    "images": [
+      {
+        "src": "/assets/photos/r340-rehovot-open-court.jpg",
+        "afterParagraph": 1,
+        "alt": {
+          "en": "An empty outdoor basketball court with floodlights under storm clouds",
+          "he": "מגרש כדורסל פתוח וריק עם תאורה תחת עננים כבדים"
+        },
+        "caption": {
+          "en": "An uncovered basketball court in a Rehovot park, with no canopy.",
+          "he": "מגרש כדורסל לא מקורה בפארק ברחובות, בלי קירוי."
+        },
+        "credit": "Davidi Vardi / PikiWiki Israel / Wikimedia Commons, CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:97846_a_basketball_court_in_rehovot_PikiWiki_Israel.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY 2.5 on Wikimedia Commons; File:97846 a basketball court in rehovot PikiWiki Israel.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 853,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-san-benedetto-stadium-roof.jpg",
+        "afterParagraph": 2,
+        "alt": {
+          "en": "Aerial view of a football stadium with solar panels on the stand roofs",
+          "he": "מבט מהאוויר על אצטדיון כדורגל עם פאנלים סולאריים על גגות היציעים"
+        },
+        "caption": {
+          "en": "Solar panels on the stand roofs of the Riviera delle Palme stadium, San Benedetto del Tronto, Italy. The pitch stays open.",
+          "he": "פאנלים סולאריים על גגות היציעים באצטדיון ריביירה דלה פאלמה, סן בנדטו דל טרונטו, איטליה. המגרש עצמו פתוח."
+        },
+        "credit": "Luigi936 / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadio_Riviera_delle_Palme.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Stadio Riviera delle Palme.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 848,
+        "w800": true
+      },
+      {
+        "src": "/assets/photos/r340-newton-north-canopy.jpg",
+        "afterParagraph": 3,
+        "alt": {
+          "en": "Looking up at the steel beams and undersides of a solar canopy",
+          "he": "מבט כלפי מעלה על קורות הפלדה ועל צידם התחתון של פאנלים בקירוי סולארי"
+        },
+        "caption": {
+          "en": "Under a solar canopy at Newton North High School, Massachusetts, USA. It covers parking, not a court.",
+          "he": "מתחת לקירוי סולארי בתיכון ניוטון נורת׳, מסצ׳וסטס, ארה״ב. הוא מקרה חניה, לא מגרש."
+        },
+        "credit": "ArnoldReinhold / Wikimedia Commons, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panel_undersides_NNHS.agr.jpg",
+        "rights": {
+          "status": "cleared",
+          "note": "CC BY-SA 4.0 on Wikimedia Commons; File:Solar panel undersides NNHS.agr.jpg; licence read 2027-01-01 on the Commons file page; resized for the web, otherwise unchanged."
+        },
+        "width": 1280,
+        "height": 960,
+        "w800": true
+      }
+    ],
     "relatedPins": [
       "solar-sports-roofs-shade-first"
     ]

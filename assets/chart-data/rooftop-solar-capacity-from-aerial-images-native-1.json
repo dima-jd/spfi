@@ -1,0 +1,117 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Direct estimates cut the error most on unseen regions",
+    "he": "הערכה ישירה הפחיתה את השגיאה הכי הרבה באזורים שלא נראו"
+  },
+  "subtitle": {
+    "en": "Reduction in error against an area-times-density model, %",
+    "he": "הפחתה בשגיאה לעומת מודל של שטח כפול צפיפות, %"
+  },
+  "max": 25,
+  "groups": [
+    {
+      "label": {
+        "en": "Original test split",
+        "he": "חלוקת הבדיקה המקורית"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Mean absolute error",
+            "he": "שגיאה מוחלטת ממוצעת"
+          },
+          "detail": {
+            "en": "MAE",
+            "he": "MAE"
+          },
+          "value": 8.7,
+          "display": {
+            "en": "−8.7%",
+            "he": "‎−8.7%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Percentage error",
+            "he": "שגיאה באחוזים"
+          },
+          "detail": {
+            "en": "SMAPE",
+            "he": "SMAPE"
+          },
+          "value": 14.0,
+          "display": {
+            "en": "−14.0%",
+            "he": "‎−14.0%"
+          },
+          "tone": "second"
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Whole départements held out",
+        "he": "מחוזות שלמים הוצאו מהאימון"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Mean absolute error",
+            "he": "שגיאה מוחלטת ממוצעת"
+          },
+          "detail": {
+            "en": "MAE",
+            "he": "MAE"
+          },
+          "value": 12.5,
+          "display": {
+            "en": "−12.5%",
+            "he": "‎−12.5%"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Percentage error",
+            "he": "שגיאה באחוזים"
+          },
+          "detail": {
+            "en": "SMAPE",
+            "he": "SMAPE"
+          },
+          "value": 20.7,
+          "display": {
+            "en": "−20.7%",
+            "he": "‎−20.7%"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "7,590 French rooftop systems; averages of three runs; preprint, not peer reviewed.",
+    "he": "7,590 מערכות על גגות בצרפת; ממוצע של שלוש הרצות; טרום־פרסום, ללא ביקורת עמיתים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "arXiv 2611.22076, 18 Nov 2026",
+        "he": "arXiv 2611.22076, ‏18 בנובמבר 2026"
+      },
+      "url": "https://arxiv.org/abs/2611.22076"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "rooftop-solar-capacity-from-aerial-images-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Direct estimates cut the error most on unseen regions. Reduction in error against an area-times-density model, %",
+    "he": "הערכה ישירה הפחיתה את השגיאה הכי הרבה באזורים שלא נראו. הפחתה בשגיאה לעומת מודל של שטח כפול צפיפות, %"
+  }
+}

@@ -111,6 +111,13 @@
       "press"
     ]
   },
+  "arava-solar-greenhouse-dryland-trackers": {
+    "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "ashalim-megalim-mirrors-to-steam": {
     "section": "projects-places",
     "scope": "israel",
@@ -141,6 +148,13 @@
   },
   "bar-ilan-wheat-light-across-solar-rows": {
     "section": "innovation-research",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "battery-limits-beside-solar-fields-2026": {
+    "section": "projects-places",
     "scope": "israel",
     "groups": [
       "secondary"
@@ -258,6 +272,13 @@
       "secondary"
     ]
   },
+  "cranberries-under-panels-shade-threshold": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "dimona-edf-financial-close": {
     "section": "projects-places",
     "scope": "israel",
@@ -268,6 +289,13 @@
   "dudaim-landfill-solar-storage-tender": {
     "section": "projects-places",
     "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "dutch-solar-parks-25-percent-open-space": {
+    "section": null,
+    "scope": "international",
     "groups": [
       "secondary"
     ]
@@ -818,6 +846,13 @@
       "secondary"
     ]
   },
+  "new-york-sun-and-soil-agripv-fund": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "one-roof-many-users-wheeling": {
     "section": null,
     "scope": "international",
@@ -841,6 +876,13 @@
   },
   "panasonic-perovskite-glass-nagahama-2029": {
     "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "parking-lots-power-plants-kippenheim-new-york": {
+    "section": null,
     "scope": "international",
     "groups": [
       "secondary"
@@ -944,6 +986,13 @@
       "secondary"
     ]
   },
+  "rooftop-solar-capacity-from-aerial-images": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "rooftop-tariff-decision-2027": {
     "section": "solar-in-numbers",
     "scope": "israel",
@@ -974,6 +1023,13 @@
   },
   "sderot-tel-aviv-two-ways-city-buys-solar": {
     "section": "companies-services",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "selait-solar-plan-deposit-judea-samaria": {
+    "section": "projects-places",
     "scope": "israel",
     "groups": [
       "secondary"

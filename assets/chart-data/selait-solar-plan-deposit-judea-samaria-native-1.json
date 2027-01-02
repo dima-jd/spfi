@@ -1,0 +1,96 @@
+{
+  "kind": "status",
+  "title": {
+    "en": "Sela'it's plan is at the objection stage",
+    "he": "התוכנית בסלעית נמצאת בשלב ההתנגדויות"
+  },
+  "subtitle": {
+    "en": "Planning steps for plan 112/1/2/6; the spacing is not to scale",
+    "he": "שלבי התכנון של תוכנית 112/1/2/6; המרווחים אינם בקנה מידה"
+  },
+  "items": [
+    {
+      "tone": "accent",
+      "date": {
+        "en": "19 Nov 2026",
+        "he": "19 בנובמבר 2026"
+      },
+      "name": {
+        "en": "Deposit notice published",
+        "he": "הודעה על הפקדה פורסמה"
+      },
+      "statusNote": {
+        "en": "Hebrew and Arabic",
+        "he": "בעברית ובערבית"
+      }
+    },
+    {
+      "tone": "second",
+      "date": {
+        "en": "60 days",
+        "he": "60 יום"
+      },
+      "name": {
+        "en": "Objections open",
+        "he": "התנגדויות פתוחות"
+      },
+      "statusNote": {
+        "en": "from the later newspaper date, which the notice leaves blank",
+        "he": "מהמאוחר ממועדי הפרסום בעיתונים, שנשאר ריק בהודעה"
+      }
+    },
+    {
+      "tone": "context",
+      "date": {
+        "en": "Not yet",
+        "he": "עוד לא"
+      },
+      "name": {
+        "en": "Hearing and decision",
+        "he": "דיון והחלטה"
+      },
+      "statusNote": {
+        "en": "planning council",
+        "he": "מועצת התכנון"
+      }
+    },
+    {
+      "tone": "context",
+      "date": {
+        "en": "Not yet",
+        "he": "עוד לא"
+      },
+      "name": {
+        "en": "Approval, permit, building",
+        "he": "אישור, היתר, הקמה"
+      },
+      "statusNote": {
+        "en": "none reported",
+        "he": "לא דווח"
+      }
+    }
+  ],
+  "note": {
+    "en": "A deposited plan is not an approval.",
+    "he": "תוכנית שהופקדה אינה אישור."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Civil Administration notice, 19 Nov 2026",
+        "he": "הודעת המנהל האזרחי, 19 בנובמבר 2026"
+      },
+      "url": "https://www.gov.il/he/pages/112126"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "selait-solar-plan-deposit-judea-samaria-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Sela'it's plan is at the objection stage. Planning steps for plan 112/1/2/6; the spacing is not to scale",
+    "he": "התוכנית בסלעית נמצאת בשלב ההתנגדויות. שלבי התכנון של תוכנית 112/1/2/6; המרווחים אינם בקנה מידה"
+  }
+}

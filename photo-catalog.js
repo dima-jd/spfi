@@ -3492,3 +3492,181 @@ Object.assign(assignments, {
   "mateh-yehuda-pv-battery-framework-06-2026": "r338-yehud-rooftop-pv",
   "yunnan-terrain-shading-agripv-site-screening": "r338-hillside-pv-turkey"
 });
+
+// Radar backlog stories, 2 Jan 2027: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "battery-limits-beside-solar-fields-2026": null,
+  "parking-lots-power-plants-kippenheim-new-york": null,
+  "cranberries-under-panels-shade-threshold": null,
+  "selait-solar-plan-deposit-judea-samaria": null,
+  "arava-solar-greenhouse-dryland-trackers": null,
+  "rooftop-solar-capacity-from-aerial-images": null,
+  "dutch-solar-parks-25-percent-open-space": null,
+  "new-york-sun-and-soil-agripv-fund": null
+});
+
+// Radar backlog p12, 1 Jan 2027: licensed photos from SPFI researcher rounds 339–341, licences read on the source pages 2027-01-01
+Object.assign(photos, {
+  "r339-cape-verde-microgrid": {
+    "src": "./assets/photos/r339-cape-verde-microgrid.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Micro-grid_using_small_wind_turbines,_solar_PV,_energy_storage..jpg",
+    "credit": "Munro89",
+    "alt": {
+      "en": "Solar panel rows, small wind turbines and an equipment container on a fenced site",
+      "he": "שורות פאנלים סולאריים, טורבינות רוח קטנות ומכולת ציוד באתר מגודר"
+    },
+    "note": {
+      "en": "A small solar, wind and storage microgrid in Cape Verde, October 2012. Illustrative: not an Israeli site.",
+      "he": "מיקרו־רשת קטנה של שמש, רוח ואגירה בכף ורדה, אוקטובר 2012. להמחשה: לא אתר בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Micro-grid using small wind turbines, solar PV, energy storage..jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r339-australia-car-park-canopy": {
+    "src": "./assets/photos/r339-australia-car-park-canopy.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old-Spot-Solar-Car-Park-Shade.jpg",
+    "credit": "Flicker02",
+    "alt": {
+      "en": "Aerial view of a long solar canopy over parked cars between trees",
+      "he": "מבט מהאוויר על קירוי סולארי ארוך מעל מכוניות חונות בין עצים"
+    },
+    "note": {
+      "en": "A solar shade canopy over a car park in Australia, July 2020. Illustrative: not Kippenheim or Queens.",
+      "he": "קירוי צל סולארי מעל חניון באוסטרליה, יולי 2020. להמחשה: לא קיפנהיים ולא קווינס."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Old-Spot-Solar-Car-Park-Shade.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r339-plymouth-cranberry-bog": {
+    "src": "./assets/photos/r339-plymouth-cranberry-bog.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plant_Vaccinium_macrocarpon_Cranberriy_bog_L_Plymouth_Mass_d_201206.jpg",
+    "credit": "Djpmapfer",
+    "alt": {
+      "en": "A red cranberry bog split by a narrow water channel, with pine woods behind",
+      "he": "ביצת חמוציות אדומה שחוצה אותה תעלת מים צרה, ויער אורנים מאחור"
+    },
+    "note": {
+      "en": "A commercial cranberry bog in Plymouth, Massachusetts, with no panels. Illustrative: not the UMass test plots.",
+      "he": "ביצת חמוציות מסחרית בפלימות׳, מסצ׳וסטס, בלי פאנלים. להמחשה: לא חלקות הניסוי של אוניברסיטת מסצ׳וסטס."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Plant Vaccinium macrocarpon Cranberriy bog L Plymouth Mass d 201206.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r339-selait-panorama": {
+    "src": "./assets/photos/r339-selait-panorama.jpg",
+    "w800": false,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sal'it1819.JPG",
+    "credit": "עדירל",
+    "alt": {
+      "en": "Wide view of green hills with a hilltop community in the distance",
+      "he": "מבט רחב על גבעות ירוקות עם יישוב על ראש גבעה במרחק"
+    },
+    "note": {
+      "en": "Sela'it and the hills around it, seen from Tzofim, Judea and Samaria, March 2016. The photo does not show the plan's parcel.",
+      "he": "סלעית והגבעות סביבה, מבט מצופים, יהודה ושומרון, מרץ 2016. התמונה לא מראה את החלקה שבתוכנית."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Sal'it1819.JPG; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r340-ein-yahav-greenhouses": {
+    "src": "./assets/photos/r340-ein-yahav-greenhouses.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_5358_ein_yahav_hot-houses.jpg",
+    "credit": "Avishai Teicher / PikiWiki Israel",
+    "alt": {
+      "en": "Rows of white greenhouses spread across a desert valley",
+      "he": "שורות של חממות לבנות הפרושות על פני עמק מדברי"
+    },
+    "note": {
+      "en": "Greenhouses at Ein Yahav in the Arava, May 2006. Regional context: not the solar greenhouse or the tracker trial.",
+      "he": "חממות בעין יהב שבערבה, מאי 2006. הקשר אזורי: לא החממה הסולארית ולא ניסוי העוקבים."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 2.5 on Wikimedia Commons; File:PikiWiki Israel 5358 ein yahav hot-houses.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r340-managua-industrial-roof": {
+    "src": "./assets/photos/r340-managua-industrial-roof.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZIPSA_buildings_5_and_6_with_rooftop_solar,_Managua.jpg",
+    "credit": "AWARGENAL",
+    "alt": {
+      "en": "Aerial view of a long white industrial roof covered with rows of solar panels",
+      "he": "מבט מהאוויר על גג תעשייתי לבן וארוך מכוסה בשורות פאנלים סולאריים"
+    },
+    "note": {
+      "en": "Solar panels on industrial roofs at the ZIPSA free trade zone, Managua, Nicaragua, seen from the air. Illustrative: not Israel.",
+      "he": "פאנלים סולאריים על גגות תעשייה באזור הסחר החופשי ZIPSA, מנגואה, ניקרגואה, מבט מהאוויר. להמחשה: לא ישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:ZIPSA buildings 5 and 6 with rooftop solar, Managua.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r340-dutch-park-green-rows": {
+    "src": "./assets/photos/r340-dutch-park-green-rows.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:201009-pic-elmo-HRV-LR_(68)_(1).jpg",
+    "credit": "IvanStoter",
+    "alt": {
+      "en": "Drone view of solar rows with green ground between them and wind turbines behind",
+      "he": "מבט רחפן על שורות פאנלים עם קרקע ירוקה ביניהן וטורבינות רוח מאחור"
+    },
+    "note": {
+      "en": "Solar rows with grass between them at a solar park in the Netherlands, October 2020.",
+      "he": "שורות פאנלים עם עשב ביניהן בפארק סולארי בהולנד, אוקטובר 2020."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:201009-pic-elmo-HRV-LR (68) (1).jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r340-saratoga-solar-farm": {
+    "src": "./assets/photos/r340-saratoga-solar-farm.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lau_000404_169108_512975_4578_(36776435186).jpg",
+    "credit": "U.S. Department of Energy",
+    "alt": {
+      "en": "Aerial view of a solar farm in a clearing among autumn woods",
+      "he": "מבט מהאוויר על חוות סולארית בקרחת יער סתווי"
+    },
+    "note": {
+      "en": "A solar farm among woods in Saratoga County, New York, October 2016. The land use under the panels is not known.",
+      "he": "חוות סולארית בין יערות במחוז סרטוגה, ניו יורק, אוקטובר 2016. השימוש בקרקע מתחת לפאנלים אינו ידוע."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "Public domain on Wikimedia Commons; File:Lau 000404 169108 512975 4578 (36776435186).jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  }
+});
+Object.assign(assignments, {
+  "battery-limits-beside-solar-fields-2026": "r339-cape-verde-microgrid",
+  "parking-lots-power-plants-kippenheim-new-york": "r339-australia-car-park-canopy",
+  "cranberries-under-panels-shade-threshold": "r339-plymouth-cranberry-bog",
+  "selait-solar-plan-deposit-judea-samaria": "r339-selait-panorama",
+  "arava-solar-greenhouse-dryland-trackers": "r340-ein-yahav-greenhouses",
+  "rooftop-solar-capacity-from-aerial-images": "r340-managua-industrial-roof",
+  "dutch-solar-parks-25-percent-open-space": "r340-dutch-park-green-rows",
+  "new-york-sun-and-soil-agripv-fund": "r340-saratoga-solar-farm"
+});

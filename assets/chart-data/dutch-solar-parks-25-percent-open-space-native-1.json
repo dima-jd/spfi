@@ -1,0 +1,97 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "Two ways to qualify as a nature-inclusive solar park",
+    "he": "שתי דרכים להיחשב פארק סולארי מכיל טבע"
+  },
+  "subtitle": {
+    "en": "SDE++ conditions for ground-mounted solar from 2026",
+    "he": "תנאי SDE++ לסולאר קרקעי מ־2026"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Route 1: permit conditions",
+        "he": "מסלול 1: תנאים בהיתר"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "25%",
+            "he": "25%"
+          },
+          "label": {
+            "en": "open space between rows, seen from above",
+            "he": "שטח פתוח בין השורות, במבט מלמעלה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "ponds and ditches do not count",
+            "he": "בריכות ותעלות לא נספרות"
+          }
+        },
+        {
+          "value": {
+            "en": "Baseline",
+            "he": "מצב בסיס"
+          },
+          "label": {
+            "en": "survey of soil, water and ecology before building",
+            "he": "סקר קרקע, מים ואקולוגיה לפני הבנייה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "then monitoring and fixes",
+            "he": "ואחר כך מעקב ותיקונים"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Route 2: certification",
+        "he": "מסלול 2: הסמכה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "A mark",
+            "he": "תו"
+          },
+          "label": {
+            "en": "such as EcoCertified",
+            "he": "כמו EcoCertified"
+          },
+          "tone": "second",
+          "note": {
+            "en": "no harm to plants, animals or biodiversity; fits the landscape",
+            "he": "ללא נזק לצמחים, לבעלי חיים ולמגוון; משתלב בנוף"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Only the gaps between panel tables count toward the 25%.",
+    "he": "רק הרווחים בין שולחנות הפאנלים נספרים ל־25%."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "RVO, SDE++ renewable electricity",
+        "he": "RVO, ‏SDE++ חשמל מתחדש"
+      },
+      "url": "https://english.rvo.nl/subsidies-financing/sde/aanvragen/renewable-electricity"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "dutch-solar-parks-25-percent-open-space-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Two ways to qualify as a nature-inclusive solar park. SDE++ conditions for ground-mounted solar from 2026",
+    "he": "שתי דרכים להיחשב פארק סולארי מכיל טבע. תנאי SDE++ לסולאר קרקעי מ־2026"
+  }
+}

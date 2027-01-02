@@ -1,0 +1,93 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "About a sixth of Israel's solar already has a battery beside it",
+    "he": "כשישית מהסולאר בישראל כבר משולבת עם סוללה"
+  },
+  "subtitle": {
+    "en": "Solar capacity in megawatts, as reported on 16 Dec 2026",
+    "he": "הספק סולארי במגה־ואט, לפי הדיווח מ־16 בדצמבר 2026"
+  },
+  "max": 8200,
+  "groups": [
+    {
+      "label": {
+        "en": "Solar capacity",
+        "he": "הספק סולארי"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "All solar in Israel",
+            "he": "כל הסולאר בישראל"
+          },
+          "detail": {
+            "en": "approximate",
+            "he": "בקירוב"
+          },
+          "value": 8200,
+          "display": {
+            "en": "about 8,200 MW",
+            "he": "כ־8,200 מגה־ואט"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Already in hybrid sites",
+            "he": "כבר באתרים משולבים"
+          },
+          "detail": {
+            "en": "solar with batteries",
+            "he": "סולאר עם סוללות"
+          },
+          "value": 1295,
+          "display": {
+            "en": "about 1,295 MW",
+            "he": "כ־1,295 מגה־ואט"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Approved, still to be built",
+            "he": "אושר, עוד לא נבנה"
+          },
+          "detail": {
+            "en": "hybrid connection requests",
+            "he": "בקשות חיבור משולבות"
+          },
+          "value": 2400,
+          "display": {
+            "en": "about 2,400 MW",
+            "he": "כ־2,400 מגה־ואט"
+          },
+          "tone": "second"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Figures as reported by Calcalist; SPFI has not seen the underlying document.",
+    "he": "נתונים לפי כלכליסט; SPFI לא ראתה את המסמך עצמו."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Calcalist, 16 Dec 2026",
+        "he": "כלכליסט, 16 בדצמבר 2026"
+      },
+      "url": "https://www.calcalist.co.il/local_news/article/sjczvm1117g"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "battery-limits-beside-solar-fields-2026-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "About a sixth of Israel's solar already has a battery beside it. Solar capacity in megawatts, as reported on 16 Dec 2026",
+    "he": "כשישית מהסולאר בישראל כבר משולבת עם סוללה. הספק סולארי במגה־ואט, לפי הדיווח מ־16 בדצמבר 2026"
+  }
+}

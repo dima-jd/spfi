@@ -1,0 +1,134 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "What the two Arava trials compare",
+    "he": "מה משווים שני הניסויים בערבה"
+  },
+  "subtitle": {
+    "en": "Project designs, January 2026; no results published yet",
+    "he": "תכנוני הפרויקטים, ינואר 2026; עדיין לא פורסמו תוצאות"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Solar Greenhouse, Central Arava R&D",
+        "he": "חממה סולארית, מו״פ ערבה תיכונה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "Full cover",
+            "he": "כיסוי מלא"
+          },
+          "label": {
+            "en": "greenhouse covered with panels",
+            "he": "חממה מכוסה בפאנלים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "most electricity",
+            "he": "הכי הרבה חשמל"
+          }
+        },
+        {
+          "value": {
+            "en": "30% cover",
+            "he": "כיסוי 30%"
+          },
+          "label": {
+            "en": "panels over part of the roof",
+            "he": "פאנלים על חלק מהגג"
+          },
+          "tone": "second",
+          "note": {
+            "en": "the middle case",
+            "he": "המקרה האמצעי"
+          }
+        },
+        {
+          "value": {
+            "en": "No panels",
+            "he": "בלי פאנלים"
+          },
+          "label": {
+            "en": "control greenhouse",
+            "he": "חממת ביקורת"
+          },
+          "tone": "context",
+          "note": {
+            "en": "the crop baseline",
+            "he": "קו הבסיס של הגידול"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Large Scale Agrivoltaics, Southern Arava and Arizona",
+        "he": "אגרו־וולטאיקה בקנה מידה גדול, ערבה דרומית ואריזונה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "Energy first",
+            "he": "אנרגיה קודם"
+          },
+          "label": {
+            "en": "tracking schedule that favours electricity",
+            "he": "משטר מעקב שמעדיף חשמל"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "semi-arid to hyper-arid",
+            "he": "צחיח למחצה עד צחיח קיצוני"
+          }
+        },
+        {
+          "value": {
+            "en": "Crop first",
+            "he": "גידול קודם"
+          },
+          "label": {
+            "en": "tracking schedule that favours the crop",
+            "he": "משטר מעקב שמעדיף את הגידול"
+          },
+          "tone": "second",
+          "note": {
+            "en": "same crops, same sites",
+            "he": "אותם גידולים, אותם אתרים"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Designs as published by the Kasser Joint Institute.",
+    "he": "תכנונים כפי שפרסם מכון קאסר המשותף."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Solar Greenhouse",
+        "he": "חממה סולארית"
+      },
+      "url": "https://jointinstitute.jnf.org/solar-greenhouse"
+    },
+    {
+      "label": {
+        "en": "Large Scale Agrivoltaics",
+        "he": "אגרו־וולטאיקה בקנה מידה גדול"
+      },
+      "url": "https://jointinstitute.jnf.org/large-scale-agrivoltaics"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "arava-solar-greenhouse-dryland-trackers-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "What the two Arava trials compare. Project designs, January 2026; no results published yet",
+    "he": "מה משווים שני הניסויים בערבה. תכנוני הפרויקטים, ינואר 2026; עדיין לא פורסמו תוצאות"
+  }
+}
