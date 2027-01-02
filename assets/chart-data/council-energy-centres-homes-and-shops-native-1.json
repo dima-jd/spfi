@@ -1,0 +1,100 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "Where a council's electricity is used, and what the centres have to work with",
+    "he": "איפה נצרך החשמל ברשות, ועם מה המרכזים עובדים"
+  },
+  "subtitle": {
+    "en": "Figures from the Energy Ministry's guide for local authorities",
+    "he": "נתונים מהמדריך של משרד האנרגיה לרשויות המקומיות"
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "value": {
+            "en": "95.6%",
+            "he": "95.6%"
+          },
+          "label": {
+            "en": "of use in a council area is outside council property",
+            "he": "מהצריכה בתחום הרשות נמצאים מחוץ לנכסי הרשות"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "average: homes, shops, industry, farms",
+            "he": "ממוצע: מגורים, מסחר, תעשייה, חקלאות"
+          }
+        },
+        {
+          "value": {
+            "en": "8x",
+            "he": "פי 8"
+          },
+          "label": {
+            "en": "more generation potential outside council property",
+            "he": "יותר פוטנציאל ייצור מחוץ לנכסי הרשות"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "at least",
+            "he": "לפחות"
+          }
+        },
+        {
+          "value": {
+            "en": "~30",
+            "he": "כ־30"
+          },
+          "label": {
+            "en": "councils and clusters given grants for centres",
+            "he": "רשויות ואשכולות שקיבלו מענקים למרכזים"
+          },
+          "tone": "second",
+          "note": {
+            "en": "over three years",
+            "he": "בשלוש שנים"
+          }
+        },
+        {
+          "value": {
+            "en": "~4%",
+            "he": "כ־4%"
+          },
+          "label": {
+            "en": "of national home-roof potential in use",
+            "he": "מהפוטנציאל הארצי על גגות מגורים ממומש"
+          },
+          "tone": "warm",
+          "note": {
+            "en": "a cluster's estimate",
+            "he": "הערכה של אשכול"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "No date on the guide's pages; its file name is se-april-2026.",
+    "he": "אין תאריך בעמודי המדריך; שם הקובץ שלו הוא se-april-2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Energy Ministry guide (Hebrew)",
+        "he": "מדריך משרד האנרגיה"
+      },
+      "url": "https://www.gov.il/BlobFolder/guide/community-energy/he/se-april-2026.pdf"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "council-energy-centres-homes-and-shops-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Where a council's electricity is used, and what the centres have to work with. Figures from the Energy Ministry's guide for local authorities",
+    "he": "איפה נצרך החשמל ברשות, ועם מה המרכזים עובדים. נתונים מהמדריך של משרד האנרגיה לרשויות המקומיות"
+  }
+}

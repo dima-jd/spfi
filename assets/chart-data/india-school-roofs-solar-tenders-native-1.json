@@ -1,0 +1,134 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "Two ways India buys solar for school roofs",
+    "he": "שתי דרכים שבהן הודו קונה סולאר לגגות בתי ספר"
+  },
+  "subtitle": {
+    "en": "As set out in each tender",
+    "he": "כפי שמפורט בכל מכרז"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Telangana, June 2026: the state buys",
+        "he": "טלנגנה, יוני 2026: המדינה קונה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "46.7 MW",
+            "he": "46.7 מגה־ואט"
+          },
+          "label": {
+            "en": "on 9,937 government schools",
+            "he": "על 9,937 בתי ספר ממשלתיים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "lowest price wins",
+            "he": "המחיר הנמוך זוכה"
+          }
+        },
+        {
+          "value": {
+            "en": "5 years",
+            "he": "5 שנים"
+          },
+          "label": {
+            "en": "comprehensive maintenance",
+            "he": "תחזוקה מקיפה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "plus remote monitoring",
+            "he": "ועוד ניטור מרחוק"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "SECI, May 2026: the developer owns, then hands over",
+        "he": "SECI, מאי 2026: היזם מחזיק, ואז מעביר"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "12,250 kW",
+            "he": "12,250 קילוואט"
+          },
+          "label": {
+            "en": "on national boarding schools",
+            "he": "על פנימיות לאומיות"
+          },
+          "tone": "second",
+          "note": {
+            "en": "up to 50 kW each",
+            "he": "עד 50 קילוואט לכל אחת"
+          }
+        },
+        {
+          "value": {
+            "en": "15 days",
+            "he": "15 יום"
+          },
+          "label": {
+            "en": "between module cleanings",
+            "he": "בין ניקוי לניקוי של המודולים"
+          },
+          "tone": "second",
+          "note": {
+            "en": "about",
+            "he": "בערך"
+          }
+        },
+        {
+          "value": {
+            "en": "72 hours",
+            "he": "72 שעות"
+          },
+          "label": {
+            "en": "to resolve a fault",
+            "he": "לפתרון תקלה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "toll-free line",
+            "he": "קו חינם"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Telangana's terms as reported by SolarQuarter; SECI's from its tender document.",
+    "he": "התנאים של טלנגנה לפי SolarQuarter; של SECI לפי מסמך המכרז."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "SECI RfS, 29 May 2026",
+        "he": "SECI, בקשה לבחירה, 29 במאי 2026"
+      },
+      "url": "https://www.seci.co.in/uploads/tenders/RfS_for_12250_kW_RTSPV_Projects_for_JNV_Phase-II_(RTSPV-Tranche-XI).pdf"
+    },
+    {
+      "label": {
+        "en": "SolarQuarter, 16 Jun 2026",
+        "he": "SolarQuarter, ‏16 ביוני 2026"
+      },
+      "url": "https://solarquarter.com/2026/06/16/telangana-floats-tender-for-46-7-mw-solar-rooftop-systems-across-9937-government-schools/"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "india-school-roofs-solar-tenders-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Two ways India buys solar for school roofs. As set out in each tender",
+    "he": "שתי דרכים שבהן הודו קונה סולאר לגגות בתי ספר. כפי שמפורט בכל מכרז"
+  }
+}

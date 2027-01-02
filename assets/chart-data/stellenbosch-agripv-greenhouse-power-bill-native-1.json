@@ -1,0 +1,77 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "The greenhouse's February power bill, a year apart",
+    "he": "חשבון החשמל של החממה בפברואר, בהפרש של שנה"
+  },
+  "subtitle": {
+    "en": "South African rand, as reported by the operator to the OECD",
+    "he": "ראנד דרום־אפריקאי, כפי שדיווחה המפעילה ל־OECD"
+  },
+  "max": 28500,
+  "groups": [
+    {
+      "label": {
+        "en": "Monthly bill",
+        "he": "חשבון חודשי"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "February 2024",
+            "he": "פברואר 2024"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 28500,
+          "display": {
+            "en": "about ZAR 28,500",
+            "he": "כ־28,500 ראנד"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "February 2025",
+            "he": "פברואר 2025"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 8000,
+          "display": {
+            "en": "nearly ZAR 8,000",
+            "he": "כמעט 8,000 ראנד"
+          },
+          "tone": "accent"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Two bills do not separate the panels from weather, tariff or crop changes.",
+    "he": "שני חשבונות אינם מפרידים בין הפאנלים לבין שינויים במזג האוויר, בתעריף או בגידולים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "OECD, 13 Nov 2026, box 2.4",
+        "he": "OECD, ‏13 בנובמבר 2026, מסגרת 2.4"
+      },
+      "url": "https://www.oecd.org/en/publications/overcoming-financial-and-capacity-barriers-to-empower-small-scale-enterprises-in-south-africa_acc7ded7-en/full-report/south-africa-s-enabling-environment-for-small-scale-enterprises-in-renewable-energy_6fa597fa.html"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "stellenbosch-agripv-greenhouse-power-bill-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "The greenhouse's February power bill, a year apart. South African rand, as reported by the operator to the OECD",
+    "he": "חשבון החשמל של החממה בפברואר, בהפרש של שנה. ראנד דרום־אפריקאי, כפי שדיווחה המפעילה ל־OECD"
+  }
+}

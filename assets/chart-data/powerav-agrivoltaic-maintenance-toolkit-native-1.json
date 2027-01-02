@@ -1,0 +1,142 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "What PowerAV builds, and where it tests it",
+    "he": "מה PowerAV בונה, והיכן הוא בודק את זה"
+  },
+  "subtitle": {
+    "en": "EUR 2.3 million project, 2025 to 2028",
+    "he": "פרויקט של 2.3 מיליון אירו, 2025 עד 2028"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Three tools",
+        "he": "שלושה כלים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "Sensors",
+            "he": "חיישנים"
+          },
+          "label": {
+            "en": "temperature, humidity, vibration and soiling in the module",
+            "he": "טמפרטורה, לחות, רעידות ולכלוך בתוך המודול"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "smart modules",
+            "he": "מודולים חכמים"
+          }
+        },
+        {
+          "value": {
+            "en": "Forecasts",
+            "he": "תחזיות"
+          },
+          "label": {
+            "en": "models of wear and yield under farm stresses",
+            "he": "מודלים של בלאי ותפוקה תחת עומסים חקלאיים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "predictive maintenance",
+            "he": "תחזוקה חזויה"
+          }
+        },
+        {
+          "value": {
+            "en": "Tracking",
+            "he": "מעקב"
+          },
+          "label": {
+            "en": "angles balanced with crops, soil moisture and machinery",
+            "he": "זוויות שמאוזנות מול גידולים, לחות קרקע ומכונות"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "tracker algorithms",
+            "he": "אלגוריתמי מעקב"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Three climates",
+        "he": "שלושה אקלימים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "Subarctic",
+            "he": "תת־ארקטי"
+          },
+          "label": {
+            "en": "demonstrator",
+            "he": "אתר הדגמה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "beside a conventional plant",
+            "he": "לצד תחנה רגילה"
+          }
+        },
+        {
+          "value": {
+            "en": "Temperate",
+            "he": "ממוזג"
+          },
+          "label": {
+            "en": "demonstrator",
+            "he": "אתר הדגמה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "beside a conventional plant",
+            "he": "לצד תחנה רגילה"
+          }
+        },
+        {
+          "value": {
+            "en": "Mediterranean",
+            "he": "ים־תיכוני"
+          },
+          "label": {
+            "en": "demonstrator",
+            "he": "אתר הדגמה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "closest to Israel's conditions",
+            "he": "הקרוב ביותר לתנאים בישראל"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Sites are not named on the project page.",
+    "he": "האתרים אינם מפורטים בדף הפרויקט."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "SINTEF, PowerAV",
+        "he": "SINTEF, ‏PowerAV"
+      },
+      "url": "https://www.sintef.no/en/projects/2026/powerav/"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "powerav-agrivoltaic-maintenance-toolkit-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "What PowerAV builds, and where it tests it. EUR 2.3 million project, 2025 to 2028",
+    "he": "מה PowerAV בונה, והיכן הוא בודק את זה. פרויקט של 2.3 מיליון אירו, 2025 עד 2028"
+  }
+}
