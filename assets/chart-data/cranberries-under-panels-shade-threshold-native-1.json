@@ -1,0 +1,109 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "More shade eased stress but cost the plant more",
+    "he": "יותר צל הקל על העקה אבל עלה לצמח יותר"
+  },
+  "subtitle": {
+    "en": "Shade level over a 'Howes' bog and what the first year showed",
+    "he": "רמת הצל מעל ביצת 'Howes' ומה הראתה השנה הראשונה"
+  },
+  "max": 40,
+  "groups": [
+    {
+      "label": {
+        "en": "Shade level",
+        "he": "רמת צל"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "No panels",
+            "he": "בלי פאנלים"
+          },
+          "detail": {
+            "en": "control",
+            "he": "ביקורת"
+          },
+          "value": 0,
+          "display": {
+            "en": "0%",
+            "he": "0%"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "30% shade",
+            "he": "30% צל"
+          },
+          "detail": {
+            "en": "less stress; lower photosynthesis",
+            "he": "פחות עקה; פחות פוטוסינתזה"
+          },
+          "value": 30,
+          "display": {
+            "en": "30%",
+            "he": "30%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "35% shade",
+            "he": "35% צל"
+          },
+          "detail": {
+            "en": "less stress; lower photosynthesis",
+            "he": "פחות עקה; פחות פוטוסינתזה"
+          },
+          "value": 35,
+          "display": {
+            "en": "35%",
+            "he": "35%"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "37% shade",
+            "he": "37% צל"
+          },
+          "detail": {
+            "en": "the losses grew",
+            "he": "ההפסדים גדלו"
+          },
+          "value": 37,
+          "display": {
+            "en": "37%",
+            "he": "37%"
+          },
+          "tone": "warm"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "One bog, first year, plant physiology only; yield not yet published.",
+    "he": "ביצה אחת, שנה ראשונה, פיזיולוגיה בלבד; היבול עוד לא פורסם."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "UMass Cranberry Station newsletter 27:4, Jun 2026",
+        "he": "עלון תחנת החמוציות של UMass ‏27:4, יוני 2026"
+      },
+      "url": "https://www.umass.edu/agriculture-food-environment/cranberry/newsletters/cranberry-station-newsletter/cranberry-station-newsletter-2026-vol-274"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "cranberries-under-panels-shade-threshold-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "More shade eased stress but cost the plant more. Shade level over a 'Howes' bog and what the first year showed",
+    "he": "יותר צל הקל על העקה אבל עלה לצמח יותר. רמת הצל מעל ביצת 'Howes' ומה הראתה השנה הראשונה"
+  }
+}

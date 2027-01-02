@@ -1,0 +1,119 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "Two car-park roofs, two models",
+    "he": "שני גגות חניה, שני מודלים"
+  },
+  "subtitle": {
+    "en": "Announced figures; neither was confirmed in operation by 31 Dec 2026",
+    "he": "נתונים שהוכרזו; אף אחד מהם לא אושר כפועל עד 31 בדצמבר 2026"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Kippenheim, Germany",
+        "he": "קיפנהיים, גרמניה"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "24 MWp",
+            "he": "24 מגה־ואט שיא"
+          },
+          "label": {
+            "en": "on 109,000 m² of vehicle parking",
+            "he": "על 109,000 מ״ר של חניית רכבים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "over 54,000 modules",
+            "he": "יותר מ־54,000 מודולים"
+          }
+        },
+        {
+          "value": {
+            "en": "26,700 MWh",
+            "he": "26,700 מגה־ואט־שעה"
+          },
+          "label": {
+            "en": "expected a year",
+            "he": "צפויים בשנה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "over 85% to the grid",
+            "he": "יותר מ־85% לרשת"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Court Square, New York",
+        "he": "קורט סקוור, ניו יורק"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "784 kW",
+            "he": "784 קילוואט"
+          },
+          "label": {
+            "en": "DC, on a city garage's top deck",
+            "he": "DC, בקומה העליונה של חניון עירוני"
+          },
+          "tone": "second",
+          "note": {
+            "en": "480 kW AC",
+            "he": "480 קילוואט AC"
+          }
+        },
+        {
+          "value": {
+            "en": "1,235 MWh",
+            "he": "1,235 מגה־ואט־שעה"
+          },
+          "label": {
+            "en": "expected a year",
+            "he": "צפויים בשנה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "powers the garage and EV chargers",
+            "he": "מזין את החניון ועמדות טעינה"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Kippenheim exports most of its power; Court Square uses it on site.",
+    "he": "קיפנהיים מייצאת את רוב החשמל; קורט סקוור משתמש בו באתר."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Axpo",
+        "he": "אקספו"
+      },
+      "url": "https://www.axpo.com/de/en/newsroom/media-releases/2025/axpo-und-mosolf-bauen-eine-der-groessten-pv-parkplatzueberdachun.html"
+    },
+    {
+      "label": {
+        "en": "NYPA, 24 Sep 2026",
+        "he": "NYPA, ‏24 בספטמבר 2026"
+      },
+      "url": "https://www.nypa.gov/News/Press-Releases/2026/20260924-solar"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "parking-lots-power-plants-kippenheim-new-york-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Two car-park roofs, two models. Announced figures; neither was confirmed in operation by 31 Dec 2026",
+    "he": "שני גגות חניה, שני מודלים. נתונים שהוכרזו; אף אחד מהם לא אושר כפועל עד 31 בדצמבר 2026"
+  }
+}

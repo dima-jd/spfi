@@ -1,0 +1,127 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "Sun and Soil pays for planning as well as building",
+    "he": "Sun and Soil משלמת על תכנון ולא רק על הקמה"
+  },
+  "subtitle": {
+    "en": "NYSERDA programme, announced 15 Sep 2026",
+    "he": "תוכנית NYSERDA, הוכרזה ב־15 בספטמבר 2026"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Money",
+        "he": "כסף"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "$10m",
+            "he": "10 מיליון דולר"
+          },
+          "label": {
+            "en": "programme, over several years",
+            "he": "התוכנית, לאורך כמה שנים"
+          },
+          "tone": "context",
+          "note": {
+            "en": "from the Regional Greenhouse Gas Initiative",
+            "he": "מהיוזמה האזורית לגזי חממה"
+          }
+        },
+        {
+          "value": {
+            "en": "$200,000",
+            "he": "200,000 דולר"
+          },
+          "label": {
+            "en": "maximum per planning proposal",
+            "he": "מקסימום להצעת תכנון"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "cost share encouraged, not required",
+            "he": "השתתפות עצמית מומלצת, לא חובה"
+          }
+        },
+        {
+          "value": {
+            "en": "$350,000",
+            "he": "350,000 דולר"
+          },
+          "label": {
+            "en": "maximum per implementation proposal",
+            "he": "מקסימום להצעת הקמה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "farmers and developers can apply",
+            "he": "חקלאים ויזמים יכולים להגיש"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Deadlines",
+        "he": "מועדים"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "10 Dec 2026",
+            "he": "10 בדצמבר 2026"
+          },
+          "label": {
+            "en": "round 1 closed",
+            "he": "הסבב הראשון נסגר"
+          },
+          "tone": "context",
+          "note": {
+            "en": "3 pm Eastern",
+            "he": "15:00 שעון החוף המזרחי"
+          }
+        },
+        {
+          "value": {
+            "en": "20 Apr 2027",
+            "he": "20 באפריל 2027"
+          },
+          "label": {
+            "en": "round 2 closes",
+            "he": "הסבב השני נסגר"
+          },
+          "tone": "second",
+          "note": {
+            "en": "3 pm Eastern",
+            "he": "15:00 שעון החוף המזרחי"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "More rounds are expected, NYSERDA says.",
+    "he": "לדברי NYSERDA, צפויים סבבים נוספים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "NYSERDA, 15 Sep 2026",
+        "he": "NYSERDA, ‏15 בספטמבר 2026"
+      },
+      "url": "https://www.nyserda.ny.gov/About/Newsroom/2026-Announcements/2026-09-15-NYSERDA-Announces-Launch-Of-10-Million-Sun-And-Soil-Program"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "new-york-sun-and-soil-agripv-fund-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Sun and Soil pays for planning as well as building. NYSERDA programme, announced 15 Sep 2026",
+    "he": "Sun and Soil משלמת על תכנון ולא רק על הקמה. תוכנית NYSERDA, הוכרזה ב־15 בספטמבר 2026"
+  }
+}
