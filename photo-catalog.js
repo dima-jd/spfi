@@ -3670,3 +3670,202 @@ Object.assign(assignments, {
   "dutch-solar-parks-25-percent-open-space": "r340-dutch-park-green-rows",
   "new-york-sun-and-soil-agripv-fund": "r340-saratoga-solar-farm"
 });
+
+// Radar backlog stories (batches 3–4), 2 Jan 2027: text-only until licensed photos are supplied
+Object.assign(assignments, {
+  "agripv-betterment-levy-one-year-exemption": null,
+  "usda-rangeland-agrivoltaics-cattle-new-mexico": null,
+  "stellenbosch-agripv-greenhouse-power-bill": null,
+  "powerav-agrivoltaic-maintenance-toolkit": null,
+  "new-zealand-solar-battery-demonstration-farms": null,
+  "solar-direct-to-industrial-heat-arena": null,
+  "council-energy-centres-homes-and-shops": null,
+  "australia-solar-grazing-contract-checklist": null,
+  "india-school-roofs-solar-tenders": null
+});
+
+// Radar backlog batches 3–4, 2 Jan 2027: licensed photos from SPFI researcher rounds 339–341, licences read on the source pages 2027-01-01
+Object.assign(photos, {
+  "r339-kamisu-paddy-solar-sharing": {
+    "src": "./assets/photos/r339-kamisu-paddy-solar-sharing.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_Sharing_Power_Plant_in_Kamisu,_Ibaraki_03.jpg",
+    "credit": "Σ64",
+    "alt": {
+      "en": "Raised solar panels on steel posts above a flooded rice paddy",
+      "he": "פאנלים סולאריים מוגבהים על עמודי פלדה מעל שדה אורז מוצף"
+    },
+    "note": {
+      "en": "Solar panels raised over a rice paddy in Kamisu, Ibaraki, Japan, June 2017: farming goes on under them. Illustrative: not an Israeli site.",
+      "he": "פאנלים סולאריים מוגבהים מעל שדה אורז בקמיסו, איבארקי, יפן, יוני 2017: החקלאות נמשכת מתחתם. להמחשה: לא אתר בישראל."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 3.0 on Wikimedia Commons; File:Solar Sharing Power Plant in Kamisu, Ibaraki 03.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r339-cattle-elevated-solar": {
+    "src": "./assets/photos/r339-cattle-elevated-solar.jpg",
+    "w800": true,
+    "sourceUrl": "https://landtrustalliance.org/blog/land-trusts-are-helping-solar-projects-site-fast-and-smarter",
+    "credit": "AgriSolar Clearinghouse",
+    "alt": {
+      "en": "Black and brown cattle standing in front of raised solar panel rows",
+      "he": "בקר שחור וחום עומד מול שורות פאנלים סולאריים מוגבהים"
+    },
+    "note": {
+      "en": "Cattle beside raised solar rows at a US site the source does not name. Illustrative: not the Corona Range trial in New Mexico.",
+      "he": "בקר ליד שורות פאנלים מוגבהות באתר בארה״ב שהמקור לא מציין את שמו. להמחשה: לא הניסוי במרעה קורונה בניו מקסיקו."
+    },
+    "platform": "Land Trust Alliance",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 2.0 on Land Trust Alliance; https://landtrustalliance.org/blog/land-trusts-are-helping-solar-projects-site-fast-and-smarter; licence read 2027-01-01 on the source page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-colchagua-solar-greenhouses": {
+    "src": "./assets/photos/r341-colchagua-solar-greenhouses.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.mdpi.com/2071-1050/16/3/981",
+    "credit": "Torres et al., Sustainability 16(3):981",
+    "alt": {
+      "en": "Aerial view of three greenhouses, two with solar panels on their roofs",
+      "he": "מבט מהאוויר על שלוש חממות, בשתיים מהן פאנלים סולאריים על הגג"
+    },
+    "note": {
+      "en": "Solar greenhouses at the Universidad de O'Higgins Colchagua campus, Chile. Illustrative: not the Klapmuts greenhouse.",
+      "he": "חממות סולאריות בקמפוס קולצ׳אגואה של אוניברסיטת או׳היגינס, צ׳ילה. להמחשה: לא החממה בקלאפמאטס."
+    },
+    "platform": "MDPI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 4.0 on MDPI; https://www.mdpi.com/2071-1050/16/3/981; licence read 2027-01-01 on the source page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-rio-grande-farm-panels": {
+    "src": "./assets/photos/r341-rio-grande-farm-panels.jpg",
+    "w800": true,
+    "sourceUrl": "https://www.nmhealthysoil.org/2025/10/30/farming-resilience-with-agrivoltaics/",
+    "credit": "Isabelle Jenniches",
+    "alt": {
+      "en": "Solar panels hung on cables above beds of crops and a path",
+      "he": "פאנלים סולאריים תלויים על כבלים מעל ערוגות גידולים ושביל"
+    },
+    "note": {
+      "en": "Solar panels hung over crop beds at Rio Grande Community Farm, Albuquerque, New Mexico, 2025. Illustrative: not a PowerAV site.",
+      "he": "פאנלים סולאריים תלויים מעל ערוגות בחוות הקהילה ריו גרנדה, אלבקרקי, ניו מקסיקו, 2025. להמחשה: לא אתר של PowerAV."
+    },
+    "platform": "NM Healthy Soil Working Group",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 4.0 on NM Healthy Soil Working Group; https://www.nmhealthysoil.org/2025/10/30/farming-resilience-with-agrivoltaics/; licence read 2027-01-01 on the source page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-kowhai-park-solar-farm": {
+    "src": "./assets/photos/r341-kowhai-park-solar-farm.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kōwhai_Park_Solar_Farm_PA01.jpg",
+    "credit": "Paora",
+    "alt": {
+      "en": "Aerial view of a large solar farm beyond green paddocks",
+      "he": "מבט מהאוויר על חוות סולארית גדולה מעבר לשדות מרעה ירוקים"
+    },
+    "note": {
+      "en": "Kōwhai Park solar farm beside farm paddocks near Christchurch, New Zealand, November 2026. Not one of the demonstration farms.",
+      "he": "החווה הסולארית קוהאי פארק ליד שדות מרעה סמוך לקרייסטצ׳רץ׳, ניו זילנד, נובמבר 2026. לא אחת מחוות ההדגמה."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC0 1.0 on Wikimedia Commons; File:Kōwhai Park Solar Farm PA01.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-nackawic-pulp-mill": {
+    "src": "./assets/photos/r341-nackawic-pulp-mill.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AV_Nackawic_pulp_and_paper_mill.jpg",
+    "credit": "Quintin Soloviev",
+    "alt": {
+      "en": "Aerial view of a pulp mill with a wood yard and conveyor in front",
+      "he": "מבט מהאוויר על מפעל עיסת נייר עם מגרש עצים ומסוע בחזית"
+    },
+    "note": {
+      "en": "The Nackawic pulp and paper mill, New Brunswick, Canada, from the air. Illustrative: not a site in this story.",
+      "he": "מפעל העיסה והנייר בנאקאוויק, ניו ברנזוויק, קנדה, מבט מהאוויר. להמחשה: לא אתר מהכתבה."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 4.0 on Wikimedia Commons; File:AV Nackawic pulp and paper mill.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-yehud-rooftops": {
+    "src": "./assets/photos/r341-yehud-rooftops.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_Yehud_02.jpg",
+    "credit": "Chenspec",
+    "alt": {
+      "en": "Rows of solar panels on several flat roofs among trees",
+      "he": "שורות פאנלים סולאריים על כמה גגות שטוחים בין עצים"
+    },
+    "note": {
+      "en": "Solar panels on rooftops in Yehud, January 2024. Illustrative: not a council energy centre.",
+      "he": "פאנלים סולאריים על גגות ביהוד, ינואר 2024. להמחשה: לא מרכז אנרגיה של רשות."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:Solar panels in Yehud 02.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-numurkah-sheep": {
+    "src": "./assets/photos/r341-numurkah-sheep.jpg",
+    "w800": true,
+    "sourceUrl": "https://cer.gov.au/news-and-media/case-studies/combining-sheep-farming-and-solar-panels-numurkah",
+    "credit": "Clean Energy Regulator, Commonwealth of Australia",
+    "alt": {
+      "en": "Merino sheep grazing on green grass in front of solar panels",
+      "he": "כבשי מרינו רועות בעשב ירוק מול פאנלים סולאריים"
+    },
+    "note": {
+      "en": "Merino sheep among the panels at Numurkah Solar Farm near Shepparton, Victoria. Illustrative: in Victoria, not New South Wales.",
+      "he": "כבשי מרינו בין הפאנלים בחווה הסולארית נומורקה ליד שפרטון, ויקטוריה. להמחשה: בוויקטוריה, לא בניו סאות׳ ויילס."
+    },
+    "platform": "Clean Energy Regulator",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY 4.0 on Clean Energy Regulator; https://cer.gov.au/news-and-media/case-studies/combining-sheep-farming-and-solar-panels-numurkah; licence read 2027-01-01 on the source page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  },
+  "r341-jaipur-campus-rooftops": {
+    "src": "./assets/photos/r341-jaipur-campus-rooftops.jpg",
+    "w800": true,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SolarCellsSGVU.jpg",
+    "credit": "Jaipursharma",
+    "alt": {
+      "en": "Aerial view of campus buildings with rows of solar panels on the roofs",
+      "he": "מבט מהאוויר על מבני קמפוס עם שורות פאנלים סולאריים על הגגות"
+    },
+    "note": {
+      "en": "Rooftop solar at Suresh Gyan Vihar University, Jaipur, India, from the air: a university, not a school.",
+      "he": "מערכות סולאריות על גגות אוניברסיטת סורש גיאן ויהאר, ג׳איפור, הודו, מבט מהאוויר: אוניברסיטה, לא בית ספר."
+    },
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "checkedAt": "2027-01-01",
+    "rights": "CC BY-SA 4.0 on Wikimedia Commons; File:SolarCellsSGVU.jpg; licence read 2027-01-01 on the Commons file page; cropped to 16:9 and resized for the web, otherwise unchanged."
+  }
+});
+Object.assign(assignments, {
+  "agripv-betterment-levy-one-year-exemption": "r339-kamisu-paddy-solar-sharing",
+  "usda-rangeland-agrivoltaics-cattle-new-mexico": "r339-cattle-elevated-solar",
+  "stellenbosch-agripv-greenhouse-power-bill": "r341-colchagua-solar-greenhouses",
+  "powerav-agrivoltaic-maintenance-toolkit": "r341-rio-grande-farm-panels",
+  "new-zealand-solar-battery-demonstration-farms": "r341-kowhai-park-solar-farm",
+  "solar-direct-to-industrial-heat-arena": "r341-nackawic-pulp-mill",
+  "council-energy-centres-homes-and-shops": "r341-yehud-rooftops",
+  "australia-solar-grazing-contract-checklist": "r341-numurkah-sheep",
+  "india-school-roofs-solar-tenders": "r341-jaipur-campus-rooftops"
+});

@@ -1,0 +1,205 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "Dairy leads New Zealand's solar demonstration farms",
+    "he": "חוות החלב מובילות את חוות ההדגמה הסולאריות בניו זילנד"
+  },
+  "subtitle": {
+    "en": "Number of demonstration farms by farm type, as at 22 May 2026",
+    "he": "מספר חוות ההדגמה לפי סוג חווה, נכון ל־22 במאי 2026"
+  },
+  "max": 11,
+  "groups": [
+    {
+      "label": {
+        "en": "37 farms",
+        "he": "37 חוות"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "Dairy",
+            "he": "חלב"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 11,
+          "display": {
+            "en": "11",
+            "he": "11"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Horticulture",
+            "he": "מטעים וגידולי גן"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 6,
+          "display": {
+            "en": "6",
+            "he": "6"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Sheep and beef",
+            "he": "צאן ובקר"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 6,
+          "display": {
+            "en": "6",
+            "he": "6"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Arable",
+            "he": "גידולי שדה"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 3,
+          "display": {
+            "en": "3",
+            "he": "3"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Mixed",
+            "he": "מעורב"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 2,
+          "display": {
+            "en": "2",
+            "he": "2"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Viticulture",
+            "he": "כרמים"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 2,
+          "display": {
+            "en": "2",
+            "he": "2"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Other livestock",
+            "he": "בעלי חיים אחרים"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 2,
+          "display": {
+            "en": "2",
+            "he": "2"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Poultry",
+            "he": "עופות"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 2,
+          "display": {
+            "en": "2",
+            "he": "2"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Plant nursery",
+            "he": "משתלות"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 2,
+          "display": {
+            "en": "2",
+            "he": "2"
+          },
+          "tone": "context"
+        },
+        {
+          "name": {
+            "en": "Pig",
+            "he": "חזירים"
+          },
+          "detail": {
+            "en": "",
+            "he": ""
+          },
+          "value": 1,
+          "display": {
+            "en": "1",
+            "he": "1"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "3,751 kWp of solar in all; 37 battery systems.",
+    "he": "3,751 קילוואט שיא של סולאר בסך הכול; 37 מערכות סוללות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "EECA, demonstration farm list",
+        "he": "EECA, רשימת חוות ההדגמה"
+      },
+      "url": "https://www.eeca.govt.nz/co-funding-and-support/products/solar-on-farms/solar-and-battery-demonstration-farms/"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "new-zealand-solar-battery-demonstration-farms-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "Dairy leads New Zealand's solar demonstration farms. Number of demonstration farms by farm type, as at 22 May 2026",
+    "he": "חוות החלב מובילות את חוות ההדגמה הסולאריות בניו זילנד. מספר חוות ההדגמה לפי סוג חווה, נכון ל־22 במאי 2026"
+  }
+}

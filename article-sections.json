@@ -20,6 +20,13 @@
       "secondary"
     ]
   },
+  "agripv-betterment-levy-one-year-exemption": {
+    "section": "farmers-communities",
+    "scope": "israel",
+    "groups": [
+      "secondary"
+    ]
+  },
   "agripv-farm-changes-hands": {
     "section": "farmers-communities",
     "scope": "israel",
@@ -126,6 +133,13 @@
     ]
   },
   "asia-agrivoltaics-plans-vs-built": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "australia-solar-grazing-contract-checklist": {
     "section": null,
     "scope": "international",
     "groups": [
@@ -261,6 +275,13 @@
   "cornell-sheep-density-solar-insects": {
     "section": "innovation-research",
     "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "council-energy-centres-homes-and-shops": {
+    "section": null,
+    "scope": "israel",
     "groups": [
       "secondary"
     ]
@@ -615,6 +636,13 @@
       "secondary"
     ]
   },
+  "india-school-roofs-solar-tenders": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "innovation-authority-agripv-pilot-call": {
     "section": "innovation-research",
     "scope": "israel",
@@ -853,6 +881,13 @@
       "secondary"
     ]
   },
+  "new-zealand-solar-battery-demonstration-farms": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "one-roof-many-users-wheeling": {
     "section": null,
     "scope": "international",
@@ -910,6 +945,13 @@
     ]
   },
   "portugal-apples-under-panels-preliminary": {
+    "section": "innovation-research",
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "powerav-agrivoltaic-maintenance-toolkit": {
     "section": "innovation-research",
     "scope": "international",
     "groups": [
@@ -1098,6 +1140,13 @@
       "secondary"
     ]
   },
+  "solar-direct-to-industrial-heat-arena": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
   "solar-grazing-cattle-sheep-business": {
     "section": null,
     "scope": "international",
@@ -1190,6 +1239,13 @@
     ]
   },
   "star-catcher-laser-power-beaming-kennedy-protostar": {
+    "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "stellenbosch-agripv-greenhouse-power-bill": {
     "section": null,
     "scope": "international",
     "groups": [
@@ -1289,6 +1345,13 @@
   },
   "us-plug-in-solar-ten-states-new-york-veto": {
     "section": null,
+    "scope": "international",
+    "groups": [
+      "secondary"
+    ]
+  },
+  "usda-rangeland-agrivoltaics-cattle-new-mexico": {
+    "section": "innovation-research",
     "scope": "international",
     "groups": [
       "secondary"

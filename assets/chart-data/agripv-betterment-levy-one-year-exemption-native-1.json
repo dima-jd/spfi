@@ -1,0 +1,118 @@
+{
+  "kind": "status",
+  "title": {
+    "en": "The levy break lasts one year; the rules around it run longer",
+    "he": "הפטור מההיטל נמשך שנה; הכללים סביבו נמשכים יותר"
+  },
+  "subtitle": {
+    "en": "Milestones for agrivoltaics in Israel; the spacing is not to scale",
+    "he": "ציוני דרך לאגרו־וולטאיקה בישראל; המרווחים אינם בקנה מידה"
+  },
+  "items": [
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Feb 2026",
+        "he": "פברואר 2026"
+      },
+      "name": {
+        "en": "TAMA 1/24 for agrivoltaics approved",
+        "he": "תמ״א 1/24 לאגרו־וולטאיקה אושרה"
+      },
+      "statusNote": {
+        "en": "Government decision 3894",
+        "he": "החלטת ממשלה 3894"
+      }
+    },
+    {
+      "tone": "accent",
+      "date": {
+        "en": "Late Jul 2026",
+        "he": "סוף יולי 2026"
+      },
+      "name": {
+        "en": "One-year betterment-levy exemption passed, 6 to 0",
+        "he": "פטור לשנה מהיטל השבחה אושר, 6 מול 0"
+      },
+      "statusNote": {
+        "en": "Land Authority pays councils instead",
+        "he": "רשות מקרקעי ישראל משלמת לרשויות במקום"
+      }
+    },
+    {
+      "tone": "second",
+      "date": {
+        "en": "17 Feb 2027",
+        "he": "17 בפברואר 2027"
+      },
+      "name": {
+        "en": "First deadline, Innovation Authority pilot call",
+        "he": "מועד הגשה ראשון, קול קורא לפיילוט של רשות החדשנות"
+      },
+      "statusNote": {
+        "en": "Announced deadline",
+        "he": "מועד שפורסם"
+      }
+    },
+    {
+      "tone": "warm",
+      "date": {
+        "en": "Around mid-2027",
+        "he": "בסביבות אמצע 2027"
+      },
+      "name": {
+        "en": "The year ends, if counted from summer 2026",
+        "he": "השנה נגמרת, אם היא נמנית מקיץ 2026"
+      },
+      "statusNote": {
+        "en": "Estimate: the announcements give no date",
+        "he": "הערכה: ההודעות אינן נותנות תאריך"
+      }
+    },
+    {
+      "tone": "context",
+      "date": {
+        "en": "2035",
+        "he": "2035"
+      },
+      "name": {
+        "en": "About 5,000 MW of agrivoltaics",
+        "he": "כ־5,000 מגה־ואט אגרו־וולטאיקה"
+      },
+      "statusNote": {
+        "en": "Energy Ministry estimate, not a plan",
+        "he": "הערכת משרד האנרגיה, לא תוכנית"
+      }
+    }
+  ],
+  "note": {
+    "en": "The end of the exemption is SPFI's estimate; the law's dates were not in the announcements.",
+    "he": "סוף הפטור הוא הערכה של SPFI; מועדי החוק לא הופיעו בהודעות."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "Energy Ministry, 2 Aug 2026",
+        "he": "משרד האנרגיה, 2 באוגוסט 2026"
+      },
+      "url": "https://www.gov.il/he/pages/news-290726_3"
+    },
+    {
+      "label": {
+        "en": "Globes, 28 Jul 2026",
+        "he": "גלובס, 28 ביולי 2026"
+      },
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001550630"
+    }
+  ],
+  "afterParagraph": 4,
+  "id": "agripv-betterment-levy-one-year-exemption-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "The levy break lasts one year; the rules around it run longer. Milestones for agrivoltaics in Israel; the spacing is not to scale",
+    "he": "הפטור מההיטל נמשך שנה; הכללים סביבו נמשכים יותר. ציוני דרך לאגרו־וולטאיקה בישראל; המרווחים אינם בקנה מידה"
+  }
+}

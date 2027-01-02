@@ -1,0 +1,93 @@
+{
+  "kind": "bars",
+  "title": {
+    "en": "How many sheep a hectare, by rainfall",
+    "he": "כמה כבשים להקטר, לפי כמות הגשם"
+  },
+  "subtitle": {
+    "en": "The handbook's default stocking rate under solar panels",
+    "he": "צפיפות העדר ההתחלתית שהמדריך ממליץ עליה מתחת לפאנלים"
+  },
+  "max": 6,
+  "groups": [
+    {
+      "label": {
+        "en": "Sheep per hectare",
+        "he": "כבשים להקטר"
+      },
+      "bars": [
+        {
+          "name": {
+            "en": "High rainfall",
+            "he": "גשם רב"
+          },
+          "detail": {
+            "en": "600 to 1,000 mm a year",
+            "he": "600 עד 1,000 מ״מ בשנה"
+          },
+          "value": 6,
+          "display": {
+            "en": "4 to 6",
+            "he": "4 עד 6"
+          },
+          "tone": "accent"
+        },
+        {
+          "name": {
+            "en": "Moderate rainfall",
+            "he": "גשם בינוני"
+          },
+          "detail": {
+            "en": "400 to 600 mm",
+            "he": "400 עד 600 מ״מ"
+          },
+          "value": 3,
+          "display": {
+            "en": "2 to 3",
+            "he": "2 עד 3"
+          },
+          "tone": "second"
+        },
+        {
+          "name": {
+            "en": "Low rainfall",
+            "he": "גשם מועט"
+          },
+          "detail": {
+            "en": "under 400 mm",
+            "he": "פחות מ־400 מ״מ"
+          },
+          "value": 1,
+          "display": {
+            "en": "1",
+            "he": "1"
+          },
+          "tone": "context"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Bars show the top of each range. Rates rise two to three times in fast growth.",
+    "he": "העמודות מראות את הגבול העליון של כל טווח. בצמיחה מהירה הצפיפות עולה פי שניים עד שלושה."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "EnergyCo, Agrivoltaics Handbook, Dec 2025",
+        "he": "EnergyCo, המדריך האגרו־וולטאי, דצמבר 2025"
+      },
+      "url": "https://energyco.nsw.gov.au/sites/default/files/2025-12/Agrivoltaics%20Handbook%20-%20Dec%202025.pdf"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "australia-solar-grazing-contract-checklist-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "How many sheep a hectare, by rainfall. The handbook's default stocking rate under solar panels",
+    "he": "כמה כבשים להקטר, לפי כמות הגשם. צפיפות העדר ההתחלתית שהמדריך ממליץ עליה מתחת לפאנלים"
+  }
+}

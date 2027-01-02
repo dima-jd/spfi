@@ -1,0 +1,112 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "What the New Mexico trial will measure",
+    "he": "מה ימדוד הניסוי בניו מקסיקו"
+  },
+  "subtitle": {
+    "en": "Rangeland Agrivoltaics Expansion, Sep 2026 to Aug 2030",
+    "he": "הרחבת אגרו־וולטאיקה בשטחי מרעה, ספטמבר 2026 עד אוגוסט 2030"
+  },
+  "groups": [
+    {
+      "label": {
+        "en": "Site",
+        "he": "אתר"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "100 kW",
+            "he": "100 קילוואט"
+          },
+          "label": {
+            "en": "new array on shortgrass prairie",
+            "he": "מערך חדש בערבת עשב נמוך"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "Corona Ranch",
+            "he": "חוות קורונה"
+          }
+        },
+        {
+          "value": {
+            "en": "4 years",
+            "he": "4 שנים"
+          },
+          "label": {
+            "en": "of data collection",
+            "he": "של איסוף נתונים"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "to August 2030",
+            "he": "עד אוגוסט 2030"
+          }
+        }
+      ]
+    },
+    {
+      "label": {
+        "en": "Measured under and away from the panels",
+        "he": "נמדד מתחת לפאנלים והרחק מהם"
+      },
+      "items": [
+        {
+          "value": {
+            "en": "Soil and air",
+            "he": "קרקע ואוויר"
+          },
+          "label": {
+            "en": "soil moisture, sunlight, temperature",
+            "he": "לחות קרקע, קרינה, טמפרטורה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "sensors",
+            "he": "חיישנים"
+          }
+        },
+        {
+          "value": {
+            "en": "Forage and cattle",
+            "he": "מרעה ובקר"
+          },
+          "label": {
+            "en": "forage growth, cattle behaviour and physiology",
+            "he": "צמיחת מרעה, התנהגות ופיזיולוגיה של הבקר"
+          },
+          "tone": "second",
+          "note": {
+            "en": "plus producer interviews",
+            "he": "ועוד ראיונות עם מגדלים"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "A plan, not results: no findings are published yet.",
+    "he": "תוכנית, לא תוצאות: עדיין לא פורסמו ממצאים."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "USDA ARS project 449686",
+        "he": "פרויקט USDA ARS ‏449686"
+      },
+      "url": "https://www.ars.usda.gov/research/project/?accnNo=449686"
+    }
+  ],
+  "afterParagraph": 2,
+  "id": "usda-rangeland-agrivoltaics-cattle-new-mexico-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "What the New Mexico trial will measure. Rangeland Agrivoltaics Expansion, Sep 2026 to Aug 2030",
+    "he": "מה ימדוד הניסוי בניו מקסיקו. הרחבת אגרו־וולטאיקה בשטחי מרעה, ספטמבר 2026 עד אוגוסט 2030"
+  }
+}

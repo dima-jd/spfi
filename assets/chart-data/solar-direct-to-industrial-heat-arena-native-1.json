@@ -1,0 +1,100 @@
+{
+  "kind": "figures",
+  "title": {
+    "en": "The Australian solar-heat project in four numbers",
+    "he": "פרויקט החום הסולארי האוסטרלי בארבעה מספרים"
+  },
+  "subtitle": {
+    "en": "As stated on ARENA's project page",
+    "he": "כפי שמופיע בדף הפרויקט של ARENA"
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "value": {
+            "en": "A$2.35m",
+            "he": "2.35 מיליון דולר אוסטרלי"
+          },
+          "label": {
+            "en": "ARENA funding",
+            "he": "מימון ARENA"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "of A$7.01m in total",
+            "he": "מתוך 7.01 מיליון בסך הכול"
+          }
+        },
+        {
+          "value": {
+            "en": "150°C+",
+            "he": "150 מעלות ומעלה"
+          },
+          "label": {
+            "en": "industrial heat targeted",
+            "he": "החום התעשייתי שבמטרה"
+          },
+          "tone": "accent",
+          "note": {
+            "en": "direct electric heating",
+            "he": "חימום חשמלי ישיר"
+          }
+        },
+        {
+          "value": {
+            "en": "11.3%",
+            "he": "11.3%"
+          },
+          "label": {
+            "en": "of Australia's emissions from such heat",
+            "he": "מהפליטות של אוסטרליה מחום כזה"
+          },
+          "tone": "second",
+          "note": {
+            "en": "the agency's figure",
+            "he": "נתון הסוכנות"
+          }
+        },
+        {
+          "value": {
+            "en": "2",
+            "he": "2"
+          },
+          "label": {
+            "en": "scoping studies",
+            "he": "סקרי היתכנות"
+          },
+          "tone": "second",
+          "note": {
+            "en": "iron ore; pulp and paper drying",
+            "he": "עפרות ברזל; ייבוש עיסה ונייר"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "No results published since the project ended in September 2026.",
+    "he": "לא פורסמו תוצאות מאז שהפרויקט הסתיים בספטמבר 2026."
+  },
+  "sources": [
+    {
+      "label": {
+        "en": "ARENA project page",
+        "he": "דף הפרויקט של ARENA"
+      },
+      "url": "https://arena.gov.au/projects/low-cost-integration-of-on-site-solar-photovoltaic-pv-for-large-scale-industrial-heat-supply/"
+    }
+  ],
+  "afterParagraph": 3,
+  "id": "solar-direct-to-industrial-heat-arena-native-1",
+  "checkedDate": "2027-01-01",
+  "sourceCheckType": "primary-source-figures",
+  "provenance": "figures checked by SPFI against the source, 1 Jan 2027",
+  "originalAsset": null,
+  "alt": {
+    "en": "The Australian solar-heat project in four numbers. As stated on ARENA's project page",
+    "he": "פרויקט החום הסולארי האוסטרלי בארבעה מספרים. כפי שמופיע בדף הפרויקט של ARENA"
+  }
+}
